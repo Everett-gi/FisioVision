@@ -1,0 +1,79 @@
+.notice {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+  max-inline-size: 42rem;
+  padding: var(--space-5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel);
+  background: var(--panel);
+}
+
+.notice p {
+  color: var(--ink-2);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-block-size: var(--tap);
+  padding-inline: var(--space-4);
+  border: 0;
+  border-radius: var(--radius-tape);
+  background: var(--tape);
+  color: var(--on-tape);
+  font-weight: 650;
+  text-decoration: none;
+  transition: background-color var(--fast) var(--ease);
+}
+
+.button:hover {
+  background: var(--tape-hover);
+}
+
+.button:active {
+  translate: 0 1px;
+}
+
+.skeleton {
+  display: grid;
+  gap: var(--space-3);
+  padding-block: var(--space-2);
+}
+
+.skeleton > span:not(:global(.sr-only)) {
+  block-size: 1rem;
+  border-radius: 4px;
+  background: var(--panel-2);
+  animation: respirar 1.4s ease-in-out infinite alternate;
+}
+
+@keyframes respirar {
+  to {
+    opacity: 0.45;
+  }
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  padding: 0.1rem 0.5rem;
+  border-radius: 4px;
+  background: var(--review-bg);
+  color: var(--review-ink);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge[data-reviewed="true"] {
+  background: var(--ok-bg);
+  color: var(--ok-ink);
+}
+
+.citation {
+  font-size: var(--text-sm);
+}

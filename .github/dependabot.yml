@@ -1,0 +1,6 @@
+version: 2
+updates:
+  - { package-ecosystem: gradle, directory: /backend, schedule: { interval: weekly }, groups: { backend: { patterns: ["*"] } } }
+  - { package-ecosystem: npm, directory: /frontend, schedule: { interval: weekly }, groups: { frontend: { patterns: ["*"] } } }
+  - { package-ecosystem: github-actions, directory: /, schedule: { interval: weekly }, groups: { actions: { patterns: ["*"] } } }
+  - { package-ecosystem: docker, directory: /, schedule: { interval: weekly } }

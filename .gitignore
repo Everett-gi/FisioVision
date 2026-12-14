@@ -1,0 +1,31 @@
+# Material de terceiros com direitos reservados: nunca versionar (ADR-0007)
+/Fontes/
+
+# Dados, segredos e mídia de execução
+/data/
+.env
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+*.key
+*.pem
+*.p8
+
+# Build
+.gradle/
+.kotlin/
+build/
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# Ferramentas
+.idea/
+.vscode/
+.claude/settings.local.json
+.DS_Store

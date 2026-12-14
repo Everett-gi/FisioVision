@@ -1,0 +1,86 @@
+import { useQuery } from '@tanstack/react-query'
+import { type Source, sourcesQuery } from '../api/client'
+import { Notice, Skeleton } from '../ui/parts'
+import css from './LibraryPage.module.css'
+
+const TYPES: Record<Source['type'], string> = {
+  LIVRO: 'Livro',
+  APOSTILA: 'Apostila',
+  AULA: 'Slides de aula',
+  ARTIGO: 'Artigo',
+  DOCUMENTO: 'Documento',
+  MODELO_3D: 'Modelo 3D',
+  SITE: 'Site',
+}
+
+const RIGHTS: Record<Source['rights'], string> = {
+  RESERVADO: 'Direitos reservados. O app cita, não distribui o arquivo.',
+  LICENCA_ABERTA: 'Licença aberta',
+  NAO_INFORMADO: 'Direitos não informados. O app cita, não distribui o arquivo.',
+}
+
+function textCoverage({ pageCount, pagesWithoutText }: Source): string | undefined {
+  if (!pageCount) return undefined
+  if (!pagesWithoutText) return `${pageCount} páginas, todas com texto`
+  if (pagesWithoutText === pageCount) return `${pageCount} páginas, nenhuma com texto`
+  return `${pageCount} páginas, ${pagesWithoutText} sem texto`
+}
+
+export function LibraryPage() {
+  const sources = useQuery(sourcesQuery)
+  return (
+    <div className={css.page}>
+      <header>
+        <h1>Acervo</h1>
+        <p className={css.lead}>De onde sai cada informação do app.</p>
+      </header>
+      {sources.isPending && <Skeleton lines={8} label="Carregando o acervo" />}
+      {sources.isError && (
+        <Notice title="Não consegui carregar o acervo" retry={() => void sources.refetch()}>
+          Confira sua conexão.
+        </Notice>
+      )}
+      {sources.data?.length === 0 && (
+        <Notice title="O acervo está vazio">Cadastre as fontes em content/fontes.json.</Notice>
+      )}
+      <ul className={css.sources}>
+        {sources.data?.map((source) => (
+          <li key={source.id} id={source.id}>
+            <SourceEntry source={source} />
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
+function SourceEntry({ source }: { source: Source }) {
+  const imprint = [source.publisher, source.edition ?? source.year].filter(Boolean).join(', ')
+  const facts = [
+    ['Tipo', TYPES[source.type]],
+    ['Publicação', imprint],
+    ['ISBN', source.isbn],
+    ['Extensão', textCoverage(source)],
+    ['Uso', source.license ? `${RIGHTS[source.rights]}: ${source.license}` : RIGHTS[source.rights]],
+  ].filter(([, value]) => value)
+  return (
+    <article className={css.source}>
+      <h2>{source.title}</h2>
+      <p className={css.authors}>{source.authors ?? 'Autoria não identificada'}</p>
+      <dl className={css.facts}>
+        {facts.map(([term, value]) => (
+          <div key={term}>
+            <dt>{term}</dt>
+            <dd>{value}</dd>
+          </div>
+        ))}
+      </dl>
+      {source.note && <p className={css.note}>{source.note}</p>}
+      {source.url && (
+        <a href={source.url} rel="noreferrer">
+          Ver a origem
+        </a>
+      )}
+    </article>
+  )
+}

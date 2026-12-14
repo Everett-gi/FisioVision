@@ -1,0 +1,80 @@
+.page {
+  display: grid;
+  gap: var(--space-5);
+  max-inline-size: 76rem;
+}
+
+.figure {
+  block-size: 16rem;
+  padding: var(--space-4);
+  border-radius: var(--radius-panel);
+  background: var(--stage);
+}
+
+.body {
+  block-size: 100%;
+}
+
+.content {
+  display: grid;
+  align-content: start;
+  gap: var(--space-6);
+  min-inline-size: 0;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.note {
+  margin-block-start: var(--space-1);
+  color: var(--ink-2);
+}
+
+.structures,
+.topics {
+  columns: 13rem;
+  column-gap: var(--space-5);
+  margin-block-start: var(--space-3);
+}
+
+.structures li,
+.topics li {
+  break-inside: avoid;
+  border-block-end: 1px solid var(--line);
+}
+
+.structures a {
+  display: flex;
+  align-items: center;
+  min-block-size: var(--tap);
+  text-decoration: none;
+}
+
+.structures a:hover {
+  text-decoration: underline;
+}
+
+.topics li {
+  padding-block: var(--space-2);
+  color: var(--ink-2);
+}
+
+@media (min-width: 72rem) {
+  .page {
+    grid-template-columns: 17rem minmax(0, 1fr);
+    align-items: start;
+    gap: var(--space-6);
+  }
+
+  .figure {
+    position: sticky;
+    inset-block-start: var(--space-6);
+    block-size: calc(100dvh - 2 * var(--space-6));
+    max-block-size: 44rem;
+  }
+}

@@ -1,0 +1,78 @@
+# FisioVision
+
+Plataforma de estudos de Fisioterapia em que cada informação mostra a fonte e a página de onde saiu.
+
+Esta é a fundação (fases 0 e 1 do [roadmap](docs/ROADMAP.md)). Funcionam hoje:
+
+- laboratório 3D com ossos, músculos e articulações: 723 estruturas, 161 com nome em português citado;
+- navegação pelas quatro regiões do corpo;
+- acervo com as 9 fontes cadastradas e seus direitos de uso;
+- banco SQLite cifrado, com backup automático conferido.
+
+Login, flashcards, questionários, vídeos, PDFs, casos e protocolos ainda não existem.
+
+## Rodar no computador
+
+Precisa de JDK 25 e Node 24. O Gradle baixa sozinho.
+
+```powershell
+node tools/anatomia/baixar-modelos.mjs
+```
+
+```powershell
+cd backend; .\gradlew.bat bootRun --args=--spring.profiles.active=dev
+```
+
+Em outro terminal:
+
+```powershell
+cd frontend; npm install; npm run dev
+```
+
+Abra http://localhost:5173. O perfil `dev` usa uma chave de banco pública, que o perfil `prod` recusa.
+
+## Rodar com Docker
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Gere a chave com `openssl rand -hex 32`, ponha em `FISIOVISION_DB_KEY` no `.env` e suba:
+
+```powershell
+docker compose up --build --wait
+```
+
+Abra https://localhost. O certificado local é do próprio Caddy, então o navegador avisa. Produção, backup e restauração: [docs/OPERATIONS.md](docs/OPERATIONS.md).
+
+## Testar
+
+```powershell
+cd backend; .\gradlew.bat check
+```
+
+```powershell
+cd frontend; npm run lint; npm test; npm run build
+```
+
+```powershell
+cd frontend; npx playwright install chromium; npm run e2e
+```
+
+Mudou a API? `.\gradlew.bat test -DupdateContract=true` regrava `frontend/openapi.json`, e `npm run api` regrava os tipos. O CI falha se um dos dois ficar para trás.
+
+## Pastas
+
+| Pasta | O que tem |
+|---|---|
+| `backend/` | Kotlin, Spring Boot, jOOQ, Flyway |
+| `frontend/` | React, Vite, three.js |
+| `content/` | Taxonomia, fontes e catálogo 3D. É dado: muda sem mexer em código |
+| `tools/anatomia/` | Monta o catálogo 3D e procura os termos nas fontes |
+| `deploy/` | Caddy: HTTPS, cabeçalhos de segurança, arquivos do site |
+| `docs/` | Análise, arquitetura, design, governança, operação e decisões (`adr/`) |
+| `Fontes/` | Material de estudo. Fica só na sua máquina, fora do git |
+
+## Licenças de terceiros
+
+Os modelos 3D vêm do [Anatomed](https://github.com/pitfa19/anatomed-mcp), derivado de Z-Anatomy e BodyParts3D, sob CC BY-SA 4.0. O catálogo derivado deles segue a mesma licença: [content/anatomia/LICENCA.md](content/anatomia/LICENCA.md). O código deste repositório ainda não tem licença definida.

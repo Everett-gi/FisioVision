@@ -1,0 +1,88 @@
+.page {
+  display: grid;
+  gap: var(--space-5);
+  max-inline-size: 76rem;
+}
+
+.intro p {
+  margin-block-start: var(--space-2);
+  color: var(--ink-2);
+}
+
+.stage {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  align-items: center;
+  gap: var(--space-3);
+  block-size: clamp(26rem, 60dvh, 34rem);
+  padding: var(--space-4);
+  border-radius: var(--radius-panel);
+  background: var(--stage);
+  color: var(--on-rail);
+}
+
+.stage :focus-visible {
+  outline-color: #79cdf0;
+}
+
+.body {
+  block-size: 100%;
+  min-block-size: 0;
+}
+
+/* As quatro fitas ficam na altura da parte do corpo que nomeiam. */
+.regions {
+  display: grid;
+  grid-template-rows: repeat(4, 1fr);
+  align-items: center;
+  block-size: 100%;
+}
+
+.region {
+  display: grid;
+  gap: 0.125rem;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-tape);
+  background: var(--rail-2);
+  color: var(--on-rail);
+  text-decoration: none;
+}
+
+.region strong {
+  font-size: var(--text-lg);
+  line-height: 1.25;
+}
+
+.region span {
+  color: var(--on-rail-2);
+  font-size: var(--text-sm);
+}
+
+.region:global(.fita) {
+  background: none;
+}
+
+.region:global(.fita) span {
+  color: inherit;
+}
+
+.status {
+  max-inline-size: 68ch;
+  color: var(--ink-2);
+}
+
+@media (min-width: 48rem) {
+  .stage {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
+    block-size: clamp(30rem, 74dvh, 46rem);
+    padding: var(--space-5) var(--space-6);
+  }
+
+  .region {
+    padding: var(--space-4) var(--space-5);
+  }
+
+  .region strong {
+    font-size: var(--text-xl);
+  }
+}

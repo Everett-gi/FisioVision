@@ -1,0 +1,145 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scrollbar-color: var(--line-strong) transparent;
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font: 400 var(--text-md) / 1.55 var(--font);
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+dl,
+dd,
+figure {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--text-2xl);
+  letter-spacing: -0.015em;
+}
+
+h2 {
+  font-size: var(--text-xl);
+}
+
+h3 {
+  font-size: var(--text-lg);
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+i,
+em {
+  font-style: italic;
+}
+
+::selection {
+  background: var(--tape);
+  color: var(--on-tape);
+}
+
+:focus-visible {
+  outline: 3px solid var(--link);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* O gesto da marca: a fita estica a partir da ponta presa. */
+@keyframes esticar {
+  from {
+    clip-path: inset(0 100% 0 0 round var(--radius-tape));
+  }
+  to {
+    clip-path: inset(0 0 0 0 round var(--radius-tape));
+  }
+}
+
+.fita.fita {
+  position: relative;
+  isolation: isolate;
+  color: var(--on-tape);
+}
+
+.fita::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: var(--radius-tape);
+  background:
+    var(--wave) 0 0 / 28px 10px,
+    var(--tape);
+  animation: esticar var(--tape-time) var(--ease);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    /* biome-ignore lint/complexity/noImportantStyles: preferência do sistema vence qualquer componente */
+    animation-duration: 1ms !important;
+    /* biome-ignore lint/complexity/noImportantStyles: preferência do sistema vence qualquer componente */
+    transition-duration: 1ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .fita::before {
+    background: Highlight;
+  }
+}

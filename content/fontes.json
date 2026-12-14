@@ -1,0 +1,137 @@
+[
+  {
+    "id": "guia-aparelho-locomotor",
+    "type": "LIVRO",
+    "title": "Guia ilustrado de anatomia humana para o aparelho locomotor",
+    "authors": "Bento João da Graça Azevedo Abreu; Ingrid Martins de França; Mauro Bezerra Montello; Whitney Houston Barbosa dos Santos; Déborah Carolline do Nascimento Câmara Correia; Jonatas Eduardo Alves Dantas; Maria Fernanda de Almeida; Tatiana Camila de Lima Alves da Silva; Valéria de Fátima Chaves Araújo",
+    "publisher": "EDUFRN",
+    "year": 2018,
+    "isbn": "978-85-425-0807-9",
+    "url": "http://repositorio.ufrn.br/",
+    "rights": "RESERVADO",
+    "file": {
+      "name": "Guia ilustrado de anatomia humana para o aparelho locomotor.pdf",
+      "sha256": "41d0c34c2ebdef404135fba1c4781f0b13fd1cf92f2626b5b809a5b842c05f39",
+      "pages": 178,
+      "pagesWithoutText": 1
+    }
+  },
+  {
+    "id": "aula-4-morfofisiologia",
+    "type": "AULA",
+    "title": "Morfofisiologia dos Sistemas I: aula 4",
+    "authors": "Danilo Marques",
+    "publisher": "Afya Unigranrio",
+    "year": 2025,
+    "edition": "2025.2",
+    "rights": "NAO_INFORMADO",
+    "note": "Slides de aula. Uso restrito ao estudo; confirmar autorização do docente antes de redistribuir. Autoria obtida dos metadados do arquivo.",
+    "file": {
+      "name": "Aula 4 _ MORFOFISIOLOGIA DOS SISTEMAS.pdf",
+      "sha256": "b2dc5f815a878393ffbe792e0c1a2c53c173a837efba47aee094fa6127dfacc7",
+      "pages": 52,
+      "pagesWithoutText": 0
+    }
+  },
+  {
+    "id": "aula-5-morfofisiologia",
+    "type": "AULA",
+    "title": "Morfofisiologia dos Sistemas I: aula 5",
+    "authors": "Danilo Marques",
+    "publisher": "Afya Unigranrio",
+    "year": 2025,
+    "edition": "2025.2",
+    "rights": "NAO_INFORMADO",
+    "note": "Slides de aula. Uso restrito ao estudo; confirmar autorização do docente antes de redistribuir. Autoria obtida dos metadados do arquivo.",
+    "file": {
+      "name": "Aula 5_ MORFOFISIOLOGIA DOS SISTEMAS.pdf",
+      "sha256": "35f79a1a511f84da2f78b8062f48ed126ddb527b7fee78d15d03bea38b06cff6",
+      "pages": 56,
+      "pagesWithoutText": 0
+    }
+  },
+  {
+    "id": "aula-6-morfofisiologia",
+    "type": "AULA",
+    "title": "Morfofisiologia dos Sistemas I: aula 6",
+    "authors": "Danilo Marques",
+    "publisher": "Afya Unigranrio",
+    "year": 2025,
+    "edition": "2025.2",
+    "rights": "NAO_INFORMADO",
+    "note": "Slides de aula. Uso restrito ao estudo; confirmar autorização do docente antes de redistribuir. Autoria obtida dos metadados do arquivo.",
+    "file": {
+      "name": "Aula 6 -MORFOFISIOLOGIA DOS SISTEMAS.pdf",
+      "sha256": "9a956c48104dadc288a9a3de8b657927cc76ba801d315d480a168bd4745b9753",
+      "pages": 59,
+      "pagesWithoutText": 1
+    }
+  },
+  {
+    "id": "aula-7-morfofisiologia",
+    "type": "AULA",
+    "title": "Morfofisiologia dos Sistemas I: aula 7",
+    "authors": "Danilo Marques",
+    "publisher": "Afya Unigranrio",
+    "year": 2025,
+    "edition": "2025.2",
+    "rights": "NAO_INFORMADO",
+    "note": "Slides de aula. Uso restrito ao estudo; confirmar autorização do docente antes de redistribuir. Autoria obtida dos metadados do arquivo.",
+    "file": {
+      "name": "Aula 7 - MORFOFISIOLOGIA DOS SISTEMAS.pdf",
+      "sha256": "9d981c6212d591b98df9a65bd3113892e08332cd92540983dac99174a182b2bc",
+      "pages": 40,
+      "pagesWithoutText": 2
+    }
+  },
+  {
+    "id": "pratica-sistema-muscular",
+    "type": "APOSTILA",
+    "title": "Anatomia humana: roteiro prático dos músculos",
+    "rights": "NAO_INFORMADO",
+    "note": "O arquivo não informa autor nem instituição. Identificar a origem antes de citar.",
+    "file": {
+      "name": "Prática do Sistema Muscular.pdf",
+      "sha256": "31c038f70cb4f0637d207b09ccda2b50996269bfaf7151ec88a75dbea1dc7e62",
+      "pages": 7,
+      "pagesWithoutText": 0
+    }
+  },
+  {
+    "id": "ebook-cinesiologia",
+    "type": "APOSTILA",
+    "title": "Cinesiologia, avaliação postural e ficha",
+    "rights": "NAO_INFORMADO",
+    "note": "E-book sem autor, editora ou referências identificadas. Conferir cada informação em outra fonte antes de publicar.",
+    "file": {
+      "name": "69 - Cinesiologia + Avaliação Postural + ficha.pdf",
+      "sha256": "b3b000ff5a3b89de7b92ed7f3c545bf5148d2fa4c0c6b36874304056146f1510",
+      "pages": 109,
+      "pagesWithoutText": 20
+    }
+  },
+  {
+    "id": "atlas-corpo-humano",
+    "type": "DOCUMENTO",
+    "title": "Atlas do Corpo Humano",
+    "authors": "Marcelo Renato (metadado do arquivo, não confirmado)",
+    "rights": "NAO_INFORMADO",
+    "note": "Páginas são imagens, sem texto extraível. Precisa de OCR e de conferência humana.",
+    "file": {
+      "name": "Atlas do Corpo Humano - Medicina e Saúde.pdf",
+      "sha256": "46cdde48039679831e500d4a9f92e0a405f344031fd7c52b059e11620283a042",
+      "pages": 15,
+      "pagesWithoutText": 15
+    }
+  },
+  {
+    "id": "anatomed-modelos-3d",
+    "type": "MODELO_3D",
+    "title": "Anatomed: modelos 3D de anatomia (v3, 24/10/2026)",
+    "authors": "Fabijan Pitlović, a partir de Z-Anatomy (Gauthier Kervyn e Marcin Zielinski) e BodyParts3D (DBCLS)",
+    "year": 2026,
+    "url": "https://github.com/pitfa19/anatomed-mcp",
+    "rights": "LICENCA_ABERTA",
+    "license": "CC BY-SA 4.0"
+  }
+]

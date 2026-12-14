@@ -1,0 +1,324 @@
+{
+  "components" : {
+    "schemas" : {
+      "AnatomyCatalogView" : {
+        "properties" : {
+          "concepts" : {
+            "items" : {
+              "$ref" : "#/components/schemas/AnatomyConceptView"
+            },
+            "type" : "array"
+          },
+          "models" : {
+            "items" : {
+              "$ref" : "#/components/schemas/AnatomyModelView"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "concepts", "models" ],
+        "type" : "object"
+      },
+      "AnatomyConceptView" : {
+        "properties" : {
+          "englishName" : {
+            "type" : "string"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "latinName" : {
+            "type" : [ "string", "null" ]
+          },
+          "portugueseName" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/CitedName"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "regionId" : {
+            "type" : [ "string", "null" ]
+          },
+          "structures" : {
+            "items" : {
+              "$ref" : "#/components/schemas/AnatomyStructureView"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "englishName", "id", "structures" ],
+        "type" : "object"
+      },
+      "AnatomyModelView" : {
+        "properties" : {
+          "available" : {
+            "type" : "boolean"
+          },
+          "byteSize" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "name" : {
+            "type" : "string"
+          },
+          "sourceId" : {
+            "type" : "string"
+          },
+          "version" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "available", "byteSize", "id", "name", "sourceId", "version" ],
+        "type" : "object"
+      },
+      "AnatomyStructureView" : {
+        "properties" : {
+          "id" : {
+            "type" : "string"
+          },
+          "modelId" : {
+            "type" : "string"
+          },
+          "nodeName" : {
+            "type" : "string"
+          },
+          "side" : {
+            "enum" : [ "ESQUERDO", "DIREITO", "MEDIANO" ],
+            "type" : "string"
+          }
+        },
+        "required" : [ "id", "modelId", "nodeName", "side" ],
+        "type" : "object"
+      },
+      "CitedName" : {
+        "properties" : {
+          "name" : {
+            "type" : "string"
+          },
+          "page" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "sourceId" : {
+            "type" : "string"
+          },
+          "state" : {
+            "enum" : [ "RASCUNHO", "EM_REVISAO", "APROVADO", "PUBLICADO", "ARQUIVADO" ],
+            "type" : "string"
+          }
+        },
+        "required" : [ "name", "page", "sourceId", "state" ],
+        "type" : "object"
+      },
+      "SourceView" : {
+        "properties" : {
+          "authors" : {
+            "type" : [ "string", "null" ]
+          },
+          "doi" : {
+            "type" : [ "string", "null" ]
+          },
+          "edition" : {
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "isbn" : {
+            "type" : [ "string", "null" ]
+          },
+          "license" : {
+            "type" : [ "string", "null" ]
+          },
+          "note" : {
+            "type" : [ "string", "null" ]
+          },
+          "pageCount" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "pagesWithoutText" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "publisher" : {
+            "type" : [ "string", "null" ]
+          },
+          "rights" : {
+            "enum" : [ "RESERVADO", "LICENCA_ABERTA", "NAO_INFORMADO" ],
+            "type" : "string"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "type" : {
+            "enum" : [ "LIVRO", "APOSTILA", "AULA", "ARTIGO", "DOCUMENTO", "MODELO_3D", "SITE" ],
+            "type" : "string"
+          },
+          "url" : {
+            "type" : [ "string", "null" ]
+          },
+          "year" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          }
+        },
+        "required" : [ "id", "rights", "title", "type" ],
+        "type" : "object"
+      },
+      "TaxonomyNodeView" : {
+        "properties" : {
+          "children" : {
+            "items" : {
+              "$ref" : "#/components/schemas/TaxonomyNodeView"
+            },
+            "type" : "array"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "name" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "children", "id", "name" ],
+        "type" : "object"
+      }
+    }
+  },
+  "info" : {
+    "title" : "OpenAPI definition",
+    "version" : "v0"
+  },
+  "openapi" : "3.1.0",
+  "paths" : {
+    "/api/v1/anatomy/catalog" : {
+      "get" : {
+        "operationId" : "catalog",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/AnatomyCatalogView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "anatomy-controller" ]
+      }
+    },
+    "/api/v1/anatomy/models/{id}/{version}.glb" : {
+      "get" : {
+        "operationId" : "model",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "path",
+          "name" : "version",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "model/gltf-binary" : {
+                "schema" : {
+                  "format" : "binary",
+                  "type" : "string"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "anatomy-controller" ]
+      }
+    },
+    "/api/v1/regions" : {
+      "get" : {
+        "operationId" : "regions",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/TaxonomyNodeView"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "content-controller" ]
+      }
+    },
+    "/api/v1/sources" : {
+      "get" : {
+        "operationId" : "sources",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/SourceView"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "content-controller" ]
+      }
+    },
+    "/api/v1/sources/{id}" : {
+      "get" : {
+        "operationId" : "source",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/SourceView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "content-controller" ]
+      }
+    }
+  },
+  "servers" : [ {
+    "description" : "Generated server url",
+    "url" : "http://localhost"
+  } ]
+}

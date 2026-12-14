@@ -1,0 +1,81 @@
+name: fisiovision
+
+services:
+  # Roda uma vez, confere os modelos 3D e sai. Se o espelho estiver fora do ar, o app sobe sem 3D.
+  modelos:
+    image: node:24-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
+    command: ["sh", "-c", "node /repo/tools/anatomia/baixar-modelos.mjs /data/media/anatomia || echo 'Modelos 3D não baixados'"]
+    user: "10001:10001"
+    environment:
+      FISIOVISION_MODELS_URL: ${FISIOVISION_MODELS_URL:-}
+    volumes:
+      - ./tools:/repo/tools:ro
+      - ./content:/repo/content:ro
+      - dados:/data
+    depends_on:
+      permissoes:
+        condition: service_completed_successfully
+
+  # Volume novo nasce do root; a aplicação roda sem privilégio.
+  permissoes:
+    image: node:24-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
+    command: ["sh", "-c", "mkdir -p /data/db /data/media /data/backups && chown -R 10001:10001 /data"]
+    network_mode: none
+    volumes:
+      - dados:/data
+
+  api:
+    build:
+      context: .
+      target: api
+    image: ghcr.io/everett-gi/fisiovision-api:${FISIOVISION_VERSION:-local}
+    environment:
+      FISIOVISION_DB_KEY: ${FISIOVISION_DB_KEY:?gere uma chave com "openssl rand -hex 32" e ponha no .env}
+      FISIOVISION_BACKUP_KEEP: ${FISIOVISION_BACKUP_KEEP:-14}
+    volumes:
+      # Um arquivo SQLite, um processo. Nunca aponte duas réplicas para este volume (ADR-0002).
+      - dados:/data
+    networks: [interna]
+    read_only: true
+    tmpfs:
+      # exec: o driver do SQLite extrai a biblioteca nativa aqui.
+      - /tmp:exec,size=128m
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    stop_grace_period: 30s
+    restart: unless-stopped
+    depends_on:
+      modelos:
+        condition: service_completed_successfully
+
+  web:
+    build:
+      context: .
+      target: web
+    image: ghcr.io/everett-gi/fisiovision-web:${FISIOVISION_VERSION:-local}
+    environment:
+      FISIOVISION_SITE: ${FISIOVISION_SITE:-localhost}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - certificados:/data
+    networks: [interna, borda]
+    cap_drop: [ALL]
+    cap_add: [NET_BIND_SERVICE]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+
+networks:
+  # Sem saída para a internet: a API não chama ninguém de fora nesta fase.
+  interna:
+    internal: true
+  borda:
+
+volumes:
+  dados:
+  certificados:

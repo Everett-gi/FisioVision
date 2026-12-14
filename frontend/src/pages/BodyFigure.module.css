@@ -1,0 +1,26 @@
+.figure {
+  display: grid;
+  place-items: center;
+}
+
+.figure img {
+  grid-area: 1 / 1;
+  inline-size: auto;
+  max-inline-size: 100%;
+  block-size: 100%;
+  min-block-size: 0;
+  object-fit: contain;
+  transition:
+    opacity var(--tape-time) var(--ease),
+    filter var(--tape-time) var(--ease);
+}
+
+.figure[data-highlighting="true"] img {
+  opacity: 0.28;
+}
+
+/* Tinge o osso com a cor da fita sem perder o relevo. */
+.figure img[data-on="true"] {
+  opacity: 1;
+  filter: sepia(1) saturate(3.4) hue-rotate(288deg) brightness(0.98);
+}

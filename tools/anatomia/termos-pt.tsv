@@ -1,0 +1,146 @@
+# nome em português|variantes procuradas no texto	expressão regular sobre o nome em inglês do modelo	região (só para músculos)
+# A tradução daqui só entra no catálogo se o localizador achar o termo numa página das fontes.
+Atlas	^Atlas \(C1\)$
+Áxis	^Axis \(C2\)
+Sacro	^Sacrum$
+Cóccix	^Coccyx$
+Manúbrio do esterno|manúbrio do esterno|manúbrio	^Manubrium of sternum$
+Corpo do esterno	^Body of sternum$
+Processo xifoide	^Xiphoid process$
+Clavícula	^Clavicle$
+Escápula	^Scapula$
+Úmero	^Humerus$
+Rádio	^Radius$
+Ulna	^Ulna$
+Escafoide	^Scaphoid bone$
+Semilunar	^Lunate bone$
+Piramidal	^Triquetrum bone$
+Pisiforme	^Pisiform bone$
+Trapézio (osso)|trapézio, trapezoide, capitato	^Trapezium bone$
+Trapezoide	^Trapezoid bone$
+Capitato	^Capitate bone$
+Hamato	^Hamate bone$
+Osso do quadril	^Hip bone$
+Fêmur	^Femur$
+Patela	^Patella$
+Tíbia	^Tibia$
+Fíbula	^Fibula$
+Tálus	^Talus$
+Calcâneo	^Calcaneus$
+Navicular	^Navicular bone$
+Cuboide	^Cuboid bone$
+Cuneiforme medial	^Medial cuneiform bone$
+Cuneiforme intermédio	^Intermediate cuneiform bone$
+Cuneiforme lateral	^Lateral cuneiform bone$
+Frontal (osso)|osso frontal	^Frontal bone$
+Parietal (osso)|ossos parietais|osso parietal	^Parietal bone$
+Occipital (osso)|osso occipital	^Occipital bone$
+Temporal (osso)|osso temporal	^Temporal bone$
+Esfenoide	^Sphenoid bone$
+Etmoide	^Ethmoid bone$
+Mandíbula	^Mandible$
+Maxila	^Maxilla$
+Zigomático (osso)|osso zigomático|ossos zigomáticos	^Zygomatic bone$
+Vômer	^Vomer$
+Palatino (osso)|ossos palatinos|osso palatino|palatinos	^Palatine bone$
+Nasal (osso)|ossos nasais|osso nasal|nasais	^Nasal bone$
+Lacrimal (osso)|osso lacrimal|lacrimais|lacrimal	^Lacrimal bone$
+Hioide|osso hioide	^Hyoid bone$
+1ª costela|doze pares de costelas	^First rib$
+2ª costela|doze pares de costelas	^Second rib$
+3ª costela|doze pares de costelas	^Third rib$
+4ª costela|doze pares de costelas	^Fourth rib$
+5ª costela|doze pares de costelas	^Fifth rib$
+6ª costela|doze pares de costelas	^Sixth rib$
+7ª costela|doze pares de costelas	^Seventh rib$
+8ª costela|doze pares de costelas	^Heighth rib$
+9ª costela|doze pares de costelas	^Ninth rib$
+10ª costela|doze pares de costelas	^Tenth rib$
+11ª costela|doze pares de costelas	^Eleventh rib$
+12ª costela|doze pares de costelas	^Twelfth rib$
+Metacarpo I|metacarpos	^1st metacarpal bone$
+Metacarpo II|metacarpos	^2d metacarpal bone$
+Metacarpo III|metacarpos	^3d metacarpal bone$
+Metacarpo IV|metacarpos	^4th metacarpal bone$
+Metacarpo V|metacarpos	^5th metacarpal bone$
+Metatarso I|metatarsos	^First metatarsal bone$
+Metatarso II|metatarsos	^Second metatarsal bone$
+Metatarso III|metatarsos	^Third metatarsal bone$
+Metatarso IV|metatarsos	^Fourth metatarsal bone$
+Metatarso V|metatarsos	^Fifth metatarsal bone$
+Vértebra $1|vértebras cervicais	^Vertebra (C\d+)$
+Vértebra $1|vértebras torácicas	^Vertebra (T\d+)$
+Vértebra $1|vértebras lombares	^Vertebra (L\d+)$
+Peitoral maior	pectoralis major	tronco
+Peitoral menor	^Pectoralis minor muscle$	tronco
+Serrátil anterior	^Serratus anterior	tronco
+Subclávio	^Subclavius muscle$	tronco
+Intercostais externos	^External intercostal	tronco
+Intercostais internos	^Internal intercostal	tronco
+Diafragma	^Diaphragm$	tronco
+Reto do abdome	^Rectus abdominis	tronco
+Oblíquo externo do abdome	^External abdominal oblique	tronco
+Oblíquo interno do abdome	^Internal abdominal oblique	tronco
+Transverso do abdome	^Transversus abdominis	tronco
+Trapézio (músculo)|trapézio	part of trapezius	tronco
+Levantador da escápula	^Levator scapulae	tronco
+Romboide maior	^Rhomboid major|^Rhomboideus major	tronco
+Romboide menor	^Rhomboid minor|^Rhomboideus minor	tronco
+Latíssimo do dorso	^Latissimus dorsi	tronco
+Deltoide	part of deltoid	membros-superiores
+Supraespinal	^Supraspinatus	membros-superiores
+Infraespinal	^Infraspinatus	membros-superiores
+Redondo menor	^Teres minor	membros-superiores
+Subescapular	^Subscapularis muscle	membros-superiores
+Bíceps braquial	head of biceps brachii	membros-superiores
+Braquial	^Brachialis muscle	membros-superiores
+Tríceps braquial	head of triceps brachii	membros-superiores
+Flexor radial do carpo	^Flexor carpi radialis	membros-superiores
+Flexor ulnar do carpo	head of flexor carpi ulnaris	membros-superiores
+Flexor superficial dos dedos	flexor digitorum superficialis	membros-superiores
+Flexor longo do polegar	^Flexor pollicis longus	membros-superiores
+Pronador redondo	pronator teres	membros-superiores
+Extensor radial longo do carpo	^Extensor carpi radialis longus	membros-superiores
+Extensor radial curto do carpo	^Extensor carpi radialis brevis	membros-superiores
+Extensor dos dedos	^Extensor digitorum( muscle)?$	membros-superiores
+Extensor ulnar do carpo	^(?!Tendon).*extensor carpi ulnaris	membros-superiores
+Supinador	^Supinator	membros-superiores
+Psoas menor	^Psoas minor	membros-inferiores
+Psoas maior	^Psoas major	membros-inferiores
+Ilíaco	^Iliacus	membros-inferiores
+Reto femoral	^Rectus femoris	membros-inferiores
+Vasto lateral	^Vastus lateralis	membros-inferiores
+Vasto medial	^Vastus medialis	membros-inferiores
+Vasto intermédio	^Vastus intermedius	membros-inferiores
+Sartório	^Sartorius	membros-inferiores
+Adutor longo	^Adductor longus	membros-inferiores
+Adutor curto	^Adductor brevis	membros-inferiores
+Adutor magno	^Adductor magnus	membros-inferiores
+Grácil	^Gracilis	membros-inferiores
+Pectíneo	^Pectineus	membros-inferiores
+Bíceps femoral	^(Long|Short) head of biceps femoris	membros-inferiores
+Semitendíneo	^Semitendinosus	membros-inferiores
+Semimembranáceo	^Semimembranosus	membros-inferiores
+Glúteo máximo	^Gluteus maximus	membros-inferiores
+Glúteo médio	^Gluteus medius	membros-inferiores
+Glúteo mínimo	^Gluteus minimus	membros-inferiores
+Piriforme	^Piriformis	membros-inferiores
+Tibial anterior	^Tibialis anterior	membros-inferiores
+Tibial posterior	^Tibialis posterior	membros-inferiores
+Fibular longo	^Fibularis longus|^Peroneus longus	membros-inferiores
+Fibular curto	^Fibularis brevis|^Peroneus brevis	membros-inferiores
+Gastrocnêmio	head of gastrocnemius	membros-inferiores
+Sóleo	^Soleus	membros-inferiores
+Plantar (músculo)|plantar	^Plantaris	membros-inferiores
+Poplíteo	^Popliteus	membros-inferiores
+Orbicular do olho	part of orbicularis oculi	cabeca-e-pescoco
+Orbicular da boca	orbicularis oris	cabeca-e-pescoco
+Bucinador	^Buccinator	cabeca-e-pescoco
+Zigomático maior	^Zygomaticus major	cabeca-e-pescoco
+Zigomático menor	^Zygomaticus minor	cabeca-e-pescoco
+Platisma	^Platysma	cabeca-e-pescoco
+Masseter	masseter	cabeca-e-pescoco
+Temporal (músculo)|temporal	^Temporalis	cabeca-e-pescoco
+Pterigoideo medial	medial pterygoid	cabeca-e-pescoco
+Pterigoideo lateral	lateral pterygoid	cabeca-e-pescoco
+Esternocleidomastoideo	sternocleidomastoid	cabeca-e-pescoco

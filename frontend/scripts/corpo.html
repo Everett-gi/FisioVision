@@ -1,0 +1,52 @@
+<!doctype html>
+<title>Render do corpo</title>
+<script type="module">
+  // Página só para gerar public/corpo/*.webp. Quem a abre é scripts/render-corpo.mjs.
+  import * as THREE from 'three'
+  import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'
+  import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
+
+  const HEIGHT = 1080
+  const catalog = await (await fetch('/api/v1/anatomy/catalog')).json()
+  const model = catalog.models.find((m) => m.id === 'skeleton')
+  const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder)
+  const { scene: body } = await loader.loadAsync(`/api/v1/anatomy/models/skeleton/${model.version}.glb`)
+  const region = new Map(catalog.concepts.flatMap((c) => c.structures.map((s) => [s.nodeName, c.regionId])))
+
+  const meshes = []
+  body.traverse((o) => {
+    if (!o.isMesh) return
+    if (/-lin|labels/i.test(o.userData.name ?? o.name)) {
+      o.visible = false // traço de rótulo, não é osso
+      return
+    }
+    let node = o
+    while (node && !region.has(node.userData.name ?? node.name)) node = node.parent
+    o.material = new THREE.MeshStandardMaterial({ color: '#e9dcc3', roughness: 0.75 })
+    meshes.push([o, node && region.get(node.userData.name ?? node.name)])
+  })
+
+  const box = new THREE.Box3()
+  for (const [mesh] of meshes) box.expandByObject(mesh)
+  const size = box.getSize(new THREE.Vector3()).multiplyScalar(1.02)
+  const center = box.getCenter(new THREE.Vector3())
+  const width = Math.ceil((HEIGHT * size.x) / size.y)
+  const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true, preserveDrawingBuffer: true })
+  renderer.setPixelRatio(1)
+  renderer.setSize(width, HEIGHT)
+  const camera = new THREE.OrthographicCamera(-size.x / 2, size.x / 2, size.y / 2, -size.y / 2, 0.01, 10)
+  camera.position.set(center.x, center.y, center.z + 5)
+  const scene = new THREE.Scene().add(body, new THREE.HemisphereLight('#ffffff', '#5b4a72', 1.5))
+  const key = new THREE.DirectionalLight('#ffffff', 2.2)
+  key.position.set(2, 3, 4)
+  scene.add(key)
+
+  window.images = { width, height: HEIGHT, files: {} }
+  for (const id of new Set(region.values())) {
+    if (!id) continue
+    for (const [mesh, r] of meshes) mesh.visible = r === id
+    renderer.render(scene, camera)
+    window.images.files[id] = renderer.domElement.toDataURL('image/webp', 0.86)
+  }
+  window.done = true
+</script>

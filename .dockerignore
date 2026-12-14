@@ -1,0 +1,13 @@
+*
+!backend/gradlew
+!backend/*.kts
+!backend/gradle.properties
+!backend/gradle
+!backend/src/main
+!frontend
+!content
+!deploy/Caddyfile
+**/node_modules
+**/dist
+**/playwright-report
+**/test-results
