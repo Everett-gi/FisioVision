@@ -11,6 +11,9 @@ import {
   RegisterPage,
   ResetPasswordPage,
 } from './pages/account/AuthPages'
+import { EditorialPage } from './pages/editorial/EditorialPage'
+import { ItemPage } from './pages/editorial/ItemPage'
+import { SourcesPage } from './pages/editorial/SourcesPage'
 import { HomePage } from './pages/HomePage'
 import { LibraryPage } from './pages/LibraryPage'
 import { RegionPage } from './pages/RegionPage'
@@ -22,6 +25,9 @@ export interface LabSearch {
   camadas?: string
   estrutura?: string
 }
+
+type EditorialTab = 'RASCUNHO' | 'EM_REVISAO' | 'APROVADO' | 'PUBLICADO' | 'ARQUIVADO' | 'TODAS'
+const TABS: EditorialTab[] = ['RASCUNHO', 'EM_REVISAO', 'APROVADO', 'PUBLICADO', 'ARQUIVADO', 'TODAS']
 
 const text = (value: unknown) => (typeof value === 'string' && value ? value : undefined)
 export const layersParam = (layers: LayerId[]) => parseLayers(layers.join(',')).join(',')
@@ -66,6 +72,17 @@ const routeTree = root.addChildren([
     }),
   }),
   createRoute({ getParentRoute: () => root, path: '/admin', component: AdminPage }),
+  createRoute({
+    getParentRoute: () => root,
+    path: '/editorial',
+    component: EditorialPage,
+    validateSearch: (search: Record<string, unknown>): { estado?: EditorialTab; estrutura?: string } => ({
+      estado: TABS.includes(search.estado as EditorialTab) ? (search.estado as EditorialTab) : undefined,
+      estrutura: text(search.estrutura),
+    }),
+  }),
+  createRoute({ getParentRoute: () => root, path: '/editorial/fontes', component: SourcesPage }),
+  createRoute({ getParentRoute: () => root, path: '/editorial/$itemId', component: ItemPage }),
   createRoute({
     getParentRoute: () => root,
     path: '/laboratorio',

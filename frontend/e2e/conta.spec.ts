@@ -1,10 +1,10 @@
 import { readdir, readFile } from 'node:fs/promises'
 import AxeBuilder from '@axe-core/playwright'
 import { expect, type Page, test } from '@playwright/test'
+import { DEV_PASSWORD, login } from './helpers'
 
 // O backend do perfil dev grava os e-mails aqui em vez de enviar (application.yml).
 const OUTBOX = new URL('../../data/correio/', import.meta.url)
-const DEV_PASSWORD = 'estudar-anatomia-2026'
 
 async function linkFor(email: string): Promise<string> {
   for (let attempt = 0; attempt < 40; attempt++) {
@@ -16,14 +16,6 @@ async function linkFor(email: string): Promise<string> {
     await new Promise((resolve) => setTimeout(resolve, 250))
   }
   throw new Error(`Nenhum e-mail para ${email}`)
-}
-
-async function login(page: Page, email: string, password = DEV_PASSWORD) {
-  await page.goto('/entrar')
-  await page.getByLabel('E-mail').fill(email)
-  await page.getByLabel('Senha', { exact: true }).fill(password)
-  await page.getByRole('button', { name: 'Entrar', exact: true }).click()
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Que parte do corpo você vai estudar?')
 }
 
 const newEmail = () => `e2e-${Date.now()}-${Math.random().toString(36).slice(2, 7)}@exemplo.test`

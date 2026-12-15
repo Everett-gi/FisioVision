@@ -28,6 +28,7 @@ class AuthorizationTest(
         "GET /api/v1/anatomy/models/{id}/{version}.glb",
         "GET /api/v1/auth/options",
         "GET /api/v1/auth/privacy-notice",
+        "GET /api/v1/content/fichas/{conceptId}",
     )
 
     private val endpoints = mappings.handlerMethods.keys.flatMap { info ->
@@ -50,8 +51,8 @@ class AuthorizationTest(
         val student = newBrowser(mvc, json).apply {
             register("Aluno", "a-${UUID.randomUUID()}@exemplo.test", "frase comprida de aluno", mailbox)
         }
-        val admin = endpoints.filter { it.contains("/admin/") }
-        assertThat(admin).hasSizeGreaterThanOrEqualTo(4)
+        val admin = endpoints.filter { it.contains("/admin/") || it.contains("/editorial/") }
+        assertThat(admin).hasSizeGreaterThanOrEqualTo(20)
         assertSoftly { soft -> admin.forEach { soft.assertThat(call(student, it)).`as`(it).isEqualTo(403) } }
     }
 

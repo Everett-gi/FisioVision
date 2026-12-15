@@ -6,6 +6,8 @@ import {
   type Catalog,
   type Concept,
   catalogQuery,
+  fichaQuery,
+  meQuery,
   regionsQuery,
   type Source,
   sourcesQuery,
@@ -17,6 +19,7 @@ import type { LabSearch } from '../router'
 import { Citation, ConceptName, EditorialBadge, Notice, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
 import { BodyFigure } from './BodyFigure'
+import { FICHA_FIELDS } from './editorial/fields'
 import css from './LabPage.module.css'
 
 const LAYER_NAMES: Record<LayerId, string> = {
@@ -373,6 +376,7 @@ function Detail({ concept, isolated, onIsolate, onHide, onClose }: DetailProps) 
           <dd>{sides.length === 2 ? 'lados direito e esquerdo' : sides.join(', ')}</dd>
         </div>
       </dl>
+      <Ficha concept={concept} />
       <div className={css.actions}>
         <button type="button" className={ui.button} aria-pressed={isolated} onClick={onIsolate}>
           <Focus size={18} aria-hidden="true" /> {isolated ? 'Mostrar o entorno' : 'Isolar'}
@@ -381,6 +385,59 @@ function Detail({ concept, isolated, onIsolate, onHide, onClose }: DetailProps) 
           <EyeOff size={18} aria-hidden="true" /> Ocultar
         </button>
       </div>
+    </section>
+  )
+}
+
+/** Ficha publicada: só o que passou por revisão aparece aqui, com a fonte de cada campo. */
+function Ficha({ concept }: { concept: Concept }) {
+  const ficha = useQuery(fichaQuery(concept.id))
+  const me = useQuery(meQuery)
+  const editor = me.data?.permissions.includes('conteudo:ler-rascunho')
+  if (ficha.isPending) return <Skeleton lines={3} label="Carregando a ficha" />
+  if (!ficha.data) {
+    return (
+      <p className={css.muted}>
+        Ainda não há ficha revisada para esta estrutura.{' '}
+        {editor && (
+          <Link to="/editorial" search={{ estrutura: concept.id }}>
+            Ver na área docente
+          </Link>
+        )}
+      </p>
+    )
+  }
+  const { fields, references, number, publishedAt } = ficha.data
+  return (
+    <section className={css.ficha} aria-label="Ficha">
+      <dl className={css.names}>
+        {FICHA_FIELDS.filter(([key]) => fields[key]).map(([key, label]) => (
+          <div key={key}>
+            <dt>{label}</dt>
+            <dd>
+              {fields[key]}
+              {references
+                .filter((r) => r.field === key)
+                .map((r) => (
+                  <span key={`${r.sourceId}-${r.pageStart}`} className={css.cite}>
+                    <Citation sourceId={r.sourceId} page={r.pageStart} />
+                  </span>
+                ))}
+            </dd>
+          </div>
+        ))}
+      </dl>
+      <p className={css.muted}>
+        Versão {number}, publicada em {new Date(publishedAt).toLocaleDateString('pt-BR')}.
+        {editor && (
+          <>
+            {' '}
+            <Link to="/editorial" search={{ estrutura: concept.id }}>
+              Editar
+            </Link>
+          </>
+        )}
+      </p>
     </section>
   )
 }

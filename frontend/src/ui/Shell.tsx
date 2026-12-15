@@ -1,6 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { Link, Outlet, useNavigate, useRouterState } from '@tanstack/react-router'
-import { Box, House, LibraryBig, LogIn, ShieldCheck, UserRound } from 'lucide-react'
+import { Box, House, LibraryBig, LogIn, NotebookPen, ShieldCheck, UserRound } from 'lucide-react'
 import { useEffect, useRef } from 'react'
 import { api, meQuery, noticeQuery, sessionEvents, unwrap } from '../api/client'
 import ui from './parts.module.css'
@@ -20,6 +20,8 @@ const TITLES: Record<string, string> = {
   '/cadastrar': 'Criar conta',
   '/conta': 'Minha conta',
   '/admin': 'Administração',
+  '/editorial': 'Área docente',
+  '/editorial/fontes': 'Fontes',
   '/privacidade': 'Aviso de privacidade',
 }
 
@@ -50,8 +52,14 @@ function AccountLinks() {
     )
   }
   const admin = me.data.permissions.some((p) => p === 'usuario:gerenciar' || p === 'auditoria:ler')
+  const editor = me.data.permissions.includes('conteudo:ler-rascunho')
   return (
     <div className={css.accountGroup}>
+      {editor && (
+        <Link to="/editorial" search={{}} className={css.account}>
+          <NotebookPen size={20} aria-hidden="true" /> Área docente
+        </Link>
+      )}
       {admin && (
         <Link to="/admin" className={css.account}>
           <ShieldCheck size={20} aria-hidden="true" /> Administração

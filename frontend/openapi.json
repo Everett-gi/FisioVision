@@ -107,7 +107,7 @@
       "AuditEventView" : {
         "properties" : {
           "action" : {
-            "enum" : [ "CONTA_CRIADA", "EMAIL_CONFIRMADO", "EMAIL_TROCADO", "LOGIN", "LOGOUT", "SESSAO_ENCERRADA", "REFRESH_REUTILIZADO", "SENHA_TROCADA", "SENHA_REDEFINIDA", "PROVEDOR_VINCULADO", "PROVEDOR_DESVINCULADO", "DADOS_EXPORTADOS", "CONTA_EXCLUIDA", "PAPEIS_ALTERADOS", "CONTA_BLOQUEADA", "CONTA_REATIVADA", "AUDITORIA_CONSULTADA" ],
+            "enum" : [ "CONTA_CRIADA", "EMAIL_CONFIRMADO", "EMAIL_TROCADO", "LOGIN", "LOGOUT", "SESSAO_ENCERRADA", "REFRESH_REUTILIZADO", "SENHA_TROCADA", "SENHA_REDEFINIDA", "PROVEDOR_VINCULADO", "PROVEDOR_DESVINCULADO", "DADOS_EXPORTADOS", "CONTA_EXCLUIDA", "PAPEIS_ALTERADOS", "CONTA_BLOQUEADA", "CONTA_REATIVADA", "AUDITORIA_CONSULTADA", "FONTE_CRIADA", "FONTE_ALTERADA", "ARQUIVO_ENVIADO", "RASCUNHOS_EXTRAIDOS", "CONTEUDO_CRIADO", "CONTEUDO_EDITADO", "CONTEUDO_ENVIADO", "CONTEUDO_DEVOLVIDO", "CONTEUDO_APROVADO", "CONTEUDO_PUBLICADO", "CONTEUDO_ARQUIVADO", "CONTEUDO_DESCARTADO" ],
             "type" : "string"
           },
           "actorId" : {
@@ -233,6 +233,24 @@
         "required" : [ "password", "token" ],
         "type" : "object"
       },
+      "DraftRequest" : {
+        "properties" : {
+          "fields" : {
+            "additionalProperties" : {
+              "type" : "string"
+            },
+            "type" : "object"
+          },
+          "references" : {
+            "items" : {
+              "$ref" : "#/components/schemas/Reference"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "fields", "references" ],
+        "type" : "object"
+      },
       "EmailRequest" : {
         "properties" : {
           "email" : {
@@ -243,6 +261,103 @@
           }
         },
         "required" : [ "email" ],
+        "type" : "object"
+      },
+      "ExtractionReport" : {
+        "properties" : {
+          "alreadyHadFicha" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "created" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "needsManualWork" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "alreadyHadFicha", "created", "needsManualWork" ],
+        "type" : "object"
+      },
+      "ItemSummary" : {
+        "properties" : {
+          "archived" : {
+            "type" : "boolean"
+          },
+          "conceptId" : {
+            "type" : [ "string", "null" ]
+          },
+          "conceptName" : {
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "kind" : {
+            "enum" : [ "FICHA_ANATOMICA" ],
+            "type" : "string"
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "origin" : {
+            "enum" : [ "MANUAL", "EXTRACAO" ],
+            "type" : [ "string", "null" ]
+          },
+          "publishedNumber" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "state" : {
+            "enum" : [ "RASCUNHO", "EM_REVISAO", "APROVADO", "PUBLICADO", "ARQUIVADO" ],
+            "type" : [ "string", "null" ]
+          },
+          "updatedAt" : {
+            "type" : [ "string", "null" ]
+          }
+        },
+        "required" : [ "archived", "id", "kind" ],
+        "type" : "object"
+      },
+      "ItemView" : {
+        "properties" : {
+          "archived" : {
+            "type" : "boolean"
+          },
+          "conceptId" : {
+            "type" : [ "string", "null" ]
+          },
+          "conceptName" : {
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "kind" : {
+            "enum" : [ "FICHA_ANATOMICA" ],
+            "type" : "string"
+          },
+          "open" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/VersionView"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "published" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/VersionView"
+            }, {
+              "type" : "null"
+            } ]
+          }
+        },
+        "required" : [ "archived", "id", "kind" ],
         "type" : "object"
       },
       "LinkStart" : {
@@ -314,6 +429,17 @@
         "required" : [ "email", "hasPassword", "id", "name", "noticeAcknowledged", "permissions", "providers", "roles", "timezone" ],
         "type" : "object"
       },
+      "NewFicha" : {
+        "properties" : {
+          "conceptId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : "string"
+          }
+        },
+        "required" : [ "conceptId" ],
+        "type" : "object"
+      },
       "NoticeSection" : {
         "properties" : {
           "items" : {
@@ -377,6 +503,54 @@
           }
         },
         "required" : [ "name", "timezone" ],
+        "type" : "object"
+      },
+      "PublishedView" : {
+        "properties" : {
+          "conceptId" : {
+            "type" : "string"
+          },
+          "fields" : {
+            "additionalProperties" : {
+              "type" : "string"
+            },
+            "type" : "object"
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "publishedAt" : {
+            "type" : "string"
+          },
+          "references" : {
+            "items" : {
+              "$ref" : "#/components/schemas/Reference"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "conceptId", "fields", "number", "publishedAt", "references" ],
+        "type" : "object"
+      },
+      "Reference" : {
+        "properties" : {
+          "field" : {
+            "type" : "string"
+          },
+          "pageEnd" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "pageStart" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "sourceId" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "field", "pageEnd", "pageStart", "sourceId" ],
         "type" : "object"
       },
       "RegisterRequest" : {
@@ -446,6 +620,17 @@
         "required" : [ "roles" ],
         "type" : "object"
       },
+      "SendBackRequest" : {
+        "properties" : {
+          "note" : {
+            "maxLength" : 1000,
+            "minLength" : 0,
+            "type" : "string"
+          }
+        },
+        "required" : [ "note" ],
+        "type" : "object"
+      },
       "SessionView" : {
         "properties" : {
           "createdAt" : {
@@ -467,6 +652,98 @@
         "required" : [ "createdAt", "current", "device", "id", "lastUsedAt" ],
         "type" : "object"
       },
+      "SourceForm" : {
+        "properties" : {
+          "authors" : {
+            "maxLength" : 600,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "doi" : {
+            "maxLength" : 100,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "edition" : {
+            "maxLength" : 60,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "maxLength" : 60,
+            "minLength" : 0,
+            "pattern" : "[a-z0-9]+(-[a-z0-9]+)*",
+            "type" : "string"
+          },
+          "isbn" : {
+            "maxLength" : 20,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "license" : {
+            "maxLength" : 100,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "note" : {
+            "maxLength" : 1000,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "publisher" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "rights" : {
+            "enum" : [ "RESERVADO", "LICENCA_ABERTA", "NAO_INFORMADO" ],
+            "type" : "string"
+          },
+          "title" : {
+            "maxLength" : 300,
+            "minLength" : 0,
+            "type" : "string"
+          },
+          "type" : {
+            "enum" : [ "LIVRO", "APOSTILA", "AULA", "ARTIGO", "DOCUMENTO", "MODELO_3D", "SITE" ],
+            "type" : "string"
+          },
+          "url" : {
+            "maxLength" : 500,
+            "minLength" : 0,
+            "pattern" : "https?://.*",
+            "type" : [ "string", "null" ]
+          },
+          "year" : {
+            "format" : "int32",
+            "maximum" : 2100,
+            "minimum" : 1500,
+            "type" : [ "integer", "null" ]
+          }
+        },
+        "required" : [ "id", "rights", "title", "type" ],
+        "type" : "object"
+      },
+      "SourcePage" : {
+        "properties" : {
+          "page" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "pageCount" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "sourceId" : {
+            "type" : "string"
+          },
+          "text" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "page", "pageCount", "sourceId", "text" ],
+        "type" : "object"
+      },
       "SourceView" : {
         "properties" : {
           "authors" : {
@@ -477,6 +754,9 @@
           },
           "edition" : {
             "type" : [ "string", "null" ]
+          },
+          "fileStored" : {
+            "type" : "boolean"
           },
           "id" : {
             "type" : "string"
@@ -520,7 +800,7 @@
             "type" : [ "integer", "null" ]
           }
         },
-        "required" : [ "id", "rights", "title", "type" ],
+        "required" : [ "fileStored", "id", "rights", "title", "type" ],
         "type" : "object"
       },
       "StatusRequest" : {
@@ -560,6 +840,23 @@
           }
         },
         "required" : [ "token" ],
+        "type" : "object"
+      },
+      "UploadResult" : {
+        "properties" : {
+          "pages" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "pagesWithoutText" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "sha256" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "pages", "pagesWithoutText", "sha256" ],
         "type" : "object"
       },
       "UserPage" : {
@@ -606,6 +903,57 @@
           }
         },
         "required" : [ "createdAt", "email", "id", "name", "roles", "status", "verified" ],
+        "type" : "object"
+      },
+      "VersionView" : {
+        "properties" : {
+          "authorName" : {
+            "type" : [ "string", "null" ]
+          },
+          "fields" : {
+            "additionalProperties" : {
+              "type" : "string"
+            },
+            "type" : "object"
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "origin" : {
+            "enum" : [ "MANUAL", "EXTRACAO" ],
+            "type" : "string"
+          },
+          "publishedAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "references" : {
+            "items" : {
+              "$ref" : "#/components/schemas/Reference"
+            },
+            "type" : "array"
+          },
+          "reviewNote" : {
+            "type" : [ "string", "null" ]
+          },
+          "reviewedAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "reviewerName" : {
+            "type" : [ "string", "null" ]
+          },
+          "state" : {
+            "enum" : [ "RASCUNHO", "EM_REVISAO", "APROVADO", "PUBLICADO", "ARQUIVADO" ],
+            "type" : "string"
+          },
+          "submittedAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "updatedAt" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fields", "number", "origin", "references", "state", "updatedAt" ],
         "type" : "object"
       }
     }
@@ -989,6 +1337,471 @@
           }
         },
         "tags" : [ "auth-controller" ]
+      }
+    },
+    "/api/v1/content/fichas/{conceptId}" : {
+      "get" : {
+        "operationId" : "ficha",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "conceptId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PublishedView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "published-content-controller" ]
+      }
+    },
+    "/api/v1/editorial/fichas" : {
+      "post" : {
+        "operationId" : "create",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/NewFicha"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "201" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ItemView"
+                }
+              }
+            },
+            "description" : "Created"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/editorial/items" : {
+      "get" : {
+        "operationId" : "items",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "state",
+          "required" : false,
+          "schema" : {
+            "enum" : [ "RASCUNHO", "EM_REVISAO", "APROVADO", "PUBLICADO", "ARQUIVADO" ],
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/ItemSummary"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/editorial/items/{id}" : {
+      "get" : {
+        "operationId" : "item",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ItemView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/editorial/items/{id}/approve" : {
+      "post" : {
+        "operationId" : "approve",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/editorial/items/{id}/archive" : {
+      "post" : {
+        "operationId" : "archive",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/editorial/items/{id}/draft" : {
+      "delete" : {
+        "operationId" : "discard",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      },
+      "put" : {
+        "operationId" : "edit",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/DraftRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ItemView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/editorial/items/{id}/publish" : {
+      "post" : {
+        "operationId" : "publish",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/editorial/items/{id}/revision" : {
+      "post" : {
+        "operationId" : "revise",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ItemView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/editorial/items/{id}/send-back" : {
+      "post" : {
+        "operationId" : "sendBack",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/SendBackRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/editorial/items/{id}/submit" : {
+      "post" : {
+        "operationId" : "submit",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/editorial/items/{id}/withdraw" : {
+      "post" : {
+        "operationId" : "withdraw",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/editorial/sources" : {
+      "post" : {
+        "operationId" : "createSource",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/SourceForm"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "201" : {
+            "description" : "Created"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/editorial/sources/{id}" : {
+      "put" : {
+        "operationId" : "updateSource",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/SourceForm"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/editorial/sources/{id}/extract-fichas" : {
+      "post" : {
+        "operationId" : "extract",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ExtractionReport"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/editorial/sources/{id}/file" : {
+      "post" : {
+        "operationId" : "upload",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "multipart/form-data" : {
+              "schema" : {
+                "properties" : {
+                  "file" : {
+                    "format" : "binary",
+                    "type" : "string"
+                  }
+                },
+                "required" : [ "file" ],
+                "type" : "object"
+              }
+            }
+          }
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/UploadResult"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/editorial/sources/{id}/pages/{page}" : {
+      "get" : {
+        "operationId" : "page",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "path",
+          "name" : "page",
+          "required" : true,
+          "schema" : {
+            "format" : "int32",
+            "type" : "integer"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/SourcePage"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
       }
     },
     "/api/v1/me" : {

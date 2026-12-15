@@ -5,7 +5,7 @@ import jakarta.servlet.http.Cookie
 import org.springframework.http.MediaType
 import org.springframework.mock.web.MockHttpServletResponse
 import org.springframework.test.web.servlet.MockMvc
-import org.springframework.test.web.servlet.request.MockHttpServletRequestBuilder
+import org.springframework.test.web.servlet.request.AbstractMockHttpServletRequestBuilder
 import org.springframework.test.web.servlet.request.MockMvcRequestBuilders
 import tools.jackson.databind.json.JsonMapper
 
@@ -21,6 +21,12 @@ class Browser(private val mvc: MockMvc, private val json: JsonMapper) {
     fun put(path: String, body: Any?) = send(MockMvcRequestBuilders.put(path), body)
 
     fun delete(path: String) = send(MockMvcRequestBuilders.delete(path))
+
+    fun upload(path: String, name: String, bytes: ByteArray) = send(
+        MockMvcRequestBuilders.multipart(
+            path,
+        ).file(org.springframework.mock.web.MockMultipartFile("file", name, "application/pdf", bytes)),
+    )
 
     fun register(name: String, email: String, password: String, mailbox: TestMailbox) {
         val version = json.readTree(get("/api/v1/auth/privacy-notice").contentAsString)["version"].asString()
@@ -57,7 +63,7 @@ class Browser(private val mvc: MockMvc, private val json: JsonMapper) {
     fun me(): Map<*, *> = json.readValue(get("/api/v1/me").contentAsString, Map::class.java)
 
     private fun send(
-        builder: MockHttpServletRequestBuilder,
+        builder: AbstractMockHttpServletRequestBuilder<*>,
         body: Any? = null,
         csrf: Boolean = true,
     ): MockHttpServletResponse {

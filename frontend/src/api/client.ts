@@ -15,6 +15,12 @@ export type SessionInfo = Schemas['SessionView']
 export type UserRow = Schemas['UserRow']
 export type AuditEvent = Schemas['AuditEventView']
 export type UserPage = Schemas['UserPage']
+export type ItemSummary = Schemas['ItemSummary']
+export type ItemView = Schemas['ItemView']
+export type VersionView = Schemas['VersionView']
+export type Reference = Schemas['Reference']
+export type PublishedFicha = Schemas['PublishedView']
+export type VersionState = Schemas['VersionView']['state']
 export type AuditPage = Schemas['AuditPage']
 
 export class ApiError extends Error {
@@ -139,5 +145,20 @@ export const meQuery = queryOptions({
     return unwrap(result)
   },
 })
+
+/** Ficha publicada de uma estrutura; `null` quando ainda não há. */
+export const fichaQuery = (conceptId: string) =>
+  queryOptions({
+    queryKey: ['ficha', conceptId],
+    staleTime,
+    queryFn: async ({ signal }): Promise<PublishedFicha | null> => {
+      const result = await api.GET('/api/v1/content/fichas/{conceptId}', {
+        params: { path: { conceptId } },
+        signal,
+      })
+      if (result.response.status === 404) return null
+      return unwrap(result)
+    },
+  })
 
 export const modelUrl = (model: Model) => `/api/v1/anatomy/models/${model.id}/${model.version}.glb`

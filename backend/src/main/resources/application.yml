@@ -4,6 +4,11 @@ spring:
   jooq.sql-dialect: sqlite
   web.resources.add-mappings: false
   lifecycle.timeout-per-shutdown-phase: 20s
+  # PDF de livro inteiro passa de 50 MB. Acima de 100 MB, o caminho é dividir o arquivo.
+  servlet.multipart:
+    max-file-size: 100MB
+    max-request-size: 101MB
+    file-size-threshold: 0
   mail:
     host: ${FISIOVISION_SMTP_HOST:}
     port: ${FISIOVISION_SMTP_PORT:587}

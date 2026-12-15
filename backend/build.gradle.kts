@@ -58,6 +58,8 @@ dependencies {
     implementation("org.springframework.boot:spring-boot-starter-mail")
     implementation("com.github.ben-manes.caffeine:caffeine")
     implementation("org.bouncycastle:bcprov-jdk18on:1.87") // Argon2id do Spring Security
+    implementation("org.apache.pdfbox:pdfbox:3.0.8")
+    implementation("com.google.crypto.tink:tink:1.24.0")
     implementation("org.springframework.boot:spring-boot-starter-actuator")
     implementation("org.springframework.boot:spring-boot-starter-jooq")
     implementation("org.springframework.boot:spring-boot-starter-flyway")
