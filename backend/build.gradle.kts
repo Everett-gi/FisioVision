@@ -14,16 +14,16 @@ buildscript {
         mavenCentral()
     }
     dependencies {
-        classpath("org.flywaydb:flyway-core:12.11.0")
-        classpath("org.jooq:jooq-codegen:3.21.9")
+        classpath("org.flywaydb:flyway-core:13.14.0")
+        classpath("org.jooq:jooq-codegen:3.21.10")
         classpath("io.github.willena:sqlite-jdbc:3.53.4.0")
     }
 }
 
 plugins {
     id("org.springframework.boot") version "4.2.0"
-    id("org.jetbrains.kotlin.jvm") version "2.4.21"
-    id("org.jetbrains.kotlin.plugin.spring") version "2.4.21"
+    id("org.jetbrains.kotlin.jvm") version "2.5.0"
+    id("org.jetbrains.kotlin.plugin.spring") version "2.5.0"
     id("com.diffplug.spotless") version "8.12.0"
 }
 
