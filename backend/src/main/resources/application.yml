@@ -4,11 +4,26 @@ spring:
   jooq.sql-dialect: sqlite
   web.resources.add-mappings: false
   lifecycle.timeout-per-shutdown-phase: 20s
+  mail:
+    host: ${FISIOVISION_SMTP_HOST:}
+    port: ${FISIOVISION_SMTP_PORT:587}
+    username: ${FISIOVISION_SMTP_USER:}
+    password: ${FISIOVISION_SMTP_PASSWORD:}
+    properties:
+      mail.smtp.auth: true
+      mail.smtp.starttls.required: true
+      mail.smtp.connectiontimeout: 5000
+      mail.smtp.timeout: 10000
+      mail.smtp.writetimeout: 10000
   # Cada requisição web presa a uma thread virtual; a escrita continua serializada pelo pool de 1.
   threads.virtual.enabled: true
 
 server:
   shutdown: graceful
+  # Sessão HTTP só existe entre a ida e a volta do login externo.
+  servlet.session:
+    timeout: 10m
+    cookie: { name: fv_oauth, http-only: true, secure: true, same-site: lax, path: /api/v1/auth }
   error.include-message: never
   forward-headers-strategy: framework
 
@@ -28,10 +43,23 @@ fisiovision:
     path: ${FISIOVISION_DB_PATH:/data/db/fisiovision.db}
     # Sem valor padrão de propósito: sem chave, a aplicação não sobe.
     key: ${FISIOVISION_DB_KEY}
+    # Só durante a troca de chave. Ver docs/OPERATIONS.md.
+    previous-key: ${FISIOVISION_DB_PREVIOUS_KEY:}
   backup:
     dir: ${FISIOVISION_BACKUP_DIR:/data/backups}
     cron: ${FISIOVISION_BACKUP_CRON:0 0 3 * * *}
     keep: ${FISIOVISION_BACKUP_KEEP:14}
+  identity:
+    public-url: ${FISIOVISION_PUBLIC_URL:https://localhost}
+    # Quem confirmar este e-mail vira administrador, enquanto não houver nenhum.
+    first-admin-email: ${FISIOVISION_ADMIN_EMAIL:}
+    mail-from: ${FISIOVISION_MAIL_FROM:}
+    google:
+      client-id: ${FISIOVISION_GOOGLE_CLIENT_ID:}
+      client-secret: ${FISIOVISION_GOOGLE_CLIENT_SECRET:}
+  privacy:
+    controller: ${FISIOVISION_PRIVACY_CONTROLLER:}
+    contact: ${FISIOVISION_PRIVACY_CONTACT:}
 
 ---
 spring.config.activate.on-profile: prod
@@ -50,3 +78,12 @@ fisiovision:
   backup:
     dir: ../data/backups
     cron: "-"
+  identity:
+    public-url: http://localhost:5173
+    # E-mails de desenvolvimento viram arquivos nesta pasta. Nada sai da máquina.
+    mail-outbox: ../data/correio
+    # Contas de teste, criadas só neste perfil.
+    dev-password: estudar-anatomia-2026
+  privacy:
+    controller: Ambiente de desenvolvimento
+    contact: privacidade@exemplo.test

@@ -1,5 +1,16 @@
 import { createRootRoute, createRoute, createRouter, Link, lazyRouteComponent } from '@tanstack/react-router'
 import { type LayerId, parseLayers } from './lab/anatomy'
+import { AccountPage } from './pages/account/AccountPage'
+import { AdminPage } from './pages/account/AdminPage'
+import {
+  ConfirmEmailChangePage,
+  ConfirmEmailPage,
+  ForgotPasswordPage,
+  LoginPage,
+  PrivacyPage,
+  RegisterPage,
+  ResetPasswordPage,
+} from './pages/account/AuthPages'
 import { HomePage } from './pages/HomePage'
 import { LibraryPage } from './pages/LibraryPage'
 import { RegionPage } from './pages/RegionPage'
@@ -33,6 +44,28 @@ const routeTree = root.addChildren([
   createRoute({ getParentRoute: () => root, path: '/', component: HomePage }),
   createRoute({ getParentRoute: () => root, path: '/regioes/$regionId', component: RegionPage }),
   createRoute({ getParentRoute: () => root, path: '/acervo', component: LibraryPage }),
+  createRoute({
+    getParentRoute: () => root,
+    path: '/entrar',
+    component: LoginPage,
+    validateSearch: (search: Record<string, unknown>): { erro?: string } => ({ erro: text(search.erro) }),
+  }),
+  createRoute({ getParentRoute: () => root, path: '/cadastrar', component: RegisterPage }),
+  createRoute({ getParentRoute: () => root, path: '/confirmar-email', component: ConfirmEmailPage }),
+  createRoute({ getParentRoute: () => root, path: '/confirmar-troca', component: ConfirmEmailChangePage }),
+  createRoute({ getParentRoute: () => root, path: '/esqueci-senha', component: ForgotPasswordPage }),
+  createRoute({ getParentRoute: () => root, path: '/redefinir-senha', component: ResetPasswordPage }),
+  createRoute({ getParentRoute: () => root, path: '/privacidade', component: PrivacyPage }),
+  createRoute({
+    getParentRoute: () => root,
+    path: '/conta',
+    component: AccountPage,
+    validateSearch: (search: Record<string, unknown>): { vinculado?: string; erro?: string } => ({
+      vinculado: text(search.vinculado),
+      erro: text(search.erro),
+    }),
+  }),
+  createRoute({ getParentRoute: () => root, path: '/admin', component: AdminPage }),
   createRoute({
     getParentRoute: () => root,
     path: '/laboratorio',

@@ -32,10 +32,23 @@ services:
     environment:
       FISIOVISION_DB_KEY: ${FISIOVISION_DB_KEY:?gere uma chave com "openssl rand -hex 32" e ponha no .env}
       FISIOVISION_BACKUP_KEEP: ${FISIOVISION_BACKUP_KEEP:-14}
+      FISIOVISION_DB_PREVIOUS_KEY: ${FISIOVISION_DB_PREVIOUS_KEY:-}
+      FISIOVISION_PUBLIC_URL: https://${FISIOVISION_SITE:-localhost}
+      FISIOVISION_ADMIN_EMAIL: ${FISIOVISION_ADMIN_EMAIL:-}
+      FISIOVISION_PRIVACY_CONTROLLER: ${FISIOVISION_PRIVACY_CONTROLLER:-}
+      FISIOVISION_PRIVACY_CONTACT: ${FISIOVISION_PRIVACY_CONTACT:-}
+      FISIOVISION_SMTP_HOST: ${FISIOVISION_SMTP_HOST:-}
+      FISIOVISION_SMTP_PORT: ${FISIOVISION_SMTP_PORT:-587}
+      FISIOVISION_SMTP_USER: ${FISIOVISION_SMTP_USER:-}
+      FISIOVISION_SMTP_PASSWORD: ${FISIOVISION_SMTP_PASSWORD:-}
+      FISIOVISION_MAIL_FROM: ${FISIOVISION_MAIL_FROM:-}
+      FISIOVISION_GOOGLE_CLIENT_ID: ${FISIOVISION_GOOGLE_CLIENT_ID:-}
+      FISIOVISION_GOOGLE_CLIENT_SECRET: ${FISIOVISION_GOOGLE_CLIENT_SECRET:-}
     volumes:
       # Um arquivo SQLite, um processo. Nunca aponte duas réplicas para este volume (ADR-0002).
       - dados:/data
-    networks: [interna]
+    # saida: e-mail (SMTP) e login Google. Nenhuma porta da API fica aberta para fora.
+    networks: [interna, saida]
     read_only: true
     tmpfs:
       # exec: o driver do SQLite extrai a biblioteca nativa aqui.
@@ -71,10 +84,11 @@ services:
         condition: service_healthy
 
 networks:
-  # Sem saída para a internet: a API não chama ninguém de fora nesta fase.
+  # Caddy fala com a API só por aqui.
   interna:
     internal: true
   borda:
+  saida:
 
 volumes:
   dados:

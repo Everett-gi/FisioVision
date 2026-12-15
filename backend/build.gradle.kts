@@ -53,6 +53,11 @@ dependencies {
     implementation("org.springframework.boot:spring-boot-starter-webmvc")
     implementation("org.springframework.boot:spring-boot-starter-validation")
     implementation("org.springframework.boot:spring-boot-starter-security")
+    implementation("org.springframework.boot:spring-boot-starter-security-oauth2-client")
+    implementation("org.springframework.boot:spring-boot-starter-security-oauth2-resource-server")
+    implementation("org.springframework.boot:spring-boot-starter-mail")
+    implementation("com.github.ben-manes.caffeine:caffeine")
+    implementation("org.bouncycastle:bcprov-jdk18on:1.87") // Argon2id do Spring Security
     implementation("org.springframework.boot:spring-boot-starter-actuator")
     implementation("org.springframework.boot:spring-boot-starter-jooq")
     implementation("org.springframework.boot:spring-boot-starter-flyway")
@@ -119,6 +124,10 @@ tasks.withType<Test>().configureEach {
     systemProperty("fisiovision.update-contract", providers.systemProperty("updateContract").getOrElse("false"))
     inputs.files(layout.projectDirectory.file("../frontend/openapi.json"))
     inputs.dir(layout.projectDirectory.dir("../content")).withPathSensitivity(PathSensitivity.RELATIVE)
+}
+
+tasks.named<org.springframework.boot.gradle.tasks.run.BootRun>("bootRun") {
+    jvmArgs("--enable-native-access=ALL-UNNAMED")
 }
 
 tasks.named<BootJar>("bootJar") {

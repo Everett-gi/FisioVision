@@ -1,0 +1,47 @@
+# Privacidade e LGPD
+
+Texto mostrado ao usuário: `content/aviso-privacidade.json`. Ele está marcado como rascunho até passar por revisão jurídica, e o app mostra essa marca.
+
+## Dados e bases legais
+
+| Dado | Finalidade | Base (art. 7º) | Retenção |
+|---|---|---|---|
+| Nome, e-mail, hash da senha | Conta e acesso | V, execução de contrato | Enquanto a conta existir |
+| `sub` do Google | Entrar com Google | V | Até desligar ou excluir |
+| Aparelho (navegador e sistema), datas de uso | Mostrar e encerrar sessões | IX, legítimo interesse (segurança) | 30 dias sem uso; 7 dias após encerrada |
+| Fuso horário | Virada do dia de estudo | V | Enquanto a conta existir |
+| Trilha de auditoria | Segurança e prestação de contas | IX | 1 ano, sem nome nem e-mail |
+| Aviso lido (versão e data) | Prova de transparência | IX | Enquanto a conta existir |
+
+IP não é gravado no banco. Ele vive só na memória, para o limite de tentativas, e some em 1 hora.
+
+Não há consentimento a pedir hoje: não existe finalidade opcional (nada de marketing, publicidade ou análise de terceiros). Quando existir, entra uma tabela de consentimentos por finalidade, com revogação.
+
+## Direitos do titular (art. 18)
+
+| Direito | Como |
+|---|---|
+| Acesso | Minha conta, "Baixar meus dados": um JSON com tudo |
+| Correção | Nome, fuso e e-mail em Minha conta |
+| Exclusão | Minha conta, com senha e frase de confirmação. Apaga na hora; backups somem em até 14 dias |
+| Portabilidade | O mesmo JSON do acesso |
+| Revogar consentimento | Não se aplica hoje |
+| Demais pedidos | Contato do controlador, no aviso |
+
+Garantia contra esquecimento: `AdminAndPrivacyTest` lê o schema do banco e falha se alguma tabela ligada a uma conta não apagar junto com ela ou não entrar na exportação.
+
+## Dados de pacientes
+
+O app não pede dado de paciente. O aviso pede que ninguém registre. Casos clínicos serão fictícios (fase 8).
+
+## Incidente
+
+1. Conter: trocar a chave do banco (OPERATIONS), encerrar sessões, bloquear contas afetadas.
+2. Avaliar risco com a trilha de auditoria.
+3. Se houver risco relevante, comunicar a ANPD e os titulares (art. 48), no prazo que a ANPD definir.
+
+## Falta decidir (não é técnico)
+
+- Quem é o controlador e o encarregado (DPO).
+- Revisão jurídica do aviso.
+- Se a instituição de ensino terá papel de controladora ou operadora quando houver turmas.

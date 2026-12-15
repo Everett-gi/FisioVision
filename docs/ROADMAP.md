@@ -6,8 +6,8 @@ Cada fase entrega algo que funciona de ponta a ponta. Uma fase só começa quand
 |---|---|---|
 | 0 | Análise, decisões, provas técnicas | pronta, menos OAuth e PDF |
 | 1 | Fundação, design, laboratório 3D, acervo | pronta, menos o teste em Docker |
-| 2 | Contas, papéis, auditoria, privacidade | próxima |
-| 3 | Edição e revisão de conteúdo e fontes | |
+| 2 | Contas, papéis, auditoria, privacidade | pronta, menos Apple |
+| 3 | Edição e revisão de conteúdo e fontes | próxima |
 | 4 | Flashcards com repetição espaçada | |
 | 5 | Questionários e simulados | |
 | 6 | PDFs com marcações, vídeos | |
@@ -40,6 +40,16 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 **Fase 9.** Verificação pelo OWASP ASVS nível 2, restauração ensaiada em servidor, teste de carga com o número de alunos esperado, aviso de privacidade com revisão jurídica.
 
 ## Registro
+
+### 14/12/2026, fase 2
+
+Feito: cadastro com confirmação por e-mail (a confirmação pede a senha), login com senha e com Google, refresh rotativo com detecção de cópia, aparelhos conectados, troca de senha e de e-mail, papéis e permissões no banco, bloqueio, auditoria imutável, aviso de privacidade versionado, exportação e exclusão, troca da chave do banco.
+
+Verificado: 43 testes de backend (entre eles a varredura de todos os endpoints, sem login e como aluno) e 46 de navegador, com cadastro de ponta a ponta lendo o e-mail gerado.
+
+Não verificado: login Google contra o Google de verdade (o fluxo foi testado até o serviço que decide o que fazer com a identidade; falta credencial), envio por SMTP real, login Apple (não implementado).
+
+Mudança de rumo: o JWT não usa segredo configurado. A chave nasce na memória a cada início (ADR-0003).
 
 ### 14/12/2026, fases 0 e 1
 

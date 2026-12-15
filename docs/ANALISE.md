@@ -64,7 +64,9 @@ Agora, para a fase 3 andar:
 
 Depois:
 
-5. Para o login Google (fase 2): um projeto no Google Cloud com credencial OAuth.
-6. Para o login Apple (fase 2): conta Apple Developer paga e um domínio.
-7. Para publicar (fase 9): servidor, domínio, nome e contato do controlador dos dados para o aviso de privacidade.
-8. Vídeos, casos e protocolos com fonte, quando chegarem as fases 6 a 8.
+5. Login Google: um projeto no Google Cloud com credencial OAuth (o código está pronto).
+6. Login Apple: conta Apple Developer paga e um domínio.
+7. E-mail: um serviço SMTP (Brevo, Amazon SES, o da instituição). Sem ele, só entra quem usa Google.
+8. Privacidade: nome e contato do controlador dos dados, e revisão jurídica do aviso.
+9. Publicação (fase 9): servidor e domínio.
+10. Vídeos, casos e protocolos com fonte, quando chegarem as fases 6 a 8.
