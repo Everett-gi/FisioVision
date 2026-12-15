@@ -73,6 +73,11 @@
   opacity: 0.8;
 }
 
+.choice:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
 .choice:global(.fita) {
   border-color: transparent;
   background: none;
@@ -80,11 +85,6 @@
 
 .choice:not(:global(.fita)):hover:enabled {
   background: var(--panel-2);
-}
-
-.choice:disabled {
-  cursor: not-allowed;
-  opacity: 0.55;
 }
 
 .select,
@@ -149,10 +149,6 @@
   font-variant-numeric: tabular-nums;
 }
 
-.forecast li > span:first-child {
-  color: var(--ink-2);
-}
-
 .bar {
   block-size: 0.6rem;
   border-radius: 999px;
@@ -166,6 +162,10 @@
   min-inline-size: 2px;
   border-radius: inherit;
   background: var(--accent);
+}
+
+.forecast li > span:first-child {
+  color: var(--ink-2);
 }
 
 .limits {
@@ -222,6 +222,8 @@
   border: 1px solid var(--line);
   border-radius: var(--radius-panel);
   background: var(--panel);
+  /* Nome como "Esternocleidomastoideo" não cabe em 375px no tamanho do título. */
+  overflow-wrap: anywhere;
 }
 
 .front {
@@ -309,6 +311,11 @@
   transition: background-color var(--fast) var(--ease);
 }
 
+.ratings button:disabled {
+  cursor: progress;
+  opacity: 0.6;
+}
+
 .ratings button:hover:enabled {
   background: var(--panel-2);
 }
@@ -320,11 +327,6 @@
 .ratings button[data-rating="BOM"] {
   border-color: var(--tape);
   border-width: 2px;
-}
-
-.ratings button:disabled {
-  cursor: progress;
-  opacity: 0.6;
 }
 
 .ratings small {

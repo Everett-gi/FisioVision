@@ -1,5 +1,6 @@
 import { useQuery } from '@tanstack/react-query'
 import { Link } from '@tanstack/react-router'
+import type { ReactNode } from 'react'
 import { regionsQuery, type StudyStats, statsQuery } from '../api/client'
 import { Notice, Skeleton } from '../ui/parts'
 import css from './Study.module.css'
@@ -124,12 +125,7 @@ function Report({ stats }: { stats: StudyStats }) {
         {stats.regions.length === 0 ? (
           <p className={css.empty}>Ainda não houve revisão de cartão já aprendido.</p>
         ) : (
-          <div
-            className={css.tableWrap}
-            role="region"
-            aria-label="Tabela de lembrança por região"
-            tabIndex={0}
-          >
+          <Scroller label="Tabela de lembrança por região">
             <table className={css.table}>
               <thead>
                 <tr>
@@ -150,7 +146,7 @@ function Report({ stats }: { stats: StudyStats }) {
                 ))}
               </tbody>
             </table>
-          </div>
+          </Scroller>
         )}
       </section>
 
@@ -184,7 +180,7 @@ function Report({ stats }: { stats: StudyStats }) {
 
       <section aria-labelledby="sessoes" className={css.block}>
         <h2 id="sessoes">Sessões recentes</h2>
-        <div className={css.tableWrap} role="region" aria-label="Tabela de sessões recentes" tabIndex={0}>
+        <Scroller label="Tabela de sessões recentes">
           <table className={css.table}>
             <thead>
               <tr>
@@ -212,8 +208,18 @@ function Report({ stats }: { stats: StudyStats }) {
               ))}
             </tbody>
           </table>
-        </div>
+        </Scroller>
       </section>
     </>
+  )
+}
+
+/** Tabela larga rola de lado no celular; quem usa teclado precisa focar a área para rolar. */
+function Scroller({ label, children }: { label: string; children: ReactNode }) {
+  return (
+    // biome-ignore lint/a11y/noNoninteractiveTabindex: área rolável precisa de foco pelo teclado (axe scrollable-region-focusable)
+    <section className={css.tableWrap} aria-label={label} tabIndex={0}>
+      {children}
+    </section>
   )
 }

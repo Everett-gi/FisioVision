@@ -61,7 +61,7 @@ export function ContentPage() {
         </p>
       </header>
       <AdminNav />
-      <NewFicha items={all} />
+      <NewFicha items={items.data} />
 
       {search.estrutura ? (
         <p>
@@ -121,16 +121,20 @@ export function ContentPage() {
   )
 }
 
-/** Ficha nova: escolhe a estrutura pelo nome, em qualquer idioma. */
-function NewFicha({ items }: { items: ItemSummary[] }) {
+/**
+ * Ficha nova: escolhe a estrutura pelo nome, em qualquer idioma. Só sugere depois que as fichas
+ * existentes carregam: antes disso ofereceria estrutura que já tem ficha.
+ */
+function NewFicha({ items }: { items: ItemSummary[] | undefined }) {
   const navigate = useNavigate()
   const catalog = useQuery(catalogQuery)
   const [query, setQuery] = useState('')
-  const taken = useMemo(() => new Set(items.map((i) => i.conceptId)), [items])
+  const ready = items !== undefined && catalog.data !== undefined
   const matches = useMemo(() => {
     const words = normalize(query).split(/\s+/).filter(Boolean)
-    if (!words.length) return []
-    return (catalog.data?.concepts ?? [])
+    if (!words.length || !items || !catalog.data) return []
+    const taken = new Set(items.map((i) => i.conceptId))
+    return catalog.data.concepts
       .filter((c) => !taken.has(c.id))
       .filter((c) => c.structures[0]?.modelId !== 'joints' && !NOT_FICHA.test(c.englishName))
       .filter((c) => {
@@ -140,7 +144,7 @@ function NewFicha({ items }: { items: ItemSummary[] }) {
         return words.every((w) => names.includes(w))
       })
       .slice(0, 8)
-  }, [catalog.data, query, taken])
+  }, [catalog.data, query, items])
   const create = useMutation({
     mutationFn: async (conceptId: string) =>
       unwrap(await api.POST('/api/v1/admin/content/fichas', { body: { conceptId } })),
@@ -176,7 +180,8 @@ function NewFicha({ items }: { items: ItemSummary[] }) {
         </ul>
       )}
       <FormError message={create.error instanceof Error ? create.error.message : undefined} />
-      {query && matches.length === 0 && (
+      {query && !ready && <p className={css.hint}>Carregando estruturas…</p>}
+      {query && ready && matches.length === 0 && (
         <p className={css.hint}>Nenhuma estrutura sem ficha com esse nome.</p>
       )}
     </section>
