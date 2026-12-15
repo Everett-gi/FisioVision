@@ -9,7 +9,10 @@ import org.jooq.meta.jaxb.Target
 import org.springframework.boot.gradle.tasks.bundling.BootJar
 
 buildscript {
-    repositories { mavenCentral() }
+    repositories {
+        maven("https://maven-central.storage-download.googleapis.com/maven2/")
+        mavenCentral()
+    }
     dependencies {
         classpath("org.flywaydb:flyway-core:12.11.0")
         classpath("org.jooq:jooq-codegen:3.21.9")
@@ -38,7 +41,10 @@ kotlin {
     }
 }
 
-repositories { mavenCentral() }
+repositories {
+    maven("https://maven-central.storage-download.googleapis.com/maven2/")
+    mavenCentral()
+}
 
 configurations.all {
     // O driver cifrado é um fork do mesmo pacote org.sqlite. Os dois juntos no classpath
