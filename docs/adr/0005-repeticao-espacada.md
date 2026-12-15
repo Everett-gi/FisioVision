@@ -21,4 +21,4 @@ A biblioteca Java oficial (`io.github.open-spaced-repetition:fsrs` 1.0.0, MIT) �
 - Guardar cada avaliação com versão do algoritmo e dos parâmetros. O estado atual pode ser recalculado do histórico.
 - A avaliação leva um identificador criado no navegador. Repetir o envio não conta duas vezes.
 - O dia de estudo vira às 4h no fuso do aluno.
-- Editar o texto de um cartão mantém o progresso. O professor pode marcar a edição como mudança de conteúdo, e aí o cartão volta a ser novo.
+- Editar o texto de um cartão mantém o progresso. Quem publica pode marcar a edição como mudança de conteúdo, e aí o cartão volta a ser novo.

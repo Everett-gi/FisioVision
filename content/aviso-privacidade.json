@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-14",
+  "version": "2026-12-15",
   "reviewedByLawyer": false,
   "sections": [
     {
@@ -34,7 +34,7 @@
       "title": "Com quem compartilhamos",
       "items": [
         "Com o provedor de e-mail que entrega nossas mensagens, e com o Google se você escolher entrar por ele.",
-        "Professores não veem suas anotações nem suas revisões."
+        "Ninguém além de você vê suas anotações e revisões. A administração só vê nome, e-mail e papéis da conta."
       ]
     },
     {

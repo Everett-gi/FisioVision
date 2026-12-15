@@ -1,7 +1,6 @@
 import { createRootRoute, createRoute, createRouter, Link, lazyRouteComponent } from '@tanstack/react-router'
 import { type LayerId, parseLayers } from './lab/anatomy'
 import { AccountPage } from './pages/account/AccountPage'
-import { AdminPage } from './pages/account/AdminPage'
 import {
   ConfirmEmailChangePage,
   ConfirmEmailPage,
@@ -11,6 +10,10 @@ import {
   RegisterPage,
   ResetPasswordPage,
 } from './pages/account/AuthPages'
+import { ContentItemPage } from './pages/admin/ContentItemPage'
+import { ContentPage, type ContentTab } from './pages/admin/ContentPage'
+import { PeoplePage } from './pages/admin/PeoplePage'
+import { SourcesPage } from './pages/admin/SourcesPage'
 import { HomePage } from './pages/HomePage'
 import { LibraryPage } from './pages/LibraryPage'
 import { RegionPage } from './pages/RegionPage'
@@ -22,6 +25,8 @@ export interface LabSearch {
   camadas?: string
   estrutura?: string
 }
+
+const CONTENT_TABS: ContentTab[] = ['CONFERIR', 'PUBLICADAS', 'ARQUIVADAS', 'TODAS']
 
 const text = (value: unknown) => (typeof value === 'string' && value ? value : undefined)
 export const layersParam = (layers: LayerId[]) => parseLayers(layers.join(',')).join(',')
@@ -65,7 +70,18 @@ const routeTree = root.addChildren([
       erro: text(search.erro),
     }),
   }),
-  createRoute({ getParentRoute: () => root, path: '/admin', component: AdminPage }),
+  createRoute({ getParentRoute: () => root, path: '/admin', component: PeoplePage }),
+  createRoute({
+    getParentRoute: () => root,
+    path: '/admin/conteudo',
+    component: ContentPage,
+    validateSearch: (search: Record<string, unknown>): { aba?: ContentTab; estrutura?: string } => ({
+      aba: CONTENT_TABS.includes(search.aba as ContentTab) ? (search.aba as ContentTab) : undefined,
+      estrutura: text(search.estrutura),
+    }),
+  }),
+  createRoute({ getParentRoute: () => root, path: '/admin/fontes', component: SourcesPage }),
+  createRoute({ getParentRoute: () => root, path: '/admin/conteudo/$itemId', component: ContentItemPage }),
   createRoute({
     getParentRoute: () => root,
     path: '/laboratorio',

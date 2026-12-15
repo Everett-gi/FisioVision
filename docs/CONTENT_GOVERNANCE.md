@@ -4,10 +4,11 @@
 
 1. Nada acadêmico entra sem fonte e página. Para nomes anatômicos o banco já impede.
 2. Texto gerado por IA não é fonte.
-3. Conteúdo novo entra como "Aguarda revisão" e aparece assim para o aluno.
-4. Só uma pessoa muda o estado para aprovado. Reimportar conteúdo não desfaz aprovação.
-5. Conteúdo de demonstração leva a marca `DEMO — NÃO É CONTEÚDO ACADÊMICO VALIDADO`. Hoje não há nenhum.
-6. Arquivo de terceiro não vai para o git nem é servido pelo app sem autorização.
+3. Ficha nova, escrita à mão ou extraída do PDF, fica "a conferir" e não aparece para quem estuda.
+4. Só o dono do app publica, depois de conferir cada campo com a página da fonte (ADR-0008). Publicar sem fonte e página em todo campo preenchido é recusado.
+5. Editar o que está no ar cria versão nova; a anterior fica no ar até a nova ser publicada. Reimportar o catálogo não desfaz nome conferido.
+6. Conteúdo de demonstração leva a marca `DEMO — NÃO É CONTEÚDO ACADÊMICO VALIDADO`. Hoje não há nenhum.
+7. Arquivo de terceiro não vai para o git nem é servido pelo app sem autorização.
 
 Estados: rascunho, em revisão, aprovado, publicado, arquivado.
 
@@ -23,8 +24,8 @@ A região de cada músculo segue o agrupamento das aulas. Por isso o trapézio e
 
 ## Incluir uma fonte
 
-1. Ponha o arquivo em `Fontes/`.
-2. Acrescente a entrada em `content/fontes.json` com hash, páginas e direitos.
-3. Reinicie o backend.
+Em Administração → Fontes: "Nova fonte", preencha os dados e envie o PDF. O arquivo é conferido, lido página a página e guardado cifrado.
 
-A tela para isso chega na fase 3.
+Para fonte de aula com músculos descritos em "Origem:", "Inserção:", "Ação:" e "Inervação:", use "Extrair rascunhos de ficha". Cada rascunho cita a página de onde saiu. Página com dois músculos vira rascunho vazio, para preencher à mão.
+
+`content/fontes.json` é só a carga inicial: depois dela, o que vale é o que foi editado na tela.

@@ -4,6 +4,7 @@ import { useDeferredValue, useEffect, useState } from 'react'
 import { type AuditPage, api, meQuery, type UserPage, type UserRow, unwrap } from '../../api/client'
 import { formCss as css, FormError } from '../../ui/forms'
 import { Notice, Skeleton } from '../../ui/parts'
+import { AdminNav } from './AdminNav'
 
 const ACTIONS: Record<string, string> = {
   CONTA_CRIADA: 'Conta criada',
@@ -28,7 +29,7 @@ const ACTIONS: Record<string, string> = {
 const short = (id?: string | null) => (id ? id.slice(0, 8) : '—')
 const message = (error: unknown) => (error instanceof Error ? error.message : undefined)
 
-export function AdminPage() {
+export function PeoplePage() {
   const me = useQuery(meQuery)
   if (me.isPending) return <Skeleton lines={6} label="Carregando" />
   const can = (p: string) => me.data?.permissions.includes(p)
@@ -42,6 +43,7 @@ export function AdminPage() {
   return (
     <div className={`${css.page} ${css.wide}`}>
       <h1>Administração</h1>
+      <AdminNav />
       {can('usuario:gerenciar') && <Users />}
       {can('auditoria:ler') && <Audit />}
     </div>

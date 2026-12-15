@@ -37,15 +37,16 @@ class AdminAndPrivacyTest(
         val admin = admin()
         assertThat(admin.me()["roles"] as List<*>).contains("ADMIN")
         val email = email()
-        val teacher = newBrowser(mvc, json).apply { register("Prof", email, password, mailbox) }
-        val id = teacher.me()["id"]
+        val promoted = newBrowser(mvc, json).apply { register("Nova admin", email, password, mailbox) }
+        val id = promoted.me()["id"]
 
         assertThat(
-            admin.put("/api/v1/admin/users/$id/roles", mapOf("roles" to listOf("PROFESSOR"))).status,
+            admin.put("/api/v1/admin/users/$id/roles", mapOf("roles" to listOf("ALUNO", "ADMIN"))).status,
         ).isEqualTo(204)
-        assertThat(teacher.get("/api/v1/me").status).isEqualTo(401)
-        assertThat(teacher.post("/api/v1/auth/refresh").status).isEqualTo(204)
-        assertThat(teacher.me()["permissions"] as List<*>).contains("conteudo:criar")
+        assertThat(promoted.get("/api/v1/me").status).isEqualTo(401)
+        assertThat(promoted.post("/api/v1/auth/refresh").status).isEqualTo(204)
+        assertThat(promoted.me()["permissions"] as List<*>).contains("conteudo:publicar")
+        admin.put("/api/v1/admin/users/$id/roles", mapOf("roles" to listOf("ALUNO")))
 
         val audit = json.readValue(
             admin.get("/api/v1/admin/audit").contentAsString,

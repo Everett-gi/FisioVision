@@ -2,14 +2,15 @@
 
 Plataforma de estudos de Fisioterapia em que cada informação mostra a fonte e a página de onde saiu.
 
-Fases 0, 1 e 2 do [roadmap](docs/ROADMAP.md) prontas. Funcionam hoje:
+Fases 0 a 3 do [roadmap](docs/ROADMAP.md) prontas. Funcionam hoje:
 
 - laboratório 3D com ossos, músculos e articulações: 723 estruturas, 161 com nome em português citado;
 - navegação pelas quatro regiões do corpo;
 - acervo com as 9 fontes cadastradas e seus direitos de uso;
 - banco SQLite cifrado, com backup automático conferido;
 - contas: cadastro com confirmação por e-mail, login Google, aparelhos conectados, papéis, auditoria;
-- privacidade: aviso versionado, exportação e exclusão de dados.
+- privacidade: aviso versionado, exportação e exclusão de dados;
+- conteúdo: você cadastra as fontes, envia os PDFs (guardados cifrados), o app extrai rascunhos de ficha com a página citada, e você confere e publica. Só o que foi publicado aparece para quem estuda.
 
 Flashcards, questionários, vídeos, PDFs, casos e protocolos ainda não existem.
 
@@ -33,7 +34,7 @@ cd frontend; npm install; npm run dev
 
 Abra http://localhost:5173. O perfil `dev` usa uma chave de banco pública, que o perfil `prod` recusa.
 
-No perfil `dev` existem `aluno@exemplo.test`, `professor@exemplo.test` e `admin@exemplo.test`, com a senha que está em `backend/src/main/resources/application.yml`. E-mails não saem da máquina: viram arquivos em `data/correio/`.
+No perfil `dev` existem `aluno@exemplo.test` e `admin@exemplo.test`, com a senha que está em `backend/src/main/resources/application.yml`. E-mails não saem da máquina: viram arquivos em `data/correio/`.
 
 ## Rodar com Docker
 

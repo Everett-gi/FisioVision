@@ -20,6 +20,8 @@ const TITLES: Record<string, string> = {
   '/cadastrar': 'Criar conta',
   '/conta': 'Minha conta',
   '/admin': 'Administração',
+  '/admin/conteudo': 'Conteúdo',
+  '/admin/fontes': 'Fontes',
   '/privacidade': 'Aviso de privacidade',
 }
 
@@ -49,11 +51,17 @@ function AccountLinks() {
       </Link>
     )
   }
-  const admin = me.data.permissions.some((p) => p === 'usuario:gerenciar' || p === 'auditoria:ler')
+  const admin = me.data.permissions.some((p) =>
+    ['usuario:gerenciar', 'auditoria:ler', 'conteudo:publicar'].includes(p),
+  )
   return (
     <div className={css.accountGroup}>
       {admin && (
-        <Link to="/admin" className={css.account}>
+        <Link
+          to={me.data.permissions.includes('conteudo:publicar') ? '/admin/conteudo' : '/admin'}
+          search={{}}
+          className={css.account}
+        >
           <ShieldCheck size={20} aria-hidden="true" /> Administração
         </Link>
       )}

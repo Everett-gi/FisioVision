@@ -19,7 +19,7 @@ Cada pacote direto de `br.com.fisiovision` é um módulo. O teste `ModularityTes
 | Módulo | Cuida de | Estado |
 |---|---|---|
 | `platform` | Banco, backup, segurança HTTP, erros. Aberto aos demais | pronto |
-| `content` | Fontes e taxonomia | leitura pronta, edição na fase 3 |
+| `content` | Fontes, PDFs cifrados, fichas e suas versões | pronto |
 | `anatomy` | Modelos, conceitos e estruturas 3D | pronto |
 | `identity` | Contas, sessões, papéis, login Google, LGPD | pronto |
 | `audit` | Trilha de auditoria | pronto |
@@ -37,7 +37,9 @@ Dentro do módulo, um controller fino chama uma classe de consulta ou caso de us
 - `anatomy_concept`: o que se estuda ("Deltoide"). É nele que cartões, questões e casos vão se apoiar.
 - `anatomy_structure`: cada malha de um conceito no modelo, com lado.
 - `anatomy_model`: o arquivo GLB, com hash e fonte.
-- `user_account`, `user_role`, `role_permission`: conta e permissões. Papel novo é só linha no banco.
+- `user_account`, `user_role`, `role_permission`: conta e permissões. Hoje há dois papéis, Aluno e Admin (ADR-0008); papel novo é só linha no banco.
+- `source_page`: texto de cada página dos PDFs enviados, para conferir as fichas. O PDF fica fora do banco, cifrado em `media/fontes/` com a chave guardada em `app_secret`.
+- `content_item`, `content_version`, `content_reference`: a ficha, cada versão dela e a fonte e página de cada campo. Gatilhos impedem mudar o texto de versão que já saiu de rascunho.
 - `user_session` e `refresh_token`: uma sessão por aparelho; o token guarda só o hash.
 - `audit_event`: sem chave estrangeira, para sobreviver à exclusão da conta sem apontar para ninguém.
 

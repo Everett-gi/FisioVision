@@ -47,6 +47,7 @@ class ContentQueries(private val db: DSLContext) {
             note = source.editorialNote,
             pageCount = row[SOURCE_FILE.PAGE_COUNT],
             pagesWithoutText = row[SOURCE_FILE.PAGES_WITHOUT_TEXT],
+            fileStored = row[SOURCE_FILE.STORAGE_ID] != null,
         )
     }
 }
@@ -73,4 +74,6 @@ data class SourceView(
     val note: String?,
     val pageCount: Int?,
     val pagesWithoutText: Int?,
+    /** O PDF está guardado no servidor (cifrado), não só citado. */
+    val fileStored: Boolean,
 )

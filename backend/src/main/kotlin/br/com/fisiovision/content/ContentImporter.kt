@@ -64,7 +64,8 @@ class ContentImporter(
             license = entry.license
             editorialNote = entry.note
         }
-        db.insertInto(SOURCE).set(values).onConflict(SOURCE.ID).doUpdate().set(values).execute()
+        // Só acrescenta: depois da carga, a fonte é editada pela aplicação e o JSON não a sobrescreve.
+        db.insertInto(SOURCE).set(values).onConflict(SOURCE.ID).doNothing().execute()
         entry.file?.let { file ->
             db.insertInto(SOURCE_FILE)
                 .set(SOURCE_FILE.SHA256, file.sha256)

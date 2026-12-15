@@ -1,0 +1,98 @@
+import { expect, test } from '@playwright/test'
+import { login } from './helpers'
+
+/** PDF mínimo com uma página de texto. Gerado aqui: nenhum material de terceiro no repositório. */
+function demoPdf(text: string): Buffer {
+  const objects = [
+    '<< /Type /Catalog /Pages 2 0 R >>',
+    '<< /Type /Pages /Kids [3 0 R] /Count 1 >>',
+    '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>',
+    `<< /Length ${text.length + 37} >>\nstream\nBT /F1 14 Tf 60 760 Td (${text}) Tj ET\nendstream`,
+    '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>',
+  ]
+  let body = '%PDF-1.4\n'
+  const offsets = objects.map((object, i) => {
+    const offset = body.length
+    body += `${i + 1} 0 obj\n${object}\nendobj\n`
+    return offset
+  })
+  const xref = body.length
+  body += `xref\n0 ${objects.length + 1}\n0000000000 65535 f \n`
+  body += offsets.map((o) => `${String(o).padStart(10, '0')} 00000 n \n`).join('')
+  body += `trailer\n<< /Size ${objects.length + 1} /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF\n`
+  return Buffer.from(body, 'latin1')
+}
+
+test('o dono escreve, confere e publica, e a ficha aparece no laboratório', async ({ browser }, info) => {
+  test.setTimeout(90_000)
+  const marker = `DEMO origem ${Date.now()}`
+  const owner = await browser.newPage()
+  await login(owner, 'admin@exemplo.test')
+  await owner.getByRole('link', { name: 'Administração' }).click()
+  await expect(owner.getByRole('heading', { level: 1 })).toHaveText('Conteúdo')
+
+  // Cada projeto (computador, celular) mexe numa família de músculos diferente: rodam ao mesmo tempo.
+  await owner
+    .getByLabel('Nova ficha: buscar estrutura sem ficha')
+    .fill(info.project.name === 'celular' ? 'flexor' : 'extensor')
+  const first = owner.getByRole('region', { name: 'Nova ficha' }).getByRole('button').first()
+  const name = ((await first.textContent()) ?? '').replace('sem nome em português citado', '').trim()
+  await first.click()
+  await expect(owner.getByRole('heading', { level: 1 })).toHaveText(name)
+
+  // Publicar sem salvar: o texto digitado vai junto, e falta a fonte.
+  await owner.getByLabel('Origem').fill(marker)
+  await owner.getByRole('button', { name: 'Conferi, publicar' }).click()
+  await expect(owner.getByRole('alert')).toContainText('Falta fonte e página em: origem')
+  await expect(owner.getByRole('button', { name: 'Salvo' })).toBeVisible()
+
+  await owner.getByRole('button', { name: 'Fonte para origem' }).click()
+  await owner.getByLabel('Página', { exact: true }).fill('3')
+  await owner.getByRole('button', { name: 'Conferi, publicar' }).click()
+  await expect(owner.getByRole('heading', { name: 'No ar: versão 1' })).toBeVisible()
+
+  const student = await browser.newPage()
+  await student.goto('/laboratorio?camadas=skeleton,muscles')
+  await student.getByRole('searchbox', { name: 'Buscar estrutura' }).fill(name)
+  await student.getByRole('button', { name, exact: true }).click()
+  const ficha = student.getByRole('region', { name: 'Ficha' })
+  await expect(ficha).toContainText(marker)
+  await expect(ficha).toContainText('Versão 1, publicada em')
+
+  await owner.getByRole('button', { name: 'Tirar do ar' }).click()
+  await student.reload()
+  await expect(student.getByText('Ainda não há ficha revisada para esta estrutura.')).toBeVisible()
+})
+
+test('envio de PDF guarda o arquivo e recusa o que não é PDF', async ({ page }) => {
+  const id = `demo-${Date.now()}`
+  await login(page, 'admin@exemplo.test')
+  await page.goto('/admin/fontes')
+  await page.getByRole('button', { name: 'Nova fonte' }).click()
+  await page.getByLabel('Identificador').fill(id)
+  await page.getByLabel('Título').fill(`DEMO ${id}`)
+  await page.getByRole('button', { name: 'Salvar fonte' }).click()
+
+  const row = page.getByRole('listitem').filter({ hasText: `DEMO ${id}` })
+  await expect(row).toContainText('PDF não enviado')
+  await row.getByRole('button', { name: 'Editar e enviar PDF' }).click()
+  await row
+    .getByLabel('Enviar o PDF')
+    .setInputFiles({ name: 'aula.pdf', mimeType: 'application/pdf', buffer: demoPdf(`DEMO texto ${id}`) })
+  await row.getByRole('button', { name: 'Enviar', exact: true }).click()
+  await expect(row.getByRole('heading', { name: 'PDF guardado' })).toBeVisible()
+  await expect(row).toContainText('PDF no servidor')
+
+  await row
+    .getByLabel('Enviar versão nova do PDF')
+    .setInputFiles({ name: 'falso.pdf', mimeType: 'application/pdf', buffer: Buffer.from('não sou pdf') })
+  await row.getByRole('button', { name: 'Enviar', exact: true }).click()
+  await expect(row.getByRole('alert').first()).toHaveText('O arquivo não é um PDF válido.')
+})
+
+test('quem estuda não entra na administração de conteúdo', async ({ page }) => {
+  await login(page, 'aluno@exemplo.test')
+  await expect(page.getByRole('link', { name: 'Administração' })).toHaveCount(0)
+  await page.goto('/admin/conteudo')
+  await expect(page.getByText('Sua conta não tem acesso a esta área.')).toBeVisible()
+})
