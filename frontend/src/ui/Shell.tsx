@@ -1,6 +1,9 @@
-import { Link, Outlet, useRouterState } from '@tanstack/react-router'
-import { Box, House, LibraryBig } from 'lucide-react'
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
+import { Link, Outlet, useNavigate, useRouterState } from '@tanstack/react-router'
+import { Box, House, LibraryBig, LogIn, ShieldCheck, UserRound } from 'lucide-react'
 import { useEffect, useRef } from 'react'
+import { api, meQuery, noticeQuery, sessionEvents, unwrap } from '../api/client'
+import ui from './parts.module.css'
 import css from './Shell.module.css'
 
 const PLACES = [
@@ -13,6 +16,90 @@ const TITLES: Record<string, string> = {
   '/': 'Início',
   '/laboratorio': 'Laboratório 3D',
   '/acervo': 'Acervo',
+  '/entrar': 'Entrar',
+  '/cadastrar': 'Criar conta',
+  '/conta': 'Minha conta',
+  '/admin': 'Administração',
+  '/privacidade': 'Aviso de privacidade',
+}
+
+function AccountLinks() {
+  const client = useQueryClient()
+  const navigate = useNavigate()
+  const me = useQuery(meQuery)
+  const logout = useMutation({
+    mutationFn: async () => unwrap(await api.POST('/api/v1/auth/logout')),
+    onSettled: async () => {
+      client.setQueryData(['me'], null)
+      client.removeQueries({ queryKey: ['sessions'] })
+      await navigate({ to: '/' })
+    },
+  })
+  useEffect(() => {
+    const ended = () => client.setQueryData(['me'], null)
+    sessionEvents.addEventListener('ended', ended)
+    return () => sessionEvents.removeEventListener('ended', ended)
+  }, [client])
+
+  if (me.isPending) return null
+  if (!me.data) {
+    return (
+      <Link to="/entrar" className={css.account}>
+        <LogIn size={20} aria-hidden="true" /> Entrar
+      </Link>
+    )
+  }
+  const admin = me.data.permissions.some((p) => p === 'usuario:gerenciar' || p === 'auditoria:ler')
+  return (
+    <div className={css.accountGroup}>
+      {admin && (
+        <Link to="/admin" className={css.account}>
+          <ShieldCheck size={20} aria-hidden="true" /> Administração
+        </Link>
+      )}
+      <Link to="/conta" search={{}} className={css.account}>
+        <UserRound size={20} aria-hidden="true" /> {me.data.name.split(' ')[0]}
+      </Link>
+      <button
+        type="button"
+        className={css.logout}
+        onClick={() => logout.mutate()}
+        disabled={logout.isPending}
+      >
+        Sair
+      </button>
+    </div>
+  )
+}
+
+/** Aviso de privacidade mudou de versão: a pessoa vê o que mudou antes de seguir. */
+function NoticeGate() {
+  const client = useQueryClient()
+  const me = useQuery(meQuery)
+  const notice = useQuery({ ...noticeQuery, enabled: me.data?.noticeAcknowledged === false })
+  const acknowledge = useMutation({
+    mutationFn: async () =>
+      unwrap(
+        await api.POST('/api/v1/me/privacy-notice', { body: { noticeVersion: notice.data?.version ?? '' } }),
+      ),
+    onSuccess: () => client.invalidateQueries({ queryKey: ['me'] }),
+  })
+  if (me.data?.noticeAcknowledged !== false || !notice.data) return null
+  return (
+    <section className={css.gate} aria-label="Aviso de privacidade atualizado">
+      <p>
+        O aviso de privacidade mudou. <Link to="/privacidade">Leia a versão nova</Link>.
+      </p>
+      <button
+        type="button"
+        className={ui.button}
+        onClick={() => acknowledge.mutate()}
+        disabled={acknowledge.isPending}
+      >
+        Li o aviso
+      </button>
+    </section>
+  )
 }
 
 export function Shell() {
@@ -54,8 +141,10 @@ export function Shell() {
             ))}
           </ul>
         </nav>
+        <AccountLinks />
       </header>
       <main id="conteudo" ref={main} tabIndex={-1} className={css.main}>
+        <NoticeGate />
         <Outlet />
       </main>
     </div>

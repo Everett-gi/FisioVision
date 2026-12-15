@@ -21,7 +21,8 @@ Cada pacote direto de `br.com.fisiovision` é um módulo. O teste `ModularityTes
 | `platform` | Banco, backup, segurança HTTP, erros. Aberto aos demais | pronto |
 | `content` | Fontes e taxonomia | leitura pronta, edição na fase 3 |
 | `anatomy` | Modelos, conceitos e estruturas 3D | pronto |
-| `identity` | Contas, sessões, papéis, auditoria, LGPD | fase 2 |
+| `identity` | Contas, sessões, papéis, login Google, LGPD | pronto |
+| `audit` | Trilha de auditoria | pronto |
 | `study` | Cartões, agendamento, sessões | fase 4 |
 | `assessment` | Questões, provas, tentativas | fase 5 |
 | `library` | PDFs, anotações, vídeos | fase 6 |
@@ -36,6 +37,11 @@ Dentro do módulo, um controller fino chama uma classe de consulta ou caso de us
 - `anatomy_concept`: o que se estuda ("Deltoide"). É nele que cartões, questões e casos vão se apoiar.
 - `anatomy_structure`: cada malha de um conceito no modelo, com lado.
 - `anatomy_model`: o arquivo GLB, com hash e fonte.
+- `user_account`, `user_role`, `role_permission`: conta e permissões. Papel novo é só linha no banco.
+- `user_session` e `refresh_token`: uma sessão por aparelho; o token guarda só o hash.
+- `audit_event`: sem chave estrangeira, para sobreviver à exclusão da conta sem apontar para ninguém.
+
+Toda tabela com dado de uma pessoa referencia `user_account` com `ON DELETE CASCADE` e é exportada por um `PersonalData` do módulo dono. Um teste confere as duas coisas.
 
 Nome em português sem fonte, página e estado editorial é recusado por `CHECK` no banco. Nenhum código consegue burlar.
 
@@ -46,7 +52,8 @@ O schema só muda por migration em `backend/src/main/resources/db/migration`. O 
 REST em `/api/v1`, JSON. O contrato fica em `frontend/openapi.json`, e um teste o compara com o que o servidor entrega.
 
 - Erros em `application/problem+json` com um `code` estável, sem detalhe interno.
-- Tudo é negado por padrão. Endpoint novo só abre se alguém o liberar em `SecurityConfig`.
+- Tudo exige login por padrão. Endpoint público precisa entrar na lista de `SecurityConfig`; administrativo exige permissão no filtro e no método. `AuthorizationTest` varre todos os endpoints.
+- Quem pede vem do token: o endpoint declara um parâmetro `CurrentUser`.
 - Paginação entra junto com a primeira lista que cresce sem limite (cartões, fase 4).
 
 ## Frontend

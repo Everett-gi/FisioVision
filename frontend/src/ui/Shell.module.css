@@ -41,6 +41,66 @@
   text-decoration: none;
 }
 
+.rail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.accountGroup {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding-inline-end: var(--space-2);
+}
+
+.account,
+.logout {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: var(--tap);
+  padding-inline: var(--space-3);
+  border: 0;
+  border-radius: var(--radius-tape);
+  background: none;
+  color: var(--on-rail-2);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.account:hover,
+.logout:hover {
+  background: var(--rail-2);
+  color: var(--on-rail);
+}
+
+/* No celular, a conta cabe em ícone; o nome aparece a partir do tablet. */
+@media (max-width: 40rem) {
+  .accountGroup .account {
+    font-size: 0;
+    gap: 0;
+  }
+}
+
+.gate {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-block-end: var(--space-5);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-panel);
+  background: var(--review-bg);
+  color: var(--review-ink);
+}
+
+.gate a {
+  color: inherit;
+}
+
 .nav {
   position: fixed;
   inset: auto 0 0;
@@ -95,6 +155,8 @@
     inset-block-start: 0;
     display: flex;
     flex-direction: column;
+    align-items: stretch;
+    justify-content: start;
     gap: var(--space-5);
     block-size: 100dvh;
     padding: var(--space-4) var(--space-3);
@@ -121,5 +183,17 @@
 
   .main {
     padding: var(--space-6);
+  }
+
+  .accountGroup {
+    flex-direction: column;
+    align-items: stretch;
+    margin-block-start: auto;
+    padding: 0;
+  }
+
+  .account,
+  .logout {
+    justify-content: start;
   }
 }

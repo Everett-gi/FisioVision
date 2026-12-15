@@ -2,14 +2,16 @@
 
 Plataforma de estudos de Fisioterapia em que cada informação mostra a fonte e a página de onde saiu.
 
-Esta é a fundação (fases 0 e 1 do [roadmap](docs/ROADMAP.md)). Funcionam hoje:
+Fases 0, 1 e 2 do [roadmap](docs/ROADMAP.md) prontas. Funcionam hoje:
 
 - laboratório 3D com ossos, músculos e articulações: 723 estruturas, 161 com nome em português citado;
 - navegação pelas quatro regiões do corpo;
 - acervo com as 9 fontes cadastradas e seus direitos de uso;
-- banco SQLite cifrado, com backup automático conferido.
+- banco SQLite cifrado, com backup automático conferido;
+- contas: cadastro com confirmação por e-mail, login Google, aparelhos conectados, papéis, auditoria;
+- privacidade: aviso versionado, exportação e exclusão de dados.
 
-Login, flashcards, questionários, vídeos, PDFs, casos e protocolos ainda não existem.
+Flashcards, questionários, vídeos, PDFs, casos e protocolos ainda não existem.
 
 ## Rodar no computador
 
@@ -31,6 +33,8 @@ cd frontend; npm install; npm run dev
 
 Abra http://localhost:5173. O perfil `dev` usa uma chave de banco pública, que o perfil `prod` recusa.
 
+No perfil `dev` existem `aluno@exemplo.test`, `professor@exemplo.test` e `admin@exemplo.test`, com a senha que está em `backend/src/main/resources/application.yml`. E-mails não saem da máquina: viram arquivos em `data/correio/`.
+
 ## Rodar com Docker
 
 ```powershell
@@ -43,7 +47,7 @@ Gere a chave com `openssl rand -hex 32`, ponha em `FISIOVISION_DB_KEY` no `.env`
 docker compose up --build --wait
 ```
 
-Abra https://localhost. O certificado local é do próprio Caddy, então o navegador avisa. Produção, backup e restauração: [docs/OPERATIONS.md](docs/OPERATIONS.md).
+Abra https://localhost. O certificado local é do próprio Caddy, então o navegador avisa. Para abrir cadastro, configurar e-mail, Google e o primeiro administrador: [docs/OPERATIONS.md](docs/OPERATIONS.md).
 
 ## Testar
 
@@ -70,7 +74,7 @@ Mudou a API? `.\gradlew.bat test -DupdateContract=true` regrava `frontend/openap
 | `content/` | Taxonomia, fontes e catálogo 3D. É dado: muda sem mexer em código |
 | `tools/anatomia/` | Monta o catálogo 3D e procura os termos nas fontes |
 | `deploy/` | Caddy: HTTPS, cabeçalhos de segurança, arquivos do site |
-| `docs/` | Análise, arquitetura, design, governança, operação e decisões (`adr/`) |
+| `docs/` | Análise, arquitetura, design, segurança, LGPD, governança, operação e decisões (`adr/`) |
 | `Fontes/` | Material de estudo. Fica só na sua máquina, fora do git |
 
 ## Licenças de terceiros

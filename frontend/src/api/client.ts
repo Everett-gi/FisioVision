@@ -1,5 +1,5 @@
 import { queryOptions } from '@tanstack/react-query'
-import createClient from 'openapi-fetch'
+import createClient, { type Middleware } from 'openapi-fetch'
 import type { components, paths } from './schema'
 
 type Schemas = components['schemas']
@@ -9,21 +9,91 @@ export type Catalog = Schemas['AnatomyCatalogView']
 export type Concept = Schemas['AnatomyConceptView']
 export type Model = Schemas['AnatomyModelView']
 export type CitedName = Schemas['CitedName']
-
-const api = createClient<paths>({ baseUrl: '/', fetch: (request) => globalThis.fetch(request) })
+export type Me = Schemas['MeView']
+export type Notice = Schemas['NoticeView']
+export type SessionInfo = Schemas['SessionView']
+export type UserRow = Schemas['UserRow']
+export type AuditEvent = Schemas['AuditEventView']
+export type UserPage = Schemas['UserPage']
+export type AuditPage = Schemas['AuditPage']
 
 export class ApiError extends Error {
   constructor(
     readonly status: number,
+    readonly code: string | undefined,
     message: string,
   ) {
     super(message)
   }
 }
 
-function unwrap<T>({ data, response }: { data?: T; response: Response }): T {
-  if (data === undefined) throw new ApiError(response.status, `A API respondeu ${response.status}`)
-  return data
+const cookie = (name: string) =>
+  document.cookie
+    .split('; ')
+    .find((part) => part.startsWith(`${name}=`))
+    ?.slice(name.length + 1)
+
+// Várias chamadas recebem 401 juntas quando o token vence: só uma renova, as outras esperam por ela.
+let renewing: Promise<boolean> | undefined
+async function renew(): Promise<boolean> {
+  renewing ??= (async () => {
+    const response = await fetch('/api/v1/auth/refresh', {
+      method: 'POST',
+      headers: { 'X-XSRF-TOKEN': decodeURIComponent(cookie('XSRF-TOKEN') ?? '') },
+    })
+    // 409: outra aba renovou primeiro e o cookie novo já está no navegador.
+    return response.ok || response.status === 409
+  })().finally(() => {
+    renewing = undefined
+  })
+  return renewing
+}
+
+/** Avisado quando a sessão acaba de vez, para a tela voltar ao estado de visitante. */
+export const sessionEvents = new EventTarget()
+
+const session: Middleware = {
+  onRequest({ request }) {
+    const token = cookie('XSRF-TOKEN')
+    if (token && request.method !== 'GET') request.headers.set('X-XSRF-TOKEN', decodeURIComponent(token))
+    return request
+  },
+  async onResponse({ request, response }) {
+    if (response.status !== 401 || request.url.includes('/api/v1/auth/')) return response
+    if (!(await renew())) {
+      sessionEvents.dispatchEvent(new Event('ended'))
+      return response
+    }
+    const retry = new Request(request)
+    const token = cookie('XSRF-TOKEN')
+    if (token && retry.method !== 'GET') retry.headers.set('X-XSRF-TOKEN', decodeURIComponent(token))
+    return fetch(retry)
+  },
+}
+
+export const api = createClient<paths>({ baseUrl: '/', fetch: (request) => globalThis.fetch(request) })
+api.use(session)
+
+interface Problem {
+  code?: string
+  detail?: string
+}
+
+const MESSAGES: Record<number, string> = {
+  400: 'Confira os campos e tente de novo.',
+  403: 'Sua conta não tem permissão para isto.',
+  404: 'Não encontrado.',
+  429: 'Tentativas demais. Espere alguns minutos.',
+}
+
+/** Erro da API vira mensagem para gente. O backend já escreve em português; aqui só se cobre o que ele não escreve. */
+export function unwrap<T>({ data, error, response }: { data?: T; error?: unknown; response: Response }): T {
+  if (response.ok) return data as T
+  const problem = (error ?? {}) as Problem
+  const message = problem.code
+    ? (problem.detail ?? MESSAGES[response.status])
+    : (MESSAGES[response.status] ?? 'Algo deu errado do nosso lado. Tente de novo.')
+  throw new ApiError(response.status, problem.code, message ?? 'Algo deu errado.')
 }
 
 // Catálogo muda quando o servidor reinicia com conteúdo novo, não enquanto se estuda.
@@ -45,6 +115,29 @@ export const catalogQuery = queryOptions({
   queryKey: ['anatomy'],
   staleTime,
   queryFn: async ({ signal }) => unwrap(await api.GET('/api/v1/anatomy/catalog', { signal })),
+})
+
+export const optionsQuery = queryOptions({
+  queryKey: ['auth-options'],
+  staleTime,
+  queryFn: async ({ signal }) => unwrap(await api.GET('/api/v1/auth/options', { signal })),
+})
+
+export const noticeQuery = queryOptions({
+  queryKey: ['privacy-notice'],
+  staleTime,
+  queryFn: async ({ signal }) => unwrap(await api.GET('/api/v1/auth/privacy-notice', { signal })),
+})
+
+/** `null` é visitante. Erro de rede continua erro: não confundir "sem internet" com "saiu da conta". */
+export const meQuery = queryOptions({
+  queryKey: ['me'],
+  staleTime: 60_000,
+  queryFn: async ({ signal }): Promise<Me | null> => {
+    const result = await api.GET('/api/v1/me', { signal })
+    if (result.response.status === 401) return null
+    return unwrap(result)
+  },
 })
 
 export const modelUrl = (model: Model) => `/api/v1/anatomy/models/${model.id}/${model.version}.glb`

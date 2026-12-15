@@ -10,7 +10,7 @@ data class FisioVisionProperties(
     val database: Database,
     val backup: Backup,
 ) {
-    data class Database(val path: Path, val key: String, val readPoolSize: Int = 4) {
+    data class Database(val path: Path, val key: String, val previousKey: String = "", val readPoolSize: Int = 4) {
         // data class imprime tudo por padrão; a chave não pode ir parar num log.
         override fun toString() = "Database(path=$path, key=***, readPoolSize=$readPoolSize)"
     }

@@ -28,6 +28,7 @@ class DatabaseConfig {
             "A chave de desenvolvimento não pode ser usada em produção. Defina FISIOVISION_DB_KEY."
         }
         Files.createDirectories(database.path.toAbsolutePath().parent)
+        KeyRotation.rotateIfNeeded(database.path, database.key, database.previousKey, properties.backup.dir)
         return EncryptedSqlite(database.path, database.key)
     }
 

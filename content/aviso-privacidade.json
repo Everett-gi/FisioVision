@@ -1,0 +1,54 @@
+{
+  "version": "2026-12-14",
+  "reviewedByLawyer": false,
+  "sections": [
+    {
+      "title": "O que guardamos",
+      "items": [
+        "Nome e e-mail, para identificar sua conta e falar com você sobre ela.",
+        "Senha, transformada em um código que não volta atrás (Argon2id). Ninguém consegue lê-la.",
+        "Se você entra com Google, o identificador da sua conta lá. Não recebemos sua senha nem seus contatos.",
+        "Aparelhos conectados: tipo de navegador, sistema e datas. Não guardamos seu endereço IP no banco.",
+        "Fuso horário, para o dia de estudo virar na hora certa.",
+        "Registro de ações de segurança, como entrar, sair e trocar a senha."
+      ]
+    },
+    {
+      "title": "Para que usamos e com que base legal",
+      "items": [
+        "Conta, acesso e progresso de estudo: execução do serviço que você pediu (LGPD, art. 7º, V).",
+        "Registro de segurança e limite de tentativas: legítimo interesse em proteger sua conta e o sistema (art. 7º, IX).",
+        "Não há publicidade, venda de dados nem ferramenta de análise de terceiros. Por isso não pedimos consentimento para isso."
+      ]
+    },
+    {
+      "title": "Por quanto tempo",
+      "items": [
+        "Enquanto sua conta existir.",
+        "Cadastro com e-mail não confirmado é apagado em 7 dias.",
+        "Registro de segurança fica por 1 ano. Depois que a conta é excluída, ele guarda só um código que não aponta mais para você.",
+        "Cópias de segurança do banco são apagadas conforme novas são feitas, em geral em 14 dias. Até lá, dados excluídos ainda existem dentro delas."
+      ]
+    },
+    {
+      "title": "Com quem compartilhamos",
+      "items": [
+        "Com o provedor de e-mail que entrega nossas mensagens, e com o Google se você escolher entrar por ele.",
+        "Professores não veem suas anotações nem suas revisões."
+      ]
+    },
+    {
+      "title": "Seus direitos",
+      "items": [
+        "Em Minha conta você vê e corrige seus dados, baixa uma cópia de tudo e exclui a conta.",
+        "Para qualquer outro pedido previsto no art. 18 da LGPD, escreva para o contato abaixo. Você também pode reclamar à ANPD."
+      ]
+    },
+    {
+      "title": "Dados de pacientes",
+      "items": [
+        "Não registre aqui dados de pacientes reais. Os casos do app são fictícios e servem para estudo."
+      ]
+    }
+  ]
+}
