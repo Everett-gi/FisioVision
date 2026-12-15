@@ -57,7 +57,7 @@ export function HomePage() {
       </section>
 
       <p className={css.status}>
-        Esta é a primeira versão. Dá para explorar a anatomia em 3D e consultar o acervo. Login, flashcards e
+        Dá para explorar a anatomia em 3D, ler as fichas já revisadas e consultar o acervo. Flashcards e
         questionários ainda não existem aqui.
       </p>
     </div>

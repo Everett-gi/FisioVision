@@ -18,8 +18,8 @@ import { hasWebGL, useScenes } from '../lab/useScenes'
 import type { LabSearch } from '../router'
 import { Citation, ConceptName, EditorialBadge, Notice, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
+import { FICHA_FIELDS } from './admin/fields'
 import { BodyFigure } from './BodyFigure'
-import { FICHA_FIELDS } from './editorial/fields'
 import css from './LabPage.module.css'
 
 const LAYER_NAMES: Record<LayerId, string> = {
@@ -393,15 +393,15 @@ function Detail({ concept, isolated, onIsolate, onHide, onClose }: DetailProps) 
 function Ficha({ concept }: { concept: Concept }) {
   const ficha = useQuery(fichaQuery(concept.id))
   const me = useQuery(meQuery)
-  const editor = me.data?.permissions.includes('conteudo:ler-rascunho')
+  const editor = me.data?.permissions.includes('conteudo:publicar')
   if (ficha.isPending) return <Skeleton lines={3} label="Carregando a ficha" />
   if (!ficha.data) {
     return (
       <p className={css.muted}>
         Ainda não há ficha revisada para esta estrutura.{' '}
         {editor && (
-          <Link to="/editorial" search={{ estrutura: concept.id }}>
-            Ver na área docente
+          <Link to="/admin/conteudo" search={{ estrutura: concept.id }}>
+            Criar ou ver em Conteúdo
           </Link>
         )}
       </p>
@@ -432,7 +432,7 @@ function Ficha({ concept }: { concept: Concept }) {
         {editor && (
           <>
             {' '}
-            <Link to="/editorial" search={{ estrutura: concept.id }}>
+            <Link to="/admin/conteudo" search={{ estrutura: concept.id }}>
               Editar
             </Link>
           </>

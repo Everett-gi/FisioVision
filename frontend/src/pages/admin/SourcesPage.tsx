@@ -1,12 +1,11 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link } from '@tanstack/react-router'
 import { type FormEvent, useState } from 'react'
 import { api, type Source, sourcesQuery, unwrap } from '../../api/client'
 import { formCss as css, Done, Field, FormError } from '../../ui/forms'
 import { Notice, Skeleton } from '../../ui/parts'
 import ui from '../../ui/parts.module.css'
-import { useEditorPermissions } from './EditorialPage'
-import ed from './editorial.module.css'
+import { AdminNav, useAdmin } from './AdminNav'
+import ed from './admin.module.css'
 
 const message = (error: unknown) => (error instanceof Error ? error.message : undefined)
 
@@ -90,25 +89,21 @@ const toBody = (f: Form) => {
 }
 
 export function SourcesPage() {
-  const can = useEditorPermissions()
+  const can = useAdmin()
   const sources = useQuery(sourcesQuery)
   const [creating, setCreating] = useState(false)
   if (can.loading) return <Skeleton lines={6} label="Carregando" />
-  if (!can.write) return <Notice title="Fontes">Sua conta não cadastra fontes.</Notice>
+  if (!can.content) return <Notice title="Fontes">Sua conta não cadastra fontes.</Notice>
   return (
     <div className={`${css.page} ${ed.page}`}>
       <header>
-        <p>
-          <Link to="/editorial" search={{}}>
-            Área docente
-          </Link>
-        </p>
         <h1>Fontes</h1>
-        <p>
+        <p className={ed.lead}>
           O PDF enviado fica cifrado no servidor e só a área docente lê o texto. Alunos veem a referência,
           nunca o arquivo.
         </p>
       </header>
+      <AdminNav />
       {creating ? (
         <SourceEditor onDone={() => setCreating(false)} />
       ) : (
@@ -170,12 +165,12 @@ function SourceEditor({ source, onDone }: { source?: Source; onDone: () => void 
     mutationFn: async () =>
       source
         ? unwrap(
-            await api.PUT('/api/v1/editorial/sources/{id}', {
+            await api.PUT('/api/v1/admin/content/sources/{id}', {
               params: { path: { id: source.id } },
               body: toBody(form),
             }),
           )
-        : unwrap(await api.POST('/api/v1/editorial/sources', { body: toBody(form) })),
+        : unwrap(await api.POST('/api/v1/admin/content/sources', { body: toBody(form) })),
     onSuccess: async () => {
       await client.invalidateQueries({ queryKey: ['sources'] })
       onDone()
@@ -252,7 +247,7 @@ function Upload({ source }: { source: Source }) {
       const body = new FormData()
       body.append('file', file as File)
       return unwrap(
-        await api.POST('/api/v1/editorial/sources/{id}/file', {
+        await api.POST('/api/v1/admin/content/sources/{id}/file', {
           params: { path: { id: source.id } },
           // biome-ignore lint/suspicious/noExplicitAny: o contrato descreve multipart como objeto; o envio real é FormData
           body: body as any,
@@ -295,11 +290,11 @@ function Extract({ source }: { source: Source }) {
   const extract = useMutation({
     mutationFn: async () =>
       unwrap(
-        await api.POST('/api/v1/editorial/sources/{id}/extract-fichas', {
+        await api.POST('/api/v1/admin/content/sources/{id}/extract-fichas', {
           params: { path: { id: source.id } },
         }),
       ),
-    onSuccess: () => client.invalidateQueries({ queryKey: ['editorial'] }),
+    onSuccess: () => client.invalidateQueries({ queryKey: ['content'] }),
   })
   return (
     <div className={`${css.form} ${ed.new}`}>

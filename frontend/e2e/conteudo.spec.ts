@@ -23,55 +23,51 @@ function demoPdf(text: string): Buffer {
   return Buffer.from(body, 'latin1')
 }
 
-test('professor escreve, outra pessoa aprova e publica, e a ficha aparece no laboratório', async ({
-  browser,
-}) => {
+test('o dono escreve, confere e publica, e a ficha aparece no laboratório', async ({ browser }, info) => {
   test.setTimeout(90_000)
   const marker = `DEMO origem ${Date.now()}`
-  const teacher = await browser.newPage()
-  await login(teacher, 'professor@exemplo.test')
-  await teacher.getByRole('link', { name: 'Área docente' }).click()
-  await teacher.getByLabel('Nova ficha: buscar estrutura sem ficha').fill('extensor')
-  const first = teacher.getByRole('region', { name: 'Nova ficha' }).getByRole('button').first()
-  const name = (await first.locator(':scope > :first-child').textContent())?.trim() ?? ''
-  await teacher.getByRole('region', { name: 'Nova ficha' }).getByRole('button', { name }).first().click()
-  await expect(teacher.getByRole('heading', { level: 1 })).toHaveText(name)
+  const owner = await browser.newPage()
+  await login(owner, 'admin@exemplo.test')
+  await owner.getByRole('link', { name: 'Administração' }).click()
+  await expect(owner.getByRole('heading', { level: 1 })).toHaveText('Conteúdo')
 
-  await teacher.getByLabel('Origem').fill(marker)
-  // Enviar sem salvar: o texto digitado vai junto, e falta a fonte.
-  await teacher.getByRole('button', { name: 'Enviar para revisão' }).click()
-  await expect(teacher.getByRole('alert')).toContainText('Falta fonte e página em: origem')
-  await expect(teacher.getByRole('button', { name: 'Salvo' })).toBeVisible()
+  // Cada projeto (computador, celular) mexe numa família de músculos diferente: rodam ao mesmo tempo.
+  await owner
+    .getByLabel('Nova ficha: buscar estrutura sem ficha')
+    .fill(info.project.name === 'celular' ? 'flexor' : 'extensor')
+  const first = owner.getByRole('region', { name: 'Nova ficha' }).getByRole('button').first()
+  const name = ((await first.textContent()) ?? '').replace('sem nome em português citado', '').trim()
+  await first.click()
+  await expect(owner.getByRole('heading', { level: 1 })).toHaveText(name)
 
-  await teacher.getByRole('button', { name: 'Fonte para origem' }).click()
-  await teacher.getByLabel('Página', { exact: true }).fill('3')
-  await teacher.getByRole('button', { name: 'Salvar rascunho' }).click()
-  await expect(teacher.getByRole('button', { name: 'Salvo' })).toBeVisible()
-  await teacher.getByRole('button', { name: 'Enviar para revisão' }).click()
-  await expect(teacher.getByText(/Em revisão · versão 1/)).toBeVisible()
-  await expect(teacher.getByRole('button', { name: 'Aprovar' })).toHaveCount(0)
+  // Publicar sem salvar: o texto digitado vai junto, e falta a fonte.
+  await owner.getByLabel('Origem').fill(marker)
+  await owner.getByRole('button', { name: 'Conferi, publicar' }).click()
+  await expect(owner.getByRole('alert')).toContainText('Falta fonte e página em: origem')
+  await expect(owner.getByRole('button', { name: 'Salvo' })).toBeVisible()
 
-  const reviewer = await browser.newPage()
-  await login(reviewer, 'admin@exemplo.test')
-  await reviewer.goto('/editorial?estado=EM_REVISAO')
-  await reviewer.getByRole('link', { name, exact: true }).first().click()
-  await reviewer.getByRole('button', { name: 'Aprovar' }).click()
-  await reviewer.getByRole('button', { name: 'Publicar' }).click()
-  await expect(reviewer.getByRole('heading', { name: 'No ar: versão 1' })).toBeVisible()
+  await owner.getByRole('button', { name: 'Fonte para origem' }).click()
+  await owner.getByLabel('Página', { exact: true }).fill('3')
+  await owner.getByRole('button', { name: 'Conferi, publicar' }).click()
+  await expect(owner.getByRole('heading', { name: 'No ar: versão 1' })).toBeVisible()
 
   const student = await browser.newPage()
-  await student.goto('/laboratorio?camadas=muscles')
+  await student.goto('/laboratorio?camadas=skeleton,muscles')
   await student.getByRole('searchbox', { name: 'Buscar estrutura' }).fill(name)
   await student.getByRole('button', { name, exact: true }).click()
   const ficha = student.getByRole('region', { name: 'Ficha' })
   await expect(ficha).toContainText(marker)
   await expect(ficha).toContainText('Versão 1, publicada em')
+
+  await owner.getByRole('button', { name: 'Tirar do ar' }).click()
+  await student.reload()
+  await expect(student.getByText('Ainda não há ficha revisada para esta estrutura.')).toBeVisible()
 })
 
-test('envio de PDF guarda o arquivo e mostra o texto da página para quem revisa', async ({ page }) => {
+test('envio de PDF guarda o arquivo e recusa o que não é PDF', async ({ page }) => {
   const id = `demo-${Date.now()}`
-  await login(page, 'professor@exemplo.test')
-  await page.goto('/editorial/fontes')
+  await login(page, 'admin@exemplo.test')
+  await page.goto('/admin/fontes')
   await page.getByRole('button', { name: 'Nova fonte' }).click()
   await page.getByLabel('Identificador').fill(id)
   await page.getByLabel('Título').fill(`DEMO ${id}`)
@@ -94,9 +90,9 @@ test('envio de PDF guarda o arquivo e mostra o texto da página para quem revisa
   await expect(row.getByRole('alert').first()).toHaveText('O arquivo não é um PDF válido.')
 })
 
-test('aluno não entra na área docente', async ({ page }) => {
+test('quem estuda não entra na administração de conteúdo', async ({ page }) => {
   await login(page, 'aluno@exemplo.test')
-  await expect(page.getByRole('link', { name: 'Área docente' })).toHaveCount(0)
-  await page.goto('/editorial')
+  await expect(page.getByRole('link', { name: 'Administração' })).toHaveCount(0)
+  await page.goto('/admin/conteudo')
   await expect(page.getByText('Sua conta não tem acesso a esta área.')).toBeVisible()
 })

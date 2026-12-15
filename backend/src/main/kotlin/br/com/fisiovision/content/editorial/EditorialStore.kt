@@ -83,7 +83,9 @@ class EditorialStore(private val db: DSLContext, private val json: JsonMapper, p
             .where(v.ITEM_ID.eq(itemId), v.STATE.eq(VersionState.PUBLICADO.name)).execute()
         setState(itemId, number, VersionState.PUBLICADO) {
             publishedAt = now()
-            if (reviewerId == null) reviewerId = actorId
+            // Quem publica é quem conferiu.
+            reviewerId = actorId
+            reviewedAt = now()
         }
         db.update(CONTENT_ITEM).set(CONTENT_ITEM.PUBLISHED_VERSION, number).setNull(CONTENT_ITEM.ARCHIVED_AT)
             .where(CONTENT_ITEM.ID.eq(itemId)).execute()

@@ -7,10 +7,11 @@ export const FICHA_FIELDS = [
   ['observacao', 'Observação'],
 ] as const
 
+// Em revisão e aprovada vêm de antes da decisão de não ter revisor; para o dono, tudo isso é "a conferir".
 export const STATE_LABELS = {
-  RASCUNHO: 'Rascunho',
-  EM_REVISAO: 'Em revisão',
-  APROVADO: 'Aprovada',
+  RASCUNHO: 'A conferir',
+  EM_REVISAO: 'A conferir',
+  APROVADO: 'A conferir',
   PUBLICADO: 'Publicada',
   ARQUIVADO: 'Arquivada',
 } as const

@@ -13,9 +13,8 @@ import org.springframework.transaction.annotation.Transactional
 import java.time.Clock
 
 /**
- * Ciclo de vida do conteúdo: rascunho → em revisão → aprovado → publicado → arquivado.
- * Duas regras não têm exceção: nada vai à revisão sem fonte e página para cada campo preenchido,
- * e quem escreveu uma versão não a aprova.
+ * Ciclo de vida do conteúdo: rascunho → publicado → arquivado. Só o dono do app publica, e publicar é
+ * a conferência dele. A regra sem exceção: nada vai ao ar sem fonte e página para cada campo preenchido.
  */
 @Service
 @Transactional
@@ -61,52 +60,10 @@ class EditorialService(private val store: EditorialStore, private val audit: Aud
         return store.item(itemId)!!
     }
 
-    fun submit(itemId: String, actorId: String) {
-        val version = open(itemId, VersionState.RASCUNHO, "Só rascunho pode ser enviado para revisão.")
-        requireSourced(store.fields(version), store.item(itemId)!!.open!!.references)
-        store.setState(itemId, version.number, VersionState.EM_REVISAO) {
-            submittedAt = clock.instant().toDb()
-            reviewNote = null
-        }
-        audit.record(AuditAction.CONTEUDO_ENVIADO, actorId, itemId)
-    }
-
-    /** Quem escreveu pode puxar de volta para corrigir antes da revisão. */
-    fun withdraw(itemId: String, actorId: String) {
-        val version = open(itemId, VersionState.EM_REVISAO, "Só dá para retirar o que está em revisão.")
-        store.setState(itemId, version.number, VersionState.RASCUNHO)
-        audit.record(AuditAction.CONTEUDO_DEVOLVIDO, actorId, itemId, detail = "retirado pelo autor")
-    }
-
-    fun sendBack(itemId: String, note: String, actorId: String) {
-        if (note.isBlank()) throw RuleException("MOTIVO_FALTANDO", "Diga o que precisa mudar.")
-        val version = open(itemId, VersionState.EM_REVISAO, "Só dá para devolver o que está em revisão.")
-        store.setState(itemId, version.number, VersionState.RASCUNHO) {
-            reviewerId = actorId
-            reviewedAt = clock.instant().toDb()
-            reviewNote = note.trim().take(MAX_NOTE)
-        }
-        audit.record(AuditAction.CONTEUDO_DEVOLVIDO, actorId, itemId)
-    }
-
-    fun approve(itemId: String, actorId: String) {
-        val version = open(itemId, VersionState.EM_REVISAO, "Só dá para aprovar o que está em revisão.")
-        if (version.authorId == actorId) {
-            throw ApiException(
-                HttpStatus.FORBIDDEN,
-                "AUTOR_NAO_APROVA",
-                "Quem escreveu esta versão não pode aprová-la. Peça a outra pessoa.",
-            )
-        }
-        store.setState(itemId, version.number, VersionState.APROVADO) {
-            reviewerId = actorId
-            reviewedAt = clock.instant().toDb()
-        }
-        audit.record(AuditAction.CONTEUDO_APROVADO, actorId, itemId)
-    }
-
+    /** Publicar é a conferência do dono: o rascunho só vai ao ar com fonte e página em cada campo. */
     fun publish(itemId: String, actorId: String) {
-        val version = open(itemId, VersionState.APROVADO, "Só conteúdo aprovado pode ser publicado.")
+        val version = open(itemId, VersionState.RASCUNHO, "Só rascunho pode ser publicado.")
+        requireSourced(store.fields(version), store.item(itemId)!!.open!!.references)
         store.publish(itemId, version.number, actorId)
         audit.record(AuditAction.CONTEUDO_PUBLICADO, actorId, itemId, detail = "versão ${version.number}")
     }
@@ -190,7 +147,6 @@ class EditorialService(private val store: EditorialStore, private val audit: Aud
 
     private companion object {
         const val MAX_FIELD = 2_000
-        const val MAX_NOTE = 1_000
         val LABELS = mapOf(
             "origem" to "origem",
             "insercao" to "inserção",

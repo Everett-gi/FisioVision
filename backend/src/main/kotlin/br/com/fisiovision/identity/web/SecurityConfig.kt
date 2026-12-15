@@ -85,10 +85,9 @@ class SecurityConfig {
                 authorize("/actuator/health/**", permitAll)
                 authorize("/v3/api-docs", permitAll) // desligado fora do perfil dev
                 // Barreira na porta, antes de ler o corpo do pedido. O método ainda confere a permissão exata.
-                authorize("/api/v1/admin/**", hasAnyAuthority("usuario:gerenciar", "auditoria:ler"))
                 authorize(
-                    "/api/v1/editorial/**",
-                    hasAnyAuthority("conteudo:criar", "conteudo:revisar", "conteudo:publicar", "conteudo:ler-rascunho"),
+                    "/api/v1/admin/**",
+                    hasAnyAuthority("usuario:gerenciar", "auditoria:ler", "conteudo:publicar"),
                 )
                 authorize("/api/v1/**", authenticated)
                 authorize(anyRequest, denyAll)

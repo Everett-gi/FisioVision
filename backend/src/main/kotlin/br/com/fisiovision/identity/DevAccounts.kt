@@ -9,7 +9,7 @@ import org.springframework.context.annotation.Profile
 import org.springframework.core.annotation.Order
 import org.springframework.stereotype.Component
 
-/** Três contas para testar à mão, só no perfil dev. A senha está em `application.yml`. */
+/** Duas contas para testar à mão, só no perfil dev: aluno e administrador. A senha está em `application.yml`. */
 @Component
 @Profile("dev")
 @Order(10)
@@ -24,7 +24,6 @@ class DevAccounts(
         val hash by lazy { passwords.hash(password) }
         listOf(
             "aluno" to setOf("ALUNO"),
-            "professor" to setOf("PROFESSOR"),
             "admin" to setOf("ADMIN"),
         ).forEach { (who, roles) ->
             val email = "$who@exemplo.test"

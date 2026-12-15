@@ -17,7 +17,7 @@
 	}
 
 	# Envio de PDF de fonte: único caminho com corpo grande. A API confere tipo e tamanho de novo.
-	@upload path_regexp ^/api/v1/editorial/sources/[a-z0-9-]+/file$
+	@upload path_regexp ^/api/v1/admin/content/sources/[a-z0-9-]+/file$
 	handle @upload {
 		request_body {
 			max_size 101MB

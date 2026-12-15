@@ -62,10 +62,10 @@ class SourceUploadTest(
             "title" to "DEMO — NÃO É CONTEÚDO ACADÊMICO VALIDADO",
             "rights" to "NAO_INFORMADO",
         )
-        assertThat(admin.post("/api/v1/editorial/sources", form).status).isEqualTo(201)
+        assertThat(admin.post("/api/v1/admin/content/sources", form).status).isEqualTo(201)
 
         val pdf = demoPdf(listOf("DEMO marcador-secreto-123"), emptyList())
-        val upload = admin.upload("/api/v1/editorial/sources/$source/file", "qualquer.pdf", pdf)
+        val upload = admin.upload("/api/v1/admin/content/sources/$source/file", "qualquer.pdf", pdf)
         assertThat(upload.status).`as`(upload.contentAsString).isEqualTo(200)
         assertThat(json.readTree(upload.contentAsString)["pagesWithoutText"].asInt()).isEqualTo(1)
 
@@ -74,18 +74,20 @@ class SourceUploadTest(
         assertThat(String(onDisk, Charsets.ISO_8859_1)).doesNotContain("marcador-secreto").doesNotContain("%PDF")
         assertThat(vault.read(storage).use { it.readAllBytes() }).isEqualTo(pdf)
         assertThat(
-            json.readTree(admin.get("/api/v1/editorial/sources/$source/pages/1").contentAsString)["text"].asString(),
+            json.readTree(
+                admin.get("/api/v1/admin/content/sources/$source/pages/1").contentAsString,
+            )["text"].asString(),
         )
             .contains("marcador-secreto-123")
 
-        assertThat(admin.upload("/api/v1/editorial/sources/$source/file", "de-novo.pdf", pdf).status).isEqualTo(409)
+        assertThat(admin.upload("/api/v1/admin/content/sources/$source/file", "de-novo.pdf", pdf).status).isEqualTo(409)
     }
 
     @Test
     fun `arquivo que não é PDF é recusado mesmo com nome e tipo de PDF`() {
         val admin = admin()
         val response = admin.upload(
-            "/api/v1/editorial/sources/guia-aparelho-locomotor/file",
+            "/api/v1/admin/content/sources/guia-aparelho-locomotor/file",
             "livro.pdf",
             "<script>alert(1)</script>".toByteArray(),
         )
@@ -102,7 +104,7 @@ class SourceUploadTest(
         val admin = admin()
         val source = "demo-${UUID.randomUUID().toString().take(8)}"
         admin.post(
-            "/api/v1/editorial/sources",
+            "/api/v1/admin/content/sources",
             mapOf(
                 "id" to source,
                 "type" to "AULA",
@@ -121,16 +123,18 @@ class SourceUploadTest(
                 "MEMBROS SUPERIORES DEMO",
             ),
         )
-        admin.upload("/api/v1/editorial/sources/$source/file", "aula.pdf", pdf)
+        admin.upload("/api/v1/admin/content/sources/$source/file", "aula.pdf", pdf)
         val concept = "muscles--pronador-redondo"
         val original = db.fetchOne("select name_pt_source, name_pt_page from anatomy_concept where id = ?", concept)!!
         db.execute("delete from content_item where concept_id = ?", concept)
         db.execute("update anatomy_concept set name_pt_source = ?, name_pt_page = 2 where id = ?", source, concept)
         try {
-            val report = json.readTree(admin.post("/api/v1/editorial/sources/$source/extract-fichas").contentAsString)
+            val report = json.readTree(
+                admin.post("/api/v1/admin/content/sources/$source/extract-fichas").contentAsString,
+            )
             assertThat(report["created"].asInt()).isEqualTo(1)
             val id = db.fetchValue("select id from content_item where concept_id = ?", concept) as String
-            val item = json.readTree(admin.get("/api/v1/editorial/items/$id").contentAsString)["open"]
+            val item = json.readTree(admin.get("/api/v1/admin/content/items/$id").contentAsString)["open"]
             assertThat(item["origin"].asString()).isEqualTo("EXTRACAO")
             assertThat(item["fields"]["inervacao"].asString()).isEqualTo("nervo de teste")
             val references = item["references"]
@@ -140,7 +144,9 @@ class SourceUploadTest(
                 }.toSet(),
             ).containsExactly(2)
 
-            val again = json.readTree(admin.post("/api/v1/editorial/sources/$source/extract-fichas").contentAsString)
+            val again = json.readTree(
+                admin.post("/api/v1/admin/content/sources/$source/extract-fichas").contentAsString,
+            )
             assertThat(again["alreadyHadFicha"].asInt()).isEqualTo(1)
         } finally {
             db.execute("delete from content_item where concept_id = ?", concept)

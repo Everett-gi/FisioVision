@@ -34,7 +34,7 @@ As fontes cobrem anatomia e músculos. Não há material para questionários pro
 
 | Risco | Chance | Estrago | O que já foi feito | O que falta |
 |---|---|---|---|---|
-| Conteúdo errado publicado | média | alto | O banco recusa nome em português sem fonte, página e estado editorial | Fluxo de revisão (fase 3) e uma pessoa revisora |
+| Conteúdo errado publicado | média | alto | O banco recusa nome em português sem fonte, página e estado editorial | Feito na fase 3: nada vai ao ar sem você conferir com a página |
 | Direito autoral das fontes | alta | alto | Arquivos fora do git, direitos de cada fonte à vista no app | Autorização do docente das aulas |
 | Perda da chave do banco | baixa | total | Aviso em OPERATIONS e no `.env.example` | Guardar a chave em cofre, fora do servidor |
 | Espelho dos modelos 3D sair do ar | média | baixo | SHA-256 conferido, app funciona sem 3D, aceita espelho próprio | Hospedar cópia nossa |
@@ -58,7 +58,7 @@ As fontes cobrem anatomia e músculos. Não há material para questionários pro
 Agora, para a fase 3 andar:
 
 1. O que é a "Escala de Rangos" e de qual material ela vem.
-2. Quem vai revisar o conteúdo acadêmico. Sem essa pessoa, tudo continua marcado "Aguarda revisão".
+2. ~~Quem vai revisar o conteúdo~~: decidido em 15/12/2026, é você (ADR-0008).
 3. Se há autorização do docente para usar as aulas 4 a 7.
 4. De onde vieram o e-book de cinesiologia e o roteiro prático.
 

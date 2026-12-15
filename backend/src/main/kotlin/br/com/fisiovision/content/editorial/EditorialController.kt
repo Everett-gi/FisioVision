@@ -34,13 +34,14 @@ data class NewFicha(@field:NotBlank @field:Size(max = 200) val conceptId: String
 
 data class DraftRequest(val fields: Map<String, String>, val references: List<Reference>)
 
-data class SendBackRequest(@field:Size(max = 1000) val note: String)
-
 data class SourcePage(val sourceId: String, val page: Int, val pageCount: Int, val text: String)
 
-/** Área docente. A permissão de cada ação é conferida no método, além da barreira geral no filtro. */
+/**
+ * Conteúdo, gerido só pelo dono do app (ADMIN). O que a extração produz fica em rascunho até ele
+ * conferir com a página da fonte e publicar. A permissão é conferida no método e na barreira de /admin.
+ */
 @RestController
-@RequestMapping("/api/v1/editorial")
+@RequestMapping("/api/v1/admin/content")
 class EditorialController(
     private val service: EditorialService,
     private val store: EditorialStore,
@@ -49,54 +50,33 @@ class EditorialController(
     private val db: DSLContext,
 ) {
     @GetMapping("/items")
-    @PreAuthorize("hasAuthority('conteudo:ler-rascunho')")
+    @PreAuthorize("hasAuthority('conteudo:publicar')")
     fun items(@RequestParam state: VersionState?): List<ItemSummary> = store.summaries(state)
 
     @GetMapping("/items/{id}")
-    @PreAuthorize("hasAuthority('conteudo:ler-rascunho')")
+    @PreAuthorize("hasAuthority('conteudo:publicar')")
     fun item(@PathVariable id: String): ItemView =
         store.item(id) ?: throw NotFoundException("CONTEUDO_NAO_ENCONTRADO", "Este conteúdo não existe.")
 
     @PostMapping("/fichas")
-    @PreAuthorize("hasAuthority('conteudo:criar')")
+    @PreAuthorize("hasAuthority('conteudo:publicar')")
     @ResponseStatus(HttpStatus.CREATED)
     fun create(user: CurrentUser, @Valid @RequestBody body: NewFicha): ItemView =
         service.createFicha(body.conceptId, user.id)
 
     @PutMapping("/items/{id}/draft")
-    @PreAuthorize("hasAuthority('conteudo:criar')")
+    @PreAuthorize("hasAuthority('conteudo:publicar')")
     fun edit(user: CurrentUser, @PathVariable id: String, @RequestBody body: DraftRequest): ItemView =
         service.edit(id, Draft(body.fields, body.references), user.id)
 
     @DeleteMapping("/items/{id}/draft")
-    @PreAuthorize("hasAuthority('conteudo:criar')")
+    @PreAuthorize("hasAuthority('conteudo:publicar')")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     fun discard(user: CurrentUser, @PathVariable id: String) = service.discard(id, user.id)
 
     @PostMapping("/items/{id}/revision")
-    @PreAuthorize("hasAuthority('conteudo:criar')")
+    @PreAuthorize("hasAuthority('conteudo:publicar')")
     fun revise(user: CurrentUser, @PathVariable id: String): ItemView = service.startRevision(id, user.id)
-
-    @PostMapping("/items/{id}/submit")
-    @PreAuthorize("hasAuthority('conteudo:criar')")
-    @ResponseStatus(HttpStatus.NO_CONTENT)
-    fun submit(user: CurrentUser, @PathVariable id: String) = service.submit(id, user.id)
-
-    @PostMapping("/items/{id}/withdraw")
-    @PreAuthorize("hasAuthority('conteudo:criar')")
-    @ResponseStatus(HttpStatus.NO_CONTENT)
-    fun withdraw(user: CurrentUser, @PathVariable id: String) = service.withdraw(id, user.id)
-
-    @PostMapping("/items/{id}/send-back")
-    @PreAuthorize("hasAuthority('conteudo:revisar')")
-    @ResponseStatus(HttpStatus.NO_CONTENT)
-    fun sendBack(user: CurrentUser, @PathVariable id: String, @Valid @RequestBody body: SendBackRequest) =
-        service.sendBack(id, body.note, user.id)
-
-    @PostMapping("/items/{id}/approve")
-    @PreAuthorize("hasAuthority('conteudo:revisar')")
-    @ResponseStatus(HttpStatus.NO_CONTENT)
-    fun approve(user: CurrentUser, @PathVariable id: String) = service.approve(id, user.id)
 
     @PostMapping("/items/{id}/publish")
     @PreAuthorize("hasAuthority('conteudo:publicar')")
@@ -109,18 +89,18 @@ class EditorialController(
     fun archive(user: CurrentUser, @PathVariable id: String) = service.archive(id, user.id)
 
     @PostMapping("/sources")
-    @PreAuthorize("hasAuthority('conteudo:criar')")
+    @PreAuthorize("hasAuthority('conteudo:publicar')")
     @ResponseStatus(HttpStatus.CREATED)
     fun createSource(user: CurrentUser, @Valid @RequestBody body: SourceForm) = sources.create(body, user.id)
 
     @PutMapping("/sources/{id}")
-    @PreAuthorize("hasAuthority('conteudo:criar')")
+    @PreAuthorize("hasAuthority('conteudo:publicar')")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     fun updateSource(user: CurrentUser, @PathVariable id: String, @Valid @RequestBody body: SourceForm) =
         sources.update(id, body, user.id)
 
     @PostMapping("/sources/{id}/file", consumes = [MediaType.MULTIPART_FORM_DATA_VALUE])
-    @PreAuthorize("hasAuthority('conteudo:criar')")
+    @PreAuthorize("hasAuthority('conteudo:publicar')")
     fun upload(user: CurrentUser, @PathVariable id: String, @RequestPart("file") file: MultipartFile): UploadResult {
         if (file.isEmpty) throw RuleException("ARQUIVO_VAZIO", "O arquivo veio vazio.")
         val temp = Files.createTempFile("fonte-", ".pdf")
@@ -133,12 +113,12 @@ class EditorialController(
     }
 
     @PostMapping("/sources/{id}/extract-fichas")
-    @PreAuthorize("hasAuthority('conteudo:criar')")
+    @PreAuthorize("hasAuthority('conteudo:publicar')")
     fun extract(user: CurrentUser, @PathVariable id: String): ExtractionReport = extractor.extract(id, user.id)
 
-    /** Texto da página citada, para quem revisa comparar o rascunho com a fonte sem sair da tela. */
+    /** Texto da página citada, para conferir o rascunho com a fonte sem sair da tela. */
     @GetMapping("/sources/{id}/pages/{page}")
-    @PreAuthorize("hasAuthority('conteudo:ler-rascunho')")
+    @PreAuthorize("hasAuthority('conteudo:publicar')")
     @Transactional(readOnly = true)
     fun page(@PathVariable id: String, @PathVariable page: Int): SourcePage {
         val file = db.select(SOURCE_FILE.SHA256, SOURCE_FILE.PAGE_COUNT).from(SOURCE_FILE)

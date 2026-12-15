@@ -19,10 +19,11 @@ Referência: OWASP ASVS 4, nível 2. Esta lista diz o que está feito, como é v
 | Auditoria | Sem alteração; apagar só depois de 1 ano | Gatilhos no banco, com teste |
 | Erros | Sem stack trace nem mensagem interna | `server.error.include-message: never` |
 | Dependências | Dependabot semanal; `npm audit` e revisão de dependência no CI | CI |
+| Upload | Até 100 MB, assinatura `%PDF-` conferida, PDFBox recusa o resto; nome original não vai ao disco | `SourceUploadTest` |
+| Arquivo privado | PDF cifrado (AES-256-GCM, Tink), nome do arquivo como dado associado | `SourceUploadTest` lê o disco |
 
 ## Falta
 
-- Limite de tamanho e tipo de upload (fase 3, quando houver upload).
 - Rotação da chave do banco tem procedimento e teste; rotação de segredos SMTP e Google é manual.
 - Teste de intrusão por terceiro antes do lançamento (fase 9).
 - MFA. O plano não pede; vale considerar para contas de administração.

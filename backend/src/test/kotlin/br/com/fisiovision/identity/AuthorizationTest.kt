@@ -51,8 +51,8 @@ class AuthorizationTest(
         val student = newBrowser(mvc, json).apply {
             register("Aluno", "a-${UUID.randomUUID()}@exemplo.test", "frase comprida de aluno", mailbox)
         }
-        val admin = endpoints.filter { it.contains("/admin/") || it.contains("/editorial/") }
-        assertThat(admin).hasSizeGreaterThanOrEqualTo(20)
+        val admin = endpoints.filter { it.contains("/admin/") }
+        assertThat(admin).hasSizeGreaterThanOrEqualTo(15)
         assertSoftly { soft -> admin.forEach { soft.assertThat(call(student, it)).`as`(it).isEqualTo(403) } }
     }
 

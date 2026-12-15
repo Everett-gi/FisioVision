@@ -44,4 +44,3 @@ O app não pede dado de paciente. O aviso pede que ninguém registre. Casos clí
 
 - Quem é o controlador e o encarregado (DPO).
 - Revisão jurídica do aviso.
-- Se a instituição de ensino terá papel de controladora ou operadora quando houver turmas.
