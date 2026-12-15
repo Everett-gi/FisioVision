@@ -1,6 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { Link, Outlet, useNavigate, useRouterState } from '@tanstack/react-router'
-import { Box, House, LibraryBig, LogIn, ShieldCheck, UserRound } from 'lucide-react'
+import { Box, House, Layers, LibraryBig, LogIn, ShieldCheck, UserRound } from 'lucide-react'
 import { useEffect, useRef } from 'react'
 import { api, meQuery, noticeQuery, sessionEvents, unwrap } from '../api/client'
 import ui from './parts.module.css'
@@ -8,12 +8,16 @@ import css from './Shell.module.css'
 
 const PLACES = [
   { to: '/', label: 'Início', Icon: House },
+  { to: '/estudar', label: 'Estudar', Icon: Layers },
   { to: '/laboratorio', label: 'Laboratório 3D', Icon: Box },
   { to: '/acervo', label: 'Acervo', Icon: LibraryBig },
 ] as const
 
 const TITLES: Record<string, string> = {
   '/': 'Início',
+  '/estudar': 'Estudar',
+  '/estudar/sessao': 'Revisão',
+  '/estudar/progresso': 'Seu progresso',
   '/laboratorio': 'Laboratório 3D',
   '/acervo': 'Acervo',
   '/entrar': 'Entrar',
@@ -22,6 +26,7 @@ const TITLES: Record<string, string> = {
   '/admin': 'Administração',
   '/admin/conteudo': 'Conteúdo',
   '/admin/fontes': 'Fontes',
+  '/admin/cartoes': 'Cartões',
   '/privacidade': 'Aviso de privacidade',
 }
 

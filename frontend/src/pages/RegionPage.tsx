@@ -1,6 +1,6 @@
 import { useQuery } from '@tanstack/react-query'
 import { Link, useParams } from '@tanstack/react-router'
-import { Box } from 'lucide-react'
+import { Box, Layers } from 'lucide-react'
 import { useEffect } from 'react'
 import { type Concept, catalogQuery, regionsQuery } from '../api/client'
 import { ConceptName, Notice, Skeleton } from '../ui/parts'
@@ -54,6 +54,9 @@ export function RegionPage() {
             className={ui.button}
           >
             <Box size={18} aria-hidden="true" /> Abrir em 3D
+          </Link>
+          <Link to="/estudar" search={{ regiao: regionId }} className={css.studyLink}>
+            <Layers size={18} aria-hidden="true" /> Revisar cartões desta região
           </Link>
         </header>
         <Structures title="Ossos" concepts={bones} regionId={regionId} layers="skeleton" />

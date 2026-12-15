@@ -45,7 +45,11 @@ test('da região do corpo até a fonte que cita a estrutura', async ({ page }) =
   const detail = page.getByRole('region', { name: 'Estrutura escolhida' })
   await expect(detail.getByRole('heading')).toHaveText('Deltoide')
   await expect(detail.getByText('Aguarda revisão')).toBeVisible()
-  await detail.getByRole('link', { name: /aula 6, p\. 28/ }).click()
+  // A primeira citação é a do nome; se houver ficha publicada, as dos campos vêm depois.
+  await detail
+    .getByRole('link', { name: /aula 6, p\. 28/ })
+    .first()
+    .click()
   await expect(page).toHaveURL(/acervo#aula-6-morfofisiologia$/)
 })
 

@@ -84,6 +84,42 @@ class SourceUploadTest(
     }
 
     @Test
+    fun `PDF só citado na carga inicial é guardado quando o dono envia o mesmo arquivo`() {
+        val admin = admin()
+        val source = "demo-${UUID.randomUUID().toString().take(8)}"
+        admin.post(
+            "/api/v1/admin/content/sources",
+            mapOf("id" to source, "type" to "AULA", "title" to "DEMO — aula citada", "rights" to "NAO_INFORMADO"),
+        )
+        val pdf = demoPdf(listOf("DEMO pagina um"), listOf("DEMO pagina dois"))
+        val sha = java.util.HexFormat.of().formatHex(java.security.MessageDigest.getInstance("SHA-256").digest(pdf))
+        // Como `content/fontes.json` faz com os PDFs reais: hash e páginas, sem o arquivo.
+        db.execute(
+            "insert into source_file (sha256, source_id, file_name, page_count, pages_without_text) values (?, ?, ?, 2, 0)",
+            sha,
+            source,
+            "Aula original.pdf",
+        )
+
+        val upload = admin.upload("/api/v1/admin/content/sources/$source/file", "aula.pdf", pdf)
+        assertThat(upload.status).`as`(upload.contentAsString).isEqualTo(200)
+        assertThat(db.fetchValue("select storage_id from source_file where sha256 = ?", sha)).isNotNull()
+        assertThat(
+            db.fetchValue("select file_name from source_file where sha256 = ?", sha),
+        ).isEqualTo("Aula original.pdf")
+        assertThat(
+            json.readTree(
+                admin.get("/api/v1/admin/content/sources/$source/pages/2").contentAsString,
+            )["text"].asString(),
+        ).contains("DEMO pagina dois")
+
+        val again = admin.upload("/api/v1/admin/content/sources/$source/file", "de-novo.pdf", pdf)
+        assertThat(json.readTree(again.contentAsString)["code"].asString()).isEqualTo("ARQUIVO_JA_CADASTRADO")
+        val other = admin.upload("/api/v1/admin/content/sources/guia-aparelho-locomotor/file", "aula.pdf", pdf)
+        assertThat(json.readTree(other.contentAsString)["code"].asString()).isEqualTo("ARQUIVO_JA_CADASTRADO")
+    }
+
+    @Test
     fun `arquivo que não é PDF é recusado mesmo com nome e tipo de PDF`() {
         val admin = admin()
         val response = admin.upload(
@@ -126,7 +162,7 @@ class SourceUploadTest(
         admin.upload("/api/v1/admin/content/sources/$source/file", "aula.pdf", pdf)
         val concept = "muscles--pronador-redondo"
         val original = db.fetchOne("select name_pt_source, name_pt_page from anatomy_concept where id = ?", concept)!!
-        db.execute("delete from content_item where concept_id = ?", concept)
+        db.forgetFicha(concept)
         db.execute("update anatomy_concept set name_pt_source = ?, name_pt_page = 2 where id = ?", source, concept)
         try {
             val report = json.readTree(
@@ -149,7 +185,7 @@ class SourceUploadTest(
             )
             assertThat(again["alreadyHadFicha"].asInt()).isEqualTo(1)
         } finally {
-            db.execute("delete from content_item where concept_id = ?", concept)
+            db.forgetFicha(concept)
             db.execute(
                 "update anatomy_concept set name_pt_source = ?, name_pt_page = ? where id = ?",
                 original[0],

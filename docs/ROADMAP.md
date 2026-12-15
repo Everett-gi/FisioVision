@@ -5,11 +5,11 @@ Cada fase entrega algo que funciona de ponta a ponta. Uma fase só começa quand
 | Fase | Entrega | Estado |
 |---|---|---|
 | 0 | Análise, decisões, provas técnicas | pronta, menos OAuth e PDF |
-| 1 | Fundação, design, laboratório 3D, acervo | pronta, menos o teste em Docker |
+| 1 | Fundação, design, laboratório 3D, acervo | pronta |
 | 2 | Contas, papéis, auditoria, privacidade | pronta, menos Apple |
 | 3 | Fontes, PDFs e fichas conferidas pelo dono | pronta |
-| 4 | Flashcards com repetição espaçada | próxima |
-| 5 | Questionários e simulados | |
+| 4 | Flashcards com repetição espaçada | pronta, menos os cartões de escala |
+| 5 | Questionários e simulados | próxima |
 | 6 | PDFs com marcações, vídeos | |
 | 7 | Mapas mentais e linha do tempo | |
 | 8 | Casos clínicos e protocolos | |
@@ -40,6 +40,22 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 **Fase 9.** Verificação pelo OWASP ASVS nível 2, restauração ensaiada em servidor, teste de carga com o número de alunos esperado, aviso de privacidade com revisão jurídica.
 
 ## Registro
+
+### 15/12/2026, fase 4
+
+Feito: cartões que nascem das fichas publicadas, um por campo (origem, inserção, ação, inervação), em rascunho até você conferir e publicar na tela Cartões. O cartão não guarda texto: a resposta é o campo da ficha publicada, com a fonte e a página dela, e corrigir a ficha corrige o cartão. Sessão de estudo no computador e no celular: tenta lembrar, mostra a resposta com a fonte, abre o laboratório 3D na estrutura do cartão, e você responde Errei, Difícil, Bom ou Fácil (teclas 1 a 4, espaço mostra a resposta). Cada botão diz quando o cartão volta. Filtros por região, assunto e tipo de cartão. Limites diários de novos e de revisões. Página de progresso: respostas por dia, lembrança por região, estruturas mais difíceis, sessões. Ao publicar versão nova de ficha, você escolhe se a edição muda o que se estuda (o cartão volta a ser novo para todos) ou se é só correção (cada um mantém o progresso).
+
+O agendador é o FSRS-6, portado da implementação de referência (ADR-0005). A biblioteca Java oficial foi descartada: diverge da referência em parâmetros, espalhamento e reaprendizado.
+
+Corrigido da fase 3: o envio do PDF de uma aula era recusado como "arquivo já cadastrado", porque a carga inicial registra o hash dos PDFs do acervo. Agora o envio completa esse registro. Sem isso, a extração das aulas nunca rodaria.
+
+Verificado: 67 testes de backend (mais 1 que só roda com os PDFs reais), 10 de unidade no frontend e 58 de navegador (computador e celular, axe sem violação). Entre eles: 5.085 revisões iguais às da referência em Python; a mesma resposta enviada duas vezes conta uma; seis envios simultâneos gravam um; o estado guardado é igual ao recalculado do histórico; edição de ficha mantém o progresso e mudança de conteúdo recomeça o cartão sem apagar o histórico; o dia vira às 4h no fuso da conta, inclusive com horário de verão; aluno só vê o próprio estudo, e a exportação da LGPD traz as respostas.
+
+Verificado com os PDFs reais, num banco temporário de teste (`RealSourcesCheck`, roda só com `-Dfontes=../Fontes`): as aulas 5 a 7 geram 70 rascunhos de ficha; 51 têm pelo menos um campo lido, e 19 ficam vazios ou incompletos para preencher à mão (as 10 da aula 5, de músculos da face, todas pedem ajuste). Publicadas as 51, viram 189 cartões em rascunho, todos com fonte e página. O roadmap previa cerca de 64 músculos; chegam lá quando você completar os rascunhos vazios. A aula 4 não tem músculo com nome citado.
+
+Não verificado: uso por uma turma real; desempenho com milhares de cartões (a fila monta a lista inteira a cada pedido, o que vai bem com algumas centenas); leitor de tela com uma pessoa usando.
+
+Falta: cartões da Escala de Rangos (goniometria) e da escala de Daniels. Nenhuma fonte do acervo trata delas: "amplitude de movimento" aparece de passagem no e-book (p. 84) e no guia (p. 78), e goniometria e Daniels não aparecem. Precisa de uma fonte com a escala, e de um tipo de cartão de pergunta livre, que entra junto.
 
 ### 15/12/2026, fase 3 e mudança de produto
 

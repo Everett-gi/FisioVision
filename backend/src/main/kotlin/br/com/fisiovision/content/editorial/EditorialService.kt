@@ -2,6 +2,7 @@ package br.com.fisiovision.content.editorial
 
 import br.com.fisiovision.audit.AuditAction
 import br.com.fisiovision.audit.AuditLog
+import br.com.fisiovision.content.cards.CardService
 import br.com.fisiovision.platform.persistence.schema.tables.records.ContentVersionRecord
 import br.com.fisiovision.platform.toDb
 import br.com.fisiovision.platform.web.ApiException
@@ -18,7 +19,12 @@ import java.time.Clock
  */
 @Service
 @Transactional
-class EditorialService(private val store: EditorialStore, private val audit: AuditLog, private val clock: Clock) {
+class EditorialService(
+    private val store: EditorialStore,
+    private val cards: CardService,
+    private val audit: AuditLog,
+    private val clock: Clock,
+) {
     fun createFicha(conceptId: String, actorId: String): ItemView {
         if (!store.conceptExists(
                 conceptId,
@@ -60,12 +66,20 @@ class EditorialService(private val store: EditorialStore, private val audit: Aud
         return store.item(itemId)!!
     }
 
-    /** Publicar é a conferência do dono: o rascunho só vai ao ar com fonte e página em cada campo. */
-    fun publish(itemId: String, actorId: String) {
+    /**
+     * Publicar é a conferência do dono: o rascunho só vai ao ar com fonte e página em cada campo.
+     * Campo novo ganha cartão em rascunho. Com [contentChange], os cartões dos campos que mudaram voltam a
+     * ser novos para quem estuda; sem ele (correção de texto), cada um mantém o progresso.
+     */
+    fun publish(itemId: String, actorId: String, contentChange: Boolean = false) {
         val version = open(itemId, VersionState.RASCUNHO, "Só rascunho pode ser publicado.")
-        requireSourced(store.fields(version), store.item(itemId)!!.open!!.references)
+        val after = store.fields(version)
+        requireSourced(after, store.item(itemId)!!.open!!.references)
+        val before = store.publishedVersion(itemId)?.let(store::fields).orEmpty()
         store.publish(itemId, version.number, actorId)
-        audit.record(AuditAction.CONTEUDO_PUBLICADO, actorId, itemId, detail = "versão ${version.number}")
+        cards.fichaPublished(itemId, before, after, contentChange, actorId)
+        val detail = "versão ${version.number}" + if (contentChange) ", mudança de conteúdo" else ""
+        audit.record(AuditAction.CONTEUDO_PUBLICADO, actorId, itemId, detail = detail)
     }
 
     fun archive(itemId: String, actorId: String) {

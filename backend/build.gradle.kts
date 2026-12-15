@@ -2,6 +2,7 @@ import org.flywaydb.core.Flyway
 import org.jooq.codegen.GenerationTool
 import org.jooq.meta.jaxb.Configuration as JooqConfiguration
 import org.jooq.meta.jaxb.Database
+import org.jooq.meta.jaxb.ForcedType
 import org.jooq.meta.jaxb.Generate
 import org.jooq.meta.jaxb.Generator
 import org.jooq.meta.jaxb.Jdbc
@@ -104,7 +105,9 @@ val generateJooq = tasks.register("generateJooq") {
                         .withName("org.jooq.codegen.KotlinGenerator")
                         .withDatabase(
                             Database().withName("org.jooq.meta.sqlite.SQLiteDatabase")
-                                .withExcludes("flyway_schema_history|sqlite_.*"),
+                                .withExcludes("flyway_schema_history|sqlite_.*")
+                                // REAL do SQLite tem 8 bytes; o padrão do jOOQ (Float) perderia casas da estabilidade.
+                                .withForcedTypes(ForcedType().withName("DOUBLE").withIncludeTypes("REAL")),
                         )
                         .withGenerate(
                             Generate().withKotlinNotNullRecordAttributes(true)
@@ -130,6 +133,8 @@ tasks.withType<Test>().configureEach {
     jvmArgs("--enable-native-access=ALL-UNNAMED")
     systemProperty("fisiovision.repo-root", layout.projectDirectory.dir("..").asFile.path)
     systemProperty("fisiovision.update-contract", providers.systemProperty("updateContract").getOrElse("false"))
+    // Pasta com os PDFs reais, para a conferência local `RealSourcesCheck`. Sem ela, o teste não roda.
+    providers.systemProperty("fontes").orNull?.let { systemProperty("fontes", file(it).absolutePath) }
     inputs.files(layout.projectDirectory.file("../frontend/openapi.json"))
     inputs.dir(layout.projectDirectory.dir("../content")).withPathSensitivity(PathSensitivity.RELATIVE)
 }

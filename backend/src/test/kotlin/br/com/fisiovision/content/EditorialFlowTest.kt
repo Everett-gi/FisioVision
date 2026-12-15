@@ -35,7 +35,7 @@ class EditorialFlowTest(private val mvc: MockMvc, private val json: JsonMapper, 
     fun `rascunho só vai ao ar com fonte em cada campo, e a versão nova não tira a antiga do ar antes da hora`() {
         val owner = owner()
         val concept = "muscles--braquial"
-        db.execute("delete from content_item where concept_id = ?", concept)
+        db.forgetFicha(concept)
 
         val id = owner.post("$base/fichas", mapOf("conceptId" to concept)).body()["id"].asString()
         val draft = mapOf(
@@ -84,7 +84,7 @@ class EditorialFlowTest(private val mvc: MockMvc, private val json: JsonMapper, 
     fun `página citada precisa existir na fonte`() {
         val owner = owner()
         val concept = "muscles--deltoide"
-        db.execute("delete from content_item where concept_id = ?", concept)
+        db.forgetFicha(concept)
         val id = owner.post("$base/fichas", mapOf("conceptId" to concept)).body()["id"].asString()
         val response = owner.put(
             "$base/items/$id/draft",
