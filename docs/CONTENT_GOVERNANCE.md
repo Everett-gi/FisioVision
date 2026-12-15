@@ -9,6 +9,7 @@
 5. Editar o que está no ar cria versão nova; a anterior fica no ar até a nova ser publicada. Reimportar o catálogo não desfaz nome conferido.
 6. Conteúdo de demonstração leva a marca `DEMO — NÃO É CONTEÚDO ACADÊMICO VALIDADO`. Hoje não há nenhum.
 7. Arquivo de terceiro não vai para o git nem é servido pelo app sem autorização.
+8. Cartão nasce em rascunho de uma ficha publicada e só entra no estudo quando o dono publica. A resposta do cartão é o texto da ficha publicada, com a fonte e a página dela: corrigir a ficha corrige o cartão.
 
 Estados: rascunho, em revisão, aprovado, publicado, arquivado.
 
@@ -28,4 +29,14 @@ Em Administração → Fontes: "Nova fonte", preencha os dados e envie o PDF. O 
 
 Para fonte de aula com músculos descritos em "Origem:", "Inserção:", "Ação:" e "Inervação:", use "Extrair rascunhos de ficha". Cada rascunho cita a página de onde saiu. Página com dois músculos vira rascunho vazio, para preencher à mão.
 
-`content/fontes.json` é só a carga inicial: depois dela, o que vale é o que foi editado na tela.
+`content/fontes.json` é só a carga inicial: depois dela, o que vale é o que foi editado na tela. Ela registra o hash dos PDFs do acervo sem guardar o arquivo; enviar o mesmo PDF pela tela completa esse registro, e as citações continuam valendo.
+
+## Cartões
+
+Publicar uma ficha cria, em Administração → Cartões, um rascunho para cada campo preenchido (origem, inserção, ação, inervação). A observação não vira cartão. Fichas publicadas antes disso ganham os seus com "Gerar cartões das fichas publicadas".
+
+Na aba "A conferir", marque os cartões e publique. Cartão cuja ficha saiu do ar, ou perdeu o campo, some do estudo sozinho e aparece com aviso.
+
+Ao publicar uma versão nova de ficha, há a opção "Esta edição muda o que se estuda". Deixe desmarcada para correção de digitação: cada aluno mantém o progresso. Marque quando o conteúdo mudou de fato: os cartões dos campos alterados voltam a ser novos para todos, e o histórico antigo fica guardado.
+
+Escalas de avaliação (como a amplitude de movimento por goniometria e a escala de força de Daniels) ainda não têm cartão: precisam de página citada numa fonte do acervo, e de um tipo de cartão de pergunta livre, que não existe ainda.

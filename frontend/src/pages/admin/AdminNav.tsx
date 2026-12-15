@@ -19,9 +19,13 @@ export function AdminNav() {
   const can = useAdmin()
   const links = [
     can.content && { to: '/admin/conteudo', label: 'Conteúdo' },
+    can.content && { to: '/admin/cartoes', label: 'Cartões' },
     can.content && { to: '/admin/fontes', label: 'Fontes' },
     (can.people || can.audit) && { to: '/admin', label: 'Pessoas e auditoria' },
-  ].filter(Boolean) as { to: '/admin' | '/admin/conteudo' | '/admin/fontes'; label: string }[]
+  ].filter(Boolean) as {
+    to: '/admin' | '/admin/conteudo' | '/admin/cartoes' | '/admin/fontes'
+    label: string
+  }[]
   return (
     <nav aria-label="Administração" className={css.tabs}>
       {links.map(({ to, label }) => (

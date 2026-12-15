@@ -22,6 +22,15 @@ export type Reference = Schemas['Reference']
 export type PublishedFicha = Schemas['PublishedView']
 export type VersionState = Schemas['VersionView']['state']
 export type AuditPage = Schemas['AuditPage']
+export type StudyCard = Schemas['StudyCard']
+export type NextCard = Schemas['NextCard']
+export type DueInfo = Schemas['DueInfo']
+export type CardField = Schemas['StudyCard']['field']
+export type Rating = Schemas['AnswerPreview']['rating']
+export type StudyOverview = Schemas['StudyOverview']
+export type StudyStats = Schemas['StudyStats']
+export type CardView = Schemas['CardView']
+export type CardSource = Schemas['CardSource']
 
 export class ApiError extends Error {
   constructor(
@@ -160,5 +169,40 @@ export const fichaQuery = (conceptId: string) =>
       return unwrap(result)
     },
   })
+
+/** Filtros do estudo, com os nomes que vão na URL. */
+export interface StudySearch {
+  regiao?: string
+  tema?: string
+  tipo?: CardField
+}
+
+const studyQuery = (search: StudySearch) => ({
+  regiao: search.regiao,
+  tema: search.tema,
+  tipo: search.tipo,
+})
+
+export const overviewQuery = (search: StudySearch) =>
+  queryOptions({
+    queryKey: ['study', 'overview', search],
+    queryFn: async ({ signal }) =>
+      unwrap(await api.GET('/api/v1/study/overview', { params: { query: studyQuery(search) }, signal })),
+  })
+
+export const nextCardQuery = (search: StudySearch) =>
+  queryOptions({
+    queryKey: ['study', 'next', search],
+    // A fila muda a cada resposta; nada de cache.
+    staleTime: 0,
+    gcTime: 0,
+    queryFn: async ({ signal }) =>
+      unwrap(await api.GET('/api/v1/study/next', { params: { query: studyQuery(search) }, signal })),
+  })
+
+export const statsQuery = queryOptions({
+  queryKey: ['study', 'stats'],
+  queryFn: async ({ signal }) => unwrap(await api.GET('/api/v1/study/stats', { signal })),
+})
 
 export const modelUrl = (model: Model) => `/api/v1/anatomy/models/${model.id}/${model.version}.glb`

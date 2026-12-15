@@ -2,7 +2,7 @@
 
 Plataforma de estudos de Fisioterapia em que cada informação mostra a fonte e a página de onde saiu.
 
-Fases 0 a 3 do [roadmap](docs/ROADMAP.md) prontas. Funcionam hoje:
+Fases 0 a 4 do [roadmap](docs/ROADMAP.md) prontas. Funcionam hoje:
 
 - laboratório 3D com ossos, músculos e articulações: 723 estruturas, 161 com nome em português citado;
 - navegação pelas quatro regiões do corpo;
@@ -10,9 +10,10 @@ Fases 0 a 3 do [roadmap](docs/ROADMAP.md) prontas. Funcionam hoje:
 - banco SQLite cifrado, com backup automático conferido;
 - contas: cadastro com confirmação por e-mail, login Google, aparelhos conectados, papéis, auditoria;
 - privacidade: aviso versionado, exportação e exclusão de dados;
-- conteúdo: você cadastra as fontes, envia os PDFs (guardados cifrados), o app extrai rascunhos de ficha com a página citada, e você confere e publica. Só o que foi publicado aparece para quem estuda.
+- conteúdo: você cadastra as fontes, envia os PDFs (guardados cifrados), o app extrai rascunhos de ficha com a página citada, e você confere e publica. Só o que foi publicado aparece para quem estuda;
+- cartões: cada ficha publicada vira cartões de origem, inserção, ação e inervação, que você confere antes de irem ao ar. O aluno estuda com repetição espaçada (FSRS), vê a fonte de cada resposta e abre a estrutura no laboratório 3D.
 
-Flashcards, questionários, vídeos, PDFs, casos e protocolos ainda não existem.
+Questionários, vídeos, PDFs anotados, casos e protocolos ainda não existem.
 
 ## Rodar no computador
 
@@ -66,6 +67,18 @@ cd frontend; npx playwright install chromium; npm run e2e
 
 Mudou a API? `.\gradlew.bat test -DupdateContract=true` regrava `frontend/openapi.json`, e `npm run api` regrava os tipos. O CI falha se um dos dois ficar para trás.
 
+Com os PDFs em `Fontes/`, dá para conferir a extração e os cartões com os arquivos reais, num banco temporário (nada vai para o repositório):
+
+```powershell
+cd backend; .\gradlew.bat test --tests '*RealSourcesCheck' -Dfontes=../Fontes
+```
+
+O agendador é comparado com a implementação de referência do FSRS. Para gerar a bateria de novo (precisa de `uv`):
+
+```powershell
+uv run --no-project --with fsrs==6.3.4 python tools/fsrs/gerar_vetores.py
+```
+
 ## Pastas
 
 | Pasta | O que tem |
@@ -74,6 +87,7 @@ Mudou a API? `.\gradlew.bat test -DupdateContract=true` regrava `frontend/openap
 | `frontend/` | React, Vite, three.js |
 | `content/` | Taxonomia, fontes e catálogo 3D. É dado: muda sem mexer em código |
 | `tools/anatomia/` | Monta o catálogo 3D e procura os termos nas fontes |
+| `tools/fsrs/` | Gera a bateria que compara o agendador com a referência do FSRS |
 | `deploy/` | Caddy: HTTPS, cabeçalhos de segurança, arquivos do site |
 | `docs/` | Análise, arquitetura, design, segurança, LGPD, governança, operação e decisões (`adr/`) |
 | `Fontes/` | Material de estudo. Fica só na sua máquina, fora do git |

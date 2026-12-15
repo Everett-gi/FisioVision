@@ -20,6 +20,86 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/admin/content/cards": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/content/cards/generate": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["generate"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/content/cards/publish": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["publish_1"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/content/cards/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["card"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/content/cards/{id}/archive": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["archive_1"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/admin/content/fichas": {
         parameters: {
             query?: never;
@@ -708,6 +788,86 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/study/next": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["next"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/study/overview": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["overview"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/study/reviews": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["review"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/study/settings": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["settings"];
+        put: operations["saveSettings"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/study/stats": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["stats"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
 }
 export type webhooks = Record<string, never>;
 export interface components {
@@ -743,9 +903,15 @@ export interface components {
             /** @enum {string} */
             side: "ESQUERDO" | "DIREITO" | "MEDIANO";
         };
+        AnswerPreview: {
+            /** @enum {string} */
+            rating: "ERREI" | "DIFICIL" | "BOM" | "FACIL";
+            /** Format: int64 */
+            seconds: number;
+        };
         AuditEventView: {
             /** @enum {string} */
-            action: "CONTA_CRIADA" | "EMAIL_CONFIRMADO" | "EMAIL_TROCADO" | "LOGIN" | "LOGOUT" | "SESSAO_ENCERRADA" | "REFRESH_REUTILIZADO" | "SENHA_TROCADA" | "SENHA_REDEFINIDA" | "PROVEDOR_VINCULADO" | "PROVEDOR_DESVINCULADO" | "DADOS_EXPORTADOS" | "CONTA_EXCLUIDA" | "PAPEIS_ALTERADOS" | "CONTA_BLOQUEADA" | "CONTA_REATIVADA" | "AUDITORIA_CONSULTADA" | "FONTE_CRIADA" | "FONTE_ALTERADA" | "ARQUIVO_ENVIADO" | "RASCUNHOS_EXTRAIDOS" | "CONTEUDO_CRIADO" | "CONTEUDO_EDITADO" | "CONTEUDO_ENVIADO" | "CONTEUDO_DEVOLVIDO" | "CONTEUDO_APROVADO" | "CONTEUDO_PUBLICADO" | "CONTEUDO_ARQUIVADO" | "CONTEUDO_DESCARTADO";
+            action: "CONTA_CRIADA" | "EMAIL_CONFIRMADO" | "EMAIL_TROCADO" | "LOGIN" | "LOGOUT" | "SESSAO_ENCERRADA" | "REFRESH_REUTILIZADO" | "SENHA_TROCADA" | "SENHA_REDEFINIDA" | "PROVEDOR_VINCULADO" | "PROVEDOR_DESVINCULADO" | "DADOS_EXPORTADOS" | "CONTA_EXCLUIDA" | "PAPEIS_ALTERADOS" | "CONTA_BLOQUEADA" | "CONTA_REATIVADA" | "AUDITORIA_CONSULTADA" | "FONTE_CRIADA" | "FONTE_ALTERADA" | "ARQUIVO_ENVIADO" | "RASCUNHOS_EXTRAIDOS" | "CONTEUDO_CRIADO" | "CONTEUDO_EDITADO" | "CONTEUDO_ENVIADO" | "CONTEUDO_DEVOLVIDO" | "CONTEUDO_APROVADO" | "CONTEUDO_PUBLICADO" | "CONTEUDO_ARQUIVADO" | "CONTEUDO_DESCARTADO" | "CARTOES_GERADOS" | "CARTAO_PUBLICADO" | "CARTAO_ARQUIVADO";
             actorId?: string | null;
             at: string;
             detail?: string | null;
@@ -762,6 +928,33 @@ export interface components {
         AuthOptions: {
             providers: string[];
             registrationOpen: boolean;
+        };
+        CardSource: {
+            /** Format: int32 */
+            pageEnd: number;
+            /** Format: int32 */
+            pageStart: number;
+            sourceId: string;
+            title: string;
+        };
+        CardView: {
+            answer?: string | null;
+            conceptId: string;
+            /** Format: int32 */
+            contentRevision: number;
+            /** @enum {string} */
+            field: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO";
+            id: string;
+            itemId: string;
+            publishedAt?: string | null;
+            question: string;
+            ready: boolean;
+            regionId?: string | null;
+            sources: components["schemas"]["CardSource"][];
+            /** @enum {string} */
+            state: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
+            structure: components["schemas"]["StructureName"];
+            topicIds: string[];
         };
         ChangeEmailRequest: {
             /** Format: email */
@@ -784,11 +977,36 @@ export interface components {
             password: string;
             token: string;
         };
+        DayActivity: {
+            /** Format: int32 */
+            answers: number;
+            day: string;
+            /** Format: int32 */
+            newCards: number;
+            /** Format: int64 */
+            studyMs: number;
+        };
+        DayCount: {
+            /** Format: int32 */
+            cards: number;
+            day: string;
+        };
         DraftRequest: {
             fields: {
                 [key: string]: string;
             };
             references: components["schemas"]["Reference"][];
+        };
+        DueInfo: {
+            dueAt?: string | null;
+            /** @enum {string} */
+            kind: "NOVO" | "APRENDENDO" | "REVISAO" | "REAPRENDENDO";
+            /** Format: int64 */
+            overdueDays: number;
+            /** Format: int32 */
+            step?: number | null;
+            /** Format: int32 */
+            steps?: number | null;
         };
         EmailRequest: {
             /** Format: email */
@@ -800,6 +1018,31 @@ export interface components {
             /** Format: int32 */
             created: number;
             needsManualWork: string[];
+        };
+        FieldOption: {
+            /** Format: int32 */
+            cards: number;
+            /** @enum {string} */
+            field: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO";
+        };
+        FilterOptions: {
+            fields: components["schemas"]["FieldOption"][];
+            regions: components["schemas"]["Option"][];
+            topics: components["schemas"]["Option"][];
+        };
+        GenerationReport: {
+            /** Format: int32 */
+            created: number;
+            /** Format: int32 */
+            existing: number;
+        };
+        HardStructure: {
+            /** Format: int32 */
+            answers: number;
+            conceptId: string;
+            /** Format: int32 */
+            forgotten: number;
+            structure: components["schemas"]["StructureName"];
         };
         ItemSummary: {
             archived: boolean;
@@ -849,6 +1092,15 @@ export interface components {
         NewFicha: {
             conceptId: string;
         };
+        NextCard: {
+            answers: components["schemas"]["AnswerPreview"][];
+            card?: components["schemas"]["StudyCard"] | null;
+            counts: components["schemas"]["QueueCounts"];
+            due?: components["schemas"]["DueInfo"] | null;
+            nextAt?: string | null;
+            /** Format: int32 */
+            ordinal?: number | null;
+        };
         NoticeSection: {
             items: string[];
             title: string;
@@ -860,12 +1112,27 @@ export interface components {
             sections: components["schemas"]["NoticeSection"][];
             version: string;
         };
+        Option: {
+            /** Format: int32 */
+            cards: number;
+            id: string;
+        };
         PasswordConfirmation: {
             password?: string | null;
         };
         ProfileRequest: {
             name: string;
             timezone: string;
+        };
+        PublishCards: {
+            ids: string[];
+        };
+        PublishRequest: {
+            contentChange?: boolean;
+        };
+        PublishedCount: {
+            /** Format: int32 */
+            published: number;
         };
         PublishedView: {
             conceptId: string;
@@ -877,6 +1144,14 @@ export interface components {
             publishedAt: string;
             references: components["schemas"]["Reference"][];
         };
+        QueueCounts: {
+            /** Format: int32 */
+            learning: number;
+            /** Format: int32 */
+            new: number;
+            /** Format: int32 */
+            review: number;
+        };
         Reference: {
             field: string;
             /** Format: int32 */
@@ -884,6 +1159,13 @@ export interface components {
             /** Format: int32 */
             pageStart: number;
             sourceId: string;
+        };
+        RegionRecall: {
+            /** Format: int32 */
+            recalled: number;
+            regionId: string;
+            /** Format: int32 */
+            reviews: number;
         };
         RegisterRequest: {
             /** Format: email */
@@ -896,6 +1178,29 @@ export interface components {
             password: string;
             token: string;
         };
+        ReviewOutcome: {
+            cardId: string;
+            dueAt: string;
+            id: string;
+            /** Format: int64 */
+            intervalSeconds: number;
+            /** @enum {string} */
+            phase: "APRENDENDO" | "REVISAO" | "REAPRENDENDO";
+            /** @enum {string} */
+            rating: "ERREI" | "DIFICIL" | "BOM" | "FACIL";
+            repeated: boolean;
+        };
+        ReviewRequest: {
+            cardId: string;
+            /** Format: int64 */
+            durationMs?: number | null;
+            id: string;
+            /** Format: int32 */
+            ordinal: number;
+            /** @enum {string} */
+            rating: "ERREI" | "DIFICIL" | "BOM" | "FACIL";
+            sessionId: string;
+        };
         RoleView: {
             description: string;
             id: string;
@@ -903,12 +1208,35 @@ export interface components {
         RolesRequest: {
             roles: string[];
         };
+        SessionSummary: {
+            /** Format: int32 */
+            again: number;
+            /** Format: int32 */
+            answers: number;
+            /** Format: int32 */
+            easy: number;
+            endedAt: string;
+            /** Format: int32 */
+            good: number;
+            /** Format: int32 */
+            hard: number;
+            id: string;
+            startedAt: string;
+            /** Format: int64 */
+            studyMs: number;
+        };
         SessionView: {
             createdAt: string;
             current: boolean;
             device: string;
             id: string;
             lastUsedAt: string;
+        };
+        SettingsRequest: {
+            /** Format: int32 */
+            newPerDay: number;
+            /** Format: int32 */
+            reviewsPerDay: number;
         };
         SourceForm: {
             authors?: string | null;
@@ -962,6 +1290,57 @@ export interface components {
         StatusRequest: {
             /** @enum {string} */
             status: "ATIVA" | "BLOQUEADA";
+        };
+        StructureName: {
+            lang: string;
+            text: string;
+        };
+        StudyCard: {
+            answer: string;
+            conceptId: string;
+            /** Format: int32 */
+            contentRevision: number;
+            /** @enum {string} */
+            field: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO";
+            id: string;
+            question: string;
+            regionId?: string | null;
+            sources: components["schemas"]["CardSource"][];
+            structure: components["schemas"]["StructureName"];
+            topicIds: string[];
+        };
+        StudyOverview: {
+            /** Format: int32 */
+            answeredToday: number;
+            counts: components["schemas"]["QueueCounts"];
+            forecast: components["schemas"]["DayCount"][];
+            /** Format: int32 */
+            newToday: number;
+            nextAt?: string | null;
+            options: components["schemas"]["FilterOptions"];
+            /** Format: int32 */
+            reviewsToday: number;
+            /** Format: int32 */
+            seen: number;
+            settings: components["schemas"]["StudySettings"];
+            /** Format: int32 */
+            total: number;
+        };
+        StudySettings: {
+            /** Format: int32 */
+            newPerDay: number;
+            /** Format: int32 */
+            reviewsPerDay: number;
+        };
+        StudyStats: {
+            days: components["schemas"]["DayActivity"][];
+            /** Format: int32 */
+            dueNow: number;
+            hardest: components["schemas"]["HardStructure"][];
+            /** Format: int32 */
+            overdue: number;
+            regions: components["schemas"]["RegionRecall"][];
+            sessions: components["schemas"]["SessionSummary"][];
         };
         TaxonomyNodeView: {
             children: components["schemas"]["TaxonomyNodeView"][];
@@ -1039,6 +1418,114 @@ export interface operations {
                 content: {
                     "*/*": components["schemas"]["AuditPage"];
                 };
+            };
+        };
+    };
+    list: {
+        parameters: {
+            query?: {
+                state?: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CardView"][];
+                };
+            };
+        };
+    };
+    generate: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["GenerationReport"];
+                };
+            };
+        };
+    };
+    publish_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PublishCards"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PublishedCount"];
+                };
+            };
+        };
+    };
+    card: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CardView"];
+                };
+            };
+        };
+    };
+    archive_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
             };
         };
     };
@@ -1185,7 +1672,11 @@ export interface operations {
             };
             cookie?: never;
         };
-        requestBody?: never;
+        requestBody?: {
+            content: {
+                "application/json": components["schemas"]["PublishRequest"];
+            };
+        };
         responses: {
             /** @description No Content */
             204: {
@@ -2006,6 +2497,142 @@ export interface operations {
                 };
                 content: {
                     "*/*": components["schemas"]["SourceView"];
+                };
+            };
+        };
+    };
+    next: {
+        parameters: {
+            query?: {
+                regiao?: string;
+                tema?: string;
+                tipo?: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["NextCard"];
+                };
+            };
+        };
+    };
+    overview: {
+        parameters: {
+            query?: {
+                regiao?: string;
+                tema?: string;
+                tipo?: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["StudyOverview"];
+                };
+            };
+        };
+    };
+    review: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ReviewRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ReviewOutcome"];
+                };
+            };
+        };
+    };
+    settings: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["StudySettings"];
+                };
+            };
+        };
+    };
+    saveSettings: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SettingsRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["StudySettings"];
+                };
+            };
+        };
+    };
+    stats: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["StudyStats"];
                 };
             };
         };

@@ -57,8 +57,12 @@ export function HomePage() {
       </section>
 
       <p className={css.status}>
-        Dá para explorar a anatomia em 3D, ler as fichas já revisadas e consultar o acervo. Flashcards e
-        questionários ainda não existem aqui.
+        Dá para{' '}
+        <Link to="/estudar" search={{}}>
+          revisar cartões
+        </Link>
+        , explorar a anatomia em 3D, ler as fichas já revisadas e consultar o acervo. Questionários ainda não
+        existem aqui.
       </p>
     </div>
   )

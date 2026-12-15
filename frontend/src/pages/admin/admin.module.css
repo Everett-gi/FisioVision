@@ -218,3 +218,66 @@
 .citeLine {
   display: block;
 }
+
+/* Cartões */
+
+.bulk {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-panel);
+  background: var(--panel-2);
+}
+
+.check {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: var(--tap);
+}
+
+.check input,
+.cardRow > input {
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  accent-color: var(--tape);
+}
+
+.cards {
+  display: grid;
+  border-block-start: 1px solid var(--line);
+}
+
+.cardRow {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--space-3);
+  padding-block: var(--space-3);
+  border-block-end: 1px solid var(--line);
+}
+
+.cardRow > input {
+  margin-block-start: 0.2rem;
+}
+
+.cardRow > div {
+  display: grid;
+  gap: var(--space-1);
+  grid-column: 2;
+}
+
+.cardTitle {
+  color: var(--ink-2);
+}
+
+.cardTitle strong {
+  color: var(--ink);
+}
+
+.cardMeta {
+  color: var(--ink-2);
+}
+
+.warning {
+  color: var(--review-ink);
+  font-weight: 600;
+}

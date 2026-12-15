@@ -39,6 +39,9 @@ enum class AuditAction {
     CONTEUDO_PUBLICADO,
     CONTEUDO_ARQUIVADO,
     CONTEUDO_DESCARTADO,
+    CARTOES_GERADOS,
+    CARTAO_PUBLICADO,
+    CARTAO_ARQUIVADO,
 }
 
 data class AuditEventView(

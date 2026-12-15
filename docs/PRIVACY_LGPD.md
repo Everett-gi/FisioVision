@@ -12,6 +12,8 @@ Texto mostrado ao usuário: `content/aviso-privacidade.json`. Ele está marcado 
 | Fuso horário | Virada do dia de estudo | V | Enquanto a conta existir |
 | Trilha de auditoria | Segurança e prestação de contas | IX | 1 ano, sem nome nem e-mail |
 | Aviso lido (versão e data) | Prova de transparência | IX | Enquanto a conta existir |
+| Respostas aos cartões (data, avaliação, tempo no cartão, sessão) e agendamento | Marcar a próxima revisão e mostrar o progresso | V | Enquanto a conta existir |
+| Limites diários de estudo | Montar a fila do dia | V | Enquanto a conta existir |
 
 IP não é gravado no banco. Ele vive só na memória, para o limite de tentativas, e some em 1 hora.
 
@@ -27,6 +29,8 @@ Não há consentimento a pedir hoje: não existe finalidade opcional (nada de ma
 | Portabilidade | O mesmo JSON do acesso |
 | Revogar consentimento | Não se aplica hoje |
 | Demais pedidos | Contato do controlador, no aviso |
+
+Ninguém além da própria pessoa vê as respostas dela: nenhum endpoint de estudo recebe identificador de outra conta, e a administração não tem tela de desempenho individual. O aviso passou à versão `2026-12-15.2` para listar o histórico de estudo.
 
 Garantia contra esquecimento: `AdminAndPrivacyTest` lê o schema do banco e falha se alguma tabela ligada a uma conta não apagar junto com ela ou não entrar na exportação.
 

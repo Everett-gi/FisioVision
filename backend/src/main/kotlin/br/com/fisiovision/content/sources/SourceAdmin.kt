@@ -82,31 +82,66 @@ class SourceAdmin(
 
     /**
      * O PDF chega num arquivo temporário. Daqui: hash, leitura, cópia cifrada, texto no banco.
-     * Mesmo arquivo de novo (mesmo hash) é recusado; arquivo novo de uma fonte conta como versão nova.
+     * Arquivo novo de uma fonte conta como versão nova. Mesmo arquivo já guardado é recusado.
+     *
+     * A carga inicial (`content/fontes.json`) registra o hash dos PDFs do acervo sem guardar o arquivo,
+     * que não pode ir para o repositório. Quando o dono envia esse mesmo PDF, o registro é completado:
+     * as citações já feitas continuam apontando para ele.
      */
     fun upload(sourceId: String, file: Path, actorId: String): UploadResult {
         if (!transactions.execute { db.fetchExists(SOURCE, SOURCE.ID.eq(sourceId)) }) {
             throw NotFoundException("FONTE_NAO_ENCONTRADA", "Esta fonte não existe no acervo.")
         }
         val sha256 = sha256(file)
-        if (transactions.execute { db.fetchExists(SOURCE_FILE, SOURCE_FILE.SHA256.eq(sha256)) }) {
-            throw ApiException(HttpStatus.CONFLICT, "ARQUIVO_JA_CADASTRADO", "Este mesmo arquivo já está no acervo.")
+        val known = transactions.execute {
+            db.select(SOURCE_FILE.SOURCE_ID, SOURCE_FILE.STORAGE_ID).from(SOURCE_FILE)
+                .where(SOURCE_FILE.SHA256.eq(sha256)).fetchOne()
+        }
+        if (known != null && known[SOURCE_FILE.STORAGE_ID] != null) {
+            throw ApiException(
+                HttpStatus.CONFLICT,
+                "ARQUIVO_JA_CADASTRADO",
+                "Este mesmo arquivo já está guardado no acervo.",
+            )
+        }
+        if (known != null && known[SOURCE_FILE.SOURCE_ID] != sourceId) {
+            throw ApiException(
+                HttpStatus.CONFLICT,
+                "ARQUIVO_DE_OUTRA_FONTE",
+                "Este arquivo está cadastrado na fonte ${known[SOURCE_FILE.SOURCE_ID]}. Envie por ela.",
+            )
         }
         val facts = PdfInspector.inspect(file)
         val storageId = vault.store(file)
         try {
             transactions.executeWithoutResult {
-                db.insertInto(SOURCE_FILE)
-                    .set(SOURCE_FILE.SHA256, sha256)
-                    .set(SOURCE_FILE.SOURCE_ID, sourceId)
-                    .set(SOURCE_FILE.FILE_NAME, "$sourceId.pdf")
+                if (known == null) {
+                    db.insertInto(SOURCE_FILE)
+                        .set(SOURCE_FILE.SHA256, sha256)
+                        .set(SOURCE_FILE.SOURCE_ID, sourceId)
+                        .set(SOURCE_FILE.FILE_NAME, "$sourceId.pdf")
+                        .set(SOURCE_FILE.PAGE_COUNT, facts.pages.size)
+                        .set(SOURCE_FILE.PAGES_WITHOUT_TEXT, facts.pagesWithoutText)
+                        .set(SOURCE_FILE.REGISTERED_AT, clock.instant().toDb())
+                        .execute()
+                }
+                // A contagem de páginas passa a ser a lida do arquivo, não a declarada na carga inicial.
+                val stored = db.update(SOURCE_FILE)
                     .set(SOURCE_FILE.PAGE_COUNT, facts.pages.size)
                     .set(SOURCE_FILE.PAGES_WITHOUT_TEXT, facts.pagesWithoutText)
-                    .set(SOURCE_FILE.REGISTERED_AT, clock.instant().toDb())
                     .set(SOURCE_FILE.STORAGE_ID, storageId)
                     .set(SOURCE_FILE.BYTE_SIZE, Files.size(file).toInt())
                     .set(SOURCE_FILE.UPLOADED_BY, actorId)
+                    .where(SOURCE_FILE.SHA256.eq(sha256), SOURCE_FILE.STORAGE_ID.isNull)
                     .execute()
+                // Outro envio do mesmo arquivo terminou primeiro.
+                if (stored == 0) {
+                    throw ApiException(
+                        HttpStatus.CONFLICT,
+                        "ARQUIVO_JA_CADASTRADO",
+                        "Este mesmo arquivo já está guardado no acervo.",
+                    )
+                }
                 facts.pages.forEachIndexed { index, text ->
                     db.insertInto(SOURCE_PAGE).values(sha256, index + 1, text.trim()).execute()
                 }

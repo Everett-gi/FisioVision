@@ -117,6 +117,7 @@ function Draft(props: { item: ItemView; version: VersionView; onFocus: (r: Refer
   const sources = useQuery(sourcesQuery)
   const [fields, setFields] = useState<Record<string, string>>(version.fields)
   const [refs, setRefs] = useState<Reference[]>(version.references)
+  const [contentChange, setContentChange] = useState(false)
   useEffect(() => {
     setFields(version.fields)
     setRefs(version.references)
@@ -135,12 +136,16 @@ function Draft(props: { item: ItemView; version: VersionView; onFocus: (r: Refer
   const refresh = async () => {
     await client.invalidateQueries({ queryKey: ['content'] })
     await client.invalidateQueries({ queryKey: ['ficha'] })
+    await client.invalidateQueries({ queryKey: ['study'] })
   }
   const publish = useMutation({
     mutationFn: async () => {
       if (dirty) await save.mutateAsync()
       unwrap(
-        await api.POST('/api/v1/admin/content/items/{id}/publish', { params: { path: { id: item.id } } }),
+        await api.POST('/api/v1/admin/content/items/{id}/publish', {
+          params: { path: { id: item.id } },
+          body: { contentChange },
+        }),
       )
     },
     onSuccess: refresh,
@@ -258,6 +263,19 @@ function Draft(props: { item: ItemView; version: VersionView; onFocus: (r: Refer
           </div>
         </div>
       ))}
+      {item.published && (
+        <label className={ad.check}>
+          <input
+            type="checkbox"
+            checked={contentChange}
+            onChange={(e) => setContentChange(e.target.checked)}
+          />
+          <span>
+            Esta edição muda o que se estuda. Os cartões dos campos alterados voltam a ser novos para todos; o
+            histórico fica guardado. Deixe desmarcado para correção de digitação.
+          </span>
+        </label>
+      )}
       <FormError message={message(save.error) ?? message(publish.error) ?? message(discard.error)} />
       <div className={css.actions}>
         <button type="submit" className={css.secondary} disabled={save.isPending || !dirty}>

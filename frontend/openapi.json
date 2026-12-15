@@ -104,10 +104,24 @@
         "required" : [ "id", "modelId", "nodeName", "side" ],
         "type" : "object"
       },
+      "AnswerPreview" : {
+        "properties" : {
+          "rating" : {
+            "enum" : [ "ERREI", "DIFICIL", "BOM", "FACIL" ],
+            "type" : "string"
+          },
+          "seconds" : {
+            "format" : "int64",
+            "type" : "integer"
+          }
+        },
+        "required" : [ "rating", "seconds" ],
+        "type" : "object"
+      },
       "AuditEventView" : {
         "properties" : {
           "action" : {
-            "enum" : [ "CONTA_CRIADA", "EMAIL_CONFIRMADO", "EMAIL_TROCADO", "LOGIN", "LOGOUT", "SESSAO_ENCERRADA", "REFRESH_REUTILIZADO", "SENHA_TROCADA", "SENHA_REDEFINIDA", "PROVEDOR_VINCULADO", "PROVEDOR_DESVINCULADO", "DADOS_EXPORTADOS", "CONTA_EXCLUIDA", "PAPEIS_ALTERADOS", "CONTA_BLOQUEADA", "CONTA_REATIVADA", "AUDITORIA_CONSULTADA", "FONTE_CRIADA", "FONTE_ALTERADA", "ARQUIVO_ENVIADO", "RASCUNHOS_EXTRAIDOS", "CONTEUDO_CRIADO", "CONTEUDO_EDITADO", "CONTEUDO_ENVIADO", "CONTEUDO_DEVOLVIDO", "CONTEUDO_APROVADO", "CONTEUDO_PUBLICADO", "CONTEUDO_ARQUIVADO", "CONTEUDO_DESCARTADO" ],
+            "enum" : [ "CONTA_CRIADA", "EMAIL_CONFIRMADO", "EMAIL_TROCADO", "LOGIN", "LOGOUT", "SESSAO_ENCERRADA", "REFRESH_REUTILIZADO", "SENHA_TROCADA", "SENHA_REDEFINIDA", "PROVEDOR_VINCULADO", "PROVEDOR_DESVINCULADO", "DADOS_EXPORTADOS", "CONTA_EXCLUIDA", "PAPEIS_ALTERADOS", "CONTA_BLOQUEADA", "CONTA_REATIVADA", "AUDITORIA_CONSULTADA", "FONTE_CRIADA", "FONTE_ALTERADA", "ARQUIVO_ENVIADO", "RASCUNHOS_EXTRAIDOS", "CONTEUDO_CRIADO", "CONTEUDO_EDITADO", "CONTEUDO_ENVIADO", "CONTEUDO_DEVOLVIDO", "CONTEUDO_APROVADO", "CONTEUDO_PUBLICADO", "CONTEUDO_ARQUIVADO", "CONTEUDO_DESCARTADO", "CARTOES_GERADOS", "CARTAO_PUBLICADO", "CARTAO_ARQUIVADO" ],
             "type" : "string"
           },
           "actorId" : {
@@ -162,6 +176,83 @@
           }
         },
         "required" : [ "providers", "registrationOpen" ],
+        "type" : "object"
+      },
+      "CardSource" : {
+        "properties" : {
+          "pageEnd" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "pageStart" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "sourceId" : {
+            "type" : "string"
+          },
+          "title" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "pageEnd", "pageStart", "sourceId", "title" ],
+        "type" : "object"
+      },
+      "CardView" : {
+        "properties" : {
+          "answer" : {
+            "type" : [ "string", "null" ]
+          },
+          "conceptId" : {
+            "type" : "string"
+          },
+          "contentRevision" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "field" : {
+            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO" ],
+            "type" : "string"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "itemId" : {
+            "type" : "string"
+          },
+          "publishedAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "question" : {
+            "type" : "string"
+          },
+          "ready" : {
+            "type" : "boolean"
+          },
+          "regionId" : {
+            "type" : [ "string", "null" ]
+          },
+          "sources" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CardSource"
+            },
+            "type" : "array"
+          },
+          "state" : {
+            "enum" : [ "RASCUNHO", "PUBLICADO", "ARQUIVADO" ],
+            "type" : "string"
+          },
+          "structure" : {
+            "$ref" : "#/components/schemas/StructureName"
+          },
+          "topicIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "conceptId", "contentRevision", "field", "id", "itemId", "question", "ready", "sources", "state", "structure", "topicIds" ],
         "type" : "object"
       },
       "ChangeEmailRequest" : {
@@ -233,6 +324,40 @@
         "required" : [ "password", "token" ],
         "type" : "object"
       },
+      "DayActivity" : {
+        "properties" : {
+          "answers" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "day" : {
+            "type" : "string"
+          },
+          "newCards" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "studyMs" : {
+            "format" : "int64",
+            "type" : "integer"
+          }
+        },
+        "required" : [ "answers", "day", "newCards", "studyMs" ],
+        "type" : "object"
+      },
+      "DayCount" : {
+        "properties" : {
+          "cards" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "day" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "cards", "day" ],
+        "type" : "object"
+      },
       "DraftRequest" : {
         "properties" : {
           "fields" : {
@@ -249,6 +374,31 @@
           }
         },
         "required" : [ "fields", "references" ],
+        "type" : "object"
+      },
+      "DueInfo" : {
+        "properties" : {
+          "dueAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "kind" : {
+            "enum" : [ "NOVO", "APRENDENDO", "REVISAO", "REAPRENDENDO" ],
+            "type" : "string"
+          },
+          "overdueDays" : {
+            "format" : "int64",
+            "type" : "integer"
+          },
+          "step" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "steps" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          }
+        },
+        "required" : [ "kind", "overdueDays" ],
         "type" : "object"
       },
       "EmailRequest" : {
@@ -281,6 +431,78 @@
           }
         },
         "required" : [ "alreadyHadFicha", "created", "needsManualWork" ],
+        "type" : "object"
+      },
+      "FieldOption" : {
+        "properties" : {
+          "cards" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "field" : {
+            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO" ],
+            "type" : "string"
+          }
+        },
+        "required" : [ "cards", "field" ],
+        "type" : "object"
+      },
+      "FilterOptions" : {
+        "properties" : {
+          "fields" : {
+            "items" : {
+              "$ref" : "#/components/schemas/FieldOption"
+            },
+            "type" : "array"
+          },
+          "regions" : {
+            "items" : {
+              "$ref" : "#/components/schemas/Option"
+            },
+            "type" : "array"
+          },
+          "topics" : {
+            "items" : {
+              "$ref" : "#/components/schemas/Option"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "fields", "regions", "topics" ],
+        "type" : "object"
+      },
+      "GenerationReport" : {
+        "properties" : {
+          "created" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "existing" : {
+            "format" : "int32",
+            "type" : "integer"
+          }
+        },
+        "required" : [ "created", "existing" ],
+        "type" : "object"
+      },
+      "HardStructure" : {
+        "properties" : {
+          "answers" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "conceptId" : {
+            "type" : "string"
+          },
+          "forgotten" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "structure" : {
+            "$ref" : "#/components/schemas/StructureName"
+          }
+        },
+        "required" : [ "answers", "conceptId", "forgotten", "structure" ],
         "type" : "object"
       },
       "ItemSummary" : {
@@ -440,6 +662,42 @@
         "required" : [ "conceptId" ],
         "type" : "object"
       },
+      "NextCard" : {
+        "properties" : {
+          "answers" : {
+            "items" : {
+              "$ref" : "#/components/schemas/AnswerPreview"
+            },
+            "type" : "array"
+          },
+          "card" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/StudyCard"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "counts" : {
+            "$ref" : "#/components/schemas/QueueCounts"
+          },
+          "due" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/DueInfo"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "nextAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "ordinal" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          }
+        },
+        "required" : [ "answers", "counts" ],
+        "type" : "object"
+      },
       "NoticeSection" : {
         "properties" : {
           "items" : {
@@ -479,6 +737,19 @@
         "required" : [ "contact", "controller", "reviewedByLawyer", "sections", "version" ],
         "type" : "object"
       },
+      "Option" : {
+        "properties" : {
+          "cards" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "id" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "cards", "id" ],
+        "type" : "object"
+      },
       "PasswordConfirmation" : {
         "properties" : {
           "password" : {
@@ -503,6 +774,38 @@
           }
         },
         "required" : [ "name", "timezone" ],
+        "type" : "object"
+      },
+      "PublishCards" : {
+        "properties" : {
+          "ids" : {
+            "items" : {
+              "type" : "string"
+            },
+            "maxItems" : 2000,
+            "minItems" : 0,
+            "type" : "array"
+          }
+        },
+        "required" : [ "ids" ],
+        "type" : "object"
+      },
+      "PublishRequest" : {
+        "properties" : {
+          "contentChange" : {
+            "type" : "boolean"
+          }
+        },
+        "type" : "object"
+      },
+      "PublishedCount" : {
+        "properties" : {
+          "published" : {
+            "format" : "int32",
+            "type" : "integer"
+          }
+        },
+        "required" : [ "published" ],
         "type" : "object"
       },
       "PublishedView" : {
@@ -533,6 +836,24 @@
         "required" : [ "conceptId", "fields", "number", "publishedAt", "references" ],
         "type" : "object"
       },
+      "QueueCounts" : {
+        "properties" : {
+          "learning" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "new" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "review" : {
+            "format" : "int32",
+            "type" : "integer"
+          }
+        },
+        "required" : [ "learning", "new", "review" ],
+        "type" : "object"
+      },
       "Reference" : {
         "properties" : {
           "field" : {
@@ -551,6 +872,23 @@
           }
         },
         "required" : [ "field", "pageEnd", "pageStart", "sourceId" ],
+        "type" : "object"
+      },
+      "RegionRecall" : {
+        "properties" : {
+          "recalled" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "regionId" : {
+            "type" : "string"
+          },
+          "reviews" : {
+            "format" : "int32",
+            "type" : "integer"
+          }
+        },
+        "required" : [ "recalled", "regionId", "reviews" ],
         "type" : "object"
       },
       "RegisterRequest" : {
@@ -595,6 +933,69 @@
         "required" : [ "password", "token" ],
         "type" : "object"
       },
+      "ReviewOutcome" : {
+        "properties" : {
+          "cardId" : {
+            "type" : "string"
+          },
+          "dueAt" : {
+            "type" : "string"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "intervalSeconds" : {
+            "format" : "int64",
+            "type" : "integer"
+          },
+          "phase" : {
+            "enum" : [ "APRENDENDO", "REVISAO", "REAPRENDENDO" ],
+            "type" : "string"
+          },
+          "rating" : {
+            "enum" : [ "ERREI", "DIFICIL", "BOM", "FACIL" ],
+            "type" : "string"
+          },
+          "repeated" : {
+            "type" : "boolean"
+          }
+        },
+        "required" : [ "cardId", "dueAt", "id", "intervalSeconds", "phase", "rating", "repeated" ],
+        "type" : "object"
+      },
+      "ReviewRequest" : {
+        "properties" : {
+          "cardId" : {
+            "maxLength" : 64,
+            "minLength" : 0,
+            "type" : "string"
+          },
+          "durationMs" : {
+            "format" : "int64",
+            "minimum" : 0,
+            "type" : [ "integer", "null" ]
+          },
+          "id" : {
+            "pattern" : "^[A-Za-z0-9-]{8,64}$",
+            "type" : "string"
+          },
+          "ordinal" : {
+            "format" : "int32",
+            "minimum" : 1,
+            "type" : "integer"
+          },
+          "rating" : {
+            "enum" : [ "ERREI", "DIFICIL", "BOM", "FACIL" ],
+            "type" : "string"
+          },
+          "sessionId" : {
+            "pattern" : "^[A-Za-z0-9-]{8,64}$",
+            "type" : "string"
+          }
+        },
+        "required" : [ "cardId", "id", "ordinal", "rating", "sessionId" ],
+        "type" : "object"
+      },
       "RoleView" : {
         "properties" : {
           "description" : {
@@ -620,6 +1021,45 @@
         "required" : [ "roles" ],
         "type" : "object"
       },
+      "SessionSummary" : {
+        "properties" : {
+          "again" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "answers" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "easy" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "endedAt" : {
+            "type" : "string"
+          },
+          "good" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "hard" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "startedAt" : {
+            "type" : "string"
+          },
+          "studyMs" : {
+            "format" : "int64",
+            "type" : "integer"
+          }
+        },
+        "required" : [ "again", "answers", "easy", "endedAt", "good", "hard", "id", "startedAt", "studyMs" ],
+        "type" : "object"
+      },
       "SessionView" : {
         "properties" : {
           "createdAt" : {
@@ -639,6 +1079,24 @@
           }
         },
         "required" : [ "createdAt", "current", "device", "id", "lastUsedAt" ],
+        "type" : "object"
+      },
+      "SettingsRequest" : {
+        "properties" : {
+          "newPerDay" : {
+            "format" : "int32",
+            "maximum" : 200,
+            "minimum" : 0,
+            "type" : "integer"
+          },
+          "reviewsPerDay" : {
+            "format" : "int32",
+            "maximum" : 2000,
+            "minimum" : 10,
+            "type" : "integer"
+          }
+        },
+        "required" : [ "newPerDay", "reviewsPerDay" ],
         "type" : "object"
       },
       "SourceForm" : {
@@ -800,6 +1258,158 @@
           }
         },
         "required" : [ "status" ],
+        "type" : "object"
+      },
+      "StructureName" : {
+        "properties" : {
+          "lang" : {
+            "type" : "string"
+          },
+          "text" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "lang", "text" ],
+        "type" : "object"
+      },
+      "StudyCard" : {
+        "properties" : {
+          "answer" : {
+            "type" : "string"
+          },
+          "conceptId" : {
+            "type" : "string"
+          },
+          "contentRevision" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "field" : {
+            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO" ],
+            "type" : "string"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "question" : {
+            "type" : "string"
+          },
+          "regionId" : {
+            "type" : [ "string", "null" ]
+          },
+          "sources" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CardSource"
+            },
+            "type" : "array"
+          },
+          "structure" : {
+            "$ref" : "#/components/schemas/StructureName"
+          },
+          "topicIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "answer", "conceptId", "contentRevision", "field", "id", "question", "sources", "structure", "topicIds" ],
+        "type" : "object"
+      },
+      "StudyOverview" : {
+        "properties" : {
+          "answeredToday" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "counts" : {
+            "$ref" : "#/components/schemas/QueueCounts"
+          },
+          "forecast" : {
+            "items" : {
+              "$ref" : "#/components/schemas/DayCount"
+            },
+            "type" : "array"
+          },
+          "newToday" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "nextAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "options" : {
+            "$ref" : "#/components/schemas/FilterOptions"
+          },
+          "reviewsToday" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "seen" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "settings" : {
+            "$ref" : "#/components/schemas/StudySettings"
+          },
+          "total" : {
+            "format" : "int32",
+            "type" : "integer"
+          }
+        },
+        "required" : [ "answeredToday", "counts", "forecast", "newToday", "options", "reviewsToday", "seen", "settings", "total" ],
+        "type" : "object"
+      },
+      "StudySettings" : {
+        "properties" : {
+          "newPerDay" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "reviewsPerDay" : {
+            "format" : "int32",
+            "type" : "integer"
+          }
+        },
+        "required" : [ "newPerDay", "reviewsPerDay" ],
+        "type" : "object"
+      },
+      "StudyStats" : {
+        "properties" : {
+          "days" : {
+            "items" : {
+              "$ref" : "#/components/schemas/DayActivity"
+            },
+            "type" : "array"
+          },
+          "dueNow" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "hardest" : {
+            "items" : {
+              "$ref" : "#/components/schemas/HardStructure"
+            },
+            "type" : "array"
+          },
+          "overdue" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "regions" : {
+            "items" : {
+              "$ref" : "#/components/schemas/RegionRecall"
+            },
+            "type" : "array"
+          },
+          "sessions" : {
+            "items" : {
+              "$ref" : "#/components/schemas/SessionSummary"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "days", "dueNow", "hardest", "overdue", "regions", "sessions" ],
         "type" : "object"
       },
       "TaxonomyNodeView" : {
@@ -980,6 +1590,127 @@
         "tags" : [ "admin-controller" ]
       }
     },
+    "/api/v1/admin/content/cards" : {
+      "get" : {
+        "operationId" : "list",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "state",
+          "required" : false,
+          "schema" : {
+            "enum" : [ "RASCUNHO", "PUBLICADO", "ARQUIVADO" ],
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/CardView"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "card-controller" ]
+      }
+    },
+    "/api/v1/admin/content/cards/generate" : {
+      "post" : {
+        "operationId" : "generate",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/GenerationReport"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "card-controller" ]
+      }
+    },
+    "/api/v1/admin/content/cards/publish" : {
+      "post" : {
+        "operationId" : "publish_1",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/PublishCards"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/PublishedCount"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "card-controller" ]
+      }
+    },
+    "/api/v1/admin/content/cards/{id}" : {
+      "get" : {
+        "operationId" : "card",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/CardView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "card-controller" ]
+      }
+    },
+    "/api/v1/admin/content/cards/{id}/archive" : {
+      "post" : {
+        "operationId" : "archive_1",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "card-controller" ]
+      }
+    },
     "/api/v1/admin/content/fichas" : {
       "post" : {
         "operationId" : "create",
@@ -1147,6 +1878,15 @@
             "type" : "string"
           }
         } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/PublishRequest"
+              }
+            }
+          }
+        },
         "responses" : {
           "204" : {
             "description" : "No Content"
@@ -2030,6 +2770,178 @@
           }
         },
         "tags" : [ "content-controller" ]
+      }
+    },
+    "/api/v1/study/next" : {
+      "get" : {
+        "operationId" : "next",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "regiao",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "tema",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "tipo",
+          "required" : false,
+          "schema" : {
+            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO" ],
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/NextCard"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "study-controller" ]
+      }
+    },
+    "/api/v1/study/overview" : {
+      "get" : {
+        "operationId" : "overview",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "regiao",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "tema",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "tipo",
+          "required" : false,
+          "schema" : {
+            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO" ],
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/StudyOverview"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "study-controller" ]
+      }
+    },
+    "/api/v1/study/reviews" : {
+      "post" : {
+        "operationId" : "review",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/ReviewRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ReviewOutcome"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "study-controller" ]
+      }
+    },
+    "/api/v1/study/settings" : {
+      "get" : {
+        "operationId" : "settings",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/StudySettings"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "study-controller" ]
+      },
+      "put" : {
+        "operationId" : "saveSettings",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/SettingsRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/StudySettings"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "study-controller" ]
+      }
+    },
+    "/api/v1/study/stats" : {
+      "get" : {
+        "operationId" : "stats",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/StudyStats"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "study-controller" ]
       }
     }
   },

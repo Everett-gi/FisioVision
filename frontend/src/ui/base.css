@@ -39,6 +39,8 @@ h3 {
   line-height: 1.2;
   font-weight: 700;
   text-wrap: balance;
+  /* Nome anatômico de uma palavra só ("Esternocleidomastoideo") quebra em vez de estourar a tela. */
+  overflow-wrap: anywhere;
 }
 
 h1 {

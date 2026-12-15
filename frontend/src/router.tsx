@@ -1,4 +1,5 @@
 import { createRootRoute, createRoute, createRouter, Link, lazyRouteComponent } from '@tanstack/react-router'
+import type { CardField, StudySearch } from './api/client'
 import { type LayerId, parseLayers } from './lab/anatomy'
 import { AccountPage } from './pages/account/AccountPage'
 import {
@@ -10,6 +11,7 @@ import {
   RegisterPage,
   ResetPasswordPage,
 } from './pages/account/AuthPages'
+import { CardsPage, type CardTab } from './pages/admin/CardsPage'
 import { ContentItemPage } from './pages/admin/ContentItemPage'
 import { ContentPage, type ContentTab } from './pages/admin/ContentPage'
 import { PeoplePage } from './pages/admin/PeoplePage'
@@ -17,6 +19,10 @@ import { SourcesPage } from './pages/admin/SourcesPage'
 import { HomePage } from './pages/HomePage'
 import { LibraryPage } from './pages/LibraryPage'
 import { RegionPage } from './pages/RegionPage'
+import { ProgressPage } from './study/ProgressPage'
+import { SessionPage } from './study/SessionPage'
+import { StudyPage } from './study/StudyPage'
+import { FIELDS } from './study/words'
 import { Notice } from './ui/parts'
 import { Shell } from './ui/Shell'
 
@@ -27,8 +33,15 @@ export interface LabSearch {
 }
 
 const CONTENT_TABS: ContentTab[] = ['CONFERIR', 'PUBLICADAS', 'ARQUIVADAS', 'TODAS']
+const CARD_TABS: CardTab[] = ['CONFERIR', 'NO_AR', 'ARQUIVADOS']
 
 const text = (value: unknown) => (typeof value === 'string' && value ? value : undefined)
+const studySearch = (search: Record<string, unknown>): StudySearch => ({
+  regiao: text(search.regiao),
+  tema: text(search.tema),
+  tipo: FIELDS.includes(search.tipo as CardField) ? (search.tipo as CardField) : undefined,
+})
+
 export const layersParam = (layers: LayerId[]) => parseLayers(layers.join(',')).join(',')
 
 const root = createRootRoute({
@@ -49,6 +62,19 @@ const routeTree = root.addChildren([
   createRoute({ getParentRoute: () => root, path: '/', component: HomePage }),
   createRoute({ getParentRoute: () => root, path: '/regioes/$regionId', component: RegionPage }),
   createRoute({ getParentRoute: () => root, path: '/acervo', component: LibraryPage }),
+  createRoute({
+    getParentRoute: () => root,
+    path: '/estudar',
+    component: StudyPage,
+    validateSearch: studySearch,
+  }),
+  createRoute({
+    getParentRoute: () => root,
+    path: '/estudar/sessao',
+    component: SessionPage,
+    validateSearch: studySearch,
+  }),
+  createRoute({ getParentRoute: () => root, path: '/estudar/progresso', component: ProgressPage }),
   createRoute({
     getParentRoute: () => root,
     path: '/entrar',
@@ -81,6 +107,14 @@ const routeTree = root.addChildren([
     }),
   }),
   createRoute({ getParentRoute: () => root, path: '/admin/fontes', component: SourcesPage }),
+  createRoute({
+    getParentRoute: () => root,
+    path: '/admin/cartoes',
+    component: CardsPage,
+    validateSearch: (search: Record<string, unknown>): { aba?: CardTab } => ({
+      aba: CARD_TABS.includes(search.aba as CardTab) ? (search.aba as CardTab) : undefined,
+    }),
+  }),
   createRoute({ getParentRoute: () => root, path: '/admin/conteudo/$itemId', component: ContentItemPage }),
   createRoute({
     getParentRoute: () => root,

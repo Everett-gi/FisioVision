@@ -34,6 +34,9 @@ data class NewFicha(@field:NotBlank @field:Size(max = 200) val conceptId: String
 
 data class DraftRequest(val fields: Map<String, String>, val references: List<Reference>)
 
+/** `contentChange`: a edição muda o que se estuda, e os cartões dos campos alterados voltam a ser novos. */
+data class PublishRequest(val contentChange: Boolean = false)
+
 data class SourcePage(val sourceId: String, val page: Int, val pageCount: Int, val text: String)
 
 /**
@@ -81,7 +84,8 @@ class EditorialController(
     @PostMapping("/items/{id}/publish")
     @PreAuthorize("hasAuthority('conteudo:publicar')")
     @ResponseStatus(HttpStatus.NO_CONTENT)
-    fun publish(user: CurrentUser, @PathVariable id: String) = service.publish(id, user.id)
+    fun publish(user: CurrentUser, @PathVariable id: String, @RequestBody(required = false) body: PublishRequest?) =
+        service.publish(id, user.id, body?.contentChange ?: false)
 
     @PostMapping("/items/{id}/archive")
     @PreAuthorize("hasAuthority('conteudo:publicar')")

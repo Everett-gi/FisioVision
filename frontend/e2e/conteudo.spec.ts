@@ -35,9 +35,12 @@ test('o dono escreve, confere e publica, e a ficha aparece no laboratório', asy
   await owner
     .getByLabel('Nova ficha: buscar estrutura sem ficha')
     .fill(info.project.name === 'celular' ? 'flexor' : 'extensor')
-  const first = owner.getByRole('region', { name: 'Nova ficha' }).getByRole('button').first()
-  const name = ((await first.textContent()) ?? '').replace('sem nome em português citado', '').trim()
-  await first.click()
+  const options = owner.getByRole('region', { name: 'Nova ficha' }).getByRole('button')
+  const name = ((await options.first().textContent()) ?? '')
+    .replace('sem nome em português citado', '')
+    .trim()
+  // A lista muda quando outro teste cria ficha ao mesmo tempo: clica pelo nome, não pela posição.
+  await options.filter({ hasText: name }).first().click()
   await expect(owner.getByRole('heading', { level: 1 })).toHaveText(name)
 
   // Publicar sem salvar: o texto digitado vai junto, e falta a fonte.
