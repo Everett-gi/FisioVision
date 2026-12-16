@@ -901,6 +901,53 @@
         "required" : [ "archived", "id", "kind" ],
         "type" : "object"
       },
+      "LibraryItem" : {
+        "properties" : {
+          "authors" : {
+            "type" : [ "string", "null" ]
+          },
+          "fileSha256" : {
+            "type" : "string"
+          },
+          "license" : {
+            "type" : [ "string", "null" ]
+          },
+          "marks" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "open" : {
+            "type" : "boolean"
+          },
+          "pageCount" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "pagesWithoutText" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "readingBasis" : {
+            "type" : [ "string", "null" ]
+          },
+          "rights" : {
+            "enum" : [ "RESERVADO", "LICENCA_ABERTA", "NAO_INFORMADO" ],
+            "type" : "string"
+          },
+          "sourceId" : {
+            "type" : "string"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "type" : {
+            "enum" : [ "LIVRO", "APOSTILA", "AULA", "ARTIGO", "DOCUMENTO", "MODELO_3D", "SITE" ],
+            "type" : "string"
+          }
+        },
+        "required" : [ "fileSha256", "marks", "open", "pageCount", "pagesWithoutText", "rights", "sourceId", "title", "type" ],
+        "type" : "object"
+      },
       "LinkStart" : {
         "properties" : {
           "redirect" : {
@@ -924,6 +971,109 @@
           }
         },
         "required" : [ "email", "password" ],
+        "type" : "object"
+      },
+      "MarkRequest" : {
+        "properties" : {
+          "color" : {
+            "enum" : [ "AMARELO", "VERDE", "AZUL", "ROSA" ],
+            "type" : [ "string", "null" ]
+          },
+          "endOffset" : {
+            "format" : "int32",
+            "minimum" : 1,
+            "type" : [ "integer", "null" ]
+          },
+          "kind" : {
+            "enum" : [ "DESTAQUE", "MARCADOR" ],
+            "type" : "string"
+          },
+          "note" : {
+            "maxLength" : 2000,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "page" : {
+            "format" : "int32",
+            "maximum" : 10000,
+            "minimum" : 1,
+            "type" : "integer"
+          },
+          "prefix" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "quote" : {
+            "maxLength" : 2000,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "startOffset" : {
+            "format" : "int32",
+            "minimum" : 0,
+            "type" : [ "integer", "null" ]
+          },
+          "suffix" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          }
+        },
+        "required" : [ "kind", "page" ],
+        "type" : "object"
+      },
+      "MarkView" : {
+        "properties" : {
+          "color" : {
+            "enum" : [ "AMARELO", "VERDE", "AZUL", "ROSA" ],
+            "type" : [ "string", "null" ]
+          },
+          "endOffset" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "fileSha256" : {
+            "type" : "string"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "kind" : {
+            "enum" : [ "DESTAQUE", "MARCADOR" ],
+            "type" : "string"
+          },
+          "note" : {
+            "type" : [ "string", "null" ]
+          },
+          "page" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "prefix" : {
+            "type" : [ "string", "null" ]
+          },
+          "quote" : {
+            "type" : [ "string", "null" ]
+          },
+          "sourceId" : {
+            "type" : "string"
+          },
+          "sourceTitle" : {
+            "type" : "string"
+          },
+          "startOffset" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "suffix" : {
+            "type" : [ "string", "null" ]
+          },
+          "updatedAt" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fileSha256", "id", "kind", "page", "sourceId", "sourceTitle", "updatedAt" ],
         "type" : "object"
       },
       "MatchPair" : {
@@ -1123,6 +1273,19 @@
           }
         },
         "required" : [ "cards", "id" ],
+        "type" : "object"
+      },
+      "PageMatch" : {
+        "properties" : {
+          "page" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "snippet" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "page", "snippet" ],
         "type" : "object"
       },
       "PasswordConfirmation" : {
@@ -1648,6 +1811,20 @@
         "required" : [ "questionIds", "title" ],
         "type" : "object"
       },
+      "ReadingRequest" : {
+        "properties" : {
+          "basis" : {
+            "maxLength" : 500,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "open" : {
+            "type" : "boolean"
+          }
+        },
+        "required" : [ "open" ],
+        "type" : "object"
+      },
       "Reference" : {
         "properties" : {
           "field" : {
@@ -1933,6 +2110,28 @@
         "required" : [ "newPerDay", "reviewsPerDay" ],
         "type" : "object"
       },
+      "ShelfSearch" : {
+        "properties" : {
+          "matches" : {
+            "items" : {
+              "$ref" : "#/components/schemas/PageMatch"
+            },
+            "type" : "array"
+          },
+          "pagesWithoutText" : {
+            "items" : {
+              "format" : "int32",
+              "type" : "integer"
+            },
+            "type" : "array"
+          },
+          "truncated" : {
+            "type" : "boolean"
+          }
+        },
+        "required" : [ "matches", "pagesWithoutText", "truncated" ],
+        "type" : "object"
+      },
       "SourceForm" : {
         "properties" : {
           "authors" : {
@@ -2062,6 +2261,12 @@
           "publisher" : {
             "type" : [ "string", "null" ]
           },
+          "readable" : {
+            "type" : "boolean"
+          },
+          "readingBasis" : {
+            "type" : [ "string", "null" ]
+          },
           "rights" : {
             "enum" : [ "RESERVADO", "LICENCA_ABERTA", "NAO_INFORMADO" ],
             "type" : "string"
@@ -2081,7 +2286,7 @@
             "type" : [ "integer", "null" ]
           }
         },
-        "required" : [ "fileStored", "id", "rights", "title", "type" ],
+        "required" : [ "fileStored", "id", "readable", "rights", "title", "type" ],
         "type" : "object"
       },
       "StartAttempt" : {
@@ -2709,7 +2914,7 @@
     },
     "/api/v1/admin/content/items" : {
       "get" : {
-        "operationId" : "items",
+        "operationId" : "items_1",
         "parameters" : [ {
           "in" : "query",
           "name" : "state",
@@ -2739,7 +2944,7 @@
     },
     "/api/v1/admin/content/items/{id}" : {
       "get" : {
-        "operationId" : "item",
+        "operationId" : "item_1",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3036,6 +3241,35 @@
               }
             },
             "description" : "OK"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/admin/content/sources/{id}/reading" : {
+      "put" : {
+        "operationId" : "reading",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/ReadingRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
           }
         },
         "tags" : [ "editorial-controller" ]
@@ -3812,6 +4046,254 @@
         "tags" : [ "published-content-controller" ]
       }
     },
+    "/api/v1/library" : {
+      "get" : {
+        "operationId" : "items",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/LibraryItem"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "library-controller" ]
+      }
+    },
+    "/api/v1/library/marks" : {
+      "get" : {
+        "operationId" : "allMarks",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "q",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "cor",
+          "required" : false,
+          "schema" : {
+            "enum" : [ "AMARELO", "VERDE", "AZUL", "ROSA" ],
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/MarkView"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "library-controller" ]
+      }
+    },
+    "/api/v1/library/{sourceId}" : {
+      "get" : {
+        "operationId" : "item",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "sourceId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/LibraryItem"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "library-controller" ]
+      }
+    },
+    "/api/v1/library/{sourceId}/file" : {
+      "get" : {
+        "operationId" : "file",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "sourceId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "header",
+          "name" : "Range",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "format" : "binary",
+                  "type" : "string"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "library-controller" ]
+      }
+    },
+    "/api/v1/library/{sourceId}/marks" : {
+      "get" : {
+        "operationId" : "marks",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "sourceId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/MarkView"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "library-controller" ]
+      }
+    },
+    "/api/v1/library/{sourceId}/marks/{id}" : {
+      "delete" : {
+        "operationId" : "delete",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "sourceId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "library-controller" ]
+      },
+      "put" : {
+        "operationId" : "save",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "sourceId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "pattern" : "^[A-Za-z0-9-]{8,64}$",
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/MarkRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/MarkView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "library-controller" ]
+      }
+    },
+    "/api/v1/library/{sourceId}/search" : {
+      "get" : {
+        "operationId" : "search",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "sourceId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "q",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ShelfSearch"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "library-controller" ]
+      }
+    },
     "/api/v1/me" : {
       "get" : {
         "operationId" : "me",
@@ -3832,7 +4314,7 @@
     },
     "/api/v1/me/delete" : {
       "post" : {
-        "operationId" : "delete",
+        "operationId" : "delete_1",
         "requestBody" : {
           "content" : {
             "application/json" : {

@@ -13,7 +13,8 @@ import tools.jackson.databind.json.JsonMapper
 class Browser(private val mvc: MockMvc, private val json: JsonMapper) {
     val cookies = mutableMapOf<String, String>()
 
-    fun get(path: String) = send(MockMvcRequestBuilders.get(path))
+    fun get(path: String, vararg headers: Pair<String, String>) =
+        send(MockMvcRequestBuilders.get(path).apply { headers.forEach { (name, value) -> header(name, value) } })
 
     fun post(path: String, body: Any? = null, csrf: Boolean = true) =
         send(MockMvcRequestBuilders.post(path), body, csrf)

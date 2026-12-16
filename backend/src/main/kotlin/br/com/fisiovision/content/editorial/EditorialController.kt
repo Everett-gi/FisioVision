@@ -37,6 +37,9 @@ data class DraftRequest(val fields: Map<String, String>, val references: List<Re
 /** `contentChange`: a edição muda o que se estuda, e os cartões dos campos alterados voltam a ser novos. */
 data class PublishRequest(val contentChange: Boolean = false)
 
+/** Liberar exige o motivo: licença aberta ou autorização de quem tem o direito. */
+data class ReadingRequest(val open: Boolean, @field:Size(max = 500) val basis: String?)
+
 data class SourcePage(val sourceId: String, val page: Int, val pageCount: Int, val text: String)
 
 /**
@@ -102,6 +105,12 @@ class EditorialController(
     @ResponseStatus(HttpStatus.NO_CONTENT)
     fun updateSource(user: CurrentUser, @PathVariable id: String, @Valid @RequestBody body: SourceForm) =
         sources.update(id, body, user.id)
+
+    @PutMapping("/sources/{id}/reading")
+    @PreAuthorize("hasAuthority('conteudo:publicar')")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    fun reading(user: CurrentUser, @PathVariable id: String, @Valid @RequestBody body: ReadingRequest) =
+        sources.setReading(id, body.open, body.basis, user.id)
 
     @PostMapping("/sources/{id}/file", consumes = [MediaType.MULTIPART_FORM_DATA_VALUE])
     @PreAuthorize("hasAuthority('conteudo:publicar')")
