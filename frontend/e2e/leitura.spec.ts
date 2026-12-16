@@ -84,13 +84,11 @@ test('o dono libera a leitura; o aluno destaca um trecho, que volta no lugar dep
   await owner.getByRole('button', { name: 'Salvar fonte' }).click()
   const row = owner.getByRole('listitem').filter({ hasText: `DEMO leitura ${id}` })
   await row.getByRole('button', { name: 'Editar e enviar PDF' }).click()
-  await row
-    .getByLabel('Enviar o PDF')
-    .setInputFiles({
-      name: 'demo.pdf',
-      mimeType: 'application/pdf',
-      buffer: demoPdf(`DEMO texto ${word} da pagina`),
-    })
+  await row.getByLabel('Enviar o PDF').setInputFiles({
+    name: 'demo.pdf',
+    mimeType: 'application/pdf',
+    buffer: demoPdf(`DEMO texto ${word} da pagina`),
+  })
   await row.getByRole('button', { name: 'Enviar', exact: true }).click()
   await expect(row.getByRole('heading', { name: 'PDF guardado' })).toBeVisible()
 

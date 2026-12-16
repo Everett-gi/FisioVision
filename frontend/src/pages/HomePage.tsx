@@ -65,7 +65,11 @@ export function HomePage() {
         <Link to="/questoes" search={{}}>
           responder questões
         </Link>
-        , explorar a anatomia em 3D, ler as fichas já revisadas e consultar o acervo.
+        , assistir aos{' '}
+        <Link to="/videos" search={{}}>
+          vídeos
+        </Link>
+        , explorar a anatomia em 3D, ler as fichas já revisadas e consultar o acervo e os PDFs liberados.
       </p>
     </div>
   )

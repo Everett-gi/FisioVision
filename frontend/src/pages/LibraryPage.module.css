@@ -68,3 +68,9 @@
   min-block-size: var(--tap);
   font-weight: 600;
 }
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}

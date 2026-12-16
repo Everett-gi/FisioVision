@@ -1,6 +1,6 @@
 import { useQuery } from '@tanstack/react-query'
 import { Link } from '@tanstack/react-router'
-import { BookOpen, Highlighter } from 'lucide-react'
+import { BookOpen, Clapperboard, Highlighter } from 'lucide-react'
 import { meQuery, type Source, sourcesQuery } from '../api/client'
 import { Notice, Skeleton } from '../ui/parts'
 import { useAdmin } from './admin/AdminNav'
@@ -40,9 +40,14 @@ export function LibraryPage() {
           De onde sai cada informação do app. Os PDFs com leitura liberada abrem aqui, com destaque e nota.
         </p>
         {me.data && (
-          <Link to="/acervo/marcacoes" search={{}} className={css.marksLink}>
-            <Highlighter size={18} aria-hidden="true" /> Suas marcações
-          </Link>
+          <p className={css.links}>
+            <Link to="/acervo/marcacoes" search={{}} className={css.marksLink}>
+              <Highlighter size={18} aria-hidden="true" /> Suas marcações
+            </Link>
+            <Link to="/videos" className={css.marksLink}>
+              <Clapperboard size={18} aria-hidden="true" /> Vídeos
+            </Link>
+          </p>
         )}
       </header>
       {sources.isPending && <Skeleton lines={8} label="Carregando o acervo" />}

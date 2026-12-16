@@ -31,7 +31,7 @@ export function ContentItemPage() {
 
   const { open, published, conceptName } = item.data
   return (
-    <div className={`${css.page} ${ad.page}`}>
+    <div className={ad.workspace}>
       <header>
         <p>
           <Link to="/admin/conteudo" search={{}}>

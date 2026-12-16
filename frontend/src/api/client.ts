@@ -51,6 +51,11 @@ export type LibraryItem = Schemas['LibraryItem']
 export type Mark = Schemas['MarkView']
 export type MarkColor = NonNullable<Schemas['MarkView']['color']>
 export type ShelfSearch = Schemas['ShelfSearch']
+export type VideoSummary = Schemas['VideoSummary']
+export type VideoView = Schemas['VideoView']
+export type VideoNote = Schemas['VideoNote']
+export type VideoAdminView = Schemas['VideoAdminView']
+export type VideoChapter = Schemas['VideoChapter']
 
 export class ApiError extends Error {
   constructor(
@@ -275,6 +280,18 @@ export const marksQuery = (sourceId: string) =>
     queryKey: ['library', 'marks', sourceId],
     queryFn: async ({ signal }) =>
       unwrap(await api.GET('/api/v1/library/{sourceId}/marks', { params: { path: { sourceId } }, signal })),
+  })
+
+export const videosQuery = queryOptions({
+  queryKey: ['videos'],
+  queryFn: async ({ signal }) => unwrap(await api.GET('/api/v1/videos', { signal })),
+})
+
+export const videoQuery = (id: string) =>
+  queryOptions({
+    queryKey: ['videos', id],
+    queryFn: async ({ signal }) =>
+      unwrap(await api.GET('/api/v1/videos/{id}', { params: { path: { id } }, signal })),
   })
 
 export const modelUrl = (model: Model) => `/api/v1/anatomy/models/${model.id}/${model.version}.glb`

@@ -19,6 +19,7 @@ import { QuestionEditPage } from './pages/admin/QuestionEditPage'
 import { QuestionsPage, type QuestionTab } from './pages/admin/QuestionsPage'
 import { QuizEditPage, QuizzesPage } from './pages/admin/QuizzesPage'
 import { SourcesPage } from './pages/admin/SourcesPage'
+import { VideoEditPage, VideosAdminPage } from './pages/admin/VideosAdminPage'
 import { HomePage } from './pages/HomePage'
 import { LibraryPage } from './pages/LibraryPage'
 import { RegionPage } from './pages/RegionPage'
@@ -34,6 +35,7 @@ import { StudyPage } from './study/StudyPage'
 import { FIELDS } from './study/words'
 import { Notice } from './ui/parts'
 import { Shell } from './ui/Shell'
+import { VideoPage, VideosPage } from './video/VideoPages'
 
 export interface LabSearch {
   regiao?: string
@@ -177,6 +179,10 @@ const routeTree = root.addChildren([
   }),
   createRoute({ getParentRoute: () => root, path: '/admin/simulados', component: QuizzesPage }),
   createRoute({ getParentRoute: () => root, path: '/admin/simulados/$quizId', component: QuizEditPage }),
+  createRoute({ getParentRoute: () => root, path: '/admin/videos', component: VideosAdminPage }),
+  createRoute({ getParentRoute: () => root, path: '/admin/videos/$videoId', component: VideoEditPage }),
+  createRoute({ getParentRoute: () => root, path: '/videos', component: VideosPage }),
+  createRoute({ getParentRoute: () => root, path: '/videos/$videoId', component: VideoPage }),
   createRoute({
     getParentRoute: () => root,
     path: '/laboratorio',

@@ -84,12 +84,32 @@
   color: var(--ink-2);
 }
 
+/* Página de edição com a fonte ao lado: larga, e as duas colunas só quando a própria área comporta. */
+.workspace {
+  display: grid;
+  gap: var(--space-5);
+  max-inline-size: 72rem;
+  margin-inline: auto;
+  padding-block: var(--space-4);
+  container-type: inline-size;
+}
+
+.workspace > header p {
+  margin-block-start: var(--space-2);
+  color: var(--ink-2);
+}
+
 .editor {
   display: grid;
   gap: var(--space-5);
+  min-inline-size: 0;
 }
 
-@media (min-width: 72rem) {
+.editor > * {
+  min-inline-size: 0;
+}
+
+@container (min-width: 56rem) {
   .editor {
     grid-template-columns: minmax(0, 1fr) 22rem;
     align-items: start;
@@ -345,4 +365,20 @@
 
 ul.picked li {
   grid-template-columns: minmax(0, 1fr) auto;
+}
+
+/* Vídeos */
+
+.media {
+  display: grid;
+  align-content: start;
+  gap: var(--space-5);
+  min-inline-size: 0;
+}
+
+.preview {
+  display: block;
+  inline-size: 100%;
+  border-radius: var(--radius-panel);
+  background: #000;
 }

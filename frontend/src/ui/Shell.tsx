@@ -24,6 +24,8 @@ const TITLES: Record<string, string> = {
   '/laboratorio': 'Laboratório 3D',
   '/acervo': 'Acervo',
   '/acervo/marcacoes': 'Suas marcações',
+  '/videos': 'Vídeos',
+  '/admin/videos': 'Vídeos',
   '/entrar': 'Entrar',
   '/cadastrar': 'Criar conta',
   '/conta': 'Minha conta',

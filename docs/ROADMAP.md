@@ -10,8 +10,8 @@ Cada fase entrega algo que funciona de ponta a ponta. Uma fase só começa quand
 | 3 | Fontes, PDFs e fichas conferidas pelo dono | pronta |
 | 4 | Flashcards com repetição espaçada | pronta, menos os cartões de escala |
 | 5 | Questionários e simulados | pronta |
-| 6 | PDFs com marcações, vídeos | próxima |
-| 7 | Mapas mentais e linha do tempo | |
+| 6 | PDFs com marcações, vídeos | pronta |
+| 7 | Mapas mentais e linha do tempo | próxima |
 | 8 | Casos clínicos e protocolos | |
 | 9 | Auditoria final e lançamento | |
 
@@ -40,6 +40,18 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 **Fase 9.** Verificação pelo OWASP ASVS nível 2, restauração ensaiada em servidor, teste de carga com o número de alunos esperado, aviso de privacidade com revisão jurídica.
 
 ## Registro
+
+### 15/12/2026, fase 6
+
+Feito: leitura de PDF no app (ADR-0010). Cada fonte fica fechada até você liberar a leitura em Administração → Fontes, dizendo por que pode (licença ou autorização). Liberada, quem estuda abre o PDF no acervo: página, zoom, índice do arquivo, busca sem acento que diz quais páginas são só imagem, destaques em quatro cores com nota, marcadores de página e a lista de todas as marcações com busca e filtro por cor. O arquivo sai decifrado só pela API, com sessão e sem cache. Vídeos: você cria em Administração → Vídeos, envia o arquivo (MP4 ou WebM), a legenda em WebVTT, a origem e a licença, marca capítulos e publica. Quem estuda assiste com legenda, velocidade, "sem som, com legenda", capítulos, transcrição pesquisável que leva ao momento da fala, retoma de onde parou, marca favoritos e anota em cada momento.
+
+Corrigido: a página de edição (ficha, questão, vídeo) usava a largura da janela para decidir as duas colunas, mas a área era estreita; a coluna da fonte cobria o formulário em tela grande. Agora decide pela largura da própria área.
+
+Verificado: 84 testes de backend (mais 1 que só roda com os PDFs reais), 18 de unidade e 70 de navegador. Entre eles, os de backend com PDF e vídeo gerados no teste (fonte fechada não abre por link, nem com sessão de aluno; pedaços com `Range` iguais ao original; busca sem acento e páginas sem texto; marcação de uma pessoa não é lida, mudada nem apagada por outra; vídeo sem legenda ou com arquivo falso não vai ao ar; progresso, favorito e notas; exportação da LGPD); testes de unidade da âncora do destaque e da legenda; testes de navegador no computador e no celular: destaque feito com seleção de texto volta sobre a mesma palavra depois de recarregar e com a tela estreitada; página sem texto avisa; vídeo gravado no próprio navegador publicado com legenda e capítulo, com transcrição, nota e favorito.
+
+Não verificado: PDF grande no celular (vem inteiro); leitor de tela usando o leitor de PDF (a camada de texto é a do pdf.js); vídeo longo.
+
+Falta: nenhuma fonte do acervo pode ser liberada hoje sem autorização; resumos do dono vinculados a páginas (plano, 9.4) ficam para quando houver fonte liberada.
 
 ### 15/12/2026, fase 5
 
