@@ -31,6 +31,22 @@ export type StudyOverview = Schemas['StudyOverview']
 export type StudyStats = Schemas['StudyStats']
 export type CardView = Schemas['CardView']
 export type CardSource = Schemas['CardSource']
+export type QuestionType = Schemas['QuestionSummary']['type']
+export type Difficulty = NonNullable<Schemas['QuestionVersionView']['difficulty']>
+export type QuestionSummary = Schemas['QuestionSummary']
+export type QuestionAdminView = Schemas['QuestionAdminView']
+export type QuestionVersion = Schemas['QuestionVersionView']
+export type QuestionBody = Schemas['QuestionBody']
+export type QuestionRef = Schemas['QuestionRef']
+export type QuizAdminView = Schemas['QuizAdminView']
+export type QuizOverview = Schemas['AssessmentOverview']
+export type QuizStats = Schemas['AssessmentStats']
+export type Attempt = Schemas['AttemptView']
+export type AttemptSummary = Schemas['AttemptSummary']
+export type AttemptMode = Schemas['AttemptView']['mode']
+export type StudentQuestion = Schemas['StudentQuestion']
+export type QuizResponse = Schemas['Response']
+export type Feedback = Schemas['Feedback']
 
 export class ApiError extends Error {
   constructor(
@@ -203,6 +219,46 @@ export const nextCardQuery = (search: StudySearch) =>
 export const statsQuery = queryOptions({
   queryKey: ['study', 'stats'],
   queryFn: async ({ signal }) => unwrap(await api.GET('/api/v1/study/stats', { signal })),
+})
+
+/** Filtros dos questionários, com os nomes que vão na URL. */
+export interface QuizSearch {
+  regiao?: string
+  tema?: string
+  tipo?: QuestionType
+  dificuldade?: Difficulty
+}
+
+export const quizOverviewQuery = (search: QuizSearch) =>
+  queryOptions({
+    queryKey: ['quiz', 'overview', search],
+    queryFn: async ({ signal }) =>
+      unwrap(
+        await api.GET('/api/v1/quiz/overview', {
+          params: {
+            query: {
+              regiao: search.regiao,
+              tema: search.tema,
+              tipo: search.tipo,
+              dificuldade: search.dificuldade,
+            },
+          },
+          signal,
+        }),
+      ),
+  })
+
+export const attemptQuery = (id: string) =>
+  queryOptions({
+    queryKey: ['quiz', 'attempt', id],
+    staleTime: 0,
+    queryFn: async ({ signal }) =>
+      unwrap(await api.GET('/api/v1/quiz/attempts/{id}', { params: { path: { id } }, signal })),
+  })
+
+export const quizStatsQuery = queryOptions({
+  queryKey: ['quiz', 'stats'],
+  queryFn: async ({ signal }) => unwrap(await api.GET('/api/v1/quiz/stats', { signal })),
 })
 
 export const modelUrl = (model: Model) => `/api/v1/anatomy/models/${model.id}/${model.version}.glb`

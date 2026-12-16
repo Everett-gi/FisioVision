@@ -1,5 +1,5 @@
 import { createRootRoute, createRoute, createRouter, Link, lazyRouteComponent } from '@tanstack/react-router'
-import type { CardField, StudySearch } from './api/client'
+import type { CardField, Difficulty, QuestionType, QuizSearch, StudySearch } from './api/client'
 import { type LayerId, parseLayers } from './lab/anatomy'
 import { AccountPage } from './pages/account/AccountPage'
 import {
@@ -15,10 +15,17 @@ import { CardsPage, type CardTab } from './pages/admin/CardsPage'
 import { ContentItemPage } from './pages/admin/ContentItemPage'
 import { ContentPage, type ContentTab } from './pages/admin/ContentPage'
 import { PeoplePage } from './pages/admin/PeoplePage'
+import { QuestionEditPage } from './pages/admin/QuestionEditPage'
+import { QuestionsPage, type QuestionTab } from './pages/admin/QuestionsPage'
+import { QuizEditPage, QuizzesPage } from './pages/admin/QuizzesPage'
 import { SourcesPage } from './pages/admin/SourcesPage'
 import { HomePage } from './pages/HomePage'
 import { LibraryPage } from './pages/LibraryPage'
 import { RegionPage } from './pages/RegionPage'
+import { AttemptPage } from './quiz/AttemptPage'
+import { QuizPage } from './quiz/QuizPage'
+import { QuizStatsPage } from './quiz/QuizStatsPage'
+import { DIFFICULTIES, TYPES } from './quiz/words'
 import { ProgressPage } from './study/ProgressPage'
 import { SessionPage } from './study/SessionPage'
 import { StudyPage } from './study/StudyPage'
@@ -34,12 +41,22 @@ export interface LabSearch {
 
 const CONTENT_TABS: ContentTab[] = ['CONFERIR', 'PUBLICADAS', 'ARQUIVADAS', 'TODAS']
 const CARD_TABS: CardTab[] = ['CONFERIR', 'NO_AR', 'ARQUIVADOS']
+const QUESTION_TABS: QuestionTab[] = ['CONFERIR', 'NO_AR', 'ARQUIVADAS']
 
 const text = (value: unknown) => (typeof value === 'string' && value ? value : undefined)
 const studySearch = (search: Record<string, unknown>): StudySearch => ({
   regiao: text(search.regiao),
   tema: text(search.tema),
   tipo: FIELDS.includes(search.tipo as CardField) ? (search.tipo as CardField) : undefined,
+})
+
+const quizSearch = (search: Record<string, unknown>): QuizSearch => ({
+  regiao: text(search.regiao),
+  tema: text(search.tema),
+  tipo: TYPES.includes(search.tipo as QuestionType) ? (search.tipo as QuestionType) : undefined,
+  dificuldade: DIFFICULTIES.includes(search.dificuldade as Difficulty)
+    ? (search.dificuldade as Difficulty)
+    : undefined,
 })
 
 export const layersParam = (layers: LayerId[]) => parseLayers(layers.join(',')).join(',')
@@ -75,6 +92,14 @@ const routeTree = root.addChildren([
     validateSearch: studySearch,
   }),
   createRoute({ getParentRoute: () => root, path: '/estudar/progresso', component: ProgressPage }),
+  createRoute({
+    getParentRoute: () => root,
+    path: '/questoes',
+    component: QuizPage,
+    validateSearch: quizSearch,
+  }),
+  createRoute({ getParentRoute: () => root, path: '/questoes/tentativa/$attemptId', component: AttemptPage }),
+  createRoute({ getParentRoute: () => root, path: '/questoes/desempenho', component: QuizStatsPage }),
   createRoute({
     getParentRoute: () => root,
     path: '/entrar',
@@ -116,6 +141,21 @@ const routeTree = root.addChildren([
     }),
   }),
   createRoute({ getParentRoute: () => root, path: '/admin/conteudo/$itemId', component: ContentItemPage }),
+  createRoute({
+    getParentRoute: () => root,
+    path: '/admin/questoes',
+    component: QuestionsPage,
+    validateSearch: (search: Record<string, unknown>): { aba?: QuestionTab } => ({
+      aba: QUESTION_TABS.includes(search.aba as QuestionTab) ? (search.aba as QuestionTab) : undefined,
+    }),
+  }),
+  createRoute({
+    getParentRoute: () => root,
+    path: '/admin/questoes/$questionId',
+    component: QuestionEditPage,
+  }),
+  createRoute({ getParentRoute: () => root, path: '/admin/simulados', component: QuizzesPage }),
+  createRoute({ getParentRoute: () => root, path: '/admin/simulados/$quizId', component: QuizEditPage }),
   createRoute({
     getParentRoute: () => root,
     path: '/laboratorio',

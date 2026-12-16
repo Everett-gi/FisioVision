@@ -9,8 +9,8 @@ Cada fase entrega algo que funciona de ponta a ponta. Uma fase só começa quand
 | 2 | Contas, papéis, auditoria, privacidade | pronta, menos Apple |
 | 3 | Fontes, PDFs e fichas conferidas pelo dono | pronta |
 | 4 | Flashcards com repetição espaçada | pronta, menos os cartões de escala |
-| 5 | Questionários e simulados | próxima |
-| 6 | PDFs com marcações, vídeos | |
+| 5 | Questionários e simulados | pronta |
+| 6 | PDFs com marcações, vídeos | próxima |
 | 7 | Mapas mentais e linha do tempo | |
 | 8 | Casos clínicos e protocolos | |
 | 9 | Auditoria final e lançamento | |
@@ -40,6 +40,16 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 **Fase 9.** Verificação pelo OWASP ASVS nível 2, restauração ensaiada em servidor, teste de carga com o número de alunos esperado, aviso de privacidade com revisão jurídica.
 
 ## Registro
+
+### 15/12/2026, fase 5
+
+Feito: banco de questões com seis tipos (escolha única, múltipla seleção, verdadeiro ou falso, ordenação, associação, resposta curta), versão por questão e fonte com página obrigatória para publicar (ADR-0009). Você escreve a questão em Administração → Questões ou gera rascunhos das fichas publicadas: a certa é o campo da estrutura, as erradas são o mesmo campo de outras estruturas, cada uma com a ficha de onde veio. Simulados em Administração → Simulados, com tempo opcional. Quem estuda faz prática rápida com filtros (região, assunto, tipo, dificuldade), em modo estudo (correção na hora) ou prova (correção no fim), com tempo opcional; faz os simulados; refaz as que errou; vê o desempenho por região, por tipo e ao longo das tentativas. A correção mostra o gabarito, a explicação de quem escreveu, a fonte com a página e o atalho para o laboratório 3D.
+
+Verificado: 79 testes de backend (mais 1 que só roda com os PDFs reais), 13 de unidade no frontend e 64 de navegador (computador e celular, axe sem violação). Entre eles: troca do gabarito depois de a prova começar não muda a correção dela; quatro pedidos de finalizar ao mesmo tempo dão uma nota só, e finalizar de novo devolve a mesma; prova interrompida volta com as respostas, e tempo vencido fecha a prova na hora do prazo; no modo estudo a resposta não troca depois de conferida; ninguém lê nem responde tentativa alheia; o gabarito não aparece antes da hora; questão gerada não usa como errada um texto parecido com o certo, e a ficha corrigida prepara versão nova da questão; a exportação da LGPD traz as tentativas.
+
+Não verificado: questões geradas a partir das fichas reais das aulas (dependem de você publicar as fichas; o gerador foi testado com texto de teste); uso por uma turma; leitor de tela com uma pessoa usando.
+
+Falta: identificação em imagem (precisa de imagem autorizada) e questões sobre escalas de avaliação (precisam de fonte com página).
 
 ### 15/12/2026, fase 4
 

@@ -19,12 +19,12 @@ Cada pacote direto de `br.com.fisiovision` é um módulo. O teste `ModularityTes
 | Módulo | Cuida de | Estado |
 |---|---|---|
 | `platform` | Banco, backup, segurança HTTP, erros. Aberto aos demais | pronto |
-| `content` | Fontes, PDFs cifrados, fichas e suas versões, cartões | pronto |
+| `content` | Fontes, PDFs cifrados, fichas e suas versões, cartões, banco de questões e simulados | pronto |
 | `anatomy` | Modelos, conceitos e estruturas 3D | pronto |
 | `identity` | Contas, sessões, papéis, login Google, LGPD | pronto |
 | `audit` | Trilha de auditoria | pronto |
 | `study` | Progresso de cada pessoa, agendamento (FSRS), respostas, estatísticas | pronto |
-| `assessment` | Questões, provas, tentativas | fase 5 |
+| `assessment` | Tentativas de questionário, correção, desempenho | pronto |
 | `library` | PDFs, anotações, vídeos | fase 6 |
 | `maps`, `cases`, `protocols` | Mapas e linhas do tempo, casos, protocolos | fases 7 e 8 |
 
@@ -47,6 +47,9 @@ Dentro do módulo, um controller fino chama uma classe de consulta ou caso de us
 - `card_progress`: estado atual de cada cartão para cada pessoa; é resumo do histórico.
 - `srs_parameters`: configuração do agendador. Linha usada não muda; parâmetro novo é linha nova.
 - `study_settings`: limites diários de cada pessoa.
+- `question`, `question_version`, `question_reference`: a questão, cada versão (texto e gabarito em JSON) e a fonte e página. Versão fora de rascunho não muda (gatilho). Questão gerada de ficha guarda a estrutura e o campo de onde veio.
+- `quiz`, `quiz_question`: simulado do dono, lista fixa de questões.
+- `quiz_attempt`, `attempt_question`: a tentativa de uma pessoa. Cada questão aponta para a versão mostrada e guarda a ordem das alternativas. Finalizada, nada muda (gatilho): finalizar de novo não mexe na nota.
 
 Toda tabela com dado de uma pessoa referencia `user_account` com `ON DELETE CASCADE` e é exportada por um `PersonalData` do módulo dono. Um teste confere as duas coisas.
 
@@ -55,6 +58,8 @@ Nome em português sem fonte, página e estado editorial é recusado por `CHECK`
 O schema só muda por migration em `backend/src/main/resources/db/migration`. O build aplica as migrations num SQLite temporário e gera as classes jOOQ dele, então consulta que não bate com o schema não compila.
 
 O módulo `study` lê os cartões pela interface `StudyCards`, na raiz de `content`: só entra cartão publicado de ficha publicada, com o campo preenchido e citado. O fuso de cada pessoa vem de `UserZones`, na raiz de `identity`.
+
+O módulo `assessment` lê as questões pela interface `QuestionBank`, também na raiz de `content`: tentativa nova só recebe versão publicada, e a versão que uma tentativa usou continua legível para mostrar e corrigir. A correção (`Grader`) é Kotlin puro, sem Spring nem banco (ADR-0009).
 
 ## API
 

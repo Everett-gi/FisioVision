@@ -118,10 +118,233 @@
         "required" : [ "rating", "seconds" ],
         "type" : "object"
       },
+      "AnswerRequest" : {
+        "properties" : {
+          "response" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/Response"
+            }, {
+              "type" : "null"
+            } ]
+          }
+        },
+        "type" : "object"
+      },
+      "AssessmentOverview" : {
+        "properties" : {
+          "available" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "bank" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "missed" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "open" : {
+            "items" : {
+              "$ref" : "#/components/schemas/AttemptSummary"
+            },
+            "type" : "array"
+          },
+          "quizzes" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuizCard"
+            },
+            "type" : "array"
+          },
+          "recent" : {
+            "items" : {
+              "$ref" : "#/components/schemas/AttemptSummary"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "available", "bank", "missed", "open", "quizzes", "recent" ],
+        "type" : "object"
+      },
+      "AssessmentStats" : {
+        "properties" : {
+          "answered" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "attempts" : {
+            "items" : {
+              "$ref" : "#/components/schemas/AttemptSummary"
+            },
+            "type" : "array"
+          },
+          "correct" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "evolution" : {
+            "items" : {
+              "$ref" : "#/components/schemas/AttemptPoint"
+            },
+            "type" : "array"
+          },
+          "missed" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "regions" : {
+            "items" : {
+              "$ref" : "#/components/schemas/Score"
+            },
+            "type" : "array"
+          },
+          "types" : {
+            "items" : {
+              "$ref" : "#/components/schemas/Score"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "answered", "attempts", "correct", "evolution", "missed", "regions", "types" ],
+        "type" : "object"
+      },
+      "AttemptPoint" : {
+        "properties" : {
+          "correct" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "finishedAt" : {
+            "type" : "string"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "total" : {
+            "format" : "int32",
+            "type" : "integer"
+          }
+        },
+        "required" : [ "correct", "finishedAt", "id", "title", "total" ],
+        "type" : "object"
+      },
+      "AttemptSummary" : {
+        "properties" : {
+          "answered" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "correct" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "deadlineAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "finishReason" : {
+            "enum" : [ "ALUNO", "TEMPO" ],
+            "type" : [ "string", "null" ]
+          },
+          "finishedAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "mode" : {
+            "enum" : [ "ESTUDO", "PROVA" ],
+            "type" : "string"
+          },
+          "quizId" : {
+            "type" : [ "string", "null" ]
+          },
+          "startedAt" : {
+            "type" : "string"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "total" : {
+            "format" : "int32",
+            "type" : "integer"
+          }
+        },
+        "required" : [ "answered", "id", "mode", "startedAt", "title", "total" ],
+        "type" : "object"
+      },
+      "AttemptView" : {
+        "properties" : {
+          "answered" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "correct" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "deadlineAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "filters" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/QuestionFilter"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "finishReason" : {
+            "enum" : [ "ALUNO", "TEMPO" ],
+            "type" : [ "string", "null" ]
+          },
+          "finishedAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "mode" : {
+            "enum" : [ "ESTUDO", "PROVA" ],
+            "type" : "string"
+          },
+          "now" : {
+            "type" : "string"
+          },
+          "questions" : {
+            "items" : {
+              "$ref" : "#/components/schemas/StudentQuestion"
+            },
+            "type" : "array"
+          },
+          "quizId" : {
+            "type" : [ "string", "null" ]
+          },
+          "regions" : {
+            "items" : {
+              "$ref" : "#/components/schemas/Score"
+            },
+            "type" : "array"
+          },
+          "startedAt" : {
+            "type" : "string"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "total" : {
+            "format" : "int32",
+            "type" : "integer"
+          }
+        },
+        "required" : [ "answered", "id", "mode", "now", "questions", "regions", "startedAt", "title", "total" ],
+        "type" : "object"
+      },
       "AuditEventView" : {
         "properties" : {
           "action" : {
-            "enum" : [ "CONTA_CRIADA", "EMAIL_CONFIRMADO", "EMAIL_TROCADO", "LOGIN", "LOGOUT", "SESSAO_ENCERRADA", "REFRESH_REUTILIZADO", "SENHA_TROCADA", "SENHA_REDEFINIDA", "PROVEDOR_VINCULADO", "PROVEDOR_DESVINCULADO", "DADOS_EXPORTADOS", "CONTA_EXCLUIDA", "PAPEIS_ALTERADOS", "CONTA_BLOQUEADA", "CONTA_REATIVADA", "AUDITORIA_CONSULTADA", "FONTE_CRIADA", "FONTE_ALTERADA", "ARQUIVO_ENVIADO", "RASCUNHOS_EXTRAIDOS", "CONTEUDO_CRIADO", "CONTEUDO_EDITADO", "CONTEUDO_ENVIADO", "CONTEUDO_DEVOLVIDO", "CONTEUDO_APROVADO", "CONTEUDO_PUBLICADO", "CONTEUDO_ARQUIVADO", "CONTEUDO_DESCARTADO", "CARTOES_GERADOS", "CARTAO_PUBLICADO", "CARTAO_ARQUIVADO" ],
+            "enum" : [ "CONTA_CRIADA", "EMAIL_CONFIRMADO", "EMAIL_TROCADO", "LOGIN", "LOGOUT", "SESSAO_ENCERRADA", "REFRESH_REUTILIZADO", "SENHA_TROCADA", "SENHA_REDEFINIDA", "PROVEDOR_VINCULADO", "PROVEDOR_DESVINCULADO", "DADOS_EXPORTADOS", "CONTA_EXCLUIDA", "PAPEIS_ALTERADOS", "CONTA_BLOQUEADA", "CONTA_REATIVADA", "AUDITORIA_CONSULTADA", "FONTE_CRIADA", "FONTE_ALTERADA", "ARQUIVO_ENVIADO", "RASCUNHOS_EXTRAIDOS", "CONTEUDO_CRIADO", "CONTEUDO_EDITADO", "CONTEUDO_ENVIADO", "CONTEUDO_DEVOLVIDO", "CONTEUDO_APROVADO", "CONTEUDO_PUBLICADO", "CONTEUDO_ARQUIVADO", "CONTEUDO_DESCARTADO", "CARTOES_GERADOS", "CARTAO_PUBLICADO", "CARTAO_ARQUIVADO", "QUESTAO_CRIADA", "QUESTAO_EDITADA", "QUESTAO_PUBLICADA", "QUESTAO_ARQUIVADA", "QUESTAO_DESCARTADA", "QUESTOES_GERADAS", "SIMULADO_CRIADO", "SIMULADO_EDITADO", "SIMULADO_PUBLICADO", "SIMULADO_ARQUIVADO" ],
             "type" : "string"
           },
           "actorId" : {
@@ -288,6 +511,57 @@
         "required" : [ "new" ],
         "type" : "object"
       },
+      "Choice" : {
+        "properties" : {
+          "correct" : {
+            "type" : "boolean"
+          },
+          "explanation" : {
+            "type" : [ "string", "null" ]
+          },
+          "key" : {
+            "type" : "string"
+          },
+          "text" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "correct", "key", "text" ],
+        "type" : "object"
+      },
+      "ChoiceFeedback" : {
+        "properties" : {
+          "correct" : {
+            "type" : "boolean"
+          },
+          "explanation" : {
+            "type" : [ "string", "null" ]
+          },
+          "key" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "correct", "key" ],
+        "type" : "object"
+      },
+      "ChoiceRequest" : {
+        "properties" : {
+          "correct" : {
+            "type" : "boolean"
+          },
+          "explanation" : {
+            "type" : [ "string", "null" ]
+          },
+          "key" : {
+            "type" : "string"
+          },
+          "text" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "text" ],
+        "type" : "object"
+      },
       "CitedName" : {
         "properties" : {
           "name" : {
@@ -431,6 +705,51 @@
           }
         },
         "required" : [ "alreadyHadFicha", "created", "needsManualWork" ],
+        "type" : "object"
+      },
+      "Feedback" : {
+        "properties" : {
+          "accepted" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "choices" : {
+            "items" : {
+              "$ref" : "#/components/schemas/ChoiceFeedback"
+            },
+            "type" : "array"
+          },
+          "correct" : {
+            "type" : "boolean"
+          },
+          "explanation" : {
+            "type" : [ "string", "null" ]
+          },
+          "matches" : {
+            "additionalProperties" : {
+              "type" : "string"
+            },
+            "type" : "object"
+          },
+          "order" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "sources" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CardSource"
+            },
+            "type" : "array"
+          },
+          "statementTrue" : {
+            "type" : [ "boolean", "null" ]
+          }
+        },
+        "required" : [ "accepted", "choices", "correct", "matches", "order", "sources" ],
         "type" : "object"
       },
       "FieldOption" : {
@@ -607,6 +926,36 @@
         "required" : [ "email", "password" ],
         "type" : "object"
       },
+      "MatchPair" : {
+        "properties" : {
+          "key" : {
+            "type" : "string"
+          },
+          "left" : {
+            "type" : "string"
+          },
+          "right" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "key", "left", "right" ],
+        "type" : "object"
+      },
+      "MatchPairRequest" : {
+        "properties" : {
+          "key" : {
+            "type" : "string"
+          },
+          "left" : {
+            "type" : "string"
+          },
+          "right" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "left", "right" ],
+        "type" : "object"
+      },
       "MeView" : {
         "properties" : {
           "email" : {
@@ -660,6 +1009,32 @@
           }
         },
         "required" : [ "conceptId" ],
+        "type" : "object"
+      },
+      "NewQuestion" : {
+        "properties" : {
+          "conceptId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "type" : {
+            "enum" : [ "ESCOLHA_UNICA", "ESCOLHA_MULTIPLA", "VERDADEIRO_FALSO", "ORDENACAO", "ASSOCIACAO", "RESPOSTA_CURTA" ],
+            "type" : "string"
+          }
+        },
+        "required" : [ "type" ],
+        "type" : "object"
+      },
+      "NewQuiz" : {
+        "properties" : {
+          "title" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : "string"
+          }
+        },
+        "required" : [ "title" ],
         "type" : "object"
       },
       "NextCard" : {
@@ -790,6 +1165,20 @@
         "required" : [ "ids" ],
         "type" : "object"
       },
+      "PublishQuestions" : {
+        "properties" : {
+          "ids" : {
+            "items" : {
+              "type" : "string"
+            },
+            "maxItems" : 2000,
+            "minItems" : 0,
+            "type" : "array"
+          }
+        },
+        "required" : [ "ids" ],
+        "type" : "object"
+      },
       "PublishRequest" : {
         "properties" : {
           "contentChange" : {
@@ -836,6 +1225,322 @@
         "required" : [ "conceptId", "fields", "number", "publishedAt", "references" ],
         "type" : "object"
       },
+      "QuestionAdminView" : {
+        "properties" : {
+          "archived" : {
+            "type" : "boolean"
+          },
+          "attempts" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "conceptId" : {
+            "type" : [ "string", "null" ]
+          },
+          "field" : {
+            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO" ],
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "open" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/QuestionVersionView"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "origin" : {
+            "enum" : [ "MANUAL", "FICHA" ],
+            "type" : "string"
+          },
+          "published" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/QuestionVersionView"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "structure" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/StructureName"
+            }, {
+              "type" : "null"
+            } ]
+          }
+        },
+        "required" : [ "archived", "attempts", "id", "origin" ],
+        "type" : "object"
+      },
+      "QuestionBody" : {
+        "properties" : {
+          "accepted" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "choices" : {
+            "items" : {
+              "$ref" : "#/components/schemas/Choice"
+            },
+            "type" : "array"
+          },
+          "explanation" : {
+            "type" : [ "string", "null" ]
+          },
+          "pairs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/MatchPair"
+            },
+            "type" : "array"
+          },
+          "statementTrue" : {
+            "type" : [ "boolean", "null" ]
+          },
+          "stem" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "accepted", "choices", "pairs", "stem" ],
+        "type" : "object"
+      },
+      "QuestionBodyRequest" : {
+        "properties" : {
+          "accepted" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "choices" : {
+            "items" : {
+              "$ref" : "#/components/schemas/ChoiceRequest"
+            },
+            "type" : "array"
+          },
+          "explanation" : {
+            "type" : [ "string", "null" ]
+          },
+          "pairs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/MatchPairRequest"
+            },
+            "type" : "array"
+          },
+          "statementTrue" : {
+            "type" : [ "boolean", "null" ]
+          },
+          "stem" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "stem" ],
+        "type" : "object"
+      },
+      "QuestionDraftRequest" : {
+        "properties" : {
+          "body" : {
+            "$ref" : "#/components/schemas/QuestionBodyRequest"
+          },
+          "conceptId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "difficulty" : {
+            "enum" : [ "FACIL", "MEDIA", "DIFICIL" ],
+            "type" : [ "string", "null" ]
+          },
+          "references" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "maxItems" : 30,
+            "minItems" : 0,
+            "type" : "array"
+          },
+          "taxonomyId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "type" : {
+            "enum" : [ "ESCOLHA_UNICA", "ESCOLHA_MULTIPLA", "VERDADEIRO_FALSO", "ORDENACAO", "ASSOCIACAO", "RESPOSTA_CURTA" ],
+            "type" : "string"
+          }
+        },
+        "required" : [ "body", "references", "type" ],
+        "type" : "object"
+      },
+      "QuestionFilter" : {
+        "properties" : {
+          "difficulty" : {
+            "enum" : [ "FACIL", "MEDIA", "DIFICIL" ],
+            "type" : [ "string", "null" ]
+          },
+          "regionId" : {
+            "type" : [ "string", "null" ]
+          },
+          "sourceId" : {
+            "type" : [ "string", "null" ]
+          },
+          "topicId" : {
+            "type" : [ "string", "null" ]
+          },
+          "type" : {
+            "enum" : [ "ESCOLHA_UNICA", "ESCOLHA_MULTIPLA", "VERDADEIRO_FALSO", "ORDENACAO", "ASSOCIACAO", "RESPOSTA_CURTA" ],
+            "type" : [ "string", "null" ]
+          }
+        },
+        "type" : "object"
+      },
+      "QuestionGenerationReport" : {
+        "properties" : {
+          "created" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "existing" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "withoutAlternatives" : {
+            "format" : "int32",
+            "type" : "integer"
+          }
+        },
+        "required" : [ "created", "existing", "withoutAlternatives" ],
+        "type" : "object"
+      },
+      "QuestionRef" : {
+        "properties" : {
+          "pageEnd" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "pageStart" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "sourceId" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "pageEnd", "pageStart", "sourceId" ],
+        "type" : "object"
+      },
+      "QuestionSummary" : {
+        "properties" : {
+          "archived" : {
+            "type" : "boolean"
+          },
+          "conceptId" : {
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "origin" : {
+            "enum" : [ "MANUAL", "FICHA" ],
+            "type" : "string"
+          },
+          "publishedNumber" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "ready" : {
+            "type" : "boolean"
+          },
+          "state" : {
+            "enum" : [ "RASCUNHO", "PUBLICADO", "ARQUIVADO" ],
+            "type" : "string"
+          },
+          "stem" : {
+            "type" : "string"
+          },
+          "structure" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/StructureName"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "type" : {
+            "enum" : [ "ESCOLHA_UNICA", "ESCOLHA_MULTIPLA", "VERDADEIRO_FALSO", "ORDENACAO", "ASSOCIACAO", "RESPOSTA_CURTA" ],
+            "type" : "string"
+          },
+          "updatedAt" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "archived", "id", "number", "origin", "ready", "state", "stem", "type", "updatedAt" ],
+        "type" : "object"
+      },
+      "QuestionVersionView" : {
+        "properties" : {
+          "body" : {
+            "$ref" : "#/components/schemas/QuestionBody"
+          },
+          "conceptId" : {
+            "type" : [ "string", "null" ]
+          },
+          "difficulty" : {
+            "enum" : [ "FACIL", "MEDIA", "DIFICIL" ],
+            "type" : [ "string", "null" ]
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "problems" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "publishedAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "references" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "type" : "array"
+          },
+          "state" : {
+            "enum" : [ "RASCUNHO", "PUBLICADO", "ARQUIVADO" ],
+            "type" : "string"
+          },
+          "taxonomyId" : {
+            "type" : [ "string", "null" ]
+          },
+          "type" : {
+            "enum" : [ "ESCOLHA_UNICA", "ESCOLHA_MULTIPLA", "VERDADEIRO_FALSO", "ORDENACAO", "ASSOCIACAO", "RESPOSTA_CURTA" ],
+            "type" : "string"
+          },
+          "updatedAt" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "body", "number", "problems", "references", "state", "type", "updatedAt" ],
+        "type" : "object"
+      },
+      "QuestionsPublished" : {
+        "properties" : {
+          "published" : {
+            "format" : "int32",
+            "type" : "integer"
+          }
+        },
+        "required" : [ "published" ],
+        "type" : "object"
+      },
       "QueueCounts" : {
         "properties" : {
           "learning" : {
@@ -852,6 +1557,95 @@
           }
         },
         "required" : [ "learning", "new", "review" ],
+        "type" : "object"
+      },
+      "QuizAdminView" : {
+        "properties" : {
+          "attempts" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "description" : {
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "publishedAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "questions" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionSummary"
+            },
+            "type" : "array"
+          },
+          "state" : {
+            "enum" : [ "RASCUNHO", "PUBLICADO", "ARQUIVADO" ],
+            "type" : "string"
+          },
+          "timeLimitMin" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "title" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "attempts", "id", "questions", "state", "title" ],
+        "type" : "object"
+      },
+      "QuizCard" : {
+        "properties" : {
+          "description" : {
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "questions" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "timeLimitMin" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "title" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "id", "questions", "title" ],
+        "type" : "object"
+      },
+      "QuizDraftRequest" : {
+        "properties" : {
+          "description" : {
+            "maxLength" : 2000,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "questionIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "maxItems" : 200,
+            "minItems" : 0,
+            "type" : "array"
+          },
+          "timeLimitMin" : {
+            "format" : "int32",
+            "maximum" : 600,
+            "minimum" : 1,
+            "type" : [ "integer", "null" ]
+          },
+          "title" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : "string"
+          }
+        },
+        "required" : [ "questionIds", "title" ],
         "type" : "object"
       },
       "Reference" : {
@@ -931,6 +1725,29 @@
           }
         },
         "required" : [ "password", "token" ],
+        "type" : "object"
+      },
+      "Response" : {
+        "properties" : {
+          "choices" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : [ "array", "null" ]
+          },
+          "matches" : {
+            "additionalProperties" : {
+              "type" : "string"
+            },
+            "type" : [ "object", "null" ]
+          },
+          "text" : {
+            "type" : [ "string", "null" ]
+          },
+          "truth" : {
+            "type" : [ "boolean", "null" ]
+          }
+        },
         "type" : "object"
       },
       "ReviewOutcome" : {
@@ -1019,6 +1836,23 @@
           }
         },
         "required" : [ "roles" ],
+        "type" : "object"
+      },
+      "Score" : {
+        "properties" : {
+          "answered" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "correct" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "key" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "answered", "correct", "key" ],
         "type" : "object"
       },
       "SessionSummary" : {
@@ -1250,6 +2084,63 @@
         "required" : [ "fileStored", "id", "rights", "title", "type" ],
         "type" : "object"
       },
+      "StartAttempt" : {
+        "properties" : {
+          "count" : {
+            "format" : "int32",
+            "maximum" : 50,
+            "minimum" : 1,
+            "type" : [ "integer", "null" ]
+          },
+          "difficulty" : {
+            "enum" : [ "FACIL", "MEDIA", "DIFICIL" ],
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "pattern" : "^[A-Za-z0-9-]{8,64}$",
+            "type" : "string"
+          },
+          "mode" : {
+            "enum" : [ "ESTUDO", "PROVA" ],
+            "type" : [ "string", "null" ]
+          },
+          "onlyMissed" : {
+            "type" : [ "boolean", "null" ]
+          },
+          "quizId" : {
+            "maxLength" : 64,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "regionId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "sourceId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "timeLimitMin" : {
+            "format" : "int32",
+            "maximum" : 240,
+            "minimum" : 1,
+            "type" : [ "integer", "null" ]
+          },
+          "topicId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "type" : {
+            "enum" : [ "ESCOLHA_UNICA", "ESCOLHA_MULTIPLA", "VERDADEIRO_FALSO", "ORDENACAO", "ASSOCIACAO", "RESPOSTA_CURTA" ],
+            "type" : [ "string", "null" ]
+          }
+        },
+        "required" : [ "id" ],
+        "type" : "object"
+      },
       "StatusRequest" : {
         "properties" : {
           "status" : {
@@ -1270,6 +2161,83 @@
           }
         },
         "required" : [ "lang", "text" ],
+        "type" : "object"
+      },
+      "StudentChoice" : {
+        "properties" : {
+          "key" : {
+            "type" : "string"
+          },
+          "text" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "key", "text" ],
+        "type" : "object"
+      },
+      "StudentQuestion" : {
+        "properties" : {
+          "answeredAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "choices" : {
+            "items" : {
+              "$ref" : "#/components/schemas/StudentChoice"
+            },
+            "type" : "array"
+          },
+          "conceptId" : {
+            "type" : [ "string", "null" ]
+          },
+          "feedback" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/Feedback"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "lefts" : {
+            "items" : {
+              "$ref" : "#/components/schemas/StudentChoice"
+            },
+            "type" : "array"
+          },
+          "position" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "regionId" : {
+            "type" : [ "string", "null" ]
+          },
+          "response" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/Response"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "rights" : {
+            "items" : {
+              "$ref" : "#/components/schemas/StudentChoice"
+            },
+            "type" : "array"
+          },
+          "stem" : {
+            "type" : "string"
+          },
+          "structure" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/StructureName"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "type" : {
+            "enum" : [ "ESCOLHA_UNICA", "ESCOLHA_MULTIPLA", "VERDADEIRO_FALSO", "ORDENACAO", "ASSOCIACAO", "RESPOSTA_CURTA" ],
+            "type" : "string"
+          }
+        },
+        "required" : [ "choices", "lefts", "position", "rights", "stem", "type" ],
         "type" : "object"
       },
       "StudyCard" : {
@@ -1592,7 +2560,7 @@
     },
     "/api/v1/admin/content/cards" : {
       "get" : {
-        "operationId" : "list",
+        "operationId" : "list_2",
         "parameters" : [ {
           "in" : "query",
           "name" : "state",
@@ -1622,7 +2590,7 @@
     },
     "/api/v1/admin/content/cards/generate" : {
       "post" : {
-        "operationId" : "generate",
+        "operationId" : "generate_1",
         "responses" : {
           "200" : {
             "content" : {
@@ -1640,7 +2608,7 @@
     },
     "/api/v1/admin/content/cards/publish" : {
       "post" : {
-        "operationId" : "publish_1",
+        "operationId" : "publish_2",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -1694,7 +2662,7 @@
     },
     "/api/v1/admin/content/cards/{id}/archive" : {
       "post" : {
-        "operationId" : "archive_1",
+        "operationId" : "archive_2",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1713,7 +2681,7 @@
     },
     "/api/v1/admin/content/fichas" : {
       "post" : {
-        "operationId" : "create",
+        "operationId" : "create_1",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -1797,7 +2765,7 @@
     },
     "/api/v1/admin/content/items/{id}/archive" : {
       "post" : {
-        "operationId" : "archive",
+        "operationId" : "archive_1",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1816,7 +2784,7 @@
     },
     "/api/v1/admin/content/items/{id}/draft" : {
       "delete" : {
-        "operationId" : "discard",
+        "operationId" : "discard_1",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1833,7 +2801,7 @@
         "tags" : [ "editorial-controller" ]
       },
       "put" : {
-        "operationId" : "edit",
+        "operationId" : "edit_1",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -1869,7 +2837,7 @@
     },
     "/api/v1/admin/content/items/{id}/publish" : {
       "post" : {
-        "operationId" : "publish",
+        "operationId" : "publish_1",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2071,6 +3039,403 @@
           }
         },
         "tags" : [ "editorial-controller" ]
+      }
+    },
+    "/api/v1/admin/questions" : {
+      "get" : {
+        "operationId" : "list_1",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "state",
+          "required" : false,
+          "schema" : {
+            "enum" : [ "RASCUNHO", "PUBLICADO", "ARQUIVADO" ],
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/QuestionSummary"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "question-controller" ]
+      },
+      "post" : {
+        "operationId" : "create",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/NewQuestion"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "201" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/QuestionAdminView"
+                }
+              }
+            },
+            "description" : "Created"
+          }
+        },
+        "tags" : [ "question-controller" ]
+      }
+    },
+    "/api/v1/admin/questions/generate" : {
+      "post" : {
+        "operationId" : "generate",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/QuestionGenerationReport"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "question-controller" ]
+      }
+    },
+    "/api/v1/admin/questions/publish" : {
+      "post" : {
+        "operationId" : "publish",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/PublishQuestions"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/QuestionsPublished"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "question-controller" ]
+      }
+    },
+    "/api/v1/admin/questions/{id}" : {
+      "get" : {
+        "operationId" : "question",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/QuestionAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "question-controller" ]
+      }
+    },
+    "/api/v1/admin/questions/{id}/archive" : {
+      "post" : {
+        "operationId" : "archive",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "question-controller" ]
+      }
+    },
+    "/api/v1/admin/questions/{id}/draft" : {
+      "delete" : {
+        "operationId" : "discard",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "question-controller" ]
+      },
+      "put" : {
+        "operationId" : "edit",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/QuestionDraftRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/QuestionAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "question-controller" ]
+      }
+    },
+    "/api/v1/admin/questions/{id}/restore" : {
+      "post" : {
+        "operationId" : "restore",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "question-controller" ]
+      }
+    },
+    "/api/v1/admin/questions/{id}/revision" : {
+      "post" : {
+        "operationId" : "revision",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/QuestionAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "question-controller" ]
+      }
+    },
+    "/api/v1/admin/quizzes" : {
+      "get" : {
+        "operationId" : "quizzes",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/QuizAdminView"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "question-controller" ]
+      },
+      "post" : {
+        "operationId" : "createQuiz",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/NewQuiz"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "201" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/QuizAdminView"
+                }
+              }
+            },
+            "description" : "Created"
+          }
+        },
+        "tags" : [ "question-controller" ]
+      }
+    },
+    "/api/v1/admin/quizzes/{id}" : {
+      "get" : {
+        "operationId" : "quiz",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/QuizAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "question-controller" ]
+      },
+      "put" : {
+        "operationId" : "editQuiz",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/QuizDraftRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/QuizAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "question-controller" ]
+      }
+    },
+    "/api/v1/admin/quizzes/{id}/archive" : {
+      "post" : {
+        "operationId" : "archiveQuiz",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "question-controller" ]
+      }
+    },
+    "/api/v1/admin/quizzes/{id}/publish" : {
+      "post" : {
+        "operationId" : "publishQuiz",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/QuizAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "question-controller" ]
       }
     },
     "/api/v1/admin/roles" : {
@@ -2702,6 +4067,223 @@
           }
         },
         "tags" : [ "me-controller" ]
+      }
+    },
+    "/api/v1/quiz/attempts" : {
+      "get" : {
+        "operationId" : "list",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/AttemptSummary"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "attempt-controller" ]
+      },
+      "post" : {
+        "operationId" : "start",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/StartAttempt"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/AttemptView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "attempt-controller" ]
+      }
+    },
+    "/api/v1/quiz/attempts/{id}" : {
+      "get" : {
+        "operationId" : "attempt",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/AttemptView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "attempt-controller" ]
+      }
+    },
+    "/api/v1/quiz/attempts/{id}/finish" : {
+      "post" : {
+        "operationId" : "finish",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/AttemptView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "attempt-controller" ]
+      }
+    },
+    "/api/v1/quiz/attempts/{id}/questions/{position}" : {
+      "put" : {
+        "operationId" : "answer",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "path",
+          "name" : "position",
+          "required" : true,
+          "schema" : {
+            "format" : "int32",
+            "type" : "integer"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/AnswerRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/StudentQuestion"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "attempt-controller" ]
+      }
+    },
+    "/api/v1/quiz/overview" : {
+      "get" : {
+        "operationId" : "overview_1",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "regiao",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "tema",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "tipo",
+          "required" : false,
+          "schema" : {
+            "enum" : [ "ESCOLHA_UNICA", "ESCOLHA_MULTIPLA", "VERDADEIRO_FALSO", "ORDENACAO", "ASSOCIACAO", "RESPOSTA_CURTA" ],
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "dificuldade",
+          "required" : false,
+          "schema" : {
+            "enum" : [ "FACIL", "MEDIA", "DIFICIL" ],
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "fonte",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/AssessmentOverview"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "attempt-controller" ]
+      }
+    },
+    "/api/v1/quiz/stats" : {
+      "get" : {
+        "operationId" : "stats_1",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/AssessmentStats"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "attempt-controller" ]
       }
     },
     "/api/v1/regions" : {

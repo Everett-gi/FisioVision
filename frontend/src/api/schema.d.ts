@@ -27,7 +27,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["list"];
+        get: operations["list_2"];
         put?: never;
         post?: never;
         delete?: never;
@@ -45,7 +45,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["generate"];
+        post: operations["generate_1"];
         delete?: never;
         options?: never;
         head?: never;
@@ -61,7 +61,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["publish_1"];
+        post: operations["publish_2"];
         delete?: never;
         options?: never;
         head?: never;
@@ -93,7 +93,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["archive_1"];
+        post: operations["archive_2"];
         delete?: never;
         options?: never;
         head?: never;
@@ -109,7 +109,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["create"];
+        post: operations["create_1"];
         delete?: never;
         options?: never;
         head?: never;
@@ -157,7 +157,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["archive"];
+        post: operations["archive_1"];
         delete?: never;
         options?: never;
         head?: never;
@@ -172,9 +172,9 @@ export interface paths {
             cookie?: never;
         };
         get?: never;
-        put: operations["edit"];
+        put: operations["edit_1"];
         post?: never;
-        delete: operations["discard"];
+        delete: operations["discard_1"];
         options?: never;
         head?: never;
         patch?: never;
@@ -189,7 +189,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["publish"];
+        post: operations["publish_1"];
         delete?: never;
         options?: never;
         head?: never;
@@ -286,6 +286,198 @@ export interface paths {
         get: operations["page"];
         put?: never;
         post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/questions": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["list_1"];
+        put?: never;
+        post: operations["create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/questions/generate": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["generate"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/questions/publish": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["publish"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/questions/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["question"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/questions/{id}/archive": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["archive"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/questions/{id}/draft": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["edit"];
+        post?: never;
+        delete: operations["discard"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/questions/{id}/restore": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["restore"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/questions/{id}/revision": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["revision"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/quizzes": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["quizzes"];
+        put?: never;
+        post: operations["createQuiz"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/quizzes/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["quiz"];
+        put: operations["editQuiz"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/quizzes/{id}/archive": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["archiveQuiz"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/quizzes/{id}/publish": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["publishQuiz"];
         delete?: never;
         options?: never;
         head?: never;
@@ -740,6 +932,102 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/quiz/attempts": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["list"];
+        put?: never;
+        post: operations["start"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/quiz/attempts/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["attempt"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/quiz/attempts/{id}/finish": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["finish"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/quiz/attempts/{id}/questions/{position}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["answer"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/quiz/overview": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["overview_1"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/quiz/stats": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["stats_1"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/regions": {
         parameters: {
             query?: never;
@@ -909,9 +1197,84 @@ export interface components {
             /** Format: int64 */
             seconds: number;
         };
+        AnswerRequest: {
+            response?: components["schemas"]["Response"] | null;
+        };
+        AssessmentOverview: {
+            /** Format: int32 */
+            available: number;
+            /** Format: int32 */
+            bank: number;
+            /** Format: int32 */
+            missed: number;
+            open: components["schemas"]["AttemptSummary"][];
+            quizzes: components["schemas"]["QuizCard"][];
+            recent: components["schemas"]["AttemptSummary"][];
+        };
+        AssessmentStats: {
+            /** Format: int32 */
+            answered: number;
+            attempts: components["schemas"]["AttemptSummary"][];
+            /** Format: int32 */
+            correct: number;
+            evolution: components["schemas"]["AttemptPoint"][];
+            /** Format: int32 */
+            missed: number;
+            regions: components["schemas"]["Score"][];
+            types: components["schemas"]["Score"][];
+        };
+        AttemptPoint: {
+            /** Format: int32 */
+            correct: number;
+            finishedAt: string;
+            id: string;
+            title: string;
+            /** Format: int32 */
+            total: number;
+        };
+        AttemptSummary: {
+            /** Format: int32 */
+            answered: number;
+            /** Format: int32 */
+            correct?: number | null;
+            deadlineAt?: string | null;
+            /** @enum {string|null} */
+            finishReason?: "ALUNO" | "TEMPO" | null;
+            finishedAt?: string | null;
+            id: string;
+            /** @enum {string} */
+            mode: "ESTUDO" | "PROVA";
+            quizId?: string | null;
+            startedAt: string;
+            title: string;
+            /** Format: int32 */
+            total: number;
+        };
+        AttemptView: {
+            /** Format: int32 */
+            answered: number;
+            /** Format: int32 */
+            correct?: number | null;
+            deadlineAt?: string | null;
+            filters?: components["schemas"]["QuestionFilter"] | null;
+            /** @enum {string|null} */
+            finishReason?: "ALUNO" | "TEMPO" | null;
+            finishedAt?: string | null;
+            id: string;
+            /** @enum {string} */
+            mode: "ESTUDO" | "PROVA";
+            now: string;
+            questions: components["schemas"]["StudentQuestion"][];
+            quizId?: string | null;
+            regions: components["schemas"]["Score"][];
+            startedAt: string;
+            title: string;
+            /** Format: int32 */
+            total: number;
+        };
         AuditEventView: {
             /** @enum {string} */
-            action: "CONTA_CRIADA" | "EMAIL_CONFIRMADO" | "EMAIL_TROCADO" | "LOGIN" | "LOGOUT" | "SESSAO_ENCERRADA" | "REFRESH_REUTILIZADO" | "SENHA_TROCADA" | "SENHA_REDEFINIDA" | "PROVEDOR_VINCULADO" | "PROVEDOR_DESVINCULADO" | "DADOS_EXPORTADOS" | "CONTA_EXCLUIDA" | "PAPEIS_ALTERADOS" | "CONTA_BLOQUEADA" | "CONTA_REATIVADA" | "AUDITORIA_CONSULTADA" | "FONTE_CRIADA" | "FONTE_ALTERADA" | "ARQUIVO_ENVIADO" | "RASCUNHOS_EXTRAIDOS" | "CONTEUDO_CRIADO" | "CONTEUDO_EDITADO" | "CONTEUDO_ENVIADO" | "CONTEUDO_DEVOLVIDO" | "CONTEUDO_APROVADO" | "CONTEUDO_PUBLICADO" | "CONTEUDO_ARQUIVADO" | "CONTEUDO_DESCARTADO" | "CARTOES_GERADOS" | "CARTAO_PUBLICADO" | "CARTAO_ARQUIVADO";
+            action: "CONTA_CRIADA" | "EMAIL_CONFIRMADO" | "EMAIL_TROCADO" | "LOGIN" | "LOGOUT" | "SESSAO_ENCERRADA" | "REFRESH_REUTILIZADO" | "SENHA_TROCADA" | "SENHA_REDEFINIDA" | "PROVEDOR_VINCULADO" | "PROVEDOR_DESVINCULADO" | "DADOS_EXPORTADOS" | "CONTA_EXCLUIDA" | "PAPEIS_ALTERADOS" | "CONTA_BLOQUEADA" | "CONTA_REATIVADA" | "AUDITORIA_CONSULTADA" | "FONTE_CRIADA" | "FONTE_ALTERADA" | "ARQUIVO_ENVIADO" | "RASCUNHOS_EXTRAIDOS" | "CONTEUDO_CRIADO" | "CONTEUDO_EDITADO" | "CONTEUDO_ENVIADO" | "CONTEUDO_DEVOLVIDO" | "CONTEUDO_APROVADO" | "CONTEUDO_PUBLICADO" | "CONTEUDO_ARQUIVADO" | "CONTEUDO_DESCARTADO" | "CARTOES_GERADOS" | "CARTAO_PUBLICADO" | "CARTAO_ARQUIVADO" | "QUESTAO_CRIADA" | "QUESTAO_EDITADA" | "QUESTAO_PUBLICADA" | "QUESTAO_ARQUIVADA" | "QUESTAO_DESCARTADA" | "QUESTOES_GERADAS" | "SIMULADO_CRIADO" | "SIMULADO_EDITADO" | "SIMULADO_PUBLICADO" | "SIMULADO_ARQUIVADO";
             actorId?: string | null;
             at: string;
             detail?: string | null;
@@ -964,6 +1327,23 @@ export interface components {
         ChangePasswordRequest: {
             current?: string | null;
             new: string;
+        };
+        Choice: {
+            correct: boolean;
+            explanation?: string | null;
+            key: string;
+            text: string;
+        };
+        ChoiceFeedback: {
+            correct: boolean;
+            explanation?: string | null;
+            key: string;
+        };
+        ChoiceRequest: {
+            correct?: boolean;
+            explanation?: string | null;
+            key?: string;
+            text: string;
         };
         CitedName: {
             name: string;
@@ -1018,6 +1398,18 @@ export interface components {
             /** Format: int32 */
             created: number;
             needsManualWork: string[];
+        };
+        Feedback: {
+            accepted: string[];
+            choices: components["schemas"]["ChoiceFeedback"][];
+            correct: boolean;
+            explanation?: string | null;
+            matches: {
+                [key: string]: string;
+            };
+            order: string[];
+            sources: components["schemas"]["CardSource"][];
+            statementTrue?: boolean | null;
         };
         FieldOption: {
             /** Format: int32 */
@@ -1078,6 +1470,16 @@ export interface components {
             email: string;
             password: string;
         };
+        MatchPair: {
+            key: string;
+            left: string;
+            right: string;
+        };
+        MatchPairRequest: {
+            key?: string;
+            left: string;
+            right: string;
+        };
         MeView: {
             email: string;
             hasPassword: boolean;
@@ -1091,6 +1493,14 @@ export interface components {
         };
         NewFicha: {
             conceptId: string;
+        };
+        NewQuestion: {
+            conceptId?: string | null;
+            /** @enum {string} */
+            type: "ESCOLHA_UNICA" | "ESCOLHA_MULTIPLA" | "VERDADEIRO_FALSO" | "ORDENACAO" | "ASSOCIACAO" | "RESPOSTA_CURTA";
+        };
+        NewQuiz: {
+            title: string;
         };
         NextCard: {
             answers: components["schemas"]["AnswerPreview"][];
@@ -1127,6 +1537,9 @@ export interface components {
         PublishCards: {
             ids: string[];
         };
+        PublishQuestions: {
+            ids: string[];
+        };
         PublishRequest: {
             contentChange?: boolean;
         };
@@ -1144,6 +1557,110 @@ export interface components {
             publishedAt: string;
             references: components["schemas"]["Reference"][];
         };
+        QuestionAdminView: {
+            archived: boolean;
+            /** Format: int32 */
+            attempts: number;
+            conceptId?: string | null;
+            /** @enum {string|null} */
+            field?: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO" | null;
+            id: string;
+            open?: components["schemas"]["QuestionVersionView"] | null;
+            /** @enum {string} */
+            origin: "MANUAL" | "FICHA";
+            published?: components["schemas"]["QuestionVersionView"] | null;
+            structure?: components["schemas"]["StructureName"] | null;
+        };
+        QuestionBody: {
+            accepted: string[];
+            choices: components["schemas"]["Choice"][];
+            explanation?: string | null;
+            pairs: components["schemas"]["MatchPair"][];
+            statementTrue?: boolean | null;
+            stem: string;
+        };
+        QuestionBodyRequest: {
+            accepted?: string[];
+            choices?: components["schemas"]["ChoiceRequest"][];
+            explanation?: string | null;
+            pairs?: components["schemas"]["MatchPairRequest"][];
+            statementTrue?: boolean | null;
+            stem: string;
+        };
+        QuestionDraftRequest: {
+            body: components["schemas"]["QuestionBodyRequest"];
+            conceptId?: string | null;
+            /** @enum {string|null} */
+            difficulty?: "FACIL" | "MEDIA" | "DIFICIL" | null;
+            references: components["schemas"]["QuestionRef"][];
+            taxonomyId?: string | null;
+            /** @enum {string} */
+            type: "ESCOLHA_UNICA" | "ESCOLHA_MULTIPLA" | "VERDADEIRO_FALSO" | "ORDENACAO" | "ASSOCIACAO" | "RESPOSTA_CURTA";
+        };
+        QuestionFilter: {
+            /** @enum {string|null} */
+            difficulty?: "FACIL" | "MEDIA" | "DIFICIL" | null;
+            regionId?: string | null;
+            sourceId?: string | null;
+            topicId?: string | null;
+            /** @enum {string|null} */
+            type?: "ESCOLHA_UNICA" | "ESCOLHA_MULTIPLA" | "VERDADEIRO_FALSO" | "ORDENACAO" | "ASSOCIACAO" | "RESPOSTA_CURTA" | null;
+        };
+        QuestionGenerationReport: {
+            /** Format: int32 */
+            created: number;
+            /** Format: int32 */
+            existing: number;
+            /** Format: int32 */
+            withoutAlternatives: number;
+        };
+        QuestionRef: {
+            /** Format: int32 */
+            pageEnd: number;
+            /** Format: int32 */
+            pageStart: number;
+            sourceId: string;
+        };
+        QuestionSummary: {
+            archived: boolean;
+            conceptId?: string | null;
+            id: string;
+            /** Format: int32 */
+            number: number;
+            /** @enum {string} */
+            origin: "MANUAL" | "FICHA";
+            /** Format: int32 */
+            publishedNumber?: number | null;
+            ready: boolean;
+            /** @enum {string} */
+            state: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
+            stem: string;
+            structure?: components["schemas"]["StructureName"] | null;
+            /** @enum {string} */
+            type: "ESCOLHA_UNICA" | "ESCOLHA_MULTIPLA" | "VERDADEIRO_FALSO" | "ORDENACAO" | "ASSOCIACAO" | "RESPOSTA_CURTA";
+            updatedAt: string;
+        };
+        QuestionVersionView: {
+            body: components["schemas"]["QuestionBody"];
+            conceptId?: string | null;
+            /** @enum {string|null} */
+            difficulty?: "FACIL" | "MEDIA" | "DIFICIL" | null;
+            /** Format: int32 */
+            number: number;
+            problems: string[];
+            publishedAt?: string | null;
+            references: components["schemas"]["QuestionRef"][];
+            /** @enum {string} */
+            state: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
+            taxonomyId?: string | null;
+            /** @enum {string} */
+            type: "ESCOLHA_UNICA" | "ESCOLHA_MULTIPLA" | "VERDADEIRO_FALSO" | "ORDENACAO" | "ASSOCIACAO" | "RESPOSTA_CURTA";
+            updatedAt: string;
+        };
+        QuestionsPublished: {
+            /** Format: int32 */
+            published: number;
+        };
         QueueCounts: {
             /** Format: int32 */
             learning: number;
@@ -1151,6 +1668,35 @@ export interface components {
             new: number;
             /** Format: int32 */
             review: number;
+        };
+        QuizAdminView: {
+            /** Format: int32 */
+            attempts: number;
+            description?: string | null;
+            id: string;
+            publishedAt?: string | null;
+            questions: components["schemas"]["QuestionSummary"][];
+            /** @enum {string} */
+            state: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
+            /** Format: int32 */
+            timeLimitMin?: number | null;
+            title: string;
+        };
+        QuizCard: {
+            description?: string | null;
+            id: string;
+            /** Format: int32 */
+            questions: number;
+            /** Format: int32 */
+            timeLimitMin?: number | null;
+            title: string;
+        };
+        QuizDraftRequest: {
+            description?: string | null;
+            questionIds: string[];
+            /** Format: int32 */
+            timeLimitMin?: number | null;
+            title: string;
         };
         Reference: {
             field: string;
@@ -1177,6 +1723,14 @@ export interface components {
         ResetPasswordRequest: {
             password: string;
             token: string;
+        };
+        Response: {
+            choices?: string[] | null;
+            matches?: {
+                [key: string]: string;
+            } | null;
+            text?: string | null;
+            truth?: boolean | null;
         };
         ReviewOutcome: {
             cardId: string;
@@ -1207,6 +1761,13 @@ export interface components {
         };
         RolesRequest: {
             roles: string[];
+        };
+        Score: {
+            /** Format: int32 */
+            answered: number;
+            /** Format: int32 */
+            correct: number;
+            key: string;
         };
         SessionSummary: {
             /** Format: int32 */
@@ -1287,6 +1848,24 @@ export interface components {
             /** Format: int32 */
             year?: number | null;
         };
+        StartAttempt: {
+            /** Format: int32 */
+            count?: number | null;
+            /** @enum {string|null} */
+            difficulty?: "FACIL" | "MEDIA" | "DIFICIL" | null;
+            id: string;
+            /** @enum {string|null} */
+            mode?: "ESTUDO" | "PROVA" | null;
+            onlyMissed?: boolean | null;
+            quizId?: string | null;
+            regionId?: string | null;
+            sourceId?: string | null;
+            /** Format: int32 */
+            timeLimitMin?: number | null;
+            topicId?: string | null;
+            /** @enum {string|null} */
+            type?: "ESCOLHA_UNICA" | "ESCOLHA_MULTIPLA" | "VERDADEIRO_FALSO" | "ORDENACAO" | "ASSOCIACAO" | "RESPOSTA_CURTA" | null;
+        };
         StatusRequest: {
             /** @enum {string} */
             status: "ATIVA" | "BLOQUEADA";
@@ -1294,6 +1873,26 @@ export interface components {
         StructureName: {
             lang: string;
             text: string;
+        };
+        StudentChoice: {
+            key: string;
+            text: string;
+        };
+        StudentQuestion: {
+            answeredAt?: string | null;
+            choices: components["schemas"]["StudentChoice"][];
+            conceptId?: string | null;
+            feedback?: components["schemas"]["Feedback"] | null;
+            lefts: components["schemas"]["StudentChoice"][];
+            /** Format: int32 */
+            position: number;
+            regionId?: string | null;
+            response?: components["schemas"]["Response"] | null;
+            rights: components["schemas"]["StudentChoice"][];
+            stem: string;
+            structure?: components["schemas"]["StructureName"] | null;
+            /** @enum {string} */
+            type: "ESCOLHA_UNICA" | "ESCOLHA_MULTIPLA" | "VERDADEIRO_FALSO" | "ORDENACAO" | "ASSOCIACAO" | "RESPOSTA_CURTA";
         };
         StudyCard: {
             answer: string;
@@ -1421,7 +2020,7 @@ export interface operations {
             };
         };
     };
-    list: {
+    list_2: {
         parameters: {
             query?: {
                 state?: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
@@ -1443,7 +2042,7 @@ export interface operations {
             };
         };
     };
-    generate: {
+    generate_1: {
         parameters: {
             query?: never;
             header?: never;
@@ -1463,7 +2062,7 @@ export interface operations {
             };
         };
     };
-    publish_1: {
+    publish_2: {
         parameters: {
             query?: never;
             header?: never;
@@ -1509,7 +2108,7 @@ export interface operations {
             };
         };
     };
-    archive_1: {
+    archive_2: {
         parameters: {
             query?: never;
             header?: never;
@@ -1529,7 +2128,7 @@ export interface operations {
             };
         };
     };
-    create: {
+    create_1: {
         parameters: {
             query?: never;
             header?: never;
@@ -1597,7 +2196,7 @@ export interface operations {
             };
         };
     };
-    archive: {
+    archive_1: {
         parameters: {
             query?: never;
             header?: never;
@@ -1617,7 +2216,7 @@ export interface operations {
             };
         };
     };
-    edit: {
+    edit_1: {
         parameters: {
             query?: never;
             header?: never;
@@ -1643,7 +2242,7 @@ export interface operations {
             };
         };
     };
-    discard: {
+    discard_1: {
         parameters: {
             query?: never;
             header?: never;
@@ -1663,7 +2262,7 @@ export interface operations {
             };
         };
     };
-    publish: {
+    publish_1: {
         parameters: {
             query?: never;
             header?: never;
@@ -1825,6 +2424,360 @@ export interface operations {
                 };
                 content: {
                     "*/*": components["schemas"]["SourcePage"];
+                };
+            };
+        };
+    };
+    list_1: {
+        parameters: {
+            query?: {
+                state?: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["QuestionSummary"][];
+                };
+            };
+        };
+    };
+    create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["NewQuestion"];
+            };
+        };
+        responses: {
+            /** @description Created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["QuestionAdminView"];
+                };
+            };
+        };
+    };
+    generate: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["QuestionGenerationReport"];
+                };
+            };
+        };
+    };
+    publish: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PublishQuestions"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["QuestionsPublished"];
+                };
+            };
+        };
+    };
+    question: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["QuestionAdminView"];
+                };
+            };
+        };
+    };
+    archive: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    edit: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["QuestionDraftRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["QuestionAdminView"];
+                };
+            };
+        };
+    };
+    discard: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    restore: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    revision: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["QuestionAdminView"];
+                };
+            };
+        };
+    };
+    quizzes: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["QuizAdminView"][];
+                };
+            };
+        };
+    };
+    createQuiz: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["NewQuiz"];
+            };
+        };
+        responses: {
+            /** @description Created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["QuizAdminView"];
+                };
+            };
+        };
+    };
+    quiz: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["QuizAdminView"];
+                };
+            };
+        };
+    };
+    editQuiz: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["QuizDraftRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["QuizAdminView"];
+                };
+            };
+        };
+    };
+    archiveQuiz: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    publishQuiz: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["QuizAdminView"];
                 };
             };
         };
@@ -2436,6 +3389,167 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content?: never;
+            };
+        };
+    };
+    list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["AttemptSummary"][];
+                };
+            };
+        };
+    };
+    start: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["StartAttempt"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["AttemptView"];
+                };
+            };
+        };
+    };
+    attempt: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["AttemptView"];
+                };
+            };
+        };
+    };
+    finish: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["AttemptView"];
+                };
+            };
+        };
+    };
+    answer: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+                position: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AnswerRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["StudentQuestion"];
+                };
+            };
+        };
+    };
+    overview_1: {
+        parameters: {
+            query?: {
+                regiao?: string;
+                tema?: string;
+                tipo?: "ESCOLHA_UNICA" | "ESCOLHA_MULTIPLA" | "VERDADEIRO_FALSO" | "ORDENACAO" | "ASSOCIACAO" | "RESPOSTA_CURTA";
+                dificuldade?: "FACIL" | "MEDIA" | "DIFICIL";
+                fonte?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["AssessmentOverview"];
+                };
+            };
+        };
+    };
+    stats_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["AssessmentStats"];
+                };
             };
         };
     };

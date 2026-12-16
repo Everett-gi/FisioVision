@@ -195,7 +195,7 @@ function Filters({ overview, search }: { overview: StudyOverview; search: StudyS
   )
 }
 
-function Choice(props: {
+export function Choice(props: {
   pressed: boolean
   onClick: () => void
   disabled?: boolean

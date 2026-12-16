@@ -281,3 +281,68 @@
   color: var(--review-ink);
   font-weight: 600;
 }
+
+/* Questões e simulados */
+
+.newRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: var(--space-3);
+}
+
+.choiceRow {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto auto auto;
+  align-items: center;
+  gap: var(--space-2);
+  padding-block: var(--space-2);
+  border-block-end: 1px solid var(--line);
+}
+
+.choiceRow input:not([type]),
+.choiceRow input[type="text"],
+.choiceNote {
+  min-block-size: var(--tap);
+  min-inline-size: 0;
+  padding-inline: var(--space-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-tape);
+  background: var(--panel);
+  color: inherit;
+  font: inherit;
+}
+
+.choiceNote {
+  grid-column: 2 / -1;
+}
+
+@media (max-width: 40rem) {
+  .choiceRow {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+
+  .choiceNote {
+    grid-column: 1 / -1;
+  }
+}
+
+.picked {
+  display: grid;
+  gap: var(--space-2);
+  padding: 0;
+  list-style: none;
+}
+
+.picked li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto auto;
+  align-items: center;
+  gap: var(--space-2);
+  padding-block: var(--space-2);
+  border-block-end: 1px solid var(--line);
+}
+
+ul.picked li {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
