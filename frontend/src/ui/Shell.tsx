@@ -25,6 +25,8 @@ const TITLES: Record<string, string> = {
   '/acervo': 'Acervo',
   '/acervo/marcacoes': 'Suas marcações',
   '/videos': 'Vídeos',
+  '/mapas': 'Mapas e linhas do tempo',
+  '/admin/mapas': 'Mapas e linhas do tempo',
   '/admin/videos': 'Vídeos',
   '/entrar': 'Entrar',
   '/cadastrar': 'Criar conta',

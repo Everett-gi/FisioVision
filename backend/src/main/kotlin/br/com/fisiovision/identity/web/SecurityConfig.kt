@@ -160,6 +160,8 @@ class SecurityConfig {
             "/api/v1/auth/options",
             "/api/v1/auth/privacy-notice",
             "/api/v1/content/**",
+            "/api/v1/diagrams",
+            "/api/v1/diagrams/*",
         )
     }
 }

@@ -19,14 +19,14 @@ Cada pacote direto de `br.com.fisiovision` é um módulo. O teste `ModularityTes
 | Módulo | Cuida de | Estado |
 |---|---|---|
 | `platform` | Banco, backup, segurança HTTP, erros. Aberto aos demais | pronto |
-| `content` | Fontes, PDFs cifrados, fichas e suas versões, cartões, banco de questões, simulados e vídeos | pronto |
+| `content` | Fontes, PDFs cifrados, fichas e suas versões, cartões, banco de questões, simulados, vídeos, mapas e linhas do tempo | pronto |
 | `anatomy` | Modelos, conceitos e estruturas 3D | pronto |
 | `identity` | Contas, sessões, papéis, login Google, LGPD | pronto |
 | `audit` | Trilha de auditoria | pronto |
 | `study` | Progresso de cada pessoa, agendamento (FSRS), respostas, estatísticas | pronto |
 | `assessment` | Tentativas de questionário, correção, desempenho | pronto |
 | `library` | Leitura de PDF, destaques e marcadores, vídeos, progresso e notas | pronto |
-| `maps`, `cases`, `protocols` | Mapas e linhas do tempo, casos, protocolos | fases 7 e 8 |
+| `cases`, `protocols` | Casos, protocolos | fase 8 |
 
 Dentro do módulo, um controller fino chama uma classe de consulta ou caso de uso, que usa jOOQ direto. Regra com lógica de verdade (agendamento, correção de prova) vai para classe Kotlin pura, sem Spring. Não há camada de repositório só por cerimônia.
 
@@ -52,6 +52,7 @@ Dentro do módulo, um controller fino chama uma classe de consulta ou caso de us
 - `source.reading`: leitura do PDF no app, fechada por padrão; liberar exige o motivo (gatilho).
 - `pdf_mark`: destaque (citação, contexto e posição no texto da página) ou marcador de página, de uma pessoa, num arquivo.
 - `video`, `video_track`, `video_chapter`: o vídeo do dono, as legendas em WebVTT e os capítulos. O arquivo fica cifrado no cofre.
+- `diagram`, `diagram_version`: mapa mental ou linha do tempo, com versões; nós, ligações (com o significado) e eventos ficam no JSON da versão, com fonte e página. O mapa gerado das fichas guarda a chave da região.
 - `video_progress`, `video_note`: onde cada pessoa parou, favoritos e notas por momento.
 - `quiz_attempt`, `attempt_question`: a tentativa de uma pessoa. Cada questão aponta para a versão mostrada e guarda a ordem das alternativas. Finalizada, nada muda (gatilho): finalizar de novo não mexe na nota.
 

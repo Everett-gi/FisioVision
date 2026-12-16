@@ -2,7 +2,7 @@
 
 Plataforma de estudos de Fisioterapia em que cada informação mostra a fonte e a página de onde saiu.
 
-Fases 0 a 6 do [roadmap](docs/ROADMAP.md) prontas. Funcionam hoje:
+Fases 0 a 7 do [roadmap](docs/ROADMAP.md) prontas. Funcionam hoje:
 
 - laboratório 3D com ossos, músculos e articulações: 723 estruturas, 161 com nome em português citado;
 - navegação pelas quatro regiões do corpo;
@@ -14,9 +14,10 @@ Fases 0 a 6 do [roadmap](docs/ROADMAP.md) prontas. Funcionam hoje:
 - cartões: cada ficha publicada vira cartões de origem, inserção, ação e inervação, que você confere antes de irem ao ar. O aluno estuda com repetição espaçada (FSRS), vê a fonte de cada resposta e abre a estrutura no laboratório 3D;
 - questões: você escreve questões de seis tipos ou gera rascunhos a partir das fichas, e monta simulados. O aluno faz prática rápida (correção na hora ou no fim, com tempo opcional), simulados, refaz as que errou e acompanha o desempenho. A prova interrompida continua de onde parou;
 - leitura de PDF no app, para as fontes que você liberar com o motivo: busca, índice, destaques em quatro cores, marcadores e notas, que voltam no mesmo trecho em qualquer tela;
-- vídeos com legenda, transcrição pesquisável, capítulos, velocidade, retomada de onde parou, favoritos e notas por momento.
+- vídeos com legenda, transcrição pesquisável, capítulos, velocidade, retomada de onde parou, favoritos e notas por momento;
+- mapas mentais e linhas do tempo, em desenho e em lista, com o significado de cada ligação e a fonte de cada afirmação; mapa de inervação por região gerado das fichas.
 
-Mapas mentais, linha do tempo, casos e protocolos ainda não existem.
+Casos clínicos e protocolos ainda não existem.
 
 ## Rodar no computador
 

@@ -382,3 +382,19 @@ ul.picked li {
   border-radius: var(--radius-panel);
   background: #000;
 }
+
+/* Mapas e linhas do tempo */
+
+.itemBox {
+  display: grid;
+  gap: var(--space-2);
+  padding-block: var(--space-3);
+  border-block-end: 1px solid var(--line);
+}
+
+.refsBox summary {
+  min-block-size: var(--tap);
+  padding-block: var(--space-2);
+  cursor: pointer;
+  color: var(--link);
+}

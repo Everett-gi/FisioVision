@@ -1,6 +1,7 @@
 import { createRootRoute, createRoute, createRouter, Link, lazyRouteComponent } from '@tanstack/react-router'
 import type { CardField, Difficulty, MarkColor, QuestionType, QuizSearch, StudySearch } from './api/client'
 import { type LayerId, parseLayers } from './lab/anatomy'
+import { DiagramPage, MapsPage } from './maps/MapsPages'
 import { AccountPage } from './pages/account/AccountPage'
 import {
   ConfirmEmailChangePage,
@@ -14,6 +15,7 @@ import {
 import { CardsPage, type CardTab } from './pages/admin/CardsPage'
 import { ContentItemPage } from './pages/admin/ContentItemPage'
 import { ContentPage, type ContentTab } from './pages/admin/ContentPage'
+import { DiagramEditPage, DiagramsAdminPage } from './pages/admin/DiagramsAdminPage'
 import { PeoplePage } from './pages/admin/PeoplePage'
 import { QuestionEditPage } from './pages/admin/QuestionEditPage'
 import { QuestionsPage, type QuestionTab } from './pages/admin/QuestionsPage'
@@ -182,6 +184,10 @@ const routeTree = root.addChildren([
   createRoute({ getParentRoute: () => root, path: '/admin/videos', component: VideosAdminPage }),
   createRoute({ getParentRoute: () => root, path: '/admin/videos/$videoId', component: VideoEditPage }),
   createRoute({ getParentRoute: () => root, path: '/videos', component: VideosPage }),
+  createRoute({ getParentRoute: () => root, path: '/mapas', component: MapsPage }),
+  createRoute({ getParentRoute: () => root, path: '/mapas/$diagramId', component: DiagramPage }),
+  createRoute({ getParentRoute: () => root, path: '/admin/mapas', component: DiagramsAdminPage }),
+  createRoute({ getParentRoute: () => root, path: '/admin/mapas/$diagramId', component: DiagramEditPage }),
   createRoute({ getParentRoute: () => root, path: '/videos/$videoId', component: VideoPage }),
   createRoute({
     getParentRoute: () => root,

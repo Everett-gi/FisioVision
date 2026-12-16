@@ -57,6 +57,10 @@ enum class AuditAction {
     VIDEO_ENVIADO,
     VIDEO_PUBLICADO,
     VIDEO_ARQUIVADO,
+    DIAGRAMA_CRIADO,
+    DIAGRAMA_EDITADO,
+    DIAGRAMA_PUBLICADO,
+    DIAGRAMA_ARQUIVADO,
 }
 
 data class AuditEventView(

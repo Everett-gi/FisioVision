@@ -617,7 +617,7 @@ function Place({ form, setForm }: { form: Form; setForm: (form: Form) => void })
   )
 }
 
-function References(props: {
+export function References(props: {
   refs: QuestionRef[]
   setRefs: (refs: QuestionRef[]) => void
   onFocus: (r: QuestionRef) => void

@@ -1,0 +1,98 @@
+import AxeBuilder from '@axe-core/playwright'
+import { expect, type Page, test } from '@playwright/test'
+import { login } from './helpers'
+
+async function axe(page: Page) {
+  const { violations } = await new AxeBuilder({ page })
+    .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
+    .analyze()
+  expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(' | ')}`)).toEqual([])
+  const overflow = await page.evaluate(
+    () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+  )
+  expect(overflow).toBeLessThanOrEqual(0)
+}
+
+test('o dono publica um mapa; qualquer pessoa lê em desenho e em lista, com o significado de cada ligação', async ({
+  browser,
+  page: visitor,
+}, info) => {
+  const title = `DEMO mapa ${info.project.name} ${Date.now()}`
+  const owner = await (await browser.newContext()).newPage()
+  await login(owner, 'admin@exemplo.test')
+  await owner.goto('/admin/mapas')
+  await owner.getByLabel('Título').fill(title)
+  await owner.getByRole('button', { name: 'Criar' }).click()
+  await expect(owner.getByRole('heading', { level: 1 })).toHaveText(title)
+
+  await owner.getByRole('button', { name: 'Conceito', exact: true }).click()
+  await owner.getByRole('button', { name: 'Conceito', exact: true }).click()
+  await owner.getByLabel('Nome', { exact: true }).nth(0).fill('conceito central de demonstração')
+  await owner.getByLabel('Nome', { exact: true }).nth(1).fill('conceito filho de demonstração')
+  await owner.getByRole('button', { name: 'Ligação', exact: true }).click()
+  await owner.getByLabel('Significa').fill('inclui')
+  await owner.getByRole('button', { name: 'Conferi, publicar' }).click()
+  await expect(owner.getByRole('heading', { name: 'No ar' })).toBeVisible()
+  await axe(owner)
+
+  // Sem conta: mapa publicado é aberto, como a ficha.
+  await visitor.goto('/mapas')
+  await visitor.getByRole('link', { name: title }).click()
+  await expect(visitor.getByRole('heading', { level: 1 })).toHaveText(title)
+  await expect(visitor.locator('[data-node]')).toHaveCount(2)
+  await axe(visitor)
+
+  await visitor.getByRole('button', { name: 'Lista' }).click()
+  await expect(visitor.getByText('inclui →')).toBeVisible()
+  await visitor.getByRole('button', { name: 'Recolher conceito central de demonstração' }).click()
+  await expect(visitor.getByText('conceito filho de demonstração')).toHaveCount(0)
+  await visitor.getByLabel('Buscar conceito').fill('filho de demonstracao')
+  await expect(visitor.getByText('1 encontrado')).toBeVisible()
+  await expect(visitor.locator('mark', { hasText: 'conceito filho de demonstração' })).toBeVisible()
+  await axe(visitor)
+})
+
+test('linha do tempo publicada sai em ordem, com fonte em cada evento', async ({
+  browser,
+  page: visitor,
+}, info) => {
+  const title = `DEMO linha ${info.project.name} ${Date.now()}`
+  const owner = await (await browser.newContext()).newPage()
+  await login(owner, 'admin@exemplo.test')
+  await owner.goto('/admin/mapas')
+  await owner.getByLabel('Tipo').selectOption('LINHA_DO_TEMPO')
+  await owner.getByLabel('Título').fill(title)
+  await owner.getByRole('button', { name: 'Criar' }).click()
+  await expect(owner.getByRole('heading', { level: 1 })).toHaveText(title)
+
+  for (const [i, [year, name]] of [
+    ['1990', 'evento posterior de demonstração'],
+    ['1950', 'evento anterior de demonstração'],
+  ].entries()) {
+    await owner.getByRole('button', { name: 'Evento', exact: true }).click()
+    await owner.getByLabel('Ano', { exact: true }).nth(i).fill(year)
+    await owner
+      .getByLabel('Título', { exact: true })
+      .nth(i + 1)
+      .fill(name)
+    await owner.getByText('Fonte e página (0)').first().click()
+    await owner.getByRole('button', { name: 'Fonte', exact: true }).nth(i).click()
+  }
+  await owner.getByRole('button', { name: 'Conferi, publicar' }).click()
+  await expect(owner.getByRole('heading', { name: 'No ar' })).toBeVisible()
+
+  await visitor.goto('/mapas')
+  await visitor.getByRole('link', { name: title }).click()
+  const events = visitor.locator('ol li')
+  await expect(events.nth(0)).toContainText('evento anterior de demonstração')
+  await expect(events.nth(1)).toContainText('evento posterior de demonstração')
+  await events.nth(0).getByText('evento anterior de demonstração').click()
+  await expect(events.nth(0).getByRole('link', { name: /p\. 1/ })).toBeVisible()
+  await axe(visitor)
+})
+
+test('quem estuda não entra na edição de mapas', async ({ page }) => {
+  await login(page, 'aluno@exemplo.test')
+  await page.goto('/admin/mapas')
+  await expect(page.getByText('Sua conta não tem acesso a esta área.')).toBeVisible()
+})
