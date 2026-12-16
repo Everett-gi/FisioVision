@@ -27,7 +27,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["list_4"];
+        get: operations["list_6"];
         put?: never;
         post?: never;
         delete?: never;
@@ -45,7 +45,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["generate_1"];
+        post: operations["generate_2"];
         delete?: never;
         options?: never;
         head?: never;
@@ -61,7 +61,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["publish_3"];
+        post: operations["publish_4"];
         delete?: never;
         options?: never;
         head?: never;
@@ -93,7 +93,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["archive_3"];
+        post: operations["archive_4"];
         delete?: never;
         options?: never;
         head?: never;
@@ -109,7 +109,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["create_2"];
+        post: operations["create_3"];
         delete?: never;
         options?: never;
         head?: never;
@@ -157,7 +157,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["archive_2"];
+        post: operations["archive_3"];
         delete?: never;
         options?: never;
         head?: never;
@@ -172,9 +172,9 @@ export interface paths {
             cookie?: never;
         };
         get?: never;
-        put: operations["edit_1"];
+        put: operations["edit_2"];
         post?: never;
-        delete: operations["discard_1"];
+        delete: operations["discard_2"];
         options?: never;
         head?: never;
         patch?: never;
@@ -189,7 +189,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["publish_2"];
+        post: operations["publish_3"];
         delete?: never;
         options?: never;
         head?: never;
@@ -302,6 +302,134 @@ export interface paths {
         get?: never;
         put: operations["reading"];
         post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/diagrams": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["list_3"];
+        put?: never;
+        post: operations["create_2"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/diagrams/generate": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["generate_1"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/diagrams/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["diagram_1"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/diagrams/{id}/archive": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["archive_2"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/diagrams/{id}/draft": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["edit_1"];
+        post?: never;
+        delete: operations["discard_1"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/diagrams/{id}/publish": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["publish_2"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/diagrams/{id}/restore": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["restore_1"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/diagrams/{id}/revision": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["revision_1"];
         delete?: never;
         options?: never;
         head?: never;
@@ -868,6 +996,38 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/diagrams": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["list_5"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/diagrams/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["diagram"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/library": {
         parameters: {
             query?: never;
@@ -1387,7 +1547,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["list_3"];
+        get: operations["list_4"];
         put?: never;
         post?: never;
         delete?: never;
@@ -1610,7 +1770,7 @@ export interface components {
         };
         AuditEventView: {
             /** @enum {string} */
-            action: "CONTA_CRIADA" | "EMAIL_CONFIRMADO" | "EMAIL_TROCADO" | "LOGIN" | "LOGOUT" | "SESSAO_ENCERRADA" | "REFRESH_REUTILIZADO" | "SENHA_TROCADA" | "SENHA_REDEFINIDA" | "PROVEDOR_VINCULADO" | "PROVEDOR_DESVINCULADO" | "DADOS_EXPORTADOS" | "CONTA_EXCLUIDA" | "PAPEIS_ALTERADOS" | "CONTA_BLOQUEADA" | "CONTA_REATIVADA" | "AUDITORIA_CONSULTADA" | "FONTE_CRIADA" | "FONTE_ALTERADA" | "ARQUIVO_ENVIADO" | "RASCUNHOS_EXTRAIDOS" | "CONTEUDO_CRIADO" | "CONTEUDO_EDITADO" | "CONTEUDO_ENVIADO" | "CONTEUDO_DEVOLVIDO" | "CONTEUDO_APROVADO" | "CONTEUDO_PUBLICADO" | "CONTEUDO_ARQUIVADO" | "CONTEUDO_DESCARTADO" | "CARTOES_GERADOS" | "CARTAO_PUBLICADO" | "CARTAO_ARQUIVADO" | "QUESTAO_CRIADA" | "QUESTAO_EDITADA" | "QUESTAO_PUBLICADA" | "QUESTAO_ARQUIVADA" | "QUESTAO_DESCARTADA" | "QUESTOES_GERADAS" | "SIMULADO_CRIADO" | "SIMULADO_EDITADO" | "SIMULADO_PUBLICADO" | "SIMULADO_ARQUIVADO" | "VIDEO_CRIADO" | "VIDEO_EDITADO" | "VIDEO_ENVIADO" | "VIDEO_PUBLICADO" | "VIDEO_ARQUIVADO";
+            action: "CONTA_CRIADA" | "EMAIL_CONFIRMADO" | "EMAIL_TROCADO" | "LOGIN" | "LOGOUT" | "SESSAO_ENCERRADA" | "REFRESH_REUTILIZADO" | "SENHA_TROCADA" | "SENHA_REDEFINIDA" | "PROVEDOR_VINCULADO" | "PROVEDOR_DESVINCULADO" | "DADOS_EXPORTADOS" | "CONTA_EXCLUIDA" | "PAPEIS_ALTERADOS" | "CONTA_BLOQUEADA" | "CONTA_REATIVADA" | "AUDITORIA_CONSULTADA" | "FONTE_CRIADA" | "FONTE_ALTERADA" | "ARQUIVO_ENVIADO" | "RASCUNHOS_EXTRAIDOS" | "CONTEUDO_CRIADO" | "CONTEUDO_EDITADO" | "CONTEUDO_ENVIADO" | "CONTEUDO_DEVOLVIDO" | "CONTEUDO_APROVADO" | "CONTEUDO_PUBLICADO" | "CONTEUDO_ARQUIVADO" | "CONTEUDO_DESCARTADO" | "CARTOES_GERADOS" | "CARTAO_PUBLICADO" | "CARTAO_ARQUIVADO" | "QUESTAO_CRIADA" | "QUESTAO_EDITADA" | "QUESTAO_PUBLICADA" | "QUESTAO_ARQUIVADA" | "QUESTAO_DESCARTADA" | "QUESTOES_GERADAS" | "SIMULADO_CRIADO" | "SIMULADO_EDITADO" | "SIMULADO_PUBLICADO" | "SIMULADO_ARQUIVADO" | "VIDEO_CRIADO" | "VIDEO_EDITADO" | "VIDEO_ENVIADO" | "VIDEO_PUBLICADO" | "VIDEO_ARQUIVADO" | "DIAGRAMA_CRIADO" | "DIAGRAMA_EDITADO" | "DIAGRAMA_PUBLICADO" | "DIAGRAMA_ARQUIVADO";
             actorId?: string | null;
             at: string;
             detail?: string | null;
@@ -1706,6 +1866,74 @@ export interface components {
             /** Format: int32 */
             cards: number;
             day: string;
+        };
+        DiagramAdminView: {
+            archived: boolean;
+            id: string;
+            /** @enum {string} */
+            kind: "MAPA" | "LINHA_DO_TEMPO";
+            open?: components["schemas"]["DiagramVersionView"] | null;
+            /** @enum {string} */
+            origin: "MANUAL" | "FICHA";
+            published?: components["schemas"]["DiagramVersionView"] | null;
+        };
+        DiagramBody: {
+            edges: components["schemas"]["MapEdge"][];
+            events: components["schemas"]["TimelineEvent"][];
+            nodes: components["schemas"]["MapNode"][];
+            root?: string | null;
+        };
+        DiagramBodyRequest: {
+            edges?: components["schemas"]["MapEdgeRequest"][];
+            events?: components["schemas"]["TimelineEventRequest"][];
+            nodes?: components["schemas"]["MapNodeRequest"][];
+            root?: string | null;
+        };
+        DiagramDraftRequest: {
+            body: components["schemas"]["DiagramBodyRequest"];
+            description?: string | null;
+            taxonomyId?: string | null;
+            title: string;
+        };
+        DiagramGenerationReport: {
+            /** Format: int32 */
+            created: number;
+            /** Format: int32 */
+            unchanged: number;
+            /** Format: int32 */
+            updated: number;
+            /** Format: int32 */
+            withoutFichas: number;
+        };
+        DiagramSummary: {
+            archived: boolean;
+            id: string;
+            /** @enum {string} */
+            kind: "MAPA" | "LINHA_DO_TEMPO";
+            /** Format: int32 */
+            number: number;
+            /** @enum {string} */
+            origin: "MANUAL" | "FICHA";
+            /** Format: int32 */
+            publishedNumber?: number | null;
+            ready: boolean;
+            /** @enum {string} */
+            state: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
+            title: string;
+            updatedAt: string;
+        };
+        DiagramVersionView: {
+            body: components["schemas"]["DiagramBody"];
+            description?: string | null;
+            /** Format: int32 */
+            number: number;
+            problems: string[];
+            publishedAt?: string | null;
+            /** @enum {string} */
+            state: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
+            taxonomyId?: string | null;
+            title: string;
+            updatedAt: string;
         };
         DraftRequest: {
             fields: {
@@ -1828,6 +2056,40 @@ export interface components {
             email: string;
             password: string;
         };
+        MapEdge: {
+            from: string;
+            id: string;
+            label: string;
+            refs: components["schemas"]["QuestionRef"][];
+            to: string;
+            tree: boolean;
+        };
+        MapEdgeRequest: {
+            from: string;
+            id?: string;
+            label: string;
+            refs?: components["schemas"]["QuestionRef"][];
+            to: string;
+            tree?: boolean;
+        };
+        MapNode: {
+            conceptId?: string | null;
+            /** @enum {string} */
+            group: "CONCEITO" | "ESTRUTURA" | "NERVO" | "FUNCAO" | "AVALIACAO" | "TECNICA" | "OUTRO";
+            id: string;
+            label: string;
+            note?: string | null;
+            refs: components["schemas"]["QuestionRef"][];
+        };
+        MapNodeRequest: {
+            conceptId?: string | null;
+            /** @enum {string} */
+            group?: "CONCEITO" | "ESTRUTURA" | "NERVO" | "FUNCAO" | "AVALIACAO" | "TECNICA" | "OUTRO";
+            id?: string;
+            label: string;
+            note?: string | null;
+            refs?: components["schemas"]["QuestionRef"][];
+        };
         MarkRequest: {
             /** @enum {string|null} */
             color?: "AMARELO" | "VERDE" | "AZUL" | "ROSA" | null;
@@ -1885,6 +2147,11 @@ export interface components {
             providers: string[];
             roles: string[];
             timezone: string;
+        };
+        NewDiagram: {
+            /** @enum {string} */
+            kind: "MAPA" | "LINHA_DO_TEMPO";
+            title: string;
         };
         NewFicha: {
             conceptId: string;
@@ -1959,6 +2226,19 @@ export interface components {
         PublishedCount: {
             /** Format: int32 */
             published: number;
+        };
+        PublishedDiagram: {
+            body: components["schemas"]["DiagramBody"];
+            description?: string | null;
+            id: string;
+            /** @enum {string} */
+            kind: "MAPA" | "LINHA_DO_TEMPO";
+            /** Format: int32 */
+            number: number;
+            publishedAt: string;
+            regionId?: string | null;
+            taxonomyId?: string | null;
+            title: string;
         };
         PublishedView: {
             conceptId: string;
@@ -2370,6 +2650,32 @@ export interface components {
             id: string;
             name: string;
         };
+        TimelineEvent: {
+            description?: string | null;
+            /** Format: int32 */
+            end?: number | null;
+            group?: string | null;
+            id: string;
+            label?: string | null;
+            milestone: boolean;
+            refs: components["schemas"]["QuestionRef"][];
+            /** Format: int32 */
+            start: number;
+            title: string;
+        };
+        TimelineEventRequest: {
+            description?: string | null;
+            /** Format: int32 */
+            end?: number | null;
+            group?: string | null;
+            id?: string;
+            label?: string | null;
+            milestone?: boolean;
+            refs?: components["schemas"]["QuestionRef"][];
+            /** Format: int32 */
+            start: number;
+            title: string;
+        };
         TokenRequest: {
             token: string;
         };
@@ -2550,7 +2856,7 @@ export interface operations {
             };
         };
     };
-    list_4: {
+    list_6: {
         parameters: {
             query?: {
                 state?: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
@@ -2572,7 +2878,7 @@ export interface operations {
             };
         };
     };
-    generate_1: {
+    generate_2: {
         parameters: {
             query?: never;
             header?: never;
@@ -2592,7 +2898,7 @@ export interface operations {
             };
         };
     };
-    publish_3: {
+    publish_4: {
         parameters: {
             query?: never;
             header?: never;
@@ -2638,7 +2944,7 @@ export interface operations {
             };
         };
     };
-    archive_3: {
+    archive_4: {
         parameters: {
             query?: never;
             header?: never;
@@ -2658,7 +2964,7 @@ export interface operations {
             };
         };
     };
-    create_2: {
+    create_3: {
         parameters: {
             query?: never;
             header?: never;
@@ -2726,7 +3032,7 @@ export interface operations {
             };
         };
     };
-    archive_2: {
+    archive_3: {
         parameters: {
             query?: never;
             header?: never;
@@ -2746,7 +3052,7 @@ export interface operations {
             };
         };
     };
-    edit_1: {
+    edit_2: {
         parameters: {
             query?: never;
             header?: never;
@@ -2772,7 +3078,7 @@ export interface operations {
             };
         };
     };
-    discard_1: {
+    discard_2: {
         parameters: {
             query?: never;
             header?: never;
@@ -2792,7 +3098,7 @@ export interface operations {
             };
         };
     };
-    publish_2: {
+    publish_3: {
         parameters: {
             query?: never;
             header?: never;
@@ -2979,6 +3285,222 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content?: never;
+            };
+        };
+    };
+    list_3: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["DiagramSummary"][];
+                };
+            };
+        };
+    };
+    create_2: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["NewDiagram"];
+            };
+        };
+        responses: {
+            /** @description Created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["DiagramAdminView"];
+                };
+            };
+        };
+    };
+    generate_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["DiagramGenerationReport"];
+                };
+            };
+        };
+    };
+    diagram_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["DiagramAdminView"];
+                };
+            };
+        };
+    };
+    archive_2: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    edit_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DiagramDraftRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["DiagramAdminView"];
+                };
+            };
+        };
+    };
+    discard_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    publish_2: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["DiagramAdminView"];
+                };
+            };
+        };
+    };
+    restore_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    revision_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["DiagramAdminView"];
+                };
             };
         };
     };
@@ -3913,6 +4435,48 @@ export interface operations {
             };
         };
     };
+    list_5: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PublishedDiagram"][];
+                };
+            };
+        };
+    };
+    diagram: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PublishedDiagram"];
+                };
+            };
+        };
+    };
     items: {
         parameters: {
             query?: never;
@@ -4701,7 +5265,7 @@ export interface operations {
             };
         };
     };
-    list_3: {
+    list_4: {
         parameters: {
             query?: never;
             header?: never;

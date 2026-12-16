@@ -1,6 +1,6 @@
 import { useQuery } from '@tanstack/react-query'
 import { Link } from '@tanstack/react-router'
-import { BookOpen, Clapperboard, Highlighter } from 'lucide-react'
+import { BookOpen, Clapperboard, Highlighter, Network } from 'lucide-react'
 import { meQuery, type Source, sourcesQuery } from '../api/client'
 import { Notice, Skeleton } from '../ui/parts'
 import { useAdmin } from './admin/AdminNav'
@@ -46,6 +46,9 @@ export function LibraryPage() {
             </Link>
             <Link to="/videos" className={css.marksLink}>
               <Clapperboard size={18} aria-hidden="true" /> Vídeos
+            </Link>
+            <Link to="/mapas" className={css.marksLink}>
+              <Network size={18} aria-hidden="true" /> Mapas e linhas do tempo
             </Link>
           </p>
         )}

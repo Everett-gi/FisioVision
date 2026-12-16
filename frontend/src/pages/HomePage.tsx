@@ -69,6 +69,10 @@ export function HomePage() {
         <Link to="/videos" search={{}}>
           vídeos
         </Link>
+        , ver{' '}
+        <Link to="/mapas" search={{}}>
+          mapas e linhas do tempo
+        </Link>
         , explorar a anatomia em 3D, ler as fichas já revisadas e consultar o acervo e os PDFs liberados.
       </p>
     </div>

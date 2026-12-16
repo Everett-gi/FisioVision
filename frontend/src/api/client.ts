@@ -56,6 +56,14 @@ export type VideoView = Schemas['VideoView']
 export type VideoNote = Schemas['VideoNote']
 export type VideoAdminView = Schemas['VideoAdminView']
 export type VideoChapter = Schemas['VideoChapter']
+export type Diagram = Schemas['PublishedDiagram']
+export type DiagramBody = Schemas['DiagramBody']
+export type MapNode = Schemas['MapNode']
+export type MapEdge = Schemas['MapEdge']
+export type TimelineEvent = Schemas['TimelineEvent']
+export type NodeGroup = NonNullable<Schemas['MapNode']['group']>
+export type DiagramAdminView = Schemas['DiagramAdminView']
+export type DiagramSummary = Schemas['DiagramSummary']
 
 export class ApiError extends Error {
   constructor(
@@ -292,6 +300,20 @@ export const videoQuery = (id: string) =>
     queryKey: ['videos', id],
     queryFn: async ({ signal }) =>
       unwrap(await api.GET('/api/v1/videos/{id}', { params: { path: { id } }, signal })),
+  })
+
+export const diagramsQuery = queryOptions({
+  queryKey: ['diagrams'],
+  staleTime,
+  queryFn: async ({ signal }) => unwrap(await api.GET('/api/v1/diagrams', { signal })),
+})
+
+export const diagramQuery = (id: string) =>
+  queryOptions({
+    queryKey: ['diagrams', id],
+    staleTime,
+    queryFn: async ({ signal }) =>
+      unwrap(await api.GET('/api/v1/diagrams/{id}', { params: { path: { id } }, signal })),
   })
 
 export const modelUrl = (model: Model) => `/api/v1/anatomy/models/${model.id}/${model.version}.glb`

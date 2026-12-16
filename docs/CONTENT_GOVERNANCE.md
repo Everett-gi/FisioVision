@@ -13,6 +13,7 @@
 9. Questão só vai ao ar com gabarito e fonte com página. A versão publicada não muda; tentativa já começada é corrigida pela versão que mostrou.
 10. PDF de terceiro só abre no app quando o dono libera a leitura e registra o motivo (licença aberta ou autorização). Fechado, o app cita, não distribui.
 11. Vídeo só vai ao ar com origem, licença ou autorização e legenda em português (ou a marca de que não tem fala).
+12. Mapa e linha do tempo: toda ligação diz o que significa; relação cruzada, nota de conceito e evento só vão ao ar com fonte e página.
 
 Estados: rascunho, em revisão, aprovado, publicado, arquivado.
 
@@ -64,5 +65,11 @@ Hoje nenhuma fonte do acervo tem licença aberta. As aulas 4 a 7 dependem da aut
 ## Vídeos
 
 Em Administração → Vídeos: crie, envie o arquivo (MP4 ou WebM, até 100 MB), cole ou envie a legenda em WebVTT, diga a origem e a licença ou autorização, marque os capítulos e publique. Cuidados ou contraindicações só entram na descrição com fonte citada.
+
+## Mapas e linhas do tempo
+
+Em Administração → Mapas: crie um mapa ou uma linha do tempo. No mapa, cada ligação tem o que ela significa ("inerva", "é parte de"); marque "Na hierarquia" para as ligações de pai e filho, que organizam o mapa. Ligação fora da hierarquia é relação cruzada e precisa de fonte e página, como a nota de um conceito. Na linha do tempo, cada evento tem ano, título e fonte com página; o rótulo da data pode seguir a fonte ("década de 1950").
+
+"Gerar mapas de inervação" cria, em rascunho, um mapa por região a partir das fichas publicadas. Cada nervo é o texto da ficha; textos diferentes para o mesmo nervo ficam separados até você unir no rascunho.
 
 Escalas de avaliação (como a amplitude de movimento por goniometria e a escala de força de Daniels) ainda não têm cartão: precisam de página citada numa fonte do acervo, e de um tipo de cartão de pergunta livre, que não existe ainda. Questão sobre escala segue a mesma regra: sem página citada, não entra.

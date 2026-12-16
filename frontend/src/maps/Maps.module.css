@@ -1,0 +1,353 @@
+.page,
+.wide {
+  display: grid;
+  gap: var(--space-4);
+  min-inline-size: 0;
+}
+
+.page {
+  max-inline-size: 60rem;
+}
+
+.lead {
+  color: var(--ink-2);
+}
+
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-inline-size: 0;
+}
+
+.choices legend {
+  margin-block-end: var(--space-2);
+  font-weight: 650;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  gap: var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+
+.cards li {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel);
+  background: var(--panel);
+}
+
+.cards h2 {
+  font-size: var(--text-lg);
+}
+
+.map,
+.timeline {
+  display: grid;
+  gap: var(--space-3);
+  min-inline-size: 0;
+}
+
+/* O desenho rola dentro da própria área: nada aqui pode alargar a página. */
+.map > *,
+.timeline > *,
+.wide > * {
+  min-inline-size: 0;
+}
+
+.toolbar,
+.zoom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: var(--space-2) var(--space-3);
+}
+
+.zoom {
+  align-items: center;
+  margin-block-end: var(--space-2);
+}
+
+.switch {
+  display: flex;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.tab {
+  min-block-size: var(--tap);
+  padding-inline: var(--space-4);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-tape);
+  background: var(--panel);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.search {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.search input,
+.timeline input,
+.timeline select {
+  min-block-size: var(--tap);
+  padding-inline: var(--space-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-tape);
+  background: var(--panel);
+  color: inherit;
+  font: inherit;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  padding: 0;
+  list-style: none;
+  font-size: var(--text-sm);
+}
+
+.legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.legend li::before {
+  content: "";
+  inline-size: 0.9rem;
+  block-size: 0.9rem;
+  border: 2px solid var(--g-line, var(--line-strong));
+  border-radius: 3px;
+  background: var(--g-fill, var(--panel));
+}
+
+.legend li[data-relation]::before {
+  block-size: 0;
+  border-width: 2px 0 0;
+  border-style: dashed;
+  border-radius: 0;
+}
+
+/* Cores dos grupos: claras no fundo, borda escura, texto sempre escuro; o nome do grupo vai junto. */
+[data-group="CONCEITO"] {
+  --g-fill: #e0e7ff;
+  --g-line: #3730a3;
+}
+
+[data-group="ESTRUTURA"] {
+  --g-fill: #dcfce7;
+  --g-line: #166534;
+}
+
+[data-group="NERVO"] {
+  --g-fill: #fef3c7;
+  --g-line: #92400e;
+}
+
+[data-group="FUNCAO"] {
+  --g-fill: #fce7f3;
+  --g-line: #9d174d;
+}
+
+[data-group="AVALIACAO"] {
+  --g-fill: #e0f2fe;
+  --g-line: #075985;
+}
+
+[data-group="TECNICA"] {
+  --g-fill: #ede9fe;
+  --g-line: #5b21b6;
+}
+
+[data-group="OUTRO"] {
+  --g-fill: #f3f4f6;
+  --g-line: #374151;
+}
+
+.canvas {
+  overflow: auto;
+  max-block-size: 75vh;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel);
+  background: var(--panel);
+}
+
+.svg {
+  display: block;
+}
+
+.node {
+  cursor: pointer;
+}
+
+.node rect {
+  fill: var(--g-fill);
+  stroke: var(--g-line);
+  stroke-width: 1.5;
+}
+
+.node[data-match] rect {
+  stroke-width: 4;
+}
+
+.node text {
+  fill: #111827;
+  font-size: 13px;
+}
+
+.more {
+  font-weight: 700;
+}
+
+.link,
+.cross {
+  fill: none;
+  stroke: var(--ink-2);
+  stroke-width: 1.5;
+}
+
+.cross {
+  stroke-dasharray: 6 4;
+}
+
+.linkLabel {
+  fill: var(--ink);
+  font-size: 11px;
+  paint-order: stroke;
+  stroke: var(--panel);
+  stroke-width: 4px;
+}
+
+.list,
+.list ul {
+  display: grid;
+  gap: var(--space-1);
+  padding: 0;
+  list-style: none;
+}
+
+.list ul {
+  padding-inline-start: var(--space-5);
+  border-inline-start: 2px solid var(--line);
+}
+
+.itemHead {
+  display: flex;
+  align-items: start;
+  gap: var(--space-1);
+}
+
+.toggle {
+  display: inline-grid;
+  place-items: center;
+  min-inline-size: var(--tap);
+  min-block-size: var(--tap);
+  border: 0;
+  border-radius: var(--radius-tape);
+  background: none;
+  color: inherit;
+}
+
+.toggle:hover {
+  background: var(--panel-2);
+}
+
+.toggleSpace {
+  display: inline-block;
+  min-inline-size: var(--tap);
+}
+
+.itemHead > span {
+  padding-block: 0.6rem;
+}
+
+.via {
+  color: var(--ink-2);
+}
+
+.tag {
+  display: inline-block;
+  margin-inline-start: var(--space-1);
+  padding: 0 var(--space-1);
+  border: 1px solid var(--g-line, var(--line-strong));
+  border-radius: 4px;
+  background: var(--g-fill, var(--panel-2));
+  color: #111827;
+  font-size: var(--text-sm);
+}
+
+.refs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-inline-start: var(--space-2);
+  font-size: var(--text-sm);
+}
+
+.note,
+.relations {
+  margin-inline-start: calc(var(--tap) + var(--space-1));
+  color: var(--ink-2);
+}
+
+.relations {
+  padding: 0;
+  list-style: none;
+}
+
+.events {
+  display: grid;
+  gap: var(--space-3);
+  padding: 0 0 0 var(--space-4);
+  list-style: none;
+  border-inline-start: 3px solid var(--line-strong);
+}
+
+.events li {
+  position: relative;
+  display: grid;
+  gap: var(--space-1);
+}
+
+.events li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: calc(-1 * var(--space-4) - 9px);
+  inset-block-start: 0.35rem;
+  inline-size: 15px;
+  block-size: 15px;
+  border: 3px solid var(--panel);
+  border-radius: 50%;
+  background: var(--line-strong);
+}
+
+.events li[data-milestone]::before {
+  background: var(--tape);
+}
+
+.when {
+  color: var(--ink-2);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.events summary {
+  cursor: pointer;
+  min-block-size: var(--tap);
+  padding-block: var(--space-1);
+}

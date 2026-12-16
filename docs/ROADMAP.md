@@ -11,8 +11,8 @@ Cada fase entrega algo que funciona de ponta a ponta. Uma fase só começa quand
 | 4 | Flashcards com repetição espaçada | pronta, menos os cartões de escala |
 | 5 | Questionários e simulados | pronta |
 | 6 | PDFs com marcações, vídeos | pronta |
-| 7 | Mapas mentais e linha do tempo | próxima |
-| 8 | Casos clínicos e protocolos | |
+| 7 | Mapas mentais e linha do tempo | pronta |
+| 8 | Casos clínicos e protocolos | próxima |
 | 9 | Auditoria final e lançamento | |
 
 Mudei uma coisa em relação ao plano: o laboratório 3D saiu da fase 7 para a 1. Era o maior risco técnico, e o conceito anatômico que ele trouxe é a base dos cartões e questões.
@@ -40,6 +40,16 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 **Fase 9.** Verificação pelo OWASP ASVS nível 2, restauração ensaiada em servidor, teste de carga com o número de alunos esperado, aviso de privacidade com revisão jurídica.
 
 ## Registro
+
+### 15/12/2026, fase 7
+
+Feito: mapas mentais e linhas do tempo (ADR-0011), em Administração → Mapas e, para quem estuda, em Acervo → Mapas e linhas do tempo (aberto sem login, como a ficha). O mapa tem desenho (nó central à esquerda, ramos à direita, relações cruzadas tracejadas, zoom, cores com legenda escrita) e lista com o mesmo conteúdo: cada filho aparece com a ligação escrita antes ("inerva → Músculo"), ramos abrem e fecham pelo teclado, a busca marca o conceito e abre o caminho até ele. A linha do tempo é uma lista ordenada por ano, com marcos, filtro por assunto e período e a fonte de cada evento. "Gerar mapas de inervação" cria, em rascunho, um mapa por região com os nervos das fichas publicadas e os músculos que cada um inerva, cada ligação com a página da ficha.
+
+Verificado: 87 testes de backend (mais 1 que só roda com os PDFs reais), 22 de unidade e 76 de navegador. Entre eles, os de backend (ligação sem significado e relação sem fonte impedem publicar; versão publicada não muda; versão nova não tira a anterior do ar; linha do tempo em ordem e com fonte em cada evento; mapa gerado agrupa o mesmo nervo e cita a página da ficha); testes de unidade da árvore, do desenho e da busca; testes de navegador no computador e no celular, com axe e sem estouro de largura.
+
+Não verificado: mapa grande no celular (o desenho rola dentro da área; a lista é a leitura recomendada); mapa gerado com as fichas reais, que dependem de você publicar.
+
+Falta: linha do tempo com conteúdo real (nenhuma fonte do acervo traz datas); anotação privada do aluno no mapa, opcional no plano.
 
 ### 15/12/2026, fase 6
 
