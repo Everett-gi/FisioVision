@@ -3,6 +3,7 @@ package br.com.fisiovision.content.editorial
 import br.com.fisiovision.audit.AuditAction
 import br.com.fisiovision.audit.AuditLog
 import br.com.fisiovision.content.cards.CardService
+import br.com.fisiovision.content.questions.QuestionService
 import br.com.fisiovision.platform.persistence.schema.tables.records.ContentVersionRecord
 import br.com.fisiovision.platform.toDb
 import br.com.fisiovision.platform.web.ApiException
@@ -22,6 +23,7 @@ import java.time.Clock
 class EditorialService(
     private val store: EditorialStore,
     private val cards: CardService,
+    private val questions: QuestionService,
     private val audit: AuditLog,
     private val clock: Clock,
 ) {
@@ -78,6 +80,7 @@ class EditorialService(
         val before = store.publishedVersion(itemId)?.let(store::fields).orEmpty()
         store.publish(itemId, version.number, actorId)
         cards.fichaPublished(itemId, before, after, contentChange, actorId)
+        questions.fichaPublished(itemId, actorId)
         val detail = "versão ${version.number}" + if (contentChange) ", mudança de conteúdo" else ""
         audit.record(AuditAction.CONTEUDO_PUBLICADO, actorId, itemId, detail = detail)
     }

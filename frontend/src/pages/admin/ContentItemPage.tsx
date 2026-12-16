@@ -328,7 +328,7 @@ function ReadOnly({ version, onFocus }: { version: VersionView; onFocus: (r: Ref
 }
 
 /** Texto da página citada, ao lado, para conferir sem abrir o PDF. */
-function SourcePage({ reference }: { reference?: Reference }) {
+export function SourcePage({ reference }: { reference?: Pick<Reference, 'sourceId' | 'pageStart'> }) {
   const page = useQuery({
     queryKey: ['source-page', reference?.sourceId, reference?.pageStart],
     enabled: Boolean(reference),

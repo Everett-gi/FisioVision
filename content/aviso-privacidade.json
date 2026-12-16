@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-15.2",
+  "version": "2026-12-15.3",
   "reviewedByLawyer": false,
   "sections": [
     {
@@ -11,6 +11,7 @@
         "Aparelhos conectados: tipo de navegador, sistema e datas. Não guardamos seu endereço IP no banco.",
         "Fuso horário, para o dia de estudo virar na hora certa.",
         "Suas respostas aos cartões de estudo: quando respondeu, como avaliou a lembrança, quanto tempo ficou no cartão e quando ele volta. Servem para marcar a próxima revisão e mostrar seu progresso.",
+        "Suas tentativas de questionário: as questões que apareceram, o que você respondeu, quando e a nota. Servem para corrigir, retomar uma prova interrompida e mostrar seu desempenho.",
         "Registro de ações de segurança, como entrar, sair e trocar a senha."
       ]
     },

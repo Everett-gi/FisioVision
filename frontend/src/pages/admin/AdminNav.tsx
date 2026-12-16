@@ -20,10 +20,18 @@ export function AdminNav() {
   const links = [
     can.content && { to: '/admin/conteudo', label: 'Conteúdo' },
     can.content && { to: '/admin/cartoes', label: 'Cartões' },
+    can.content && { to: '/admin/questoes', label: 'Questões' },
+    can.content && { to: '/admin/simulados', label: 'Simulados' },
     can.content && { to: '/admin/fontes', label: 'Fontes' },
     (can.people || can.audit) && { to: '/admin', label: 'Pessoas e auditoria' },
   ].filter(Boolean) as {
-    to: '/admin' | '/admin/conteudo' | '/admin/cartoes' | '/admin/fontes'
+    to:
+      | '/admin'
+      | '/admin/conteudo'
+      | '/admin/cartoes'
+      | '/admin/questoes'
+      | '/admin/simulados'
+      | '/admin/fontes'
     label: string
   }[]
   return (

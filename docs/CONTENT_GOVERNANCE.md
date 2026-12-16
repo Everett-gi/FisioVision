@@ -10,6 +10,7 @@
 6. Conteúdo de demonstração leva a marca `DEMO — NÃO É CONTEÚDO ACADÊMICO VALIDADO`. Hoje não há nenhum.
 7. Arquivo de terceiro não vai para o git nem é servido pelo app sem autorização.
 8. Cartão nasce em rascunho de uma ficha publicada e só entra no estudo quando o dono publica. A resposta do cartão é o texto da ficha publicada, com a fonte e a página dela: corrigir a ficha corrige o cartão.
+9. Questão só vai ao ar com gabarito e fonte com página. A versão publicada não muda; tentativa já começada é corrigida pela versão que mostrou.
 
 Estados: rascunho, em revisão, aprovado, publicado, arquivado.
 
@@ -39,4 +40,17 @@ Na aba "A conferir", marque os cartões e publique. Cartão cuja ficha saiu do a
 
 Ao publicar uma versão nova de ficha, há a opção "Esta edição muda o que se estuda". Deixe desmarcada para correção de digitação: cada aluno mantém o progresso. Marque quando o conteúdo mudou de fato: os cartões dos campos alterados voltam a ser novos para todos, e o histórico antigo fica guardado.
 
-Escalas de avaliação (como a amplitude de movimento por goniometria e a escala de força de Daniels) ainda não têm cartão: precisam de página citada numa fonte do acervo, e de um tipo de cartão de pergunta livre, que não existe ainda.
+## Questões
+
+Em Administração → Questões há dois caminhos:
+
+- Escrever: escolha o tipo (escolha única, múltipla seleção, verdadeiro ou falso, ordenação, associação, resposta curta), escreva o enunciado, marque o gabarito e cite fonte e página. A explicação de cada alternativa é opcional e aparece na correção.
+- Gerar das fichas: publicar uma ficha cria rascunhos de questão de escolha única, um por campo citado. A alternativa certa é o campo da estrutura; as erradas são o mesmo campo de outras estruturas, de preferência da mesma região, e cada uma cita a ficha de onde veio. Texto parecido demais com a certa não entra como errada. Mesmo assim, confira: duas fichas podem dizer a mesma coisa com palavras diferentes, e aí a questão teria duas certas.
+
+Quando uma ficha usada por questão gerada é publicada de novo com texto diferente, a questão ganha um rascunho com o texto novo. A versão no ar continua até você conferir. Editar o texto de uma questão gerada a desliga da ficha.
+
+Resposta curta só serve quando há resposta objetiva: o app compara sem acento, maiúscula e pontuação, e mais nada. Pergunta aberta, que pede avaliação, não entra.
+
+Simulado (Administração → Simulados) é uma lista fixa de questões publicadas, com tempo opcional. Quem estuda faz em modo prova e vê a correção ao finalizar.
+
+Escalas de avaliação (como a amplitude de movimento por goniometria e a escala de força de Daniels) ainda não têm cartão: precisam de página citada numa fonte do acervo, e de um tipo de cartão de pergunta livre, que não existe ainda. Questão sobre escala segue a mesma regra: sem página citada, não entra.

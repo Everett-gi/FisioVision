@@ -61,8 +61,11 @@ export function HomePage() {
         <Link to="/estudar" search={{}}>
           revisar cartões
         </Link>
-        , explorar a anatomia em 3D, ler as fichas já revisadas e consultar o acervo. Questionários ainda não
-        existem aqui.
+        ,{' '}
+        <Link to="/questoes" search={{}}>
+          responder questões
+        </Link>
+        , explorar a anatomia em 3D, ler as fichas já revisadas e consultar o acervo.
       </p>
     </div>
   )
