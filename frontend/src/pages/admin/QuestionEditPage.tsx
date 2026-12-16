@@ -47,7 +47,7 @@ export function QuestionEditPage() {
 
   const { open, published } = question.data
   return (
-    <div className={`${css.page} ${ad.page}`}>
+    <div className={ad.workspace}>
       <header>
         <p>
           <Link to="/admin/questoes" search={{}}>

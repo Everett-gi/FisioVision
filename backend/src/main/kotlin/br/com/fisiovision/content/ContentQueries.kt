@@ -48,6 +48,8 @@ class ContentQueries(private val db: DSLContext) {
             pageCount = row[SOURCE_FILE.PAGE_COUNT],
             pagesWithoutText = row[SOURCE_FILE.PAGES_WITHOUT_TEXT],
             fileStored = row[SOURCE_FILE.STORAGE_ID] != null,
+            readable = source.reading == "LIBERADA" && row[SOURCE_FILE.STORAGE_ID] != null,
+            readingBasis = source.readingBasis,
         )
     }
 }
@@ -76,4 +78,8 @@ data class SourceView(
     val pagesWithoutText: Int?,
     /** O PDF está guardado no servidor (cifrado), não só citado. */
     val fileStored: Boolean,
+    /** Quem estuda pode ler o PDF no app: o dono liberou e o arquivo está guardado. */
+    val readable: Boolean,
+    /** Por que a leitura foi liberada, como o dono escreveu. */
+    val readingBasis: String?,
 )

@@ -52,6 +52,11 @@ enum class AuditAction {
     SIMULADO_EDITADO,
     SIMULADO_PUBLICADO,
     SIMULADO_ARQUIVADO,
+    VIDEO_CRIADO,
+    VIDEO_EDITADO,
+    VIDEO_ENVIADO,
+    VIDEO_PUBLICADO,
+    VIDEO_ARQUIVADO,
 }
 
 data class AuditEventView(

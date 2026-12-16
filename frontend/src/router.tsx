@@ -1,5 +1,5 @@
 import { createRootRoute, createRoute, createRouter, Link, lazyRouteComponent } from '@tanstack/react-router'
-import type { CardField, Difficulty, QuestionType, QuizSearch, StudySearch } from './api/client'
+import type { CardField, Difficulty, MarkColor, QuestionType, QuizSearch, StudySearch } from './api/client'
 import { type LayerId, parseLayers } from './lab/anatomy'
 import { AccountPage } from './pages/account/AccountPage'
 import {
@@ -19,6 +19,7 @@ import { QuestionEditPage } from './pages/admin/QuestionEditPage'
 import { QuestionsPage, type QuestionTab } from './pages/admin/QuestionsPage'
 import { QuizEditPage, QuizzesPage } from './pages/admin/QuizzesPage'
 import { SourcesPage } from './pages/admin/SourcesPage'
+import { VideoEditPage, VideosAdminPage } from './pages/admin/VideosAdminPage'
 import { HomePage } from './pages/HomePage'
 import { LibraryPage } from './pages/LibraryPage'
 import { RegionPage } from './pages/RegionPage'
@@ -26,12 +27,15 @@ import { AttemptPage } from './quiz/AttemptPage'
 import { QuizPage } from './quiz/QuizPage'
 import { QuizStatsPage } from './quiz/QuizStatsPage'
 import { DIFFICULTIES, TYPES } from './quiz/words'
+import { MarksPage } from './reader/MarksPage'
+import { COLORS } from './reader/words'
 import { ProgressPage } from './study/ProgressPage'
 import { SessionPage } from './study/SessionPage'
 import { StudyPage } from './study/StudyPage'
 import { FIELDS } from './study/words'
 import { Notice } from './ui/parts'
 import { Shell } from './ui/Shell'
+import { VideoPage, VideosPage } from './video/VideoPages'
 
 export interface LabSearch {
   regiao?: string
@@ -79,6 +83,25 @@ const routeTree = root.addChildren([
   createRoute({ getParentRoute: () => root, path: '/', component: HomePage }),
   createRoute({ getParentRoute: () => root, path: '/regioes/$regionId', component: RegionPage }),
   createRoute({ getParentRoute: () => root, path: '/acervo', component: LibraryPage }),
+  createRoute({
+    getParentRoute: () => root,
+    path: '/acervo/ler/$sourceId',
+    // O pdf.js é pesado; só baixa quem abre um PDF.
+    component: lazyRouteComponent(() => import('./reader/ReaderPage'), 'ReaderPage'),
+    validateSearch: (search: Record<string, unknown>): { pagina?: number } => {
+      const page = Number(search.pagina)
+      return { pagina: Number.isInteger(page) && page > 0 ? page : undefined }
+    },
+  }),
+  createRoute({
+    getParentRoute: () => root,
+    path: '/acervo/marcacoes',
+    component: MarksPage,
+    validateSearch: (search: Record<string, unknown>): { q?: string; cor?: MarkColor } => ({
+      q: text(search.q),
+      cor: COLORS.includes(search.cor as MarkColor) ? (search.cor as MarkColor) : undefined,
+    }),
+  }),
   createRoute({
     getParentRoute: () => root,
     path: '/estudar',
@@ -156,6 +179,10 @@ const routeTree = root.addChildren([
   }),
   createRoute({ getParentRoute: () => root, path: '/admin/simulados', component: QuizzesPage }),
   createRoute({ getParentRoute: () => root, path: '/admin/simulados/$quizId', component: QuizEditPage }),
+  createRoute({ getParentRoute: () => root, path: '/admin/videos', component: VideosAdminPage }),
+  createRoute({ getParentRoute: () => root, path: '/admin/videos/$videoId', component: VideoEditPage }),
+  createRoute({ getParentRoute: () => root, path: '/videos', component: VideosPage }),
+  createRoute({ getParentRoute: () => root, path: '/videos/$videoId', component: VideoPage }),
   createRoute({
     getParentRoute: () => root,
     path: '/laboratorio',

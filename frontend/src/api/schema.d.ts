@@ -27,7 +27,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["list_2"];
+        get: operations["list_4"];
         put?: never;
         post?: never;
         delete?: never;
@@ -61,7 +61,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["publish_2"];
+        post: operations["publish_3"];
         delete?: never;
         options?: never;
         head?: never;
@@ -93,7 +93,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["archive_2"];
+        post: operations["archive_3"];
         delete?: never;
         options?: never;
         head?: never;
@@ -109,7 +109,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["create_1"];
+        post: operations["create_2"];
         delete?: never;
         options?: never;
         head?: never;
@@ -123,7 +123,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["items"];
+        get: operations["items_1"];
         put?: never;
         post?: never;
         delete?: never;
@@ -139,7 +139,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["item"];
+        get: operations["item_1"];
         put?: never;
         post?: never;
         delete?: never;
@@ -157,7 +157,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["archive_1"];
+        post: operations["archive_2"];
         delete?: never;
         options?: never;
         head?: never;
@@ -189,7 +189,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["publish_1"];
+        post: operations["publish_2"];
         delete?: never;
         options?: never;
         head?: never;
@@ -269,7 +269,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["upload"];
+        post: operations["upload_1"];
         delete?: never;
         options?: never;
         head?: never;
@@ -292,6 +292,22 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/admin/content/sources/{id}/reading": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["reading"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/admin/questions": {
         parameters: {
             query?: never;
@@ -299,9 +315,9 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["list_1"];
+        get: operations["list_2"];
         put?: never;
-        post: operations["create"];
+        post: operations["create_1"];
         delete?: never;
         options?: never;
         head?: never;
@@ -333,7 +349,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["publish"];
+        post: operations["publish_1"];
         delete?: never;
         options?: never;
         head?: never;
@@ -365,7 +381,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["archive"];
+        post: operations["archive_1"];
         delete?: never;
         options?: never;
         head?: never;
@@ -543,6 +559,102 @@ export interface paths {
         put: operations["setStatus"];
         post?: never;
         delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/videos": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["list_1"];
+        put?: never;
+        post: operations["create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/videos/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["video"];
+        put: operations["update"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/videos/{id}/archive": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["archive"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/videos/{id}/file": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["upload"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/videos/{id}/publish": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["publish"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/videos/{id}/tracks/{lang}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["track"];
+        post?: never;
+        delete: operations["removeTrack"];
         options?: never;
         head?: never;
         patch?: never;
@@ -756,6 +868,118 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/library": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["items"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/library/marks": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["allMarks"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/library/{sourceId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["item"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/library/{sourceId}/file": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["file_1"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/library/{sourceId}/marks": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["marks"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/library/{sourceId}/marks/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["save"];
+        post?: never;
+        delete: operations["delete"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/library/{sourceId}/search": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["search"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/me": {
         parameters: {
             query?: never;
@@ -781,7 +1005,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        post: operations["delete"];
+        post: operations["delete_1"];
         delete?: never;
         options?: never;
         head?: never;
@@ -1156,6 +1380,118 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/videos": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["list_3"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/videos/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["video_1"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/videos/{id}/favorite": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["favorite"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/videos/{id}/file": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["file"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/videos/{id}/notes/{noteId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["note"];
+        post?: never;
+        delete: operations["deleteNote"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/videos/{id}/progress": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["progress"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/videos/{id}/tracks/{lang}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["track_1"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
 }
 export type webhooks = Record<string, never>;
 export interface components {
@@ -1274,7 +1610,7 @@ export interface components {
         };
         AuditEventView: {
             /** @enum {string} */
-            action: "CONTA_CRIADA" | "EMAIL_CONFIRMADO" | "EMAIL_TROCADO" | "LOGIN" | "LOGOUT" | "SESSAO_ENCERRADA" | "REFRESH_REUTILIZADO" | "SENHA_TROCADA" | "SENHA_REDEFINIDA" | "PROVEDOR_VINCULADO" | "PROVEDOR_DESVINCULADO" | "DADOS_EXPORTADOS" | "CONTA_EXCLUIDA" | "PAPEIS_ALTERADOS" | "CONTA_BLOQUEADA" | "CONTA_REATIVADA" | "AUDITORIA_CONSULTADA" | "FONTE_CRIADA" | "FONTE_ALTERADA" | "ARQUIVO_ENVIADO" | "RASCUNHOS_EXTRAIDOS" | "CONTEUDO_CRIADO" | "CONTEUDO_EDITADO" | "CONTEUDO_ENVIADO" | "CONTEUDO_DEVOLVIDO" | "CONTEUDO_APROVADO" | "CONTEUDO_PUBLICADO" | "CONTEUDO_ARQUIVADO" | "CONTEUDO_DESCARTADO" | "CARTOES_GERADOS" | "CARTAO_PUBLICADO" | "CARTAO_ARQUIVADO" | "QUESTAO_CRIADA" | "QUESTAO_EDITADA" | "QUESTAO_PUBLICADA" | "QUESTAO_ARQUIVADA" | "QUESTAO_DESCARTADA" | "QUESTOES_GERADAS" | "SIMULADO_CRIADO" | "SIMULADO_EDITADO" | "SIMULADO_PUBLICADO" | "SIMULADO_ARQUIVADO";
+            action: "CONTA_CRIADA" | "EMAIL_CONFIRMADO" | "EMAIL_TROCADO" | "LOGIN" | "LOGOUT" | "SESSAO_ENCERRADA" | "REFRESH_REUTILIZADO" | "SENHA_TROCADA" | "SENHA_REDEFINIDA" | "PROVEDOR_VINCULADO" | "PROVEDOR_DESVINCULADO" | "DADOS_EXPORTADOS" | "CONTA_EXCLUIDA" | "PAPEIS_ALTERADOS" | "CONTA_BLOQUEADA" | "CONTA_REATIVADA" | "AUDITORIA_CONSULTADA" | "FONTE_CRIADA" | "FONTE_ALTERADA" | "ARQUIVO_ENVIADO" | "RASCUNHOS_EXTRAIDOS" | "CONTEUDO_CRIADO" | "CONTEUDO_EDITADO" | "CONTEUDO_ENVIADO" | "CONTEUDO_DEVOLVIDO" | "CONTEUDO_APROVADO" | "CONTEUDO_PUBLICADO" | "CONTEUDO_ARQUIVADO" | "CONTEUDO_DESCARTADO" | "CARTOES_GERADOS" | "CARTAO_PUBLICADO" | "CARTAO_ARQUIVADO" | "QUESTAO_CRIADA" | "QUESTAO_EDITADA" | "QUESTAO_PUBLICADA" | "QUESTAO_ARQUIVADA" | "QUESTAO_DESCARTADA" | "QUESTOES_GERADAS" | "SIMULADO_CRIADO" | "SIMULADO_EDITADO" | "SIMULADO_PUBLICADO" | "SIMULADO_ARQUIVADO" | "VIDEO_CRIADO" | "VIDEO_EDITADO" | "VIDEO_ENVIADO" | "VIDEO_PUBLICADO" | "VIDEO_ARQUIVADO";
             actorId?: string | null;
             at: string;
             detail?: string | null;
@@ -1399,6 +1735,9 @@ export interface components {
             created: number;
             needsManualWork: string[];
         };
+        FavoriteRequest: {
+            favorite: boolean;
+        };
         Feedback: {
             accepted: string[];
             choices: components["schemas"]["ChoiceFeedback"][];
@@ -1463,12 +1802,68 @@ export interface components {
             open?: components["schemas"]["VersionView"] | null;
             published?: components["schemas"]["VersionView"] | null;
         };
+        LibraryItem: {
+            authors?: string | null;
+            fileSha256: string;
+            license?: string | null;
+            /** Format: int32 */
+            marks: number;
+            open: boolean;
+            /** Format: int32 */
+            pageCount: number;
+            /** Format: int32 */
+            pagesWithoutText: number;
+            readingBasis?: string | null;
+            /** @enum {string} */
+            rights: "RESERVADO" | "LICENCA_ABERTA" | "NAO_INFORMADO";
+            sourceId: string;
+            title: string;
+            /** @enum {string} */
+            type: "LIVRO" | "APOSTILA" | "AULA" | "ARTIGO" | "DOCUMENTO" | "MODELO_3D" | "SITE";
+        };
         LinkStart: {
             redirect: string;
         };
         LoginRequest: {
             email: string;
             password: string;
+        };
+        MarkRequest: {
+            /** @enum {string|null} */
+            color?: "AMARELO" | "VERDE" | "AZUL" | "ROSA" | null;
+            /** Format: int32 */
+            endOffset?: number | null;
+            /** @enum {string} */
+            kind: "DESTAQUE" | "MARCADOR";
+            note?: string | null;
+            /** Format: int32 */
+            page: number;
+            prefix?: string | null;
+            quote?: string | null;
+            /** Format: int32 */
+            startOffset?: number | null;
+            suffix?: string | null;
+        };
+        MarkView: {
+            /** @enum {string|null} */
+            color?: "AMARELO" | "VERDE" | "AZUL" | "ROSA" | null;
+            /** Format: int32 */
+            endOffset?: number | null;
+            fileSha256: string;
+            id: string;
+            /** @enum {string} */
+            kind: "DESTAQUE" | "MARCADOR";
+            note?: string | null;
+            /** Format: int32 */
+            page: number;
+            prefix?: string | null;
+            quote?: string | null;
+            sourceId: string;
+            sourceTitle: string;
+            /** Format: int32 */
+            startOffset?: number | null;
+            suffix?: string | null;
+            updatedAt: string;
         };
         MatchPair: {
             key: string;
@@ -1502,6 +1897,9 @@ export interface components {
         NewQuiz: {
             title: string;
         };
+        NewVideo: {
+            title: string;
+        };
         NextCard: {
             answers: components["schemas"]["AnswerPreview"][];
             card?: components["schemas"]["StudyCard"] | null;
@@ -1510,6 +1908,11 @@ export interface components {
             nextAt?: string | null;
             /** Format: int32 */
             ordinal?: number | null;
+        };
+        NoteRequest: {
+            /** Format: int64 */
+            atMs: number;
+            text: string;
         };
         NoticeSection: {
             items: string[];
@@ -1527,12 +1930,22 @@ export interface components {
             cards: number;
             id: string;
         };
+        PageMatch: {
+            /** Format: int32 */
+            page: number;
+            snippet: string;
+        };
         PasswordConfirmation: {
             password?: string | null;
         };
         ProfileRequest: {
             name: string;
             timezone: string;
+        };
+        ProgressRequest: {
+            completed?: boolean | null;
+            /** Format: int64 */
+            positionMs: number;
         };
         PublishCards: {
             ids: string[];
@@ -1698,6 +2111,10 @@ export interface components {
             timeLimitMin?: number | null;
             title: string;
         };
+        ReadingRequest: {
+            basis?: string | null;
+            open: boolean;
+        };
         Reference: {
             field: string;
             /** Format: int32 */
@@ -1799,6 +2216,11 @@ export interface components {
             /** Format: int32 */
             reviewsPerDay: number;
         };
+        ShelfSearch: {
+            matches: components["schemas"]["PageMatch"][];
+            pagesWithoutText: number[];
+            truncated: boolean;
+        };
         SourceForm: {
             authors?: string | null;
             doi?: string | null;
@@ -1839,6 +2261,8 @@ export interface components {
             /** Format: int32 */
             pagesWithoutText?: number | null;
             publisher?: string | null;
+            readable: boolean;
+            readingBasis?: string | null;
             /** @enum {string} */
             rights: "RESERVADO" | "LICENCA_ABERTA" | "NAO_INFORMADO";
             title: string;
@@ -1949,6 +2373,10 @@ export interface components {
         TokenRequest: {
             token: string;
         };
+        TrackRequest: {
+            label: string;
+            vtt: string;
+        };
         UploadResult: {
             /** Format: int32 */
             pages: number;
@@ -1989,6 +2417,108 @@ export interface components {
             submittedAt?: string | null;
             updatedAt: string;
         };
+        VideoAdminView: {
+            problems: string[];
+            video: components["schemas"]["VideoItem"];
+        };
+        VideoChapter: {
+            /** Format: int64 */
+            startMs: number;
+            title: string;
+        };
+        VideoFormRequest: {
+            chapters: components["schemas"]["VideoChapter"][];
+            conceptId?: string | null;
+            description?: string | null;
+            /** Format: int64 */
+            durationMs?: number | null;
+            license?: string | null;
+            noSpeech: boolean;
+            objective?: string | null;
+            origin?: string | null;
+            /** Format: int32 */
+            pageEnd?: number | null;
+            /** Format: int32 */
+            pageStart?: number | null;
+            sourceId?: string | null;
+            taxonomyId?: string | null;
+            title: string;
+        };
+        VideoItem: {
+            /** Format: int64 */
+            byteSize?: number | null;
+            chapters: components["schemas"]["VideoChapter"][];
+            conceptId?: string | null;
+            description?: string | null;
+            /** Format: int64 */
+            durationMs?: number | null;
+            id: string;
+            license?: string | null;
+            mime?: string | null;
+            noSpeech: boolean;
+            objective?: string | null;
+            origin?: string | null;
+            publishedAt?: string | null;
+            regionId?: string | null;
+            source?: components["schemas"]["CardSource"] | null;
+            /** @enum {string} */
+            state: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
+            storageId?: string | null;
+            structure?: components["schemas"]["StructureName"] | null;
+            taxonomyId?: string | null;
+            title: string;
+            topicIds: string[];
+            tracks: components["schemas"]["VideoTrackInfo"][];
+        };
+        VideoNote: {
+            /** Format: int64 */
+            atMs: number;
+            id: string;
+            text: string;
+            updatedAt: string;
+        };
+        VideoSummary: {
+            completed: boolean;
+            description?: string | null;
+            /** Format: int64 */
+            durationMs?: number | null;
+            favorite: boolean;
+            id: string;
+            noSpeech: boolean;
+            /** Format: int64 */
+            positionMs: number;
+            regionId?: string | null;
+            structure?: components["schemas"]["StructureName"] | null;
+            title: string;
+        };
+        VideoTrackInfo: {
+            label: string;
+            lang: string;
+        };
+        VideoView: {
+            chapters: components["schemas"]["VideoChapter"][];
+            completed: boolean;
+            conceptId?: string | null;
+            description?: string | null;
+            /** Format: int64 */
+            durationMs?: number | null;
+            favorite: boolean;
+            id: string;
+            license?: string | null;
+            mime?: string | null;
+            noSpeech: boolean;
+            notes: components["schemas"]["VideoNote"][];
+            objective?: string | null;
+            origin?: string | null;
+            /** Format: int64 */
+            positionMs: number;
+            published: boolean;
+            regionId?: string | null;
+            source?: components["schemas"]["CardSource"] | null;
+            structure?: components["schemas"]["StructureName"] | null;
+            title: string;
+            tracks: components["schemas"]["VideoTrackInfo"][];
+        };
     };
     responses: never;
     parameters: never;
@@ -2020,7 +2550,7 @@ export interface operations {
             };
         };
     };
-    list_2: {
+    list_4: {
         parameters: {
             query?: {
                 state?: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
@@ -2062,7 +2592,7 @@ export interface operations {
             };
         };
     };
-    publish_2: {
+    publish_3: {
         parameters: {
             query?: never;
             header?: never;
@@ -2108,7 +2638,7 @@ export interface operations {
             };
         };
     };
-    archive_2: {
+    archive_3: {
         parameters: {
             query?: never;
             header?: never;
@@ -2128,7 +2658,7 @@ export interface operations {
             };
         };
     };
-    create_1: {
+    create_2: {
         parameters: {
             query?: never;
             header?: never;
@@ -2152,7 +2682,7 @@ export interface operations {
             };
         };
     };
-    items: {
+    items_1: {
         parameters: {
             query?: {
                 state?: "RASCUNHO" | "EM_REVISAO" | "APROVADO" | "PUBLICADO" | "ARQUIVADO";
@@ -2174,7 +2704,7 @@ export interface operations {
             };
         };
     };
-    item: {
+    item_1: {
         parameters: {
             query?: never;
             header?: never;
@@ -2196,7 +2726,7 @@ export interface operations {
             };
         };
     };
-    archive_1: {
+    archive_2: {
         parameters: {
             query?: never;
             header?: never;
@@ -2262,7 +2792,7 @@ export interface operations {
             };
         };
     };
-    publish_1: {
+    publish_2: {
         parameters: {
             query?: never;
             header?: never;
@@ -2376,7 +2906,7 @@ export interface operations {
             };
         };
     };
-    upload: {
+    upload_1: {
         parameters: {
             query?: never;
             header?: never;
@@ -2428,7 +2958,31 @@ export interface operations {
             };
         };
     };
-    list_1: {
+    reading: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ReadingRequest"];
+            };
+        };
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    list_2: {
         parameters: {
             query?: {
                 state?: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
@@ -2450,7 +3004,7 @@ export interface operations {
             };
         };
     };
-    create: {
+    create_1: {
         parameters: {
             query?: never;
             header?: never;
@@ -2494,7 +3048,7 @@ export interface operations {
             };
         };
     };
-    publish: {
+    publish_1: {
         parameters: {
             query?: never;
             header?: never;
@@ -2540,7 +3094,7 @@ export interface operations {
             };
         };
     };
-    archive: {
+    archive_1: {
         parameters: {
             query?: never;
             header?: never;
@@ -2873,6 +3427,219 @@ export interface operations {
             };
         };
     };
+    list_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["VideoAdminView"][];
+                };
+            };
+        };
+    };
+    create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["NewVideo"];
+            };
+        };
+        responses: {
+            /** @description Created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["VideoAdminView"];
+                };
+            };
+        };
+    };
+    video: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["VideoAdminView"];
+                };
+            };
+        };
+    };
+    update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["VideoFormRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["VideoAdminView"];
+                };
+            };
+        };
+    };
+    archive: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    upload: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: {
+            content: {
+                "multipart/form-data": {
+                    /** Format: binary */
+                    file: string;
+                };
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["VideoAdminView"];
+                };
+            };
+        };
+    };
+    publish: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["VideoAdminView"];
+                };
+            };
+        };
+    };
+    track: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+                lang: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["TrackRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["VideoAdminView"];
+                };
+            };
+        };
+    };
+    removeTrack: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+                lang: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["VideoAdminView"];
+                };
+            };
+        };
+    };
     catalog: {
         parameters: {
             query?: never;
@@ -3146,6 +3913,189 @@ export interface operations {
             };
         };
     };
+    items: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["LibraryItem"][];
+                };
+            };
+        };
+    };
+    allMarks: {
+        parameters: {
+            query?: {
+                q?: string;
+                cor?: "AMARELO" | "VERDE" | "AZUL" | "ROSA";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["MarkView"][];
+                };
+            };
+        };
+    };
+    item: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                sourceId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["LibraryItem"];
+                };
+            };
+        };
+    };
+    file_1: {
+        parameters: {
+            query?: never;
+            header?: {
+                Range?: string;
+            };
+            path: {
+                sourceId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": string;
+                };
+            };
+        };
+    };
+    marks: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                sourceId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["MarkView"][];
+                };
+            };
+        };
+    };
+    save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                sourceId: string;
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["MarkRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["MarkView"];
+                };
+            };
+        };
+    };
+    delete: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                sourceId: string;
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    search: {
+        parameters: {
+            query: {
+                q: string;
+            };
+            header?: never;
+            path: {
+                sourceId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ShelfSearch"];
+                };
+            };
+        };
+    };
     me: {
         parameters: {
             query?: never;
@@ -3166,7 +4116,7 @@ export interface operations {
             };
         };
     };
-    delete: {
+    delete_1: {
         parameters: {
             query?: never;
             header?: never;
@@ -3747,6 +4697,191 @@ export interface operations {
                 };
                 content: {
                     "*/*": components["schemas"]["StudyStats"];
+                };
+            };
+        };
+    };
+    list_3: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["VideoSummary"][];
+                };
+            };
+        };
+    };
+    video_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["VideoView"];
+                };
+            };
+        };
+    };
+    favorite: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["FavoriteRequest"];
+            };
+        };
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    file: {
+        parameters: {
+            query?: never;
+            header?: {
+                Range?: string;
+            };
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": string;
+                };
+            };
+        };
+    };
+    note: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+                noteId: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["NoteRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["VideoNote"];
+                };
+            };
+        };
+    };
+    deleteNote: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+                noteId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    progress: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ProgressRequest"];
+            };
+        };
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    track_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+                lang: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "text/vtt;charset=UTF-8": string;
                 };
             };
         };

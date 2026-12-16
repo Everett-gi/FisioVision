@@ -133,6 +133,7 @@ function SourceRow({ source }: { source: Source }) {
           {TYPES[source.type]} · {RIGHTS[source.rights]}
           {source.pageCount && ` · ${source.pageCount} páginas`}
           {source.fileStored ? ' · PDF no servidor' : ' · PDF não enviado'}
+          {source.readable ? ' · leitura liberada' : ''}
         </small>
       </span>
       <div className={css.actions}>
@@ -150,6 +151,7 @@ function SourceRow({ source }: { source: Source }) {
           <SourceEditor source={source} onDone={() => setEditing(false)} />
           <Upload source={source} />
           {source.fileStored && <Extract source={source} />}
+          <Reading source={source} />
         </>
       )}
     </li>
@@ -321,5 +323,70 @@ function Extract({ source }: { source: Source }) {
         </button>
       </div>
     </div>
+  )
+}
+
+/**
+ * Liberar a leitura do PDF para quem estuda. Só com motivo: licença aberta ou autorização de quem tem o
+ * direito. Sem isso, o app só cita a fonte.
+ */
+function Reading({ source }: { source: Source }) {
+  const client = useQueryClient()
+  const open = source.readable
+  const [basis, setBasis] = useState(source.readingBasis ?? '')
+  const save = useMutation({
+    mutationFn: async (next: boolean) =>
+      unwrap(
+        await api.PUT('/api/v1/admin/content/sources/{id}/reading', {
+          params: { path: { id: source.id } },
+          body: { open: next, basis: next ? basis : null },
+        }),
+      ),
+    onSuccess: async () => {
+      await client.invalidateQueries({ queryKey: ['sources'] })
+      await client.invalidateQueries({ queryKey: ['library'] })
+    },
+  })
+  return (
+    <section className={css.section} aria-label={`Leitura no app: ${source.title}`}>
+      <h3>Leitura no app</h3>
+      <p className={css.hint}>
+        {source.readable
+          ? 'Quem estuda pode abrir este PDF no app, destacar trechos e anotar.'
+          : 'Fechada: quem estuda vê a citação, não o arquivo. Libere só com licença aberta ou autorização de quem tem o direito.'}
+        {!source.fileStored && ' Envie o PDF antes.'}
+      </p>
+      {!open && (
+        <Field
+          label="Por que pode ser liberada"
+          hint="Ex.: licença CC BY 4.0; autorização por escrito da autora em 10/12/2026."
+          value={basis}
+          maxLength={500}
+          onChange={(e) => setBasis(e.target.value)}
+        />
+      )}
+      <FormError message={save.error instanceof Error ? save.error.message : undefined} />
+      <div className={css.actions}>
+        {open ? (
+          <button
+            type="button"
+            className={css.danger}
+            onClick={() => save.mutate(false)}
+            disabled={save.isPending}
+          >
+            Fechar a leitura
+          </button>
+        ) : (
+          <button
+            type="button"
+            className={css.secondary}
+            onClick={() => save.mutate(true)}
+            disabled={save.isPending || !basis.trim() || !source.fileStored}
+          >
+            Liberar a leitura
+          </button>
+        )}
+      </div>
+    </section>
   )
 }

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-15.3",
+  "version": "2026-12-15.4",
   "reviewedByLawyer": false,
   "sections": [
     {
@@ -12,6 +12,7 @@
         "Fuso horário, para o dia de estudo virar na hora certa.",
         "Suas respostas aos cartões de estudo: quando respondeu, como avaliou a lembrança, quanto tempo ficou no cartão e quando ele volta. Servem para marcar a próxima revisão e mostrar seu progresso.",
         "Suas tentativas de questionário: as questões que apareceram, o que você respondeu, quando e a nota. Servem para corrigir, retomar uma prova interrompida e mostrar seu desempenho.",
+        "Suas marcações nos PDFs e nos vídeos: trechos destacados, marcadores de página, notas, favoritos e o ponto em que você parou cada vídeo. Servem para você continuar a leitura e o estudo.",
         "Registro de ações de segurança, como entrar, sair e trocar a senha."
       ]
     },

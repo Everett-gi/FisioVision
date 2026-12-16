@@ -22,6 +22,7 @@ export function AdminNav() {
     can.content && { to: '/admin/cartoes', label: 'Cartões' },
     can.content && { to: '/admin/questoes', label: 'Questões' },
     can.content && { to: '/admin/simulados', label: 'Simulados' },
+    can.content && { to: '/admin/videos', label: 'Vídeos' },
     can.content && { to: '/admin/fontes', label: 'Fontes' },
     (can.people || can.audit) && { to: '/admin', label: 'Pessoas e auditoria' },
   ].filter(Boolean) as {

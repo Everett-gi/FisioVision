@@ -81,6 +81,32 @@ class SourceAdmin(
     }
 
     /**
+     * Libera ou fecha a leitura do PDF para quem estuda. Liberar pede o motivo (licença aberta, autorização
+     * de quem tem o direito); fica no registro da fonte e na auditoria.
+     */
+    fun setReading(id: String, open: Boolean, basis: String?, actorId: String) {
+        val reason = basis?.trim()?.take(MAX_BASIS)?.ifEmpty { null }
+        if (open && reason == null) {
+            throw RuleException(
+                "MOTIVO_FALTANDO",
+                "Diga por que pode: licença aberta ou autorização de quem tem o direito sobre o material.",
+            )
+        }
+        transactions.executeWithoutResult {
+            val changed = db.update(SOURCE).set(SOURCE.READING, if (open) "LIBERADA" else "FECHADA")
+                .set(SOURCE.READING_BASIS, reason).set(SOURCE.READING_CHANGED_AT, clock.instant().toDb())
+                .set(SOURCE.READING_CHANGED_BY, actorId).where(SOURCE.ID.eq(id)).execute()
+            if (changed == 0) throw NotFoundException("FONTE_NAO_ENCONTRADA", "Esta fonte não existe no acervo.")
+            audit.record(
+                AuditAction.FONTE_ALTERADA,
+                actorId,
+                id,
+                detail = if (open) "leitura liberada" else "leitura fechada",
+            )
+        }
+    }
+
+    /**
      * O PDF chega num arquivo temporário. Daqui: hash, leitura, cópia cifrada, texto no banco.
      * Arquivo novo de uma fonte conta como versão nova. Mesmo arquivo já guardado é recusado.
      *
@@ -182,5 +208,9 @@ class SourceAdmin(
             it.transferTo(java.io.OutputStream.nullOutputStream())
         }
         return HexFormat.of().formatHex(digest.digest())
+    }
+
+    private companion object {
+        const val MAX_BASIS = 500
     }
 }

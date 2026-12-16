@@ -15,6 +15,8 @@ Texto mostrado ao usuário: `content/aviso-privacidade.json`. Ele está marcado 
 | Respostas aos cartões (data, avaliação, tempo no cartão, sessão) e agendamento | Marcar a próxima revisão e mostrar o progresso | V | Enquanto a conta existir |
 | Limites diários de estudo | Montar a fila do dia | V | Enquanto a conta existir |
 | Tentativas de questionário (questões mostradas, respostas, horários, nota) | Corrigir, retomar prova interrompida e mostrar o desempenho | V | Enquanto a conta existir |
+| Destaques e marcadores em PDF (trecho, página, cor, nota) | Guardar a leitura de cada pessoa | V | Enquanto a conta existir |
+| Vídeos: ponto em que parou, favoritos, notas por momento | Retomar o vídeo e guardar as notas | V | Enquanto a conta existir |
 
 IP não é gravado no banco. Ele vive só na memória, para o limite de tentativas, e some em 1 hora.
 
@@ -31,7 +33,7 @@ Não há consentimento a pedir hoje: não existe finalidade opcional (nada de ma
 | Revogar consentimento | Não se aplica hoje |
 | Demais pedidos | Contato do controlador, no aviso |
 
-Ninguém além da própria pessoa vê as respostas dela: nenhum endpoint de estudo recebe identificador de outra conta, e a administração não tem tela de desempenho individual. O aviso passou à versão `2026-12-15.2` para listar o histórico de estudo e à `2026-12-15.3` para listar as tentativas de questionário. A administração vê quantas tentativas usaram uma questão, nunca de quem nem com que nota.
+Ninguém além da própria pessoa vê as respostas dela: nenhum endpoint de estudo recebe identificador de outra conta, e a administração não tem tela de desempenho individual. O aviso passou à versão `2026-12-15.2` para listar o histórico de estudo e à `2026-12-15.3` para listar as tentativas de questionário, e à `2026-12-15.4` para listar marcações de PDF e notas e progresso dos vídeos. A administração vê quantas tentativas usaram uma questão, nunca de quem nem com que nota.
 
 Garantia contra esquecimento: `AdminAndPrivacyTest` lê o schema do banco e falha se alguma tabela ligada a uma conta não apagar junto com ela ou não entrar na exportação.
 

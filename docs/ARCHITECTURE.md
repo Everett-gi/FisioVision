@@ -19,13 +19,13 @@ Cada pacote direto de `br.com.fisiovision` é um módulo. O teste `ModularityTes
 | Módulo | Cuida de | Estado |
 |---|---|---|
 | `platform` | Banco, backup, segurança HTTP, erros. Aberto aos demais | pronto |
-| `content` | Fontes, PDFs cifrados, fichas e suas versões, cartões, banco de questões e simulados | pronto |
+| `content` | Fontes, PDFs cifrados, fichas e suas versões, cartões, banco de questões, simulados e vídeos | pronto |
 | `anatomy` | Modelos, conceitos e estruturas 3D | pronto |
 | `identity` | Contas, sessões, papéis, login Google, LGPD | pronto |
 | `audit` | Trilha de auditoria | pronto |
 | `study` | Progresso de cada pessoa, agendamento (FSRS), respostas, estatísticas | pronto |
 | `assessment` | Tentativas de questionário, correção, desempenho | pronto |
-| `library` | PDFs, anotações, vídeos | fase 6 |
+| `library` | Leitura de PDF, destaques e marcadores, vídeos, progresso e notas | pronto |
 | `maps`, `cases`, `protocols` | Mapas e linhas do tempo, casos, protocolos | fases 7 e 8 |
 
 Dentro do módulo, um controller fino chama uma classe de consulta ou caso de uso, que usa jOOQ direto. Regra com lógica de verdade (agendamento, correção de prova) vai para classe Kotlin pura, sem Spring. Não há camada de repositório só por cerimônia.
@@ -49,6 +49,10 @@ Dentro do módulo, um controller fino chama uma classe de consulta ou caso de us
 - `study_settings`: limites diários de cada pessoa.
 - `question`, `question_version`, `question_reference`: a questão, cada versão (texto e gabarito em JSON) e a fonte e página. Versão fora de rascunho não muda (gatilho). Questão gerada de ficha guarda a estrutura e o campo de onde veio.
 - `quiz`, `quiz_question`: simulado do dono, lista fixa de questões.
+- `source.reading`: leitura do PDF no app, fechada por padrão; liberar exige o motivo (gatilho).
+- `pdf_mark`: destaque (citação, contexto e posição no texto da página) ou marcador de página, de uma pessoa, num arquivo.
+- `video`, `video_track`, `video_chapter`: o vídeo do dono, as legendas em WebVTT e os capítulos. O arquivo fica cifrado no cofre.
+- `video_progress`, `video_note`: onde cada pessoa parou, favoritos e notas por momento.
 - `quiz_attempt`, `attempt_question`: a tentativa de uma pessoa. Cada questão aponta para a versão mostrada e guarda a ordem das alternativas. Finalizada, nada muda (gatilho): finalizar de novo não mexe na nota.
 
 Toda tabela com dado de uma pessoa referencia `user_account` com `ON DELETE CASCADE` e é exportada por um `PersonalData` do módulo dono. Um teste confere as duas coisas.
@@ -60,6 +64,8 @@ O schema só muda por migration em `backend/src/main/resources/db/migration`. O 
 O módulo `study` lê os cartões pela interface `StudyCards`, na raiz de `content`: só entra cartão publicado de ficha publicada, com o campo preenchido e citado. O fuso de cada pessoa vem de `UserZones`, na raiz de `identity`.
 
 O módulo `assessment` lê as questões pela interface `QuestionBank`, também na raiz de `content`: tentativa nova só recebe versão publicada, e a versão que uma tentativa usou continua legível para mostrar e corrigir. A correção (`Grader`) é Kotlin puro, sem Spring nem banco (ADR-0009).
+
+O módulo `library` lê o acervo pela interface `Shelf` e os vídeos pela `VideoShelf`, ambas na raiz de `content`. Arquivo só sai decifrado pela API, com sessão e com suporte a pedaços (`Range`), nunca por endereço público (ADR-0010).
 
 ## API
 

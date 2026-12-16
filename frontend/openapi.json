@@ -344,7 +344,7 @@
       "AuditEventView" : {
         "properties" : {
           "action" : {
-            "enum" : [ "CONTA_CRIADA", "EMAIL_CONFIRMADO", "EMAIL_TROCADO", "LOGIN", "LOGOUT", "SESSAO_ENCERRADA", "REFRESH_REUTILIZADO", "SENHA_TROCADA", "SENHA_REDEFINIDA", "PROVEDOR_VINCULADO", "PROVEDOR_DESVINCULADO", "DADOS_EXPORTADOS", "CONTA_EXCLUIDA", "PAPEIS_ALTERADOS", "CONTA_BLOQUEADA", "CONTA_REATIVADA", "AUDITORIA_CONSULTADA", "FONTE_CRIADA", "FONTE_ALTERADA", "ARQUIVO_ENVIADO", "RASCUNHOS_EXTRAIDOS", "CONTEUDO_CRIADO", "CONTEUDO_EDITADO", "CONTEUDO_ENVIADO", "CONTEUDO_DEVOLVIDO", "CONTEUDO_APROVADO", "CONTEUDO_PUBLICADO", "CONTEUDO_ARQUIVADO", "CONTEUDO_DESCARTADO", "CARTOES_GERADOS", "CARTAO_PUBLICADO", "CARTAO_ARQUIVADO", "QUESTAO_CRIADA", "QUESTAO_EDITADA", "QUESTAO_PUBLICADA", "QUESTAO_ARQUIVADA", "QUESTAO_DESCARTADA", "QUESTOES_GERADAS", "SIMULADO_CRIADO", "SIMULADO_EDITADO", "SIMULADO_PUBLICADO", "SIMULADO_ARQUIVADO" ],
+            "enum" : [ "CONTA_CRIADA", "EMAIL_CONFIRMADO", "EMAIL_TROCADO", "LOGIN", "LOGOUT", "SESSAO_ENCERRADA", "REFRESH_REUTILIZADO", "SENHA_TROCADA", "SENHA_REDEFINIDA", "PROVEDOR_VINCULADO", "PROVEDOR_DESVINCULADO", "DADOS_EXPORTADOS", "CONTA_EXCLUIDA", "PAPEIS_ALTERADOS", "CONTA_BLOQUEADA", "CONTA_REATIVADA", "AUDITORIA_CONSULTADA", "FONTE_CRIADA", "FONTE_ALTERADA", "ARQUIVO_ENVIADO", "RASCUNHOS_EXTRAIDOS", "CONTEUDO_CRIADO", "CONTEUDO_EDITADO", "CONTEUDO_ENVIADO", "CONTEUDO_DEVOLVIDO", "CONTEUDO_APROVADO", "CONTEUDO_PUBLICADO", "CONTEUDO_ARQUIVADO", "CONTEUDO_DESCARTADO", "CARTOES_GERADOS", "CARTAO_PUBLICADO", "CARTAO_ARQUIVADO", "QUESTAO_CRIADA", "QUESTAO_EDITADA", "QUESTAO_PUBLICADA", "QUESTAO_ARQUIVADA", "QUESTAO_DESCARTADA", "QUESTOES_GERADAS", "SIMULADO_CRIADO", "SIMULADO_EDITADO", "SIMULADO_PUBLICADO", "SIMULADO_ARQUIVADO", "VIDEO_CRIADO", "VIDEO_EDITADO", "VIDEO_ENVIADO", "VIDEO_PUBLICADO", "VIDEO_ARQUIVADO" ],
             "type" : "string"
           },
           "actorId" : {
@@ -707,6 +707,15 @@
         "required" : [ "alreadyHadFicha", "created", "needsManualWork" ],
         "type" : "object"
       },
+      "FavoriteRequest" : {
+        "properties" : {
+          "favorite" : {
+            "type" : "boolean"
+          }
+        },
+        "required" : [ "favorite" ],
+        "type" : "object"
+      },
       "Feedback" : {
         "properties" : {
           "accepted" : {
@@ -901,6 +910,53 @@
         "required" : [ "archived", "id", "kind" ],
         "type" : "object"
       },
+      "LibraryItem" : {
+        "properties" : {
+          "authors" : {
+            "type" : [ "string", "null" ]
+          },
+          "fileSha256" : {
+            "type" : "string"
+          },
+          "license" : {
+            "type" : [ "string", "null" ]
+          },
+          "marks" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "open" : {
+            "type" : "boolean"
+          },
+          "pageCount" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "pagesWithoutText" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "readingBasis" : {
+            "type" : [ "string", "null" ]
+          },
+          "rights" : {
+            "enum" : [ "RESERVADO", "LICENCA_ABERTA", "NAO_INFORMADO" ],
+            "type" : "string"
+          },
+          "sourceId" : {
+            "type" : "string"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "type" : {
+            "enum" : [ "LIVRO", "APOSTILA", "AULA", "ARTIGO", "DOCUMENTO", "MODELO_3D", "SITE" ],
+            "type" : "string"
+          }
+        },
+        "required" : [ "fileSha256", "marks", "open", "pageCount", "pagesWithoutText", "rights", "sourceId", "title", "type" ],
+        "type" : "object"
+      },
       "LinkStart" : {
         "properties" : {
           "redirect" : {
@@ -924,6 +980,109 @@
           }
         },
         "required" : [ "email", "password" ],
+        "type" : "object"
+      },
+      "MarkRequest" : {
+        "properties" : {
+          "color" : {
+            "enum" : [ "AMARELO", "VERDE", "AZUL", "ROSA" ],
+            "type" : [ "string", "null" ]
+          },
+          "endOffset" : {
+            "format" : "int32",
+            "minimum" : 1,
+            "type" : [ "integer", "null" ]
+          },
+          "kind" : {
+            "enum" : [ "DESTAQUE", "MARCADOR" ],
+            "type" : "string"
+          },
+          "note" : {
+            "maxLength" : 2000,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "page" : {
+            "format" : "int32",
+            "maximum" : 10000,
+            "minimum" : 1,
+            "type" : "integer"
+          },
+          "prefix" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "quote" : {
+            "maxLength" : 2000,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "startOffset" : {
+            "format" : "int32",
+            "minimum" : 0,
+            "type" : [ "integer", "null" ]
+          },
+          "suffix" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          }
+        },
+        "required" : [ "kind", "page" ],
+        "type" : "object"
+      },
+      "MarkView" : {
+        "properties" : {
+          "color" : {
+            "enum" : [ "AMARELO", "VERDE", "AZUL", "ROSA" ],
+            "type" : [ "string", "null" ]
+          },
+          "endOffset" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "fileSha256" : {
+            "type" : "string"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "kind" : {
+            "enum" : [ "DESTAQUE", "MARCADOR" ],
+            "type" : "string"
+          },
+          "note" : {
+            "type" : [ "string", "null" ]
+          },
+          "page" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "prefix" : {
+            "type" : [ "string", "null" ]
+          },
+          "quote" : {
+            "type" : [ "string", "null" ]
+          },
+          "sourceId" : {
+            "type" : "string"
+          },
+          "sourceTitle" : {
+            "type" : "string"
+          },
+          "startOffset" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "suffix" : {
+            "type" : [ "string", "null" ]
+          },
+          "updatedAt" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "fileSha256", "id", "kind", "page", "sourceId", "sourceTitle", "updatedAt" ],
         "type" : "object"
       },
       "MatchPair" : {
@@ -1037,6 +1196,17 @@
         "required" : [ "title" ],
         "type" : "object"
       },
+      "NewVideo" : {
+        "properties" : {
+          "title" : {
+            "maxLength" : 300,
+            "minLength" : 0,
+            "type" : "string"
+          }
+        },
+        "required" : [ "title" ],
+        "type" : "object"
+      },
       "NextCard" : {
         "properties" : {
           "answers" : {
@@ -1071,6 +1241,22 @@
           }
         },
         "required" : [ "answers", "counts" ],
+        "type" : "object"
+      },
+      "NoteRequest" : {
+        "properties" : {
+          "atMs" : {
+            "format" : "int64",
+            "minimum" : 0,
+            "type" : "integer"
+          },
+          "text" : {
+            "maxLength" : 2000,
+            "minLength" : 0,
+            "type" : "string"
+          }
+        },
+        "required" : [ "atMs", "text" ],
         "type" : "object"
       },
       "NoticeSection" : {
@@ -1125,6 +1311,19 @@
         "required" : [ "cards", "id" ],
         "type" : "object"
       },
+      "PageMatch" : {
+        "properties" : {
+          "page" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "snippet" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "page", "snippet" ],
+        "type" : "object"
+      },
       "PasswordConfirmation" : {
         "properties" : {
           "password" : {
@@ -1149,6 +1348,20 @@
           }
         },
         "required" : [ "name", "timezone" ],
+        "type" : "object"
+      },
+      "ProgressRequest" : {
+        "properties" : {
+          "completed" : {
+            "type" : [ "boolean", "null" ]
+          },
+          "positionMs" : {
+            "format" : "int64",
+            "minimum" : 0,
+            "type" : "integer"
+          }
+        },
+        "required" : [ "positionMs" ],
         "type" : "object"
       },
       "PublishCards" : {
@@ -1648,6 +1861,20 @@
         "required" : [ "questionIds", "title" ],
         "type" : "object"
       },
+      "ReadingRequest" : {
+        "properties" : {
+          "basis" : {
+            "maxLength" : 500,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "open" : {
+            "type" : "boolean"
+          }
+        },
+        "required" : [ "open" ],
+        "type" : "object"
+      },
       "Reference" : {
         "properties" : {
           "field" : {
@@ -1933,6 +2160,28 @@
         "required" : [ "newPerDay", "reviewsPerDay" ],
         "type" : "object"
       },
+      "ShelfSearch" : {
+        "properties" : {
+          "matches" : {
+            "items" : {
+              "$ref" : "#/components/schemas/PageMatch"
+            },
+            "type" : "array"
+          },
+          "pagesWithoutText" : {
+            "items" : {
+              "format" : "int32",
+              "type" : "integer"
+            },
+            "type" : "array"
+          },
+          "truncated" : {
+            "type" : "boolean"
+          }
+        },
+        "required" : [ "matches", "pagesWithoutText", "truncated" ],
+        "type" : "object"
+      },
       "SourceForm" : {
         "properties" : {
           "authors" : {
@@ -2062,6 +2311,12 @@
           "publisher" : {
             "type" : [ "string", "null" ]
           },
+          "readable" : {
+            "type" : "boolean"
+          },
+          "readingBasis" : {
+            "type" : [ "string", "null" ]
+          },
           "rights" : {
             "enum" : [ "RESERVADO", "LICENCA_ABERTA", "NAO_INFORMADO" ],
             "type" : "string"
@@ -2081,7 +2336,7 @@
             "type" : [ "integer", "null" ]
           }
         },
-        "required" : [ "fileStored", "id", "rights", "title", "type" ],
+        "required" : [ "fileStored", "id", "readable", "rights", "title", "type" ],
         "type" : "object"
       },
       "StartAttempt" : {
@@ -2409,6 +2664,22 @@
         "required" : [ "token" ],
         "type" : "object"
       },
+      "TrackRequest" : {
+        "properties" : {
+          "label" : {
+            "maxLength" : 100,
+            "minLength" : 0,
+            "type" : "string"
+          },
+          "vtt" : {
+            "maxLength" : 600000,
+            "minLength" : 0,
+            "type" : "string"
+          }
+        },
+        "required" : [ "label", "vtt" ],
+        "type" : "object"
+      },
       "UploadResult" : {
         "properties" : {
           "pages" : {
@@ -2522,6 +2793,353 @@
         },
         "required" : [ "fields", "number", "origin", "references", "state", "updatedAt" ],
         "type" : "object"
+      },
+      "VideoAdminView" : {
+        "properties" : {
+          "problems" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "video" : {
+            "$ref" : "#/components/schemas/VideoItem"
+          }
+        },
+        "required" : [ "problems", "video" ],
+        "type" : "object"
+      },
+      "VideoChapter" : {
+        "properties" : {
+          "startMs" : {
+            "format" : "int64",
+            "type" : "integer"
+          },
+          "title" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "startMs", "title" ],
+        "type" : "object"
+      },
+      "VideoFormRequest" : {
+        "properties" : {
+          "chapters" : {
+            "items" : {
+              "$ref" : "#/components/schemas/VideoChapter"
+            },
+            "maxItems" : 200,
+            "minItems" : 0,
+            "type" : "array"
+          },
+          "conceptId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "description" : {
+            "maxLength" : 3000,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "durationMs" : {
+            "format" : "int64",
+            "minimum" : 1,
+            "type" : [ "integer", "null" ]
+          },
+          "license" : {
+            "maxLength" : 600,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "noSpeech" : {
+            "type" : "boolean"
+          },
+          "objective" : {
+            "maxLength" : 2000,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "origin" : {
+            "maxLength" : 1000,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "pageEnd" : {
+            "format" : "int32",
+            "minimum" : 1,
+            "type" : [ "integer", "null" ]
+          },
+          "pageStart" : {
+            "format" : "int32",
+            "minimum" : 1,
+            "type" : [ "integer", "null" ]
+          },
+          "sourceId" : {
+            "maxLength" : 60,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "taxonomyId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "title" : {
+            "maxLength" : 300,
+            "minLength" : 0,
+            "type" : "string"
+          }
+        },
+        "required" : [ "chapters", "noSpeech", "title" ],
+        "type" : "object"
+      },
+      "VideoItem" : {
+        "properties" : {
+          "byteSize" : {
+            "format" : "int64",
+            "type" : [ "integer", "null" ]
+          },
+          "chapters" : {
+            "items" : {
+              "$ref" : "#/components/schemas/VideoChapter"
+            },
+            "type" : "array"
+          },
+          "conceptId" : {
+            "type" : [ "string", "null" ]
+          },
+          "description" : {
+            "type" : [ "string", "null" ]
+          },
+          "durationMs" : {
+            "format" : "int64",
+            "type" : [ "integer", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "license" : {
+            "type" : [ "string", "null" ]
+          },
+          "mime" : {
+            "type" : [ "string", "null" ]
+          },
+          "noSpeech" : {
+            "type" : "boolean"
+          },
+          "objective" : {
+            "type" : [ "string", "null" ]
+          },
+          "origin" : {
+            "type" : [ "string", "null" ]
+          },
+          "publishedAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "regionId" : {
+            "type" : [ "string", "null" ]
+          },
+          "source" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/CardSource"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "state" : {
+            "enum" : [ "RASCUNHO", "PUBLICADO", "ARQUIVADO" ],
+            "type" : "string"
+          },
+          "storageId" : {
+            "type" : [ "string", "null" ]
+          },
+          "structure" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/StructureName"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "taxonomyId" : {
+            "type" : [ "string", "null" ]
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "topicIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "tracks" : {
+            "items" : {
+              "$ref" : "#/components/schemas/VideoTrackInfo"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "chapters", "id", "noSpeech", "state", "title", "topicIds", "tracks" ],
+        "type" : "object"
+      },
+      "VideoNote" : {
+        "properties" : {
+          "atMs" : {
+            "format" : "int64",
+            "type" : "integer"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "text" : {
+            "type" : "string"
+          },
+          "updatedAt" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "atMs", "id", "text", "updatedAt" ],
+        "type" : "object"
+      },
+      "VideoSummary" : {
+        "properties" : {
+          "completed" : {
+            "type" : "boolean"
+          },
+          "description" : {
+            "type" : [ "string", "null" ]
+          },
+          "durationMs" : {
+            "format" : "int64",
+            "type" : [ "integer", "null" ]
+          },
+          "favorite" : {
+            "type" : "boolean"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "noSpeech" : {
+            "type" : "boolean"
+          },
+          "positionMs" : {
+            "format" : "int64",
+            "type" : "integer"
+          },
+          "regionId" : {
+            "type" : [ "string", "null" ]
+          },
+          "structure" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/StructureName"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "title" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "completed", "favorite", "id", "noSpeech", "positionMs", "title" ],
+        "type" : "object"
+      },
+      "VideoTrackInfo" : {
+        "properties" : {
+          "label" : {
+            "type" : "string"
+          },
+          "lang" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "label", "lang" ],
+        "type" : "object"
+      },
+      "VideoView" : {
+        "properties" : {
+          "chapters" : {
+            "items" : {
+              "$ref" : "#/components/schemas/VideoChapter"
+            },
+            "type" : "array"
+          },
+          "completed" : {
+            "type" : "boolean"
+          },
+          "conceptId" : {
+            "type" : [ "string", "null" ]
+          },
+          "description" : {
+            "type" : [ "string", "null" ]
+          },
+          "durationMs" : {
+            "format" : "int64",
+            "type" : [ "integer", "null" ]
+          },
+          "favorite" : {
+            "type" : "boolean"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "license" : {
+            "type" : [ "string", "null" ]
+          },
+          "mime" : {
+            "type" : [ "string", "null" ]
+          },
+          "noSpeech" : {
+            "type" : "boolean"
+          },
+          "notes" : {
+            "items" : {
+              "$ref" : "#/components/schemas/VideoNote"
+            },
+            "type" : "array"
+          },
+          "objective" : {
+            "type" : [ "string", "null" ]
+          },
+          "origin" : {
+            "type" : [ "string", "null" ]
+          },
+          "positionMs" : {
+            "format" : "int64",
+            "type" : "integer"
+          },
+          "published" : {
+            "type" : "boolean"
+          },
+          "regionId" : {
+            "type" : [ "string", "null" ]
+          },
+          "source" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/CardSource"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "structure" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/StructureName"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "tracks" : {
+            "items" : {
+              "$ref" : "#/components/schemas/VideoTrackInfo"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "chapters", "completed", "favorite", "id", "noSpeech", "notes", "positionMs", "published", "title", "tracks" ],
+        "type" : "object"
       }
     }
   },
@@ -2560,7 +3178,7 @@
     },
     "/api/v1/admin/content/cards" : {
       "get" : {
-        "operationId" : "list_2",
+        "operationId" : "list_4",
         "parameters" : [ {
           "in" : "query",
           "name" : "state",
@@ -2608,7 +3226,7 @@
     },
     "/api/v1/admin/content/cards/publish" : {
       "post" : {
-        "operationId" : "publish_2",
+        "operationId" : "publish_3",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -2662,7 +3280,7 @@
     },
     "/api/v1/admin/content/cards/{id}/archive" : {
       "post" : {
-        "operationId" : "archive_2",
+        "operationId" : "archive_3",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2681,7 +3299,7 @@
     },
     "/api/v1/admin/content/fichas" : {
       "post" : {
-        "operationId" : "create_1",
+        "operationId" : "create_2",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -2709,7 +3327,7 @@
     },
     "/api/v1/admin/content/items" : {
       "get" : {
-        "operationId" : "items",
+        "operationId" : "items_1",
         "parameters" : [ {
           "in" : "query",
           "name" : "state",
@@ -2739,7 +3357,7 @@
     },
     "/api/v1/admin/content/items/{id}" : {
       "get" : {
-        "operationId" : "item",
+        "operationId" : "item_1",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2765,7 +3383,7 @@
     },
     "/api/v1/admin/content/items/{id}/archive" : {
       "post" : {
-        "operationId" : "archive_1",
+        "operationId" : "archive_2",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2837,7 +3455,7 @@
     },
     "/api/v1/admin/content/items/{id}/publish" : {
       "post" : {
-        "operationId" : "publish_1",
+        "operationId" : "publish_2",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -2967,7 +3585,7 @@
     },
     "/api/v1/admin/content/sources/{id}/file" : {
       "post" : {
-        "operationId" : "upload",
+        "operationId" : "upload_1",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3041,9 +3659,38 @@
         "tags" : [ "editorial-controller" ]
       }
     },
+    "/api/v1/admin/content/sources/{id}/reading" : {
+      "put" : {
+        "operationId" : "reading",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/ReadingRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
     "/api/v1/admin/questions" : {
       "get" : {
-        "operationId" : "list_1",
+        "operationId" : "list_2",
         "parameters" : [ {
           "in" : "query",
           "name" : "state",
@@ -3071,7 +3718,7 @@
         "tags" : [ "question-controller" ]
       },
       "post" : {
-        "operationId" : "create",
+        "operationId" : "create_1",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -3117,7 +3764,7 @@
     },
     "/api/v1/admin/questions/publish" : {
       "post" : {
-        "operationId" : "publish",
+        "operationId" : "publish_1",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -3171,7 +3818,7 @@
     },
     "/api/v1/admin/questions/{id}/archive" : {
       "post" : {
-        "operationId" : "archive",
+        "operationId" : "archive_1",
         "parameters" : [ {
           "in" : "path",
           "name" : "id",
@@ -3550,6 +4197,274 @@
         "tags" : [ "admin-controller" ]
       }
     },
+    "/api/v1/admin/videos" : {
+      "get" : {
+        "operationId" : "list_1",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/VideoAdminView"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "video-admin-controller" ]
+      },
+      "post" : {
+        "operationId" : "create",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/NewVideo"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "201" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/VideoAdminView"
+                }
+              }
+            },
+            "description" : "Created"
+          }
+        },
+        "tags" : [ "video-admin-controller" ]
+      }
+    },
+    "/api/v1/admin/videos/{id}" : {
+      "get" : {
+        "operationId" : "video",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/VideoAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "video-admin-controller" ]
+      },
+      "put" : {
+        "operationId" : "update",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/VideoFormRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/VideoAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "video-admin-controller" ]
+      }
+    },
+    "/api/v1/admin/videos/{id}/archive" : {
+      "post" : {
+        "operationId" : "archive",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "video-admin-controller" ]
+      }
+    },
+    "/api/v1/admin/videos/{id}/file" : {
+      "post" : {
+        "operationId" : "upload",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "multipart/form-data" : {
+              "schema" : {
+                "properties" : {
+                  "file" : {
+                    "format" : "binary",
+                    "type" : "string"
+                  }
+                },
+                "required" : [ "file" ],
+                "type" : "object"
+              }
+            }
+          }
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/VideoAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "video-admin-controller" ]
+      }
+    },
+    "/api/v1/admin/videos/{id}/publish" : {
+      "post" : {
+        "operationId" : "publish",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/VideoAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "video-admin-controller" ]
+      }
+    },
+    "/api/v1/admin/videos/{id}/tracks/{lang}" : {
+      "delete" : {
+        "operationId" : "removeTrack",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "path",
+          "name" : "lang",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/VideoAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "video-admin-controller" ]
+      },
+      "put" : {
+        "operationId" : "track",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "path",
+          "name" : "lang",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/TrackRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/VideoAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "video-admin-controller" ]
+      }
+    },
     "/api/v1/anatomy/catalog" : {
       "get" : {
         "operationId" : "catalog",
@@ -3812,6 +4727,254 @@
         "tags" : [ "published-content-controller" ]
       }
     },
+    "/api/v1/library" : {
+      "get" : {
+        "operationId" : "items",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/LibraryItem"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "library-controller" ]
+      }
+    },
+    "/api/v1/library/marks" : {
+      "get" : {
+        "operationId" : "allMarks",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "q",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "cor",
+          "required" : false,
+          "schema" : {
+            "enum" : [ "AMARELO", "VERDE", "AZUL", "ROSA" ],
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/MarkView"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "library-controller" ]
+      }
+    },
+    "/api/v1/library/{sourceId}" : {
+      "get" : {
+        "operationId" : "item",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "sourceId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/LibraryItem"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "library-controller" ]
+      }
+    },
+    "/api/v1/library/{sourceId}/file" : {
+      "get" : {
+        "operationId" : "file_1",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "sourceId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "header",
+          "name" : "Range",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "format" : "binary",
+                  "type" : "string"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "library-controller" ]
+      }
+    },
+    "/api/v1/library/{sourceId}/marks" : {
+      "get" : {
+        "operationId" : "marks",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "sourceId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/MarkView"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "library-controller" ]
+      }
+    },
+    "/api/v1/library/{sourceId}/marks/{id}" : {
+      "delete" : {
+        "operationId" : "delete",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "sourceId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "library-controller" ]
+      },
+      "put" : {
+        "operationId" : "save",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "sourceId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "pattern" : "^[A-Za-z0-9-]{8,64}$",
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/MarkRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/MarkView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "library-controller" ]
+      }
+    },
+    "/api/v1/library/{sourceId}/search" : {
+      "get" : {
+        "operationId" : "search",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "sourceId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "q",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ShelfSearch"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "library-controller" ]
+      }
+    },
     "/api/v1/me" : {
       "get" : {
         "operationId" : "me",
@@ -3832,7 +4995,7 @@
     },
     "/api/v1/me/delete" : {
       "post" : {
-        "operationId" : "delete",
+        "operationId" : "delete_1",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -4524,6 +5687,246 @@
           }
         },
         "tags" : [ "study-controller" ]
+      }
+    },
+    "/api/v1/videos" : {
+      "get" : {
+        "operationId" : "list_3",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/VideoSummary"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "video-controller" ]
+      }
+    },
+    "/api/v1/videos/{id}" : {
+      "get" : {
+        "operationId" : "video_1",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/VideoView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "video-controller" ]
+      }
+    },
+    "/api/v1/videos/{id}/favorite" : {
+      "put" : {
+        "operationId" : "favorite",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/FavoriteRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "video-controller" ]
+      }
+    },
+    "/api/v1/videos/{id}/file" : {
+      "get" : {
+        "operationId" : "file",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "header",
+          "name" : "Range",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "format" : "binary",
+                  "type" : "string"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "video-controller" ]
+      }
+    },
+    "/api/v1/videos/{id}/notes/{noteId}" : {
+      "delete" : {
+        "operationId" : "deleteNote",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "path",
+          "name" : "noteId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "video-controller" ]
+      },
+      "put" : {
+        "operationId" : "note",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "path",
+          "name" : "noteId",
+          "required" : true,
+          "schema" : {
+            "pattern" : "^[A-Za-z0-9-]{8,64}$",
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/NoteRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/VideoNote"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "video-controller" ]
+      }
+    },
+    "/api/v1/videos/{id}/progress" : {
+      "put" : {
+        "operationId" : "progress",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/ProgressRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "video-controller" ]
+      }
+    },
+    "/api/v1/videos/{id}/tracks/{lang}" : {
+      "get" : {
+        "operationId" : "track_1",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "path",
+          "name" : "lang",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "text/vtt;charset=UTF-8" : {
+                "schema" : {
+                  "type" : "string"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "video-controller" ]
       }
     }
   },

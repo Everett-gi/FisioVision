@@ -11,6 +11,8 @@
 7. Arquivo de terceiro não vai para o git nem é servido pelo app sem autorização.
 8. Cartão nasce em rascunho de uma ficha publicada e só entra no estudo quando o dono publica. A resposta do cartão é o texto da ficha publicada, com a fonte e a página dela: corrigir a ficha corrige o cartão.
 9. Questão só vai ao ar com gabarito e fonte com página. A versão publicada não muda; tentativa já começada é corrigida pela versão que mostrou.
+10. PDF de terceiro só abre no app quando o dono libera a leitura e registra o motivo (licença aberta ou autorização). Fechado, o app cita, não distribui.
+11. Vídeo só vai ao ar com origem, licença ou autorização e legenda em português (ou a marca de que não tem fala).
 
 Estados: rascunho, em revisão, aprovado, publicado, arquivado.
 
@@ -52,5 +54,15 @@ Quando uma ficha usada por questão gerada é publicada de novo com texto difere
 Resposta curta só serve quando há resposta objetiva: o app compara sem acento, maiúscula e pontuação, e mais nada. Pergunta aberta, que pede avaliação, não entra.
 
 Simulado (Administração → Simulados) é uma lista fixa de questões publicadas, com tempo opcional. Quem estuda faz em modo prova e vê a correção ao finalizar.
+
+## Leitura de PDF
+
+Em Administração → Fontes, abra a fonte e use "Leitura no app". Liberar pede o motivo: a licença (por exemplo, CC BY 4.0) ou a autorização por escrito de quem tem o direito, com data. O motivo aparece no acervo para quem lê. Fechar a leitura tira o PDF do app na hora; as marcações das pessoas ficam guardadas.
+
+Hoje nenhuma fonte do acervo tem licença aberta. As aulas 4 a 7 dependem da autorização do docente.
+
+## Vídeos
+
+Em Administração → Vídeos: crie, envie o arquivo (MP4 ou WebM, até 100 MB), cole ou envie a legenda em WebVTT, diga a origem e a licença ou autorização, marque os capítulos e publique. Cuidados ou contraindicações só entram na descrição com fonte citada.
 
 Escalas de avaliação (como a amplitude de movimento por goniometria e a escala de força de Daniels) ainda não têm cartão: precisam de página citada numa fonte do acervo, e de um tipo de cartão de pergunta livre, que não existe ainda. Questão sobre escala segue a mesma regra: sem página citada, não entra.

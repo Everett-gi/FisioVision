@@ -1,0 +1,310 @@
+.reader {
+  display: grid;
+  gap: var(--space-4);
+  min-inline-size: 0;
+}
+
+.header {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.meta {
+  color: var(--ink-2);
+  font-size: var(--text-sm);
+}
+
+.warning {
+  padding: var(--space-2) var(--space-3);
+  border-inline-start: 4px solid var(--tape);
+  border-radius: var(--radius-panel);
+  background: var(--panel-2);
+}
+
+.toolbar,
+.highlightBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.gap {
+  flex: 1;
+}
+
+.pageInput input {
+  inline-size: 4.5rem;
+  min-block-size: var(--tap);
+  padding-inline: var(--space-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-tape);
+  background: var(--panel);
+  color: inherit;
+  font: inherit;
+}
+
+.highlightBar {
+  margin: 0;
+  min-inline-size: 0;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel);
+  background: var(--panel);
+  font-size: var(--text-sm);
+}
+
+.swatch {
+  min-block-size: var(--tap);
+  padding-inline: var(--space-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-tape);
+  color: #1d1d1f;
+  font-weight: 600;
+}
+
+.swatch:disabled {
+  opacity: 0.5;
+}
+
+.swatch[data-color="AMARELO"],
+.mark[data-color="AMARELO"] {
+  background: #fde047;
+}
+
+.swatch[data-color="VERDE"],
+.mark[data-color="VERDE"] {
+  background: #86efac;
+}
+
+.swatch[data-color="AZUL"],
+.mark[data-color="AZUL"] {
+  background: #93c5fd;
+}
+
+.swatch[data-color="ROSA"],
+.mark[data-color="ROSA"] {
+  background: #f9a8d4;
+}
+
+.layout {
+  display: grid;
+  gap: var(--space-4);
+  min-inline-size: 0;
+}
+
+@media (min-width: 64rem) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr) 20rem;
+    align-items: start;
+  }
+}
+
+.stage {
+  min-inline-size: 0;
+  overflow-x: auto;
+}
+
+.frame {
+  display: grid;
+  gap: var(--space-2);
+  min-inline-size: 0;
+}
+
+/* A página: canvas embaixo, destaques no meio, texto (transparente) por cima para selecionar. */
+.page {
+  position: relative;
+  max-inline-size: none;
+  background: #fff;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.25);
+  --scale-round-x: 1px;
+  --scale-round-y: 1px;
+  --user-unit: 1;
+}
+
+.page canvas {
+  display: block;
+}
+
+.mark {
+  position: absolute;
+  z-index: 1;
+  opacity: 0.45;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+/* Regras mínimas da camada de texto do pdf.js (pdf_viewer.css), sem o resto do visualizador. */
+.text {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: clip;
+  line-height: 1;
+  text-align: initial;
+  transform-origin: 0 0;
+  forced-color-adjust: none;
+  --min-font-size: 1;
+  --text-scale-factor: calc(var(--total-scale-factor) * var(--min-font-size));
+  --min-font-size-inv: calc(1 / var(--min-font-size));
+}
+
+.text :global(span),
+.text :global(br) {
+  position: absolute;
+  color: transparent;
+  white-space: pre;
+  cursor: text;
+  transform-origin: 0% 0%;
+}
+
+.text > :global(:not(.markedContent)),
+.text :global(.markedContent span:not(.markedContent)) {
+  --font-height: 0;
+  --scale-x: 1;
+  --rotate: 0deg;
+  font-size: calc(var(--text-scale-factor) * var(--font-height));
+  transform: rotate(var(--rotate)) scaleX(var(--scale-x)) scale(var(--min-font-size-inv));
+}
+
+.text :global(.markedContent) {
+  display: contents;
+}
+
+.text ::selection {
+  background: rgb(0 100 255 / 0.3);
+}
+
+.aside {
+  display: grid;
+  gap: var(--space-4);
+  min-inline-size: 0;
+}
+
+.panel {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel);
+  background: var(--panel);
+}
+
+.panel h2 {
+  font-size: var(--text-lg);
+}
+
+.searchForm {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.searchForm input {
+  flex: 1;
+  min-inline-size: 0;
+  min-block-size: var(--tap);
+  padding-inline: var(--space-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-tape);
+  background: var(--panel);
+  color: inherit;
+  font: inherit;
+}
+
+.results,
+.marks,
+.outline ul {
+  display: grid;
+  gap: var(--space-1);
+  padding: 0;
+  list-style: none;
+}
+
+.outline ul ul {
+  padding-inline-start: var(--space-3);
+}
+
+.result {
+  inline-size: 100%;
+  padding: var(--space-2);
+  border: 0;
+  border-radius: var(--radius-tape);
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+}
+
+.result:hover {
+  background: var(--panel-2);
+}
+
+.markRow {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-3);
+  border-inline-start: 6px solid var(--line-strong);
+  border-block-end: 1px solid var(--line);
+}
+
+.markRow[data-color="AMARELO"] {
+  border-inline-start-color: #fde047;
+}
+
+.markRow[data-color="VERDE"] {
+  border-inline-start-color: #86efac;
+}
+
+.markRow[data-color="AZUL"] {
+  border-inline-start-color: #93c5fd;
+}
+
+.markRow[data-color="ROSA"] {
+  border-inline-start-color: #f9a8d4;
+}
+
+.markRow[aria-current="true"] {
+  background: var(--panel-2);
+}
+
+.markRow blockquote {
+  margin: 0;
+  font-style: italic;
+}
+
+.markRow textarea {
+  min-block-size: 3rem;
+}
+
+.rowActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.colorPick select {
+  min-block-size: var(--tap);
+  padding-inline: var(--space-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-tape);
+  background: var(--panel);
+  color: inherit;
+  font: inherit;
+}
+
+.list {
+  display: grid;
+  gap: var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+
+.list li {
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel);
+  background: var(--panel);
+}
