@@ -13,7 +13,7 @@ Cada fase entrega algo que funciona de ponta a ponta. Uma fase só começa quand
 | 6 | PDFs com marcações, vídeos | pronta |
 | 7 | Mapas mentais e linha do tempo | pronta |
 | 8 | Casos clínicos e protocolos | pronta, sem conteúdo real ainda |
-| 9 | Auditoria final e lançamento | próxima |
+| 9 | Auditoria final e lançamento | em andamento |
 
 Mudei uma coisa em relação ao plano: o laboratório 3D saiu da fase 7 para a 1. Era o maior risco técnico, e o conceito anatômico que ele trouxe é a base dos cartões e questões.
 
@@ -40,6 +40,30 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 **Fase 9.** Verificação pelo OWASP ASVS nível 2, restauração ensaiada em servidor, teste de carga com o número de alunos esperado, aviso de privacidade com revisão jurídica.
 
 ## Registro
+
+### 21/12/2026, fase 9, primeira parte
+
+Feito: verificação pelo OWASP ASVS 5.0, nível 2, item por item ([ASVS.md](ASVS.md)); ensaio de mudança do computador para o servidor, de desastre e restauração, e de carga (`tools/ensaio`); passo a passo do que depende do dono ([LANCAMENTO.md](LANCAMENTO.md)).
+
+Corrigido:
+
+- O banco de desenvolvimento levado para o servidor traria as contas de teste, com senha pública. Agora elas são bloqueadas antes de a porta abrir, e dá para levar o conteúdo com segurança.
+- Conta bloqueada antes de confirmar o e-mail ainda entrava pelo link.
+- Só 25 senhas comuns eram recusadas; agora são 9.126, tiradas de vazamentos, mais palavras óbvias em português.
+- Teto de pedidos por conta e por endereço; acesso negado e excesso ficam no log.
+- Cookies de CSRF e do login Google com prefixo de segurança; entrar de novo encerra a sessão anterior daquele navegador; sair limpa os dados da memória da página.
+- Em produção, vídeo acima de 1 MB era recusado pelo Caddy, e o espaço temporário não comportava um envio de 100 MB.
+- O log do Docker crescia sem limite, até encher o disco. Agora são 100 MB por serviço.
+- O manual de backup não falava dos PDFs e vídeos, que ficam fora do banco. Restaurar só o banco deixaria tudo sem arquivo.
+- Os testes de navegador escreviam no banco do perfil `dev`. Agora têm banco, arquivos e portas próprios.
+
+Verificado: 111 testes do backend, 27 do frontend e 82 de navegador, em computador e celular. O CI passa a testar, com Docker e pelo Caddy, o tamanho dos envios, o endereço falsificado e a restauração pelos passos do manual. Ensaio local: banco levado para produção com troca de chave, conta de teste barrada, banco e arquivos destruídos e restaurados em 12 segundos, PDF aberto igual ao original; 200 alunos simulados ao mesmo tempo, com 95% das respostas em até 0,1 s e nenhum erro.
+
+Não se confirmou: a suspeita de que o cabeçalho `Forwarded` do visitante furasse o limite por endereço.
+
+Não verificado: servidor de verdade (não há), e-mail e Google reais, carga pelo Caddy com TLS, teste de intrusão por outra pessoa, leitor de tela com uma pessoa usando.
+
+Falta: segundo fator na administração (decisão do dono, a maior lacuna do nível 2), envio dos logs para fora do servidor, revisão jurídica do aviso, servidor, domínio, e-mail, e a auditoria visual e de texto prevista no plano.
 
 ### 21/12/2026, fase 8
 

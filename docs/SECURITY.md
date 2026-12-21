@@ -1,21 +1,23 @@
 # Segurança
 
-Referência: OWASP ASVS 4, nível 2. Esta lista diz o que está feito, como é verificado e o que falta.
+Referência: OWASP ASVS 5.0, nível 2. O resultado item por item, com as lacunas, está em [ASVS.md](ASVS.md). Esta página é o resumo.
 
 | Controle | Como | Verificação |
 |---|---|---|
 | Negar por padrão | Toda rota exige login; público é lista fechada | `AuthorizationTest` chama todos os endpoints sem login |
 | Permissão no servidor | Filtro na porta e `@PreAuthorize` no método | `AuthorizationTest` chama todo `/admin` como aluno |
 | Dono do recurso | Id da pessoa sai do token, nunca do pedido | Teste: aluna não encerra sessão de outra |
-| Senha | Argon2id, regras do NIST, lista de senhas óbvias | `AccountFlowTest` |
-| Força bruta | 10 erros por e-mail e 100 por IP a cada 15 minutos | `AccountFlowTest` |
+| Senha | Argon2id, regras do NIST, 9.126 senhas de vazamentos e palavras óbvias em português | `AccountFlowTest`, `AuthHardeningTest` |
+| Força bruta | 10 erros por e-mail e 100 por IP a cada 15 minutos | `AccountFlowTest`, `RealServerTest` |
+| Excesso de pedidos | 1.200 por minuto por conta, 6.000 por endereço sem login | `AuthHardeningTest` |
+| Conta de teste | Bloqueada ao iniciar fora do perfil `dev`, porque a senha é pública | `AuthHardeningTest`, `tools/ensaio` |
 | Sessão | JWT de 10 min, refresh rotativo, reuso derruba tudo | `AccountFlowTest` |
-| CSRF | Cookie + cabeçalho, `SameSite=Strict` | Teste: POST sem cabeçalho dá 403 |
+| CSRF | Cookie `__Host-` + cabeçalho, `SameSite=Strict` | Teste: POST sem cabeçalho dá 403 |
 | XSS | React escapa texto; CSP sem `unsafe-inline` em script | Os testes de navegador rodam sob a CSP de produção |
 | Cabeçalhos | HSTS, `nosniff`, `frame-ancestors 'none'`, sem `Server` | Caddyfile e `SecurityConfig` |
 | TLS | Só 1.3 | Job `docker` do CI recusa conexão TLS 1.2 |
 | Dado em repouso | SQLite cifrado (ADR-0004) | `DatabaseTest` |
-| Logs | Sem token, senha nem e-mail | Teste captura a saída inteira de um login |
+| Logs | Sem token, senha nem e-mail; acesso negado e excesso de pedidos ficam registrados | Testes capturam a saída |
 | Auditoria | Sem alteração; apagar só depois de 1 ano | Gatilhos no banco, com teste |
 | Conteúdo clínico | Sem revisão registrada não publica; o que a pessoa ainda não decidiu não sai na resposta | `ClinicalFlowTest`, com gatilhos no banco |
 | Erros | Sem stack trace nem mensagem interna | `server.error.include-message: never` |
@@ -27,7 +29,8 @@ Referência: OWASP ASVS 4, nível 2. Esta lista diz o que está feito, como é v
 
 - Rotação da chave do banco tem procedimento e teste; rotação de segredos SMTP e Google é manual.
 - Teste de intrusão por terceiro antes do lançamento (fase 9).
-- MFA. O plano não pede; vale considerar para contas de administração.
+- Segundo fator. É a maior lacuna para o nível 2, e pesa na conta de administração. Espera decisão do dono.
+- Enviar os logs para fora do servidor, quando houver servidor.
 
 ## Relatar falha
 

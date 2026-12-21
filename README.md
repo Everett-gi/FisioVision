@@ -2,7 +2,7 @@
 
 Plataforma de estudos de Fisioterapia em que cada informação mostra a fonte e a página de onde saiu.
 
-Fases 0 a 8 do [roadmap](docs/ROADMAP.md) prontas. Funcionam hoje:
+Fases 0 a 8 do [roadmap](docs/ROADMAP.md) prontas; a 9, auditoria e lançamento, começou. O que depende do dono está em [docs/LANCAMENTO.md](docs/LANCAMENTO.md). Funcionam hoje:
 
 - laboratório 3D com ossos, músculos e articulações: 723 estruturas, 161 com nome em português citado;
 - navegação pelas quatro regiões do corpo;
@@ -74,6 +74,14 @@ cd frontend; npm run lint; npm test; npm run build
 cd frontend; npx playwright install chromium; npm run e2e
 ```
 
+Os testes de navegador usam banco, arquivos e portas próprios (`data/e2e/`, 8081 e 4174): não mexem no conteúdo do perfil `dev`.
+
+Ensaio de operação com o servidor de verdade: leva um banco de teste do computador para produção, perde tudo, restaura e mede a resposta com alunos simulados. Precisa do JDK 25 (`JAVA` aponta para ele, se não for o padrão):
+
+```powershell
+cd backend; .\gradlew.bat bootJar; cd ..; node tools/ensaio/ensaio.mjs --alunos 50,200
+```
+
 Mudou a API? `.\gradlew.bat test -DupdateContract=true` regrava `frontend/openapi.json`, e `npm run api` regrava os tipos. O CI falha se um dos dois ficar para trás.
 
 Com os PDFs em `Fontes/`, dá para conferir a extração e os cartões com os arquivos reais, num banco temporário (nada vai para o repositório):
@@ -96,6 +104,9 @@ uv run --no-project --with fsrs==6.3.4 python tools/fsrs/gerar_vetores.py
 | `frontend/` | React, Vite, three.js |
 | `content/` | Taxonomia, fontes e catálogo 3D. É dado: muda sem mexer em código |
 | `tools/anatomia/` | Monta o catálogo 3D e procura os termos nas fontes |
+| `tools/ensaio/` | Ensaio de mudança de servidor, restauração e carga |
+| `tools/senhas/` | Gera a lista de senhas vazadas que o cadastro recusa |
+| `tools/asvs/` | Monta o relatório de segurança a partir da norma da OWASP |
 | `tools/fsrs/` | Gera a bateria que compara o agendador com a referência do FSRS |
 | `deploy/` | Caddy: HTTPS, cabeçalhos de segurança, arquivos do site |
 | `docs/` | Análise, arquitetura, design, segurança, LGPD, governança, operação e decisões (`adr/`) |
