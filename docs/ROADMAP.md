@@ -14,6 +14,8 @@ Cada fase entrega algo que funciona de ponta a ponta. Uma fase só começa quand
 | 7 | Mapas mentais e linha do tempo | pronta |
 | 8 | Casos clínicos e protocolos | pronta, sem conteúdo real ainda |
 | 9 | Auditoria final e lançamento | em andamento |
+| 10 | App para celular e tablet, na Play Store | próxima |
+| 11 | Conteúdo só de fontes abertas | pendente |
 
 Mudei uma coisa em relação ao plano: o laboratório 3D saiu da fase 7 para a 1. Era o maior risco técnico, e o conceito anatômico que ele trouxe é a base dos cartões e questões.
 
@@ -39,7 +41,27 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 **Fase 9.** Verificação pelo OWASP ASVS nível 2, restauração ensaiada em servidor, teste de carga com o número de alunos esperado, aviso de privacidade com revisão jurídica.
 
+**Fase 10.** Estudar pelo celular e pelo tablet é o motivo principal do app. Cartões, questões, casos, PDFs, vídeos e laboratório funcionam com o toque, em retrato e paisagem, testados em tamanhos de celular e de tablet. O nome visível é fisionation, como o domínio. O app está no teste fechado da Play Store, com o caminho para a produção descrito.
+
+**Fase 11.** Nenhuma fonte sem licença aberta no app ([ADR-0013](adr/0013-so-fontes-abertas.md)). Toda fonte mostra a licença e a atribuição. O laboratório tem nomes em português com fonte aberta, ou sem nome em português onde não houver. A produção na Play Store espera esta fase.
+
+## Pendências
+
+- **Buscar fontes de licença aberta** (fase 11). Para cada uma: licença escrita na obra, título, autoria, endereço e o PDF certo. Por onde começar, sem licença conferida ainda:
+  - livro aberto de anatomia e fisiologia, como o da OpenStax, que se declara CC BY;
+  - artigos e diretrizes de acesso aberto no PubMed Central e na SciELO, conferindo a licença de cada artigo, porque "acesso aberto" não quer dizer licença aberta;
+  - nomes em português de estruturas no Wikidata, que se declara CC0, conferindo nome por nome;
+  - substitutas abertas das diretrizes de tornozelo, lombar e ombro, para os três casos.
+- **Tirar o que não é aberto** (fase 11): nomes do laboratório, fontes da carga, três casos, testes e a limpeza do banco no ar ([ADR-0013](adr/0013-so-fontes-abertas.md)).
+- **Trocar o nome visível** de FisioVision para fisionation (fase 10).
+
 ## Registro
+
+### 21/12/2026, mudança de rumo do conteúdo e do produto
+
+Decidido pelo dono: o app só usa fonte de licença aberta, porque não vai haver autorização das docentes ([ADR-0013](adr/0013-so-fontes-abertas.md)). O motivo principal do app é estudar pelo celular e pelo tablet, e ele vai para a Play Store da melhor maneira possível. O nome passa a ser fisionation, como o domínio. O site está no ar em https://fisionation.com.br, no computador do dono, pelo túnel da Cloudflare.
+
+Levantamento: 161 nomes em português do laboratório, 19 das 21 fontes e 3 dos 4 casos dependem de fonte sem licença aberta. Nada foi apagado ainda: a limpeza é a fase 11.
 
 ### 21/12/2026, fase 9, servidor e primeiros casos
 

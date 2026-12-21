@@ -1,6 +1,6 @@
 # ADR-0007: conteúdo é dado, com citação; arquivo de terceiro fica fora do git
 
-Aceita em 14/12/2026
+Aceita em 14/12/2026. Desde 21/12/2026, a [ADR-0013](0013-so-fontes-abertas.md) só admite fonte de licença aberta; o resto desta decisão continua.
 
 ## Contexto
 

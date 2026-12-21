@@ -2,33 +2,27 @@
 
 O que só você pode fazer, na ordem que evita retrabalho. O repositório é público: nome, e-mail, senha e chave vão no `.env` do servidor, nunca aqui.
 
-## 1. Agora, sem gastar
+## 1. Conteúdo só de fontes abertas
 
-- [ ] **PDFs das diretrizes.** Baixe e guarde em `Fontes/` (fora do git). O endereço de cada uma está em Acervo → "Ver a origem".
-  - Reabilitação de LCA, Aspetar 2023: licença CC BY-NC 4.0, dá para liberar a leitura no app. **Comece por ela.**
-  - Lombalgia, JOSPT 2021, e entorse de tornozelo, JOSPT 2021: a página 1 de cada uma autoriza reproduzir e distribuir para fins educacionais. É a base para liberar a leitura.
-  - Tendinopatia do manguito, JOSPT 2025: PDF no site da revista. Direitos reservados: o app cita, não libera a leitura.
-- [x] **Casos.** Quatro casos fictícios prontos como rascunho, com página em cada afirmação. Falta você conferir e publicar.
-- [ ] **Autorização das aulas 4 a 7.** Por escrito, do docente. Modelo de mensagem no fim desta página.
+Desde 21/12/2026, o app só usa fonte de licença aberta ([ADR-0013](adr/0013-so-fontes-abertas.md)). Aulas, apostilas sem autoria e livros de direitos reservados saem, inclusive como citação.
+
+- [ ] **Buscar fontes de licença aberta.** Para cada uma: a licença escrita na obra (CC0, CC BY, CC BY-SA, ou CC BY-NC enquanto o app for gratuito e sem anúncio), título, autoria, endereço e o PDF. Por onde começar está no [ROADMAP](ROADMAP.md), em Pendências.
+- [ ] **Diretriz de LCA** (Aspetar 2023, CC BY-NC 4.0): é a única fonte clínica aberta do acervo hoje. Envie o PDF em Administração → Fontes e libere a leitura.
+- [ ] **Caso do joelho:** confira as páginas e publique. Os casos de tornozelo, lombar e ombro ficam sem publicar até ganharem fonte aberta.
 - [x] **Controlador dos dados** e contato definidos. Entram pelo instalador, não aqui.
 - [x] **Quantos alunos:** até 5 no começo.
-
-O servidor começa com banco novo, já com as fontes e os casos. O mais simples é pôr o conteúdo direto nele. Também dá para escrever no computador e levar depois (OPERATIONS.md, "Levar o conteúdo do computador para o servidor").
-
-- [ ] Envie cada PDF em Administração → Fontes.
-- [ ] Nas aulas, use "Extrair rascunhos de ficha" e complete em Administração → Conteúdo o que vier vazio.
-- [ ] Crie o protocolo de LCA em Administração → Protocolos, confira página por página e publique.
 
 ## 2. Servidor, domínio, e-mail e Google
 
 O passo a passo completo, com o que fazer quando dá erro, está em [INSTALACAO.md](INSTALACAO.md). Para começar sem servidor, no próprio computador: [COMPUTADOR.md](COMPUTADOR.md).
 
 - [x] Domínio registrado.
-- [ ] Servidor criado e portas abertas.
-- [ ] Domínio apontando para o servidor.
+- [x] Site no ar pelo computador, com Cloudflare e túnel ([COMPUTADOR.md](COMPUTADOR.md)).
+- [ ] Servidor na nuvem, quando houver vaga ou orçamento.
 - [ ] Domínio, remetente e chave SMTP na Brevo.
 - [ ] Endereço de retorno e publicação no Google.
-- [ ] Instalador rodado e chave do banco guardada fora do servidor.
+- [x] Instalador rodado.
+- [ ] Chave do banco guardada num gerenciador de senhas.
 - [ ] Primeira entrada com Google e verificação em duas etapas ligada.
 - [ ] Primeira cópia de segurança no seu computador.
 
@@ -39,14 +33,3 @@ O passo a passo completo, com o que fazer quando dá erro, está em [INSTALACAO.
 - [ ] No GitHub: proteger a `main` (exigir o CI verde) e ligar as atualizações de segurança do Dependabot.
 - [ ] Teste de intrusão por outra pessoa, se for abrir para muita gente.
 - [ ] Um ensaio de restauração no servidor de verdade, com o seu backup.
-
-## Modelo de mensagem para o docente
-
-> Olá, professor(a). Montei um aplicativo de estudo de Fisioterapia, o FisioVision. Cada informação mostra a fonte e a página de onde saiu. Gostaria da sua autorização para usar os slides das aulas 4 a 7 de Morfofisiologia dos Sistemas I (2025.2):
->
-> 1. citar o conteúdo, com seu nome e o número do slide;
-> 2. mostrar o arquivo dentro do aplicativo, só para quem tem conta.
->
-> Pode autorizar as duas coisas, só a primeira ou nenhuma. Se autorizar, responda a esta mensagem dizendo qual, e como prefere ser citado(a). Você pode mudar de ideia quando quiser, e eu tiro o material do ar.
-
-Guarde a resposta. Em Administração → Fontes → "Leitura no app", registre a data e o que foi autorizado.
