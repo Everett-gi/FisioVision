@@ -98,7 +98,8 @@ jobs:
       - name: Backup para fora, desastre e restauração pelos passos do manual
         run: |
           docker compose exec -T api bash -c 'mkdir -p /data/media/fontes && echo ensaio > /data/media/fontes/ensaio.fve'
-          docker compose exec -T api bash -c 'until ls /data/backups/fisiovision-*.db 2> /dev/null; do sleep 1; done'
+          # Espera um backup recém-feito: o próximo só vem 10 s depois, e a cópia não pega um pela metade.
+          docker compose exec -T api bash -c 'until find /data/backups -name "fisiovision-*.db" -newer /data/media/fontes/ensaio.fve | grep .; do sleep 1; done'
           mkdir copia
           docker compose cp api:/data/backups ./copia/backups
           docker compose cp api:/data/media/fontes ./copia/fontes
