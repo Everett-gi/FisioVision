@@ -71,7 +71,7 @@ test('o dono publica o vídeo com legenda e capítulo; o aluno vê a transcriç�
   await owner.getByRole('button', { name: 'Salvar legenda' }).click()
   await expect(owner.getByRole('button', { name: 'Tirar a legenda Português' })).toBeVisible()
 
-  await owner.getByLabel('Origem').fill('Gravado no teste automático')
+  await owner.getByRole('textbox', { name: 'Origem' }).fill('Gravado no teste automático')
   await owner.getByLabel('Licença ou autorização').fill('Material de demonstração, uso no app')
   await owner.getByRole('button', { name: 'Capítulo', exact: true }).click()
   await owner.getByLabel('Tempo do capítulo 1').fill('0:01')
