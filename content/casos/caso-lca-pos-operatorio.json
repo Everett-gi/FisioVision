@@ -1,0 +1,324 @@
+{
+  "id": "caso-lca-pos-operatorio",
+  "title": "Joelho operado: do primeiro dia à volta para a corrida",
+  "summary": "Reabilitação depois da reconstrução do ligamento cruzado anterior, da primeira semana ao quarto mês.",
+  "objective": "Escolher condutas por fase e decidir a progressão por critério, não só por tempo.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "case": {
+    "origin": "FICTICIO",
+    "steps": [
+      {
+        "stage": "APRESENTACAO",
+        "title": "Cinco dias depois da cirurgia",
+        "facts": [
+          {
+            "text": "Pessoa de 24 anos, joga futsal nos fins de semana.",
+            "invented": true
+          },
+          {
+            "text": "Reconstrução do ligamento cruzado anterior do joelho direito há 5 dias, com enxerto dos isquiotibiais.",
+            "invented": true
+          },
+          {
+            "text": "Chega de muletas, com o joelho inchado e medo de dobrar a perna. O cirurgião liberou movimento e apoio conforme a tolerância.",
+            "invented": true
+          },
+          {
+            "text": "A diretriz coloca o exercício como a base da reabilitação. Recursos físicos ajudam no começo, quando há dor, inchaço e limitação de movimento.",
+            "refs": [
+              {
+                "sourceId": "bjsm-2023-reabilitacao-lca",
+                "pageStart": 1,
+                "pageEnd": 1
+              }
+            ]
+          }
+        ],
+        "conceptIds": [
+          "joints--anterior-cruciate-ligament"
+        ]
+      },
+      {
+        "stage": "CONDUTA",
+        "title": "Primeira semana: movimento e apoio",
+        "facts": [
+          {
+            "text": "A pessoa pergunta se não é melhor deixar o joelho parado até a dor passar.",
+            "invented": true
+          }
+        ],
+        "decision": {
+          "question": "O que você propõe para o movimento e o apoio nesta semana?",
+          "multiple": false,
+          "options": [
+            {
+              "text": "Movimento ativo do joelho desde já e apoio progressivo, conforme a tolerância e a orientação do cirurgião",
+              "rating": "ADEQUADA",
+              "feedback": "A diretriz recomenda começar o movimento ativo logo depois da cirurgia e o apoio na primeira semana, de forma progressiva e controlada, respeitando a orientação cirúrgica.",
+              "refs": [
+                {
+                  "sourceId": "bjsm-2023-reabilitacao-lca",
+                  "pageStart": 6,
+                  "pageEnd": 6
+                }
+              ],
+              "consequence": "No fim da semana, a pessoa dobra o joelho com menos medo e já apoia parte do peso."
+            },
+            {
+              "text": "Imobilizar o joelho até a dor passar",
+              "rating": "INADEQUADA",
+              "feedback": "Segundo a diretriz, imobilizar não diminui a dor e pode levar à perda de massa muscular, o que atrasa a volta da função.",
+              "refs": [
+                {
+                  "sourceId": "bjsm-2023-reabilitacao-lca",
+                  "pageStart": 6,
+                  "pageEnd": 6
+                }
+              ],
+              "consequence": "Uma semana depois, a dor é a mesma e a coxa parece mais fina."
+            },
+            {
+              "text": "Usar o aparelho de movimento passivo contínuo como base do tratamento",
+              "rating": "INADEQUADA",
+              "feedback": "A diretriz não vê vantagem dele sobre o exercício ativo para dor, movimento ou inchaço, e recomenda não usar, pelo tempo e pelo custo.",
+              "refs": [
+                {
+                  "sourceId": "bjsm-2023-reabilitacao-lca",
+                  "pageStart": 5,
+                  "pageEnd": 5
+                }
+              ]
+            }
+          ]
+        },
+        "conceptIds": [
+          "joints--anterior-cruciate-ligament"
+        ]
+      },
+      {
+        "stage": "CONDUTA",
+        "title": "Primeira semana: dor e quadríceps que não contrai",
+        "facts": [
+          {
+            "text": "O joelho segue inchado e dolorido. Ao pedir a contração do quadríceps, quase não há resposta.",
+            "invented": true
+          }
+        ],
+        "decision": {
+          "question": "Que recursos você acrescenta ao exercício? Pode marcar mais de um.",
+          "multiple": true,
+          "options": [
+            {
+              "text": "Gelo, com orientação de uso seguro",
+              "rating": "ADEQUADA",
+              "feedback": "A diretriz considera o gelo justificado na fase inicial: é barato, fácil e bem aceito. Pede que a pessoa aprenda a aplicar sem se machucar.",
+              "refs": [
+                {
+                  "sourceId": "bjsm-2023-reabilitacao-lca",
+                  "pageStart": 5,
+                  "pageEnd": 5
+                }
+              ]
+            },
+            {
+              "text": "Eletroestimulação neuromuscular do quadríceps",
+              "rating": "ADEQUADA",
+              "feedback": "É recomendada na fase muito inicial, para ativar o músculo e reduzir a perda de massa esperada.",
+              "refs": [
+                {
+                  "sourceId": "bjsm-2023-reabilitacao-lca",
+                  "pageStart": 5,
+                  "pageEnd": 5
+                }
+              ],
+              "consequence": "Com o estímulo, a contração do quadríceps fica visível."
+            },
+            {
+              "text": "Agulhamento seco em ponto-gatilho do vasto medial",
+              "rating": "INADEQUADA",
+              "feedback": "A diretriz não recomenda esse recurso na fase muito inicial, pelo risco maior de hemorragia.",
+              "refs": [
+                {
+                  "sourceId": "bjsm-2023-reabilitacao-lca",
+                  "pageStart": 5,
+                  "pageEnd": 5
+                }
+              ]
+            }
+          ]
+        },
+        "conceptIds": [
+          "muscles--vasto-medial",
+          "muscles--reto-femoral"
+        ]
+      },
+      {
+        "stage": "CONDUTA",
+        "title": "Quarta semana: começar a fortalecer",
+        "facts": [
+          {
+            "text": "Quatro semanas de cirurgia. Inchaço pequeno, extensão completa, dor leve na frente do joelho ao subir escada.",
+            "invented": true
+          }
+        ],
+        "decision": {
+          "question": "Como você monta o fortalecimento do quadríceps?",
+          "multiple": false,
+          "options": [
+            {
+              "text": "Juntar cadeia fechada e cadeia aberta, com a aberta entre 90° e 45° de flexão, e acompanhar a dor na frente do joelho",
+              "rating": "ADEQUADA",
+              "feedback": "A cadeia aberta pode começar na quarta semana, em amplitude limitada. Combinada à fechada, pode levar a mais força de quadríceps sem aumentar a frouxidão. A dor anterior orienta o ajuste da carga.",
+              "refs": [
+                {
+                  "sourceId": "bjsm-2023-reabilitacao-lca",
+                  "pageStart": 6,
+                  "pageEnd": 6
+                },
+                {
+                  "sourceId": "bjsm-2023-reabilitacao-lca",
+                  "pageStart": 8,
+                  "pageEnd": 8
+                }
+              ],
+              "consequence": "A força sobe nas semanas seguintes, com a dor sob controle."
+            },
+            {
+              "text": "Só cadeia fechada, para proteger o enxerto",
+              "rating": "PARCIAL",
+              "feedback": "É parte do tratamento, mas sozinha fica atrás: a combinação com cadeia aberta pode dar mais força e volta mais cedo ao esporte, sem mais frouxidão.",
+              "refs": [
+                {
+                  "sourceId": "bjsm-2023-reabilitacao-lca",
+                  "pageStart": 8,
+                  "pageEnd": 8
+                }
+              ]
+            },
+            {
+              "text": "Só treino isocinético",
+              "rating": "INADEQUADA",
+              "feedback": "A diretriz não sugere o uso exclusivo do isocinético. A combinação com treino isotônico parece melhorar mais a força.",
+              "refs": [
+                {
+                  "sourceId": "bjsm-2023-reabilitacao-lca",
+                  "pageStart": 8,
+                  "pageEnd": 8
+                }
+              ]
+            }
+          ]
+        },
+        "conceptIds": [
+          "muscles--vasto-lateral",
+          "muscles--vasto-medial",
+          "muscles--reto-femoral"
+        ]
+      },
+      {
+        "stage": "REAVALIACAO",
+        "title": "Quarto mês: \"já posso correr?\"",
+        "facts": [
+          {
+            "text": "Extensão completa, flexão quase igual à do outro lado, sem inchaço e sem dor.",
+            "invented": true
+          },
+          {
+            "text": "No teste de força, o quadríceps operado faz 70% do outro lado.",
+            "invented": true
+          },
+          {
+            "text": "A diretriz sugere, entre os critérios para voltar a correr, extensão completa, 95% da flexão, no máximo um traço de inchaço e simetria de força do quadríceps acima de 80%.",
+            "refs": [
+              {
+                "sourceId": "bjsm-2023-reabilitacao-lca",
+                "pageStart": 9,
+                "pageEnd": 9
+              }
+            ]
+          }
+        ],
+        "decision": {
+          "question": "O que você responde?",
+          "multiple": false,
+          "options": [
+            {
+              "text": "Ainda não: focar na força do quadríceps e testar de novo",
+              "rating": "ADEQUADA",
+              "feedback": "Falta um dos critérios sugeridos: a simetria de força está em 70%, e a diretriz pede mais de 80%.",
+              "refs": [
+                {
+                  "sourceId": "bjsm-2023-reabilitacao-lca",
+                  "pageStart": 9,
+                  "pageEnd": 9
+                }
+              ],
+              "consequence": "Semanas depois, a simetria passa de 80% e a corrida entra no plano."
+            },
+            {
+              "text": "Sim: já passaram quatro meses",
+              "rating": "INADEQUADA",
+              "feedback": "A duração é individual e se baseia em critérios. O tempo mínimo para proteger o enxerto importa, mas não basta sozinho.",
+              "refs": [
+                {
+                  "sourceId": "bjsm-2023-reabilitacao-lca",
+                  "pageStart": 4,
+                  "pageEnd": 4
+                }
+              ]
+            },
+            {
+              "text": "Sim, porque não há dor nem inchaço",
+              "rating": "PARCIAL",
+              "feedback": "São dois critérios importantes e estão cumpridos. Mas a lista também pede força, e ela ainda não chegou.",
+              "refs": [
+                {
+                  "sourceId": "bjsm-2023-reabilitacao-lca",
+                  "pageStart": 9,
+                  "pageEnd": 9
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "closing": [
+      {
+        "text": "Exercício é a base; gelo e eletroestimulação são apoio da fase inicial.",
+        "refs": [
+          {
+            "sourceId": "bjsm-2023-reabilitacao-lca",
+            "pageStart": 1,
+            "pageEnd": 1
+          },
+          {
+            "sourceId": "bjsm-2023-reabilitacao-lca",
+            "pageStart": 5,
+            "pageEnd": 5
+          }
+        ]
+      },
+      {
+        "text": "Os critérios para voltar a correr vêm da experiência dos autores: eles mesmos dizem que falta pesquisa sobre isso.",
+        "refs": [
+          {
+            "sourceId": "bjsm-2023-reabilitacao-lca",
+            "pageStart": 9,
+            "pageEnd": 9
+          }
+        ]
+      },
+      {
+        "text": "A certeza da evidência é muito baixa para a maior parte das recomendações desta diretriz.",
+        "refs": [
+          {
+            "sourceId": "bjsm-2023-reabilitacao-lca",
+            "pageStart": 1,
+            "pageEnd": 1
+          }
+        ]
+      }
+    ]
+  }
+}

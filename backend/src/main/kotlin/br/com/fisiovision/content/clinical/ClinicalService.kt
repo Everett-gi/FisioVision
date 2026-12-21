@@ -71,6 +71,28 @@ class ClinicalService(
         return view(id)!!
     }
 
+    /**
+     * Rascunho que vem com o app, em `content/casos`. Entra uma vez: depois pertence ao dono, que edita, publica
+     * ou joga fora. Item sem autor é o que veio daqui.
+     */
+    fun importDraft(id: String, kind: ClinicalKind, draft: ClinicalDraft): Boolean {
+        if (db.fetchExists(i, i.ID.eq(id))) return false
+        val body = ClinicalRules.clean(kind, draft.body)
+        checkLinks(id, draft.taxonomyId, body)
+        ClinicalRules.refs(body).distinct().forEach(editorial::checkReference)
+        db.insertInto(i).set(i.ID, id).set(i.KIND, kind.name).set(i.CREATED_AT, now()).execute()
+        val clean = ClinicalDraft(
+            title(draft.title),
+            note(draft.summary),
+            note(draft.objective),
+            draft.taxonomyId,
+            body,
+        )
+        insertVersion(id, 1, clean, actorId = null)
+        audit.record(AuditAction.CLINICO_CRIADO, actorId = null, targetId = id, detail = "${kind.name}, veio com o app")
+        return true
+    }
+
     fun edit(id: String, draft: ClinicalDraft, actorId: String): ClinicalAdminView {
         val kind = ClinicalKind.valueOf(require(id).kind)
         val open = openVersion(id)
@@ -153,10 +175,13 @@ class ClinicalService(
     }
 
     fun discard(id: String, actorId: String) {
-        require(id)
+        val item = require(id)
         val open = openVersion(id) ?: throw RuleException("ESTADO_ERRADO", "Não há rascunho para descartar.")
         db.deleteFrom(v).where(v.ITEM_ID.eq(id), v.NUMBER.eq(open.number)).execute()
-        if (!db.fetchExists(v, v.ITEM_ID.eq(id))) db.deleteFrom(i).where(i.ID.eq(id)).execute()
+        // O que veio com o app deixa o registro vazio: sem ele, o rascunho voltaria ao reiniciar.
+        if (item.createdBy != null && !db.fetchExists(v, v.ITEM_ID.eq(id))) {
+            db.deleteFrom(i).where(i.ID.eq(id)).execute()
+        }
         audit.record(AuditAction.CLINICO_EDITADO, actorId, id, detail = "rascunho descartado")
     }
 
@@ -328,7 +353,7 @@ class ClinicalService(
         throw RuleException("CLINICO_INCOMPLETO", it)
     }
 
-    private fun insertVersion(id: String, number: Int, draft: ClinicalDraft, actorId: String) {
+    private fun insertVersion(id: String, number: Int, draft: ClinicalDraft, actorId: String?) {
         db.insertInto(v).set(v.ITEM_ID, id).set(v.NUMBER, number).set(v.STATE, QuestionState.RASCUNHO.name)
             .set(v.TITLE, draft.title).set(v.SUMMARY, draft.summary).set(v.OBJECTIVE, draft.objective)
             .set(v.TAXONOMY_ID, draft.taxonomyId).set(v.PAYLOAD, json.writeValueAsString(draft.body))
