@@ -8,9 +8,11 @@ const java = process.platform === 'win32' ? '.\\gradlew.bat' : './gradlew'
 // Banco, arquivos e portas só dos testes: o conteúdo de quem usa o perfil dev não se mistura com o deles.
 const API = 'http://localhost:8081'
 const SITE = 'http://localhost:4174'
+// E2E_DATA aponta para uma pasta vazia quando é preciso repetir o que o CI vê: banco sem nada de antes.
+const DATA = process.env.E2E_DATA ?? fileURLToPath(new URL('../data/e2e', import.meta.url))
 const models = fileURLToPath(new URL('../data/media/anatomia', import.meta.url))
 if (existsSync(models)) {
-  cpSync(models, fileURLToPath(new URL('../data/e2e/media/anatomia', import.meta.url)), {
+  cpSync(models, `${DATA}/media/anatomia`, {
     recursive: true,
     force: false,
   })
@@ -35,9 +37,9 @@ export default defineConfig({
       env: {
         SPRING_PROFILES_ACTIVE: 'dev',
         SERVER_PORT: '8081',
-        FISIOVISION_DATABASE_PATH: '../data/e2e/e2e.db',
-        FISIOVISION_MEDIADIR: '../data/e2e/media',
-        FISIOVISION_IDENTITY_MAILOUTBOX: '../data/e2e/correio',
+        FISIOVISION_DATABASE_PATH: `${DATA}/e2e.db`,
+        FISIOVISION_MEDIADIR: `${DATA}/media`,
+        FISIOVISION_IDENTITY_MAILOUTBOX: `${DATA}/correio`,
       },
       url: `${API}/actuator/health/readiness`,
       reuseExistingServer: !process.env.CI,

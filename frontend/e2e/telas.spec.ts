@@ -42,13 +42,14 @@ test('telas da administração cabem na largura', async ({ page }) => {
 test('observação editorial aparece para o dono e não no Acervo', async ({ page }) => {
   await login(page, 'admin@exemplo.test')
   await page.goto('/admin/fontes')
-  const row = page.getByRole('listitem').filter({ hasText: 'Atlas do Corpo Humano' })
+  const list = page.getByRole('list', { name: 'Fontes cadastradas' })
+  const row = list.getByRole('listitem').filter({ hasText: 'Z-Anatomy: termos' })
   await row.getByRole('button', { name: 'Editar e enviar PDF' }).click()
   const note = await row.getByLabel('Observação editorial').inputValue()
-  expect(note).toContain('OCR')
+  expect(note).toContain('License.txt')
   expect(await overflow(page)).toBeLessThanOrEqual(0)
 
   await page.goto('/acervo')
-  await expect(page.getByRole('heading', { name: 'Atlas do Corpo Humano' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Z-Anatomy: termos' })).toBeVisible()
   await expect(page.getByText(note)).toHaveCount(0)
 })

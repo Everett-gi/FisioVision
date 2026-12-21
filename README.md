@@ -6,11 +6,11 @@ Fases 0 a 8 do [roadmap](docs/ROADMAP.md) prontas; a 9, auditoria e lançamento,
 
 - laboratório 3D com ossos, músculos e articulações: 723 estruturas, 161 com nome em português citado;
 - navegação pelas quatro regiões do corpo;
-- acervo com as 21 fontes cadastradas e seus direitos de uso;
+- acervo com as fontes, a licença e o crédito de cada uma. Só entra licença que deixa adaptar e usar com fim comercial;
 - banco SQLite cifrado, com backup automático conferido;
 - contas: cadastro com confirmação por e-mail, login Google, aparelhos conectados, papéis, auditoria;
 - privacidade: aviso versionado, exportação e exclusão de dados;
-- conteúdo: você cadastra as fontes, envia os PDFs (guardados cifrados), o app extrai rascunhos de ficha com a página citada, e você confere e publica. Só o que foi publicado aparece para quem estuda;
+- conteúdo: você cadastra as fontes, envia os PDFs (guardados cifrados), e confere e publica cada ficha com a página citada. Só o que foi publicado aparece para quem estuda;
 - cartões: cada ficha publicada vira cartões de origem, inserção, ação e inervação, que você confere antes de irem ao ar. O aluno estuda com repetição espaçada (FSRS), vê a fonte de cada resposta e abre a estrutura no laboratório 3D;
 - questões: você escreve questões de seis tipos ou gera rascunhos a partir das fichas, e monta simulados. O aluno faz prática rápida (correção na hora ou no fim, com tempo opcional), simulados, refaz as que errou e acompanha o desempenho. A prova interrompida continua de onde parou;
 - leitura de PDF no app, para as fontes que você liberar com o motivo: busca, índice, destaques em quatro cores, marcadores e notas, que voltam no mesmo trecho em qualquer tela;
@@ -74,7 +74,7 @@ cd frontend; npm run lint; npm test; npm run build
 cd frontend; npx playwright install chromium; npm run e2e
 ```
 
-Os testes de navegador usam banco, arquivos e portas próprios (`data/e2e/`, 8081 e 4174): não mexem no conteúdo do perfil `dev`.
+Os testes de navegador usam banco, arquivos e portas próprios (`data/e2e/`, 8081 e 4174): não mexem no conteúdo do perfil `dev`. O banco de `data/e2e/` guarda o que sobrou de execuções anteriores; para repetir o que o CI vê, aponte `E2E_DATA` para uma pasta vazia.
 
 Ensaio de operação com o servidor de verdade: leva um banco de teste do computador para produção, perde tudo, restaura e mede a resposta com alunos simulados. Precisa do JDK 25 (`JAVA` aponta para ele, se não for o padrão):
 
@@ -83,12 +83,6 @@ cd backend; .\gradlew.bat bootJar; cd ..; node tools/ensaio/ensaio.mjs --alunos 
 ```
 
 Mudou a API? `.\gradlew.bat test -DupdateContract=true` regrava `frontend/openapi.json`, e `npm run api` regrava os tipos. O CI falha se um dos dois ficar para trás.
-
-Com os PDFs em `Fontes/`, dá para conferir a extração e os cartões com os arquivos reais, num banco temporário (nada vai para o repositório):
-
-```powershell
-cd backend; .\gradlew.bat test --tests '*RealSourcesCheck' -Dfontes=../Fontes
-```
 
 O agendador é comparado com a implementação de referência do FSRS. Para gerar a bateria de novo (precisa de `uv`):
 

@@ -14,8 +14,8 @@ Cada fase entrega algo que funciona de ponta a ponta. Uma fase só começa quand
 | 7 | Mapas mentais e linha do tempo | pronta |
 | 8 | Casos clínicos e protocolos | pronta, sem conteúdo real ainda |
 | 9 | Auditoria final e lançamento | em andamento |
-| 10 | App para celular e tablet, em APK fora da Play Store | próxima |
-| 11 | Conteúdo só de fontes abertas | pendente |
+| 10 | Conteúdo completo, só de fontes abertas | em andamento |
+| 11 | App para celular e tablet, em APK fora da Play Store | pendente |
 
 Mudei uma coisa em relação ao plano: o laboratório 3D saiu da fase 7 para a 1. Era o maior risco técnico, e o conceito anatômico que ele trouxe é a base dos cartões e questões.
 
@@ -41,26 +41,46 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 **Fase 9.** Verificação pelo OWASP ASVS nível 2, restauração ensaiada em servidor, teste de carga com o número de alunos esperado, aviso de privacidade com revisão jurídica.
 
-**Fase 10.** Estudar pelo celular e pelo tablet é o motivo principal do app. Cartões, questões, casos, PDFs, vídeos e laboratório funcionam com o toque, em retrato e paisagem, testados em tamanhos de celular e de tablet. O nome visível é fisionation, como o domínio. O app é um APK instalado fora da Play Store, registrado numa conta de distribuição limitada do Android (até 50 aparelhos, sem custo). Mudança nas telas e no conteúdo chega sem reinstalar o APK.
+**Fase 10.** Todo o conteúdo de estudo que o app comporta (fichas, cartões, questões, simulados, mapas, linhas do tempo, casos, protocolos, vídeos e PDFs de leitura), escolhido como faria um fisioterapeuta professor, de fontes oficiais, atuais e de licença aberta que permite uso comercial ([ADR-0013](adr/0013-so-fontes-abertas.md)). Tudo entra como rascunho, com página em toda afirmação, e o dono confere antes de publicar. Nenhuma fonte fechada fica no app: fontes da carga, casos, testes e o banco no ar. O laboratório 3D não muda.
 
-**Fase 11.** Nenhuma fonte sem licença aberta no app ([ADR-0013](adr/0013-so-fontes-abertas.md)). Toda fonte mostra a licença e a atribuição. O laboratório 3D não muda.
+**Fase 11.** Estudar pelo celular e pelo tablet é o motivo principal do app. Cartões, questões, casos, PDFs, vídeos e laboratório funcionam com o toque, em retrato e paisagem, testados em tamanhos de celular e de tablet. O nome visível é fisionation, como o domínio. O app é um APK instalado fora da Play Store, registrado numa conta de distribuição limitada do Android (até 50 aparelhos, sem custo). Mudança nas telas e no conteúdo chega sem reinstalar o APK. As telas do plano pago e do "adiantar" ([ADR-0014](adr/0014-planos.md)) entram aqui.
 
 ## Pendências
 
-- **Buscar fontes de licença aberta** (fase 11). Para cada uma: licença escrita na obra, título, autoria, endereço e o PDF certo. Por onde começar, sem licença conferida ainda:
-  - livro aberto de anatomia e fisiologia, como o da OpenStax, que se declara CC BY;
-  - artigos e diretrizes de acesso aberto no PubMed Central e na SciELO, conferindo a licença de cada artigo, porque "acesso aberto" não quer dizer licença aberta;
-  - substitutas abertas das diretrizes de tornozelo, lombar e ombro, para os três casos.
-- **Tirar o que não é aberto** (fase 11): fontes da carga, três casos, testes e a limpeza do banco no ar. O laboratório 3D fica como está ([ADR-0013](adr/0013-so-fontes-abertas.md)).
-- **Trocar o nome visível** de FisioVision para fisionation (fase 10).
+- **Mapa do conteúdo e fontes** (fase 10): temas, o que cada um precisa ter e de que fonte sai, com a licença conferida. O dono aprova antes de qualquer texto ser escrito.
+- **Importadores** (fase 10) de fichas, questões, simulados, mapas, linhas do tempo, protocolos e vídeos, no molde de `ClinicalImporter`.
+- **Limpar o banco no ar** (fase 10): o dono atualiza e apaga as fontes fechadas pela tela ([passos](COMPUTADOR.md)).
+- **Trocar o nome visível** de FisioVision para fisionation (fase 11).
+- **Telas do plano pago** e do "adiantar" (fase 11). O backend está pronto ([ADR-0014](adr/0014-planos.md)).
+- **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 21/12/2026, fase 10, limpeza
+
+Saiu do repositório tudo que vinha de fonte sem licença que sirva: 20 das 21 fontes da carga, os quatro casos clínicos, a conferência que lia as aulas (`RealSourcesCheck`) e a extração de rascunhos de ficha, que só funcionava com o formato daquelas aulas. Os testes agora citam fontes inventadas, criadas por eles mesmos.
+
+Os 161 nomes em português do laboratório citavam as aulas e o guia. Passaram a citar o número do termo na Terminologia Anatomica, pela lista aberta do Z-Anatomy (CC BY-SA 4.0). Modelos, estruturas e nomes ficaram iguais, conferido comparando o catálogo antigo com o novo. Dos 161, 93 têm a mesma grafia da lista; nos outros 68 a lista usa outra forma, deixa o latim ou só tem o termo do grupo.
+
+Para o banco que já está no ar, Administração → Fontes ganhou "Fontes que não servem": mostra as fontes sem licença, o que segura cada uma, e apaga as que nada segura, com cópia do banco antes. Conteúdo publicado ou escrito pelo dono nunca é apagado.
+
+Conferido na fonte: o livro da OpenStax, que era o ponto de partida, mudou de licença. A edição atual (Anatomy and Physiology 2e) é CC BY-NC-SA 4.0 e não serve. O Z-Anatomy avisa que o que publicar a partir de 2027 será NC; a versão usada aqui continua CC BY-SA.
+
+### 21/12/2026, conteúdo antes do app, e os planos
+
+Decidido pelo dono: o conteúdo vem antes do app móvel, para não refazer telas depois. A fase 10 passa a ser o conteúdo e a 11, o app. Haverá plano grátis e pago; o pago adianta os próximos dias de estudo ([ADR-0014](adr/0014-planos.md)).
+
+Feito: backend dos planos. Tabela `user_plan` com validade; no grátis, até 20 cartões novos por dia; no pago, adiantar de 1 a 7 dias; a administração dá o plano; o plano aparece na conta, na exportação e na auditoria.
+
+Consequência: com plano pago, fonte CC BY-NC também sai ([ADR-0013](adr/0013-so-fontes-abertas.md)). Das 21 fontes da carga, só os modelos 3D servem; os quatro casos precisam de fonte nova.
+
+Verificado: `StudyFlowTest` cobre o limite do grátis, o bloqueio do adiantar, o plano dado pela administração, o adiantar no pago, a validade vencida e a recusa para quem não é da administração.
 
 ### 21/12/2026, mudança de rumo do conteúdo e do produto
 
 Decidido pelo dono: o app só usa fonte de licença aberta, porque não vai haver autorização das docentes ([ADR-0013](adr/0013-so-fontes-abertas.md)). O motivo principal do app é estudar pelo celular e pelo tablet. Primeiro o plano era a Play Store; no mesmo dia, o dono trocou por um APK instalado fora da loja. O nome passa a ser fisionation, como o domínio. O site está no ar em https://fisionation.com.br, no computador do dono, pelo túnel da Cloudflare.
 
-Levantamento: 19 das 21 fontes e 3 dos 4 casos dependem de fonte sem licença aberta. O laboratório 3D fica como está: os modelos são abertos. Nada foi apagado ainda: a limpeza é a fase 11.
+Levantamento: 19 das 21 fontes e 3 dos 4 casos dependem de fonte sem licença aberta (com o plano pago, viraram 20 e 4). O laboratório 3D fica como está: os modelos são abertos. Nada foi apagado ainda: a limpeza é a fase 11.
 
 ### 21/12/2026, fase 9, servidor e primeiros casos
 

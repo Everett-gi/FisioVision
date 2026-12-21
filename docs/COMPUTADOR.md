@@ -68,9 +68,20 @@ O backup automático sai às 9h, com o computador ligado. Restaurar: [OPERATIONS
 
 ## 7. Atualizar, parar e mudar para um servidor
 
-Atualizar: `git pull` e rode o instalador de novo. Parar: `docker compose stop`. Voltar: `docker compose start`.
+Atualizar: `git pull` e rode o instalador de novo. O banco e os arquivos ficam. Parar: `docker compose stop`. Voltar: `docker compose start`.
 
 Não use `docker compose down --volumes`: apaga o banco.
+
+### Uma vez só: apagar as fontes sem licença
+
+Depois de atualizar para a versão da fase 10:
+
+1. Faça uma cópia, com `deploy\copiar.ps1`, como no passo 6. Ela é a única volta para os PDFs.
+2. No site, Administração → Fontes. No alto aparece "Fontes que não servem".
+3. Leia a lista e use "Apagar". O app copia o banco, apaga as fontes, os PDFs delas no servidor e os quatro rascunhos de caso que vieram com o app.
+4. Se sobrar alguma, a tela diz onde ela ainda é citada. Troque a fonte ali, ou descarte o rascunho, e repita.
+
+Nada sai do seu computador fora do app: a sua pasta de PDFs fica como está. Os backups dos 14 dias anteriores ainda guardam o texto antigo, cifrado, e vão saindo sozinhos. A cópia do passo 1 é sua para guardar ou apagar.
 
 Para mudar para um servidor, leve a cópia, a mesma `FISIOVISION_DB_KEY` e siga [INSTALACAO.md](INSTALACAO.md) e a restauração.
 

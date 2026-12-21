@@ -82,7 +82,10 @@ test('o dono libera a leitura; o aluno destaca um trecho, que volta no lugar dep
   await owner.getByLabel('Identificador').fill(id)
   await owner.getByLabel('Título').fill(`DEMO leitura ${id}`)
   await owner.getByRole('button', { name: 'Salvar fonte' }).click()
-  const row = owner.getByRole('listitem').filter({ hasText: `DEMO leitura ${id}` })
+  const row = owner
+    .getByRole('list', { name: 'Fontes cadastradas' })
+    .getByRole('listitem')
+    .filter({ hasText: `DEMO leitura ${id}` })
   await row.getByRole('button', { name: 'Editar e enviar PDF' }).click()
   await row.getByLabel('Enviar o PDF').setInputFiles({
     name: 'demo.pdf',

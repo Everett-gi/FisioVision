@@ -77,6 +77,10 @@ test('linha do tempo publicada sai em ordem, com fonte em cada evento', async ({
       .fill(name)
     await owner.getByText('Fonte e página (0)').first().click()
     await owner.getByRole('button', { name: 'Fonte', exact: true }).nth(i).click()
+    await owner
+      .getByRole('combobox', { name: /^Fonte/ })
+      .nth(i)
+      .selectOption('z-anatomy-ta2')
   }
   await axe(owner)
   await owner.getByRole('button', { name: 'Conferi, publicar' }).click()
@@ -88,7 +92,7 @@ test('linha do tempo publicada sai em ordem, com fonte em cada evento', async ({
   await expect(events.nth(0)).toContainText('evento anterior de demonstração')
   await expect(events.nth(1)).toContainText('evento posterior de demonstração')
   await events.nth(0).getByText('evento anterior de demonstração').click()
-  await expect(events.nth(0).getByRole('link', { name: /p\. 1/ })).toBeVisible()
+  await expect(events.nth(0).getByRole('link', { name: /item 1/ })).toBeVisible()
   await axe(visitor)
 })
 

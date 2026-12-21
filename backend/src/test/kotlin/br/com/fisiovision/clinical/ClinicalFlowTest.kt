@@ -34,8 +34,7 @@ class ClinicalFlowTest(private val mvc: MockMvc, private val json: JsonMapper, p
         register("Aluno", "a-${UUID.randomUUID()}@exemplo.test", password, mailbox)
     }
 
-    private fun page(number: Int) =
-        mapOf("sourceId" to "aula-6-morfofisiologia", "pageStart" to number, "pageEnd" to number)
+    private fun page(number: Int) = mapOf("sourceId" to "demo-superior", "pageStart" to number, "pageEnd" to number)
 
     private fun cited(text: String, page: Int) = mapOf("text" to text, "refs" to listOf(page(page)))
 
@@ -78,7 +77,7 @@ class ClinicalFlowTest(private val mvc: MockMvc, private val json: JsonMapper, p
     )
 
     private val protocolBody = mapOf(
-        "guidelineId" to "aula-6-morfofisiologia",
+        "guidelineId" to "demo-superior",
         "condition" to cited("condição de teste", 3),
         "evidence" to mapOf(
             "level" to "LACUNA",

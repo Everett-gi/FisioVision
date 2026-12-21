@@ -6,9 +6,9 @@ O que só você pode fazer, na ordem que evita retrabalho. O repositório é pú
 
 Desde 21/12/2026, o app só usa fonte de licença aberta ([ADR-0013](adr/0013-so-fontes-abertas.md)). Aulas, apostilas sem autoria e livros de direitos reservados saem, inclusive como citação.
 
-- [ ] **Buscar fontes de licença aberta.** Para cada uma: a licença escrita na obra (CC0, CC BY, CC BY-SA, ou CC BY-NC enquanto o app for gratuito e sem anúncio), título, autoria, endereço e o PDF. Por onde começar está no [ROADMAP](ROADMAP.md), em Pendências.
-- [ ] **Diretriz de LCA** (Aspetar 2023, CC BY-NC 4.0): é a única fonte clínica aberta do acervo hoje. Envie o PDF em Administração → Fontes e libere a leitura.
-- [ ] **Caso do joelho:** confira as páginas e publique. Os casos de tornozelo, lombar e ombro ficam sem publicar até ganharem fonte aberta.
+- [ ] **Limpar o banco no ar.** Atualize e apague as fontes sem licença pela tela. Os passos estão em [COMPUTADOR.md](COMPUTADOR.md), parte 7.
+- [ ] **Aprovar o mapa do conteúdo** e as fontes, com a licença de cada uma, antes de o texto ser escrito.
+- [ ] **Baixar e enviar os PDFs** das fontes aprovadas, conferir cada rascunho com a página citada e publicar.
 - [x] **Controlador dos dados** e contato definidos. Entram pelo instalador, não aqui.
 - [x] **Quantos alunos:** até 5 no começo.
 

@@ -1,4 +1,4 @@
-// Gera content/anatomia/catalogo.json a partir do catálogo do Anatomed e dos termos localizados nas fontes.
+// Gera content/anatomia/catalogo.json a partir do catálogo do Anatomed e dos nomes em termos-pt.tsv.
 // Uso (mantenedor): node tools/anatomia/gerar-catalogo.mjs
 import { createHash } from 'node:crypto'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
@@ -9,6 +9,7 @@ export const MODELS_URL =
   'https://uafyfwyyqzunabpuftue.supabase.co/storage/v1/object/public/models/releases/2026-10-24-v3/glb'
 const root = new URL('../../', import.meta.url)
 const SOURCE = 'anatomed-modelos-3d'
+const NAMES_SOURCE = 'z-anatomy-ta2'
 const LAYERS = [
   ['skeleton', 'Ossos'],
   ['muscles', 'Músculos'],
@@ -40,10 +41,13 @@ async function download(url) {
 }
 
 const upstream = JSON.parse(await download(CATALOG_URL))
-const terms = JSON.parse(await readFile(new URL('termos-localizados.json', import.meta.url), 'utf8')).map((t) => ({
-  ...t,
-  regex: new RegExp(t.match, 'i'),
-}))
+const terms = (await readFile(new URL('termos-pt.tsv', import.meta.url), 'utf8'))
+  .split('\n')
+  .filter((line) => line && !line.startsWith('#'))
+  .map((line) => {
+    const [pt, match, region, number] = line.split('\t')
+    return { pt, regex: new RegExp(match, 'i'), region: region || null, number: Number(number) }
+  })
 
 const media = new URL('data/media/anatomia/', root)
 await mkdir(media, { recursive: true })
@@ -71,7 +75,7 @@ for (const part of upstream.parts.filter((p) => LAYERS.some(([id]) => id === p.s
     id: key,
     la: grouped ? null : tidy(part.name_lat) || null,
     en: grouped ? null : en,
-    pt: term ? { name: pt, source: term.source, page: term.page } : null,
+    pt: term ? { name: pt, source: NAMES_SOURCE, page: term.number } : null,
     region: part.system === 'skeleton' ? BONE_REGIONS.find(([, rule]) => rule.test(en))[0] : (term ? term.region : null),
     structures: [],
   }

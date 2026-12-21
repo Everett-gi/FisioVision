@@ -69,7 +69,7 @@ class QuestionFlowTest(private val mvc: MockMvc, private val json: JsonMapper, p
         "references" to
             if (refs) {
                 listOf(
-                    mapOf("sourceId" to "aula-6-morfofisiologia", "pageStart" to 40, "pageEnd" to 40),
+                    mapOf("sourceId" to "demo-superior", "pageStart" to 40, "pageEnd" to 40),
                 )
             } else {
                 emptyList()
@@ -347,7 +347,7 @@ class QuestionFlowTest(private val mvc: MockMvc, private val json: JsonMapper, p
         val references = fields.keys.map {
             mapOf(
                 "field" to it,
-                "sourceId" to "aula-7-morfofisiologia",
+                "sourceId" to "demo-inferior",
                 "pageStart" to 20,
                 "pageEnd" to 20,
             )

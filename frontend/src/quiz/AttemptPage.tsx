@@ -15,9 +15,8 @@ import {
 } from '../api/client'
 import css from '../study/Study.module.css'
 import { NeedsAccount } from '../study/StudyPage'
-import { pages } from '../study/words'
 import { FormError, formCss } from '../ui/forms'
-import { Notice, Skeleton } from '../ui/parts'
+import { Notice, Place, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
 import q from './Quiz.module.css'
 import { letter, MODE_LABELS, move, remaining, remainingWords, score, TYPE_HINTS, TYPE_LABELS } from './words'
@@ -638,7 +637,7 @@ function FeedbackView({ question, feedback }: { question: StudentQuestion; feedb
         {feedback.sources.map((s) => (
           <li key={`${s.sourceId}-${s.pageStart}`}>
             <Link to="/acervo" hash={s.sourceId}>
-              {s.title}, {pages(s.pageStart, s.pageEnd)}
+              {s.title}, <Place sourceId={s.sourceId} page={s.pageStart} end={s.pageEnd} />
             </Link>
           </li>
         ))}

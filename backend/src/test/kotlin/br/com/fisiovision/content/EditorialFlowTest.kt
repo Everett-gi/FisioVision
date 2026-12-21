@@ -29,7 +29,7 @@ class EditorialFlowTest(private val mvc: MockMvc, private val json: JsonMapper, 
     private fun MockHttpServletResponse.code() = body()["code"]?.asString()
 
     private fun reference(field: String, page: Int) =
-        mapOf("field" to field, "sourceId" to "aula-6-morfofisiologia", "pageStart" to page, "pageEnd" to page)
+        mapOf("field" to field, "sourceId" to "demo-superior", "pageStart" to page, "pageEnd" to page)
 
     @Test
     fun `rascunho só vai ao ar com fonte em cada campo, e a versão nova não tira a antiga do ar antes da hora`() {

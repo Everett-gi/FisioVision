@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, type Page, test } from '@playwright/test'
-import { login } from './helpers'
+import { givePaidPlan, login } from './helpers'
 
 async function axe(page: Page) {
   const { violations } = await new AxeBuilder({ page })
@@ -38,6 +38,8 @@ test('cartão nasce da ficha publicada, o dono confere e o aluno estuda até o l
   await expect(owner.getByRole('heading', { level: 1 })).toHaveText(name)
   await owner.getByLabel(field, { exact: true }).fill(marker)
   await owner.getByRole('button', { name: `Fonte para ${field.toLowerCase()}` }).click()
+  // A primeira fonte da lista pode ser a de outro teste, com PDF de uma página só.
+  await owner.getByRole('combobox', { name: /^Fonte/ }).selectOption('z-anatomy-ta2')
   await owner.getByLabel('Página', { exact: true }).fill('3')
   await owner.getByRole('button', { name: 'Conferi, publicar' }).click()
   await expect(owner.getByRole('heading', { name: 'No ar: versão 1' })).toBeVisible()
@@ -50,6 +52,9 @@ test('cartão nasce da ficha publicada, o dono confere e o aluno estuda até o l
   await owner.getByRole('button', { name: /^Conferi, publicar/ }).click()
   await expect(owner.getByText('1 cartão publicado.')).toBeVisible()
   await axe(owner)
+
+  // Limite alto de novos é do plano pago; no grátis são 20 por dia (ADR-0014).
+  await givePaidPlan(owner, 'aluno@exemplo.test')
 
   await login(student, 'aluno@exemplo.test')
   await student.goto(`/estudar?tipo=${tipo}`)
@@ -74,7 +79,7 @@ test('cartão nasce da ficha publicada, o dono confere e o aluno estuda até o l
   }
   await expect(student.getByRole('heading', { level: 1 })).toHaveText(name)
   await expect(student.getByText(marker)).toBeVisible()
-  await expect(student.getByRole('list', { name: 'Fonte' })).toContainText('p. 3')
+  await expect(student.getByRole('list', { name: 'Fonte' })).toContainText('item 3')
   await axe(student)
 
   await student.getByRole('link', { name: 'Ver no laboratório 3D' }).click()

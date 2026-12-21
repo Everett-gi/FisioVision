@@ -38,6 +38,8 @@ test('o dono escreve a questão e monta o simulado; o aluno faz a prova e vê a 
   await owner.getByRole('radio', { name: 'Certa' }).first().check()
   await owner.getByLabel('Explicação da alternativa B (opcional)').fill('explicação de demonstração')
   await owner.getByRole('button', { name: 'Fonte', exact: true }).click()
+  // A primeira fonte da lista pode ser a de outro teste, com PDF de uma página só.
+  await owner.getByRole('combobox', { name: /^Fonte/ }).selectOption('z-anatomy-ta2')
   await owner.getByLabel('Página', { exact: true }).fill('3')
   await axe(owner)
   await owner.getByRole('button', { name: 'Conferi, publicar' }).click()
@@ -83,7 +85,7 @@ test('o dono escreve a questão e monta o simulado; o aluno faz a prova e vê a 
   await student.getByRole('button', { name: 'Finalizar agora' }).click()
   await expect(student.getByRole('heading', { level: 1 })).toHaveText('1 de 1 (100%)')
   await expect(student.getByText('explicação de demonstração')).toBeVisible()
-  await expect(student.getByRole('list', { name: 'Fonte' })).toContainText('p. 3')
+  await expect(student.getByRole('list', { name: 'Fonte' })).toContainText('item 3')
   await axe(student)
 })
 

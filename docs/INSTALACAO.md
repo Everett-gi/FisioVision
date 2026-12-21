@@ -138,17 +138,11 @@ O cadastro fica aberto: quem tiver o endereço pode criar conta. O que não esti
 
 ## 7. Conteúdo
 
-1. Administração → Fontes: envie os PDFs que você já tem e os quatro abaixo. Nas aulas e apostilas, use "Extrair rascunhos de ficha" depois de enviar. O número de páginas confere se você pegou o arquivo certo.
+O app só usa fonte de licença aberta ([ADR-0013](adr/0013-so-fontes-abertas.md)). O conteúdo chega aos poucos, na fase 10, com a lista dos PDFs para baixar.
 
-| Fonte | PDF | Páginas |
-|---|---|---|
-| Joelho (LCA), 2023 | [BJSM](https://bjsm.bmj.com/content/bjsports/57/9/500.full.pdf) | 15 |
-| Tornozelo, 2021 | [AOPT](https://www.orthopt.org/uploads/content_files/files/jospt.2021.0302.pdf) | 80 |
-| Lombar, 2021 | [JOSPT](https://www.jospt.org/doi/pdf/10.2519/jospt.2021.0304) | 60 |
-| Manguito, 2025 | [JOSPT](https://www.jospt.org/doi/pdf/10.2519/jospt.2025.13182) | 40 |
-
-2. Administração → Casos: os quatro casos fictícios já estão lá, como rascunho. Abra um, leia, confira cada página citada, registre a revisão e publique.
-3. Se discordar de uma avaliação, mude. A diretriz diz o que recomenda; chamar uma opção de "parcial" ou "inadequada" é leitura dela.
+1. Administração → Fontes: envie o PDF de cada fonte e libere a leitura, com a licença como motivo.
+2. O que vem com o app entra como rascunho. Confira cada página citada e publique.
+3. Se discordar de uma avaliação num caso, mude. A fonte diz o que recomenda; chamar uma opção de "parcial" ou "inadequada" é leitura dela.
 
 ## 8. Cópia de segurança
 

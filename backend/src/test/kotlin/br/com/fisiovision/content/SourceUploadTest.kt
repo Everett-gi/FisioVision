@@ -1,7 +1,6 @@
 package br.com.fisiovision.content
 
 import br.com.fisiovision.IntegrationTest
-import br.com.fisiovision.content.editorial.FichaParser
 import br.com.fisiovision.identity.newBrowser
 import br.com.fisiovision.platform.files.FileVault
 import org.apache.pdfbox.pdmodel.PDDocument
@@ -141,7 +140,7 @@ class SourceUploadTest(
 
         val again = admin.upload("/api/v1/admin/content/sources/$source/file", "de-novo.pdf", pdf)
         assertThat(json.readTree(again.contentAsString)["code"].asString()).isEqualTo("ARQUIVO_JA_CADASTRADO")
-        val other = admin.upload("/api/v1/admin/content/sources/guia-aparelho-locomotor/file", "aula.pdf", pdf)
+        val other = admin.upload("/api/v1/admin/content/sources/demo-superior/file", "aula.pdf", pdf)
         assertThat(json.readTree(other.contentAsString)["code"].asString()).isEqualTo("ARQUIVO_JA_CADASTRADO")
     }
 
@@ -150,7 +149,7 @@ class SourceUploadTest(
         val admin = admin()
         val before = storedFiles()
         val response = admin.upload(
-            "/api/v1/admin/content/sources/guia-aparelho-locomotor/file",
+            "/api/v1/admin/content/sources/demo-superior/file",
             "livro.pdf",
             "<script>alert(1)</script>".toByteArray(),
         )
@@ -160,92 +159,4 @@ class SourceUploadTest(
 
     private fun storedFiles(): Set<String> =
         workDir.resolve("media").toFile().walk().filter { it.isFile }.map { it.path }.toSet()
-
-    @Test
-    fun `extração cria rascunho com a página citada em cada campo`() {
-        val admin = admin()
-        val source = "demo-${UUID.randomUUID().toString().take(8)}"
-        admin.post(
-            "/api/v1/admin/content/sources",
-            mapOf(
-                "id" to source,
-                "type" to "AULA",
-                "title" to "DEMO — aula",
-                "rights" to "NAO_INFORMADO",
-            ),
-        )
-        val pdf = demoPdf(
-            listOf("capa"),
-            listOf(
-                "PRONADOR DEMO",
-                "Origem: origem de teste",
-                "Insercao: insercao de teste",
-                "Acao: acao de teste",
-                "Inervacao: nervo de teste",
-                "MEMBROS SUPERIORES DEMO",
-            ),
-        )
-        admin.upload("/api/v1/admin/content/sources/$source/file", "aula.pdf", pdf)
-        val concept = "muscles--pronador-redondo"
-        val original = db.fetchOne("select name_pt_source, name_pt_page from anatomy_concept where id = ?", concept)!!
-        db.forgetFicha(concept)
-        db.execute("update anatomy_concept set name_pt_source = ?, name_pt_page = 2 where id = ?", source, concept)
-        try {
-            val report = json.readTree(
-                admin.post("/api/v1/admin/content/sources/$source/extract-fichas").contentAsString,
-            )
-            assertThat(report["created"].asInt()).isEqualTo(1)
-            val id = db.fetchValue("select id from content_item where concept_id = ?", concept) as String
-            val item = json.readTree(admin.get("/api/v1/admin/content/items/$id").contentAsString)["open"]
-            assertThat(item["origin"].asString()).isEqualTo("EXTRACAO")
-            assertThat(item["fields"]["inervacao"].asString()).isEqualTo("nervo de teste")
-            val references = item["references"]
-            assertThat(
-                (0 until references.size()).map {
-                    references[it]["pageStart"].asInt()
-                }.toSet(),
-            ).containsExactly(2)
-
-            val again = json.readTree(
-                admin.post("/api/v1/admin/content/sources/$source/extract-fichas").contentAsString,
-            )
-            assertThat(again["alreadyHadFicha"].asInt()).isEqualTo(1)
-        } finally {
-            db.forgetFicha(concept)
-            db.execute(
-                "update anatomy_concept set name_pt_source = ?, name_pt_page = ? where id = ?",
-                original[0],
-                original[1],
-                concept,
-            )
-        }
-    }
-
-    @Test
-    fun `leitura das aulas separa os campos e corta cabeçalho de slide`() {
-        val page = """
-            BRAQUIAL
-            •
-            Origem: face anterior e distal do úmero
-            •
-            Inserção: tuberosidade ulnar e processo coronoide da ulna
-            •
-            Ação: flexão do antebraço no cotovelo
-            •
-            Inervação: nervo musculocutâneo (principal) e ramo motor
-            do nervo radial (parcial)
-            •
-            Formato: músculo fusiforme
-            MEMBROS SUPERIORES
-        """.trimIndent()
-        val parsed = FichaParser.parse(page)
-        assertThat(parsed.ambiguous).isFalse()
-        assertThat(parsed.fields).containsEntry("origem", "face anterior e distal do úmero")
-            .containsEntry("inervacao", "nervo musculocutâneo (principal) e ramo motor do nervo radial (parcial)")
-            .containsEntry("acao", "flexão do antebraço no cotovelo")
-        assertThat(FichaParser.parse("Origem: a Inserção: b Origem: c").ambiguous).isTrue()
-        assertThat(
-            FichaParser.parse("Ação: abdução MEMBROS SUPERIORES Músculos do Braço").fields["acao"],
-        ).isEqualTo("abdução")
-    }
 }

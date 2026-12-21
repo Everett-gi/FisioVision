@@ -163,7 +163,7 @@ async function publishMap(owner, title) {
   return id
 }
 
-/** 60 fichas de teste viram 240 cartões, perto do que as aulas reais dão. */
+/** 60 fichas de teste viram 240 cartões, o tamanho que se espera do conteúdo. */
 async function fillCards(owner) {
   const { concepts } = await owner.json('GET', '/api/v1/anatomy/catalog')
   const muscles = concepts.filter((c) => c.id.startsWith('muscles--')).slice(0, 60)
@@ -172,7 +172,7 @@ async function fillCards(owner) {
     const { id } = await owner.json('POST', '/api/v1/admin/content/fichas', { conceptId: concept.id })
     await owner.json('PUT', `/api/v1/admin/content/items/${id}/draft`, {
       fields: Object.fromEntries(fields.map((f) => [f, `DEMO ${f} número ${i} do ensaio`])),
-      references: fields.map((field) => ({ field, sourceId: 'aula-6-morfofisiologia', pageStart: 3, pageEnd: 3 })),
+      references: fields.map((field) => ({ field, sourceId: 'demo-ensaio', pageStart: 3, pageEnd: 3 })),
     })
     await owner.json('POST', `/api/v1/admin/content/items/${id}/publish`, { contentChange: false })
   }
@@ -227,12 +227,19 @@ try {
   const dev = await start('dev', { SPRING_PROFILES_ACTIVE: 'dev' })
   const author = new Browser()
   await author.login('admin@exemplo.test', 'estudar-anatomia-2026')
+  await author.json('POST', '/api/v1/admin/content/sources', {
+    id: 'demo-ensaio',
+    type: 'DOCUMENTO',
+    title: 'DEMO fonte do ensaio',
+    rights: 'LICENCA_ABERTA',
+    license: 'CC0 1.0',
+  })
   const map = await publishMap(author, 'DEMO mapa do ensaio')
   const cards = await fillCards(author)
   const file = pdf('DEMO pagina do ensaio')
   const form = new FormData()
   form.append('file', new Blob([file], { type: 'application/pdf' }), 'aula.pdf')
-  await author.json('POST', '/api/v1/admin/content/sources/aula-6-morfofisiologia/file', form)
+  await author.json('POST', '/api/v1/admin/content/sources/demo-ensaio/file', form)
   console.log(`  conteúdo de teste: 1 mapa, ${cards} cartões, 1 PDF`)
   await kill()
 
@@ -257,7 +264,7 @@ try {
   const me = await owner.json('GET', '/api/v1/me')
   ok(me.roles.includes('ADMIN'), 'quem confirma o e-mail escolhido vira a administração')
   const same = async (browser) =>
-    Buffer.from(await (await browser.send('GET', '/api/v1/library/aula-6-morfofisiologia/file')).arrayBuffer()).equals(file)
+    Buffer.from(await (await browser.send('GET', '/api/v1/library/demo-ensaio/file')).arrayBuffer()).equals(file)
   ok((await owner.send('GET', `/api/v1/diagrams/${map}`)).ok, 'o conteúdo publicado veio junto')
   ok(await same(owner), 'o PDF cifrado abre igual ao original')
 

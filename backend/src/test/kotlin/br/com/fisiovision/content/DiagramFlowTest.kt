@@ -27,7 +27,7 @@ class DiagramFlowTest(private val mvc: MockMvc, private val json: JsonMapper, pr
         }
     }
 
-    private val ref = mapOf("sourceId" to "aula-6-morfofisiologia", "pageStart" to 12, "pageEnd" to 12)
+    private val ref = mapOf("sourceId" to "demo-superior", "pageStart" to 12, "pageEnd" to 12)
 
     private fun draft(body: Map<String, Any?>) = mapOf(
         "title" to "DEMO mapa de teste",
@@ -170,7 +170,7 @@ class DiagramFlowTest(private val mvc: MockMvc, private val json: JsonMapper, pr
         val refs = listOf(
             mapOf(
                 "field" to "inervacao",
-                "sourceId" to "aula-7-morfofisiologia",
+                "sourceId" to "demo-inferior",
                 "pageStart" to 21,
                 "pageEnd" to 21,
             ),

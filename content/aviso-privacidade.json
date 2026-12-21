@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21.2",
+  "version": "2026-12-21.3",
   "reviewedByLawyer": false,
   "sections": [
     {
@@ -14,6 +14,7 @@
         "Suas tentativas de questionário: as questões que apareceram, o que você respondeu, quando e a nota. Servem para corrigir, retomar uma prova interrompida e mostrar seu desempenho.",
         "Suas marcações nos PDFs e nos vídeos: trechos destacados, marcadores de página, notas, favoritos e o ponto em que você parou cada vídeo. Servem para você continuar a leitura e o estudo.",
         "Seus percursos nos casos clínicos (o que você decidiu em cada etapa e quando) e as fases de protocolo que marcou como estudadas. Servem para retomar o caso e rever o seu caminho.",
+        "Seu plano de estudo: grátis ou pago, e até quando vale o pago.",
         "Registro de ações de segurança, como entrar, sair e trocar a senha."
       ]
     },

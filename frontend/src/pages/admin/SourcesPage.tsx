@@ -1,6 +1,7 @@
 import { type QueryClient, useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { type FormEvent, useState } from 'react'
 import { api, type Source, unwrap } from '../../api/client'
+import { plural } from '../../study/words'
 import { formCss as css, Done, Field, FormError } from '../../ui/forms'
 import { Notice, Skeleton } from '../../ui/parts'
 import ui from '../../ui/parts.module.css'
@@ -93,12 +94,14 @@ const toBody = (f: Form) => {
 }
 
 const EDITABLE = ['editable-sources']
+const CLOSED = ['closed-sources']
 
-/** A lista do dono, com a observação editorial, e a do Acervo, que não a tem, mudam juntas. */
+/** A lista do dono, com a observação editorial, e a do Acervo, que não a tem, e a das que não servem mudam juntas. */
 const refresh = (client: QueryClient) =>
   Promise.all([
     client.invalidateQueries({ queryKey: EDITABLE }),
     client.invalidateQueries({ queryKey: ['sources'] }),
+    client.invalidateQueries({ queryKey: CLOSED }),
   ])
 
 export function SourcesPage() {
@@ -134,7 +137,8 @@ export function SourcesPage() {
           Confira sua conexão.
         </Notice>
       )}
-      <ul className={css.rows}>
+      <ClosedSources />
+      <ul className={css.rows} aria-label="Fontes cadastradas">
         {sources.data
           ?.filter(({ source }) => source.type !== 'MODELO_3D')
           .map(({ source, note }) => (
@@ -142,6 +146,84 @@ export function SourcesPage() {
           ))}
       </ul>
     </div>
+  )
+}
+
+/** Fontes sem licença que sirva: o dono vê o que segura cada uma e apaga as que nada segura. */
+function ClosedSources() {
+  const client = useQueryClient()
+  const [confirming, setConfirming] = useState(false)
+  const closed = useQuery({
+    queryKey: CLOSED,
+    queryFn: async () => unwrap(await api.GET('/api/v1/admin/content/sources/closed')),
+  })
+  const remove = useMutation({
+    mutationFn: async () => unwrap(await api.DELETE('/api/v1/admin/content/sources/closed')),
+    onSuccess: async () => {
+      setConfirming(false)
+      // Fonte, acervo, casos e citações: muita tela depende do que saiu.
+      await client.invalidateQueries()
+    },
+  })
+  if (!closed.data?.length) return null
+  const loose = closed.data.filter((s) => s.uses.length === 0)
+  const files = loose.filter((s) => s.fileStored).length
+  const drafts = new Set(loose.flatMap((s) => s.shippedDrafts)).size
+  return (
+    <section className={css.section} aria-label="Fontes que não servem">
+      <h2>Fontes que não servem</h2>
+      <p>
+        O app só usa fonte com licença escrita que deixe adaptar e vender: CC0, domínio público, CC BY ou CC
+        BY-SA. Estas não têm. Se alguma tiver, corrija a licença em "Editar e enviar PDF".
+      </p>
+      <ul className={css.rows}>
+        {closed.data.map((s) => (
+          <li key={s.id}>
+            <span>
+              <strong>{s.title}</strong>
+              <small>
+                {s.license ?? 'Sem licença aberta'}
+                {s.fileStored && ' · PDF no servidor'}
+                {s.marks > 0 && ` · ${plural(s.marks, 'destaque', 'destaques')} de quem estuda`}
+                {s.shippedDrafts.length > 0 &&
+                  ` · rascunho que veio com o app: ${s.shippedDrafts.join('; ')}`}
+              </small>
+              {s.uses.length > 0 && <small>Fica, porque ainda é citada em: {s.uses.join('; ')}.</small>}
+            </span>
+          </li>
+        ))}
+      </ul>
+      <FormError message={message(remove.error)} />
+      {loose.length > 0 && !confirming && (
+        <div className={css.actions}>
+          <button type="button" className={css.danger} onClick={() => setConfirming(true)}>
+            Apagar {plural(loose.length, 'fonte sem uso', 'fontes sem uso')}
+          </button>
+        </div>
+      )}
+      {loose.length > 0 && confirming && (
+        <>
+          <p>
+            Saem {plural(loose.length, 'fonte', 'fontes')}, {plural(files, 'PDF guardado', 'PDFs guardados')}{' '}
+            no servidor e {plural(drafts, 'rascunho', 'rascunhos')} de caso que veio com o app. O banco é
+            copiado antes. Os PDFs não voltam por essa cópia.
+          </p>
+          <div className={css.actions}>
+            <button
+              type="button"
+              className={css.danger}
+              onClick={() => remove.mutate()}
+              disabled={remove.isPending}
+            >
+              {remove.isPending ? 'Apagando…' : 'Apagar agora'}
+            </button>
+            <button type="button" className={css.secondary} onClick={() => setConfirming(false)}>
+              Cancelar
+            </button>
+          </div>
+        </>
+      )}
+    </section>
   )
 }
 
@@ -172,7 +254,6 @@ function SourceRow({ source, note }: { source: Source; note?: string | null }) {
         <>
           <SourceEditor source={source} note={note} onDone={() => setEditing(false)} />
           <Upload source={source} />
-          {source.fileStored && <Extract source={source} />}
           <Reading source={source} />
         </>
       )}
@@ -317,45 +398,6 @@ function Upload({ source }: { source: Source }) {
           disabled={!file || upload.isPending}
         >
           {upload.isPending ? 'Enviando…' : 'Enviar'}
-        </button>
-      </div>
-    </div>
-  )
-}
-
-function Extract({ source }: { source: Source }) {
-  const client = useQueryClient()
-  const extract = useMutation({
-    mutationFn: async () =>
-      unwrap(
-        await api.POST('/api/v1/admin/content/sources/{id}/extract-fichas', {
-          params: { path: { id: source.id } },
-        }),
-      ),
-    onSuccess: () => client.invalidateQueries({ queryKey: ['content'] }),
-  })
-  return (
-    <div className={`${css.form} ${ed.new}`}>
-      <p>
-        Cria rascunhos de ficha para os músculos cujo nome em português vem desta fonte, lendo origem,
-        inserção, ação e inervação da página citada. Nada é publicado sem revisão.
-      </p>
-      <FormError message={message(extract.error)} />
-      {extract.data && (
-        <Done title={`${extract.data.created} rascunhos criados`}>
-          {extract.data.alreadyHadFicha > 0 && `${extract.data.alreadyHadFicha} estruturas já tinham ficha. `}
-          {extract.data.needsManualWork.length > 0 &&
-            `Precisam de preenchimento à mão: ${extract.data.needsManualWork.join(', ')}.`}
-        </Done>
-      )}
-      <div className={css.actions}>
-        <button
-          type="button"
-          className={css.secondary}
-          onClick={() => extract.mutate()}
-          disabled={extract.isPending}
-        >
-          Extrair rascunhos de ficha
         </button>
       </div>
     </div>

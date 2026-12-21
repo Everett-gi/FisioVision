@@ -11,9 +11,8 @@ import {
   type ReviewSeal,
   unwrap,
 } from '../api/client'
-import { pages } from '../study/words'
 import { FormError, formCss } from '../ui/forms'
-import { Citation, ConceptName } from '../ui/parts'
+import { Citation, ConceptName, Place } from '../ui/parts'
 import css from './Clinical.module.css'
 import { EVIDENCE_LABELS, needsCaution } from './words'
 
@@ -85,7 +84,7 @@ export function ReviewSealView({ review, number }: { review: ReviewSeal; number:
         {review.sources.map((s) => (
           <li key={`${s.sourceId}-${s.pageStart}-${s.pageEnd}`}>
             <Link to="/acervo" hash={s.sourceId}>
-              {s.title}, {pages(s.pageStart, s.pageEnd)}
+              {s.title}, <Place sourceId={s.sourceId} page={s.pageStart} end={s.pageEnd} />
             </Link>
           </li>
         ))}
