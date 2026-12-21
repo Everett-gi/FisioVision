@@ -17,6 +17,9 @@ Texto mostrado ao usuário: `content/aviso-privacidade.json`. Ele está marcado 
 | Tentativas de questionário (questões mostradas, respostas, horários, nota) | Corrigir, retomar prova interrompida e mostrar o desempenho | V | Enquanto a conta existir |
 | Destaques e marcadores em PDF (trecho, página, cor, nota) | Guardar a leitura de cada pessoa | V | Enquanto a conta existir |
 | Vídeos: ponto em que parou, favoritos, notas por momento | Retomar o vídeo e guardar as notas | V | Enquanto a conta existir |
+| Casos clínicos: etapas feitas, decisões e horários | Retomar o caso e rever o próprio caminho | V | Enquanto a conta existir |
+| Protocolos: fases marcadas como estudadas | Mostrar o que falta estudar | V | Enquanto a conta existir |
+| Revisão de caso e protocolo: identificador de quem conferiu e data | Prova de que o conteúdo foi conferido | IX | Enquanto o conteúdo existir; sem a conta, o identificador não aponta para ninguém |
 
 IP não é gravado no banco. Ele vive só na memória, para o limite de tentativas, e some em 1 hora.
 
@@ -33,13 +36,13 @@ Não há consentimento a pedir hoje: não existe finalidade opcional (nada de ma
 | Revogar consentimento | Não se aplica hoje |
 | Demais pedidos | Contato do controlador, no aviso |
 
-Ninguém além da própria pessoa vê as respostas dela: nenhum endpoint de estudo recebe identificador de outra conta, e a administração não tem tela de desempenho individual. O aviso passou à versão `2026-12-15.2` para listar o histórico de estudo e à `2026-12-15.3` para listar as tentativas de questionário, e à `2026-12-15.4` para listar marcações de PDF e notas e progresso dos vídeos. A administração vê quantas tentativas usaram uma questão, nunca de quem nem com que nota.
+Ninguém além da própria pessoa vê as respostas dela: nenhum endpoint de estudo recebe identificador de outra conta, e a administração não tem tela de desempenho individual. O aviso passou à versão `2026-12-15.2` para listar o histórico de estudo, à `2026-12-15.3` para listar as tentativas de questionário, à `2026-12-15.4` para listar marcações de PDF e notas e progresso dos vídeos, e à `2026-12-21` para listar casos e protocolos. A administração vê quantas tentativas usaram uma questão, nunca de quem nem com que nota.
 
 Garantia contra esquecimento: `AdminAndPrivacyTest` lê o schema do banco e falha se alguma tabela ligada a uma conta não apagar junto com ela ou não entrar na exportação.
 
 ## Dados de pacientes
 
-O app não pede dado de paciente. O aviso pede que ninguém registre. Casos clínicos serão fictícios (fase 8).
+O app não pede dado de paciente. O aviso pede que ninguém registre. Caso clínico é fictício ou tirado de relato já publicado e citado, e a revisão exige confirmar que nada identifica uma pessoa real (ADR-0012).
 
 ## Incidente
 

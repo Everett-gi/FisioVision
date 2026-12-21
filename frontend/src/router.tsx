@@ -1,5 +1,7 @@
 import { createRootRoute, createRoute, createRouter, Link, lazyRouteComponent } from '@tanstack/react-router'
 import type { CardField, Difficulty, MarkColor, QuestionType, QuizSearch, StudySearch } from './api/client'
+import { CasePage, CasesPage, RunPage } from './clinical/CasePages'
+import { ProtocolPage, ProtocolsPage } from './clinical/ProtocolPages'
 import { type LayerId, parseLayers } from './lab/anatomy'
 import { DiagramPage, MapsPage } from './maps/MapsPages'
 import { AccountPage } from './pages/account/AccountPage'
@@ -13,6 +15,12 @@ import {
   ResetPasswordPage,
 } from './pages/account/AuthPages'
 import { CardsPage, type CardTab } from './pages/admin/CardsPage'
+import {
+  CaseEditPage,
+  CasesAdminPage,
+  ProtocolEditPage,
+  ProtocolsAdminPage,
+} from './pages/admin/ClinicalAdminPages'
 import { ContentItemPage } from './pages/admin/ContentItemPage'
 import { ContentPage, type ContentTab } from './pages/admin/ContentPage'
 import { DiagramEditPage, DiagramsAdminPage } from './pages/admin/DiagramsAdminPage'
@@ -188,6 +196,15 @@ const routeTree = root.addChildren([
   createRoute({ getParentRoute: () => root, path: '/mapas/$diagramId', component: DiagramPage }),
   createRoute({ getParentRoute: () => root, path: '/admin/mapas', component: DiagramsAdminPage }),
   createRoute({ getParentRoute: () => root, path: '/admin/mapas/$diagramId', component: DiagramEditPage }),
+  createRoute({ getParentRoute: () => root, path: '/casos', component: CasesPage }),
+  createRoute({ getParentRoute: () => root, path: '/casos/$caseId', component: CasePage }),
+  createRoute({ getParentRoute: () => root, path: '/casos/percurso/$runId', component: RunPage }),
+  createRoute({ getParentRoute: () => root, path: '/protocolos', component: ProtocolsPage }),
+  createRoute({ getParentRoute: () => root, path: '/protocolos/$protocolId', component: ProtocolPage }),
+  createRoute({ getParentRoute: () => root, path: '/admin/casos', component: CasesAdminPage }),
+  createRoute({ getParentRoute: () => root, path: '/admin/casos/$itemId', component: CaseEditPage }),
+  createRoute({ getParentRoute: () => root, path: '/admin/protocolos', component: ProtocolsAdminPage }),
+  createRoute({ getParentRoute: () => root, path: '/admin/protocolos/$itemId', component: ProtocolEditPage }),
   createRoute({ getParentRoute: () => root, path: '/videos/$videoId', component: VideoPage }),
   createRoute({
     getParentRoute: () => root,

@@ -1,7 +1,7 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { Link, useParams } from '@tanstack/react-router'
 import { ArrowDown, ArrowUp, Plus, Trash2 } from 'lucide-react'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useState } from 'react'
 import {
   api,
   catalogQuery,
@@ -15,13 +15,13 @@ import {
   sourcesQuery,
   unwrap,
 } from '../../api/client'
-import { displayName, normalize } from '../../lab/anatomy'
 import { DIFFICULTIES, DIFFICULTY_LABELS, letter, move, TYPE_LABELS, TYPES } from '../../quiz/words'
 import { formCss as css, FormError } from '../../ui/forms'
 import { Citation, ConceptName, Notice, Skeleton } from '../../ui/parts'
 import ui from '../../ui/parts.module.css'
 import { useAdmin } from './AdminNav'
 import ad from './admin.module.css'
+import { ConceptSearch } from './ConceptSearch'
 import { SourcePage } from './ContentItemPage'
 import { questionsKey } from './QuestionsPage'
 
@@ -519,20 +519,7 @@ function TypeEditor(props: {
 function Place({ form, setForm }: { form: Form; setForm: (form: Form) => void }) {
   const regions = useQuery(regionsQuery)
   const catalog = useQuery(catalogQuery)
-  const [query, setQuery] = useState('')
   const concept = catalog.data?.concepts.find((c) => c.id === form.conceptId)
-  const matches = useMemo(() => {
-    const words = normalize(query).split(/\s+/).filter(Boolean)
-    if (!words.length) return []
-    return (catalog.data?.concepts ?? [])
-      .filter((c) => {
-        const names = normalize(
-          [c.portugueseName?.name, c.latinName, c.englishName].filter(Boolean).join(' '),
-        )
-        return words.every((w) => names.includes(w))
-      })
-      .slice(0, 8)
-  }, [catalog.data, query])
   return (
     <fieldset className={ad.fieldBlock}>
       <legend>
@@ -569,34 +556,10 @@ function Place({ form, setForm }: { form: Form; setForm: (form: Form) => void })
             </button>
           </p>
         ) : (
-          <>
-            <input
-              type="search"
-              aria-labelledby="estrutura-rotulo"
-              value={query}
-              placeholder="deltoide, tibialis, rádio"
-              onChange={(e) => setQuery(e.target.value)}
-            />
-            {matches.length > 0 && (
-              <ul className={ad.matches}>
-                {matches.map((c) => (
-                  <li key={c.id}>
-                    <button
-                      type="button"
-                      className={ad.match}
-                      onClick={() => {
-                        setForm({ ...form, conceptId: c.id })
-                        setQuery('')
-                      }}
-                    >
-                      <ConceptName concept={c} />
-                      {displayName(c).lang !== 'pt-BR' && <small> sem nome em português citado</small>}
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            )}
-          </>
+          <ConceptSearch
+            labelledBy="estrutura-rotulo"
+            onPick={(conceptId) => setForm({ ...form, conceptId })}
+          />
         )}
       </div>
       <label className={css.field}>
@@ -621,8 +584,11 @@ export function References(props: {
   refs: QuestionRef[]
   setRefs: (refs: QuestionRef[]) => void
   onFocus: (r: QuestionRef) => void
+  legend?: string
+  /** Fonte que já vem escolhida ao citar mais uma página. */
+  suggested?: string | null
 }) {
-  const { refs, setRefs, onFocus } = props
+  const { refs, setRefs, onFocus, legend = 'Fonte da resposta', suggested } = props
   const sources = useQuery(sourcesQuery)
   const usable = (sources.data ?? []).filter((s) => s.type !== 'MODELO_3D')
   const update = (index: number, change: Partial<QuestionRef>) =>
@@ -630,7 +596,7 @@ export function References(props: {
   return (
     <fieldset className={ad.fieldBlock}>
       <legend>
-        <strong>Fonte da resposta</strong> (obrigatória para publicar)
+        <strong>{legend}</strong> (obrigatória para publicar)
       </legend>
       {refs.map((ref, index) => (
         // biome-ignore lint/suspicious/noArrayIndexKey: referências não têm id até serem salvas
@@ -683,7 +649,9 @@ export function References(props: {
         type="button"
         className={css.secondary}
         disabled={!usable.length}
-        onClick={() => setRefs([...refs, { sourceId: usable[0]?.id ?? '', pageStart: 1, pageEnd: 1 }])}
+        onClick={() =>
+          setRefs([...refs, { sourceId: suggested ?? usable[0]?.id ?? '', pageStart: 1, pageEnd: 1 }])
+        }
       >
         <Plus size={18} aria-hidden="true" /> Fonte
       </button>

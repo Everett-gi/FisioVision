@@ -19,14 +19,14 @@ Cada pacote direto de `br.com.fisiovision` é um módulo. O teste `ModularityTes
 | Módulo | Cuida de | Estado |
 |---|---|---|
 | `platform` | Banco, backup, segurança HTTP, erros. Aberto aos demais | pronto |
-| `content` | Fontes, PDFs cifrados, fichas e suas versões, cartões, banco de questões, simulados, vídeos, mapas e linhas do tempo | pronto |
+| `content` | Fontes, PDFs cifrados, fichas e suas versões, cartões, banco de questões, simulados, vídeos, mapas e linhas do tempo, casos clínicos e protocolos com a revisão registrada | pronto |
 | `anatomy` | Modelos, conceitos e estruturas 3D | pronto |
 | `identity` | Contas, sessões, papéis, login Google, LGPD | pronto |
 | `audit` | Trilha de auditoria | pronto |
 | `study` | Progresso de cada pessoa, agendamento (FSRS), respostas, estatísticas | pronto |
 | `assessment` | Tentativas de questionário, correção, desempenho | pronto |
 | `library` | Leitura de PDF, destaques e marcadores, vídeos, progresso e notas | pronto |
-| `cases`, `protocols` | Casos, protocolos | fase 8 |
+| `clinical` | Percurso de cada pessoa nos casos clínicos e fases de protocolo estudadas | pronto |
 
 Dentro do módulo, um controller fino chama uma classe de consulta ou caso de uso, que usa jOOQ direto. Regra com lógica de verdade (agendamento, correção de prova) vai para classe Kotlin pura, sem Spring. Não há camada de repositório só por cerimônia.
 
@@ -53,6 +53,10 @@ Dentro do módulo, um controller fino chama uma classe de consulta ou caso de us
 - `pdf_mark`: destaque (citação, contexto e posição no texto da página) ou marcador de página, de uma pessoa, num arquivo.
 - `video`, `video_track`, `video_chapter`: o vídeo do dono, as legendas em WebVTT e os capítulos. O arquivo fica cifrado no cofre.
 - `diagram`, `diagram_version`: mapa mental ou linha do tempo, com versões; nós, ligações (com o significado) e eventos ficam no JSON da versão, com fonte e página. O mapa gerado das fichas guarda a chave da região.
+- `clinical_item`, `clinical_version`: caso clínico ou protocolo, com versões; etapas, decisões, fases, exercícios e a citação de cada afirmação ficam no JSON da versão.
+- `clinical_review`: quem conferiu a versão, quando e com quais páginas. Gatilhos: mudar o rascunho apaga a revisão, publicar sem ela é recusado, e a de versão publicada não muda.
+- `case_run`, `case_answer`: percurso de uma pessoa num caso, preso à versão, e a decisão de cada etapa (imutável, por gatilho).
+- `protocol_progress`: fases de protocolo que a pessoa marcou como estudadas, e em que versão.
 - `video_progress`, `video_note`: onde cada pessoa parou, favoritos e notas por momento.
 - `quiz_attempt`, `attempt_question`: a tentativa de uma pessoa. Cada questão aponta para a versão mostrada e guarda a ordem das alternativas. Finalizada, nada muda (gatilho): finalizar de novo não mexe na nota.
 
@@ -67,6 +71,8 @@ O módulo `study` lê os cartões pela interface `StudyCards`, na raiz de `conte
 O módulo `assessment` lê as questões pela interface `QuestionBank`, também na raiz de `content`: tentativa nova só recebe versão publicada, e a versão que uma tentativa usou continua legível para mostrar e corrigir. A correção (`Grader`) é Kotlin puro, sem Spring nem banco (ADR-0009).
 
 O módulo `library` lê o acervo pela interface `Shelf` e os vídeos pela `VideoShelf`, ambas na raiz de `content`. Arquivo só sai decifrado pela API, com sessão e com suporte a pedaços (`Range`), nunca por endereço público (ADR-0010).
+
+O módulo `clinical` lê casos e protocolos pela interface `ClinicalShelf`, também na raiz de `content`: só sai versão publicada, e toda versão publicada tem revisão. As etapas que a pessoa ainda não alcançou, e a avaliação das opções que ela ainda não escolheu, não saem do servidor. O aviso educacional vai em toda resposta de caso, percurso e protocolo (ADR-0012).
 
 ## API
 

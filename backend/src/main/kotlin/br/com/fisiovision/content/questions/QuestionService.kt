@@ -10,6 +10,7 @@ import br.com.fisiovision.content.Difficulty
 import br.com.fisiovision.content.QuestionBank
 import br.com.fisiovision.content.QuestionBody
 import br.com.fisiovision.content.QuestionFilter
+import br.com.fisiovision.content.QuestionRef
 import br.com.fisiovision.content.QuestionType
 import br.com.fisiovision.content.QuizPlan
 import br.com.fisiovision.content.editorial.ContentKind
@@ -73,7 +74,7 @@ class QuestionService(
         val open = openVersion(require(id).id)
             ?: throw RuleException("ESTADO_ERRADO", "Só rascunho pode ser editado. Comece uma versão nova.")
         checkPlace(draft.conceptId, draft.taxonomyId)
-        draft.references.forEach(::checkReference)
+        draft.references.forEach(editorial::checkReference)
         val before = stored(open)
         val body = QuestionRules.clean(draft.type, draft.body)
         // Editar o texto de uma questão gerada a desliga da ficha: a mudança da ficha não sobrescreve o dono.
@@ -516,21 +517,6 @@ class QuestionService(
     private fun references(id: String, number: Int): List<QuestionRef> =
         db.selectFrom(r).where(r.QUESTION_ID.eq(id), r.NUMBER.eq(number)).orderBy(r.SOURCE_ID, r.PAGE_START)
             .fetch { QuestionRef(it.sourceId, it.pageStart, it.pageEnd) }
-
-    private fun checkReference(reference: QuestionRef) {
-        if (!editorial.sourceExists(reference.sourceId)) {
-            throw RuleException("FONTE_DESCONHECIDA", "A fonte ${reference.sourceId} não está no acervo.")
-        }
-        if (reference.pageStart < 1 || reference.pageEnd < reference.pageStart) {
-            throw RuleException(
-                "PAGINA_INVALIDA",
-                "Página inicial precisa ser 1 ou mais, e a final não pode vir antes dela.",
-            )
-        }
-        editorial.sourcePageCount(reference.sourceId)?.takeIf { reference.pageEnd > it }?.let {
-            throw RuleException("PAGINA_INVALIDA", "A fonte ${reference.sourceId} tem $it páginas.")
-        }
-    }
 
     private fun checkPlace(conceptId: String?, taxonomyId: String?) {
         val concepts = Concepts(db, listOfNotNull(conceptId))

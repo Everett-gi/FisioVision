@@ -69,4 +69,4 @@ Depois:
 7. E-mail: um serviço SMTP (Brevo, Amazon SES, o da instituição). Sem ele, só entra quem usa Google.
 8. Privacidade: nome e contato do controlador dos dados, e revisão jurídica do aviso.
 9. Publicação (fase 9): servidor e domínio.
-10. Vídeos, casos e protocolos com fonte, quando chegarem as fases 6 a 8.
+10. Conteúdo para as fases 6 a 8: vídeos, os PDFs das diretrizes (sem eles não há página para citar) e relatos de caso publicados.

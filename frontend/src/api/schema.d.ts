@@ -20,6 +20,134 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/admin/clinical": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["list_4"];
+        put?: never;
+        post: operations["create_4"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/clinical/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["item_2"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/clinical/{id}/archive": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["archive_5"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/clinical/{id}/draft": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["edit_3"];
+        post?: never;
+        delete: operations["discard_3"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/clinical/{id}/publish": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["publish_5"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/clinical/{id}/restore": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["restore_2"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/clinical/{id}/review": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["review_1"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/admin/clinical/{id}/revision": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["revision_2"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/admin/content/cards": {
         parameters: {
             query?: never;
@@ -27,7 +155,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["list_6"];
+        get: operations["list_9"];
         put?: never;
         post?: never;
         delete?: never;
@@ -980,6 +1108,86 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/cases": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["list_8"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/cases/runs/{runId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["run"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/cases/runs/{runId}/steps/{stepId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["answer_1"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/cases/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["case"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/cases/{id}/runs": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["start_1"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/content/fichas/{conceptId}": {
         parameters: {
             query?: never;
@@ -1003,7 +1211,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["list_5"];
+        get: operations["list_7"];
         put?: never;
         post?: never;
         delete?: never;
@@ -1316,6 +1524,54 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/protocols": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["list_6"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/protocols/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["protocol"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/protocols/{id}/phases/{phaseId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["mark"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/quiz/attempts": {
         parameters: {
             query?: never;
@@ -1547,7 +1803,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["list_4"];
+        get: operations["list_5"];
         put?: never;
         post?: never;
         delete?: never;
@@ -1770,7 +2026,7 @@ export interface components {
         };
         AuditEventView: {
             /** @enum {string} */
-            action: "CONTA_CRIADA" | "EMAIL_CONFIRMADO" | "EMAIL_TROCADO" | "LOGIN" | "LOGOUT" | "SESSAO_ENCERRADA" | "REFRESH_REUTILIZADO" | "SENHA_TROCADA" | "SENHA_REDEFINIDA" | "PROVEDOR_VINCULADO" | "PROVEDOR_DESVINCULADO" | "DADOS_EXPORTADOS" | "CONTA_EXCLUIDA" | "PAPEIS_ALTERADOS" | "CONTA_BLOQUEADA" | "CONTA_REATIVADA" | "AUDITORIA_CONSULTADA" | "FONTE_CRIADA" | "FONTE_ALTERADA" | "ARQUIVO_ENVIADO" | "RASCUNHOS_EXTRAIDOS" | "CONTEUDO_CRIADO" | "CONTEUDO_EDITADO" | "CONTEUDO_ENVIADO" | "CONTEUDO_DEVOLVIDO" | "CONTEUDO_APROVADO" | "CONTEUDO_PUBLICADO" | "CONTEUDO_ARQUIVADO" | "CONTEUDO_DESCARTADO" | "CARTOES_GERADOS" | "CARTAO_PUBLICADO" | "CARTAO_ARQUIVADO" | "QUESTAO_CRIADA" | "QUESTAO_EDITADA" | "QUESTAO_PUBLICADA" | "QUESTAO_ARQUIVADA" | "QUESTAO_DESCARTADA" | "QUESTOES_GERADAS" | "SIMULADO_CRIADO" | "SIMULADO_EDITADO" | "SIMULADO_PUBLICADO" | "SIMULADO_ARQUIVADO" | "VIDEO_CRIADO" | "VIDEO_EDITADO" | "VIDEO_ENVIADO" | "VIDEO_PUBLICADO" | "VIDEO_ARQUIVADO" | "DIAGRAMA_CRIADO" | "DIAGRAMA_EDITADO" | "DIAGRAMA_PUBLICADO" | "DIAGRAMA_ARQUIVADO";
+            action: "CONTA_CRIADA" | "EMAIL_CONFIRMADO" | "EMAIL_TROCADO" | "LOGIN" | "LOGOUT" | "SESSAO_ENCERRADA" | "REFRESH_REUTILIZADO" | "SENHA_TROCADA" | "SENHA_REDEFINIDA" | "PROVEDOR_VINCULADO" | "PROVEDOR_DESVINCULADO" | "DADOS_EXPORTADOS" | "CONTA_EXCLUIDA" | "PAPEIS_ALTERADOS" | "CONTA_BLOQUEADA" | "CONTA_REATIVADA" | "AUDITORIA_CONSULTADA" | "FONTE_CRIADA" | "FONTE_ALTERADA" | "ARQUIVO_ENVIADO" | "RASCUNHOS_EXTRAIDOS" | "CONTEUDO_CRIADO" | "CONTEUDO_EDITADO" | "CONTEUDO_ENVIADO" | "CONTEUDO_DEVOLVIDO" | "CONTEUDO_APROVADO" | "CONTEUDO_PUBLICADO" | "CONTEUDO_ARQUIVADO" | "CONTEUDO_DESCARTADO" | "CARTOES_GERADOS" | "CARTAO_PUBLICADO" | "CARTAO_ARQUIVADO" | "QUESTAO_CRIADA" | "QUESTAO_EDITADA" | "QUESTAO_PUBLICADA" | "QUESTAO_ARQUIVADA" | "QUESTAO_DESCARTADA" | "QUESTOES_GERADAS" | "SIMULADO_CRIADO" | "SIMULADO_EDITADO" | "SIMULADO_PUBLICADO" | "SIMULADO_ARQUIVADO" | "VIDEO_CRIADO" | "VIDEO_EDITADO" | "VIDEO_ENVIADO" | "VIDEO_PUBLICADO" | "VIDEO_ARQUIVADO" | "DIAGRAMA_CRIADO" | "DIAGRAMA_EDITADO" | "DIAGRAMA_PUBLICADO" | "DIAGRAMA_ARQUIVADO" | "CLINICO_CRIADO" | "CLINICO_EDITADO" | "CLINICO_REVISADO" | "CLINICO_PUBLICADO" | "CLINICO_ARQUIVADO";
             actorId?: string | null;
             at: string;
             detail?: string | null;
@@ -1815,6 +2071,111 @@ export interface components {
             structure: components["schemas"]["StructureName"];
             topicIds: string[];
         };
+        CaseBody: {
+            closing: components["schemas"]["CitedText"][];
+            /** @enum {string|null} */
+            origin?: "FICTICIO" | "RELATO" | null;
+            originRefs: components["schemas"]["QuestionRef"][];
+            steps: components["schemas"]["CaseStep"][];
+        };
+        CaseBodyRequest: {
+            closing?: components["schemas"]["CitedTextRequest"][];
+            /** @enum {string|null} */
+            origin?: "FICTICIO" | "RELATO" | null;
+            originRefs?: components["schemas"]["QuestionRef"][];
+            steps?: components["schemas"]["CaseStepRequest"][];
+        };
+        CaseDecision: {
+            multiple: boolean;
+            options: components["schemas"]["CaseOption"][];
+            question: string;
+        };
+        CaseDecisionRequest: {
+            multiple?: boolean;
+            options?: components["schemas"]["CaseOptionRequest"][];
+            question: string;
+        };
+        CaseFact: {
+            invented: boolean;
+            refs: components["schemas"]["QuestionRef"][];
+            text: string;
+        };
+        CaseFactRequest: {
+            invented?: boolean;
+            refs?: components["schemas"]["QuestionRef"][];
+            text: string;
+        };
+        CaseIntro: {
+            /** Format: int32 */
+            decisions: number;
+            id: string;
+            notice: string;
+            /** Format: int32 */
+            number: number;
+            objective?: string | null;
+            /** @enum {string} */
+            origin: "FICTICIO" | "RELATO";
+            originRefs: components["schemas"]["QuestionRef"][];
+            publishedAt: string;
+            regionId?: string | null;
+            review: components["schemas"]["ReviewSeal"];
+            runs: components["schemas"]["RunSummary"][];
+            /** Format: int32 */
+            steps: number;
+            summary?: string | null;
+            title: string;
+        };
+        CaseOption: {
+            consequence?: string | null;
+            feedback: string;
+            key: string;
+            /** @enum {string|null} */
+            rating?: "ADEQUADA" | "PARCIAL" | "INADEQUADA" | null;
+            refs: components["schemas"]["QuestionRef"][];
+            text: string;
+        };
+        CaseOptionRequest: {
+            consequence?: string | null;
+            feedback?: string;
+            key?: string;
+            /** @enum {string|null} */
+            rating?: "ADEQUADA" | "PARCIAL" | "INADEQUADA" | null;
+            refs?: components["schemas"]["QuestionRef"][];
+            text: string;
+        };
+        CaseStep: {
+            conceptIds: string[];
+            decision?: components["schemas"]["CaseDecision"] | null;
+            facts: components["schemas"]["CaseFact"][];
+            id: string;
+            /** @enum {string} */
+            stage: "APRESENTACAO" | "ANAMNESE" | "EXAME" | "HIPOTESE" | "OBJETIVOS" | "CONDUTA" | "REAVALIACAO";
+            title: string;
+        };
+        CaseStepRequest: {
+            conceptIds?: string[];
+            decision?: components["schemas"]["CaseDecisionRequest"] | null;
+            facts?: components["schemas"]["CaseFactRequest"][];
+            id?: string;
+            /** @enum {string} */
+            stage: "APRESENTACAO" | "ANAMNESE" | "EXAME" | "HIPOTESE" | "OBJETIVOS" | "CONDUTA" | "REAVALIACAO";
+            title?: string;
+        };
+        CaseSummary: {
+            /** Format: int32 */
+            decisions: number;
+            /** Format: int32 */
+            finishedRuns: number;
+            id: string;
+            openRunId?: string | null;
+            /** @enum {string} */
+            origin: "FICTICIO" | "RELATO";
+            regionId?: string | null;
+            /** Format: int32 */
+            steps: number;
+            summary?: string | null;
+            title: string;
+        };
         ChangeEmailRequest: {
             /** Format: email */
             email: string;
@@ -1841,6 +2202,18 @@ export interface components {
             key?: string;
             text: string;
         };
+        ChoiceTally: {
+            /** Format: int32 */
+            adequate: number;
+            /** Format: int32 */
+            inadequate: number;
+            /** Format: int32 */
+            partial: number;
+        };
+        CitationUse: {
+            ref: components["schemas"]["QuestionRef"];
+            uses: string[];
+        };
         CitedName: {
             name: string;
             /** Format: int32 */
@@ -1848,6 +2221,96 @@ export interface components {
             sourceId: string;
             /** @enum {string} */
             state: "RASCUNHO" | "EM_REVISAO" | "APROVADO" | "PUBLICADO" | "ARQUIVADO";
+        };
+        CitedText: {
+            refs: components["schemas"]["QuestionRef"][];
+            text: string;
+        };
+        CitedTextRequest: {
+            refs?: components["schemas"]["QuestionRef"][];
+            text: string;
+        };
+        ClinicalAdminView: {
+            archived: boolean;
+            id: string;
+            /** @enum {string} */
+            kind: "CASO" | "PROTOCOLO";
+            notice: string;
+            open?: components["schemas"]["ClinicalVersionView"] | null;
+            published?: components["schemas"]["ClinicalVersionView"] | null;
+            reviews: components["schemas"]["ReviewRecord"][];
+        };
+        ClinicalBody: {
+            case?: components["schemas"]["CaseBody"] | null;
+            links: components["schemas"]["ClinicalLinks"];
+            protocol?: components["schemas"]["ProtocolBody"] | null;
+        };
+        ClinicalBodyRequest: {
+            case?: components["schemas"]["CaseBodyRequest"] | null;
+            links?: components["schemas"]["ClinicalLinksRequest"];
+            protocol?: components["schemas"]["ProtocolBodyRequest"] | null;
+        };
+        ClinicalDraftRequest: {
+            body: components["schemas"]["ClinicalBodyRequest"];
+            objective?: string | null;
+            summary?: string | null;
+            taxonomyId?: string | null;
+            title: string;
+        };
+        ClinicalExtras: {
+            cases: components["schemas"]["LinkedContent"][];
+            diagrams: components["schemas"]["LinkedContent"][];
+            protocols: components["schemas"]["LinkedContent"][];
+            questionIds: string[];
+            structures: components["schemas"]["LinkedStructure"][];
+            videos: components["schemas"]["LinkedContent"][];
+        };
+        ClinicalLinks: {
+            diagramIds: string[];
+            itemIds: string[];
+            questionIds: string[];
+        };
+        ClinicalLinksRequest: {
+            diagramIds?: string[];
+            itemIds?: string[];
+            questionIds?: string[];
+        };
+        ClinicalReviewRequest: {
+            checked: components["schemas"]["QuestionRef"][];
+            noRealPerson?: boolean | null;
+            note?: string | null;
+        };
+        ClinicalSummary: {
+            archived: boolean;
+            id: string;
+            /** @enum {string} */
+            kind: "CASO" | "PROTOCOLO";
+            /** Format: int32 */
+            number: number;
+            /** Format: int32 */
+            publishedNumber?: number | null;
+            ready: boolean;
+            reviewed: boolean;
+            /** @enum {string} */
+            state: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
+            title: string;
+            updatedAt: string;
+        };
+        ClinicalVersionView: {
+            body: components["schemas"]["ClinicalBody"];
+            citations: components["schemas"]["CitationUse"][];
+            /** Format: int32 */
+            number: number;
+            objective?: string | null;
+            problems: string[];
+            publishedAt?: string | null;
+            review?: components["schemas"]["ReviewRecord"] | null;
+            /** @enum {string} */
+            state: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
+            summary?: string | null;
+            taxonomyId?: string | null;
+            title: string;
+            updatedAt: string;
         };
         ConfirmEmailRequest: {
             password: string;
@@ -1956,6 +2419,32 @@ export interface components {
             /** Format: email */
             email: string;
         };
+        Evidence: {
+            grade?: string | null;
+            /** @enum {string|null} */
+            level?: "ALTA" | "MODERADA" | "BAIXA" | "CONFLITANTE" | "OPINIAO" | "LACUNA" | "NAO_INFORMADA" | null;
+            note?: string | null;
+            refs: components["schemas"]["QuestionRef"][];
+        };
+        EvidenceRequest: {
+            grade?: string | null;
+            /** @enum {string|null} */
+            level?: "ALTA" | "MODERADA" | "BAIXA" | "CONFLITANTE" | "OPINIAO" | "LACUNA" | "NAO_INFORMADA" | null;
+            note?: string | null;
+            refs?: components["schemas"]["QuestionRef"][];
+        };
+        ExerciseParameter: {
+            /** @enum {string} */
+            kind: "POSICAO" | "EXECUCAO" | "SERIES" | "REPETICOES" | "DURACAO" | "FREQUENCIA" | "DESCANSO" | "CARGA" | "PROGRESSAO" | "REGRESSAO" | "EQUIPAMENTO" | "ERRO_COMUM";
+            refs: components["schemas"]["QuestionRef"][];
+            text: string;
+        };
+        ExerciseParameterRequest: {
+            /** @enum {string} */
+            kind: "POSICAO" | "EXECUCAO" | "SERIES" | "REPETICOES" | "DURACAO" | "FREQUENCIA" | "DESCANSO" | "CARGA" | "PROGRESSAO" | "REGRESSAO" | "EQUIPAMENTO" | "ERRO_COMUM";
+            refs?: components["schemas"]["QuestionRef"][];
+            text: string;
+        };
         ExtractionReport: {
             /** Format: int32 */
             alreadyHadFicha: number;
@@ -2051,6 +2540,15 @@ export interface components {
         };
         LinkStart: {
             redirect: string;
+        };
+        LinkedContent: {
+            id: string;
+            title: string;
+        };
+        LinkedStructure: {
+            conceptId: string;
+            ficha: boolean;
+            name: components["schemas"]["StructureName"];
         };
         LoginRequest: {
             email: string;
@@ -2148,6 +2646,11 @@ export interface components {
             roles: string[];
             timezone: string;
         };
+        NewClinical: {
+            /** @enum {string} */
+            kind: "CASO" | "PROTOCOLO";
+            title: string;
+        };
         NewDiagram: {
             /** @enum {string} */
             kind: "MAPA" | "LINHA_DO_TEMPO";
@@ -2205,6 +2708,15 @@ export interface components {
         PasswordConfirmation: {
             password?: string | null;
         };
+        PhaseMark: {
+            studied: boolean;
+        };
+        PhaseProgress: {
+            /** Format: int32 */
+            number: number;
+            phaseId: string;
+            studiedAt: string;
+        };
         ProfileRequest: {
             name: string;
             timezone: string;
@@ -2213,6 +2725,90 @@ export interface components {
             completed?: boolean | null;
             /** Format: int64 */
             positionMs: number;
+        };
+        ProtocolBody: {
+            condition?: components["schemas"]["CitedText"] | null;
+            contraindications: components["schemas"]["CitedText"][];
+            contraindicationsMissing: boolean;
+            criteria: components["schemas"]["CitedText"][];
+            evidence: components["schemas"]["Evidence"];
+            guidelineId?: string | null;
+            phases: components["schemas"]["ProtocolPhase"][];
+            precautions: components["schemas"]["CitedText"][];
+            stop: components["schemas"]["CitedText"][];
+        };
+        ProtocolBodyRequest: {
+            condition?: components["schemas"]["CitedTextRequest"] | null;
+            contraindications?: components["schemas"]["CitedTextRequest"][];
+            contraindicationsMissing?: boolean;
+            criteria?: components["schemas"]["CitedTextRequest"][];
+            evidence?: components["schemas"]["EvidenceRequest"];
+            guidelineId?: string | null;
+            phases?: components["schemas"]["ProtocolPhaseRequest"][];
+            precautions?: components["schemas"]["CitedTextRequest"][];
+            stop?: components["schemas"]["CitedTextRequest"][];
+        };
+        ProtocolExercise: {
+            conceptIds: string[];
+            evidence: components["schemas"]["Evidence"];
+            id: string;
+            name: string;
+            parameters: components["schemas"]["ExerciseParameter"][];
+            videoId?: string | null;
+        };
+        ProtocolExerciseRequest: {
+            conceptIds?: string[];
+            evidence?: components["schemas"]["EvidenceRequest"];
+            id?: string;
+            name: string;
+            parameters?: components["schemas"]["ExerciseParameterRequest"][];
+            videoId?: string | null;
+        };
+        ProtocolPhase: {
+            advance: components["schemas"]["CitedText"][];
+            advanceMissing: boolean;
+            exercises: components["schemas"]["ProtocolExercise"][];
+            goals: components["schemas"]["CitedText"][];
+            id: string;
+            name: string;
+        };
+        ProtocolPhaseRequest: {
+            advance?: components["schemas"]["CitedTextRequest"][];
+            advanceMissing?: boolean;
+            exercises?: components["schemas"]["ProtocolExerciseRequest"][];
+            goals?: components["schemas"]["CitedTextRequest"][];
+            id?: string;
+            name: string;
+        };
+        ProtocolSummary: {
+            /** @enum {string} */
+            evidence: "ALTA" | "MODERADA" | "BAIXA" | "CONFLITANTE" | "OPINIAO" | "LACUNA" | "NAO_INFORMADA";
+            guidelineId: string;
+            id: string;
+            limitedEvidence: boolean;
+            /** Format: int32 */
+            phases: number;
+            regionId?: string | null;
+            /** Format: int32 */
+            studiedPhases: number;
+            summary?: string | null;
+            title: string;
+        };
+        ProtocolView: {
+            body: components["schemas"]["ProtocolBody"];
+            extras: components["schemas"]["ClinicalExtras"];
+            id: string;
+            limitedEvidence: boolean;
+            notice: string;
+            /** Format: int32 */
+            number: number;
+            objective?: string | null;
+            progress: components["schemas"]["PhaseProgress"][];
+            publishedAt: string;
+            regionId?: string | null;
+            review: components["schemas"]["ReviewSeal"];
+            summary?: string | null;
+            title: string;
         };
         PublishCards: {
             ids: string[];
@@ -2441,6 +3037,15 @@ export interface components {
             rating: "ERREI" | "DIFICIL" | "BOM" | "FACIL";
             repeated: boolean;
         };
+        ReviewRecord: {
+            noRealPerson: boolean;
+            note?: string | null;
+            /** Format: int32 */
+            number: number;
+            reviewedAt: string;
+            reviewer: string;
+            sources: components["schemas"]["CardSource"][];
+        };
         ReviewRequest: {
             cardId: string;
             /** Format: int64 */
@@ -2452,12 +3057,75 @@ export interface components {
             rating: "ERREI" | "DIFICIL" | "BOM" | "FACIL";
             sessionId: string;
         };
+        ReviewSeal: {
+            reviewedAt: string;
+            sources: components["schemas"]["CardSource"][];
+        };
         RoleView: {
             description: string;
             id: string;
         };
         RolesRequest: {
             roles: string[];
+        };
+        RunDecision: {
+            chosen: string[];
+            feedback: components["schemas"]["RunOptionFeedback"][];
+            multiple: boolean;
+            options: components["schemas"]["RunOption"][];
+            question: string;
+        };
+        RunOption: {
+            key: string;
+            text: string;
+        };
+        RunOptionFeedback: {
+            consequence?: string | null;
+            feedback: string;
+            key: string;
+            /** @enum {string} */
+            rating: "ADEQUADA" | "PARCIAL" | "INADEQUADA";
+            refs: components["schemas"]["QuestionRef"][];
+        };
+        RunStep: {
+            answeredAt?: string | null;
+            conceptIds: string[];
+            decision?: components["schemas"]["RunDecision"] | null;
+            facts: components["schemas"]["CaseFact"][];
+            id: string;
+            /** Format: int32 */
+            position: number;
+            /** @enum {string} */
+            stage: "APRESENTACAO" | "ANAMNESE" | "EXAME" | "HIPOTESE" | "OBJETIVOS" | "CONDUTA" | "REAVALIACAO";
+            title?: string | null;
+        };
+        RunSummary: {
+            finishedAt?: string | null;
+            id: string;
+            /** Format: int32 */
+            number: number;
+            startedAt: string;
+            tally: components["schemas"]["ChoiceTally"];
+        };
+        RunView: {
+            caseId: string;
+            closing: components["schemas"]["CitedText"][];
+            extras: components["schemas"]["ClinicalExtras"];
+            finishedAt?: string | null;
+            id: string;
+            notice: string;
+            /** Format: int32 */
+            number: number;
+            /** @enum {string} */
+            origin: "FICTICIO" | "RELATO";
+            originRefs: components["schemas"]["QuestionRef"][];
+            review: components["schemas"]["ReviewSeal"];
+            startedAt: string;
+            steps: components["schemas"]["RunStep"][];
+            tally: components["schemas"]["ChoiceTally"];
+            title: string;
+            /** Format: int32 */
+            totalSteps: number;
         };
         Score: {
             /** Format: int32 */
@@ -2561,6 +3229,7 @@ export interface components {
             /** @enum {string|null} */
             mode?: "ESTUDO" | "PROVA" | null;
             onlyMissed?: boolean | null;
+            questionIds?: string[] | null;
             quizId?: string | null;
             regionId?: string | null;
             sourceId?: string | null;
@@ -2570,9 +3239,15 @@ export interface components {
             /** @enum {string|null} */
             type?: "ESCOLHA_UNICA" | "ESCOLHA_MULTIPLA" | "VERDADEIRO_FALSO" | "ORDENACAO" | "ASSOCIACAO" | "RESPOSTA_CURTA" | null;
         };
+        StartRun: {
+            id: string;
+        };
         StatusRequest: {
             /** @enum {string} */
             status: "ATIVA" | "BLOQUEADA";
+        };
+        StepAnswer: {
+            choices: string[];
         };
         StructureName: {
             lang: string;
@@ -2856,7 +3531,231 @@ export interface operations {
             };
         };
     };
-    list_6: {
+    list_4: {
+        parameters: {
+            query: {
+                kind: "CASO" | "PROTOCOLO";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ClinicalSummary"][];
+                };
+            };
+        };
+    };
+    create_4: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["NewClinical"];
+            };
+        };
+        responses: {
+            /** @description Created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ClinicalAdminView"];
+                };
+            };
+        };
+    };
+    item_2: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ClinicalAdminView"];
+                };
+            };
+        };
+    };
+    archive_5: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    edit_3: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ClinicalDraftRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ClinicalAdminView"];
+                };
+            };
+        };
+    };
+    discard_3: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    publish_5: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ClinicalAdminView"];
+                };
+            };
+        };
+    };
+    restore_2: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    review_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ClinicalReviewRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ClinicalAdminView"];
+                };
+            };
+        };
+    };
+    revision_2: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ClinicalAdminView"];
+                };
+            };
+        };
+    };
+    list_9: {
         parameters: {
             query?: {
                 state?: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
@@ -4413,6 +5312,123 @@ export interface operations {
             };
         };
     };
+    list_8: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CaseSummary"][];
+                };
+            };
+        };
+    };
+    run: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                runId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["RunView"];
+                };
+            };
+        };
+    };
+    answer_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                runId: string;
+                stepId: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["StepAnswer"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["RunView"];
+                };
+            };
+        };
+    };
+    case: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["CaseIntro"];
+                };
+            };
+        };
+    };
+    start_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["StartRun"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["RunView"];
+                };
+            };
+        };
+    };
     ficha: {
         parameters: {
             query?: never;
@@ -4435,7 +5451,7 @@ export interface operations {
             };
         };
     };
-    list_5: {
+    list_7: {
         parameters: {
             query?: never;
             header?: never;
@@ -4906,6 +5922,75 @@ export interface operations {
             };
         };
     };
+    list_6: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ProtocolSummary"][];
+                };
+            };
+        };
+    };
+    protocol: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ProtocolView"];
+                };
+            };
+        };
+    };
+    mark: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+                phaseId: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PhaseMark"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ProtocolView"];
+                };
+            };
+        };
+    };
     list: {
         parameters: {
             query?: never;
@@ -5265,7 +6350,7 @@ export interface operations {
             };
         };
     };
-    list_4: {
+    list_5: {
         parameters: {
             query?: never;
             header?: never;

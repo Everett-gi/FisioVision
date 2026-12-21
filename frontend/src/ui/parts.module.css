@@ -37,6 +37,11 @@
   translate: 0 1px;
 }
 
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
 .skeleton {
   display: grid;
   gap: var(--space-3);

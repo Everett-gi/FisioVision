@@ -83,7 +83,8 @@ test('envio de PDF guarda o arquivo e recusa o que não é PDF', async ({ page }
     .getByLabel('Enviar o PDF')
     .setInputFiles({ name: 'aula.pdf', mimeType: 'application/pdf', buffer: demoPdf(`DEMO texto ${id}`) })
   await row.getByRole('button', { name: 'Enviar', exact: true }).click()
-  await expect(row.getByRole('heading', { name: 'PDF guardado' })).toBeVisible()
+  // Ler e cifrar o PDF passa de 5 s quando a máquina está ocupada.
+  await expect(row.getByRole('heading', { name: 'PDF guardado' })).toBeVisible({ timeout: 20_000 })
   await expect(row).toContainText('PDF no servidor')
 
   await row

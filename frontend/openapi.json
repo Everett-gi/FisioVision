@@ -344,7 +344,7 @@
       "AuditEventView" : {
         "properties" : {
           "action" : {
-            "enum" : [ "CONTA_CRIADA", "EMAIL_CONFIRMADO", "EMAIL_TROCADO", "LOGIN", "LOGOUT", "SESSAO_ENCERRADA", "REFRESH_REUTILIZADO", "SENHA_TROCADA", "SENHA_REDEFINIDA", "PROVEDOR_VINCULADO", "PROVEDOR_DESVINCULADO", "DADOS_EXPORTADOS", "CONTA_EXCLUIDA", "PAPEIS_ALTERADOS", "CONTA_BLOQUEADA", "CONTA_REATIVADA", "AUDITORIA_CONSULTADA", "FONTE_CRIADA", "FONTE_ALTERADA", "ARQUIVO_ENVIADO", "RASCUNHOS_EXTRAIDOS", "CONTEUDO_CRIADO", "CONTEUDO_EDITADO", "CONTEUDO_ENVIADO", "CONTEUDO_DEVOLVIDO", "CONTEUDO_APROVADO", "CONTEUDO_PUBLICADO", "CONTEUDO_ARQUIVADO", "CONTEUDO_DESCARTADO", "CARTOES_GERADOS", "CARTAO_PUBLICADO", "CARTAO_ARQUIVADO", "QUESTAO_CRIADA", "QUESTAO_EDITADA", "QUESTAO_PUBLICADA", "QUESTAO_ARQUIVADA", "QUESTAO_DESCARTADA", "QUESTOES_GERADAS", "SIMULADO_CRIADO", "SIMULADO_EDITADO", "SIMULADO_PUBLICADO", "SIMULADO_ARQUIVADO", "VIDEO_CRIADO", "VIDEO_EDITADO", "VIDEO_ENVIADO", "VIDEO_PUBLICADO", "VIDEO_ARQUIVADO", "DIAGRAMA_CRIADO", "DIAGRAMA_EDITADO", "DIAGRAMA_PUBLICADO", "DIAGRAMA_ARQUIVADO" ],
+            "enum" : [ "CONTA_CRIADA", "EMAIL_CONFIRMADO", "EMAIL_TROCADO", "LOGIN", "LOGOUT", "SESSAO_ENCERRADA", "REFRESH_REUTILIZADO", "SENHA_TROCADA", "SENHA_REDEFINIDA", "PROVEDOR_VINCULADO", "PROVEDOR_DESVINCULADO", "DADOS_EXPORTADOS", "CONTA_EXCLUIDA", "PAPEIS_ALTERADOS", "CONTA_BLOQUEADA", "CONTA_REATIVADA", "AUDITORIA_CONSULTADA", "FONTE_CRIADA", "FONTE_ALTERADA", "ARQUIVO_ENVIADO", "RASCUNHOS_EXTRAIDOS", "CONTEUDO_CRIADO", "CONTEUDO_EDITADO", "CONTEUDO_ENVIADO", "CONTEUDO_DEVOLVIDO", "CONTEUDO_APROVADO", "CONTEUDO_PUBLICADO", "CONTEUDO_ARQUIVADO", "CONTEUDO_DESCARTADO", "CARTOES_GERADOS", "CARTAO_PUBLICADO", "CARTAO_ARQUIVADO", "QUESTAO_CRIADA", "QUESTAO_EDITADA", "QUESTAO_PUBLICADA", "QUESTAO_ARQUIVADA", "QUESTAO_DESCARTADA", "QUESTOES_GERADAS", "SIMULADO_CRIADO", "SIMULADO_EDITADO", "SIMULADO_PUBLICADO", "SIMULADO_ARQUIVADO", "VIDEO_CRIADO", "VIDEO_EDITADO", "VIDEO_ENVIADO", "VIDEO_PUBLICADO", "VIDEO_ARQUIVADO", "DIAGRAMA_CRIADO", "DIAGRAMA_EDITADO", "DIAGRAMA_PUBLICADO", "DIAGRAMA_ARQUIVADO", "CLINICO_CRIADO", "CLINICO_EDITADO", "CLINICO_REVISADO", "CLINICO_PUBLICADO", "CLINICO_ARQUIVADO" ],
             "type" : "string"
           },
           "actorId" : {
@@ -478,6 +478,354 @@
         "required" : [ "conceptId", "contentRevision", "field", "id", "itemId", "question", "ready", "sources", "state", "structure", "topicIds" ],
         "type" : "object"
       },
+      "CaseBody" : {
+        "properties" : {
+          "closing" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CitedText"
+            },
+            "type" : "array"
+          },
+          "origin" : {
+            "enum" : [ "FICTICIO", "RELATO" ],
+            "type" : [ "string", "null" ]
+          },
+          "originRefs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "type" : "array"
+          },
+          "steps" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CaseStep"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "closing", "originRefs", "steps" ],
+        "type" : "object"
+      },
+      "CaseBodyRequest" : {
+        "properties" : {
+          "closing" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CitedTextRequest"
+            },
+            "type" : "array"
+          },
+          "origin" : {
+            "enum" : [ "FICTICIO", "RELATO" ],
+            "type" : [ "string", "null" ]
+          },
+          "originRefs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "type" : "array"
+          },
+          "steps" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CaseStepRequest"
+            },
+            "type" : "array"
+          }
+        },
+        "type" : "object"
+      },
+      "CaseDecision" : {
+        "properties" : {
+          "multiple" : {
+            "type" : "boolean"
+          },
+          "options" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CaseOption"
+            },
+            "type" : "array"
+          },
+          "question" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "multiple", "options", "question" ],
+        "type" : "object"
+      },
+      "CaseDecisionRequest" : {
+        "properties" : {
+          "multiple" : {
+            "type" : "boolean"
+          },
+          "options" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CaseOptionRequest"
+            },
+            "type" : "array"
+          },
+          "question" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "question" ],
+        "type" : "object"
+      },
+      "CaseFact" : {
+        "properties" : {
+          "invented" : {
+            "type" : "boolean"
+          },
+          "refs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "type" : "array"
+          },
+          "text" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "invented", "refs", "text" ],
+        "type" : "object"
+      },
+      "CaseFactRequest" : {
+        "properties" : {
+          "invented" : {
+            "type" : "boolean"
+          },
+          "refs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "type" : "array"
+          },
+          "text" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "text" ],
+        "type" : "object"
+      },
+      "CaseIntro" : {
+        "properties" : {
+          "decisions" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "notice" : {
+            "type" : "string"
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "objective" : {
+            "type" : [ "string", "null" ]
+          },
+          "origin" : {
+            "enum" : [ "FICTICIO", "RELATO" ],
+            "type" : "string"
+          },
+          "originRefs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "type" : "array"
+          },
+          "publishedAt" : {
+            "type" : "string"
+          },
+          "regionId" : {
+            "type" : [ "string", "null" ]
+          },
+          "review" : {
+            "$ref" : "#/components/schemas/ReviewSeal"
+          },
+          "runs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/RunSummary"
+            },
+            "type" : "array"
+          },
+          "steps" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "summary" : {
+            "type" : [ "string", "null" ]
+          },
+          "title" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "decisions", "id", "notice", "number", "origin", "originRefs", "publishedAt", "review", "runs", "steps", "title" ],
+        "type" : "object"
+      },
+      "CaseOption" : {
+        "properties" : {
+          "consequence" : {
+            "type" : [ "string", "null" ]
+          },
+          "feedback" : {
+            "type" : "string"
+          },
+          "key" : {
+            "type" : "string"
+          },
+          "rating" : {
+            "enum" : [ "ADEQUADA", "PARCIAL", "INADEQUADA" ],
+            "type" : [ "string", "null" ]
+          },
+          "refs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "type" : "array"
+          },
+          "text" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "feedback", "key", "refs", "text" ],
+        "type" : "object"
+      },
+      "CaseOptionRequest" : {
+        "properties" : {
+          "consequence" : {
+            "type" : [ "string", "null" ]
+          },
+          "feedback" : {
+            "type" : "string"
+          },
+          "key" : {
+            "type" : "string"
+          },
+          "rating" : {
+            "enum" : [ "ADEQUADA", "PARCIAL", "INADEQUADA" ],
+            "type" : [ "string", "null" ]
+          },
+          "refs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "type" : "array"
+          },
+          "text" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "text" ],
+        "type" : "object"
+      },
+      "CaseStep" : {
+        "properties" : {
+          "conceptIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "decision" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/CaseDecision"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "facts" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CaseFact"
+            },
+            "type" : "array"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "stage" : {
+            "enum" : [ "APRESENTACAO", "ANAMNESE", "EXAME", "HIPOTESE", "OBJETIVOS", "CONDUTA", "REAVALIACAO" ],
+            "type" : "string"
+          },
+          "title" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "conceptIds", "facts", "id", "stage", "title" ],
+        "type" : "object"
+      },
+      "CaseStepRequest" : {
+        "properties" : {
+          "conceptIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "decision" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/CaseDecisionRequest"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "facts" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CaseFactRequest"
+            },
+            "type" : "array"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "stage" : {
+            "enum" : [ "APRESENTACAO", "ANAMNESE", "EXAME", "HIPOTESE", "OBJETIVOS", "CONDUTA", "REAVALIACAO" ],
+            "type" : "string"
+          },
+          "title" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "stage" ],
+        "type" : "object"
+      },
+      "CaseSummary" : {
+        "properties" : {
+          "decisions" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "finishedRuns" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "openRunId" : {
+            "type" : [ "string", "null" ]
+          },
+          "origin" : {
+            "enum" : [ "FICTICIO", "RELATO" ],
+            "type" : "string"
+          },
+          "regionId" : {
+            "type" : [ "string", "null" ]
+          },
+          "steps" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "summary" : {
+            "type" : [ "string", "null" ]
+          },
+          "title" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "decisions", "finishedRuns", "id", "origin", "steps", "title" ],
+        "type" : "object"
+      },
       "ChangeEmailRequest" : {
         "properties" : {
           "email" : {
@@ -562,6 +910,39 @@
         "required" : [ "text" ],
         "type" : "object"
       },
+      "ChoiceTally" : {
+        "properties" : {
+          "adequate" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "inadequate" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "partial" : {
+            "format" : "int32",
+            "type" : "integer"
+          }
+        },
+        "required" : [ "adequate", "inadequate", "partial" ],
+        "type" : "object"
+      },
+      "CitationUse" : {
+        "properties" : {
+          "ref" : {
+            "$ref" : "#/components/schemas/QuestionRef"
+          },
+          "uses" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "ref", "uses" ],
+        "type" : "object"
+      },
       "CitedName" : {
         "properties" : {
           "name" : {
@@ -580,6 +961,354 @@
           }
         },
         "required" : [ "name", "page", "sourceId", "state" ],
+        "type" : "object"
+      },
+      "CitedText" : {
+        "properties" : {
+          "refs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "type" : "array"
+          },
+          "text" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "refs", "text" ],
+        "type" : "object"
+      },
+      "CitedTextRequest" : {
+        "properties" : {
+          "refs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "type" : "array"
+          },
+          "text" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "text" ],
+        "type" : "object"
+      },
+      "ClinicalAdminView" : {
+        "properties" : {
+          "archived" : {
+            "type" : "boolean"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "kind" : {
+            "enum" : [ "CASO", "PROTOCOLO" ],
+            "type" : "string"
+          },
+          "notice" : {
+            "type" : "string"
+          },
+          "open" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/ClinicalVersionView"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "published" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/ClinicalVersionView"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "reviews" : {
+            "items" : {
+              "$ref" : "#/components/schemas/ReviewRecord"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "archived", "id", "kind", "notice", "reviews" ],
+        "type" : "object"
+      },
+      "ClinicalBody" : {
+        "properties" : {
+          "case" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/CaseBody"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "links" : {
+            "$ref" : "#/components/schemas/ClinicalLinks"
+          },
+          "protocol" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/ProtocolBody"
+            }, {
+              "type" : "null"
+            } ]
+          }
+        },
+        "required" : [ "links" ],
+        "type" : "object"
+      },
+      "ClinicalBodyRequest" : {
+        "properties" : {
+          "case" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/CaseBodyRequest"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "links" : {
+            "$ref" : "#/components/schemas/ClinicalLinksRequest"
+          },
+          "protocol" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/ProtocolBodyRequest"
+            }, {
+              "type" : "null"
+            } ]
+          }
+        },
+        "type" : "object"
+      },
+      "ClinicalDraftRequest" : {
+        "properties" : {
+          "body" : {
+            "$ref" : "#/components/schemas/ClinicalBodyRequest"
+          },
+          "objective" : {
+            "maxLength" : 2000,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "summary" : {
+            "maxLength" : 2000,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "taxonomyId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "title" : {
+            "maxLength" : 300,
+            "minLength" : 0,
+            "type" : "string"
+          }
+        },
+        "required" : [ "body", "title" ],
+        "type" : "object"
+      },
+      "ClinicalExtras" : {
+        "properties" : {
+          "cases" : {
+            "items" : {
+              "$ref" : "#/components/schemas/LinkedContent"
+            },
+            "type" : "array"
+          },
+          "diagrams" : {
+            "items" : {
+              "$ref" : "#/components/schemas/LinkedContent"
+            },
+            "type" : "array"
+          },
+          "protocols" : {
+            "items" : {
+              "$ref" : "#/components/schemas/LinkedContent"
+            },
+            "type" : "array"
+          },
+          "questionIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "structures" : {
+            "items" : {
+              "$ref" : "#/components/schemas/LinkedStructure"
+            },
+            "type" : "array"
+          },
+          "videos" : {
+            "items" : {
+              "$ref" : "#/components/schemas/LinkedContent"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "cases", "diagrams", "protocols", "questionIds", "structures", "videos" ],
+        "type" : "object"
+      },
+      "ClinicalLinks" : {
+        "properties" : {
+          "diagramIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "itemIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "questionIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "diagramIds", "itemIds", "questionIds" ],
+        "type" : "object"
+      },
+      "ClinicalLinksRequest" : {
+        "properties" : {
+          "diagramIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "itemIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "questionIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          }
+        },
+        "type" : "object"
+      },
+      "ClinicalReviewRequest" : {
+        "properties" : {
+          "checked" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "maxItems" : 2000,
+            "minItems" : 0,
+            "type" : "array"
+          },
+          "noRealPerson" : {
+            "type" : [ "boolean", "null" ]
+          },
+          "note" : {
+            "maxLength" : 2000,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          }
+        },
+        "required" : [ "checked" ],
+        "type" : "object"
+      },
+      "ClinicalSummary" : {
+        "properties" : {
+          "archived" : {
+            "type" : "boolean"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "kind" : {
+            "enum" : [ "CASO", "PROTOCOLO" ],
+            "type" : "string"
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "publishedNumber" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "ready" : {
+            "type" : "boolean"
+          },
+          "reviewed" : {
+            "type" : "boolean"
+          },
+          "state" : {
+            "enum" : [ "RASCUNHO", "PUBLICADO", "ARQUIVADO" ],
+            "type" : "string"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "updatedAt" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "archived", "id", "kind", "number", "ready", "reviewed", "state", "title", "updatedAt" ],
+        "type" : "object"
+      },
+      "ClinicalVersionView" : {
+        "properties" : {
+          "body" : {
+            "$ref" : "#/components/schemas/ClinicalBody"
+          },
+          "citations" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CitationUse"
+            },
+            "type" : "array"
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "objective" : {
+            "type" : [ "string", "null" ]
+          },
+          "problems" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "publishedAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "review" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/ReviewRecord"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "state" : {
+            "enum" : [ "RASCUNHO", "PUBLICADO", "ARQUIVADO" ],
+            "type" : "string"
+          },
+          "summary" : {
+            "type" : [ "string", "null" ]
+          },
+          "taxonomyId" : {
+            "type" : [ "string", "null" ]
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "updatedAt" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "body", "citations", "number", "problems", "state", "title", "updatedAt" ],
         "type" : "object"
       },
       "ConfirmEmailRequest" : {
@@ -899,6 +1628,87 @@
         "required" : [ "email" ],
         "type" : "object"
       },
+      "Evidence" : {
+        "properties" : {
+          "grade" : {
+            "type" : [ "string", "null" ]
+          },
+          "level" : {
+            "enum" : [ "ALTA", "MODERADA", "BAIXA", "CONFLITANTE", "OPINIAO", "LACUNA", "NAO_INFORMADA" ],
+            "type" : [ "string", "null" ]
+          },
+          "note" : {
+            "type" : [ "string", "null" ]
+          },
+          "refs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "refs" ],
+        "type" : "object"
+      },
+      "EvidenceRequest" : {
+        "properties" : {
+          "grade" : {
+            "type" : [ "string", "null" ]
+          },
+          "level" : {
+            "enum" : [ "ALTA", "MODERADA", "BAIXA", "CONFLITANTE", "OPINIAO", "LACUNA", "NAO_INFORMADA" ],
+            "type" : [ "string", "null" ]
+          },
+          "note" : {
+            "type" : [ "string", "null" ]
+          },
+          "refs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "type" : "array"
+          }
+        },
+        "type" : "object"
+      },
+      "ExerciseParameter" : {
+        "properties" : {
+          "kind" : {
+            "enum" : [ "POSICAO", "EXECUCAO", "SERIES", "REPETICOES", "DURACAO", "FREQUENCIA", "DESCANSO", "CARGA", "PROGRESSAO", "REGRESSAO", "EQUIPAMENTO", "ERRO_COMUM" ],
+            "type" : "string"
+          },
+          "refs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "type" : "array"
+          },
+          "text" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "kind", "refs", "text" ],
+        "type" : "object"
+      },
+      "ExerciseParameterRequest" : {
+        "properties" : {
+          "kind" : {
+            "enum" : [ "POSICAO", "EXECUCAO", "SERIES", "REPETICOES", "DURACAO", "FREQUENCIA", "DESCANSO", "CARGA", "PROGRESSAO", "REGRESSAO", "EQUIPAMENTO", "ERRO_COMUM" ],
+            "type" : "string"
+          },
+          "refs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "type" : "array"
+          },
+          "text" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "kind", "text" ],
+        "type" : "object"
+      },
       "ExtractionReport" : {
         "properties" : {
           "alreadyHadFicha" : {
@@ -1176,6 +1986,33 @@
           }
         },
         "required" : [ "redirect" ],
+        "type" : "object"
+      },
+      "LinkedContent" : {
+        "properties" : {
+          "id" : {
+            "type" : "string"
+          },
+          "title" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "id", "title" ],
+        "type" : "object"
+      },
+      "LinkedStructure" : {
+        "properties" : {
+          "conceptId" : {
+            "type" : "string"
+          },
+          "ficha" : {
+            "type" : "boolean"
+          },
+          "name" : {
+            "$ref" : "#/components/schemas/StructureName"
+          }
+        },
+        "required" : [ "conceptId", "ficha", "name" ],
         "type" : "object"
       },
       "LoginRequest" : {
@@ -1481,6 +2318,21 @@
         "required" : [ "email", "hasPassword", "id", "name", "noticeAcknowledged", "permissions", "providers", "roles", "timezone" ],
         "type" : "object"
       },
+      "NewClinical" : {
+        "properties" : {
+          "kind" : {
+            "enum" : [ "CASO", "PROTOCOLO" ],
+            "type" : "string"
+          },
+          "title" : {
+            "maxLength" : 300,
+            "minLength" : 0,
+            "type" : "string"
+          }
+        },
+        "required" : [ "kind", "title" ],
+        "type" : "object"
+      },
       "NewDiagram" : {
         "properties" : {
           "kind" : {
@@ -1671,6 +2523,31 @@
         },
         "type" : "object"
       },
+      "PhaseMark" : {
+        "properties" : {
+          "studied" : {
+            "type" : "boolean"
+          }
+        },
+        "required" : [ "studied" ],
+        "type" : "object"
+      },
+      "PhaseProgress" : {
+        "properties" : {
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "phaseId" : {
+            "type" : "string"
+          },
+          "studiedAt" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "number", "phaseId", "studiedAt" ],
+        "type" : "object"
+      },
       "ProfileRequest" : {
         "properties" : {
           "name" : {
@@ -1699,6 +2576,320 @@
           }
         },
         "required" : [ "positionMs" ],
+        "type" : "object"
+      },
+      "ProtocolBody" : {
+        "properties" : {
+          "condition" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/CitedText"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "contraindications" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CitedText"
+            },
+            "type" : "array"
+          },
+          "contraindicationsMissing" : {
+            "type" : "boolean"
+          },
+          "criteria" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CitedText"
+            },
+            "type" : "array"
+          },
+          "evidence" : {
+            "$ref" : "#/components/schemas/Evidence"
+          },
+          "guidelineId" : {
+            "type" : [ "string", "null" ]
+          },
+          "phases" : {
+            "items" : {
+              "$ref" : "#/components/schemas/ProtocolPhase"
+            },
+            "type" : "array"
+          },
+          "precautions" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CitedText"
+            },
+            "type" : "array"
+          },
+          "stop" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CitedText"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "contraindications", "contraindicationsMissing", "criteria", "evidence", "phases", "precautions", "stop" ],
+        "type" : "object"
+      },
+      "ProtocolBodyRequest" : {
+        "properties" : {
+          "condition" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/CitedTextRequest"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "contraindications" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CitedTextRequest"
+            },
+            "type" : "array"
+          },
+          "contraindicationsMissing" : {
+            "type" : "boolean"
+          },
+          "criteria" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CitedTextRequest"
+            },
+            "type" : "array"
+          },
+          "evidence" : {
+            "$ref" : "#/components/schemas/EvidenceRequest"
+          },
+          "guidelineId" : {
+            "type" : [ "string", "null" ]
+          },
+          "phases" : {
+            "items" : {
+              "$ref" : "#/components/schemas/ProtocolPhaseRequest"
+            },
+            "type" : "array"
+          },
+          "precautions" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CitedTextRequest"
+            },
+            "type" : "array"
+          },
+          "stop" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CitedTextRequest"
+            },
+            "type" : "array"
+          }
+        },
+        "type" : "object"
+      },
+      "ProtocolExercise" : {
+        "properties" : {
+          "conceptIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "evidence" : {
+            "$ref" : "#/components/schemas/Evidence"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "name" : {
+            "type" : "string"
+          },
+          "parameters" : {
+            "items" : {
+              "$ref" : "#/components/schemas/ExerciseParameter"
+            },
+            "type" : "array"
+          },
+          "videoId" : {
+            "type" : [ "string", "null" ]
+          }
+        },
+        "required" : [ "conceptIds", "evidence", "id", "name", "parameters" ],
+        "type" : "object"
+      },
+      "ProtocolExerciseRequest" : {
+        "properties" : {
+          "conceptIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "evidence" : {
+            "$ref" : "#/components/schemas/EvidenceRequest"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "name" : {
+            "type" : "string"
+          },
+          "parameters" : {
+            "items" : {
+              "$ref" : "#/components/schemas/ExerciseParameterRequest"
+            },
+            "type" : "array"
+          },
+          "videoId" : {
+            "type" : [ "string", "null" ]
+          }
+        },
+        "required" : [ "name" ],
+        "type" : "object"
+      },
+      "ProtocolPhase" : {
+        "properties" : {
+          "advance" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CitedText"
+            },
+            "type" : "array"
+          },
+          "advanceMissing" : {
+            "type" : "boolean"
+          },
+          "exercises" : {
+            "items" : {
+              "$ref" : "#/components/schemas/ProtocolExercise"
+            },
+            "type" : "array"
+          },
+          "goals" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CitedText"
+            },
+            "type" : "array"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "name" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "advance", "advanceMissing", "exercises", "goals", "id", "name" ],
+        "type" : "object"
+      },
+      "ProtocolPhaseRequest" : {
+        "properties" : {
+          "advance" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CitedTextRequest"
+            },
+            "type" : "array"
+          },
+          "advanceMissing" : {
+            "type" : "boolean"
+          },
+          "exercises" : {
+            "items" : {
+              "$ref" : "#/components/schemas/ProtocolExerciseRequest"
+            },
+            "type" : "array"
+          },
+          "goals" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CitedTextRequest"
+            },
+            "type" : "array"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "name" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "name" ],
+        "type" : "object"
+      },
+      "ProtocolSummary" : {
+        "properties" : {
+          "evidence" : {
+            "enum" : [ "ALTA", "MODERADA", "BAIXA", "CONFLITANTE", "OPINIAO", "LACUNA", "NAO_INFORMADA" ],
+            "type" : "string"
+          },
+          "guidelineId" : {
+            "type" : "string"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "limitedEvidence" : {
+            "type" : "boolean"
+          },
+          "phases" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "regionId" : {
+            "type" : [ "string", "null" ]
+          },
+          "studiedPhases" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "summary" : {
+            "type" : [ "string", "null" ]
+          },
+          "title" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "evidence", "guidelineId", "id", "limitedEvidence", "phases", "studiedPhases", "title" ],
+        "type" : "object"
+      },
+      "ProtocolView" : {
+        "properties" : {
+          "body" : {
+            "$ref" : "#/components/schemas/ProtocolBody"
+          },
+          "extras" : {
+            "$ref" : "#/components/schemas/ClinicalExtras"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "limitedEvidence" : {
+            "type" : "boolean"
+          },
+          "notice" : {
+            "type" : "string"
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "objective" : {
+            "type" : [ "string", "null" ]
+          },
+          "progress" : {
+            "items" : {
+              "$ref" : "#/components/schemas/PhaseProgress"
+            },
+            "type" : "array"
+          },
+          "publishedAt" : {
+            "type" : "string"
+          },
+          "regionId" : {
+            "type" : [ "string", "null" ]
+          },
+          "review" : {
+            "$ref" : "#/components/schemas/ReviewSeal"
+          },
+          "summary" : {
+            "type" : [ "string", "null" ]
+          },
+          "title" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "body", "extras", "id", "limitedEvidence", "notice", "number", "progress", "publishedAt", "review", "title" ],
         "type" : "object"
       },
       "PublishCards" : {
@@ -2379,6 +3570,34 @@
         "required" : [ "cardId", "dueAt", "id", "intervalSeconds", "phase", "rating", "repeated" ],
         "type" : "object"
       },
+      "ReviewRecord" : {
+        "properties" : {
+          "noRealPerson" : {
+            "type" : "boolean"
+          },
+          "note" : {
+            "type" : [ "string", "null" ]
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "reviewedAt" : {
+            "type" : "string"
+          },
+          "reviewer" : {
+            "type" : "string"
+          },
+          "sources" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CardSource"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "noRealPerson", "number", "reviewedAt", "reviewer", "sources" ],
+        "type" : "object"
+      },
       "ReviewRequest" : {
         "properties" : {
           "cardId" : {
@@ -2412,6 +3631,21 @@
         "required" : [ "cardId", "id", "ordinal", "rating", "sessionId" ],
         "type" : "object"
       },
+      "ReviewSeal" : {
+        "properties" : {
+          "reviewedAt" : {
+            "type" : "string"
+          },
+          "sources" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CardSource"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "reviewedAt", "sources" ],
+        "type" : "object"
+      },
       "RoleView" : {
         "properties" : {
           "description" : {
@@ -2435,6 +3669,200 @@
           }
         },
         "required" : [ "roles" ],
+        "type" : "object"
+      },
+      "RunDecision" : {
+        "properties" : {
+          "chosen" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "feedback" : {
+            "items" : {
+              "$ref" : "#/components/schemas/RunOptionFeedback"
+            },
+            "type" : "array"
+          },
+          "multiple" : {
+            "type" : "boolean"
+          },
+          "options" : {
+            "items" : {
+              "$ref" : "#/components/schemas/RunOption"
+            },
+            "type" : "array"
+          },
+          "question" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "chosen", "feedback", "multiple", "options", "question" ],
+        "type" : "object"
+      },
+      "RunOption" : {
+        "properties" : {
+          "key" : {
+            "type" : "string"
+          },
+          "text" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "key", "text" ],
+        "type" : "object"
+      },
+      "RunOptionFeedback" : {
+        "properties" : {
+          "consequence" : {
+            "type" : [ "string", "null" ]
+          },
+          "feedback" : {
+            "type" : "string"
+          },
+          "key" : {
+            "type" : "string"
+          },
+          "rating" : {
+            "enum" : [ "ADEQUADA", "PARCIAL", "INADEQUADA" ],
+            "type" : "string"
+          },
+          "refs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "feedback", "key", "rating", "refs" ],
+        "type" : "object"
+      },
+      "RunStep" : {
+        "properties" : {
+          "answeredAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "conceptIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "decision" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/RunDecision"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "facts" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CaseFact"
+            },
+            "type" : "array"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "position" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "stage" : {
+            "enum" : [ "APRESENTACAO", "ANAMNESE", "EXAME", "HIPOTESE", "OBJETIVOS", "CONDUTA", "REAVALIACAO" ],
+            "type" : "string"
+          },
+          "title" : {
+            "type" : [ "string", "null" ]
+          }
+        },
+        "required" : [ "conceptIds", "facts", "id", "position", "stage" ],
+        "type" : "object"
+      },
+      "RunSummary" : {
+        "properties" : {
+          "finishedAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "startedAt" : {
+            "type" : "string"
+          },
+          "tally" : {
+            "$ref" : "#/components/schemas/ChoiceTally"
+          }
+        },
+        "required" : [ "id", "number", "startedAt", "tally" ],
+        "type" : "object"
+      },
+      "RunView" : {
+        "properties" : {
+          "caseId" : {
+            "type" : "string"
+          },
+          "closing" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CitedText"
+            },
+            "type" : "array"
+          },
+          "extras" : {
+            "$ref" : "#/components/schemas/ClinicalExtras"
+          },
+          "finishedAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "notice" : {
+            "type" : "string"
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "origin" : {
+            "enum" : [ "FICTICIO", "RELATO" ],
+            "type" : "string"
+          },
+          "originRefs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuestionRef"
+            },
+            "type" : "array"
+          },
+          "review" : {
+            "$ref" : "#/components/schemas/ReviewSeal"
+          },
+          "startedAt" : {
+            "type" : "string"
+          },
+          "steps" : {
+            "items" : {
+              "$ref" : "#/components/schemas/RunStep"
+            },
+            "type" : "array"
+          },
+          "tally" : {
+            "$ref" : "#/components/schemas/ChoiceTally"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "totalSteps" : {
+            "format" : "int32",
+            "type" : "integer"
+          }
+        },
+        "required" : [ "caseId", "closing", "extras", "id", "notice", "number", "origin", "originRefs", "review", "startedAt", "steps", "tally", "title", "totalSteps" ],
         "type" : "object"
       },
       "Score" : {
@@ -2734,6 +4162,14 @@
           "onlyMissed" : {
             "type" : [ "boolean", "null" ]
           },
+          "questionIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "maxItems" : 50,
+            "minItems" : 0,
+            "type" : [ "array", "null" ]
+          },
           "quizId" : {
             "maxLength" : 64,
             "minLength" : 0,
@@ -2768,6 +4204,16 @@
         "required" : [ "id" ],
         "type" : "object"
       },
+      "StartRun" : {
+        "properties" : {
+          "id" : {
+            "pattern" : "^[A-Za-z0-9-]{8,64}$",
+            "type" : "string"
+          }
+        },
+        "required" : [ "id" ],
+        "type" : "object"
+      },
       "StatusRequest" : {
         "properties" : {
           "status" : {
@@ -2776,6 +4222,20 @@
           }
         },
         "required" : [ "status" ],
+        "type" : "object"
+      },
+      "StepAnswer" : {
+        "properties" : {
+          "choices" : {
+            "items" : {
+              "type" : "string"
+            },
+            "maxItems" : 20,
+            "minItems" : 0,
+            "type" : "array"
+          }
+        },
+        "required" : [ "choices" ],
         "type" : "object"
       },
       "StructureName" : {
@@ -3624,9 +5084,270 @@
         "tags" : [ "admin-controller" ]
       }
     },
+    "/api/v1/admin/clinical" : {
+      "get" : {
+        "operationId" : "list_4",
+        "parameters" : [ {
+          "in" : "query",
+          "name" : "kind",
+          "required" : true,
+          "schema" : {
+            "enum" : [ "CASO", "PROTOCOLO" ],
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/ClinicalSummary"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "clinical-admin-controller" ]
+      },
+      "post" : {
+        "operationId" : "create_4",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/NewClinical"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "201" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ClinicalAdminView"
+                }
+              }
+            },
+            "description" : "Created"
+          }
+        },
+        "tags" : [ "clinical-admin-controller" ]
+      }
+    },
+    "/api/v1/admin/clinical/{id}" : {
+      "get" : {
+        "operationId" : "item_2",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ClinicalAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "clinical-admin-controller" ]
+      }
+    },
+    "/api/v1/admin/clinical/{id}/archive" : {
+      "post" : {
+        "operationId" : "archive_5",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "clinical-admin-controller" ]
+      }
+    },
+    "/api/v1/admin/clinical/{id}/draft" : {
+      "delete" : {
+        "operationId" : "discard_3",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "clinical-admin-controller" ]
+      },
+      "put" : {
+        "operationId" : "edit_3",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/ClinicalDraftRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ClinicalAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "clinical-admin-controller" ]
+      }
+    },
+    "/api/v1/admin/clinical/{id}/publish" : {
+      "post" : {
+        "operationId" : "publish_5",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ClinicalAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "clinical-admin-controller" ]
+      }
+    },
+    "/api/v1/admin/clinical/{id}/restore" : {
+      "post" : {
+        "operationId" : "restore_2",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "clinical-admin-controller" ]
+      }
+    },
+    "/api/v1/admin/clinical/{id}/review" : {
+      "post" : {
+        "operationId" : "review_1",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/ClinicalReviewRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ClinicalAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "clinical-admin-controller" ]
+      }
+    },
+    "/api/v1/admin/clinical/{id}/revision" : {
+      "post" : {
+        "operationId" : "revision_2",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ClinicalAdminView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "clinical-admin-controller" ]
+      }
+    },
     "/api/v1/admin/content/cards" : {
       "get" : {
-        "operationId" : "list_6",
+        "operationId" : "list_9",
         "parameters" : [ {
           "in" : "query",
           "name" : "state",
@@ -5383,6 +7104,158 @@
         "tags" : [ "auth-controller" ]
       }
     },
+    "/api/v1/cases" : {
+      "get" : {
+        "operationId" : "list_8",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/CaseSummary"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "case-controller" ]
+      }
+    },
+    "/api/v1/cases/runs/{runId}" : {
+      "get" : {
+        "operationId" : "run",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "runId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/RunView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "case-controller" ]
+      }
+    },
+    "/api/v1/cases/runs/{runId}/steps/{stepId}" : {
+      "put" : {
+        "operationId" : "answer_1",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "runId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "path",
+          "name" : "stepId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/StepAnswer"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/RunView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "case-controller" ]
+      }
+    },
+    "/api/v1/cases/{id}" : {
+      "get" : {
+        "operationId" : "case",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/CaseIntro"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "case-controller" ]
+      }
+    },
+    "/api/v1/cases/{id}/runs" : {
+      "post" : {
+        "operationId" : "start_1",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/StartRun"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/RunView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "case-controller" ]
+      }
+    },
     "/api/v1/content/fichas/{conceptId}" : {
       "get" : {
         "operationId" : "ficha",
@@ -5411,7 +7284,7 @@
     },
     "/api/v1/diagrams" : {
       "get" : {
-        "operationId" : "list_5",
+        "operationId" : "list_7",
         "responses" : {
           "200" : {
             "content" : {
@@ -5961,6 +7834,96 @@
         "tags" : [ "me-controller" ]
       }
     },
+    "/api/v1/protocols" : {
+      "get" : {
+        "operationId" : "list_6",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/ProtocolSummary"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "protocol-controller" ]
+      }
+    },
+    "/api/v1/protocols/{id}" : {
+      "get" : {
+        "operationId" : "protocol",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ProtocolView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "protocol-controller" ]
+      }
+    },
+    "/api/v1/protocols/{id}/phases/{phaseId}" : {
+      "put" : {
+        "operationId" : "mark",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "path",
+          "name" : "phaseId",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/PhaseMark"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ProtocolView"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "protocol-controller" ]
+      }
+    },
     "/api/v1/quiz/attempts" : {
       "get" : {
         "operationId" : "list",
@@ -6420,7 +8383,7 @@
     },
     "/api/v1/videos" : {
       "get" : {
-        "operationId" : "list_4",
+        "operationId" : "list_5",
         "responses" : {
           "200" : {
             "content" : {

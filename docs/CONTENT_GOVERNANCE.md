@@ -14,6 +14,9 @@
 10. PDF de terceiro só abre no app quando o dono libera a leitura e registra o motivo (licença aberta ou autorização). Fechado, o app cita, não distribui.
 11. Vídeo só vai ao ar com origem, licença ou autorização e legenda em português (ou a marca de que não tem fala).
 12. Mapa e linha do tempo: toda ligação diz o que significa; relação cruzada, nota de conceito e evento só vão ao ar com fonte e página.
+13. Caso clínico e protocolo só vão ao ar com a revisão registrada: quem conferiu, quando e com quais páginas. Mudar o rascunho apaga a revisão. O banco recusa a publicação sem ela.
+14. Caso é fictício ou tirado de relato publicado e citado. Dado de paciente real não entra, nem sem nome.
+15. O que a fonte não diz não se completa: marca-se que ela não diz.
 
 Estados: rascunho, em revisão, aprovado, publicado, arquivado.
 
@@ -71,5 +74,36 @@ Em Administração → Vídeos: crie, envie o arquivo (MP4 ou WebM, até 100 MB)
 Em Administração → Mapas: crie um mapa ou uma linha do tempo. No mapa, cada ligação tem o que ela significa ("inerva", "é parte de"); marque "Na hierarquia" para as ligações de pai e filho, que organizam o mapa. Ligação fora da hierarquia é relação cruzada e precisa de fonte e página, como a nota de um conceito. Na linha do tempo, cada evento tem ano, título e fonte com página; o rótulo da data pode seguir a fonte ("década de 1950").
 
 "Gerar mapas de inervação" cria, em rascunho, um mapa por região a partir das fichas publicadas. Cada nervo é o texto da ficha; textos diferentes para o mesmo nervo ficam separados até você unir no rascunho.
+
+## Casos clínicos
+
+Em Administração → Casos: crie, diga de onde vem a história e monte as etapas.
+
+- **Fictício**: os dados da história ("pessoa de 30 anos") são marcados como inventados e aparecem assim para quem estuda. Tudo que não for dado inventado é afirmação e precisa de fonte e página.
+- **Relato publicado**: cite o relato, com a página. Toda informação cita a página dela; não há dado inventado.
+
+Cada etapa pode ter uma decisão. A rubrica é fixa e aparece para quem estuda:
+
+| Avaliação | Quando usar |
+|---|---|
+| Adequada | A fonte citada apoia esta escolha neste ponto do caso |
+| Parcialmente adequada | Faz sentido, mas é incompleta ou vem fora de hora, segundo a fonte |
+| Inadequada | A fonte não apoia esta escolha neste ponto do caso, ou a contraindica |
+
+Toda opção explica a avaliação e cita a página, inclusive as inadequadas.
+
+## Protocolos de exercícios
+
+Em Administração → Protocolos: escolha a diretriz, diga para que condição ela descreve o protocolo e a força da evidência, e monte as fases. Em cada exercício, inclua só os parâmetros que a fonte traz, cada um com a página. A tela mostra a quem estuda o que ficou sem registro.
+
+Use "Falta evidência, segundo a fonte" quando os autores apontam a lacuna, como a diretriz de reabilitação de LCA faz com volume, intensidade e critérios de progressão. Escreva a ressalva e cite a página. Não apresente como protocolo fechado o que a fonte apresenta como recomendação.
+
+Escreva com suas palavras. O app resume e cita; cada texto tem limite de 800 letras.
+
+## Revisão registrada
+
+Com o rascunho completo e salvo, a parte "Revisão" lista cada página citada, com tudo que ela sustenta. Abra a página ali mesmo (se o PDF foi enviado) ou no seu exemplar, compare e marque. Em caso clínico, confirme também que nada identifica uma pessoa real. "Registrar revisão" guarda seu nome, a data e as páginas. Só depois aparece "Publicar".
+
+As revisões de todas as versões ficam na página do caso ou do protocolo. Quem estuda vê a data e as páginas conferidas, sem o seu nome.
 
 Escalas de avaliação (como a amplitude de movimento por goniometria e a escala de força de Daniels) ainda não têm cartão: precisam de página citada numa fonte do acervo, e de um tipo de cartão de pergunta livre, que não existe ainda. Questão sobre escala segue a mesma regra: sem página citada, não entra.

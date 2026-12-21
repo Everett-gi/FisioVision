@@ -1,6 +1,6 @@
 package br.com.fisiovision.content.diagrams
 
-import br.com.fisiovision.content.questions.QuestionRef
+import br.com.fisiovision.content.QuestionRef
 import br.com.fisiovision.content.questions.QuestionState
 
 enum class DiagramKind { MAPA, LINHA_DO_TEMPO }

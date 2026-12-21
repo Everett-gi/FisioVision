@@ -73,6 +73,14 @@ export function HomePage() {
         <Link to="/mapas" search={{}}>
           mapas e linhas do tempo
         </Link>
+        , treinar o raciocínio com{' '}
+        <Link to="/casos" search={{}}>
+          casos clínicos
+        </Link>
+        , estudar{' '}
+        <Link to="/protocolos" search={{}}>
+          protocolos de exercícios
+        </Link>
         , explorar a anatomia em 3D, ler as fichas já revisadas e consultar o acervo e os PDFs liberados.
       </p>
     </div>

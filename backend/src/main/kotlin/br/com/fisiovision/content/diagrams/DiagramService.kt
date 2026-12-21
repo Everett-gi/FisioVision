@@ -2,13 +2,14 @@ package br.com.fisiovision.content.diagrams
 
 import br.com.fisiovision.audit.AuditAction
 import br.com.fisiovision.audit.AuditLog
+import br.com.fisiovision.content.QuestionRef
 import br.com.fisiovision.content.QuestionText
 import br.com.fisiovision.content.editorial.ContentKind
 import br.com.fisiovision.content.editorial.EditorialStore
 import br.com.fisiovision.content.editorial.VersionState
 import br.com.fisiovision.content.questions.Concepts
-import br.com.fisiovision.content.questions.QuestionRef
 import br.com.fisiovision.content.questions.QuestionState
+import br.com.fisiovision.content.questions.checkReference
 import br.com.fisiovision.platform.persistence.schema.tables.records.DiagramVersionRecord
 import br.com.fisiovision.platform.persistence.schema.tables.references.CONTENT_ITEM
 import br.com.fisiovision.platform.persistence.schema.tables.references.CONTENT_REFERENCE
@@ -63,7 +64,7 @@ class DiagramService(
             throw RuleException("TEMA_NAO_ENCONTRADO", "Este tema não existe.")
         }
         val body = DiagramRules.clean(kind, draft.body)
-        DiagramRules.refs(body).distinct().forEach(::checkReference)
+        DiagramRules.refs(body).distinct().forEach(editorial::checkReference)
         db.update(v).set(v.TITLE, title(draft.title)).set(
             v.DESCRIPTION,
             draft.description?.trim()?.take(2_000)?.ifEmpty {
@@ -297,21 +298,6 @@ class DiagramService(
             }
         }
         return DiagramBody(root = "raiz", nodes = nodes, edges = edges)
-    }
-
-    private fun checkReference(reference: QuestionRef) {
-        if (!editorial.sourceExists(reference.sourceId)) {
-            throw RuleException("FONTE_DESCONHECIDA", "A fonte ${reference.sourceId} não está no acervo.")
-        }
-        if (reference.pageStart < 1 || reference.pageEnd < reference.pageStart) {
-            throw RuleException(
-                "PAGINA_INVALIDA",
-                "Página inicial precisa ser 1 ou mais, e a final não pode vir antes dela.",
-            )
-        }
-        editorial.sourcePageCount(reference.sourceId)?.takeIf { reference.pageEnd > it }?.let {
-            throw RuleException("PAGINA_INVALIDA", "A fonte ${reference.sourceId} tem $it páginas.")
-        }
     }
 
     private fun insertVersion(id: String, number: Int, draft: DiagramDraft, actorId: String) {

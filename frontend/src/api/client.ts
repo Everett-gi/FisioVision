@@ -64,6 +64,33 @@ export type TimelineEvent = Schemas['TimelineEvent']
 export type NodeGroup = NonNullable<Schemas['MapNode']['group']>
 export type DiagramAdminView = Schemas['DiagramAdminView']
 export type DiagramSummary = Schemas['DiagramSummary']
+export type ClinicalKind = Schemas['ClinicalAdminView']['kind']
+export type ClinicalAdminView = Schemas['ClinicalAdminView']
+export type ClinicalVersion = Schemas['ClinicalVersionView']
+export type ClinicalBody = Schemas['ClinicalBody']
+export type ClinicalLinks = Schemas['ClinicalLinks']
+export type ClinicalExtras = Schemas['ClinicalExtras']
+export type ReviewSeal = Schemas['ReviewSeal']
+export type CitedText = Schemas['CitedText']
+export type CaseBody = Schemas['CaseBody']
+export type CaseStep = Schemas['CaseStep']
+export type CaseFact = Schemas['CaseFact']
+export type CaseOption = Schemas['CaseOption']
+export type CaseDecision = Schemas['CaseDecision']
+export type CaseStage = CaseStep['stage']
+export type ChoiceRating = NonNullable<CaseOption['rating']>
+export type CaseIntro = Schemas['CaseIntro']
+export type RunView = Schemas['RunView']
+export type RunStep = Schemas['RunStep']
+export type ChoiceTally = Schemas['ChoiceTally']
+export type Evidence = Schemas['Evidence']
+export type EvidenceLevel = NonNullable<Evidence['level']>
+export type ExerciseParameter = Schemas['ExerciseParameter']
+export type ParameterKind = ExerciseParameter['kind']
+export type ProtocolBody = Schemas['ProtocolBody']
+export type ProtocolPhase = Schemas['ProtocolPhase']
+export type ProtocolExercise = Schemas['ProtocolExercise']
+export type ProtocolView = Schemas['ProtocolView']
 
 export class ApiError extends Error {
   constructor(
@@ -314,6 +341,37 @@ export const diagramQuery = (id: string) =>
     staleTime,
     queryFn: async ({ signal }) =>
       unwrap(await api.GET('/api/v1/diagrams/{id}', { params: { path: { id } }, signal })),
+  })
+
+export const casesQuery = queryOptions({
+  queryKey: ['cases'],
+  queryFn: async ({ signal }) => unwrap(await api.GET('/api/v1/cases', { signal })),
+})
+
+export const caseQuery = (id: string) =>
+  queryOptions({
+    queryKey: ['cases', id],
+    queryFn: async ({ signal }) =>
+      unwrap(await api.GET('/api/v1/cases/{id}', { params: { path: { id } }, signal })),
+  })
+
+export const runQuery = (runId: string) =>
+  queryOptions({
+    queryKey: ['cases', 'run', runId],
+    queryFn: async ({ signal }) =>
+      unwrap(await api.GET('/api/v1/cases/runs/{runId}', { params: { path: { runId } }, signal })),
+  })
+
+export const protocolsQuery = queryOptions({
+  queryKey: ['protocols'],
+  queryFn: async ({ signal }) => unwrap(await api.GET('/api/v1/protocols', { signal })),
+})
+
+export const protocolQuery = (id: string) =>
+  queryOptions({
+    queryKey: ['protocols', id],
+    queryFn: async ({ signal }) =>
+      unwrap(await api.GET('/api/v1/protocols/{id}', { params: { path: { id } }, signal })),
   })
 
 export const modelUrl = (model: Model) => `/api/v1/anatomy/models/${model.id}/${model.version}.glb`
