@@ -32,7 +32,7 @@ class EditorialStore(private val db: DSLContext, private val json: JsonMapper, p
     @Transactional(readOnly = true)
     fun conceptExists(id: String) = db.fetchExists(ANATOMY_CONCEPT, ANATOMY_CONCEPT.ID.eq(id))
 
-    fun createItem(kind: ContentKind, conceptId: String, actorId: String): String {
+    fun createItem(kind: ContentKind, conceptId: String, actorId: String?): String {
         val id = UUID.randomUUID().toString()
         db.insertInto(CONTENT_ITEM)
             .set(CONTENT_ITEM.ID, id).set(CONTENT_ITEM.KIND, kind.name).set(CONTENT_ITEM.CONCEPT_ID, conceptId)
@@ -41,7 +41,7 @@ class EditorialStore(private val db: DSLContext, private val json: JsonMapper, p
         return id
     }
 
-    fun createVersion(itemId: String, draft: Draft, origin: VersionOrigin, actorId: String): Int {
+    fun createVersion(itemId: String, draft: Draft, origin: VersionOrigin, actorId: String?): Int {
         val number =
             (db.select(DSL.max(v.NUMBER)).from(v).where(v.ITEM_ID.eq(itemId)).fetchOne(0, Int::class.java) ?: 0) + 1
         db.insertInto(v)

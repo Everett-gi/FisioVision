@@ -70,6 +70,18 @@ class QuestionService(
         return view(id)!!
     }
 
+    /** Questão que vem com o app, sem autor: entra como rascunho, para o dono conferir. */
+    fun importDraft(id: String, draft: QuestionDraft) {
+        checkPlace(draft.conceptId, draft.taxonomyId)
+        draft.references.forEach(editorial::checkReference)
+        db.insertInto(q).set(q.ID, id).set(q.ORIGIN, QuestionOrigin.MANUAL.name).set(q.CREATED_AT, now()).execute()
+        insertVersion(
+            id, 1, draft.type, StoredQuestion(QuestionRules.clean(draft.type, draft.body)), draft.conceptId,
+            draft.taxonomyId, draft.difficulty, draft.references, actorId = null,
+        )
+        audit.record(AuditAction.QUESTAO_CRIADA, actorId = null, targetId = id, detail = "veio com o app")
+    }
+
     fun edit(id: String, draft: QuestionDraft, actorId: String): QuestionAdminView {
         val open = openVersion(require(id).id)
             ?: throw RuleException("ESTADO_ERRADO", "Só rascunho pode ser editado. Comece uma versão nova.")
@@ -297,7 +309,7 @@ class QuestionService(
             .and(filter.type?.let { v.TYPE.eq(it.name) } ?: DSL.trueCondition())
             .and(filter.difficulty?.let { v.DIFFICULTY.eq(it.name) } ?: DSL.trueCondition()),
     ).filter { question ->
-        (filter.regionId == null || question.regionId == filter.regionId) &&
+        (filter.regionId == null || (question.regionId ?: QuestionFilter.NO_REGION) == filter.regionId) &&
             (filter.topicId == null || filter.topicId in question.topicIds || filter.topicId == question.regionId) &&
             (filter.sourceId == null || question.sources.any { it.sourceId == filter.sourceId })
     }
@@ -497,7 +509,7 @@ class QuestionService(
         taxonomyId: String?,
         difficulty: Difficulty?,
         references: List<QuestionRef>,
-        actorId: String,
+        actorId: String?,
     ) {
         db.insertInto(v).set(v.QUESTION_ID, id).set(v.NUMBER, number).set(v.STATE, QuestionState.RASCUNHO.name)
             .set(v.TYPE, type.name).set(v.PAYLOAD, json.writeValueAsString(stored)).set(v.CONCEPT_ID, conceptId)

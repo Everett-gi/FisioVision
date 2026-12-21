@@ -43,6 +43,22 @@ class EditorialService(
         return store.item(itemId)!!
     }
 
+    /**
+     * Ficha que vem com o app, sem autor: entra como rascunho, para o dono conferir. Se a estrutura já tem
+     * ficha, a do dono fica e esta não entra.
+     */
+    fun importDraft(conceptId: String, draft: Draft): Boolean {
+        if (!store.conceptExists(conceptId)) {
+            throw NotFoundException("ESTRUTURA_NAO_ENCONTRADA", "Esta estrutura não existe no catálogo.")
+        }
+        if (store.itemForConcept(ContentKind.FICHA_ANATOMICA, conceptId) != null) return false
+        val clean = clean(ContentKind.FICHA_ANATOMICA, draft)
+        val itemId = store.createItem(ContentKind.FICHA_ANATOMICA, conceptId, actorId = null)
+        store.createVersion(itemId, clean, VersionOrigin.MANUAL, actorId = null)
+        audit.record(AuditAction.CONTEUDO_CRIADO, actorId = null, targetId = itemId, detail = "veio com o app")
+        return true
+    }
+
     /** Nova versão a partir da publicada. A publicada continua no ar até a nova ser publicada. */
     fun startRevision(itemId: String, actorId: String): ItemView {
         val item = require(itemId)

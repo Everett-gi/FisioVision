@@ -7,11 +7,14 @@ import br.com.fisiovision.content.clinical.ClinicalDraft
 import br.com.fisiovision.content.clinical.ClinicalImporter
 import br.com.fisiovision.content.clinical.ClinicalService
 import br.com.fisiovision.content.questions.QuestionState
+import br.com.fisiovision.content.shipped.ShippedDrafts
 import br.com.fisiovision.platform.FisioVisionProperties
 import org.assertj.core.api.Assertions.assertThat
+import org.jooq.DSLContext
 import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.io.TempDir
 import org.springframework.boot.DefaultApplicationArguments
+import org.springframework.transaction.support.TransactionTemplate
 import tools.jackson.databind.json.JsonMapper
 import java.nio.file.Files
 import java.nio.file.Path
@@ -22,6 +25,8 @@ class ClinicalImporterTest(
     private val shelf: ClinicalShelf,
     private val json: JsonMapper,
     private val properties: FisioVisionProperties,
+    private val db: DSLContext,
+    private val transactions: TransactionTemplate,
 ) : IntegrationTest() {
     private fun options() = listOf("ADEQUADA", "INADEQUADA").joinToString {
         """{"text": "opção $it", "rating": "$it", "feedback": "porque sim", "refs": [$REF]}"""
@@ -39,7 +44,8 @@ class ClinicalImporterTest(
         val ids = listOf("caso-demo-um", "caso-demo-dois")
         Files.createDirectories(dir.resolve("casos"))
         ids.forEach { Files.writeString(dir.resolve("casos/$it.json"), case(it)) }
-        val importer = ClinicalImporter(clinical, json, properties.copy(contentDir = dir))
+        val shipped = ShippedDrafts(db, properties.copy(contentDir = dir, contentDrafts = true), transactions, clock)
+        val importer = ClinicalImporter(clinical, json, shipped)
         importer.run(DefaultApplicationArguments())
         ids.forEach { id ->
             val view = clinical.view(id)!!

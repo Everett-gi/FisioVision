@@ -6,7 +6,7 @@ import css from '../study/Study.module.css'
 import { NeedsAccount } from '../study/StudyPage'
 import { Notice, Skeleton } from '../ui/parts'
 import q from './Quiz.module.css'
-import { MODE_LABELS, percent, score, TYPE_LABELS, when } from './words'
+import { MODE_LABELS, percent, score, TYPE_LABELS, WHOLE_BODY, when } from './words'
 
 export function QuizStatsPage() {
   return (
@@ -45,7 +45,7 @@ function Stats() {
 
 function Report({ stats }: { stats: QuizStats }) {
   const regions = useQuery(regionsQuery)
-  const regionName = (id: string) => regions.data?.find((r) => r.id === id)?.name ?? 'Sem região'
+  const regionName = (id: string) => regions.data?.find((r) => r.id === id)?.name ?? WHOLE_BODY.name
   if (stats.answered === 0) {
     return (
       <p className={css.empty}>

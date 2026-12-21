@@ -46,12 +46,17 @@ data class BankQuestion(
 )
 
 data class QuestionFilter(
+    /** Uma região, ou [NO_REGION] para o que vale para o corpo todo, como planos e eixos. */
     val regionId: String? = null,
     val topicId: String? = null,
     val type: QuestionType? = null,
     val difficulty: Difficulty? = null,
     val sourceId: String? = null,
-)
+) {
+    companion object {
+        const val NO_REGION = "sem-regiao"
+    }
+}
 
 /** Simulado publicado: título, tempo e a lista de questões na ordem do dono. */
 data class QuizPlan(

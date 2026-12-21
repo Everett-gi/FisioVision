@@ -1,0 +1,1321 @@
+[
+ {
+  "id": "ombro-nervo-do-deltoide",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que nervo inerva o deltoide?",
+  "choices": [
+   {
+    "text": "Radial",
+    "correct": false,
+    "explanation": "O radial inerva o tríceps braquial."
+   },
+   {
+    "text": "Musculocutâneo",
+    "correct": false,
+    "explanation": "O musculocutâneo inerva bíceps, braquial e coracobraquial."
+   },
+   {
+    "text": "Axilar",
+    "correct": true,
+    "explanation": "É o mesmo nervo do redondo menor."
+   },
+   {
+    "text": "Supraescapular",
+    "correct": false,
+    "explanation": "O supraescapular inerva o supraespinal e o infraespinal."
+   }
+  ],
+  "explanation": "O nervo axilar inerva o deltoide e o redondo menor.",
+  "conceptId": "muscles--deltoide",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 44
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 46
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 49
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 51
+   }
+  ]
+ },
+ {
+  "id": "ombro-nervos-da-cintura-escapular",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada músculo ao seu nervo.",
+  "pairs": [
+   {
+    "left": "Trapézio",
+    "right": "Nervo acessório"
+   },
+   {
+    "left": "Serrátil anterior",
+    "right": "Nervo torácico longo"
+   },
+   {
+    "left": "Latíssimo do dorso",
+    "right": "Nervo toracodorsal"
+   },
+   {
+    "left": "Romboides",
+    "right": "Nervo dorsal da escápula"
+   },
+   {
+    "left": "Supraespinal",
+    "right": "Nervo supraescapular"
+   }
+  ],
+  "explanation": "O nervo acessório é o XI par craniano e também inerva o esternocleidomastóideo.",
+  "taxonomyId": "membros-superiores--cintura-escapular",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 43
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 45
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 46
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 49
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 214
+   }
+  ]
+ },
+ {
+  "id": "ombro-tuberculo-maior",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais músculos se inserem no tubérculo maior do úmero?",
+  "choices": [
+   {
+    "text": "Supraespinal",
+    "correct": true,
+    "explanation": "Vem da fossa supraespinal."
+   },
+   {
+    "text": "Subescapular",
+    "correct": false,
+    "explanation": "Insere-se no tubérculo menor."
+   },
+   {
+    "text": "Infraespinal",
+    "correct": true,
+    "explanation": "Vem da fossa infraespinal."
+   },
+   {
+    "text": "Redondo menor",
+    "correct": true,
+    "explanation": "Vem da borda lateral da escápula."
+   },
+   {
+    "text": "Deltoide",
+    "correct": false,
+    "explanation": "Insere-se na tuberosidade do deltoide, mais abaixo."
+   }
+  ],
+  "explanation": "Três dos quatro músculos do manguito rotador chegam ao tubérculo maior.",
+  "conceptId": "skeleton--humerus",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 39
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 44
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 46
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 47
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "ombro-manguito-rotador",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais músculos formam o manguito rotador?",
+  "choices": [
+   {
+    "text": "Subescapular",
+    "correct": true,
+    "explanation": "É o único que se insere no tubérculo menor."
+   },
+   {
+    "text": "Redondo maior",
+    "correct": false,
+    "explanation": "É um músculo da escápula, mas não faz parte do manguito."
+   },
+   {
+    "text": "Supraespinal",
+    "correct": true,
+    "explanation": "Insere-se no tubérculo maior."
+   },
+   {
+    "text": "Infraespinal",
+    "correct": true,
+    "explanation": "Insere-se no tubérculo maior."
+   },
+   {
+    "text": "Redondo menor",
+    "correct": true,
+    "explanation": "Insere-se no tubérculo maior."
+   },
+   {
+    "text": "Deltoide",
+    "correct": false,
+    "explanation": "Move o ombro, mas não faz parte do manguito."
+   }
+  ],
+  "explanation": "São quatro: subescapular, supraespinal, infraespinal e redondo menor.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "ombro-insercao-do-subescapular",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Onde se insere o subescapular?",
+  "choices": [
+   {
+    "text": "Tubérculo maior do úmero",
+    "correct": false,
+    "explanation": "Ali se inserem supraespinal, infraespinal e redondo menor."
+   },
+   {
+    "text": "Tubérculo menor do úmero",
+    "correct": true,
+    "explanation": "É o músculo do manguito que chega a esse tubérculo."
+   },
+   {
+    "text": "Tuberosidade do deltoide",
+    "correct": false,
+    "explanation": "Ali se insere o deltoide."
+   },
+   {
+    "text": "Processo coracoide",
+    "correct": false,
+    "explanation": "Fica na escápula. Nele se prendem coracobraquial, cabeça curta do bíceps e peitoral menor."
+   }
+  ],
+  "explanation": "Ele sai da face anterior da escápula e chega ao tubérculo menor.",
+  "conceptId": "muscles--subescapular",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 39
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 44
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 47
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "ombro-protrai-e-roda-para-cima",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que músculo protrai a escápula e a roda para cima?",
+  "choices": [
+   {
+    "text": "Peitoral menor",
+    "correct": false,
+    "explanation": "Também protrai, mas roda para baixo."
+   },
+   {
+    "text": "Romboide maior",
+    "correct": false,
+    "explanation": "Retrai e roda para baixo."
+   },
+   {
+    "text": "Levantador da escápula",
+    "correct": false,
+    "explanation": "Eleva e roda para baixo."
+   },
+   {
+    "text": "Serrátil anterior",
+    "correct": true,
+    "explanation": "Faz as duas ações."
+   }
+  ],
+  "explanation": "O serrátil anterior vai das costelas à borda medial da escápula e a puxa para a frente.",
+  "conceptId": "muscles--serratil-anterior",
+  "taxonomyId": "membros-superiores--cintura-escapular",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 45
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 48
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 49
+   }
+  ]
+ },
+ {
+  "id": "ombro-fibras-do-trapezio",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada parte do trapézio à ação dela na escápula.",
+  "pairs": [
+   {
+    "left": "Fibras superiores",
+    "right": "Elevam"
+   },
+   {
+    "left": "Fibras médias",
+    "right": "Retraem"
+   },
+   {
+    "left": "Fibras inferiores",
+    "right": "Deprimem"
+   }
+  ],
+  "explanation": "A direção das fibras muda de cima para baixo, e a ação muda junto.",
+  "conceptId": "muscles--trapezio",
+  "taxonomyId": "membros-superiores--cintura-escapular",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 43
+   }
+  ]
+ },
+ {
+  "id": "ombro-fibras-do-deltoide",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada parte do deltoide à ação dela no ombro.",
+  "pairs": [
+   {
+    "left": "Fibras anteriores",
+    "right": "Flexão e rotação medial"
+   },
+   {
+    "left": "Fibras médias",
+    "right": "Abdução"
+   },
+   {
+    "left": "Fibras posteriores",
+    "right": "Extensão e rotação lateral"
+   }
+  ],
+  "explanation": "As fibras da frente e as de trás fazem ações opostas.",
+  "conceptId": "muscles--deltoide",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 44
+   }
+  ]
+ },
+ {
+  "id": "ombro-biceps-supina",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Além de flexionar o cotovelo, o bíceps braquial supina o antebraço.",
+  "statementTrue": true,
+  "explanation": "Ele se insere na tuberosidade do rádio e vira a palma para cima.",
+  "conceptId": "muscles--biceps-braquial",
+  "taxonomyId": "membros-superiores--braco",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 49
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "ombro-sulco-intertubercular",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Que tendão sobe pelo sulco intertubercular do úmero até a cavidade glenoidal? Diga o músculo e a cabeça.",
+  "accepted": [
+   "Cabeça longa do bíceps",
+   "Cabeça longa do bíceps braquial",
+   "Tendão da cabeça longa do bíceps",
+   "Tendão da cabeça longa do bíceps braquial",
+   "Bíceps, cabeça longa",
+   "Bíceps braquial, cabeça longa"
+  ],
+  "explanation": "É a cabeça longa do bíceps braquial, que se origina no tubérculo supraglenoidal da escápula.",
+  "conceptId": "muscles--biceps-braquial",
+  "taxonomyId": "membros-superiores--braco",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 39
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 49
+   }
+  ]
+ },
+ {
+  "id": "ombro-cabeca-longa-do-triceps",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Onde se origina a cabeça longa do tríceps?",
+  "choices": [
+   {
+    "text": "Tubérculo infraglenoidal da escápula",
+    "correct": true,
+    "explanation": "Fica logo abaixo da cavidade glenoidal."
+   },
+   {
+    "text": "Tubérculo supraglenoidal da escápula",
+    "correct": false,
+    "explanation": "Dali sai a cabeça longa do bíceps."
+   },
+   {
+    "text": "Processo coracoide da escápula",
+    "correct": false,
+    "explanation": "Dali saem a cabeça curta do bíceps e o coracobraquial."
+   },
+   {
+    "text": "Olécrano da ulna",
+    "correct": false,
+    "explanation": "É a inserção do tríceps, e não a origem."
+   }
+  ],
+  "explanation": "É a única cabeça do tríceps que sai da escápula. As outras duas saem do úmero.",
+  "conceptId": "muscles--triceps-braquial",
+  "taxonomyId": "membros-superiores--braco",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 37
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 49
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 51
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "ombro-processo-coracoide",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais músculos se prendem ao processo coracoide?",
+  "choices": [
+   {
+    "text": "Coracobraquial",
+    "correct": true,
+    "explanation": "O nome já junta coracoide e braço."
+   },
+   {
+    "text": "Peitoral maior",
+    "correct": false,
+    "explanation": "Vai da clavícula, do esterno e das cartilagens costais ao úmero."
+   },
+   {
+    "text": "Cabeça curta do bíceps",
+    "correct": true,
+    "explanation": "A cabeça longa sai de outro ponto, o tubérculo supraglenoidal."
+   },
+   {
+    "text": "Peitoral menor",
+    "correct": true,
+    "explanation": "É a inserção dele, vindo das costelas."
+   },
+   {
+    "text": "Subclávio",
+    "correct": false,
+    "explanation": "Vai da primeira costela à clavícula."
+   }
+  ],
+  "explanation": "O coracoide tem forma de gancho e é palpado abaixo do acrômio, medial à cabeça do úmero.",
+  "conceptId": "skeleton--scapula",
+  "taxonomyId": "membros-superiores--cintura-escapular",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 37
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 48
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "ombro-do-tronco-ao-braco",
+  "type": "ORDENACAO",
+  "stem": "Ordene os ossos que ligam o tronco ao braço, começando pelo tronco.",
+  "choices": [
+   {
+    "text": "Esterno",
+    "correct": false
+   },
+   {
+    "text": "Clavícula",
+    "correct": false
+   },
+   {
+    "text": "Escápula",
+    "correct": false
+   },
+   {
+    "text": "Úmero",
+    "correct": false
+   }
+  ],
+  "explanation": "A única ligação óssea entre o membro superior e o tronco é a articulação esternoclavicular.",
+  "conceptId": "skeleton--clavicle",
+  "taxonomyId": "membros-superiores--cintura-escapular",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 5
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 54
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 55
+   }
+  ]
+ },
+ {
+  "id": "ombro-rotadores-laterais",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que músculos são testados na rotação lateral do ombro?",
+  "choices": [
+   {
+    "text": "Subescapular e peitoral maior",
+    "correct": false,
+    "explanation": "Rodam medialmente."
+   },
+   {
+    "text": "Deltoide, fibras médias, e supraespinal",
+    "correct": false,
+    "explanation": "São testados na abdução."
+   },
+   {
+    "text": "Infraespinal e redondo menor",
+    "correct": true,
+    "explanation": "Rodam o úmero para fora."
+   },
+   {
+    "text": "Latíssimo do dorso e redondo maior",
+    "correct": false,
+    "explanation": "Rodam medialmente e são testados na extensão."
+   }
+  ],
+  "explanation": "Os dois se inserem no tubérculo maior do úmero.",
+  "conceptId": "muscles--infraespinal",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 39
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 43
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 46
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 47
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 48
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 5,
+    "to": 7
+   }
+  ]
+ },
+ {
+  "id": "ombro-rotadores-mediais",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais músculos rodam medialmente o ombro?",
+  "choices": [
+   {
+    "text": "Subescapular",
+    "correct": true,
+    "explanation": "É o rotador medial do manguito."
+   },
+   {
+    "text": "Infraespinal",
+    "correct": false,
+    "explanation": "Roda lateralmente."
+   },
+   {
+    "text": "Peitoral maior",
+    "correct": true,
+    "explanation": "Também aduz e flexiona."
+   },
+   {
+    "text": "Latíssimo do dorso",
+    "correct": true,
+    "explanation": "Também estende e aduz."
+   },
+   {
+    "text": "Redondo maior",
+    "correct": true,
+    "explanation": "Também aduz."
+   },
+   {
+    "text": "Redondo menor",
+    "correct": false,
+    "explanation": "Roda lateralmente."
+   }
+  ],
+  "explanation": "São vários e grandes. Os rotadores laterais são menos: infraespinal, redondo menor e as fibras posteriores do deltoide.",
+  "taxonomyId": "membros-superiores--movimentos-e-biomecanica",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 43
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 46
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 47
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 48
+   }
+  ]
+ },
+ {
+  "id": "ombro-graus-de-forca",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada grau de força da escala MRC ao que ele quer dizer.",
+  "pairs": [
+   {
+    "left": "Grau 0",
+    "right": "Nenhuma contração"
+   },
+   {
+    "left": "Grau 1",
+    "right": "Esboço de contração"
+   },
+   {
+    "left": "Grau 2",
+    "right": "Movimento só com a gravidade eliminada"
+   },
+   {
+    "left": "Grau 3",
+    "right": "Movimento contra a gravidade"
+   },
+   {
+    "left": "Grau 4",
+    "right": "Movimento contra a gravidade e resistência"
+   },
+   {
+    "left": "Grau 5",
+    "right": "Força normal"
+   }
+  ],
+  "explanation": "A gravidade separa o grau 2 do 3, e a resistência separa o 3 do 4.",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "ombro-grau-tres",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Sentada, a pessoa completa a abdução do ombro até 90°, mas não vence resistência nenhuma da sua mão. Qual é o grau de força?",
+  "choices": [
+   {
+    "text": "Grau 2",
+    "correct": false,
+    "explanation": "No grau 2, ela só completaria o movimento sem a gravidade, deitada."
+   },
+   {
+    "text": "Grau 3",
+    "correct": true,
+    "explanation": "Vence a gravidade e nada além dela."
+   },
+   {
+    "text": "Grau 4",
+    "correct": false,
+    "explanation": "No grau 4, ela venceria alguma resistência."
+   },
+   {
+    "text": "Grau 5",
+    "correct": false,
+    "explanation": "No grau 5, ela seguraria a resistência máxima."
+   }
+  ],
+  "explanation": "Completar o arco contra a gravidade, sem resistência, é o grau 3.",
+  "conceptId": "muscles--deltoide",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 2
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "ombro-teste-da-abducao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que músculos são testados na abdução do ombro?",
+  "choices": [
+   {
+    "text": "Fibras médias do deltoide e supraespinal",
+    "correct": true,
+    "explanation": "Os dois abduzem o ombro."
+   },
+   {
+    "text": "Fibras anteriores do deltoide e coracobraquial",
+    "correct": false,
+    "explanation": "São testados na flexão."
+   },
+   {
+    "text": "Latíssimo do dorso e redondo maior",
+    "correct": false,
+    "explanation": "São testados na extensão."
+   },
+   {
+    "text": "Infraespinal e redondo menor",
+    "correct": false,
+    "explanation": "São testados na rotação lateral."
+   }
+  ],
+  "explanation": "O artigo testa a abdução com o braço ao lado do corpo, subindo até 90°.",
+  "conceptId": "muscles--supraespinal",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 5
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 6
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "ombro-antebraco-no-teste-do-biceps",
+  "type": "ESCOLHA_UNICA",
+  "stem": "No teste de flexão do cotovelo, como fica o antebraço para avaliar o bíceps?",
+  "choices": [
+   {
+    "text": "Pronado",
+    "correct": false,
+    "explanation": "Em pronação, avalia-se o braquial."
+   },
+   {
+    "text": "Em posição neutra",
+    "correct": false,
+    "explanation": "Em posição neutra, avalia-se o braquiorradial."
+   },
+   {
+    "text": "Tanto faz a posição",
+    "correct": false,
+    "explanation": "Cada posição serve para um flexor diferente."
+   },
+   {
+    "text": "Supinado",
+    "correct": true,
+    "explanation": "O bíceps também é supinador."
+   }
+  ],
+  "explanation": "A posição do antebraço muda o flexor que se quer avaliar.",
+  "conceptId": "muscles--biceps-braquial",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "ombro-mao-nas-costas",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Em decúbito ventral, com a mão apoiada nas costas, a pessoa tenta tirar a mão das costas contra resistência. O que você testa?",
+  "choices": [
+   {
+    "text": "Serrátil anterior",
+    "correct": false,
+    "explanation": "É testado com a pessoa sentada e o braço a cerca de 130° de flexão."
+   },
+   {
+    "text": "Romboides maior e menor",
+    "correct": true,
+    "explanation": "Aduzem a escápula e a rodam para baixo."
+   },
+   {
+    "text": "Trapézio e levantador da escápula, na elevação",
+    "correct": false,
+    "explanation": "São testados com a pessoa sentada, encolhendo os ombros."
+   },
+   {
+    "text": "Fibras inferiores do trapézio",
+    "correct": false,
+    "explanation": "São testadas com o braço acima da cabeça, a cerca de 145° de abdução."
+   }
+  ],
+  "explanation": "A posição pede adução e rotação da escápula para baixo, que são ações dos romboides.",
+  "conceptId": "muscles--romboide-maior",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 3
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "ombro-escapula-alada",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "No teste do serrátil anterior, com o braço a cerca de 130° de flexão, é normal a escápula ficar alada.",
+  "statementTrue": false,
+  "explanation": "O normal é a escápula rodar para cima e abduzir sem ficar alada.",
+  "conceptId": "muscles--serratil-anterior",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "ombro-encolher-os-ombros",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Ao pedir que a pessoa encolha os ombros contra resistência, que movimento da escápula você testa?",
+  "accepted": [
+   "Elevação",
+   "Elevação da escápula",
+   "Elevação escapular"
+  ],
+  "explanation": "É a elevação, feita pelo trapézio e pelo levantador da escápula.",
+  "conceptId": "muscles--trapezio",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "ombro-locais-da-escapula",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada local da escápula ao músculo que se prende nele.",
+  "pairs": [
+   {
+    "left": "Ângulo superior",
+    "right": "Levantador da escápula"
+   },
+   {
+    "left": "Ângulo inferior",
+    "right": "Redondo maior"
+   },
+   {
+    "left": "Borda medial",
+    "right": "Romboides e serrátil anterior"
+   },
+   {
+    "left": "Borda lateral",
+    "right": "Redondo menor"
+   },
+   {
+    "left": "Fossa subescapular",
+    "right": "Subescapular"
+   }
+  ],
+  "explanation": "Conhecer a borda e o ângulo ajuda a achar o músculo na palpação.",
+  "conceptId": "skeleton--scapula",
+  "taxonomyId": "membros-superiores--cintura-escapular",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 35,
+    "to": 36
+   }
+  ]
+ },
+ {
+  "id": "ombro-primeira-costela-a-clavicula",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que músculo vai da primeira costela à face inferior da clavícula?",
+  "choices": [
+   {
+    "text": "Peitoral menor",
+    "correct": false,
+    "explanation": "Vai das costelas ao processo coracoide da escápula."
+   },
+   {
+    "text": "Serrátil anterior",
+    "correct": false,
+    "explanation": "Vai das costelas à borda medial da escápula."
+   },
+   {
+    "text": "Subclávio",
+    "correct": true,
+    "explanation": "Prende-se na face inferior da clavícula."
+   },
+   {
+    "text": "Esternocleidomastóideo",
+    "correct": false,
+    "explanation": "Vai do crânio ao esterno e à clavícula."
+   }
+  ],
+  "explanation": "O subclávio deprime a clavícula e a estabiliza durante o movimento.",
+  "conceptId": "muscles--subclavio",
+  "taxonomyId": "membros-superiores--cintura-escapular",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 48
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 49
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 214
+   }
+  ]
+ },
+ {
+  "id": "ombro-espaco-subacromial",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que passa sob o acrômio e pode ser comprimido quando o braço sobe?",
+  "choices": [
+   {
+    "text": "Tendão do supraespinal",
+    "correct": true,
+    "explanation": "Passa sob o acrômio a caminho do tubérculo maior."
+   },
+   {
+    "text": "Cabeça curta do bíceps",
+    "correct": false,
+    "explanation": "Sai do processo coracoide. Quem passa ali é a cabeça longa."
+   },
+   {
+    "text": "Bolsa subacromial",
+    "correct": true,
+    "explanation": "Fica nesse espaço, junto com os tendões."
+   },
+   {
+    "text": "Cabeça longa do bíceps",
+    "correct": true,
+    "explanation": "Passa ali a caminho do tubérculo supraglenoidal."
+   },
+   {
+    "text": "Veia cefálica",
+    "correct": false,
+    "explanation": "Corre no sulco deltopeitoral, na superfície."
+   }
+  ],
+  "explanation": "O espaço já é pequeno e diminui quando o braço vai acima da cabeça.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 49
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 56
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 60
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 61
+   }
+  ]
+ },
+ {
+  "id": "ombro-graus-de-entorse",
+  "type": "ORDENACAO",
+  "stem": "Ordene o que acontece com o ligamento na entorse, do grau 1 ao grau 3.",
+  "choices": [
+   {
+    "text": "As fibras são estiradas",
+    "correct": false
+   },
+   {
+    "text": "O ligamento se rompe em parte",
+    "correct": false
+   },
+   {
+    "text": "O ligamento se rompe por completo",
+    "correct": false
+   }
+  ],
+  "explanation": "Quanto maior o grau, maior a lesão das fibras. Vale para a entorse acromioclavicular e para as outras.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 59
+   }
+  ]
+ },
+ {
+  "id": "ombro-ligamento-acromioclavicular",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Depois de uma queda sobre o ombro, aparece uma deformidade entre a clavícula e o acrômio. Que ligamento une esses dois ossos?",
+  "choices": [
+   {
+    "text": "Coracoacromial",
+    "correct": false,
+    "explanation": "Une o processo coracoide ao acrômio, os dois na escápula."
+   },
+   {
+    "text": "Esternoclavicular",
+    "correct": false,
+    "explanation": "Fica na outra ponta da clavícula, junto ao esterno."
+   },
+   {
+    "text": "Costoclavicular",
+    "correct": false,
+    "explanation": "Une a clavícula à costela."
+   },
+   {
+    "text": "Acromioclavicular",
+    "correct": true,
+    "explanation": "Faz a ponte entre a clavícula e o acrômio."
+   }
+  ],
+  "explanation": "Queda sobre o ombro ou sobre a mão estendida pode causar entorse acromioclavicular.",
+  "conceptId": "skeleton--clavicle",
+  "taxonomyId": "membros-superiores--cintura-escapular",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 39
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 40
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 55
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 59
+   }
+  ]
+ },
+ {
+  "id": "ombro-slap",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na sigla SLAP, que estrutura do ombro está lesionada?",
+  "choices": [
+   {
+    "text": "O lábio glenoidal",
+    "correct": true,
+    "explanation": "A lesão fica na parte de cima do lábio."
+   },
+   {
+    "text": "A bolsa subacromial",
+    "correct": false,
+    "explanation": "Ela pode ser comprimida sob o acrômio, mas não é o que a sigla descreve."
+   },
+   {
+    "text": "O ligamento acromioclavicular",
+    "correct": false,
+    "explanation": "A lesão dele é a entorse acromioclavicular."
+   },
+   {
+    "text": "O tendão do supraespinal",
+    "correct": false,
+    "explanation": "Ele pode ser comprimido sob o acrômio, mas não é o que a sigla descreve."
+   }
+  ],
+  "explanation": "É a ruptura da parte superior do lábio glenoidal, de anterior a posterior. Pode vir de repetição ou de trauma.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 59
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 61
+   }
+  ]
+ },
+ {
+  "id": "ombro-nervo-dos-redondos",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "O deltoide e o redondo maior são inervados pelo mesmo nervo.",
+  "statementTrue": false,
+  "explanation": "O deltoide recebe o nervo axilar, e o redondo maior, o subescapular inferior. Quem divide o axilar com o deltoide é o redondo menor.",
+  "conceptId": "muscles--redondo-menor",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 44
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 46
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 47
+   }
+  ]
+ },
+ {
+  "id": "ombro-veia-cefalica",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Entre o deltoide e o peitoral maior há um sulco por onde corre a veia cefálica. Como ele se chama?",
+  "accepted": [
+   "Sulco deltopeitoral",
+   "Deltopeitoral",
+   "Sulco delto-peitoral"
+  ],
+  "explanation": "É o sulco deltopeitoral. A borda fica mais saliente quando a pessoa flexiona o ombro contra resistência.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 55,
+    "to": 56
+   }
+  ]
+ },
+ {
+  "id": "ombro-rodam-para-baixo",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais músculos rodam a escápula para baixo?",
+  "choices": [
+   {
+    "text": "Levantador da escápula",
+    "correct": true,
+    "explanation": "Também a eleva."
+   },
+   {
+    "text": "Serrátil anterior",
+    "correct": false,
+    "explanation": "Roda para cima e protrai."
+   },
+   {
+    "text": "Romboides",
+    "correct": true,
+    "explanation": "Também a retraem."
+   },
+   {
+    "text": "Peitoral menor",
+    "correct": true,
+    "explanation": "Também a deprime e protrai."
+   },
+   {
+    "text": "Supraespinal",
+    "correct": false,
+    "explanation": "Não move a escápula: abduz o ombro."
+   }
+  ],
+  "explanation": "Quem roda para cima é o serrátil anterior.",
+  "taxonomyId": "membros-superiores--movimentos-e-biomecanica",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 43
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 45
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 48
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 49
+   }
+  ]
+ },
+ {
+  "id": "ombro-insercao-do-braquial",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Onde se insere o braquial?",
+  "choices": [
+   {
+    "text": "Tuberosidade do rádio",
+    "correct": false,
+    "explanation": "É a inserção do bíceps."
+   },
+   {
+    "text": "Olécrano da ulna",
+    "correct": false,
+    "explanation": "É a inserção do tríceps."
+   },
+   {
+    "text": "Processo coronoide e tuberosidade da ulna",
+    "correct": true,
+    "explanation": "Fica na frente da ulna, perto do cotovelo."
+   },
+   {
+    "text": "Tuberosidade do deltoide",
+    "correct": false,
+    "explanation": "Fica no úmero e recebe o deltoide."
+   }
+  ],
+  "explanation": "O braquial se prende na ulna; o bíceps, no rádio.",
+  "conceptId": "muscles--braquial",
+  "taxonomyId": "membros-superiores--braco",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 44
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 49
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 50
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 51
+   }
+  ]
+ },
+ {
+  "id": "ombro-nervo-musculocutaneo",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Bíceps braquial, braquial e coracobraquial são inervados pelo nervo musculocutâneo.",
+  "statementTrue": true,
+  "explanation": "O tríceps, na parte de trás do braço, é inervado pelo nervo radial.",
+  "taxonomyId": "membros-superiores--braco",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 49,
+    "to": 51
+   }
+  ]
+ }
+]

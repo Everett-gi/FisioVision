@@ -18,6 +18,9 @@ export const TYPE_LABELS: Record<QuestionType, string> = {
   RESPOSTA_CURTA: 'Resposta curta',
 }
 
+/** Questão que não é de uma região só, como planos e eixos. O `id` é o que o servidor usa. */
+export const WHOLE_BODY = { id: 'sem-regiao', name: 'Corpo todo' }
+
 /** O que a pessoa faz em cada tipo, dito antes das alternativas. */
 export const TYPE_HINTS: Record<QuestionType, string> = {
   ESCOLHA_UNICA: 'Escolha uma alternativa.',
