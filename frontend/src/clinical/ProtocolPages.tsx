@@ -89,7 +89,7 @@ function ProtocolList() {
               <p className={formCss.hint}>Fonte: {sourceTitle(p.guidelineId)}</p>
             )}
             {p.limitedEvidence && (
-              <p className={css.evidence} data-limited="true">
+              <p className={css.evidence} data-caution="true">
                 <TriangleAlert size={16} aria-hidden="true" /> <span>Evidência limitada</span>
               </p>
             )}

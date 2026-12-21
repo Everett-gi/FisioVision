@@ -72,7 +72,7 @@ data class CaseBody(
 
 /**
  * Força da evidência, como a fonte classifica. LACUNA: a fonte diz que falta evidência. NAO_INFORMADA: a fonte
- * não classifica. Só ALTA e MODERADA aparecem sem alerta.
+ * não classifica, o que a tela diz com essas palavras; não conta como limitada, porque a fonte não afirmou isso.
  */
 enum class EvidenceLevel(val limited: Boolean) {
     ALTA(false),
@@ -81,7 +81,7 @@ enum class EvidenceLevel(val limited: Boolean) {
     CONFLITANTE(true),
     OPINIAO(true),
     LACUNA(true),
-    NAO_INFORMADA(true),
+    NAO_INFORMADA(false),
 }
 
 /** `grade` é o grau com as palavras da fonte ("grau B", "certeza muito baixa"). */

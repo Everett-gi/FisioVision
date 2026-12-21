@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { CaseBody, ProtocolExercise } from '../api/client'
-import { byKind, EVIDENCES, limited, missingDose, openSteps, size, tallyWords } from './words'
+import { byKind, EVIDENCES, missingDose, needsCaution, openSteps, size, tallyWords } from './words'
 
 const exercise = (...kinds: ProtocolExercise['parameters'][number]['kind'][]): ProtocolExercise => ({
   id: 'exercicio-1',
@@ -19,8 +19,8 @@ describe('palavras da prática clínica', () => {
   })
 
   it('só evidência alta ou moderada fica sem alerta', () => {
-    expect(EVIDENCES.filter((level) => !limited(level))).toEqual(['ALTA', 'MODERADA'])
-    expect(limited(null)).toBe(true)
+    expect(EVIDENCES.filter((level) => !needsCaution(level))).toEqual(['ALTA', 'MODERADA'])
+    expect(needsCaution(null)).toBe(true)
   })
 
   it('diz o que falta na dose, e duração vale por repetição', () => {

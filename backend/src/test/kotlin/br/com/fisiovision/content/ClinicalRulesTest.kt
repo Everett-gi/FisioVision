@@ -133,6 +133,16 @@ class ClinicalRulesTest {
     }
 
     @Test
+    fun `evidência só é limitada quando a fonte diz, e não quando ela não classifica`() {
+        assertThat(EvidenceLevel.entries.filter { it.limited }).containsExactly(
+            EvidenceLevel.BAIXA,
+            EvidenceLevel.CONFLITANTE,
+            EvidenceLevel.OPINIAO,
+            EvidenceLevel.LACUNA,
+        )
+    }
+
+    @Test
     fun `texto longo é cortado, porque o app resume e cita`() {
         val long = protocol.copy(condition = CitedText("a".repeat(5_000), listOf(ref)))
         val cleaned = ClinicalRules.clean(ClinicalKind.PROTOCOLO, ClinicalBody(protocol = long))

@@ -71,8 +71,8 @@ export const EVIDENCE_LABELS: Record<EvidenceLevel, string> = {
 
 export const EVIDENCES = Object.keys(EVIDENCE_LABELS) as EvidenceLevel[]
 
-/** A mesma regra do servidor: só evidência alta ou moderada aparece sem alerta. */
-export const limited = (level?: EvidenceLevel | null) => level !== 'ALTA' && level !== 'MODERADA'
+/** Só evidência alta ou moderada aparece sem alerta. A que a fonte não classifica também pede atenção. */
+export const needsCaution = (level?: EvidenceLevel | null) => level !== 'ALTA' && level !== 'MODERADA'
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`
 

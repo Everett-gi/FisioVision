@@ -15,7 +15,7 @@ import { pages } from '../study/words'
 import { FormError, formCss } from '../ui/forms'
 import { Citation, ConceptName } from '../ui/parts'
 import css from './Clinical.module.css'
-import { EVIDENCE_LABELS, limited } from './words'
+import { EVIDENCE_LABELS, needsCaution } from './words'
 
 /** Aviso fixo de todo caso e protocolo. O texto vem do servidor, e não há botão para fechar. */
 export function EducationalNotice({ text }: { text: string }) {
@@ -56,13 +56,13 @@ export function CitedList({ items }: { items: CitedText[] }) {
   )
 }
 
-/** Força da evidência em texto, com o grau da fonte. Evidência limitada ganha destaque, sem depender da cor. */
+/** Força da evidência em texto, com o grau da fonte. A que pede atenção ganha destaque, sem depender da cor. */
 export function EvidenceNote({ evidence }: { evidence: Evidence }) {
   if (!evidence.level) return null
-  const weak = limited(evidence.level)
+  const caution = needsCaution(evidence.level)
   return (
-    <p className={css.evidence} data-limited={weak}>
-      {weak && <TriangleAlert size={16} aria-hidden="true" />}
+    <p className={css.evidence} data-caution={caution}>
+      {caution && <TriangleAlert size={16} aria-hidden="true" />}
       <span>
         <strong>{EVIDENCE_LABELS[evidence.level]}</strong>
         {evidence.grade && ` (${evidence.grade})`}
