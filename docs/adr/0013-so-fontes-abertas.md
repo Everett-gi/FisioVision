@@ -26,6 +26,8 @@ Levantamento de 21/12/2026:
 | Casos clínicos (`content/casos`) | Joelho cita a diretriz de LCA (CC BY-NC). Tornozelo, lombar e ombro citam diretrizes da JOSPT sem licença aberta | Os quatro trocam de fonte ou saem |
 | Testes automáticos | Usam as aulas e o guia como fonte de exemplo | Uma fonte de teste própria |
 
+Feito no mesmo dia: as fontes, os casos e os testes foram trocados, e o banco no ar tem uma tela para apagar o que não serve (Administração → Fontes). Os nomes em português do laboratório, que citavam as aulas, passaram a citar a lista de termos do Z-Anatomy; os nomes não mudaram.
+
 Os PDFs em `Fontes/` continuam fora do git e não vão para o app.
 
 **O laboratório 3D não muda**, por decisão do dono: os modelos e o catálogo vêm do Z-Anatomy e do BodyParts3D, com licença CC BY-SA.
@@ -33,4 +35,5 @@ Os PDFs em `Fontes/` continuam fora do git e não vão para o app.
 ## Consequências
 
 - O conteúdo cresce mais devagar: cada fonte nova precisa de licença conferida antes de entrar.
+- A licença vale para a versão que a traz escrita. Obra que muda de licença, como o livro de anatomia da OpenStax (a edição atual é CC BY-NC-SA) e o Z-Anatomy (NC a partir de 2027), só serve na versão antiga, com a cópia que mostra a licença guardada.
 - Fica mais fácil distribuir o APK e abrir o app para mais gente sem pedir autorização a ninguém.

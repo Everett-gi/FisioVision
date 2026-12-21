@@ -2,9 +2,9 @@
 
 ## Regras
 
-1. Nada acadêmico entra sem fonte e página. Para nomes anatômicos o banco já impede.
+1. Nada acadêmico entra sem fonte e página. Para nomes anatômicos o banco já impede. A fonte tem licença CC0, domínio público, CC BY ou CC BY-SA, escrita na obra ([ADR-0013](adr/0013-so-fontes-abertas.md)).
 2. Texto gerado por IA não é fonte.
-3. Ficha nova, escrita à mão ou extraída do PDF, fica "a conferir" e não aparece para quem estuda.
+3. Ficha nova, escrita na tela ou vinda com o app, fica "a conferir" e não aparece para quem estuda.
 4. Só o dono do app publica, depois de conferir cada campo com a página da fonte (ADR-0008). Publicar sem fonte e página em todo campo preenchido é recusado.
 5. Editar o que está no ar cria versão nova; a anterior fica no ar até a nova ser publicada. Reimportar o catálogo não desfaz nome conferido.
 6. Conteúdo de demonstração leva a marca `DEMO — NÃO É CONTEÚDO ACADÊMICO VALIDADO`. Hoje não há nenhum.
@@ -22,21 +22,25 @@ Estados: rascunho, em revisão, aprovado, publicado, arquivado.
 
 ## Como os nomes em português foram obtidos
 
-A lista em `tools/anatomia/termos-pt.tsv` propõe a tradução de cada estrutura do modelo. O programa `localizar_termos.py` procura o termo nos PDFs e só aceita se achar, guardando a página em que ele é mais bem tratado. Osso é buscado só no capítulo de ossos do guia, porque "trapézio" também é músculo.
+A lista em `tools/anatomia/termos-pt.tsv` traz a tradução do projeto para cada estrutura do modelo e o número do termo na Terminologia Anatomica (TA2). O número foi conferido na lista aberta do Z-Anatomy, que traz o termo em latim, inglês e português. No app, a citação aparece como "item 2464", não como página.
 
 Resultado: 161 conceitos com citação e 562 sem, que mostram o nome em latim.
 
-O programa garante que o termo está na página. Não garante que a correspondência com a malha 3D está certa, e por isso os 161 aguardam revisão humana. Numeração de costelas, vértebras, metacarpos e metatarsos cita a página que descreve o conjunto.
+A citação garante qual é a estrutura. A grafia é do projeto e às vezes difere da lista, que deixa parte dos nomes em latim ("Adutor brevis") ou usa outra forma ("Músculo grande dorsal" para o latíssimo do dorso). Costela, vértebra, metacarpo e metatarso sem termo próprio na TA2 citam o termo do grupo. Os 161 aguardam a sua conferência.
 
-A região de cada músculo segue o agrupamento das aulas. Por isso o trapézio está em tronco, e não em cabeça e pescoço. Quem revisar pode discordar.
+A região de cada músculo é agrupamento do projeto, para estudo. Por isso o trapézio está em tronco, e não em cabeça e pescoço. Quem revisar pode discordar.
 
 ## Incluir uma fonte
 
 Em Administração → Fontes: "Nova fonte", preencha os dados e envie o PDF. O arquivo é conferido, lido página a página e guardado cifrado.
 
-Para fonte de aula com músculos descritos em "Origem:", "Inserção:", "Ação:" e "Inervação:", use "Extrair rascunhos de ficha". Cada rascunho cita a página de onde saiu. Página com dois músculos vira rascunho vazio, para preencher à mão.
+`content/fontes.json` é só a carga inicial: depois dela, o que vale é o que foi editado na tela. Um teste recusa fonte sem licença que sirva nesse arquivo.
 
-`content/fontes.json` é só a carga inicial: depois dela, o que vale é o que foi editado na tela. Ela registra o hash dos PDFs do acervo sem guardar o arquivo; enviar o mesmo PDF pela tela completa esse registro, e as citações continuam valendo.
+## Tirar fonte sem licença
+
+Administração → Fontes mostra, no alto, "Fontes que não servem": as que não têm licença que deixe adaptar e vender. Cada uma diz o que ainda a segura. O botão apaga só as que nada segura, com o PDF guardado no servidor, os destaques de quem estudou nele e o rascunho de caso que veio com o app e ninguém editou. O banco é copiado antes.
+
+O que você publicou ou escreveu nunca é apagado: troque a fonte ali, ou descarte o rascunho, e volte. Uma versão antiga de conteúdo já publicado também segura a fonte.
 
 ## Cartões
 
@@ -62,8 +66,6 @@ Simulado (Administração → Simulados) é uma lista fixa de questões publicad
 ## Leitura de PDF
 
 Em Administração → Fontes, abra a fonte e use "Leitura no app". Liberar pede o motivo: a licença (por exemplo, CC BY 4.0) ou a autorização por escrito de quem tem o direito, com data. O motivo aparece no acervo para quem lê. Fechar a leitura tira o PDF do app na hora; as marcações das pessoas ficam guardadas.
-
-Hoje nenhuma fonte do acervo tem licença aberta. As aulas 4 a 7 dependem da autorização do docente.
 
 ## Vídeos
 

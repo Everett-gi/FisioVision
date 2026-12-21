@@ -63,6 +63,7 @@ test('o dono escreve, confere e publica, e a ficha aparece no laboratório', asy
   await expect(ficha).toContainText('Versão 1, publicada em')
 
   await owner.getByRole('button', { name: 'Tirar do ar' }).click()
+  await expect(owner.getByRole('button', { name: 'Tirar do ar' })).toHaveCount(0)
   await student.reload()
   await expect(student.getByText('Ainda não há ficha revisada para esta estrutura.')).toBeVisible()
 })
@@ -76,7 +77,10 @@ test('envio de PDF guarda o arquivo e recusa o que não é PDF', async ({ page }
   await page.getByLabel('Título').fill(`DEMO ${id}`)
   await page.getByRole('button', { name: 'Salvar fonte' }).click()
 
-  const row = page.getByRole('listitem').filter({ hasText: `DEMO ${id}` })
+  const row = page
+    .getByRole('list', { name: 'Fontes cadastradas' })
+    .getByRole('listitem')
+    .filter({ hasText: `DEMO ${id}` })
   await expect(row).toContainText('PDF não enviado')
   await row.getByRole('button', { name: 'Editar e enviar PDF' }).click()
   await row
@@ -99,4 +103,23 @@ test('quem estuda não entra na administração de conteúdo', async ({ page }) 
   await expect(page.getByRole('link', { name: 'Administração' })).toHaveCount(0)
   await page.goto('/admin/conteudo')
   await expect(page.getByText('Sua conta não tem acesso a esta área.')).toBeVisible()
+})
+
+test('fonte sem licença aparece na lista das que não servem, e apagar pede confirmação', async ({ page }) => {
+  const id = `demo-fechada-${Date.now()}`
+  await login(page, 'admin@exemplo.test')
+  await page.goto('/admin/fontes')
+  await page.getByRole('button', { name: 'Nova fonte' }).click()
+  await page.getByLabel('Identificador').fill(id)
+  await page.getByLabel('Título').fill(`DEMO ${id}`)
+  await page.getByRole('button', { name: 'Salvar fonte' }).click()
+
+  const closed = page.getByRole('region', { name: 'Fontes que não servem' })
+  await expect(closed.getByRole('listitem').filter({ hasText: `DEMO ${id}` })).toBeVisible()
+  await expect(closed.getByRole('listitem').filter({ hasText: 'Z-Anatomy' })).toHaveCount(0)
+  await closed.getByRole('button', { name: /^Apagar \d+ fontes? sem uso$/ }).click()
+  await expect(closed.getByText('O banco é copiado antes.')).toBeVisible()
+  // Apagar de verdade levaria as fontes dos outros testes que rodam ao mesmo tempo: isso é do teste do backend.
+  await closed.getByRole('button', { name: 'Cancelar' }).click()
+  await expect(closed.getByRole('button', { name: 'Apagar agora' })).toHaveCount(0)
 })

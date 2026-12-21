@@ -111,7 +111,7 @@ class StudyFlowTest(
         val item = publishFicha(
             owner,
             "muscles--supraespinal",
-            "aula-6-morfofisiologia",
+            "demo-superior",
             40,
             mapOf("origem" to "origem de teste", "insercao" to "inserção de teste"),
         )
@@ -153,7 +153,7 @@ class StudyFlowTest(
         val item = publishFicha(
             owner,
             "muscles--biceps-braquial",
-            "aula-6-morfofisiologia",
+            "demo-superior",
             37,
             mapOf("origem" to "origem de teste", "insercao" to "inserção de teste", "observacao" to "nota de teste"),
         )
@@ -177,7 +177,7 @@ class StudyFlowTest(
         assertThat(card["card"]["question"].asString()).startsWith("Qual é a")
         assertThat(card["card"]["answer"].asString()).endsWith("de teste")
         assertThat(card["card"]["sources"][0]["pageStart"].asInt()).isEqualTo(37)
-        assertThat(card["card"]["sources"][0]["title"].asString()).contains("aula 6")
+        assertThat(card["card"]["sources"][0]["title"].asString()).contains("membro superior")
         assertThat(card["due"]["kind"].asString()).isEqualTo("NOVO")
         assertThat(card["ordinal"].asInt()).isEqualTo(1)
         // Errei: 1 min; Difícil: entre os dois passos; Bom: 10 min; Fácil: dias, espalhados pelo fuzz.
@@ -191,7 +191,7 @@ class StudyFlowTest(
     fun `a mesma resposta enviada duas vezes conta uma, e a segunda aba é recusada`() {
         val owner = owner()
         val item =
-            publishFicha(owner, "muscles--adutor-longo", "aula-7-morfofisiologia", 11, mapOf("acao" to "ação de teste"))
+            publishFicha(owner, "muscles--adutor-longo", "demo-inferior", 11, mapOf("acao" to "ação de teste"))
         owner.post("$admin/cards/publish", mapOf("ids" to cardsOf(owner, item).map { it["id"].asString() }))
         val student = student()
         val card = next(student)
@@ -230,7 +230,7 @@ class StudyFlowTest(
             publishFicha(
                 owner,
                 "muscles--adutor-curto",
-                "aula-7-morfofisiologia",
+                "demo-inferior",
                 12,
                 mapOf("origem" to "origem de teste"),
             )
@@ -250,7 +250,7 @@ class StudyFlowTest(
         val item = publishFicha(
             owner,
             "muscles--biceps-femoral",
-            "aula-7-morfofisiologia",
+            "demo-inferior",
             17,
             mapOf("origem" to "origem de teste", "acao" to "ação de teste"),
         )
@@ -298,7 +298,7 @@ class StudyFlowTest(
     fun `corrigir a ficha mantém o progresso, mudança de conteúdo recomeça o cartão sem apagar o histórico`() {
         val owner = owner()
         val concept = "muscles--adutor-magno"
-        val item = publishFicha(owner, concept, "aula-7-morfofisiologia", 13, mapOf("inervacao" to "nervo de teste"))
+        val item = publishFicha(owner, concept, "demo-inferior", 13, mapOf("inervacao" to "nervo de teste"))
         owner.post("$admin/cards/publish", mapOf("ids" to cardsOf(owner, item).map { it["id"].asString() }))
         val student = student()
         val first = next(student)
@@ -306,13 +306,13 @@ class StudyFlowTest(
         val due = next(student)
         assertThat(due["card"].isNull).isTrue()
 
-        publishFicha(owner, concept, "aula-7-morfofisiologia", 13, mapOf("inervacao" to "nervo de teste, com vírgula"))
+        publishFicha(owner, concept, "demo-inferior", 13, mapOf("inervacao" to "nervo de teste, com vírgula"))
         assertThat(next(student)["card"].isNull).isTrue()
 
         publishFicha(
             owner,
             concept,
-            "aula-7-morfofisiologia",
+            "demo-inferior",
             13,
             mapOf("inervacao" to "outro nervo de teste"),
             contentChange = true,
@@ -335,7 +335,7 @@ class StudyFlowTest(
     fun `ficha arquivada tira o cartão do estudo, e o histórico continua`() {
         val owner = owner()
         val item =
-            publishFicha(owner, "muscles--deltoide", "aula-6-morfofisiologia", 28, mapOf("acao" to "ação de teste"))
+            publishFicha(owner, "muscles--deltoide", "demo-superior", 28, mapOf("acao" to "ação de teste"))
         owner.post("$admin/cards/publish", mapOf("ids" to cardsOf(owner, item).map { it["id"].asString() }))
         val student = student()
         answer(student, next(student), "BOM")
@@ -357,7 +357,7 @@ class StudyFlowTest(
         val item = publishFicha(
             owner,
             "muscles--gracil",
-            "aula-7-morfofisiologia",
+            "demo-inferior",
             15,
             mapOf(
                 "origem" to "a de teste",
@@ -397,7 +397,7 @@ class StudyFlowTest(
             publishFicha(
                 owner,
                 "muscles--semitendineo",
-                "aula-7-morfofisiologia",
+                "demo-inferior",
                 18,
                 mapOf("origem" to "origem de teste"),
             )

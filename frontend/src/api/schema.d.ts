@@ -356,6 +356,22 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/admin/content/sources/closed": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["closedSources"];
+        put?: never;
+        post?: never;
+        delete: operations["deleteClosedSources"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/admin/content/sources/{id}": {
         parameters: {
             query?: never;
@@ -366,22 +382,6 @@ export interface paths {
         get?: never;
         put: operations["updateSource"];
         post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/admin/content/sources/{id}/extract-fichas": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["extract"];
         delete?: never;
         options?: never;
         head?: never;
@@ -2042,7 +2042,7 @@ export interface components {
         };
         AuditEventView: {
             /** @enum {string} */
-            action: "CONTA_CRIADA" | "EMAIL_CONFIRMADO" | "EMAIL_TROCADO" | "LOGIN" | "LOGOUT" | "SESSAO_ENCERRADA" | "REFRESH_REUTILIZADO" | "SENHA_TROCADA" | "SENHA_REDEFINIDA" | "PROVEDOR_VINCULADO" | "PROVEDOR_DESVINCULADO" | "DADOS_EXPORTADOS" | "CONTA_EXCLUIDA" | "PAPEIS_ALTERADOS" | "CONTA_BLOQUEADA" | "CONTA_REATIVADA" | "AUDITORIA_CONSULTADA" | "FONTE_CRIADA" | "FONTE_ALTERADA" | "ARQUIVO_ENVIADO" | "RASCUNHOS_EXTRAIDOS" | "CONTEUDO_CRIADO" | "CONTEUDO_EDITADO" | "CONTEUDO_ENVIADO" | "CONTEUDO_DEVOLVIDO" | "CONTEUDO_APROVADO" | "CONTEUDO_PUBLICADO" | "CONTEUDO_ARQUIVADO" | "CONTEUDO_DESCARTADO" | "CARTOES_GERADOS" | "CARTAO_PUBLICADO" | "CARTAO_ARQUIVADO" | "QUESTAO_CRIADA" | "QUESTAO_EDITADA" | "QUESTAO_PUBLICADA" | "QUESTAO_ARQUIVADA" | "QUESTAO_DESCARTADA" | "QUESTOES_GERADAS" | "SIMULADO_CRIADO" | "SIMULADO_EDITADO" | "SIMULADO_PUBLICADO" | "SIMULADO_ARQUIVADO" | "VIDEO_CRIADO" | "VIDEO_EDITADO" | "VIDEO_ENVIADO" | "VIDEO_PUBLICADO" | "VIDEO_ARQUIVADO" | "DIAGRAMA_CRIADO" | "DIAGRAMA_EDITADO" | "DIAGRAMA_PUBLICADO" | "DIAGRAMA_ARQUIVADO" | "CLINICO_CRIADO" | "CLINICO_EDITADO" | "CLINICO_REVISADO" | "CLINICO_PUBLICADO" | "CLINICO_ARQUIVADO" | "PLANO_ALTERADO";
+            action: "CONTA_CRIADA" | "EMAIL_CONFIRMADO" | "EMAIL_TROCADO" | "LOGIN" | "LOGOUT" | "SESSAO_ENCERRADA" | "REFRESH_REUTILIZADO" | "SENHA_TROCADA" | "SENHA_REDEFINIDA" | "PROVEDOR_VINCULADO" | "PROVEDOR_DESVINCULADO" | "DADOS_EXPORTADOS" | "CONTA_EXCLUIDA" | "PAPEIS_ALTERADOS" | "CONTA_BLOQUEADA" | "CONTA_REATIVADA" | "AUDITORIA_CONSULTADA" | "FONTE_CRIADA" | "FONTE_ALTERADA" | "FONTE_EXCLUIDA" | "ARQUIVO_ENVIADO" | "RASCUNHOS_EXTRAIDOS" | "CONTEUDO_CRIADO" | "CONTEUDO_EDITADO" | "CONTEUDO_ENVIADO" | "CONTEUDO_DEVOLVIDO" | "CONTEUDO_APROVADO" | "CONTEUDO_PUBLICADO" | "CONTEUDO_ARQUIVADO" | "CONTEUDO_DESCARTADO" | "CARTOES_GERADOS" | "CARTAO_PUBLICADO" | "CARTAO_ARQUIVADO" | "QUESTAO_CRIADA" | "QUESTAO_EDITADA" | "QUESTAO_PUBLICADA" | "QUESTAO_ARQUIVADA" | "QUESTAO_DESCARTADA" | "QUESTOES_GERADAS" | "SIMULADO_CRIADO" | "SIMULADO_EDITADO" | "SIMULADO_PUBLICADO" | "SIMULADO_ARQUIVADO" | "VIDEO_CRIADO" | "VIDEO_EDITADO" | "VIDEO_ENVIADO" | "VIDEO_PUBLICADO" | "VIDEO_ARQUIVADO" | "DIAGRAMA_CRIADO" | "DIAGRAMA_EDITADO" | "DIAGRAMA_PUBLICADO" | "DIAGRAMA_ARQUIVADO" | "CLINICO_CRIADO" | "CLINICO_EDITADO" | "CLINICO_REVISADO" | "CLINICO_PUBLICADO" | "CLINICO_ARQUIVADO" | "PLANO_ALTERADO";
             actorId?: string | null;
             at: string;
             detail?: string | null;
@@ -2328,6 +2328,16 @@ export interface components {
             title: string;
             updatedAt: string;
         };
+        ClosedSource: {
+            fileStored: boolean;
+            id: string;
+            license?: string | null;
+            /** Format: int32 */
+            marks: number;
+            shippedDrafts: string[];
+            title: string;
+            uses: string[];
+        };
         ConfirmEmailRequest: {
             password: string;
             token: string;
@@ -2464,13 +2474,6 @@ export interface components {
             kind: "POSICAO" | "EXECUCAO" | "SERIES" | "REPETICOES" | "DURACAO" | "FREQUENCIA" | "DESCANSO" | "CARGA" | "PROGRESSAO" | "REGRESSAO" | "EQUIPAMENTO" | "ERRO_COMUM";
             refs?: components["schemas"]["QuestionRef"][];
             text: string;
-        };
-        ExtractionReport: {
-            /** Format: int32 */
-            alreadyHadFicha: number;
-            /** Format: int32 */
-            created: number;
-            needsManualWork: string[];
         };
         FavoriteRequest: {
             favorite: boolean;
@@ -4118,6 +4121,46 @@ export interface operations {
             };
         };
     };
+    closedSources: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ClosedSource"][];
+                };
+            };
+        };
+    };
+    deleteClosedSources: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ClosedSource"][];
+                };
+            };
+        };
+    };
     updateSource: {
         parameters: {
             query?: never;
@@ -4139,28 +4182,6 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content?: never;
-            };
-        };
-    };
-    extract: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "*/*": components["schemas"]["ExtractionReport"];
-                };
             };
         };
     };

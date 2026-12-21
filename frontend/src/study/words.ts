@@ -16,7 +16,7 @@ export const RATINGS: { rating: Rating; label: string; key: string }[] = [
   { rating: 'FACIL', label: 'Fácil', key: '4' },
 ]
 
-const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`
+export const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`
 
 /** Quanto falta até o cartão voltar, como gente fala: "10 min", "3 dias", "2 meses". */
 export function interval(seconds: number): string {

@@ -3,6 +3,7 @@ package br.com.fisiovision.content
 import br.com.fisiovision.IntegrationTest
 import org.assertj.core.api.Assertions.assertThatThrownBy
 import org.hamcrest.Matchers.contains
+import org.hamcrest.Matchers.containsString
 import org.hamcrest.Matchers.hasItem
 import org.jooq.DSLContext
 import org.junit.jupiter.api.Test
@@ -34,12 +35,12 @@ class ContentApiTest(private val mvc: MockMvc, private val db: DSLContext) : Int
     }
 
     @Test
-    fun `fonte traz referência, direitos e cobertura de texto`() {
-        mvc.get("/api/v1/sources/guia-aparelho-locomotor").andExpect {
+    fun `fonte traz autoria e licença`() {
+        mvc.get("/api/v1/sources/z-anatomy-ta2").andExpect {
             status { isOk() }
-            jsonPath("$.isbn") { value("978-85-425-0807-9") }
-            jsonPath("$.rights") { value("RESERVADO") }
-            jsonPath("$.pageCount") { value(178) }
+            jsonPath("$.authors") { value(containsString("Ana Teresa Bigio")) }
+            jsonPath("$.rights") { value("LICENCA_ABERTA") }
+            jsonPath("$.license") { value("CC BY-SA 4.0") }
         }
     }
 

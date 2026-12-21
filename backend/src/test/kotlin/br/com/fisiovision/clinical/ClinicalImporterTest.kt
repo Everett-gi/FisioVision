@@ -7,21 +7,40 @@ import br.com.fisiovision.content.clinical.ClinicalDraft
 import br.com.fisiovision.content.clinical.ClinicalImporter
 import br.com.fisiovision.content.clinical.ClinicalService
 import br.com.fisiovision.content.questions.QuestionState
+import br.com.fisiovision.platform.FisioVisionProperties
 import org.assertj.core.api.Assertions.assertThat
 import org.junit.jupiter.api.Test
+import org.junit.jupiter.api.io.TempDir
 import org.springframework.boot.DefaultApplicationArguments
+import tools.jackson.databind.json.JsonMapper
+import java.nio.file.Files
+import java.nio.file.Path
 
 /** Os casos que vêm com o app: completos, citados e nunca no ar sem a conferência do dono. */
 class ClinicalImporterTest(
-    private val importer: ClinicalImporter,
     private val clinical: ClinicalService,
     private val shelf: ClinicalShelf,
+    private val json: JsonMapper,
+    private val properties: FisioVisionProperties,
 ) : IntegrationTest() {
-    private val ids = repoRoot.resolve("content/casos").toFile().listFiles().orEmpty().map { it.nameWithoutExtension }
+    private fun options() = listOf("ADEQUADA", "INADEQUADA").joinToString {
+        """{"text": "opção $it", "rating": "$it", "feedback": "porque sim", "refs": [$REF]}"""
+    }
+
+    private fun case(id: String) = """
+        {"id": "$id", "title": "DEMO $id", "taxonomyId": "tronco", "case": {"origin": "FICTICIO", "steps": [
+          {"stage": "ANAMNESE", "facts": [{"text": "pessoa inventada para teste", "invented": true}],
+           "decision": {"question": "e agora?", "multiple": false, "options": [${options()}]}}
+        ], "closing": [{"text": "fechamento de teste", "refs": [$REF]}]}}
+    """.trimIndent()
 
     @Test
-    fun `todo caso entra uma vez, como rascunho completo, e fica fora do ar`() {
-        assertThat(ids).isNotEmpty()
+    fun `todo caso entra uma vez, como rascunho completo, e fica fora do ar`(@TempDir dir: Path) {
+        val ids = listOf("caso-demo-um", "caso-demo-dois")
+        Files.createDirectories(dir.resolve("casos"))
+        ids.forEach { Files.writeString(dir.resolve("casos/$it.json"), case(it)) }
+        val importer = ClinicalImporter(clinical, json, properties.copy(contentDir = dir))
+        importer.run(DefaultApplicationArguments())
         ids.forEach { id ->
             val view = clinical.view(id)!!
             val draft = view.open!!
@@ -44,5 +63,9 @@ class ClinicalImporterTest(
         importer.run(DefaultApplicationArguments())
         assertThat(clinical.view(edited)!!.open!!.title).isEqualTo("Título do dono")
         assertThat(clinical.list(ClinicalKind.CASO).map { it.id }).contains(edited).doesNotContain(thrown)
+    }
+
+    private companion object {
+        const val REF = """{"sourceId": "demo-superior", "pageStart": 5, "pageEnd": 5}"""
     }
 }

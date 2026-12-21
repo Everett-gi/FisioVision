@@ -1,6 +1,8 @@
 package br.com.fisiovision
 
 import br.com.fisiovision.identity.account.Mailer
+import org.jooq.DSLContext
+import org.springframework.boot.ApplicationRunner
 import org.springframework.boot.test.context.SpringBootTest
 import org.springframework.boot.test.context.TestConfiguration
 import org.springframework.boot.webmvc.test.autoconfigure.AutoConfigureMockMvc
@@ -10,6 +12,7 @@ import org.springframework.context.annotation.Primary
 import org.springframework.test.context.DynamicPropertyRegistry
 import org.springframework.test.context.DynamicPropertySource
 import org.springframework.test.context.TestConstructor
+import org.springframework.transaction.support.TransactionTemplate
 import java.nio.file.Files
 import java.nio.file.Path
 import java.time.Clock
@@ -49,6 +52,30 @@ abstract class IntegrationTest {
         @Bean
         @Primary
         fun testMailbox() = mailbox
+
+        /** Fontes inventadas, para os testes citarem sem depender do acervo. Dois contextos dividem o mesmo banco. */
+        @Bean
+        fun demoSources(db: DSLContext, transactions: TransactionTemplate) = ApplicationRunner {
+            transactions.executeWithoutResult {
+                mapOf(
+                    "demo-superior" to "membro superior",
+                    "demo-inferior" to "membro inferior",
+                ).forEach { (id, topic) ->
+                    db.execute(
+                        "insert into source (id, type, title, rights, license) " +
+                            "values (?, 'APOSTILA', ?, 'LICENCA_ABERTA', 'CC0 1.0') on conflict do nothing",
+                        id,
+                        "DEMO, não é conteúdo acadêmico: $topic",
+                    )
+                    db.execute(
+                        "insert into source_file (sha256, source_id, file_name, page_count, pages_without_text) " +
+                            "values (?, ?, 'demo.pdf', 200, 0) on conflict do nothing",
+                        id.padEnd(64, '0'),
+                        id,
+                    )
+                }
+            }
+        }
     }
 
     companion object {

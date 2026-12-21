@@ -67,10 +67,10 @@ export function EditorialBadge({ state }: { state: CitedName['state'] }) {
 
 export function Citation({ sourceId, page, end = page }: { sourceId: string; page: number; end?: number }) {
   const { data } = useQuery(sourcesQuery)
-  const title = data?.find((source) => source.id === sourceId)?.title ?? 'Fonte'
+  const source = data?.find((s) => s.id === sourceId)
   return (
     <Link to="/acervo" hash={sourceId} className={css.citation}>
-      {title}, {pages(page, end)}
+      {source?.title ?? 'Fonte'}, {source?.type === 'SITE' ? `item ${page}` : pages(page, end)}
     </Link>
   )
 }

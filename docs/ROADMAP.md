@@ -14,7 +14,7 @@ Cada fase entrega algo que funciona de ponta a ponta. Uma fase só começa quand
 | 7 | Mapas mentais e linha do tempo | pronta |
 | 8 | Casos clínicos e protocolos | pronta, sem conteúdo real ainda |
 | 9 | Auditoria final e lançamento | em andamento |
-| 10 | Conteúdo completo, só de fontes abertas | próxima |
+| 10 | Conteúdo completo, só de fontes abertas | em andamento |
 | 11 | App para celular e tablet, em APK fora da Play Store | pendente |
 
 Mudei uma coisa em relação ao plano: o laboratório 3D saiu da fase 7 para a 1. Era o maior risco técnico, e o conceito anatômico que ele trouxe é a base dos cartões e questões.
@@ -47,16 +47,24 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Pendências
 
-- **Buscar fontes de licença aberta** (fase 10). Só CC0, domínio público, CC BY e CC BY-SA, porque o app tem plano pago. Para cada uma: licença escrita na obra, título, autoria, edição, data, endereço e o PDF certo. Por onde começar, sem licença conferida ainda:
-  - livro aberto de anatomia e fisiologia, como o da OpenStax, que se declara CC BY;
-  - artigos e diretrizes no PubMed Central e na SciELO, conferindo a licença de cada artigo, porque "acesso aberto" não quer dizer licença aberta;
-  - substitutas abertas das diretrizes dos quatro casos.
-- **Tirar o que não é aberto** (fase 10): fontes da carga, os quatro casos, testes e a limpeza do banco no ar. O laboratório 3D fica como está.
+- **Mapa do conteúdo e fontes** (fase 10): temas, o que cada um precisa ter e de que fonte sai, com a licença conferida. O dono aprova antes de qualquer texto ser escrito.
+- **Importadores** (fase 10) de fichas, questões, simulados, mapas, linhas do tempo, protocolos e vídeos, no molde de `ClinicalImporter`.
+- **Limpar o banco no ar** (fase 10): o dono atualiza e apaga as fontes fechadas pela tela ([passos](COMPUTADOR.md)).
 - **Trocar o nome visível** de FisioVision para fisionation (fase 11).
 - **Telas do plano pago** e do "adiantar" (fase 11). O backend está pronto ([ADR-0014](adr/0014-planos.md)).
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 21/12/2026, fase 10, limpeza
+
+Saiu do repositório tudo que vinha de fonte sem licença que sirva: 20 das 21 fontes da carga, os quatro casos clínicos, a conferência que lia as aulas (`RealSourcesCheck`) e a extração de rascunhos de ficha, que só funcionava com o formato daquelas aulas. Os testes agora citam fontes inventadas, criadas por eles mesmos.
+
+Os 161 nomes em português do laboratório citavam as aulas e o guia. Passaram a citar o número do termo na Terminologia Anatomica, pela lista aberta do Z-Anatomy (CC BY-SA 4.0). Modelos, estruturas e nomes ficaram iguais, conferido comparando o catálogo antigo com o novo. Dos 161, 93 têm a mesma grafia da lista; nos outros 68 a lista usa outra forma, deixa o latim ou só tem o termo do grupo.
+
+Para o banco que já está no ar, Administração → Fontes ganhou "Fontes que não servem": mostra as fontes sem licença, o que segura cada uma, e apaga as que nada segura, com cópia do banco antes. Conteúdo publicado ou escrito pelo dono nunca é apagado.
+
+Conferido na fonte: o livro da OpenStax, que era o ponto de partida, mudou de licença. A edição atual (Anatomy and Physiology 2e) é CC BY-NC-SA 4.0 e não serve. O Z-Anatomy avisa que o que publicar a partir de 2027 será NC; a versão usada aqui continua CC BY-SA.
 
 ### 21/12/2026, conteúdo antes do app, e os planos
 

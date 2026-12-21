@@ -133,8 +133,6 @@ tasks.withType<Test>().configureEach {
     jvmArgs("--enable-native-access=ALL-UNNAMED")
     systemProperty("fisiovision.repo-root", layout.projectDirectory.dir("..").asFile.path)
     systemProperty("fisiovision.update-contract", providers.systemProperty("updateContract").getOrElse("false"))
-    // Pasta com os PDFs reais, para a conferência local `RealSourcesCheck`. Sem ela, o teste não roda.
-    providers.systemProperty("fontes").orNull?.let { systemProperty("fontes", file(it).absolutePath) }
     inputs.files(layout.projectDirectory.file("../frontend/openapi.json"))
     inputs.dir(layout.projectDirectory.dir("../content")).withPathSensitivity(PathSensitivity.RELATIVE)
 }

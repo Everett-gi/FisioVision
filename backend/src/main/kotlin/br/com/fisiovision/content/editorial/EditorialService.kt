@@ -43,14 +43,6 @@ class EditorialService(
         return store.item(itemId)!!
     }
 
-    /** Rascunho vindo da extração automática. Volta nulo se a estrutura já tem ficha. */
-    fun createExtracted(conceptId: String, draft: Draft, actorId: String): String? {
-        if (store.itemForConcept(ContentKind.FICHA_ANATOMICA, conceptId) != null) return null
-        val itemId = store.createItem(ContentKind.FICHA_ANATOMICA, conceptId, actorId)
-        store.createVersion(itemId, clean(ContentKind.FICHA_ANATOMICA, draft), VersionOrigin.EXTRACAO, actorId)
-        return itemId
-    }
-
     /** Nova versão a partir da publicada. A publicada continua no ar até a nova ser publicada. */
     fun startRevision(itemId: String, actorId: String): ItemView {
         val item = require(itemId)

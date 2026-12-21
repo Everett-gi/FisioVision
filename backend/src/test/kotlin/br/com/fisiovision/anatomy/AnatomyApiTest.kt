@@ -20,8 +20,8 @@ class AnatomyApiTest(
     fun `músculo com várias malhas é um conceito só, com nome citado`() {
         val pectoral = queries.catalog().concepts.single { it.portugueseName?.name == "Peitoral maior" }
         assertThat(pectoral.structures).hasSize(6) // três partes, dois lados
-        assertThat(pectoral.portugueseName!!.sourceId).isEqualTo("aula-6-morfofisiologia")
-        assertThat(pectoral.portugueseName.page).isEqualTo(2)
+        assertThat(pectoral.portugueseName!!.sourceId).isEqualTo("z-anatomy-ta2")
+        assertThat(pectoral.portugueseName.page).isEqualTo(2301)
         assertThat(pectoral.portugueseName.state).isEqualTo(EditorialState.EM_REVISAO)
     }
 

@@ -15,14 +15,14 @@ async function axe(page: Page) {
 
 const group = (within: Page | Locator, name: string) => within.getByRole('group', { name, exact: true })
 
-/** Abre a caixa de fonte deste pedaço do formulário e cita uma página da aula 6. */
+/** Abre a caixa de fonte deste pedaço do formulário e cita um item da lista de termos. */
 async function cite(within: Locator, page: number) {
   const box = within.locator('details').filter({ hasText: 'Fonte e página (0)' }).first()
   await box.locator('summary').click()
   await box.getByRole('button', { name: 'Fonte', exact: true }).click()
   // Depois de citar, o rótulo muda para (1): a caixa é achada pelo campo aberto.
   const open = within.locator('details[open]').last()
-  await open.getByLabel('Fonte', { exact: false }).first().selectOption('aula-6-morfofisiologia')
+  await open.getByLabel('Fonte', { exact: false }).first().selectOption('z-anatomy-ta2')
   await open.getByLabel('Página', { exact: true }).fill(String(page))
   await open.locator('summary').click()
 }
@@ -134,7 +134,7 @@ test('o dono escreve, revisa e publica o caso; o aluno decide etapa por etapa e 
   const mine = comment.getByRole('listitem').filter({ hasText: '(sua escolha)' })
   await expect(mine).toContainText('Inadequada')
   await expect(mine).toContainText('Na simulação: consequência da Opção B')
-  await expect(mine.getByRole('link', { name: /p\. 5/ })).toBeVisible()
+  await expect(mine.getByRole('link', { name: /item 5/ })).toBeVisible()
   await expect(student.getByText('achado citado de demonstração')).toBeVisible()
 
   // Sai e volta: continua de onde parou.
@@ -174,7 +174,7 @@ test('protocolo publicado mostra a dose com página, o que falta e a evidência 
   await expect(owner.getByRole('heading', { level: 1 })).toHaveText(title)
 
   const origin = group(owner, 'De onde vem')
-  await origin.getByLabel('Diretriz ou fonte principal').selectOption('aula-6-morfofisiologia')
+  await origin.getByLabel('Diretriz ou fonte principal').selectOption('z-anatomy-ta2')
   await origin.getByLabel('Condição e contexto que a fonte descreve').fill('condição de demonstração')
   await cite(origin, 3)
   const evidence = group(origin, 'Força da evidência do protocolo')
@@ -209,7 +209,7 @@ test('protocolo publicado mostra a dose com página, o que falta e a evidência 
   await expect(student.getByText('Isso não quer dizer que elas não existam.')).toBeVisible()
   const shown = student.getByRole('region', { name: 'exercício de demonstração' })
   await expect(shown).toContainText('3 séries de demonstração')
-  await expect(shown.getByRole('link', { name: /p\. 5/ })).toBeVisible()
+  await expect(shown.getByRole('link', { name: /item 5/ })).toBeVisible()
   await expect(shown).toContainText('Sem registro aqui: repetições ou duração, carga, progressão.')
   await student.getByRole('button', { name: 'Fase estudada' }).click()
   await expect(student.getByRole('button', { name: 'Fase estudada' })).toHaveAttribute('aria-pressed', 'true')

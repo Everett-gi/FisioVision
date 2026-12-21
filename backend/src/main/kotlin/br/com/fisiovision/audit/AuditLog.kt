@@ -29,7 +29,10 @@ enum class AuditAction {
     AUDITORIA_CONSULTADA,
     FONTE_CRIADA,
     FONTE_ALTERADA,
+    FONTE_EXCLUIDA,
     ARQUIVO_ENVIADO,
+
+    /** A extração saiu na fase 10. Fica aqui porque a auditoria antiga pode ter a linha. */
     RASCUNHOS_EXTRAIDOS,
     CONTEUDO_CRIADO,
     CONTEUDO_EDITADO,

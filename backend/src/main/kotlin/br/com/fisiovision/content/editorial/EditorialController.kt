@@ -2,6 +2,8 @@ package br.com.fisiovision.content.editorial
 
 import br.com.fisiovision.content.ContentQueries
 import br.com.fisiovision.content.EditableSource
+import br.com.fisiovision.content.sources.ClosedSource
+import br.com.fisiovision.content.sources.ClosedSources
 import br.com.fisiovision.content.sources.SourceAdmin
 import br.com.fisiovision.content.sources.SourceForm
 import br.com.fisiovision.content.sources.UploadResult
@@ -45,16 +47,16 @@ data class ReadingRequest(val open: Boolean, @field:Size(max = 500) val basis: S
 data class SourcePage(val sourceId: String, val page: Int, val pageCount: Int, val text: String)
 
 /**
- * Conteúdo, gerido só pelo dono do app (ADMIN). O que a extração produz fica em rascunho até ele
- * conferir com a página da fonte e publicar. A permissão é conferida no método e na barreira de /admin.
+ * Conteúdo, gerido só pelo dono do app (ADMIN). O que vem com o app fica em rascunho até ele conferir com
+ * a página da fonte e publicar. A permissão é conferida no método e na barreira de /admin.
  */
 @RestController
 @RequestMapping("/api/v1/admin/content")
 class EditorialController(
     private val service: EditorialService,
     private val store: EditorialStore,
-    private val extractor: FichaExtractor,
     private val sources: SourceAdmin,
+    private val closed: ClosedSources,
     private val queries: ContentQueries,
     private val db: DSLContext,
 ) {
@@ -102,6 +104,16 @@ class EditorialController(
     @PreAuthorize("hasAuthority('conteudo:publicar')")
     fun sources(): List<EditableSource> = queries.editableSources()
 
+    /** Fontes sem licença que sirva (ADR-0013), com o que ainda as segura. */
+    @GetMapping("/sources/closed")
+    @PreAuthorize("hasAuthority('conteudo:publicar')")
+    fun closedSources(): List<ClosedSource> = closed.list()
+
+    /** Apaga as que nada segura, com cópia do banco antes. Devolve as que ficaram. */
+    @DeleteMapping("/sources/closed")
+    @PreAuthorize("hasAuthority('conteudo:publicar')")
+    fun deleteClosedSources(user: CurrentUser): List<ClosedSource> = closed.delete(user.id)
+
     @PostMapping("/sources")
     @PreAuthorize("hasAuthority('conteudo:publicar')")
     @ResponseStatus(HttpStatus.CREATED)
@@ -131,10 +143,6 @@ class EditorialController(
             Files.deleteIfExists(temp)
         }
     }
-
-    @PostMapping("/sources/{id}/extract-fichas")
-    @PreAuthorize("hasAuthority('conteudo:publicar')")
-    fun extract(user: CurrentUser, @PathVariable id: String): ExtractionReport = extractor.extract(id, user.id)
 
     /** Texto da página citada, para conferir o rascunho com a fonte sem sair da tela. */
     @GetMapping("/sources/{id}/pages/{page}")

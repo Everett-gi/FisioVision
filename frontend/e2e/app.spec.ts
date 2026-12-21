@@ -47,10 +47,10 @@ test('da região do corpo até a fonte que cita a estrutura', async ({ page }) =
   await expect(detail.getByText('Aguarda revisão')).toBeVisible()
   // A primeira citação é a do nome; se houver ficha publicada, as dos campos vêm depois.
   await detail
-    .getByRole('link', { name: /aula 6, p\. 28/ })
+    .getByRole('link', { name: /Z-Anatomy.*item 2452/ })
     .first()
     .click()
-  await expect(page).toHaveURL(/acervo#aula-6-morfofisiologia$/)
+  await expect(page).toHaveURL(/acervo#z-anatomy-ta2$/)
 })
 
 test('laboratório inteiro funciona pelo teclado, com a escolha na URL', async ({ page }) => {
@@ -98,7 +98,7 @@ test('sem WebGL, a lista e as fontes continuam', async ({ page }) => {
   await page.goto('/laboratorio')
   await expect(page.getByText('Este navegador não abre 3D.', { exact: false })).toBeVisible()
   await item(page, 'Fêmur').click()
-  await expect(page.getByRole('link', { name: /aparelho locomotor, p\. 58/ })).toBeVisible()
+  await expect(page.getByRole('link', { name: /Z-Anatomy.*item 1360/ })).toBeVisible()
 })
 
 test('modelo que falha avisa e deixa tentar de novo', async ({ page }) => {
@@ -121,7 +121,7 @@ test('API fora do ar mostra erro com saída', async ({ page }) => {
   })
   down = false
   await page.getByRole('button', { name: 'Tentar de novo' }).click()
-  await expect(page.getByRole('heading', { name: /Guia ilustrado/ })).toBeVisible()
+  await expect(page.getByRole('heading', { name: /Z-Anatomy: termos/ })).toBeVisible()
 })
 
 test('endereço errado leva de volta', async ({ page }) => {

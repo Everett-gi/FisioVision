@@ -344,7 +344,7 @@
       "AuditEventView" : {
         "properties" : {
           "action" : {
-            "enum" : [ "CONTA_CRIADA", "EMAIL_CONFIRMADO", "EMAIL_TROCADO", "LOGIN", "LOGOUT", "SESSAO_ENCERRADA", "REFRESH_REUTILIZADO", "SENHA_TROCADA", "SENHA_REDEFINIDA", "PROVEDOR_VINCULADO", "PROVEDOR_DESVINCULADO", "DADOS_EXPORTADOS", "CONTA_EXCLUIDA", "PAPEIS_ALTERADOS", "CONTA_BLOQUEADA", "CONTA_REATIVADA", "AUDITORIA_CONSULTADA", "FONTE_CRIADA", "FONTE_ALTERADA", "ARQUIVO_ENVIADO", "RASCUNHOS_EXTRAIDOS", "CONTEUDO_CRIADO", "CONTEUDO_EDITADO", "CONTEUDO_ENVIADO", "CONTEUDO_DEVOLVIDO", "CONTEUDO_APROVADO", "CONTEUDO_PUBLICADO", "CONTEUDO_ARQUIVADO", "CONTEUDO_DESCARTADO", "CARTOES_GERADOS", "CARTAO_PUBLICADO", "CARTAO_ARQUIVADO", "QUESTAO_CRIADA", "QUESTAO_EDITADA", "QUESTAO_PUBLICADA", "QUESTAO_ARQUIVADA", "QUESTAO_DESCARTADA", "QUESTOES_GERADAS", "SIMULADO_CRIADO", "SIMULADO_EDITADO", "SIMULADO_PUBLICADO", "SIMULADO_ARQUIVADO", "VIDEO_CRIADO", "VIDEO_EDITADO", "VIDEO_ENVIADO", "VIDEO_PUBLICADO", "VIDEO_ARQUIVADO", "DIAGRAMA_CRIADO", "DIAGRAMA_EDITADO", "DIAGRAMA_PUBLICADO", "DIAGRAMA_ARQUIVADO", "CLINICO_CRIADO", "CLINICO_EDITADO", "CLINICO_REVISADO", "CLINICO_PUBLICADO", "CLINICO_ARQUIVADO", "PLANO_ALTERADO" ],
+            "enum" : [ "CONTA_CRIADA", "EMAIL_CONFIRMADO", "EMAIL_TROCADO", "LOGIN", "LOGOUT", "SESSAO_ENCERRADA", "REFRESH_REUTILIZADO", "SENHA_TROCADA", "SENHA_REDEFINIDA", "PROVEDOR_VINCULADO", "PROVEDOR_DESVINCULADO", "DADOS_EXPORTADOS", "CONTA_EXCLUIDA", "PAPEIS_ALTERADOS", "CONTA_BLOQUEADA", "CONTA_REATIVADA", "AUDITORIA_CONSULTADA", "FONTE_CRIADA", "FONTE_ALTERADA", "FONTE_EXCLUIDA", "ARQUIVO_ENVIADO", "RASCUNHOS_EXTRAIDOS", "CONTEUDO_CRIADO", "CONTEUDO_EDITADO", "CONTEUDO_ENVIADO", "CONTEUDO_DEVOLVIDO", "CONTEUDO_APROVADO", "CONTEUDO_PUBLICADO", "CONTEUDO_ARQUIVADO", "CONTEUDO_DESCARTADO", "CARTOES_GERADOS", "CARTAO_PUBLICADO", "CARTAO_ARQUIVADO", "QUESTAO_CRIADA", "QUESTAO_EDITADA", "QUESTAO_PUBLICADA", "QUESTAO_ARQUIVADA", "QUESTAO_DESCARTADA", "QUESTOES_GERADAS", "SIMULADO_CRIADO", "SIMULADO_EDITADO", "SIMULADO_PUBLICADO", "SIMULADO_ARQUIVADO", "VIDEO_CRIADO", "VIDEO_EDITADO", "VIDEO_ENVIADO", "VIDEO_PUBLICADO", "VIDEO_ARQUIVADO", "DIAGRAMA_CRIADO", "DIAGRAMA_EDITADO", "DIAGRAMA_PUBLICADO", "DIAGRAMA_ARQUIVADO", "CLINICO_CRIADO", "CLINICO_EDITADO", "CLINICO_REVISADO", "CLINICO_PUBLICADO", "CLINICO_ARQUIVADO", "PLANO_ALTERADO" ],
             "type" : "string"
           },
           "actorId" : {
@@ -1311,6 +1311,40 @@
         "required" : [ "body", "citations", "number", "problems", "state", "title", "updatedAt" ],
         "type" : "object"
       },
+      "ClosedSource" : {
+        "properties" : {
+          "fileStored" : {
+            "type" : "boolean"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "license" : {
+            "type" : [ "string", "null" ]
+          },
+          "marks" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "shippedDrafts" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "uses" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "fileStored", "id", "marks", "shippedDrafts", "title", "uses" ],
+        "type" : "object"
+      },
       "ConfirmEmailRequest" : {
         "properties" : {
           "password" : {
@@ -1719,26 +1753,6 @@
           }
         },
         "required" : [ "kind", "text" ],
-        "type" : "object"
-      },
-      "ExtractionReport" : {
-        "properties" : {
-          "alreadyHadFicha" : {
-            "format" : "int32",
-            "type" : "integer"
-          },
-          "created" : {
-            "format" : "int32",
-            "type" : "integer"
-          },
-          "needsManualWork" : {
-            "items" : {
-              "type" : "string"
-            },
-            "type" : "array"
-          }
-        },
-        "required" : [ "alreadyHadFicha", "created", "needsManualWork" ],
         "type" : "object"
       },
       "FavoriteRequest" : {
@@ -5761,6 +5775,46 @@
         "tags" : [ "editorial-controller" ]
       }
     },
+    "/api/v1/admin/content/sources/closed" : {
+      "delete" : {
+        "operationId" : "deleteClosedSources",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/ClosedSource"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      },
+      "get" : {
+        "operationId" : "closedSources",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/ClosedSource"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      }
+    },
     "/api/v1/admin/content/sources/{id}" : {
       "put" : {
         "operationId" : "updateSource",
@@ -5785,32 +5839,6 @@
         "responses" : {
           "204" : {
             "description" : "No Content"
-          }
-        },
-        "tags" : [ "editorial-controller" ]
-      }
-    },
-    "/api/v1/admin/content/sources/{id}/extract-fichas" : {
-      "post" : {
-        "operationId" : "extract",
-        "parameters" : [ {
-          "in" : "path",
-          "name" : "id",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          }
-        } ],
-        "responses" : {
-          "200" : {
-            "content" : {
-              "*/*" : {
-                "schema" : {
-                  "$ref" : "#/components/schemas/ExtractionReport"
-                }
-              }
-            },
-            "description" : "OK"
           }
         },
         "tags" : [ "editorial-controller" ]
