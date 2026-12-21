@@ -6,45 +6,36 @@ O que só você pode fazer, na ordem que evita retrabalho. O repositório é pú
 
 - [ ] **PDFs das diretrizes.** Baixe e guarde em `Fontes/` (fora do git). O endereço de cada uma está em Acervo → "Ver a origem".
   - Reabilitação de LCA, Aspetar 2023: licença CC BY-NC 4.0, dá para liberar a leitura no app. **Comece por ela.**
-  - Lombalgia, JOSPT 2021: texto aberto no PubMed Central, licença não confirmada.
-  - Entorse de tornozelo, JOSPT 2021: PDF gratuito na Academy of Orthopaedic Physical Therapy.
-  - Tendinopatia do manguito, JOSPT 2025: pode pedir acesso pela biblioteca da faculdade.
-- [ ] **Relatos de caso.** De um a três, publicados, em PDF. Prefira revista de acesso aberto. Sem relato, dá para escrever caso fictício, com fonte em cada afirmação.
+  - Lombalgia, JOSPT 2021, e entorse de tornozelo, JOSPT 2021: a página 1 de cada uma autoriza reproduzir e distribuir para fins educacionais. É a base para liberar a leitura.
+  - Tendinopatia do manguito, JOSPT 2025: PDF no site da revista. Direitos reservados: o app cita, não libera a leitura.
+- [x] **Casos.** Quatro casos fictícios prontos como rascunho, com página em cada afirmação. Falta você conferir e publicar.
 - [ ] **Autorização das aulas 4 a 7.** Por escrito, do docente. Modelo de mensagem no fim desta página.
-- [ ] **Controlador dos dados.** Decida quem responde (seu nome ou o de uma empresa) e um e-mail só para isso. Sem os dois, o cadastro fica fechado.
-- [ ] **Quantos alunos.** Um número de partida muda o tamanho do servidor e a revisão jurídica.
+- [x] **Controlador dos dados** e contato definidos. Entram pelo instalador, não aqui.
+- [x] **Quantos alunos:** até 5 no começo.
 
-Já dá para digitar conteúdo no seu computador: ele vai para o servidor depois, com as revisões registradas (OPERATIONS.md, "Levar o conteúdo do computador para o servidor").
+O servidor começa com banco novo, já com as fontes e os casos. O mais simples é pôr o conteúdo direto nele. Também dá para escrever no computador e levar depois (OPERATIONS.md, "Levar o conteúdo do computador para o servidor").
 
 - [ ] Envie cada PDF em Administração → Fontes.
-- [ ] Complete os 19 rascunhos de ficha vazios em Administração → Conteúdo.
+- [ ] Nas aulas, use "Extrair rascunhos de ficha" e complete em Administração → Conteúdo o que vier vazio.
 - [ ] Crie o protocolo de LCA em Administração → Protocolos, confira página por página e publique.
 
-## 2. Endereço e servidor
+## 2. Servidor, domínio, e-mail e Google
 
-- [ ] **Domínio.** Registro.br, para `.com.br`.
-- [ ] **Servidor.** Linux com Docker, 2 núcleos, 4 GB de memória e 40 GB de disco bastam (medição em OPERATIONS.md). Escolha região no Brasil, se houver.
-- [ ] Aponte o domínio para o servidor e libere só as portas 80, 443 e a do SSH.
-- [ ] **Chave do banco.** Gere com `openssl rand -hex 32` e guarde uma cópia num cofre de senhas. Sem ela, ninguém recupera o banco nem os backups.
-- [ ] **Lugar para o backup** fora desse servidor.
+O passo a passo completo, com o que fazer quando dá erro, está em [INSTALACAO.md](INSTALACAO.md).
 
-## 3. E-mail
+- [x] Domínio registrado.
+- [ ] Servidor criado e portas abertas.
+- [ ] Domínio apontando para o servidor.
+- [ ] Domínio, remetente e chave SMTP na Brevo.
+- [ ] Endereço de retorno e publicação no Google.
+- [ ] Instalador rodado e chave do banco guardada fora do servidor.
+- [ ] Primeira entrada com Google e verificação em duas etapas ligada.
+- [ ] Primeira cópia de segurança no seu computador.
 
-- [ ] Abra conta num serviço de envio (Brevo, Amazon SES ou o da instituição).
-- [ ] Autentique o domínio nele: o serviço mostra os registros SPF e DKIM para criar no DNS. Sem isso, a confirmação de cadastro cai no spam.
-- [ ] Preencha `FISIOVISION_SMTP_HOST`, `_PORT`, `_USER`, `_PASSWORD` e `FISIOVISION_MAIL_FROM` no `.env`.
-
-## 4. Entrar com Google (opcional)
-
-- [ ] No Google Cloud, crie um projeto e configure a tela de consentimento: nome do app, e-mail de suporte, seu domínio. Público externo, só os dados básicos (nome e e-mail).
-- [ ] Crie um cliente OAuth do tipo aplicação web. Endereço de retorno: `https://SEU.DOMINIO/api/v1/auth/oauth2/callback/google`.
-- [ ] Ponha o identificador e o segredo em `FISIOVISION_GOOGLE_CLIENT_ID` e `_SECRET`.
-- [ ] Publique o app na tela de consentimento. Em modo de teste, só entra quem você cadastrar lá.
-
-## 5. Antes de abrir para alunos
+## 3. Antes de abrir para alunos
 
 - [ ] **Revisão jurídica** do aviso de privacidade (`content/aviso-privacidade.json`) e do uso das fontes. Depois dela, `reviewedByLawyer` vira `true` e a marca de rascunho some.
-- [ ] **Segundo fator na administração.** É a maior lacuna da verificação de segurança ([ASVS.md](ASVS.md)). Precisa da sua decisão.
+- [ ] **Segundo fator na administração.** Sem mexer no código: entre só pelo Google, com verificação em duas etapas, e não crie senha no app. Um segundo fator próprio para quem usa senha continua sendo a maior lacuna ([ASVS.md](ASVS.md)).
 - [ ] No GitHub: proteger a `main` (exigir o CI verde) e ligar as atualizações de segurança do Dependabot.
 - [ ] Teste de intrusão por outra pessoa, se for abrir para muita gente.
 - [ ] Um ensaio de restauração no servidor de verdade, com o seu backup.

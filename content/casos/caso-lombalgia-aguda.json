@@ -217,6 +217,11 @@
                 {
                   "sourceId": "jospt-2021-lombalgia",
                   "pageStart": 2,
+                  "pageEnd": 2
+                },
+                {
+                  "sourceId": "jospt-2021-lombalgia",
+                  "pageStart": 3,
                   "pageEnd": 3
                 }
               ]
@@ -265,6 +270,16 @@
           {
             "sourceId": "jospt-2021-lombalgia",
             "pageStart": 2,
+            "pageEnd": 2
+          },
+          {
+            "sourceId": "jospt-2021-lombalgia",
+            "pageStart": 3,
+            "pageEnd": 3
+          },
+          {
+            "sourceId": "jospt-2021-lombalgia",
+            "pageStart": 4,
             "pageEnd": 4
           }
         ]
