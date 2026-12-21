@@ -1,7 +1,8 @@
 # syntax=docker/dockerfile:1
-# Duas imagens, um arquivo: `--target api` e `--target web`.
+# Duas imagens, um arquivo: `--target api` e `--target web`. Rodam em Intel/AMD e em ARM: o que se constrói aqui
+# (jar e site) serve para os dois, então a construção usa o processador da própria máquina.
 
-FROM eclipse-temurin:25-jdk-noble@sha256:0538ad255ad3893e3598b0b46f0314ae258481d483428c28f0ec3743602ac210 AS api-build
+FROM --platform=$BUILDPLATFORM eclipse-temurin:25-jdk-noble@sha256:0538ad255ad3893e3598b0b46f0314ae258481d483428c28f0ec3743602ac210 AS api-build
 WORKDIR /src/backend
 COPY backend/gradlew backend/settings.gradle.kts backend/build.gradle.kts backend/gradle.properties ./
 COPY backend/gradle gradle
@@ -23,11 +24,11 @@ COPY content content
 USER app
 ENV SPRING_PROFILES_ACTIVE=prod
 EXPOSE 8080
-HEALTHCHECK --interval=15s --timeout=3s --start-period=60s --retries=4 \
+HEALTHCHECK --interval=15s --timeout=3s --start-period=180s --retries=4 \
   CMD ["bash", "-c", "exec 3<>/dev/tcp/127.0.0.1/8080 && printf 'GET /actuator/health/readiness HTTP/1.0\\r\\n\\r\\n' >&3 && grep -q '\"UP\"' <&3"]
 ENTRYPOINT ["java", "-XX:MaxRAMPercentage=70", "--enable-native-access=ALL-UNNAMED", "-jar", "fisiovision.jar"]
 
-FROM node:24-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4 AS web-build
+FROM --platform=$BUILDPLATFORM node:24-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4 AS web-build
 WORKDIR /src/frontend
 COPY frontend/package.json frontend/package-lock.json ./
 RUN npm ci

@@ -35,6 +35,8 @@ services:
       target: api
     image: ghcr.io/everett-gi/fisiovision-api:${FISIOVISION_VERSION:-local}
     environment:
+      # Ajuste para máquina pequena, como "-Xmx256m". Vazio: usa até 70% da memória.
+      JDK_JAVA_OPTIONS: ${FISIOVISION_JAVA_OPCOES:-}
       FISIOVISION_DB_KEY: ${FISIOVISION_DB_KEY:?gere uma chave com "openssl rand -hex 32" e ponha no .env}
       FISIOVISION_BACKUP_KEEP: ${FISIOVISION_BACKUP_KEEP:-14}
       FISIOVISION_BACKUP_CRON: ${FISIOVISION_BACKUP_CRON:-0 0 3 * * *}

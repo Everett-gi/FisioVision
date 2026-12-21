@@ -71,15 +71,25 @@ jobs:
         with: { name: e2e, path: frontend/playwright-report }
 
   docker:
-    runs-on: ubuntu-24.04
+    # O servidor grátis da Oracle é ARM; o notebook e a maioria dos outros, Intel/AMD.
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Sobe a pilha inteira e confere por HTTPS
+      - run: shellcheck deploy/*.sh
+      - name: Instala como no servidor e confere por HTTPS
         run: |
-          echo "FISIOVISION_DB_KEY=$(openssl rand -hex 32)" > .env
+          cp .env.example .env
           echo "FISIOVISION_BACKUP_CRON='*/10 * * * * *'" >> .env
-          docker compose up --build --detach --wait --wait-timeout 240
+          # Respostas do instalador: administração, controlador, contato, e o resto pulado.
+          printf '%s\n' dona@exemplo.test 'Pessoa de teste' privacidade@exemplo.test '' '' '' | bash deploy/instalar.sh
+          test "$(stat --format %a .env)" = 600
+          grep --quiet --extended-regexp "^FISIOVISION_DB_KEY='[0-9a-f]{64}'$" .env
+          curl --fail --silent --insecure https://localhost/api/v1/auth/privacy-notice | grep -q 'Pessoa de teste'
           curl --fail --silent --insecure --tlsv1.3 https://localhost/api/v1/regions | grep -q 'Membros inferiores'
           curl --fail --silent --insecure https://localhost/laboratorio | grep -q FisioVision
           if curl --silent --insecure --tls-max 1.2 https://localhost/; then echo 'TLS 1.2 foi aceito'; exit 1; fi
@@ -103,6 +113,8 @@ jobs:
           mkdir copia
           docker compose cp api:/data/backups ./copia/backups
           docker compose cp api:/data/media/fontes ./copia/fontes
+          bash deploy/copiar.sh
+          tar --list --file ~/copia-fisiovision-*.tar | grep ensaio.fve
           arquivo=$(ls copia/backups/fisiovision-*.db | tail -1)
           docker compose stop api
           docker compose run --rm --no-deps --entrypoint bash api -c 'rm -rf /data/db/* /data/media/fontes'

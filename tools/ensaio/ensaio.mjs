@@ -5,6 +5,7 @@
 //
 // Uso: cd backend && ./gradlew bootJar && cd .. && node tools/ensaio/ensaio.mjs [--alunos 50,200] [--segundos 20]
 // JAVA aponta para o JDK 25. NUCLEOS limita o processador do servidor (padrão 2; só no Windows).
+// MEMORIA é o teto do Java em MB (padrão 512).
 // Todo texto criado aqui é de teste. Nada toca em data/.
 import { spawn, spawnSync } from 'node:child_process'
 import { randomBytes, randomUUID } from 'node:crypto'
@@ -17,6 +18,7 @@ const root = fileURLToPath(new URL('../../', import.meta.url))
 const jar = join(root, 'backend/build/libs/fisiovision.jar')
 const java = process.env.JAVA ?? 'java'
 const cores = Number(process.env.NUCLEOS ?? 2)
+const heap = Number(process.env.MEMORIA ?? 512)
 const option = (name, fallback) => {
   const at = process.argv.indexOf(`--${name}`)
   return at > 0 ? process.argv[at + 1] : fallback
@@ -42,7 +44,7 @@ async function start(place, env) {
   await mkdir(dir, { recursive: true })
   const log = []
   const began = performance.now()
-  server = spawn(java, ['-Xmx512m', `-XX:ActiveProcessorCount=${cores}`, '--enable-native-access=ALL-UNNAMED', '-jar', jar], {
+  server = spawn(java, [`-Xmx${heap}m`, `-XX:ActiveProcessorCount=${cores}`, '--enable-native-access=ALL-UNNAMED', '-jar', jar], {
     cwd: dir,
     env: {
       ...process.env,
@@ -288,7 +290,7 @@ try {
   ok(await same(back), 'o PDF restaurado abre igual ao original')
   ok((await back.send('GET', `/api/v1/diagrams/${late}`)).status === 404, 'o que veio depois do backup se perdeu, como esperado')
 
-  console.log(`3. Carga: servidor com ${cores} núcleos e 512 MB para o Java, ${cards} cartões`)
+  console.log(`3. Carga: servidor com ${cores} núcleos e ${heap} MB para o Java, ${cards} cartões`)
   const most = Math.max(...crowds)
   const began = performance.now()
   const students = []
