@@ -10,7 +10,7 @@ O dono não vai conseguir a autorização das docentes. E o app vai virar um APK
 
 ## Decisão
 
-1. **O que entra.** Fonte com licença que permite reproduzir e adaptar: CC0, domínio público, CC BY e CC BY-SA. CC BY-NC e CC BY-NC-SA entram enquanto o app for gratuito e sem anúncio. Se isso mudar, essas fontes são revistas antes.
+1. **O que entra.** Fonte com licença que permite reproduzir, adaptar e usar com fim comercial: CC0, domínio público, CC BY e CC BY-SA. CC BY-NC, CC BY-NC-SA e qualquer "proibida a venda" ficam de fora, porque o app tem plano pago ([ADR-0014](0014-planos.md)). CC BY-ND também fica de fora: não permite adaptar.
 2. **O que não basta.** Licença tem que estar escrita na obra ou na página oficial dela. Uma permissão "para fins educacionais" sem licença aberta não diz se pode adaptar nem por quanto tempo, então não entra. Material sem autoria ou sem licença identificada também não entra.
 3. **Fonte fechada sai inteira.** Ela não é mais citada, nem para dar fonte a um fato. A afirmação que só tinha essa fonte sai do app ou ganha uma fonte aberta.
 4. **O resto continua.** Página em toda afirmação, conferência do dono antes de publicar e aviso educacional (ADR-0008 e ADR-0012). A licença fica registrada na fonte (`rights`, `license`) e aparece no Acervo, com a atribuição que a licença pede.
@@ -22,8 +22,8 @@ Levantamento de 21/12/2026:
 
 | Onde | Hoje | Destino |
 |---|---|---|
-| `content/fontes.json` | 21 fontes, só 2 com licença aberta: os modelos 3D (CC BY-SA) e a diretriz de LCA (CC BY-NC) | Só as abertas. A carga só acrescenta, então o banco que já está no ar precisa de limpeza à parte |
-| Casos clínicos (`content/casos`) | Joelho cita a diretriz de LCA (CC BY-NC). Tornozelo, lombar e ombro citam diretrizes da JOSPT sem licença aberta | O do joelho fica. Os outros trocam de fonte ou saem |
+| `content/fontes.json` | 21 fontes. Só os modelos 3D (CC BY-SA) servem. A diretriz de LCA é CC BY-NC e não serve com o plano pago | Só as que servem. A carga só acrescenta, então o banco que já está no ar precisa de limpeza à parte |
+| Casos clínicos (`content/casos`) | Joelho cita a diretriz de LCA (CC BY-NC). Tornozelo, lombar e ombro citam diretrizes da JOSPT sem licença aberta | Os quatro trocam de fonte ou saem |
 | Testes automáticos | Usam as aulas e o guia como fonte de exemplo | Uma fonte de teste própria |
 
 Os PDFs em `Fontes/` continuam fora do git e não vão para o app.
