@@ -66,6 +66,7 @@ enum class AuditAction {
     CLINICO_REVISADO,
     CLINICO_PUBLICADO,
     CLINICO_ARQUIVADO,
+    PLANO_ALTERADO,
 }
 
 data class AuditEventView(

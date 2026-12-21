@@ -8,6 +8,7 @@ import br.com.fisiovision.platform.persistence.schema.tables.references.ACCOUNT_
 import br.com.fisiovision.platform.persistence.schema.tables.references.EXTERNAL_LOGIN
 import br.com.fisiovision.platform.persistence.schema.tables.references.PRIVACY_ACKNOWLEDGEMENT
 import br.com.fisiovision.platform.persistence.schema.tables.references.USER_ACCOUNT
+import br.com.fisiovision.platform.persistence.schema.tables.references.USER_PLAN
 import br.com.fisiovision.platform.persistence.schema.tables.references.USER_ROLE
 import br.com.fisiovision.platform.persistence.schema.tables.references.USER_SESSION
 import br.com.fisiovision.platform.toDb
@@ -70,7 +71,15 @@ class PrivacyNotice(
 @Component
 class IdentityPersonalData(private val db: DSLContext, private val audit: AuditLog) : PersonalData {
     override val tables =
-        setOf("user_account", "user_role", "external_login", "user_session", "account_token", "privacy_acknowledgement")
+        setOf(
+            "user_account",
+            "user_role",
+            "external_login",
+            "user_session",
+            "account_token",
+            "privacy_acknowledgement",
+            "user_plan",
+        )
 
     @Transactional(readOnly = true)
     override fun export(userId: String): Map<String, Any?> {
@@ -104,6 +113,8 @@ class IdentityPersonalData(private val db: DSLContext, private val audit: AuditL
             "avisosDePrivacidadeLidos" to
                 db.select(PRIVACY_ACKNOWLEDGEMENT.NOTICE_VERSION, PRIVACY_ACKNOWLEDGEMENT.ACKNOWLEDGED_AT)
                     .from(PRIVACY_ACKNOWLEDGEMENT).where(PRIVACY_ACKNOWLEDGEMENT.USER_ID.eq(userId)).fetchMaps(),
+            "plano" to db.select(USER_PLAN.PLAN, USER_PLAN.PAID_UNTIL, USER_PLAN.UPDATED_AT)
+                .from(USER_PLAN).where(USER_PLAN.USER_ID.eq(userId)).fetchMaps(),
             "registroDeSeguranca" to audit.about(userId),
         )
     }

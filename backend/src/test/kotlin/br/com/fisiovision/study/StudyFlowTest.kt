@@ -106,6 +106,48 @@ class StudyFlowTest(
     }
 
     @Test
+    fun `no plano grátis estuda-se o dia, e no pago dá para adiantar os próximos dias`() {
+        val owner = owner()
+        val item = publishFicha(
+            owner,
+            "muscles--supraespinal",
+            "aula-6-morfofisiologia",
+            40,
+            mapOf("origem" to "origem de teste", "insercao" to "inserção de teste"),
+        )
+        owner.post("$admin/cards/publish", mapOf("ids" to cardsOf(owner, item).map { it["id"].asString() }))
+        val student = student()
+        val id = student.get("/api/v1/me").body()["id"].asString()
+        fun settings(newPerDay: Int) =
+            student.put("/api/v1/study/settings", mapOf("newPerDay" to newPerDay, "reviewsPerDay" to 200))
+        fun plan() = student.get("/api/v1/me").body()["plan"]["plan"].asString()
+
+        assertThat(plan()).isEqualTo("GRATUITO")
+        assertThat(settings(21).code()).isEqualTo("LIMITE_DO_PLANO")
+        assertThat(settings(1).status).isEqualTo(200)
+        answer(student, next(student), "FACIL")
+        assertThat(next(student)["card"].isNull).`as`("o novo de hoje já foi").isTrue()
+        val blocked = student.get("/api/v1/study/next?adiantar=1")
+        assertThat(blocked.status).isEqualTo(403)
+        assertThat(blocked.code()).isEqualTo("PLANO_PAGO")
+
+        val paid = mapOf("plan" to "PAGO", "paidUntil" to clock.instant().plus(Duration.ofDays(2)).toString())
+        assertThat(student.put("/api/v1/admin/users/$id/plan", paid).status).isEqualTo(403)
+        assertThat(owner.put("/api/v1/admin/users/$id/plan", paid).status).isEqualTo(204)
+        assertThat(plan()).isEqualTo("PAGO")
+        val ahead = next(student, "?adiantar=1")
+        assertThat(ahead["due"]["kind"].asString()).`as`("o novo de amanhã").isEqualTo("NOVO")
+        assertThat(student.get("/api/v1/study/next?adiantar=8").code()).isEqualTo("ADIANTAR_INVALIDO")
+        assertThat(settings(50).status).isEqualTo(200)
+
+        // Venceu: volta ao grátis sozinho, e o limite salvo no pago passa a valer até o do grátis.
+        later(Duration.ofDays(3), student, owner)
+        assertThat(plan()).isEqualTo("GRATUITO")
+        assertThat(student.get("/api/v1/study/settings").body()["newPerDay"].asInt()).isEqualTo(20)
+        assertThat(student.get("/api/v1/study/next?adiantar=1").status).isEqualTo(403)
+    }
+
+    @Test
     fun `cartão nasce como rascunho e só aparece para o aluno depois de publicado`() {
         val owner = owner()
         val item = publishFicha(

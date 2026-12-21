@@ -3,11 +3,13 @@ package br.com.fisiovision.study
 import br.com.fisiovision.content.CardField
 import br.com.fisiovision.content.StudyCard
 import br.com.fisiovision.content.StudyCards
+import br.com.fisiovision.identity.Plans
 import br.com.fisiovision.identity.UserZones
 import br.com.fisiovision.platform.persistence.schema.tables.records.CardProgressRecord
 import br.com.fisiovision.platform.toDb
 import br.com.fisiovision.platform.web.ApiException
 import br.com.fisiovision.platform.web.NotFoundException
+import br.com.fisiovision.platform.web.RuleException
 import br.com.fisiovision.study.fsrs.Memory
 import br.com.fisiovision.study.fsrs.Phase
 import br.com.fisiovision.study.fsrs.Rating
@@ -83,12 +85,27 @@ class StudyService(
     private val cards: StudyCards,
     private val store: ReviewStore,
     private val zones: UserZones,
+    private val plans: Plans,
     private val clock: Clock,
 ) {
+    /**
+     * [aheadDays] adianta o estudo (plano pago, ADR-0014): entram as revisões que venceriam nos próximos dias e
+     * os cartões novos desses dias. O que se estuda adiantado conta para hoje.
+     */
     @Transactional(readOnly = true)
-    fun next(userId: String, filter: StudyFilter): NextCard {
+    fun next(userId: String, filter: StudyFilter, aheadDays: Int = 0): NextCard {
+        if (aheadDays !in 0..MAX_AHEAD_DAYS) {
+            throw RuleException("ADIANTAR_INVALIDO", "Dá para adiantar de 1 a $MAX_AHEAD_DAYS dias.")
+        }
+        if (aheadDays > 0 && !plans.isPaid(userId)) {
+            throw ApiException(
+                HttpStatus.FORBIDDEN,
+                "PLANO_PAGO",
+                "Adiantar o estudo dos próximos dias é do plano pago.",
+            )
+        }
         val now = clock.instant()
-        val queue = queue(userId, filter, now)
+        val queue = queue(userId, filter, now, aheadDays)
         val pick = queue.learningDue.firstOrNull()
             ?: queue.reviewDue.firstOrNull()
             ?: queue.newCards.firstOrNull()
@@ -198,11 +215,34 @@ class StudyService(
         )
     }
 
-    internal fun queue(userId: String, filter: StudyFilter, now: Instant): Queue {
+    /** Os limites que valem: no plano grátis, os cartões novos do dia param em [FREE_NEW_PER_DAY]. */
+    @Transactional(readOnly = true)
+    fun settings(userId: String): StudySettings {
+        val saved = store.settings(userId)
+        if (plans.isPaid(userId) || saved.newPerDay <= FREE_NEW_PER_DAY) return saved
+        return saved.copy(newPerDay = FREE_NEW_PER_DAY)
+    }
+
+    fun saveSettings(userId: String, settings: StudySettings): StudySettings {
+        if (settings.newPerDay > FREE_NEW_PER_DAY && !plans.isPaid(userId)) {
+            throw RuleException(
+                "LIMITE_DO_PLANO",
+                "No plano grátis, são até $FREE_NEW_PER_DAY cartões novos por dia.",
+            )
+        }
+        store.saveSettings(userId, settings)
+        return settings(userId)
+    }
+
+    internal fun queue(userId: String, filter: StudyFilter, now: Instant, aheadDays: Int = 0): Queue {
         val zone = zones.of(userId)
-        val settings = store.settings(userId)
-        val (newToday, reviewsToday) = store.dayCounts(userId, StudyDays.of(now, zone))
+        val settings = settings(userId)
+        val today = StudyDays.of(now, zone)
+        val (newToday, reviewsToday) = store.dayCounts(userId, today)
         val dayEnd = StudyDays.end(now, zone)
+        // Adiantar N dias: a fila vai até o fim do N-ésimo dia seguinte, e os limites somam os desses dias.
+        val days = 1 + aheadDays
+        val reviewsUntil = StudyDays.start(today.plusDays(days.toLong()), zone).toDb()
         val progress = store.progress(userId)
         val entries = cards.published().filter(filter::matches).map { card ->
             Entry(card, progress[card.id]?.takeIf { it.contentRevision == card.contentRevision })
@@ -217,10 +257,13 @@ class StudyService(
             learningDue = learning.filter { it.progress!!.dueAt <= nowDb },
             learningAhead = learning.filter { it.progress!!.dueAt in nowDb..aheadLimit && it.progress.dueAt > nowDb },
             learningLater = learning.filter { it.progress!!.dueAt in nowDb..dayEndDb && it.progress.dueAt > nowDb },
-            reviewDue = started.filter { it.progress!!.phase == Phase.REVISAO.name && it.progress.dueAt < dayEndDb }
+            reviewDue = started.filter {
+                it.progress!!.phase == Phase.REVISAO.name && it.progress.dueAt < reviewsUntil
+            }
                 .sortedBy { it.progress!!.dueAt }
-                .take(maxOf(0, settings.reviewsPerDay - reviewsToday)),
-            newCards = fresh.sortedBy { order(userId, it.card.id) }.take(maxOf(0, settings.newPerDay - newToday)),
+                .take(maxOf(0, settings.reviewsPerDay * days - reviewsToday)),
+            newCards = fresh.sortedBy { order(userId, it.card.id) }
+                .take(maxOf(0, settings.newPerDay * days - newToday)),
             total = entries.size,
             seen = started.size,
             newToday = newToday,
@@ -268,10 +311,16 @@ class StudyService(
         fun counts() = QueueCounts(learningDue.size, reviewDue.size, newCards.size)
     }
 
-    private companion object {
+    companion object {
+        /** Cartões novos por dia no plano grátis. O padrão de todo mundo já é este. */
+        const val FREE_NEW_PER_DAY = 20
+
+        /** No plano pago, quantos dias dá para adiantar de uma vez. */
+        const val MAX_AHEAD_DAYS = 7
+
         /** Sem mais nada para estudar, o cartão em aprendizado que volta em até 20 minutos já pode vir. */
-        val LEARN_AHEAD: Duration = Duration.ofMinutes(20)
-        const val MAX_DURATION_MS = 600_000L
+        private val LEARN_AHEAD: Duration = Duration.ofMinutes(20)
+        private const val MAX_DURATION_MS = 600_000L
     }
 }
 

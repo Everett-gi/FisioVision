@@ -4,13 +4,17 @@ import br.com.fisiovision.audit.AuditAction
 import br.com.fisiovision.audit.AuditEventView
 import br.com.fisiovision.audit.AuditLog
 import br.com.fisiovision.identity.CurrentUser
+import br.com.fisiovision.identity.Plans
+import br.com.fisiovision.identity.StudyPlan
 import br.com.fisiovision.identity.account.AccountService
 import br.com.fisiovision.identity.account.AccountStatus
 import br.com.fisiovision.identity.account.Accounts
 import br.com.fisiovision.identity.session.Sessions
 import br.com.fisiovision.platform.persistence.schema.tables.references.ROLE
 import br.com.fisiovision.platform.persistence.schema.tables.references.USER_ACCOUNT
+import br.com.fisiovision.platform.persistence.schema.tables.references.USER_PLAN
 import br.com.fisiovision.platform.persistence.schema.tables.references.USER_ROLE
+import br.com.fisiovision.platform.toDb
 import br.com.fisiovision.platform.web.NotFoundException
 import br.com.fisiovision.platform.web.RuleException
 import org.jooq.DSLContext
@@ -26,6 +30,8 @@ import org.springframework.web.bind.annotation.RequestMapping
 import org.springframework.web.bind.annotation.RequestParam
 import org.springframework.web.bind.annotation.ResponseStatus
 import org.springframework.web.bind.annotation.RestController
+import java.time.Clock
+import java.time.Instant
 
 data class RoleView(val id: String, val description: String)
 
@@ -37,6 +43,7 @@ data class UserRow(
     val status: AccountStatus,
     val createdAt: String,
     val roles: List<String>,
+    val plan: StudyPlan,
 )
 
 /** `next` vai em `after` para buscar a página seguinte; nulo quando acabou. */
@@ -48,6 +55,9 @@ data class RolesRequest(val roles: Set<String>)
 
 data class StatusRequest(val status: AccountStatus)
 
+/** `paidUntil` é obrigatório no plano pago e precisa estar no futuro. */
+data class PlanRequest(val plan: StudyPlan, val paidUntil: Instant?)
+
 @Service
 @Transactional
 class UserAdmin(
@@ -56,6 +66,8 @@ class UserAdmin(
     private val service: AccountService,
     private val sessions: Sessions,
     private val audit: AuditLog,
+    private val plans: Plans,
+    private val clock: Clock,
 ) {
     @Transactional(readOnly = true)
     fun roles(): List<RoleView> = db.selectFrom(ROLE).orderBy(ROLE.ID).fetch { RoleView(it.id, it.description) }
@@ -87,6 +99,7 @@ class UserAdmin(
                     AccountStatus.valueOf(it.status!!),
                     it.createdAt,
                     roles[it.id].orEmpty().filterNotNull(),
+                    plans.of(it.id).plan,
                 )
             },
             shown.lastOrNull()?.email?.takeIf { rows.size > PAGE },
@@ -127,6 +140,31 @@ class UserAdmin(
         audit.record(action, actorId, userId)
     }
 
+    /** Enquanto não houver pagamento pelo app, o plano pago é dado aqui, com validade. */
+    fun setPlan(actorId: String, userId: String, plan: StudyPlan, paidUntil: Instant?) {
+        requireUser(userId)
+        when (plan) {
+            StudyPlan.GRATUITO -> db.deleteFrom(USER_PLAN).where(USER_PLAN.USER_ID.eq(userId)).execute()
+
+            StudyPlan.PAGO -> {
+                val until = paidUntil ?: throw RuleException("VALIDADE_FALTANDO", "Diga até quando vale o plano pago.")
+                if (!until.isAfter(clock.instant())) {
+                    throw RuleException("VALIDADE_PASSADA", "A validade do plano pago precisa estar no futuro.")
+                }
+                val now = clock.instant().toDb()
+                db.insertInto(USER_PLAN).set(USER_PLAN.USER_ID, userId).set(USER_PLAN.PLAN, plan.name)
+                    .set(USER_PLAN.PAID_UNTIL, until.toDb()).set(USER_PLAN.UPDATED_AT, now)
+                    .set(USER_PLAN.UPDATED_BY, actorId)
+                    .onConflict(USER_PLAN.USER_ID).doUpdate()
+                    .set(USER_PLAN.PLAN, plan.name).set(USER_PLAN.PAID_UNTIL, until.toDb())
+                    .set(USER_PLAN.UPDATED_AT, now).set(USER_PLAN.UPDATED_BY, actorId)
+                    .execute()
+            }
+        }
+        val detail = if (plan == StudyPlan.PAGO) "PAGO até ${paidUntil!!.toDb()}" else "GRATUITO"
+        audit.record(AuditAction.PLANO_ALTERADO, actorId, userId, detail = detail)
+    }
+
     private fun requireUser(id: String) {
         accounts.byId(id) ?: throw NotFoundException("CONTA_NAO_ENCONTRADA", "Esta conta não existe mais.")
     }
@@ -158,6 +196,12 @@ class AdminController(private val users: UserAdmin, private val audit: AuditLog)
     @ResponseStatus(HttpStatus.NO_CONTENT)
     fun setStatus(user: CurrentUser, @PathVariable id: String, @RequestBody body: StatusRequest) =
         users.setStatus(user.id, id, body.status)
+
+    @PutMapping("/users/{id}/plan")
+    @PreAuthorize("hasAuthority('usuario:gerenciar')")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    fun setPlan(user: CurrentUser, @PathVariable id: String, @RequestBody body: PlanRequest) =
+        users.setPlan(user.id, id, body.plan, body.paidUntil)
 
     /** Consultar a trilha também fica na trilha. */
     @GetMapping("/audit")

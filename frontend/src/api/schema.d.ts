@@ -788,6 +788,22 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/admin/users/{id}/plan": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["setPlan"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/admin/users/{id}/roles": {
         parameters: {
             query?: never;
@@ -2026,7 +2042,7 @@ export interface components {
         };
         AuditEventView: {
             /** @enum {string} */
-            action: "CONTA_CRIADA" | "EMAIL_CONFIRMADO" | "EMAIL_TROCADO" | "LOGIN" | "LOGOUT" | "SESSAO_ENCERRADA" | "REFRESH_REUTILIZADO" | "SENHA_TROCADA" | "SENHA_REDEFINIDA" | "PROVEDOR_VINCULADO" | "PROVEDOR_DESVINCULADO" | "DADOS_EXPORTADOS" | "CONTA_EXCLUIDA" | "PAPEIS_ALTERADOS" | "CONTA_BLOQUEADA" | "CONTA_REATIVADA" | "AUDITORIA_CONSULTADA" | "FONTE_CRIADA" | "FONTE_ALTERADA" | "ARQUIVO_ENVIADO" | "RASCUNHOS_EXTRAIDOS" | "CONTEUDO_CRIADO" | "CONTEUDO_EDITADO" | "CONTEUDO_ENVIADO" | "CONTEUDO_DEVOLVIDO" | "CONTEUDO_APROVADO" | "CONTEUDO_PUBLICADO" | "CONTEUDO_ARQUIVADO" | "CONTEUDO_DESCARTADO" | "CARTOES_GERADOS" | "CARTAO_PUBLICADO" | "CARTAO_ARQUIVADO" | "QUESTAO_CRIADA" | "QUESTAO_EDITADA" | "QUESTAO_PUBLICADA" | "QUESTAO_ARQUIVADA" | "QUESTAO_DESCARTADA" | "QUESTOES_GERADAS" | "SIMULADO_CRIADO" | "SIMULADO_EDITADO" | "SIMULADO_PUBLICADO" | "SIMULADO_ARQUIVADO" | "VIDEO_CRIADO" | "VIDEO_EDITADO" | "VIDEO_ENVIADO" | "VIDEO_PUBLICADO" | "VIDEO_ARQUIVADO" | "DIAGRAMA_CRIADO" | "DIAGRAMA_EDITADO" | "DIAGRAMA_PUBLICADO" | "DIAGRAMA_ARQUIVADO" | "CLINICO_CRIADO" | "CLINICO_EDITADO" | "CLINICO_REVISADO" | "CLINICO_PUBLICADO" | "CLINICO_ARQUIVADO";
+            action: "CONTA_CRIADA" | "EMAIL_CONFIRMADO" | "EMAIL_TROCADO" | "LOGIN" | "LOGOUT" | "SESSAO_ENCERRADA" | "REFRESH_REUTILIZADO" | "SENHA_TROCADA" | "SENHA_REDEFINIDA" | "PROVEDOR_VINCULADO" | "PROVEDOR_DESVINCULADO" | "DADOS_EXPORTADOS" | "CONTA_EXCLUIDA" | "PAPEIS_ALTERADOS" | "CONTA_BLOQUEADA" | "CONTA_REATIVADA" | "AUDITORIA_CONSULTADA" | "FONTE_CRIADA" | "FONTE_ALTERADA" | "ARQUIVO_ENVIADO" | "RASCUNHOS_EXTRAIDOS" | "CONTEUDO_CRIADO" | "CONTEUDO_EDITADO" | "CONTEUDO_ENVIADO" | "CONTEUDO_DEVOLVIDO" | "CONTEUDO_APROVADO" | "CONTEUDO_PUBLICADO" | "CONTEUDO_ARQUIVADO" | "CONTEUDO_DESCARTADO" | "CARTOES_GERADOS" | "CARTAO_PUBLICADO" | "CARTAO_ARQUIVADO" | "QUESTAO_CRIADA" | "QUESTAO_EDITADA" | "QUESTAO_PUBLICADA" | "QUESTAO_ARQUIVADA" | "QUESTAO_DESCARTADA" | "QUESTOES_GERADAS" | "SIMULADO_CRIADO" | "SIMULADO_EDITADO" | "SIMULADO_PUBLICADO" | "SIMULADO_ARQUIVADO" | "VIDEO_CRIADO" | "VIDEO_EDITADO" | "VIDEO_ENVIADO" | "VIDEO_PUBLICADO" | "VIDEO_ARQUIVADO" | "DIAGRAMA_CRIADO" | "DIAGRAMA_EDITADO" | "DIAGRAMA_PUBLICADO" | "DIAGRAMA_ARQUIVADO" | "CLINICO_CRIADO" | "CLINICO_EDITADO" | "CLINICO_REVISADO" | "CLINICO_PUBLICADO" | "CLINICO_ARQUIVADO" | "PLANO_ALTERADO";
             actorId?: string | null;
             at: string;
             detail?: string | null;
@@ -2646,6 +2662,7 @@ export interface components {
             name: string;
             noticeAcknowledged: boolean;
             permissions: string[];
+            plan: components["schemas"]["PlanView"];
             providers: string[];
             roles: string[];
             timezone: string;
@@ -2720,6 +2737,17 @@ export interface components {
             number: number;
             phaseId: string;
             studiedAt: string;
+        };
+        PlanRequest: {
+            /** Format: date-time */
+            paidUntil?: string | null;
+            /** @enum {string} */
+            plan: "GRATUITO" | "PAGO";
+        };
+        PlanView: {
+            paidUntil?: string | null;
+            /** @enum {string} */
+            plan: "GRATUITO" | "PAGO";
         };
         ProfileRequest: {
             name: string;
@@ -3377,6 +3405,8 @@ export interface components {
             email: string;
             id: string;
             name: string;
+            /** @enum {string} */
+            plan: "GRATUITO" | "PAGO";
             roles: string[];
             /** @enum {string} */
             status: "ATIVA" | "BLOQUEADA";
@@ -4823,6 +4853,30 @@ export interface operations {
             };
         };
     };
+    setPlan: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PlanRequest"];
+            };
+        };
+        responses: {
+            /** @description No Content */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
     setRoles: {
         parameters: {
             query?: never;
@@ -6243,6 +6297,7 @@ export interface operations {
                 regiao?: string;
                 tema?: string;
                 tipo?: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO";
+                adiantar?: number;
             };
             header?: never;
             path?: never;

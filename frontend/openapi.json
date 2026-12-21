@@ -344,7 +344,7 @@
       "AuditEventView" : {
         "properties" : {
           "action" : {
-            "enum" : [ "CONTA_CRIADA", "EMAIL_CONFIRMADO", "EMAIL_TROCADO", "LOGIN", "LOGOUT", "SESSAO_ENCERRADA", "REFRESH_REUTILIZADO", "SENHA_TROCADA", "SENHA_REDEFINIDA", "PROVEDOR_VINCULADO", "PROVEDOR_DESVINCULADO", "DADOS_EXPORTADOS", "CONTA_EXCLUIDA", "PAPEIS_ALTERADOS", "CONTA_BLOQUEADA", "CONTA_REATIVADA", "AUDITORIA_CONSULTADA", "FONTE_CRIADA", "FONTE_ALTERADA", "ARQUIVO_ENVIADO", "RASCUNHOS_EXTRAIDOS", "CONTEUDO_CRIADO", "CONTEUDO_EDITADO", "CONTEUDO_ENVIADO", "CONTEUDO_DEVOLVIDO", "CONTEUDO_APROVADO", "CONTEUDO_PUBLICADO", "CONTEUDO_ARQUIVADO", "CONTEUDO_DESCARTADO", "CARTOES_GERADOS", "CARTAO_PUBLICADO", "CARTAO_ARQUIVADO", "QUESTAO_CRIADA", "QUESTAO_EDITADA", "QUESTAO_PUBLICADA", "QUESTAO_ARQUIVADA", "QUESTAO_DESCARTADA", "QUESTOES_GERADAS", "SIMULADO_CRIADO", "SIMULADO_EDITADO", "SIMULADO_PUBLICADO", "SIMULADO_ARQUIVADO", "VIDEO_CRIADO", "VIDEO_EDITADO", "VIDEO_ENVIADO", "VIDEO_PUBLICADO", "VIDEO_ARQUIVADO", "DIAGRAMA_CRIADO", "DIAGRAMA_EDITADO", "DIAGRAMA_PUBLICADO", "DIAGRAMA_ARQUIVADO", "CLINICO_CRIADO", "CLINICO_EDITADO", "CLINICO_REVISADO", "CLINICO_PUBLICADO", "CLINICO_ARQUIVADO" ],
+            "enum" : [ "CONTA_CRIADA", "EMAIL_CONFIRMADO", "EMAIL_TROCADO", "LOGIN", "LOGOUT", "SESSAO_ENCERRADA", "REFRESH_REUTILIZADO", "SENHA_TROCADA", "SENHA_REDEFINIDA", "PROVEDOR_VINCULADO", "PROVEDOR_DESVINCULADO", "DADOS_EXPORTADOS", "CONTA_EXCLUIDA", "PAPEIS_ALTERADOS", "CONTA_BLOQUEADA", "CONTA_REATIVADA", "AUDITORIA_CONSULTADA", "FONTE_CRIADA", "FONTE_ALTERADA", "ARQUIVO_ENVIADO", "RASCUNHOS_EXTRAIDOS", "CONTEUDO_CRIADO", "CONTEUDO_EDITADO", "CONTEUDO_ENVIADO", "CONTEUDO_DEVOLVIDO", "CONTEUDO_APROVADO", "CONTEUDO_PUBLICADO", "CONTEUDO_ARQUIVADO", "CONTEUDO_DESCARTADO", "CARTOES_GERADOS", "CARTAO_PUBLICADO", "CARTAO_ARQUIVADO", "QUESTAO_CRIADA", "QUESTAO_EDITADA", "QUESTAO_PUBLICADA", "QUESTAO_ARQUIVADA", "QUESTAO_DESCARTADA", "QUESTOES_GERADAS", "SIMULADO_CRIADO", "SIMULADO_EDITADO", "SIMULADO_PUBLICADO", "SIMULADO_ARQUIVADO", "VIDEO_CRIADO", "VIDEO_EDITADO", "VIDEO_ENVIADO", "VIDEO_PUBLICADO", "VIDEO_ARQUIVADO", "DIAGRAMA_CRIADO", "DIAGRAMA_EDITADO", "DIAGRAMA_PUBLICADO", "DIAGRAMA_ARQUIVADO", "CLINICO_CRIADO", "CLINICO_EDITADO", "CLINICO_REVISADO", "CLINICO_PUBLICADO", "CLINICO_ARQUIVADO", "PLANO_ALTERADO" ],
             "type" : "string"
           },
           "actorId" : {
@@ -2310,6 +2310,9 @@
             "type" : "array",
             "uniqueItems" : true
           },
+          "plan" : {
+            "$ref" : "#/components/schemas/PlanView"
+          },
           "providers" : {
             "items" : {
               "type" : "string"
@@ -2327,7 +2330,7 @@
             "type" : "string"
           }
         },
-        "required" : [ "email", "hasPassword", "id", "name", "noticeAcknowledged", "permissions", "providers", "roles", "timezone" ],
+        "required" : [ "email", "hasPassword", "id", "name", "noticeAcknowledged", "permissions", "plan", "providers", "roles", "timezone" ],
         "type" : "object"
       },
       "NewClinical" : {
@@ -2559,6 +2562,33 @@
           }
         },
         "required" : [ "number", "phaseId", "studiedAt" ],
+        "type" : "object"
+      },
+      "PlanRequest" : {
+        "properties" : {
+          "paidUntil" : {
+            "format" : "date-time",
+            "type" : [ "string", "null" ]
+          },
+          "plan" : {
+            "enum" : [ "GRATUITO", "PAGO" ],
+            "type" : "string"
+          }
+        },
+        "required" : [ "plan" ],
+        "type" : "object"
+      },
+      "PlanView" : {
+        "properties" : {
+          "paidUntil" : {
+            "type" : [ "string", "null" ]
+          },
+          "plan" : {
+            "enum" : [ "GRATUITO", "PAGO" ],
+            "type" : "string"
+          }
+        },
+        "required" : [ "plan" ],
         "type" : "object"
       },
       "ProfileRequest" : {
@@ -4645,6 +4675,10 @@
           "name" : {
             "type" : "string"
           },
+          "plan" : {
+            "enum" : [ "GRATUITO", "PAGO" ],
+            "type" : "string"
+          },
           "roles" : {
             "items" : {
               "type" : "string"
@@ -4659,7 +4693,7 @@
             "type" : "boolean"
           }
         },
-        "required" : [ "createdAt", "email", "id", "name", "roles", "status", "verified" ],
+        "required" : [ "createdAt", "email", "id", "name", "plan", "roles", "status", "verified" ],
         "type" : "object"
       },
       "VersionView" : {
@@ -6572,6 +6606,35 @@
         "tags" : [ "admin-controller" ]
       }
     },
+    "/api/v1/admin/users/{id}/plan" : {
+      "put" : {
+        "operationId" : "setPlan",
+        "parameters" : [ {
+          "in" : "path",
+          "name" : "id",
+          "required" : true,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/PlanRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "204" : {
+            "description" : "No Content"
+          }
+        },
+        "tags" : [ "admin-controller" ]
+      }
+    },
     "/api/v1/admin/users/{id}/roles" : {
       "put" : {
         "operationId" : "setRoles",
@@ -8263,6 +8326,14 @@
           "schema" : {
             "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO" ],
             "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "adiantar",
+          "required" : false,
+          "schema" : {
+            "format" : "int32",
+            "type" : "integer"
           }
         } ],
         "responses" : {

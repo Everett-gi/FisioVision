@@ -58,7 +58,9 @@ class StudyController(
         @RequestParam regiao: String?,
         @RequestParam tema: String?,
         @RequestParam tipo: CardField?,
-    ): NextCard = study.next(user.id, StudyFilter(regiao, tema, tipo))
+        /** Plano pago: quantos dias adiantar, de 1 a 7. */
+        @RequestParam adiantar: Int?,
+    ): NextCard = study.next(user.id, StudyFilter(regiao, tema, tipo), adiantar ?: 0)
 
     @PostMapping("/reviews")
     @ResponseStatus(HttpStatus.OK)
@@ -69,11 +71,9 @@ class StudyController(
     fun stats(user: CurrentUser): StudyStats = insights.stats(user.id)
 
     @GetMapping("/settings")
-    fun settings(user: CurrentUser): StudySettings = store.settings(user.id)
+    fun settings(user: CurrentUser): StudySettings = study.settings(user.id)
 
     @PutMapping("/settings")
-    fun saveSettings(user: CurrentUser, @Valid @RequestBody body: SettingsRequest): StudySettings {
-        store.saveSettings(user.id, StudySettings(body.newPerDay, body.reviewsPerDay))
-        return store.settings(user.id)
-    }
+    fun saveSettings(user: CurrentUser, @Valid @RequestBody body: SettingsRequest): StudySettings =
+        study.saveSettings(user.id, StudySettings(body.newPerDay, body.reviewsPerDay))
 }

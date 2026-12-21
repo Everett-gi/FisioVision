@@ -3,6 +3,8 @@ package br.com.fisiovision.identity.web
 import br.com.fisiovision.audit.AuditAction
 import br.com.fisiovision.audit.AuditLog
 import br.com.fisiovision.identity.CurrentUser
+import br.com.fisiovision.identity.PlanView
+import br.com.fisiovision.identity.Plans
 import br.com.fisiovision.identity.account.AccountService
 import br.com.fisiovision.identity.account.Accounts
 import br.com.fisiovision.identity.privacy.PrivacyNotice
@@ -39,6 +41,7 @@ data class MeView(
     val roles: Set<String>,
     val permissions: Set<String>,
     val noticeAcknowledged: Boolean,
+    val plan: PlanView,
 )
 
 data class ProfileRequest(
@@ -68,6 +71,7 @@ class MeController(
     private val personalData: List<PersonalData>,
     private val audit: AuditLog,
     private val clock: Clock,
+    private val plans: Plans,
 ) {
     @GetMapping
     fun me(user: CurrentUser): MeView {
@@ -78,7 +82,7 @@ class MeController(
             accounts.providers(
                 user.id,
             ),
-            accounts.roles(user.id), accounts.permissions(user.id), notice.acknowledgedBy(user.id),
+            accounts.roles(user.id), accounts.permissions(user.id), notice.acknowledgedBy(user.id), plans.of(user.id),
         )
     }
 
