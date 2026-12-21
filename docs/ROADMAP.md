@@ -14,7 +14,7 @@ Cada fase entrega algo que funciona de ponta a ponta. Uma fase só começa quand
 | 7 | Mapas mentais e linha do tempo | pronta |
 | 8 | Casos clínicos e protocolos | pronta, sem conteúdo real ainda |
 | 9 | Auditoria final e lançamento | em andamento |
-| 10 | App para celular e tablet, na Play Store | próxima |
+| 10 | App para celular e tablet, em APK fora da Play Store | próxima |
 | 11 | Conteúdo só de fontes abertas | pendente |
 
 Mudei uma coisa em relação ao plano: o laboratório 3D saiu da fase 7 para a 1. Era o maior risco técnico, e o conceito anatômico que ele trouxe é a base dos cartões e questões.
@@ -41,9 +41,9 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 **Fase 9.** Verificação pelo OWASP ASVS nível 2, restauração ensaiada em servidor, teste de carga com o número de alunos esperado, aviso de privacidade com revisão jurídica.
 
-**Fase 10.** Estudar pelo celular e pelo tablet é o motivo principal do app. Cartões, questões, casos, PDFs, vídeos e laboratório funcionam com o toque, em retrato e paisagem, testados em tamanhos de celular e de tablet. O nome visível é fisionation, como o domínio. O app está no teste fechado da Play Store, com o caminho para a produção descrito.
+**Fase 10.** Estudar pelo celular e pelo tablet é o motivo principal do app. Cartões, questões, casos, PDFs, vídeos e laboratório funcionam com o toque, em retrato e paisagem, testados em tamanhos de celular e de tablet. O nome visível é fisionation, como o domínio. O app é um APK instalado fora da Play Store, registrado numa conta de distribuição limitada do Android (até 50 aparelhos, sem custo). Mudança nas telas e no conteúdo chega sem reinstalar o APK.
 
-**Fase 11.** Nenhuma fonte sem licença aberta no app ([ADR-0013](adr/0013-so-fontes-abertas.md)). Toda fonte mostra a licença e a atribuição. O laboratório 3D não muda. A produção na Play Store espera esta fase.
+**Fase 11.** Nenhuma fonte sem licença aberta no app ([ADR-0013](adr/0013-so-fontes-abertas.md)). Toda fonte mostra a licença e a atribuição. O laboratório 3D não muda.
 
 ## Pendências
 
@@ -58,7 +58,7 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ### 21/12/2026, mudança de rumo do conteúdo e do produto
 
-Decidido pelo dono: o app só usa fonte de licença aberta, porque não vai haver autorização das docentes ([ADR-0013](adr/0013-so-fontes-abertas.md)). O motivo principal do app é estudar pelo celular e pelo tablet, e ele vai para a Play Store da melhor maneira possível. O nome passa a ser fisionation, como o domínio. O site está no ar em https://fisionation.com.br, no computador do dono, pelo túnel da Cloudflare.
+Decidido pelo dono: o app só usa fonte de licença aberta, porque não vai haver autorização das docentes ([ADR-0013](adr/0013-so-fontes-abertas.md)). O motivo principal do app é estudar pelo celular e pelo tablet. Primeiro o plano era a Play Store; no mesmo dia, o dono trocou por um APK instalado fora da loja. O nome passa a ser fisionation, como o domínio. O site está no ar em https://fisionation.com.br, no computador do dono, pelo túnel da Cloudflare.
 
 Levantamento: 19 das 21 fontes e 3 dos 4 casos dependem de fonte sem licença aberta. O laboratório 3D fica como está: os modelos são abertos. Nada foi apagado ainda: a limpeza é a fase 11.
 

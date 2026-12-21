@@ -6,7 +6,7 @@
 
 Até aqui, o acervo misturava fontes abertas com aulas de docentes, apostilas sem autoria e livros de direitos reservados. O app citava essas fontes com a página e não mostrava o arquivo sem autorização.
 
-O dono não vai conseguir a autorização das docentes. E o app vai para a Play Store, para fora do grupo de alunas. A decisão dele: o app só usa fonte de licença aberta.
+O dono não vai conseguir a autorização das docentes. E o app vai virar um APK instalado no celular, que pode circular além do grupo de alunas. A decisão dele: o app só usa fonte de licença aberta.
 
 ## Decisão
 
@@ -33,4 +33,4 @@ Os PDFs em `Fontes/` continuam fora do git e não vão para o app.
 ## Consequências
 
 - O conteúdo cresce mais devagar: cada fonte nova precisa de licença conferida antes de entrar.
-- Fica mais fácil publicar na Play Store e abrir o app para mais gente sem pedir autorização a ninguém.
+- Fica mais fácil distribuir o APK e abrir o app para mais gente sem pedir autorização a ninguém.

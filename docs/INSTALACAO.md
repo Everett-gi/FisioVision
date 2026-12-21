@@ -184,11 +184,16 @@ Ela não tem memória para construir o app. Precisa de uma versão publicada no 
 2. `cp .env.example .env` e escreva `FISIOVISION_VERSION=X.Y.Z` no fim do arquivo.
 3. `bash deploy/instalar.sh`. Ele limita a memória do Java sozinho.
 
-## Play Store, mais para frente
+## App para Android (APK), mais para frente
 
-O app da loja abre este mesmo site em tela cheia. Falta no código: ícones, manifesto e o arquivo que liga o site ao app. Do lado do dono:
+O app vai ser um APK instalado fora da Play Store. Desde 30/09/2026, no Brasil, um app só instala em Android certificado se o pacote estiver registrado por um desenvolvedor verificado, mesmo fora da loja. [Regra oficial](https://developer.android.com/developer-verification).
 
-1. O site no ar, estável, com o aviso de privacidade revisado.
-2. Conta no Play Console: US$ 25, uma vez, com documento de identidade e um aparelho Android.
-3. Conta pessoal nova precisa de **teste fechado com pelo menos 12 pessoas por 14 dias seguidos** antes de publicar. [Regra oficial](https://support.google.com/googleplay/android-developer/answer/14151465).
-4. Formulários da loja: segurança dos dados, classificação, público e um login de teste para quem revisa. A exclusão de conta pelo app já existe em Minha conta.
+Para poucas pessoas, a saída é a conta de **distribuição limitada**, no Android Developer Console. [Detalhes](https://developer.android.com/developer-verification/guides/limited-distribution):
+
+- É grátis e não pede documento de identidade.
+- Precisa de conta Google com verificação em duas etapas, um perfil de pagamentos do Google (nome e endereço) e um e-mail de contato.
+- Registra o app e permite instalar em até 50 aparelhos. Cada pessoa autoriza o próprio aparelho por QR code ou link.
+
+APK não instala em iPhone nem em iPad. Para eles, o site aberto no navegador continua servindo.
+
+A chave que assina o APK não vai para o git. Guarde uma cópia fora do computador: sem ela, não dá para publicar atualização do mesmo app.
