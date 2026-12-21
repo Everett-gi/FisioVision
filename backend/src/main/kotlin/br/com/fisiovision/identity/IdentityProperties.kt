@@ -14,6 +14,7 @@ data class IdentityProperties(
     val devPassword: String?,
     @DefaultValue val google: Provider,
     @DefaultValue val argon2: Argon2,
+    @DefaultValue val requests: Requests,
 ) {
     data class Provider(@DefaultValue("") val clientId: String, @DefaultValue("") val clientSecret: String) {
         val configured get() = clientId.isNotBlank() && clientSecret.isNotBlank()
@@ -23,6 +24,12 @@ data class IdentityProperties(
 
     /** Piso da OWASP: 19 MiB e 2 passagens. Subir aqui atualiza cada senha no próximo login. */
     data class Argon2(@DefaultValue("19456") val memoryKib: Int, @DefaultValue("2") val iterations: Int)
+
+    /** Teto de pedidos à API por minuto (ver RequestLimits). Uma turma inteira pode sair pelo mesmo endereço. */
+    data class Requests(
+        @DefaultValue("1200") val accountPerMinute: Int,
+        @DefaultValue("6000") val visitorPerMinute: Int,
+    )
 
     override fun toString() = "IdentityProperties(publicUrl=$publicUrl)"
 }

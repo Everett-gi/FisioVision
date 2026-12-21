@@ -1,6 +1,7 @@
 package br.com.fisiovision.identity
 
 import br.com.fisiovision.IntegrationTest
+import br.com.fisiovision.identity.web.CSRF_COOKIE
 import jakarta.servlet.http.Cookie
 import org.springframework.http.MediaType
 import org.springframework.mock.web.MockHttpServletResponse
@@ -69,7 +70,7 @@ class Browser(private val mvc: MockMvc, private val json: JsonMapper) {
         csrf: Boolean = true,
     ): MockHttpServletResponse {
         if (cookies.isNotEmpty()) builder.cookie(*cookies.map { (k, v) -> Cookie(k, v) }.toTypedArray())
-        if (csrf) cookies["XSRF-TOKEN"]?.let { builder.header("X-XSRF-TOKEN", it) }
+        if (csrf) cookies[CSRF_COOKIE]?.let { builder.header("X-XSRF-TOKEN", it) }
         builder.header("User-Agent", "Mozilla/5.0 (Linux; Android 15) Chrome/140.0 Mobile")
         body?.let { builder.contentType(MediaType.APPLICATION_JSON).content(json.writeValueAsString(it)) }
         val response = mvc.perform(builder).andReturn().response

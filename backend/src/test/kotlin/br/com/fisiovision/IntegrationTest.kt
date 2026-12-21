@@ -31,6 +31,9 @@ import java.util.concurrent.CopyOnWriteArrayList
         // Hash leve só nos testes: o algoritmo e o formato são os mesmos da produção.
         "fisiovision.identity.argon2.memory-kib=1024",
         "fisiovision.identity.argon2.iterations=1",
+        // O relógio dos testes não anda sozinho: o teto por minuto valeria para a bateria inteira.
+        "fisiovision.identity.requests.account-per-minute=1000000",
+        "fisiovision.identity.requests.visitor-per-minute=1000000",
     ],
 )
 @AutoConfigureMockMvc

@@ -2436,6 +2436,7 @@
         "properties" : {
           "atMs" : {
             "format" : "int64",
+            "maximum" : 86400000,
             "minimum" : 0,
             "type" : "integer"
           },
@@ -2571,6 +2572,7 @@
           },
           "positionMs" : {
             "format" : "int64",
+            "maximum" : 86400000,
             "minimum" : 0,
             "type" : "integer"
           }

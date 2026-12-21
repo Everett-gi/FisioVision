@@ -79,6 +79,7 @@ class AccountService(
             accounts.findLink(token, TokenPurpose.CONFIRMAR_EMAIL)?.let { accounts.byId(it.userId) }
                 ?: throw expiredLink()
         requirePassword(account, password, ip)
+        requireActive(account)
         if (!accounts.consumeLink(token)) throw expiredLink()
         verified(account)
         return sessions.open(account.id, device)
@@ -92,16 +93,12 @@ class AccountService(
             passwords.matches(password, null)
             wrongByEmail.hit(normalizeEmail(email))
             wrongByIp.hit(ip)
+            // Sem o e-mail tentado: a trilha não guarda dado pessoal, nem de quem não tem conta.
+            audit.record(AuditAction.LOGIN, actorId = null, targetId = null, ok = false, detail = "conta inexistente")
             throw wrongCredentials()
         }
         requirePassword(account, password, ip)
-        if (account.status == AccountStatus.BLOQUEADA) {
-            throw ApiException(
-                HttpStatus.FORBIDDEN,
-                "CONTA_BLOQUEADA",
-                "Esta conta está bloqueada. Fale com a administração.",
-            )
-        }
+        requireActive(account)
         if (!account.verified) {
             if (allowMail(
                     email,
@@ -230,6 +227,17 @@ class AccountService(
 
     @Scheduled(cron = "0 50 3 * * *")
     fun purge() = accounts.purge(clock.instant().minus(Duration.ofDays(7)).toDb())
+
+    /** Só depois da senha certa: antes disso, a resposta diria a um estranho que a conta existe. */
+    private fun requireActive(account: Account) {
+        if (account.status == AccountStatus.BLOQUEADA) {
+            throw ApiException(
+                HttpStatus.FORBIDDEN,
+                "CONTA_BLOQUEADA",
+                "Esta conta está bloqueada. Fale com a administração.",
+            )
+        }
+    }
 
     private fun requirePassword(account: Account, password: String, ip: String?) {
         wrongByEmail.check(account.email)

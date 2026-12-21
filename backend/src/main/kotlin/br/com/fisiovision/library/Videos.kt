@@ -14,6 +14,7 @@ import br.com.fisiovision.platform.toDb
 import br.com.fisiovision.platform.web.ApiException
 import br.com.fisiovision.platform.web.NotFoundException
 import jakarta.validation.Valid
+import jakarta.validation.constraints.Max
 import jakarta.validation.constraints.Min
 import jakarta.validation.constraints.NotBlank
 import jakarta.validation.constraints.Pattern
@@ -38,6 +39,8 @@ import org.springframework.web.bind.annotation.RequestMapping
 import org.springframework.web.bind.annotation.ResponseStatus
 import org.springframework.web.bind.annotation.RestController
 import java.time.Clock
+
+private const val DAY_MS = 86_400_000L
 
 data class VideoNote(val id: String, val atMs: Long, val text: String, val updatedAt: String)
 
@@ -78,11 +81,14 @@ data class VideoView(
     val notes: List<VideoNote>,
 )
 
-data class ProgressRequest(@field:Min(0) val positionMs: Long, val completed: Boolean?)
+data class ProgressRequest(@field:Min(0) @field:Max(DAY_MS) val positionMs: Long, val completed: Boolean?)
 
 data class FavoriteRequest(val favorite: Boolean)
 
-data class NoteRequest(@field:Min(0) val atMs: Long, @field:NotBlank @field:Size(max = 2_000) val text: String)
+data class NoteRequest(
+    @field:Min(0) @field:Max(DAY_MS) val atMs: Long,
+    @field:NotBlank @field:Size(max = 2_000) val text: String,
+)
 
 /** De onde cada pessoa parou, favoritos e notas por momento do vídeo. */
 @Service
