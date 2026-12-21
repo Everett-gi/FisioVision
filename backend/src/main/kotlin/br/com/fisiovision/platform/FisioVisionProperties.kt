@@ -6,6 +6,8 @@ import java.nio.file.Path
 @ConfigurationProperties("fisiovision")
 data class FisioVisionProperties(
     val contentDir: Path,
+    /** Se os rascunhos de `content/` (fichas, questões, casos) entram ao subir. Os testes desligam. */
+    val contentDrafts: Boolean = true,
     val mediaDir: Path,
     val database: Database,
     val backup: Backup,

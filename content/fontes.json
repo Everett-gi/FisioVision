@@ -21,5 +21,57 @@
   "rights": "LICENCA_ABERTA",
   "license": "CC BY-SA 4.0",
   "note": "Licença escrita no License.txt e no Readme.md do repositório, nessa mesma versão. O aviso atual diz que o publicado a partir de 2027 será CC BY-NC-SA: não trocar por versão de 2027 em diante. O item citado é o número do termo na TA2. O nome em português é tradução do projeto, e a grafia da lista às vezes difere."
+ },
+ {
+  "id": "hands-on-anatomy",
+  "type": "LIVRO",
+  "title": "Hands-on Anatomy",
+  "authors": "Jacqueline Phillips; Michael O’Hara",
+  "publisher": "North Broad Press, Temple University Press",
+  "year": 2024,
+  "isbn": "9781439921241",
+  "url": "https://temple.manifoldapp.org/projects/hands-on-anatomy",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 5 do PDF e na página do livro. A página citada é a do PDF; a impressa é a do PDF menos 9. Erros do livro que não foram copiados: o nervo acessório como CN XII (p. 43; certo na p. 214), a origem do romboide maior nas cervicais (p. 45) e a inserção do peitoral menor também na borda medial (p. 48).",
+  "file": {
+   "name": "Hands-on Anatomy.pdf",
+   "sha256": "9ab8c248e54da8627405d49836f0b670df450b8931b580f26e550bd27f64db37",
+   "pages": 231,
+   "pagesWithoutText": 2
+  }
+ },
+ {
+  "id": "iowa-lab-manual",
+  "type": "SITE",
+  "title": "Fundamentals of Human Anatomy Laboratory Manual",
+  "authors": "Carly Manz",
+  "publisher": "Iowa State University Digital Press",
+  "edition": "26/08/2024",
+  "year": 2024,
+  "doi": "10.31274/isudp.2024.160",
+  "url": "https://iastate.pressbooks.pub/humananatomylab/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita no rodapé da página do livro e na página da editora. O número citado é o do laboratório (capítulo): item 7 é o Lab 7. Citado pela versão da web, que não tem páginas fixas."
+ },
+ {
+  "id": "teste-de-forca-membro-superior",
+  "type": "ARTIGO",
+  "title": "Manual Muscle Testing of the Scapula and the Upper Limb through Bedside Examination",
+  "authors": "K. Vijian; Y. T. Cheng; Z. Idris; A. R. Izaini Ghani; S. Abdul Halim; J. M. Abdullah",
+  "publisher": "Malaysian Journal of Medical Sciences, 30(1):198–212",
+  "year": 2023,
+  "doi": "10.21315/mjms2023.30.1.17",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9984099/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF; a impressa é a do PDF mais 197. O teste de extensão do ombro (p. 5) descreve a pessoa em decúbito dorsal, mas pede para erguer o braço da maca: a posição não foi usada.",
+  "file": {
+   "name": "PMC9984099.pdf",
+   "sha256": "5e231f6eb737cee5d54907b2d5922b940d511645ef9345bf418af2972c25deb7",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
  }
 ]

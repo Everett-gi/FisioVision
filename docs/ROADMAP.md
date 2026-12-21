@@ -47,14 +47,24 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Pendências
 
-- **Mapa do conteúdo e fontes** (fase 10): temas, o que cada um precisa ter e de que fonte sai, com a licença conferida. O dono aprova antes de qualquer texto ser escrito.
-- **Importadores** (fase 10) de fichas, questões, simulados, mapas, linhas do tempo, protocolos e vídeos, no molde de `ClinicalImporter`.
+- **Lotes 2 a 9 do conteúdo** (fase 10), na ordem do [mapa aprovado](MAPA_DO_CONTEUDO.md). O lote 1 espera a conferência do dono ([lista](conferencia/lote-1.md)).
+- **Importadores** (fase 10) de simulados, mapas, linhas do tempo, protocolos e vídeos, com `ShippedDrafts`, como os de fichas e questões.
 - **Limpar o banco no ar** (fase 10): o dono atualiza e apaga as fontes fechadas pela tela ([passos](COMPUTADOR.md)).
 - **Trocar o nome visível** de FisioVision para fisionation (fase 11).
 - **Telas do plano pago** e do "adiantar" (fase 11). O backend está pronto ([ADR-0014](adr/0014-planos.md)).
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 21/12/2026, fase 10, lote 1: fundamentos e ombro
+
+O dono aprovou o [mapa do conteúdo](MAPA_DO_CONTEUDO.md) e mudou a regra de licença: a permissão vale onde quer que esteja escrita, e não só dentro da obra ([ADR-0013](adr/0013-so-fontes-abertas.md)). NC e ND continuam fora, porque ali o uso com plano pago não é permitido.
+
+Entrou: 22 fichas (19 músculos do ombro e do braço, clavícula, escápula e úmero) e 73 questões dos seis tipos (40 de fundamentos e 33 de ombro), com explicação em cada alternativa e página em cada citação. Três fontes novas, todas CC BY. Tudo é rascunho até o dono publicar. O que conferir, página por página, está em [conferencia/lote-1.md](conferencia/lote-1.md).
+
+Feito no app: `content/fichas` e `content/questoes` entram sozinhos quando o app sobe. A tabela `shipped_draft` guarda o que já entrou: cada item entra uma vez, o que o dono editou fica e o que ele descartou não volta. Ficha que o dono já tem não é coberta. Item com defeito fica de fora com aviso no log, e o app sobe. Questões que não são de uma região só ganharam o filtro "Corpo todo".
+
+Conferido na fonte: o Hands-on Anatomy tem quatro erros ou contradições nesse trecho, listados na conferência, e nenhum foi copiado. Ele também tem 42 figuras "usadas com permissão do autor", que a licença do livro não cobre: serve para citar, não para abrir o PDF no app.
 
 ### 21/12/2026, fase 10, limpeza
 

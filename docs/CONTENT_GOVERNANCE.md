@@ -2,7 +2,7 @@
 
 ## Regras
 
-1. Nada acadêmico entra sem fonte e página. Para nomes anatômicos o banco já impede. A fonte tem licença CC0, domínio público, CC BY ou CC BY-SA, escrita na obra ([ADR-0013](adr/0013-so-fontes-abertas.md)).
+1. Nada acadêmico entra sem fonte e página. Para nomes anatômicos o banco já impede. A fonte tem licença CC0, domínio público, CC BY ou CC BY-SA, e o cadastro diz onde a permissão está: na obra, na página dela, no registro oficial ou na lei ([ADR-0013](adr/0013-so-fontes-abertas.md)).
 2. Texto gerado por IA não é fonte.
 3. Ficha nova, escrita na tela ou vinda com o app, fica "a conferir" e não aparece para quem estuda.
 4. Só o dono do app publica, depois de conferir cada campo com a página da fonte (ADR-0008). Publicar sem fonte e página em todo campo preenchido é recusado.
@@ -11,7 +11,7 @@
 7. Arquivo de terceiro não vai para o git nem é servido pelo app sem autorização.
 8. Cartão nasce em rascunho de uma ficha publicada e só entra no estudo quando o dono publica. A resposta do cartão é o texto da ficha publicada, com a fonte e a página dela: corrigir a ficha corrige o cartão.
 9. Questão só vai ao ar com gabarito e fonte com página. A versão publicada não muda; tentativa já começada é corrigida pela versão que mostrou.
-10. PDF de terceiro só abre no app quando o dono libera a leitura e registra o motivo (licença aberta ou autorização). Fechado, o app cita, não distribui.
+10. PDF de terceiro só abre no app quando o dono libera a leitura e registra o motivo (licença aberta ou autorização). Fechado, o app cita, não distribui. Livro de licença aberta com figura "usada com permissão" fica fechado: a licença não cobre a figura.
 11. Vídeo só vai ao ar com origem, licença ou autorização e legenda em português (ou a marca de que não tem fala).
 12. Mapa e linha do tempo: toda ligação diz o que significa; relação cruzada, nota de conceito e evento só vão ao ar com fonte e página.
 13. Caso clínico e protocolo só vão ao ar com a revisão registrada: quem conferiu, quando e com quais páginas. Mudar o rascunho apaga a revisão. O banco recusa a publicação sem ela.
@@ -35,6 +35,12 @@ A região de cada músculo é agrupamento do projeto, para estudo. Por isso o tr
 Em Administração → Fontes: "Nova fonte", preencha os dados e envie o PDF. O arquivo é conferido, lido página a página e guardado cifrado.
 
 `content/fontes.json` é só a carga inicial: depois dela, o que vale é o que foi editado na tela. Um teste recusa fonte sem licença que sirva nesse arquivo.
+
+## Conteúdo que vem com o app
+
+`content/fichas`, `content/questoes` e `content/casos` entram como rascunho quando o app sobe. Cada item entra uma vez: depois disso, vale o que você editou, e o que você descartou não volta. Se você já tem ficha de uma estrutura, a que vem com o app não entra por cima.
+
+Corrigir um arquivo em `content/` não muda o que já entrou: a correção se faz na tela. Item novo no arquivo entra na próxima vez que o app subir.
 
 ## Tirar fonte sem licença
 

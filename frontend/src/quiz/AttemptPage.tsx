@@ -19,7 +19,17 @@ import { FormError, formCss } from '../ui/forms'
 import { Notice, Place, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
 import q from './Quiz.module.css'
-import { letter, MODE_LABELS, move, remaining, remainingWords, score, TYPE_HINTS, TYPE_LABELS } from './words'
+import {
+  letter,
+  MODE_LABELS,
+  move,
+  remaining,
+  remainingWords,
+  score,
+  TYPE_HINTS,
+  TYPE_LABELS,
+  WHOLE_BODY,
+} from './words'
 
 const message = (error: unknown) => (error instanceof Error ? error.message : undefined)
 
@@ -673,7 +683,7 @@ function Result({ attempt }: { attempt: Attempt }) {
       ),
     onSuccess: (next) => navigate({ to: '/questoes/tentativa/$attemptId', params: { attemptId: next.id } }),
   })
-  const regionName = (id: string) => regions.data?.find((r) => r.id === id)?.name ?? 'Sem região'
+  const regionName = (id: string) => regions.data?.find((r) => r.id === id)?.name ?? WHOLE_BODY.name
 
   return (
     <div className={q.runner}>

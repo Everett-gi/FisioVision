@@ -44,6 +44,7 @@ springdoc:
 
 fisiovision:
   content-dir: ${FISIOVISION_CONTENT_DIR:/app/content}
+  content-drafts: ${FISIOVISION_CONTENT_DRAFTS:true}
   media-dir: ${FISIOVISION_MEDIA_DIR:/data/media}
   database:
     path: ${FISIOVISION_DB_PATH:/data/db/fisiovision.db}

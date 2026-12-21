@@ -39,6 +39,8 @@ export default defineConfig({
         SERVER_PORT: '8081',
         FISIOVISION_DATABASE_PATH: `${DATA}/e2e.db`,
         FISIOVISION_MEDIADIR: `${DATA}/media`,
+        // Os testes de tela criam as próprias fichas; as que vêm com o app ocupariam as mesmas estruturas.
+        FISIOVISION_CONTENT_DRAFTS: 'false',
         FISIOVISION_IDENTITY_MAILOUTBOX: `${DATA}/correio`,
       },
       url: `${API}/actuator/health/readiness`,

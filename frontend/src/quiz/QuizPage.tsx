@@ -18,7 +18,16 @@ import { FormError, formCss } from '../ui/forms'
 import { Notice, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
 import q from './Quiz.module.css'
-import { DIFFICULTIES, DIFFICULTY_LABELS, MODE_LABELS, score, TYPE_LABELS, TYPES, when } from './words'
+import {
+  DIFFICULTIES,
+  DIFFICULTY_LABELS,
+  MODE_LABELS,
+  score,
+  TYPE_LABELS,
+  TYPES,
+  WHOLE_BODY,
+  when,
+} from './words'
 
 export function QuizPage() {
   return (
@@ -219,6 +228,12 @@ function Filters({ search }: { search: QuizSearch }) {
             {region.name}
           </Choice>
         ))}
+        <Choice
+          pressed={search.regiao === WHOLE_BODY.id}
+          onClick={() => set({ regiao: WHOLE_BODY.id, tema: undefined })}
+        >
+          {WHOLE_BODY.name}
+        </Choice>
       </fieldset>
       {topics.length > 0 && (
         <label className={formCss.field}>

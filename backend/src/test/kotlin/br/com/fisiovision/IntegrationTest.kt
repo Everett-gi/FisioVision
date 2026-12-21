@@ -27,6 +27,8 @@ import java.util.concurrent.CopyOnWriteArrayList
     properties = [
         "springdoc.api-docs.enabled=true",
         "fisiovision.backup.cron=-",
+        // O conteúdo que vem com o app ocuparia as estruturas que os testes usam. ShippedDraftsTest o confere.
+        "fisiovision.content-drafts=false",
         "fisiovision.privacy.controller=Controlador de teste",
         "fisiovision.privacy.contact=privacidade@exemplo.test",
         "fisiovision.identity.public-url=https://fisiovision.test",

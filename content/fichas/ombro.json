@@ -1,0 +1,1252 @@
+[
+ {
+  "conceptId": "muscles--trapezio",
+  "fields": {
+   "origem": {
+    "text": "Fibras superiores: protuberância occipital externa, linha nucal e ligamento nucal. Fibras médias e inferiores: processos espinhosos das vértebras torácicas.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 43
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Fibras superiores: clavícula e acrômio. Fibras médias: acrômio e espinha da escápula. Fibras inferiores: espinha da escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 43
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     }
+    ]
+   },
+   "acao": {
+    "text": "Fibras superiores: elevam a escápula e inclinam o pescoço para o lado. Fibras médias: retraem a escápula. Fibras inferiores: deprimem a escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 43
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo acessório (XI par craniano).",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 224
+     }
+    ]
+   },
+   "observacao": {
+    "text": "No teste de força, as fibras superiores são avaliadas ao encolher os ombros; as médias e as inferiores, em decúbito ventral.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 3
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--latissimo-do-dorso",
+  "fields": {
+   "origem": {
+    "text": "Processos espinhosos torácicos, fáscia toracolombar, crista ilíaca e costelas 10 a 12.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 43
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Sulco intertubercular do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 39
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 43
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estende, aduz e roda medialmente o ombro.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 43
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo toracodorsal.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 43
+     }
+    ]
+   },
+   "observacao": {
+    "text": "O manual da Iowa State detalha a origem: vértebras T7 a T12 e lombares, costelas 9 a 12 e crista ilíaca. Perto do ombro, o músculo forma a borda posterior da axila.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 44
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--deltoide",
+  "fields": {
+   "origem": {
+    "text": "Fibras anteriores: clavícula. Fibras médias: acrômio. Fibras posteriores: espinha da escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 44
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Tuberosidade para o músculo deltoide, no úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 39
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 44
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Fibras anteriores: flexionam e rodam medialmente o ombro. Fibras médias: abduzem. Fibras posteriores: estendem e rodam lateralmente.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 44
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo axilar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 44
+     }
+    ]
+   },
+   "observacao": {
+    "text": "As fibras posteriores também fazem a abdução horizontal do ombro, e é nesse movimento que são testadas.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--levantador-da-escapula",
+  "fields": {
+   "origem": {
+    "text": "Processos transversos das vértebras cervicais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Ângulo superior da escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 36
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     }
+    ]
+   },
+   "acao": {
+    "text": "Eleva a escápula e a roda para baixo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo dorsal da escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Perto da escápula, fica por baixo do trapézio. No pescoço, é palpado logo à frente da borda das fibras superiores do trapézio.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--romboide-menor",
+  "fields": {
+   "origem": {
+    "text": "Ligamento nucal e processos espinhosos de C7 e T1.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Borda medial da escápula, na altura da espinha.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Retrai a escápula e a roda para baixo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo dorsal da escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Fica logo acima do romboide maior, com fibras na mesma direção. Os dois ficam por baixo do trapézio.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--romboide-maior",
+  "fields": {
+   "origem": {
+    "text": "Processos espinhosos de T2 a T5.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Borda medial da escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 36
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Retrai a escápula e a roda para baixo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo dorsal da escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É testado com o romboide menor: em decúbito ventral, com a mão apoiada nas costas, a pessoa tenta tirar a mão das costas.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--supraespinal",
+  "fields": {
+   "origem": {
+    "text": "Fossa supraespinal da escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 35
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Tubérculo maior do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 39
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Abduz o ombro.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo supraescapular.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Faz parte do manguito rotador. O tendão passa sob o acrômio, junto com a bolsa subacromial e a cabeça longa do bíceps. Esse espaço diminui quando o braço vai acima da cabeça.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 60,
+      "to": 61
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--infraespinal",
+  "fields": {
+   "origem": {
+    "text": "Fossa infraespinal da escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 35
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Tubérculo maior do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 39
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Roda lateralmente o ombro.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo supraescapular.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Faz parte do manguito rotador. É testado junto com o redondo menor, na rotação lateral do ombro.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--redondo-menor",
+  "fields": {
+   "origem": {
+    "text": "Borda lateral da escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 36
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Tubérculo maior do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 39
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Roda lateralmente o ombro.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo axilar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Faz parte do manguito rotador. Divide o nervo axilar com o deltoide.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 44
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subescapular",
+  "fields": {
+   "origem": {
+    "text": "Fossa subescapular, na face anterior da escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 35
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Tubérculo menor do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 39
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Roda medialmente o ombro.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos subescapulares superior e inferior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Faz parte do manguito rotador, com o supraespinal, o infraespinal e o redondo menor. Para palpar, a pessoa fica em decúbito dorsal, com o braço erguido e apoiado: assim a escápula se afasta do tórax.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--teres-major-muscle",
+  "fields": {
+   "origem": {
+    "text": "Ângulo inferior da escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 36
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Sulco intertubercular do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 39
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Roda medialmente e aduz o ombro.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo subescapular inferior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo redondo maior. Não faz parte do manguito rotador. No teste de força, é avaliado na extensão do ombro, com o latíssimo do dorso e as fibras posteriores do deltoide.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--peitoral-maior",
+  "fields": {
+   "origem": {
+    "text": "Cabeça clavicular: clavícula. Cabeça esternocostal: esterno, seis primeiras cartilagens costais e aponeurose do oblíquo externo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Sulco intertubercular do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aduz, flexiona e roda medialmente o ombro; protrai a escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos peitorais lateral e medial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     }
+    ]
+   },
+   "observacao": {
+    "text": "O manual da Iowa State descreve a inserção no tubérculo maior do úmero, que fica ao lado desse sulco.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 39
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--peitoral-menor",
+  "fields": {
+   "origem": {
+    "text": "Costelas 3 a 5.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo coracoide da escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 37
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Deprime e protrai a escápula e a roda para baixo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo peitoral medial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Fica por baixo do peitoral maior. A origem varia: em parte das descrições, vai da 2ª à 4ª costela.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--serratil-anterior",
+  "fields": {
+   "origem": {
+    "text": "Costelas 1 a 8 ou 1 a 9.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Borda medial da escápula, pela face anterior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Protrai a escápula e a roda para cima.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo torácico longo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     }
+    ]
+   },
+   "observacao": {
+    "text": "No teste de força, com o braço a cerca de 130° de flexão, o normal é a escápula rodar para cima e abduzir sem ficar alada.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subclavio",
+  "fields": {
+   "origem": {
+    "text": "Primeira costela.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Face inferior da clavícula.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 39
+     }
+    ]
+   },
+   "acao": {
+    "text": "Deprime e estabiliza a clavícula.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--biceps-braquial",
+  "fields": {
+   "origem": {
+    "text": "Cabeça longa: tubérculo supraglenoidal da escápula. Cabeça curta: processo coracoide da escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 37
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Tuberosidade do rádio.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona o cotovelo, supina o antebraço e flexiona o ombro.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo musculocutâneo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     }
+    ]
+   },
+   "observacao": {
+    "text": "O tendão da cabeça longa sobe pelo sulco intertubercular do úmero até a cavidade glenoidal.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 39
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--braquial",
+  "fields": {
+   "origem": {
+    "text": "Face anterior do úmero, do meio para baixo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 50
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 69
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo coronoide e tuberosidade da ulna.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 50
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 69
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona o cotovelo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 50
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo musculocutâneo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 50
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Fica por baixo do bíceps braquial. No teste de flexão do cotovelo, é avaliado com o antebraço em pronação.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 50
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--triceps-braquial",
+  "fields": {
+   "origem": {
+    "text": "Cabeça longa: tubérculo infraglenoidal da escápula. Cabeças lateral e medial: face posterior do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 51
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Olécrano da ulna.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 51
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estende o cotovelo e o ombro.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 51
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo radial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 51
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--coracobrachialis-muscle",
+  "fields": {
+   "origem": {
+    "text": "Processo coracoide da escápula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 37
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 50
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Face medial do úmero, perto do meio do osso.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 50
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona e aduz o ombro.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 50
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo musculocutâneo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 50
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo coracobraquial. É testado na flexão do ombro, com as fibras anteriores do deltoide.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--clavicle",
+  "fields": {
+   "observacao": {
+    "text": "Osso visível e palpável de ponta a ponta. A ponta medial encontra o esterno, na articulação esternoclavicular; a lateral encontra o acrômio, na acromioclavicular. Músculos que se prendem nela: trapézio, deltoide, peitoral maior, esternocleidomastóideo e subclávio. Ligamentos: acromioclavicular, coracoclavicular, esternoclavicular e costoclavicular. É o osso que mais se quebra no corpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 39,
+      "to": 40
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 54,
+      "to": 55
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--scapula",
+  "fields": {
+   "observacao": {
+    "text": "A espinha cruza a face posterior na diagonal e termina no acrômio. Acima dela fica a fossa supraespinal; abaixo, a infraespinal. A fossa subescapular fica na face anterior. No ângulo superior se prende o levantador da escápula; no inferior, o redondo maior; na borda medial, os romboides e o serrátil anterior; na lateral, o redondo menor. No processo coracoide se prendem o coracobraquial, a cabeça curta do bíceps e o peitoral menor.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 34,
+      "to": 37
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--humerus",
+  "fields": {
+   "observacao": {
+    "text": "No alto do osso, o tubérculo maior fica lateral ao menor, é um pouco maior e mais alto. No maior se inserem supraespinal, infraespinal e redondo menor; no menor, o subescapular. Entre os dois passa o sulco intertubercular, com a cabeça longa do bíceps. Mais abaixo fica a tuberosidade para o músculo deltoide.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 38,
+      "to": 39
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     }
+    ]
+   }
+  }
+ }
+]

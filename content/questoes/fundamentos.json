@@ -1,0 +1,1285 @@
+[
+ {
+  "id": "fundamentos-posicao-anatomica",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na posição anatômica, como ficam os braços e as mãos?",
+  "choices": [
+   {
+    "text": "Ao lado do corpo, com as palmas voltadas para as coxas",
+    "correct": false,
+    "explanation": "É a postura relaxada em pé. Na posição anatômica, as palmas apontam para a frente."
+   },
+   {
+    "text": "Ao lado do corpo, com as palmas para a frente",
+    "correct": true,
+    "explanation": "As palmas para a frente são o detalhe que distingue essa posição da postura relaxada."
+   },
+   {
+    "text": "Cruzados à frente do tórax",
+    "correct": false,
+    "explanation": "Os braços ficam ao lado do corpo."
+   },
+   {
+    "text": "Ao lado do corpo, com as palmas para trás",
+    "correct": false,
+    "explanation": "As palmas apontam para a frente, e não para trás."
+   }
+  ],
+  "explanation": "É a posição de referência: em pé, olhando para a frente, com as palmas para a frente.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 14
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 17
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-termo-nao-muda-com-a-postura",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Com a pessoa deitada de barriga para cima, a cabeça continua sendo superior ao tórax nos termos anatômicos.",
+  "statementTrue": true,
+  "explanation": "Os termos de direção valem como se a pessoa estivesse na posição anatômica, qualquer que seja a postura real.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 1
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 14
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-punho-e-cotovelo",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Em relação ao cotovelo, o punho é:",
+  "choices": [
+   {
+    "text": "Proximal",
+    "correct": false,
+    "explanation": "Proximal é o que fica mais perto do tronco. O cotovelo é que é proximal ao punho."
+   },
+   {
+    "text": "Medial",
+    "correct": false,
+    "explanation": "Medial indica proximidade da linha mediana, e não a distância ao longo do membro."
+   },
+   {
+    "text": "Superficial",
+    "correct": false,
+    "explanation": "Superficial indica proximidade da superfície do corpo."
+   },
+   {
+    "text": "Distal",
+    "correct": true,
+    "explanation": "O punho fica mais longe do tronco do que o cotovelo."
+   }
+  ],
+  "explanation": "Proximal e distal comparam a distância até o tronco ao longo do membro.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 14
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-termos-de-direcao",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada termo ao que ele quer dizer.",
+  "pairs": [
+   {
+    "left": "Medial",
+    "right": "Mais perto da linha mediana"
+   },
+   {
+    "left": "Lateral",
+    "right": "Mais longe da linha mediana"
+   },
+   {
+    "left": "Superior",
+    "right": "Mais acima no corpo"
+   },
+   {
+    "left": "Superficial",
+    "right": "Mais perto da superfície do corpo"
+   },
+   {
+    "left": "Profundo",
+    "right": "Mais longe da superfície do corpo"
+   }
+  ],
+  "explanation": "Os termos vêm em pares opostos: medial e lateral, superior e inferior, superficial e profundo.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 14
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-polegar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na posição anatômica, onde fica o polegar em relação ao dedo mínimo?",
+  "choices": [
+   {
+    "text": "Lateral",
+    "correct": true,
+    "explanation": "O polegar fica mais longe da linha mediana."
+   },
+   {
+    "text": "Medial",
+    "correct": false,
+    "explanation": "Medial é o dedo mínimo, mais perto da linha mediana."
+   },
+   {
+    "text": "Posterior",
+    "correct": false,
+    "explanation": "Os dois dedos ficam lado a lado, no mesmo plano da mão."
+   },
+   {
+    "text": "Profundo",
+    "correct": false,
+    "explanation": "Profundo compara a distância até a superfície do corpo, e não a posição lado a lado."
+   }
+  ],
+  "explanation": "Com as palmas para a frente, o polegar aponta para fora.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 1
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 14
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-barriga-para-cima",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Que nome se dá à posição da pessoa deitada de barriga para cima?",
+  "accepted": [
+   "Decúbito dorsal",
+   "Posição supina",
+   "Supina",
+   "Supino",
+   "Em supino",
+   "Em decúbito dorsal"
+  ],
+  "explanation": "Decúbito dorsal, ou posição supina: o rosto fica para cima. De barriga para baixo é o decúbito ventral, ou posição prona.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 17
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-direita-de-quem",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Você está de frente para o paciente. A cicatriz dele aparece do lado que é a sua esquerda. Como registrar?",
+  "choices": [
+   {
+    "text": "Do lado esquerdo",
+    "correct": false,
+    "explanation": "Seria o seu lado, e não o do paciente."
+   },
+   {
+    "text": "Do lado medial",
+    "correct": false,
+    "explanation": "Medial não diz direita nem esquerda: indica proximidade da linha mediana."
+   },
+   {
+    "text": "Do lado direito",
+    "correct": true,
+    "explanation": "O registro usa o lado do paciente, que está de frente para você."
+   },
+   {
+    "text": "De qualquer um dos dois, se você anotar de onde olhou",
+    "correct": false,
+    "explanation": "O registro usa sempre o lado do paciente, para não depender de quem olha."
+   }
+  ],
+  "explanation": "Direita e esquerda são sempre as do paciente. De frente um para o outro, a sua esquerda corresponde à direita dele.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 17
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-planos-e-movimentos",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada plano aos movimentos que acontecem nele.",
+  "pairs": [
+   {
+    "left": "Plano sagital",
+    "right": "Flexão e extensão"
+   },
+   {
+    "left": "Plano frontal",
+    "right": "Abdução e adução"
+   },
+   {
+    "left": "Plano transverso",
+    "right": "Rotação"
+   }
+  ],
+  "explanation": "O plano diz em que direção o segmento se move.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 16
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-plano-frontal",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que plano divide o corpo em uma parte anterior e uma posterior?",
+  "choices": [
+   {
+    "text": "Sagital mediano",
+    "correct": false,
+    "explanation": "Divide o corpo em lados direito e esquerdo iguais."
+   },
+   {
+    "text": "Frontal",
+    "correct": true,
+    "explanation": "Separa a frente das costas."
+   },
+   {
+    "text": "Transverso",
+    "correct": false,
+    "explanation": "Divide o corpo em uma parte de cima e uma de baixo."
+   },
+   {
+    "text": "Parassagital",
+    "correct": false,
+    "explanation": "Divide o corpo em lados direito e esquerdo desiguais."
+   }
+  ],
+  "explanation": "O plano frontal também se chama coronal.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-sagital-e-mediano",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Todo plano sagital divide o corpo em lados direito e esquerdo iguais.",
+  "statementTrue": false,
+  "explanation": "Só o plano mediano, ou sagital mediano, passa pelo meio do corpo. Os parassagitais dividem em lados desiguais.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-movimentos-no-plano-frontal",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais destes movimentos acontecem no plano frontal?",
+  "choices": [
+   {
+    "text": "Abdução do ombro",
+    "correct": true,
+    "explanation": "O braço se afasta da linha mediana."
+   },
+   {
+    "text": "Flexão do joelho",
+    "correct": false,
+    "explanation": "Flexão e extensão acontecem no plano sagital."
+   },
+   {
+    "text": "Adução do quadril",
+    "correct": true,
+    "explanation": "A coxa se aproxima da linha mediana."
+   },
+   {
+    "text": "Rotação medial do ombro",
+    "correct": false,
+    "explanation": "Rotação acontece no plano transverso."
+   },
+   {
+    "text": "Abdução horizontal do ombro",
+    "correct": false,
+    "explanation": "Apesar do nome, acontece no plano transverso."
+   }
+  ],
+  "explanation": "Abdução e adução, que afastam e aproximam da linha mediana, acontecem no plano frontal.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 16
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 24
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-movimentos-do-antebraco-e-do-pe",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada movimento ao que ele faz.",
+  "pairs": [
+   {
+    "left": "Supinação",
+    "right": "A palma da mão vira para cima"
+   },
+   {
+    "left": "Pronação",
+    "right": "A palma da mão vira para baixo"
+   },
+   {
+    "left": "Inversão",
+    "right": "A planta do pé vira para a linha mediana"
+   },
+   {
+    "left": "Eversão",
+    "right": "A planta do pé vira para longe da linha mediana"
+   }
+  ],
+  "explanation": "Supinação e pronação são do antebraço; inversão e eversão são do pé.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 24
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-ponta-dos-pes",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Ao ficar na ponta dos pés, que movimento o tornozelo faz?",
+  "choices": [
+   {
+    "text": "Dorsiflexão",
+    "correct": false,
+    "explanation": "É o contrário: o dorso do pé sobe na direção da perna."
+   },
+   {
+    "text": "Inversão",
+    "correct": false,
+    "explanation": "Na inversão, a planta do pé vira para a linha mediana."
+   },
+   {
+    "text": "Eversão",
+    "correct": false,
+    "explanation": "Na eversão, a planta do pé vira para longe da linha mediana."
+   },
+   {
+    "text": "Flexão plantar",
+    "correct": true,
+    "explanation": "O pé se move na direção da planta."
+   }
+  ],
+  "explanation": "O pé vai na direção da planta.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 24
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-escapula-para-a-frente",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Que nome se dá ao movimento de levar a escápula para a frente, no plano transverso?",
+  "accepted": [
+   "Protração",
+   "Protração da escápula",
+   "Protração escapular"
+  ],
+  "explanation": "Protração é mover para a frente; retração é mover para trás. O serrátil anterior é um dos músculos que protraem a escápula.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 24
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 49
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-formas-dos-ossos",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada tipo de osso a um exemplo.",
+  "pairs": [
+   {
+    "left": "Longo",
+    "right": "Úmero"
+   },
+   {
+    "left": "Curto",
+    "right": "Ossos do carpo"
+   },
+   {
+    "left": "Plano",
+    "right": "Escápula"
+   },
+   {
+    "left": "Irregular",
+    "right": "Vértebra"
+   },
+   {
+    "left": "Sesamoide",
+    "right": "Patela"
+   }
+  ],
+  "explanation": "Os ossos se dividem em cinco grupos pela forma, e a forma acompanha a função.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-funcoes-do-esqueleto",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais são funções do esqueleto?",
+  "choices": [
+   {
+    "text": "Sustentar o corpo",
+    "correct": true,
+    "explanation": "É a função mais visível do esqueleto."
+   },
+   {
+    "text": "Proteger órgãos internos",
+    "correct": true,
+    "explanation": "O crânio, por exemplo, protege o encéfalo."
+   },
+   {
+    "text": "Produzir calor pela contração",
+    "correct": false,
+    "explanation": "Quem produz calor assim é o músculo esquelético."
+   },
+   {
+    "text": "Produzir células do sangue",
+    "correct": true,
+    "explanation": "Acontece na medula óssea vermelha."
+   },
+   {
+    "text": "Guardar minerais e gordura",
+    "correct": true,
+    "explanation": "A matriz do osso guarda minerais, e a medula amarela guarda gordura."
+   }
+  ],
+  "explanation": "O esqueleto sustenta, protege, participa do movimento, produz células do sangue e guarda minerais e gordura.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 4
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-periosteo",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Em que revestimento do osso se prendem tendões e ligamentos?",
+  "choices": [
+   {
+    "text": "Periósteo",
+    "correct": true,
+    "explanation": "É a membrana fibrosa da superfície externa do osso."
+   },
+   {
+    "text": "Endósteo",
+    "correct": false,
+    "explanation": "Reveste por dentro a cavidade medular."
+   },
+   {
+    "text": "Medula amarela",
+    "correct": false,
+    "explanation": "Preenche a cavidade medular e guarda gordura."
+   },
+   {
+    "text": "Linha epifisial",
+    "correct": false,
+    "explanation": "É o que resta da lâmina de crescimento depois que o osso para de crescer."
+   }
+  ],
+  "explanation": "O periósteo cobre a superfície externa do osso e tem vasos e nervos.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-diafise",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Em um osso longo, qual parte é a haste entre as duas pontas?",
+  "choices": [
+   {
+    "text": "Epífise",
+    "correct": false,
+    "explanation": "É a ponta do osso."
+   },
+   {
+    "text": "Lâmina epifisial",
+    "correct": false,
+    "explanation": "É a camada de cartilagem onde o osso cresce em comprimento."
+   },
+   {
+    "text": "Diáfise",
+    "correct": true,
+    "explanation": "É o tubo que abriga a cavidade medular."
+   },
+   {
+    "text": "Endósteo",
+    "correct": false,
+    "explanation": "É a membrana que reveste a cavidade medular."
+   }
+  ],
+  "explanation": "O osso longo tem a haste, chamada diáfise, e as pontas, chamadas epífises.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-celulas-do-osso",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada célula do osso ao que ela é ou faz.",
+  "pairs": [
+   {
+    "left": "Osteoblasto",
+    "right": "Forma osso novo"
+   },
+   {
+    "left": "Osteócito",
+    "right": "É a célula madura do osso"
+   },
+   {
+    "left": "Osteoclasto",
+    "right": "Reabsorve osso"
+   },
+   {
+    "left": "Célula osteogênica",
+    "right": "É a única que se divide"
+   }
+  ],
+  "explanation": "Formação e reabsorção acontecem juntas na remodelação do osso.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-numero-de-ossos",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Quantos ossos tem o esqueleto de um adulto? Responda com o número.",
+  "accepted": [
+   "206",
+   "206 ossos",
+   "Duzentos e seis"
+  ],
+  "explanation": "São 206. A criança tem mais, porque alguns ossos se unem durante a infância e a adolescência.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-acidentes-osseos",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada acidente ósseo ao que ele é.",
+  "pairs": [
+   {
+    "left": "Côndilo",
+    "right": "Superfície arredondada"
+   },
+   {
+    "left": "Crista",
+    "right": "Saliência em forma de linha"
+   },
+   {
+    "left": "Fossa",
+    "right": "Depressão ampla"
+   },
+   {
+    "left": "Sulco",
+    "right": "Depressão em forma de canaleta"
+   },
+   {
+    "left": "Forame",
+    "right": "Furo no osso"
+   }
+  ],
+  "explanation": "Os nomes dizem se é saliência, depressão ou abertura.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 22
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-tuberosidade",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O úmero tem uma área áspera onde se insere o deltoide, a tuberosidade. O que forma uma tuberosidade?",
+  "choices": [
+   {
+    "text": "O contato com outro osso na articulação",
+    "correct": false,
+    "explanation": "A superfície de contato entre ossos é coberta de cartilagem articular."
+   },
+   {
+    "text": "A tração do músculo no osso",
+    "correct": true,
+    "explanation": "O músculo puxa essa área, e a superfície fica áspera."
+   },
+   {
+    "text": "O fechamento da lâmina epifisial",
+    "correct": false,
+    "explanation": "Esse fechamento deixa a linha epifisial."
+   },
+   {
+    "text": "Uma cavidade cheia de ar",
+    "correct": false,
+    "explanation": "Cavidade com ar dentro do osso é o seio."
+   }
+  ],
+  "explanation": "Tuberosidade é uma superfície áspera criada pela tração do músculo no osso.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 22
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 39
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 4
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-articulacao-sinovial",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que a articulação sinovial tem que as outras não têm?",
+  "choices": [
+   {
+    "text": "Fibrocartilagem unindo os ossos",
+    "correct": false,
+    "explanation": "É o caso da sínfise, uma articulação cartilagínea."
+   },
+   {
+    "text": "Tecido fibroso unindo os ossos",
+    "correct": false,
+    "explanation": "É o caso das articulações fibrosas, como as suturas do crânio."
+   },
+   {
+    "text": "Cartilagem hialina unindo os ossos",
+    "correct": false,
+    "explanation": "É o caso da sincondrose, uma articulação cartilagínea."
+   },
+   {
+    "text": "Cavidade articular com líquido",
+    "correct": true,
+    "explanation": "A cavidade é fechada pela cápsula e preenchida pelo líquido sinovial."
+   }
+  ],
+  "explanation": "As fibrosas são unidas por tecido fibroso, e as cartilagíneas, por cartilagem. Só a sinovial tem cavidade com líquido.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-tipos-de-sinovial",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada tipo de articulação sinovial a um exemplo.",
+  "pairs": [
+   {
+    "left": "Trocóidea (pivô)",
+    "right": "Entre C1 e C2"
+   },
+   {
+    "left": "Gínglimo (dobradiça)",
+    "right": "Cotovelo"
+   },
+   {
+    "left": "Selar",
+    "right": "Trapézio com o primeiro metacarpal"
+   },
+   {
+    "left": "Plana",
+    "right": "Entre os ossos do tarso"
+   },
+   {
+    "left": "Condilar",
+    "right": "Rádio com o carpo"
+   },
+   {
+    "left": "Esferóidea",
+    "right": "Quadril"
+   }
+  ],
+  "explanation": "A forma das superfícies define o tipo. Quadril e ombro são as únicas esferóideas do corpo.",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-ligamento-e-tendao",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "O ligamento mantém ossos unidos na articulação; o tendão prende o músculo ao osso.",
+  "statementTrue": true,
+  "explanation": "Os dois são de tecido conjuntivo, mas ligam coisas diferentes.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-estabilidade-do-ombro",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Por que os músculos são tão importantes para a estabilidade do ombro?",
+  "choices": [
+   {
+    "text": "Porque o ombro não tem cápsula articular",
+    "correct": false,
+    "explanation": "Tem: é uma articulação sinovial, e a cápsula fecha a cavidade."
+   },
+   {
+    "text": "Porque os ligamentos do ombro são relativamente fracos",
+    "correct": true,
+    "explanation": "Com pouco apoio dos ligamentos, músculos e tendões ajudam a segurar a articulação."
+   },
+   {
+    "text": "Porque o ombro é uma articulação fibrosa",
+    "correct": false,
+    "explanation": "É sinovial, do tipo esferóidea."
+   },
+   {
+    "text": "Porque o ombro se move em um plano só",
+    "correct": false,
+    "explanation": "Ele se move nos três planos."
+   }
+  ],
+  "explanation": "O ombro troca apoio dos ligamentos por amplitude. Os músculos em volta funcionam como ligamentos dinâmicos.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-liquido-sinovial",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que faz o líquido sinovial?",
+  "choices": [
+   {
+    "text": "Lubrifica a articulação e nutre a cartilagem",
+    "correct": true,
+    "explanation": "A cartilagem articular não tem vasos, e o líquido a nutre."
+   },
+   {
+    "text": "Mantém os ossos unidos",
+    "correct": false,
+    "explanation": "Quem faz isso são os ligamentos."
+   },
+   {
+    "text": "Produz células do sangue",
+    "correct": false,
+    "explanation": "Quem produz é a medula óssea vermelha."
+   },
+   {
+    "text": "Forma osso novo",
+    "correct": false,
+    "explanation": "Quem forma é o osteoblasto."
+   }
+  ],
+  "explanation": "Ele é produzido pela membrana sinovial, que reveste a cápsula por dentro.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 5
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-mobilidade-das-articulacoes",
+  "type": "ORDENACAO",
+  "stem": "Ordene da articulação sem movimento para a que se move em mais planos.",
+  "choices": [
+   {
+    "text": "Sutura do crânio",
+    "correct": false
+   },
+   {
+    "text": "Disco entre duas vértebras",
+    "correct": false
+   },
+   {
+    "text": "Cotovelo",
+    "correct": false
+   },
+   {
+    "text": "Quadril",
+    "correct": false
+   }
+  ],
+  "explanation": "A sutura é imóvel. O disco permite pouco movimento. O cotovelo é uma dobradiça, que se move em um plano. O quadril se move nos três.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-quais-sao-sinoviais",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais destas articulações são sinoviais?",
+  "choices": [
+   {
+    "text": "Joelho",
+    "correct": true,
+    "explanation": "É a maior articulação do corpo, e é sinovial."
+   },
+   {
+    "text": "Sínfise púbica",
+    "correct": false,
+    "explanation": "É cartilagínea: a fibrocartilagem une os ossos."
+   },
+   {
+    "text": "Quadril",
+    "correct": true,
+    "explanation": "É sinovial, do tipo esferóidea."
+   },
+   {
+    "text": "Sutura do crânio",
+    "correct": false,
+    "explanation": "É fibrosa."
+   },
+   {
+    "text": "Cotovelo",
+    "correct": true,
+    "explanation": "É sinovial, do tipo gínglimo."
+   }
+  ],
+  "explanation": "As sinoviais têm cavidade com líquido e são as mais comuns do corpo.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-maior-articulacao",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Qual é a maior articulação do corpo?",
+  "accepted": [
+   "Joelho",
+   "O joelho",
+   "Articulação do joelho"
+  ],
+  "explanation": "É o joelho, uma articulação sinovial entre o fêmur, a tíbia e a patela.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-papel-do-triceps",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Durante a flexão do cotovelo, que papel tem o tríceps?",
+  "choices": [
+   {
+    "text": "Agonista",
+    "correct": false,
+    "explanation": "Agonista é o que mais produz força para o movimento. Aqui são os flexores."
+   },
+   {
+    "text": "Sinergista",
+    "correct": false,
+    "explanation": "Sinergista ajuda o agonista a fazer o mesmo movimento."
+   },
+   {
+    "text": "Antagonista",
+    "correct": true,
+    "explanation": "Ele faz o movimento contrário, a extensão do cotovelo."
+   },
+   {
+    "text": "Nenhum, porque não cruza o cotovelo",
+    "correct": false,
+    "explanation": "Ele cruza o cotovelo e se insere no olécrano."
+   }
+  ],
+  "explanation": "O papel depende do movimento. O tríceps estende o cotovelo, então na extensão ele seria o agonista.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 23
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 51
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-origem",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "A origem costuma ser a ponta mais fixa do músculo e a mais próxima do tronco.",
+  "statementTrue": true,
+  "explanation": "Por isso também se chama fixação proximal. A inserção é a ponta que mais se move, em geral a distal.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 23
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-contracao",
+  "type": "ORDENACAO",
+  "stem": "Ordene o que acontece até o músculo esquelético contrair.",
+  "choices": [
+   {
+    "text": "O neurônio motor libera acetilcolina na junção neuromuscular",
+    "correct": false
+   },
+   {
+    "text": "O potencial de ação corre pela membrana da fibra muscular",
+    "correct": false
+   },
+   {
+    "text": "O retículo sarcoplasmático libera cálcio",
+    "correct": false
+   },
+   {
+    "text": "A miosina se liga à actina e a puxa, encurtando a fibra",
+    "correct": false
+   }
+  ],
+  "explanation": "O sinal químico vira sinal elétrico na fibra, que solta o cálcio. O cálcio libera os pontos de ligação da actina para a miosina.",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-camadas-do-musculo",
+  "type": "ORDENACAO",
+  "stem": "Ordene as camadas de tecido conjuntivo do músculo, de fora para dentro.",
+  "choices": [
+   {
+    "text": "Epimísio",
+    "correct": false
+   },
+   {
+    "text": "Perimísio",
+    "correct": false
+   },
+   {
+    "text": "Endomísio",
+    "correct": false
+   }
+  ],
+  "explanation": "O epimísio envolve o músculo inteiro, o perimísio envolve cada fascículo e o endomísio envolve cada fibra.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-sarcomero",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Qual é a unidade funcional da fibra muscular esquelética?",
+  "choices": [
+   {
+    "text": "Fascículo",
+    "correct": false,
+    "explanation": "É um feixe de fibras musculares."
+   },
+   {
+    "text": "Sarcômero",
+    "correct": true,
+    "explanation": "Nele, a miosina puxa a actina e a fibra encurta."
+   },
+   {
+    "text": "Junção neuromuscular",
+    "correct": false,
+    "explanation": "É onde o neurônio motor encontra a fibra."
+   },
+   {
+    "text": "Endomísio",
+    "correct": false,
+    "explanation": "É o tecido conjuntivo em volta de cada fibra."
+   }
+  ],
+  "explanation": "O sarcômero é um arranjo organizado de filamentos de actina e de miosina.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-tendao-e-aponeurose",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Qual é a diferença entre tendão e aponeurose?",
+  "choices": [
+   {
+    "text": "O tendão prende o músculo; a aponeurose une osso a osso",
+    "correct": false,
+    "explanation": "Quem mantém os ossos unidos é o ligamento."
+   },
+   {
+    "text": "O tendão é de tecido conjuntivo; a aponeurose, de tecido muscular",
+    "correct": false,
+    "explanation": "Os dois são de tecido conjuntivo."
+   },
+   {
+    "text": "O tendão fica na origem; a aponeurose, na inserção",
+    "correct": false,
+    "explanation": "O nome depende da forma, e não da ponta. O bíceps tem tendão nas duas pontas."
+   },
+   {
+    "text": "O tendão tem forma de cordão; a aponeurose, de lâmina plana",
+    "correct": true,
+    "explanation": "Um exemplo de aponeurose é a toracolombar, na parte baixa das costas."
+   }
+  ],
+  "explanation": "Os dois são de tecido conjuntivo e prendem o músculo. O que muda é a forma.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 22,
+    "to": 23
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 5
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-tipos-de-amplitude",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada forma de medir a amplitude de movimento ao que ela mostra.",
+  "pairs": [
+   {
+    "left": "Ativa",
+    "right": "A disposição da pessoa para se mover"
+   },
+   {
+    "left": "Passiva",
+    "right": "A amplitude disponível e o que limita o fim do movimento"
+   },
+   {
+    "left": "Resistida",
+    "right": "A força ao longo do movimento"
+   }
+  ],
+  "explanation": "Na ativa a pessoa move sozinha, na passiva o examinador move e na resistida a pessoa vence uma resistência.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 27
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-medir-amplitude",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que ajuda a medir e interpretar bem a amplitude de movimento?",
+  "choices": [
+   {
+    "text": "Comparar os dois lados",
+    "correct": true,
+    "explanation": "A simetria ajuda a saber o que é normal para aquela pessoa."
+   },
+   {
+    "text": "Esperar o mesmo valor em todas as pessoas",
+    "correct": false,
+    "explanation": "O normal de uma pessoa pode ser maior ou menor que o de outra."
+   },
+   {
+    "text": "Seguir o procedimento padronizado do goniômetro",
+    "correct": true,
+    "explanation": "O padrão deixa a medida mais exata."
+   },
+   {
+    "text": "Medir só a amplitude ativa",
+    "correct": false,
+    "explanation": "Ativa, passiva e resistida respondem a perguntas diferentes."
+   },
+   {
+    "text": "Treinar o uso do goniômetro",
+    "correct": true,
+    "explanation": "É uma habilidade que melhora com a prática."
+   }
+  ],
+  "explanation": "Os valores normais variam entre as pessoas. Técnica igual e comparação entre os lados dão sentido à medida.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 27
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-antes-de-palpar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que vem antes de palpar qualquer pessoa?",
+  "choices": [
+   {
+    "text": "Explicar o que vai fazer e pedir o consentimento",
+    "correct": true,
+    "explanation": "Vale para toda estrutura, e mais ainda perto de áreas sensíveis."
+   },
+   {
+    "text": "Apertar com firmeza para achar a estrutura",
+    "correct": false,
+    "explanation": "Comece leve e aumente a pressão só se precisar."
+   },
+   {
+    "text": "Pedir que a pessoa não fale",
+    "correct": false,
+    "explanation": "É o contrário: observe o rosto e pergunte como ela está."
+   },
+   {
+    "text": "Avisar no fim, se a área for sensível",
+    "correct": false,
+    "explanation": "O consentimento vem antes do toque."
+   }
+  ],
+  "explanation": "O toque precisa de consentimento, e a pessoa precisa saber o que você vai fazer.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 28
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-so-palpar",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "A palpação sozinha basta para concluir o exame.",
+  "statementTrue": false,
+  "explanation": "Estudos põem em dúvida a validade e a confiabilidade da palpação. O exame inclui outras medidas, como amplitude de movimento e teste de força.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 28
+   }
+  ]
+ }
+]

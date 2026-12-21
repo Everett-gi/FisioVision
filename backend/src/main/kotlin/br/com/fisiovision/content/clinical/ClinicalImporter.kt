@@ -2,7 +2,7 @@ package br.com.fisiovision.content.clinical
 
 import br.com.fisiovision.content.CaseBody
 import br.com.fisiovision.content.ClinicalKind
-import br.com.fisiovision.platform.FisioVisionProperties
+import br.com.fisiovision.content.shipped.ShippedDrafts
 import org.slf4j.LoggerFactory
 import org.springframework.boot.ApplicationArguments
 import org.springframework.boot.ApplicationRunner
@@ -16,17 +16,16 @@ import tools.jackson.module.kotlin.readValue
  * publica: quem estuda só vê o caso depois que o dono confere cada página citada (ADR-0012).
  */
 @Component
-@Order(3)
+@Order(5)
 class ClinicalImporter(
     private val clinical: ClinicalService,
     private val json: JsonMapper,
-    private val properties: FisioVisionProperties,
+    private val shipped: ShippedDrafts,
 ) : ApplicationRunner {
     private val log = LoggerFactory.getLogger(javaClass)
 
     override fun run(args: ApplicationArguments) {
-        val files = properties.contentDir.resolve("casos").toFile().listFiles { it.extension == "json" }.orEmpty()
-        val created = files.sorted().map { json.readValue<CaseFile>(it) }.count {
+        val created = shipped.files("casos").map { json.readValue<CaseFile>(it) }.count {
             val draft = ClinicalDraft(it.title, it.summary, it.objective, it.taxonomyId, ClinicalBody(case = it.case))
             clinical.importDraft(it.id, ClinicalKind.CASO, draft)
         }

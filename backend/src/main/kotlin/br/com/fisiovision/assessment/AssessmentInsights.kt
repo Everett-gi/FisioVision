@@ -68,7 +68,7 @@ class AssessmentInsights(private val attempts: AttemptService, private val bank:
         return AssessmentStats(
             answered = graded.size,
             correct = graded.count { it.correct },
-            regions = scores { versions[it.questionId to it.number]?.regionId ?: AttemptService.SEM_REGIAO },
+            regions = scores { versions[it.questionId to it.number]?.regionId ?: QuestionFilter.NO_REGION },
             types = scores { versions[it.questionId to it.number]?.type?.name ?: "?" },
             evolution = history.filter { it.finishedAt != null }.take(EVOLUTION).reversed()
                 .map { AttemptPoint(it.id, it.title, it.finishedAt!!, it.correct!!, it.total) },

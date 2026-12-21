@@ -351,7 +351,7 @@ class AttemptService(
         val regions = if (!finished) {
             emptyList()
         } else {
-            questions.groupBy { it.regionId ?: SEM_REGIAO }.map { (region, list) ->
+            questions.groupBy { it.regionId ?: QuestionFilter.NO_REGION }.map { (region, list) ->
                 Score(region, list.size, list.count { it.feedback?.correct == true })
             }.sortedBy { it.key }
         }
@@ -431,9 +431,8 @@ class AttemptService(
 
     private fun now(): Instant = clock.instant()
 
-    companion object {
-        const val SEM_REGIAO = "sem-regiao"
-        private const val MAX_HISTORY = 100
-        private val GRACE: Duration = Duration.ofSeconds(5)
+    private companion object {
+        const val MAX_HISTORY = 100
+        val GRACE: Duration = Duration.ofSeconds(5)
     }
 }

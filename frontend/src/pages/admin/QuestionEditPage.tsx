@@ -531,7 +531,7 @@ function Place({ form, setForm }: { form: Form; setForm: (form: Form) => void })
           value={form.taxonomyId ?? ''}
           onChange={(e) => setForm({ ...form, taxonomyId: e.target.value || null })}
         >
-          <option value="">Pela estrutura, ou nenhum</option>
+          <option value="">Pela estrutura, ou corpo todo</option>
           {(regions.data ?? []).map((region) => [
             <option key={region.id} value={region.id}>
               {region.name}
