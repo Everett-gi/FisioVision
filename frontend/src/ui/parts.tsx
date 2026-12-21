@@ -4,7 +4,7 @@ import { CircleDashed, RotateCw } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { type CitedName, type Concept, sourcesQuery } from '../api/client'
 import { displayName } from '../lab/anatomy'
-import { pages } from '../study/words'
+import { items, pages } from '../study/words'
 import css from './parts.module.css'
 
 export function Notice({
@@ -65,12 +65,18 @@ export function EditorialBadge({ state }: { state: CitedName['state'] }) {
   )
 }
 
+/** Onde está na fonte: a página do PDF ou, num site, o número do item. */
+export function Place({ sourceId, page, end = page }: { sourceId: string; page: number; end?: number }) {
+  const { data } = useQuery(sourcesQuery)
+  return data?.find((s) => s.id === sourceId)?.type === 'SITE' ? items(page, end) : pages(page, end)
+}
+
 export function Citation({ sourceId, page, end = page }: { sourceId: string; page: number; end?: number }) {
   const { data } = useQuery(sourcesQuery)
   const source = data?.find((s) => s.id === sourceId)
   return (
     <Link to="/acervo" hash={sourceId} className={css.citation}>
-      {source?.title ?? 'Fonte'}, {source?.type === 'SITE' ? `item ${page}` : pages(page, end)}
+      {source?.title ?? 'Fonte'}, <Place sourceId={sourceId} page={page} end={end} />
     </Link>
   )
 }

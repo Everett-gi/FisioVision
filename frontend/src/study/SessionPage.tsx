@@ -14,11 +14,11 @@ import {
   unwrap,
 } from '../api/client'
 import { FormError } from '../ui/forms'
-import { Notice, Skeleton } from '../ui/parts'
+import { Notice, Place, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
 import css from './Study.module.css'
 import { NeedsAccount } from './StudyPage'
-import { clock, FIELD_LABELS, interval, pages, RATINGS, reason } from './words'
+import { clock, FIELD_LABELS, interval, RATINGS, reason } from './words'
 
 type Tally = Record<Rating, number>
 const EMPTY: Tally = { ERREI: 0, DIFICIL: 0, BOM: 0, FACIL: 0 }
@@ -198,7 +198,7 @@ function CardView(props: {
               {card.sources.map((s) => (
                 <li key={`${s.sourceId}-${s.pageStart}`}>
                   <Link to="/acervo" hash={s.sourceId}>
-                    {s.title}, {pages(s.pageStart, s.pageEnd)}
+                    {s.title}, <Place sourceId={s.sourceId} page={s.pageStart} end={s.pageEnd} />
                   </Link>
                 </li>
               ))}

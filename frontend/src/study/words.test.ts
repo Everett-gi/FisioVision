@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { interval, pages, reason } from './words'
+import { interval, items, pages, reason } from './words'
 
 describe('interval', () => {
   it('fala como gente', () => {
@@ -31,5 +31,7 @@ describe('pages', () => {
   it('junta intervalo de páginas', () => {
     expect(pages(37, 37)).toBe('p. 37')
     expect(pages(37, 38)).toBe('p. 37–38')
+    expect(items(37, 37)).toBe('item 37')
+    expect(items(37, 38)).toBe('itens 37–38')
   })
 })

@@ -14,9 +14,8 @@ import {
 } from '../api/client'
 import { normalize } from '../lab/anatomy'
 import { Choice, NeedsAccount } from '../study/StudyPage'
-import { pages } from '../study/words'
 import { FormError, formCss } from '../ui/forms'
-import { Notice, Skeleton } from '../ui/parts'
+import { Notice, Place, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
 import css from './Video.module.css'
 import { type Cue, clockOf, parseVtt } from './vtt'
@@ -341,7 +340,12 @@ function About({ video, region }: { video: VideoView; region?: string }) {
         <p>
           Material relacionado:{' '}
           <Link to="/acervo" hash={video.source.sourceId}>
-            {video.source.title}, {pages(video.source.pageStart, video.source.pageEnd)}
+            {video.source.title},{' '}
+            <Place
+              sourceId={video.source.sourceId}
+              page={video.source.pageStart}
+              end={video.source.pageEnd}
+            />
           </Link>
         </p>
       )}

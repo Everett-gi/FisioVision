@@ -1,10 +1,10 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { Link, useSearch } from '@tanstack/react-router'
-import { useState } from 'react'
+import { Fragment, useState } from 'react'
 import { api, type CardView, unwrap } from '../../api/client'
-import { FIELD_LABELS, pages } from '../../study/words'
+import { FIELD_LABELS } from '../../study/words'
 import { formCss as css, FormError } from '../../ui/forms'
-import { Notice, Skeleton } from '../../ui/parts'
+import { Notice, Place, Skeleton } from '../../ui/parts'
 import ui from '../../ui/parts.module.css'
 import { AdminNav, useAdmin } from './AdminNav'
 import ad from './admin.module.css'
@@ -203,7 +203,12 @@ export function CardsPage() {
                 </p>
               )}
               <small className={ad.cardMeta}>
-                {card.sources.map((s) => `${s.title}, ${pages(s.pageStart, s.pageEnd)}`).join('; ')}
+                {card.sources.map((s, i) => (
+                  <Fragment key={`${s.sourceId}-${s.pageStart}`}>
+                    {i > 0 && '; '}
+                    {s.title}, <Place sourceId={s.sourceId} page={s.pageStart} end={s.pageEnd} />
+                  </Fragment>
+                ))}
                 {card.contentRevision > 1 && ` · conteúdo mudou ${card.contentRevision - 1}×`}{' '}
                 <Link to="/admin/conteudo/$itemId" params={{ itemId: card.itemId }}>
                   Abrir ficha

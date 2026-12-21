@@ -53,6 +53,10 @@ export function pages(start: number, end: number): string {
   return start === end ? `p. ${start}` : `p. ${start}–${end}`
 }
 
+export function items(start: number, end: number): string {
+  return start === end ? `item ${start}` : `itens ${start}–${end}`
+}
+
 export function clock(iso: string): string {
   return new Date(iso).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })
 }
