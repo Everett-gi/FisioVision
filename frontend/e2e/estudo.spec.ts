@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, type Page, test } from '@playwright/test'
-import { login } from './helpers'
+import { givePaidPlan, login } from './helpers'
 
 async function axe(page: Page) {
   const { violations } = await new AxeBuilder({ page })
@@ -50,6 +50,9 @@ test('cartão nasce da ficha publicada, o dono confere e o aluno estuda até o l
   await owner.getByRole('button', { name: /^Conferi, publicar/ }).click()
   await expect(owner.getByText('1 cartão publicado.')).toBeVisible()
   await axe(owner)
+
+  // Limite alto de novos é do plano pago; no grátis são 20 por dia (ADR-0014).
+  await givePaidPlan(owner, 'aluno@exemplo.test')
 
   await login(student, 'aluno@exemplo.test')
   await student.goto(`/estudar?tipo=${tipo}`)
