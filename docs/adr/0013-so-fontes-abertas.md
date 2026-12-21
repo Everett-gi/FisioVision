@@ -22,15 +22,15 @@ Levantamento de 21/12/2026:
 
 | Onde | Hoje | Destino |
 |---|---|---|
-| Nomes em português do laboratório 3D | 161 nomes: 91 do "Guia ilustrado" (direitos reservados) e 70 das aulas 5 a 7 | Fonte aberta para cada nome, ou o nome sai e ficam o latim e o inglês do Z-Anatomy (CC BY-SA) |
 | `content/fontes.json` | 21 fontes, só 2 com licença aberta: os modelos 3D (CC BY-SA) e a diretriz de LCA (CC BY-NC) | Só as abertas. A carga só acrescenta, então o banco que já está no ar precisa de limpeza à parte |
 | Casos clínicos (`content/casos`) | Joelho cita a diretriz de LCA (CC BY-NC). Tornozelo, lombar e ombro citam diretrizes da JOSPT sem licença aberta | O do joelho fica. Os outros trocam de fonte ou saem |
 | Testes automáticos | Usam as aulas e o guia como fonte de exemplo | Uma fonte de teste própria |
 
 Os PDFs em `Fontes/` continuam fora do git e não vão para o app.
 
+**O laboratório 3D não muda**, por decisão do dono: os modelos e o catálogo vêm do Z-Anatomy e do BodyParts3D, com licença CC BY-SA.
+
 ## Consequências
 
-- O laboratório perde os nomes em português até cada um ganhar fonte aberta. É a perda mais visível.
 - O conteúdo cresce mais devagar: cada fonte nova precisa de licença conferida antes de entrar.
 - Fica mais fácil publicar na Play Store e abrir o app para mais gente sem pedir autorização a ninguém.
