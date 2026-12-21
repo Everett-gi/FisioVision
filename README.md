@@ -6,7 +6,7 @@ Fases 0 a 7 do [roadmap](docs/ROADMAP.md) prontas. Funcionam hoje:
 
 - laboratório 3D com ossos, músculos e articulações: 723 estruturas, 161 com nome em português citado;
 - navegação pelas quatro regiões do corpo;
-- acervo com as 9 fontes cadastradas e seus direitos de uso;
+- acervo com as 21 fontes cadastradas e seus direitos de uso;
 - banco SQLite cifrado, com backup automático conferido;
 - contas: cadastro com confirmação por e-mail, login Google, aparelhos conectados, papéis, auditoria;
 - privacidade: aviso versionado, exportação e exclusão de dados;
