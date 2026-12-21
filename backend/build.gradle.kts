@@ -16,13 +16,13 @@ buildscript {
     }
     dependencies {
         classpath("org.flywaydb:flyway-core:12.11.0")
-        classpath("org.jooq:jooq-codegen:3.21.9")
+        classpath("org.jooq:jooq-codegen:3.21.10")
         classpath("io.github.willena:sqlite-jdbc:3.53.4.0")
     }
 }
 
 plugins {
-    id("org.springframework.boot") version "4.2.0"
+    id("org.springframework.boot") version "4.2.1"
     id("org.jetbrains.kotlin.jvm") version "2.4.21"
     id("org.jetbrains.kotlin.plugin.spring") version "2.4.21"
     id("com.diffplug.spotless") version "8.12.0"
@@ -54,7 +54,7 @@ configurations.all {
 }
 
 dependencies {
-    implementation(platform("org.springframework.boot:spring-boot-dependencies:4.2.0"))
+    implementation(platform("org.springframework.boot:spring-boot-dependencies:4.2.1"))
     implementation(platform("org.springframework.modulith:spring-modulith-bom:2.2.0"))
 
     implementation("org.springframework.boot:spring-boot-starter-webmvc")

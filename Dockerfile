@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # Duas imagens, um arquivo: `--target api` e `--target web`.
 
-FROM eclipse-temurin:25-jdk-noble@sha256:e1a6ad3d4280bd8c0e501c240b51c85534caf2322a2ae9156fc64ed263f3892f AS api-build
+FROM eclipse-temurin:25-jdk-noble@sha256:0538ad255ad3893e3598b0b46f0314ae258481d483428c28f0ec3743602ac210 AS api-build
 WORKDIR /src/backend
 COPY backend/gradlew backend/settings.gradle.kts backend/build.gradle.kts backend/gradle.properties ./
 COPY backend/gradle gradle
@@ -10,7 +10,7 @@ COPY backend/src src
 RUN --mount=type=cache,target=/root/.gradle ./gradlew --no-daemon bootJar \
     && java -Djarmode=tools -jar build/libs/fisiovision.jar extract --layers --destination /out
 
-FROM eclipse-temurin:25-jre-noble@sha256:22979b66470fe2b26bfe2716793388ddcc131cc6965772f1d0383c8154138fdd AS api
+FROM eclipse-temurin:25-jre-noble@sha256:4d4dcd22a86e89648ddee73ca484ae307df38d26c33a7475fe0b0458d2da2c0e AS api
 RUN groupadd --system --gid 10001 app \
     && useradd --system --uid 10001 --gid app --no-create-home app \
     && install -d -o app -g app /data /data/db /data/media /data/backups
