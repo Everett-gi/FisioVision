@@ -41,6 +41,24 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Registro
 
+### 21/12/2026, fase 9, telas e textos
+
+Feito: cada tela vista em computador e celular, nos temas claro e escuro, como visitante, aluno e administração, inclusive edição, leitor de PDF, sessão de estudo e percurso de caso.
+
+Corrigido:
+
+- O Acervo mostrava a qualquer visitante a observação editorial das fontes, que é recado do dono. Agora ela sai só na administração, e a API pública não a envia.
+- Editar uma fonte pela tela apagaria o DOI dela, porque o formulário não tinha o campo. Nenhuma fonte tinha DOI, então nada se perdeu.
+- A tela de Fontes falava em área docente, que não existe (ADR-0008).
+- No celular: "Laboratório 3D" quebrava em duas linhas no menu, e os botões de tamanho do leitor se separavam.
+- No laboratório, os botões e o crédito dos modelos ficavam em cima dos pés do esqueleto.
+- Caixas de escolha sem estilo e pequenas demais para o dedo, título de capítulo de vídeo espremido, botão esticado e espaçamentos.
+- O navegador deixava aberta a conexão da renovação de sessão, porque ninguém lia a resposta.
+
+Verificado: 112 testes do backend, 27 do frontend e 88 de navegador, em computador e celular. Testes novos cobrem a observação editorial, a largura das telas da administração e o menu em uma linha.
+
+Não verificado: leitor de tela com uma pessoa usando, aparelhos reais, Safari e Firefox.
+
 ### 21/12/2026, fase 9, primeira parte
 
 Feito: verificação pelo OWASP ASVS 5.0, nível 2, item por item ([ASVS.md](ASVS.md)); ensaio de mudança do computador para o servidor, de desastre e restauração, e de carga (`tools/ensaio`); passo a passo do que depende do dono ([LANCAMENTO.md](LANCAMENTO.md)).
@@ -63,7 +81,7 @@ Não se confirmou: a suspeita de que o cabeçalho `Forwarded` do visitante furas
 
 Não verificado: servidor de verdade (não há), e-mail e Google reais, carga pelo Caddy com TLS, teste de intrusão por outra pessoa, leitor de tela com uma pessoa usando.
 
-Falta: segundo fator na administração (decisão do dono, a maior lacuna do nível 2), envio dos logs para fora do servidor, revisão jurídica do aviso, servidor, domínio, e-mail, e a auditoria visual e de texto prevista no plano.
+Falta: segundo fator na administração (decisão do dono, a maior lacuna do nível 2), envio dos logs para fora do servidor, revisão jurídica do aviso, servidor, domínio e e-mail.
 
 ### 21/12/2026, fase 8
 
