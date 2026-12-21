@@ -4,9 +4,11 @@ import br.com.fisiovision.identity.IdentityProperties
 import br.com.fisiovision.identity.account.ExternalIdentity
 import br.com.fisiovision.identity.account.ExternalLogins
 import br.com.fisiovision.identity.account.ExternalResult
+import br.com.fisiovision.identity.session.Sessions
 import jakarta.servlet.FilterChain
 import jakarta.servlet.http.HttpServletRequest
 import jakarta.servlet.http.HttpServletResponse
+import org.slf4j.LoggerFactory
 import org.springframework.beans.factory.ObjectProvider
 import org.springframework.boot.autoconfigure.condition.ConditionalOnExpression
 import org.springframework.context.annotation.Bean
@@ -31,11 +33,14 @@ import org.springframework.security.oauth2.core.oidc.user.OidcUser
 import org.springframework.security.oauth2.server.resource.authentication.JwtAuthenticationConverter
 import org.springframework.security.oauth2.server.resource.authentication.JwtGrantedAuthoritiesConverter
 import org.springframework.security.oauth2.server.resource.web.BearerTokenResolver
+import org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter
 import org.springframework.security.web.AuthenticationEntryPoint
 import org.springframework.security.web.SecurityFilterChain
 import org.springframework.security.web.access.AccessDeniedHandler
+import org.springframework.security.web.csrf.CookieCsrfTokenRepository
 import org.springframework.security.web.csrf.CsrfException
 import org.springframework.web.filter.OncePerRequestFilter
+import java.time.Clock
 
 /**
  * Tudo negado por padrão. Público: catálogo, saúde e os passos de entrada. O resto de `/api/v1` exige login,
@@ -50,6 +55,7 @@ class SecurityConfig {
         http: HttpSecurity,
         registrations: ObjectProvider<ClientRegistrationRepository>,
         logins: ExternalLogins,
+        sessions: Sessions,
     ): SecurityFilterChain {
         http {
             securityMatcher("/api/v1/auth/oauth2/**")
@@ -61,7 +67,7 @@ class SecurityConfig {
                     clientRegistrationRepository = repository
                     authorizationEndpoint { baseUri = "/api/v1/auth/oauth2/authorization" }
                     redirectionEndpoint { baseUri = "/api/v1/auth/oauth2/callback/*" }
-                    authenticationSuccessHandler = ExternalLoginFinish(logins)
+                    authenticationSuccessHandler = ExternalLoginFinish(logins, sessions)
                     authenticationFailureHandler = { request, response, _ ->
                         request.getSession(false)?.invalidate()
                         response.sendRedirect("/entrar?erro=PROVEDOR_FALHOU")
@@ -75,9 +81,10 @@ class SecurityConfig {
 
     @Bean
     @Order(2)
-    fun apiChain(http: HttpSecurity): SecurityFilterChain {
-        // A SPA lê o cookie XSRF-TOKEN e devolve no cabeçalho X-XSRF-TOKEN em todo pedido que muda dado.
-        http.csrf(Customizer { it.spa() })
+    fun apiChain(http: HttpSecurity, identity: IdentityProperties, clock: Clock): SecurityFilterChain {
+        // A SPA lê o cookie e devolve no cabeçalho X-XSRF-TOKEN em todo pedido que muda dado.
+        http.csrf(Customizer { it.spa().csrfTokenRepository(csrfCookie()) })
+        http.addFilterAfter(RequestLimits(identity.requests, clock), BearerTokenAuthenticationFilter::class.java)
         http {
             authorizeHttpRequests {
                 PUBLIC_READS.forEach { authorize(HttpMethod.GET, it, permitAll) }
@@ -105,6 +112,14 @@ class SecurityConfig {
             headers { contentSecurityPolicy { policyDirectives = "default-src 'none'; frame-ancestors 'none'" } }
             exceptionHandling {
                 accessDeniedHandler = AccessDeniedHandler { request, response, error ->
+                    // Quem tenta o que não pode fica no log, com a conta e o endereço da API. Nada do corpo.
+                    log.warn(
+                        "Acesso negado ({}): {} {}, conta {}",
+                        error.javaClass.simpleName,
+                        request.method,
+                        request.requestURI,
+                        request.userPrincipal?.name ?: "sem login",
+                    )
                     val write = if (error is CsrfException) {
                         problem(
                             HttpStatus.FORBIDDEN,
@@ -125,6 +140,12 @@ class SecurityConfig {
             }
         }
         return http.build()
+    }
+
+    /** `__Host-`: o navegador só aceita este cookie por HTTPS e deste endereço exato, nunca de um subdomínio. */
+    private fun csrfCookie() = CookieCsrfTokenRepository.withHttpOnlyFalse().apply {
+        setCookieName(CSRF_COOKIE)
+        setCookieCustomizer { it.secure(true).sameSite("Strict").path("/") }
     }
 
     // Sem este bean o Spring Boot cria um usuário padrão e imprime a senha no log.
@@ -152,6 +173,8 @@ class SecurityConfig {
     }
 
     private companion object {
+        private val log = LoggerFactory.getLogger(SecurityConfig::class.java)
+
         val PUBLIC_READS = listOf(
             "/api/v1/regions",
             "/api/v1/sources",
@@ -172,6 +195,7 @@ class CookieTokenResolver : BearerTokenResolver {
         if (request.requestURI.startsWith("/api/v1/auth/")) null else AuthCookies.read(request, AuthCookies.ACCESS)
 }
 
+const val CSRF_COOKIE = "__Host-XSRF-TOKEN"
 private const val NOTICE_ATTRIBUTE = "fisiovision.notice"
 const val LINK_ATTRIBUTE = "fisiovision.link"
 
@@ -183,7 +207,7 @@ private class RememberNoticeVersion : OncePerRequestFilter() {
     }
 }
 
-private class ExternalLoginFinish(private val logins: ExternalLogins) :
+private class ExternalLoginFinish(private val logins: ExternalLogins, private val sessions: Sessions) :
     org.springframework.security.web.authentication.AuthenticationSuccessHandler {
     override fun onAuthenticationSuccess(
         request: HttpServletRequest,
@@ -200,6 +224,7 @@ private class ExternalLoginFinish(private val logins: ExternalLogins) :
         val identity = ExternalIdentity(provider, user.subject!!, user.email, user.emailVerified == true, user.fullName)
         when (val result = logins.complete(identity, linkTo, noticeVersion, deviceOf(request))) {
             is ExternalResult.SignedIn -> {
+                AuthCookies.read(request, AuthCookies.REFRESH)?.let(sessions::close)
                 AuthCookies.write(response, result.tokens)
                 response.sendRedirect("/")
             }

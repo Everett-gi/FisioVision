@@ -22,11 +22,8 @@ class DevAccounts(
     override fun run(args: ApplicationArguments) {
         val password = properties.devPassword ?: return
         val hash by lazy { passwords.hash(password) }
-        listOf(
-            "aluno" to setOf("ALUNO"),
-            "admin" to setOf("ADMIN"),
-        ).forEach { (who, roles) ->
-            val email = "$who@exemplo.test"
+        ROLES.forEach { (who, roles) ->
+            val email = emailOf(who)
             if (accounts.byEmail(email) != null) return@forEach
             val account = accounts.create(
                 email,
@@ -37,5 +34,14 @@ class DevAccounts(
             )!!
             accounts.setRoles(account.id, roles)
         }
+    }
+
+    companion object {
+        private val ROLES = mapOf("aluno" to setOf("ALUNO"), "admin" to setOf("ADMIN"))
+
+        private fun emailOf(who: String) = "$who@exemplo.test"
+
+        /** Usado por [TestAccountsGuard] para barrar estas contas fora do perfil dev. */
+        val EMAILS = ROLES.keys.map(::emailOf)
     }
 }

@@ -82,12 +82,19 @@ class AuthController(
         @Valid @RequestBody body: ConfirmEmailRequest,
         request: HttpServletRequest,
         response: HttpServletResponse,
-    ) = enter(response, accounts.confirmEmail(body.token, body.password, deviceOf(request), request.remoteAddr))
+    ) {
+        val tokens = accounts.confirmEmail(body.token, body.password, deviceOf(request), request.remoteAddr)
+        replaceSession(request, response, tokens)
+    }
 
     @PostMapping("/login")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     fun login(@Valid @RequestBody body: LoginRequest, request: HttpServletRequest, response: HttpServletResponse) =
-        enter(response, accounts.login(body.email, body.password, deviceOf(request), request.remoteAddr))
+        replaceSession(
+            request,
+            response,
+            accounts.login(body.email, body.password, deviceOf(request), request.remoteAddr),
+        )
 
     @PostMapping("/refresh")
     @ResponseStatus(HttpStatus.NO_CONTENT)
@@ -133,4 +140,10 @@ class AuthController(
     fun confirmEmailChange(@Valid @RequestBody body: TokenRequest) = accounts.confirmEmailChange(body.token)
 
     private fun enter(response: HttpServletResponse, tokens: TokenPair) = AuthCookies.write(response, tokens)
+
+    /** O cookie novo cobre o antigo; sem isto, a sessão que estava aberta aqui seguiria valendo sem dono. */
+    private fun replaceSession(request: HttpServletRequest, response: HttpServletResponse, tokens: TokenPair) {
+        AuthCookies.read(request, AuthCookies.REFRESH)?.let(sessions::close)
+        enter(response, tokens)
+    }
 }

@@ -9,7 +9,7 @@ Aceita em 14/12/2026. Implementada na fase 2, menos o login Apple.
 - A chave do JWT nasce aleatória na memória a cada início e nunca é gravada. Não há segredo para guardar, e cada reinício troca a chave; o custo é um refresh silencioso por aparelho. Só funciona com uma instância, que já é a regra (ADR-0002).
 - Refresh troca a cada uso, e só o hash fica no banco. Token já trocado que volta derruba a sessão inteira. Exceção: dentro de 10 segundos, responde 409 sem emitir nada, porque duas abas podem renovar juntas.
 - Revogação vale na hora: sessão encerrada ou papel alterado marcam um corte na memória, e JWT emitido antes dele é recusado.
-- CSRF pelo padrão do Spring Security para SPA: cookie `XSRF-TOKEN` lido pela página e devolvido em cabeçalho.
+- CSRF pelo padrão do Spring Security para SPA: cookie `__Host-XSRF-TOKEN` lido pela página e devolvido em cabeçalho.
 - Senha com Argon2id, 19 MiB e 2 passagens (piso da OWASP), com novo hash no login quando os parâmetros subirem. No máximo um hash por núcleo de CPU ao mesmo tempo.
 - Google pelo cliente OAuth2 do Spring Security, com PKCE. A conta liga ao `sub` do Google, nunca ao e-mail. Juntar contas exige estar logado e confirmar a senha.
 - Permissões por ação (`usuario:gerenciar`), agrupadas em papéis no banco. Cada rota administrativa exige a permissão duas vezes: na porta (filtro) e no método (`@PreAuthorize`).

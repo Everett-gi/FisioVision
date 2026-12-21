@@ -2,7 +2,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { Link, Outlet, useNavigate, useRouterState } from '@tanstack/react-router'
 import { Box, House, Layers, LibraryBig, ListChecks, LogIn, ShieldCheck, UserRound } from 'lucide-react'
 import { useEffect, useRef } from 'react'
-import { api, meQuery, noticeQuery, sessionEvents, unwrap } from '../api/client'
+import { api, forgetAccount, meQuery, noticeQuery, sessionEvents, unwrap } from '../api/client'
 import ui from './parts.module.css'
 import css from './Shell.module.css'
 
@@ -51,13 +51,12 @@ function AccountLinks() {
   const logout = useMutation({
     mutationFn: async () => unwrap(await api.POST('/api/v1/auth/logout')),
     onSettled: async () => {
-      client.setQueryData(['me'], null)
-      client.removeQueries({ queryKey: ['sessions'] })
       await navigate({ to: '/' })
+      forgetAccount(client)
     },
   })
   useEffect(() => {
-    const ended = () => client.setQueryData(['me'], null)
+    const ended = () => forgetAccount(client)
     sessionEvents.addEventListener('ended', ended)
     return () => sessionEvents.removeEventListener('ended', ended)
   }, [client])

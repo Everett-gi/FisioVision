@@ -1,4 +1,4 @@
-import { queryOptions } from '@tanstack/react-query'
+import { type QueryClient, queryOptions } from '@tanstack/react-query'
 import createClient, { type Middleware } from 'openapi-fetch'
 import type { components, paths } from './schema'
 
@@ -102,6 +102,8 @@ export class ApiError extends Error {
   }
 }
 
+const CSRF_COOKIE = '__Host-XSRF-TOKEN'
+
 const cookie = (name: string) =>
   document.cookie
     .split('; ')
@@ -114,7 +116,7 @@ async function renew(): Promise<boolean> {
   renewing ??= (async () => {
     const response = await fetch('/api/v1/auth/refresh', {
       method: 'POST',
-      headers: { 'X-XSRF-TOKEN': decodeURIComponent(cookie('XSRF-TOKEN') ?? '') },
+      headers: { 'X-XSRF-TOKEN': decodeURIComponent(cookie(CSRF_COOKIE) ?? '') },
     })
     // 409: outra aba renovou primeiro e o cookie novo já está no navegador.
     return response.ok || response.status === 409
@@ -124,12 +126,23 @@ async function renew(): Promise<boolean> {
   return renewing
 }
 
+/** O que qualquer visitante vê. O resto do cache é da pessoa que estava na conta. */
+const PUBLIC_DATA = ['regions', 'sources', 'anatomy', 'auth-options', 'privacy-notice', 'ficha', 'diagrams']
+
+/** Fim da sessão: a página esquece o que era da conta, para a próxima pessoa no mesmo computador não ver. */
+export function forgetAccount(client: QueryClient) {
+  // `me` fica no cache e vira visitante: quem está na tela o observa, e sem ele não saberia da saída.
+  const keep = [...PUBLIC_DATA, 'me']
+  client.removeQueries({ predicate: (query) => !keep.includes(String(query.queryKey[0])) })
+  client.setQueryData(['me'], null)
+}
+
 /** Avisado quando a sessão acaba de vez, para a tela voltar ao estado de visitante. */
 export const sessionEvents = new EventTarget()
 
 const session: Middleware = {
   onRequest({ request }) {
-    const token = cookie('XSRF-TOKEN')
+    const token = cookie(CSRF_COOKIE)
     if (token && request.method !== 'GET') request.headers.set('X-XSRF-TOKEN', decodeURIComponent(token))
     return request
   },
@@ -140,7 +153,7 @@ const session: Middleware = {
       return response
     }
     const retry = new Request(request)
-    const token = cookie('XSRF-TOKEN')
+    const token = cookie(CSRF_COOKIE)
     if (token && retry.method !== 'GET') retry.headers.set('X-XSRF-TOKEN', decodeURIComponent(token))
     return fetch(retry)
   },

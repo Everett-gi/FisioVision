@@ -16,8 +16,8 @@
 		-Server
 	}
 
-	# Envio de PDF de fonte: único caminho com corpo grande. A API confere tipo e tamanho de novo.
-	@upload path_regexp ^/api/v1/admin/content/sources/[a-z0-9-]+/file$
+	# Envio de PDF de fonte e de vídeo: os únicos com corpo grande. A API confere tipo e tamanho de novo.
+	@upload path_regexp ^/api/v1/admin/(content/sources/[a-z0-9-]+|videos/[a-z0-9-]+)/file$
 	handle @upload {
 		request_body {
 			max_size 101MB
@@ -35,7 +35,7 @@
 	handle {
 		root * /srv
 		# wasm-unsafe-eval: o decodificador dos modelos 3D é WebAssembly.
-		header Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self' blob: data:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+		header Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self' blob: data:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
 		@hashed path /assets/*
 		header @hashed Cache-Control "public, max-age=31536000, immutable"
 		@page not path /assets/* /corpo/* /favicon.svg

@@ -1,7 +1,7 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { Link, useNavigate, useSearch } from '@tanstack/react-router'
 import { type FormEvent, type ReactNode, useState } from 'react'
-import { api, type Me, meQuery, unwrap } from '../../api/client'
+import { api, forgetAccount, type Me, meQuery, unwrap } from '../../api/client'
 import { formCss as css, Done, Field, FormError } from '../../ui/forms'
 import { Skeleton } from '../../ui/parts'
 import ui from '../../ui/parts.module.css'
@@ -325,7 +325,7 @@ function YourData({ me }: { me: Me }) {
     mutationFn: async () =>
       unwrap(await api.POST('/api/v1/me/delete', { body: { password: password || undefined } })),
     onSuccess: async () => {
-      client.setQueryData(['me'], null)
+      forgetAccount(client)
       await navigate({ to: '/', search: {} })
     },
   })

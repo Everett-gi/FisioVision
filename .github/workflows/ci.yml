@@ -78,10 +78,42 @@ jobs:
       - name: Sobe a pilha inteira e confere por HTTPS
         run: |
           echo "FISIOVISION_DB_KEY=$(openssl rand -hex 32)" > .env
+          echo "FISIOVISION_BACKUP_CRON='*/10 * * * * *'" >> .env
           docker compose up --build --detach --wait --wait-timeout 240
           curl --fail --silent --insecure --tlsv1.3 https://localhost/api/v1/regions | grep -q 'Membros inferiores'
           curl --fail --silent --insecure https://localhost/laboratorio | grep -q FisioVision
           if curl --silent --insecure --tls-max 1.2 https://localhost/; then echo 'TLS 1.2 foi aceito'; exit 1; fi
+      - name: Tamanho de envio e endereço falsificado, pelo Caddy
+        run: |
+          pedir() { curl --silent --insecure --output /dev/null --write-out '%{http_code}' --cookie '__Host-XSRF-TOKEN=ensaio' --header 'X-XSRF-TOKEN: ensaio' "$@"; }
+          api=https://localhost/api/v1
+          head -c 2000000 /dev/zero > grande.bin
+          # Vídeo e PDF passam de 1 MB pelo Caddy, e quem barra é a API, por falta de login. O resto não passa.
+          test "$(pedir --data-binary @grande.bin $api/admin/videos/x/file)" = 401
+          test "$(pedir --data-binary @grande.bin $api/admin/content/sources/x/file)" = 401
+          pedir --header 'Content-Type: application/json' --data-binary @grande.bin $api/auth/login | grep -E '^(413|502)$'
+          entrar() { pedir --header 'Content-Type: application/json' --header "X-Forwarded-For: 203.0.113.$1" --header "Forwarded: for=203.0.113.$1" --data "{\"email\":\"x$1@exemplo.test\",\"password\":\"senha errada demais\"}" $api/auth/login; }
+          for i in $(seq 1 100); do test "$(entrar $i)" = 401; done
+          test "$(entrar 101)" = 429
+      - name: Backup para fora, desastre e restauração pelos passos do manual
+        run: |
+          docker compose exec -T api bash -c 'mkdir -p /data/media/fontes && echo ensaio > /data/media/fontes/ensaio.fve'
+          # Espera um backup recém-feito: o próximo só vem 10 s depois, e a cópia não pega um pela metade.
+          docker compose exec -T api bash -c 'until find /data/backups -name "fisiovision-*.db" -newer /data/media/fontes/ensaio.fve | grep .; do sleep 1; done'
+          mkdir copia
+          docker compose cp api:/data/backups ./copia/backups
+          docker compose cp api:/data/media/fontes ./copia/fontes
+          arquivo=$(ls copia/backups/fisiovision-*.db | tail -1)
+          docker compose stop api
+          docker compose run --rm --no-deps --entrypoint bash api -c 'rm -rf /data/db/* /data/media/fontes'
+          docker compose cp "$arquivo" api:/data/db/fisiovision.db
+          docker compose cp ./copia/fontes api:/data/media/fontes
+          inicio=$(date --utc +%Y-%m-%dT%H:%M:%SZ)
+          docker compose up --detach --wait --wait-timeout 240
+          curl --fail --silent --insecure https://localhost/api/v1/regions | grep -q 'Membros inferiores'
+          docker compose exec -T api cat /data/media/fontes/ensaio.fve | grep -q ensaio
+          # Banco vazio aplicaria as migrations de novo: se aplicou, o restaurado não foi usado.
+          if docker compose logs --since "$inicio" api | grep -q 'Migrating schema'; then echo 'Subiu com banco novo'; exit 1; fi
       - if: failure()
         run: docker compose logs
 

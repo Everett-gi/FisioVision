@@ -1,5 +1,10 @@
 name: fisiovision
 
+# Sem limite, o log do Docker cresce até encher o disco.
+x-log: &log
+  driver: json-file
+  options: { max-size: 10m, max-file: "10" }
+
 services:
   # Roda uma vez, confere os modelos 3D e sai. Se o espelho estiver fora do ar, o app sobe sem 3D.
   modelos:
@@ -32,6 +37,7 @@ services:
     environment:
       FISIOVISION_DB_KEY: ${FISIOVISION_DB_KEY:?gere uma chave com "openssl rand -hex 32" e ponha no .env}
       FISIOVISION_BACKUP_KEEP: ${FISIOVISION_BACKUP_KEEP:-14}
+      FISIOVISION_BACKUP_CRON: ${FISIOVISION_BACKUP_CRON:-0 0 3 * * *}
       FISIOVISION_DB_PREVIOUS_KEY: ${FISIOVISION_DB_PREVIOUS_KEY:-}
       FISIOVISION_PUBLIC_URL: https://${FISIOVISION_SITE:-localhost}
       FISIOVISION_ADMIN_EMAIL: ${FISIOVISION_ADMIN_EMAIL:-}
@@ -52,9 +58,12 @@ services:
     read_only: true
     tmpfs:
       # exec: o driver do SQLite extrai a biblioteca nativa aqui.
-      - /tmp:exec,size=128m
+      # 512m: um envio de 100 MB passa duas vezes por aqui, e o leitor de PDF usa mais um tanto. Só ocupa
+      # memória durante o envio. Em disco não: o arquivo ainda está em claro nesta etapa.
+      - /tmp:exec,size=512m
     cap_drop: [ALL]
     security_opt: ["no-new-privileges:true"]
+    logging: *log
     stop_grace_period: 30s
     restart: unless-stopped
     depends_on:
@@ -78,6 +87,7 @@ services:
     cap_drop: [ALL]
     cap_add: [NET_BIND_SERVICE]
     security_opt: ["no-new-privileges:true"]
+    logging: *log
     restart: unless-stopped
     depends_on:
       api:

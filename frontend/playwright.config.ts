@@ -1,7 +1,20 @@
+import { cpSync, existsSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
 import { defineConfig, devices } from '@playwright/test'
 
 // Sobe o backend de verdade (SQLite cifrado) e o build de produção do frontend.
 const java = process.platform === 'win32' ? '.\\gradlew.bat' : './gradlew'
+
+// Banco, arquivos e portas só dos testes: o conteúdo de quem usa o perfil dev não se mistura com o deles.
+const API = 'http://localhost:8081'
+const SITE = 'http://localhost:4174'
+const models = fileURLToPath(new URL('../data/media/anatomia', import.meta.url))
+if (existsSync(models)) {
+  cpSync(models, fileURLToPath(new URL('../data/e2e/media/anatomia', import.meta.url)), {
+    recursive: true,
+    force: false,
+  })
+}
 
 export default defineConfig({
   testDir: 'e2e',
@@ -10,22 +23,30 @@ export default defineConfig({
   retries: process.env.CI ? 1 : 0,
   workers: process.env.CI ? 2 : 3,
   reporter: process.env.CI ? [['html', { open: 'never' }], ['list']] : 'list',
-  use: { baseURL: 'http://localhost:4173', trace: 'retain-on-failure', locale: 'pt-BR' },
+  use: { baseURL: SITE, trace: 'retain-on-failure', locale: 'pt-BR' },
   projects: [
     { name: 'desktop', use: { ...devices['Desktop Chrome'] } },
     { name: 'celular', use: { ...devices['Pixel 7'] } },
   ],
   webServer: [
     {
-      command: `${java} bootRun --args=--spring.profiles.active=dev`,
+      command: `${java} bootRun`,
       cwd: '../backend',
-      url: 'http://localhost:8080/actuator/health/readiness',
+      env: {
+        SPRING_PROFILES_ACTIVE: 'dev',
+        SERVER_PORT: '8081',
+        FISIOVISION_DATABASE_PATH: '../data/e2e/e2e.db',
+        FISIOVISION_MEDIADIR: '../data/e2e/media',
+        FISIOVISION_IDENTITY_MAILOUTBOX: '../data/e2e/correio',
+      },
+      url: `${API}/actuator/health/readiness`,
       reuseExistingServer: !process.env.CI,
       timeout: 240_000,
     },
     {
-      command: 'npm run build && npm run preview',
-      url: 'http://localhost:4173',
+      command: 'npm run build && npm run preview -- --port 4174 --strictPort',
+      env: { API_URL: API },
+      url: SITE,
       reuseExistingServer: !process.env.CI,
       timeout: 120_000,
     },
