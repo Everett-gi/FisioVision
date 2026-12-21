@@ -3,8 +3,8 @@ import AxeBuilder from '@axe-core/playwright'
 import { expect, type Page, test } from '@playwright/test'
 import { login } from './helpers'
 
-// O backend do perfil dev grava os e-mails aqui em vez de enviar (application.yml).
-const OUTBOX = new URL('../../data/correio/', import.meta.url)
+// O backend dos testes grava os e-mails aqui em vez de enviar (playwright.config.ts).
+const OUTBOX = new URL('../../data/e2e/correio/', import.meta.url)
 
 async function linkFor(email: string): Promise<string> {
   for (let attempt = 0; attempt < 40; attempt++) {
