@@ -66,7 +66,7 @@ EVIDENCE = {
     "2.4": "`RequestLimits`; limites de login e e-mail em `AccountService`",
     "3.2": "CSP `default-src 'none'` na API e `sandbox` nos arquivos; React sem HTML cru",
     "3.3": "`AuthHardeningTest`, `RealServerTest`",
-    "3.4": "`deploy/Caddyfile`; sem CORS",
+    "3.4": "`deploy/site.caddy`; sem CORS",
     "3.5": "CSRF por cookie e cabeçalho; GET não muda dado: `AccountFlowTest`",
     "3.7": "Só padrões atuais; o único destino externo é o Google",
     "4.1": "`RealServerTest`: o visitante não escolhe o próprio endereço",

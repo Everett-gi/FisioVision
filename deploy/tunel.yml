@@ -1,0 +1,19 @@
+# Publica pelo túnel da Cloudflare, para rodar num computador de casa. Nenhuma porta fica aberta.
+# Liga pelo COMPOSE_FILE do .env (docs/COMPUTADOR.md).
+services:
+  web:
+    command: ["caddy", "run", "--config", "/etc/caddy/Caddyfile.tunel", "--adapter", "caddyfile"]
+    ports: !reset []
+
+  tunel:
+    image: cloudflare/cloudflared:2026.12.2@sha256:1984c699f48667554b8249e4f4953bf3d217ec20a9f6974a3770fb79712087e4
+    command: ["tunnel", "--no-autoupdate", "run"]
+    environment:
+      TUNNEL_TOKEN: ${FISIOVISION_TUNNEL_TOKEN:?cole o token do túnel no .env}
+    networks: [borda]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    logging: { driver: json-file, options: { max-size: 10m, max-file: "10" } }
+    restart: unless-stopped
+    depends_on: [web]

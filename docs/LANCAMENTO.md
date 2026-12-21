@@ -21,7 +21,7 @@ O servidor começa com banco novo, já com as fontes e os casos. O mais simples 
 
 ## 2. Servidor, domínio, e-mail e Google
 
-O passo a passo completo, com o que fazer quando dá erro, está em [INSTALACAO.md](INSTALACAO.md).
+O passo a passo completo, com o que fazer quando dá erro, está em [INSTALACAO.md](INSTALACAO.md). Para começar sem servidor, no próprio computador: [COMPUTADOR.md](COMPUTADOR.md).
 
 - [x] Domínio registrado.
 - [ ] Servidor criado e portas abertas.

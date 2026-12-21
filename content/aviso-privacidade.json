@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21",
+  "version": "2026-12-21.2",
   "reviewedByLawyer": false,
   "sections": [
     {
@@ -37,6 +37,7 @@
     {
       "title": "Com quem compartilhamos",
       "items": [
+        "Com a Cloudflare, quando o site é publicado por ela: tudo que você envia e recebe passa pelos servidores dela, inclusive seu endereço IP.",
         "Com o provedor de e-mail que entrega nossas mensagens, e com o Google se você escolher entrar por ele.",
         "Ninguém além de você vê suas anotações e revisões. A administração só vê nome, e-mail e papéis da conta."
       ]

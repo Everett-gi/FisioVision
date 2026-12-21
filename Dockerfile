@@ -34,9 +34,9 @@ COPY frontend/package.json frontend/package-lock.json ./
 RUN npm ci
 COPY frontend ./
 # O Vite lê a CSP daqui para testar com a mesma política da produção.
-COPY deploy/Caddyfile /src/deploy/Caddyfile
+COPY deploy/site.caddy /src/deploy/site.caddy
 RUN npm run build
 
 FROM caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0 AS web
-COPY deploy/Caddyfile /etc/caddy/Caddyfile
+COPY deploy/Caddyfile deploy/Caddyfile.tunel deploy/site.caddy /etc/caddy/
 COPY --from=web-build /src/frontend/dist /srv
