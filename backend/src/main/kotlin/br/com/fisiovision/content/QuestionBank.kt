@@ -27,6 +27,9 @@ data class QuestionBody(
     val explanation: String? = null,
 )
 
+/** Fonte e página que sustentam uma afirmação: questão, mapa, caso ou protocolo. */
+data class QuestionRef(val sourceId: String, val pageStart: Int, val pageEnd: Int)
+
 /** Uma versão publicada (ou já usada em tentativa) de questão, com o que o módulo de avaliação precisa. */
 data class BankQuestion(
     val id: String,

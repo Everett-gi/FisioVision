@@ -35,6 +35,7 @@ data class StartAttempt(
     @field:Min(1) @field:Max(50) val count: Int?,
     @field:Min(1) @field:Max(240) val timeLimitMin: Int?,
     val onlyMissed: Boolean?,
+    @field:Size(max = 50) val questionIds: List<String>?,
 )
 
 data class AnswerRequest(val response: Response?)
@@ -62,6 +63,7 @@ class AttemptController(private val attempts: AttemptService, private val insigh
             count = body.count ?: DEFAULT_COUNT,
             timeLimitMin = body.timeLimitMin,
             onlyMissed = body.onlyMissed == true,
+            questionIds = body.questionIds.orEmpty(),
         )
         return attempts.startPractice(user.id, body.id, practice)
     }

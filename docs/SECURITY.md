@@ -17,6 +17,7 @@ Referência: OWASP ASVS 4, nível 2. Esta lista diz o que está feito, como é v
 | Dado em repouso | SQLite cifrado (ADR-0004) | `DatabaseTest` |
 | Logs | Sem token, senha nem e-mail | Teste captura a saída inteira de um login |
 | Auditoria | Sem alteração; apagar só depois de 1 ano | Gatilhos no banco, com teste |
+| Conteúdo clínico | Sem revisão registrada não publica; o que a pessoa ainda não decidiu não sai na resposta | `ClinicalFlowTest`, com gatilhos no banco |
 | Erros | Sem stack trace nem mensagem interna | `server.error.include-message: never` |
 | Dependências | Dependabot semanal; `npm audit` e revisão de dependência no CI | CI |
 | Upload | Até 100 MB, assinatura `%PDF-` conferida, PDFBox recusa o resto; nome original não vai ao disco | `SourceUploadTest` |

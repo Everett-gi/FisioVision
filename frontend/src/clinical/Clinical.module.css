@@ -1,0 +1,364 @@
+.page {
+  display: grid;
+  gap: var(--space-5);
+  max-inline-size: 48rem;
+  min-inline-size: 0;
+}
+
+.page > * {
+  min-inline-size: 0;
+}
+
+.lead {
+  margin-block-start: var(--space-2);
+  color: var(--ink-2);
+}
+
+/* Aviso fixo: sempre no alto, nunca se fecha. */
+.educational {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-panel);
+  background: var(--review-bg);
+  color: var(--review-ink);
+  font-weight: 600;
+}
+
+.educational svg {
+  margin-block-start: 0.15rem;
+}
+
+.block {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+}
+
+.block > * {
+  max-inline-size: 100%;
+}
+
+.facts {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.facts div {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  gap: var(--space-3);
+}
+
+.facts dt {
+  color: var(--ink-2);
+}
+
+@media (max-width: 40rem) {
+  .facts div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+}
+
+.refs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-3);
+}
+
+.cited {
+  display: grid;
+  gap: var(--space-2);
+  padding-inline-start: var(--space-4);
+  list-style: disc;
+}
+
+.seal summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: var(--tap);
+  color: var(--ink-2);
+  cursor: pointer;
+}
+
+.seal svg,
+.structures svg {
+  flex: none;
+}
+
+.seal ul {
+  display: grid;
+  gap: var(--space-1);
+  margin-block-start: var(--space-2);
+  font-size: var(--text-sm);
+}
+
+.structures {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-4);
+}
+
+.structures a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-block-size: var(--tap);
+}
+
+.related {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.evidence {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-2);
+  color: var(--ink-2);
+}
+
+.evidence[data-limited="true"] {
+  grid-template-columns: auto minmax(0, 1fr);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-tape);
+  background: var(--review-bg);
+  color: var(--review-ink);
+}
+
+/* Link azul não tem contraste sobre o fundo do alerta: herda a cor do texto e fica sublinhado. */
+.evidence[data-limited="true"] a {
+  color: inherit;
+}
+
+.evidence svg {
+  margin-block-start: 0.25rem;
+}
+
+/* Caso */
+
+.steps {
+  display: grid;
+  justify-self: stretch;
+  gap: var(--space-4);
+  padding: 0;
+  list-style: none;
+}
+
+.step,
+.phase {
+  display: grid;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel);
+  background: var(--panel);
+  overflow-wrap: anywhere;
+}
+
+.step > *,
+.phase > * {
+  min-inline-size: 0;
+}
+
+.step :is(h2, h3):focus {
+  outline: none;
+}
+
+.kind {
+  color: var(--ink-2);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.invented {
+  color: var(--ink-2);
+  font-size: var(--text-sm);
+}
+
+.question {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.question legend {
+  padding: 0;
+  margin-block-end: var(--space-3);
+}
+
+.verdicts {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.verdicts > li {
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--space-3) var(--space-4);
+  border-inline-start: 4px solid var(--line-strong);
+  border-radius: var(--radius-tape);
+  background: var(--panel-2);
+}
+
+.verdicts > li[data-rating="ADEQUADA"] {
+  border-inline-start-color: var(--ok-ink);
+}
+
+.verdicts > li[data-rating="PARCIAL"] {
+  border-inline-start-color: var(--review-ink);
+}
+
+.verdicts > li[data-rating="INADEQUADA"] {
+  border-inline-start-color: var(--danger);
+}
+
+.tag {
+  display: inline-block;
+  padding: 0 0.5rem;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font-size: var(--text-sm);
+  font-weight: 650;
+}
+
+.rubric summary {
+  min-block-size: var(--tap);
+  padding-block: var(--space-2);
+  color: var(--link);
+  cursor: pointer;
+}
+
+.rubric ul {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.runs {
+  display: grid;
+  border-block-start: 1px solid var(--line);
+}
+
+.runs li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-4);
+  min-block-size: var(--tap);
+  padding-block: var(--space-2);
+  border-block-end: 1px solid var(--line);
+}
+
+/* Protocolo */
+
+.exercise {
+  display: grid;
+  gap: var(--space-3);
+  padding-block-start: var(--space-4);
+  border-block-start: 1px solid var(--line);
+}
+
+.exercise h4 {
+  margin: 0;
+  font-size: var(--text-md);
+}
+
+.gap {
+  color: var(--ink-2);
+}
+
+/* Editores do dono */
+
+.input {
+  inline-size: 100%;
+  min-block-size: var(--tap);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-tape);
+  background: var(--panel);
+  color: inherit;
+  font: inherit;
+}
+
+textarea.input {
+  min-block-size: 4.5rem;
+  resize: vertical;
+}
+
+.group {
+  display: grid;
+  gap: var(--space-3);
+  min-inline-size: 0;
+  margin: 0;
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel);
+}
+
+.group > * {
+  min-inline-size: 0;
+}
+
+.group legend {
+  padding-inline: var(--space-2);
+  font-weight: 700;
+}
+
+.nested {
+  display: grid;
+  gap: var(--space-3);
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0 0 0 var(--space-4);
+  border: 0;
+  border-inline-start: 2px solid var(--line);
+}
+
+.nested > * {
+  min-inline-size: 0;
+}
+
+.nested legend {
+  padding: 0;
+  font-weight: 650;
+}
+
+.editor {
+  display: grid;
+  gap: var(--space-5);
+  max-inline-size: 52rem;
+  min-inline-size: 0;
+}
+
+.editor > * {
+  min-inline-size: 0;
+}
+
+.rowActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.checks {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.checks > li {
+  display: grid;
+  gap: var(--space-1);
+  padding-block-end: var(--space-3);
+  border-block-end: 1px solid var(--line);
+}
+
+.checks ul {
+  padding-inline-start: 1.75rem;
+  color: var(--ink-2);
+  font-size: var(--text-sm);
+  list-style: disc;
+}

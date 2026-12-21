@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-15.4",
+  "version": "2026-12-21",
   "reviewedByLawyer": false,
   "sections": [
     {
@@ -13,6 +13,7 @@
         "Suas respostas aos cartões de estudo: quando respondeu, como avaliou a lembrança, quanto tempo ficou no cartão e quando ele volta. Servem para marcar a próxima revisão e mostrar seu progresso.",
         "Suas tentativas de questionário: as questões que apareceram, o que você respondeu, quando e a nota. Servem para corrigir, retomar uma prova interrompida e mostrar seu desempenho.",
         "Suas marcações nos PDFs e nos vídeos: trechos destacados, marcadores de página, notas, favoritos e o ponto em que você parou cada vídeo. Servem para você continuar a leitura e o estudo.",
+        "Seus percursos nos casos clínicos (o que você decidiu em cada etapa e quando) e as fases de protocolo que marcou como estudadas. Servem para retomar o caso e rever o seu caminho.",
         "Registro de ações de segurança, como entrar, sair e trocar a senha."
       ]
     },
@@ -50,7 +51,7 @@
     {
       "title": "Dados de pacientes",
       "items": [
-        "Não registre aqui dados de pacientes reais. Os casos do app são fictícios e servem para estudo."
+        "Não registre aqui dados de pacientes reais. Os casos do app são fictícios ou tirados de relatos já publicados, e servem para estudo."
       ]
     }
   ]

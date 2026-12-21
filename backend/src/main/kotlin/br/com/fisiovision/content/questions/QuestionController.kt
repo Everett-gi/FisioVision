@@ -2,6 +2,7 @@ package br.com.fisiovision.content.questions
 
 import br.com.fisiovision.content.Difficulty
 import br.com.fisiovision.content.QuestionBody
+import br.com.fisiovision.content.QuestionRef
 import br.com.fisiovision.content.QuestionType
 import br.com.fisiovision.identity.CurrentUser
 import br.com.fisiovision.platform.web.NotFoundException

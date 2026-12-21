@@ -12,8 +12,8 @@ Cada fase entrega algo que funciona de ponta a ponta. Uma fase só começa quand
 | 5 | Questionários e simulados | pronta |
 | 6 | PDFs com marcações, vídeos | pronta |
 | 7 | Mapas mentais e linha do tempo | pronta |
-| 8 | Casos clínicos e protocolos | próxima |
-| 9 | Auditoria final e lançamento | |
+| 8 | Casos clínicos e protocolos | pronta, sem conteúdo real ainda |
+| 9 | Auditoria final e lançamento | próxima |
 
 Mudei uma coisa em relação ao plano: o laboratório 3D saiu da fase 7 para a 1. Era o maior risco técnico, e o conceito anatômico que ele trouxe é a base dos cartões e questões.
 
@@ -40,6 +40,22 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 **Fase 9.** Verificação pelo OWASP ASVS nível 2, restauração ensaiada em servidor, teste de carga com o número de alunos esperado, aviso de privacidade com revisão jurídica.
 
 ## Registro
+
+### 21/12/2026, fase 8
+
+Feito: casos clínicos e protocolos de exercícios (ADR-0012), em Administração → Casos e Administração → Protocolos e, para quem tem conta, em Acervo e na página inicial. O caso tem etapas (apresentação, anamnese, exame, hipótese, objetivos, conduta, reavaliação), cada uma com informações e, se você quiser, uma decisão. A próxima etapa só chega depois da resposta, e só então aparece o comentário de cada opção (adequada, parcialmente adequada ou inadequada), com a fonte e a página. No fim, a pessoa revê o próprio caminho, sem nota. O protocolo tem fases, exercícios com os parâmetros que a fonte traz, critério para avançar, contraindicações, precauções, sinais para interromper e a força da evidência, e diz o que falta: dose incompleta, fase sem critério, fonte sem contraindicação. Quem estuda marca as fases estudadas.
+
+Revisão registrada: com o rascunho completo, cada página citada aparece com tudo que ela sustenta, e você marca uma a uma. Fica guardado quem conferiu, quando e com quais páginas. Mudar o rascunho apaga a revisão, e sem ela o próprio banco recusa a publicação. O aviso educacional vem do servidor em todo caso, percurso e protocolo, e não tem botão para fechar.
+
+Reaproveitado: etapa e exercício abrem a estrutura no laboratório 3D, com a ficha; exercício aponta para vídeo; caso e protocolo apontam para questões (que abrem uma prática só com elas), mapas e um para o outro.
+
+Corrigido: o teste de navegador dos vídeos quebrava com a fonte "Origem e evolução da Fisioterapia" no acervo, porque procurava o campo "Origem" pelo rótulo solto. Botão principal desativado agora parece desativado.
+
+Verificado: 100 testes de backend (mais 1 que só roda com os PDFs reais), 27 de unidade e 82 de navegador. Entre eles, os de backend (sem revisão não publica, nem pela API nem por comando direto no banco; revisão com página faltando é recusada; mudar o rascunho derruba a revisão e salvar igual não derruba; gabarito, comentário e fechamento não saem do servidor antes da decisão; decisão confirmada não muda; versão nova não altera percurso começado; ninguém lê percurso alheio; exportação da LGPD) e os de navegador no computador e no celular, com axe e sem estouro de largura: você escreve, confere, publica, e o aluno faz o caso, sai, volta e termina.
+
+Não verificado: uso com conteúdo real, porque nenhum caso ou protocolo real foi escrito; protocolo grande, com dezenas de páginas citadas, na tela de revisão; leitor de tela com uma pessoa usando.
+
+Falta: o conteúdo. As diretrizes de tornozelo, manguito, lombalgia e LCA estão no acervo como referência, sem PDF, e os casos dependem de relatos publicados ou de você escrever casos fictícios com fonte. Imagem de exercício e coleções pessoais de protocolos (plano, 10.2) ficaram de fora.
 
 ### 15/12/2026, fase 7
 

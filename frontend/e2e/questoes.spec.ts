@@ -92,7 +92,7 @@ test('prática em modo estudo corrige na hora', async ({ page }) => {
   // O outro teste pode estar publicando agora; recarrega até haver questão.
   await expect(async () => {
     await page.goto('/questoes?tipo=ESCOLHA_UNICA')
-    await expect(page.getByText(/questões? disponíve/)).toBeVisible({ timeout: 2000 })
+    await expect(page.getByText(/quest(ão|ões) disponíve/)).toBeVisible({ timeout: 2000 })
   }).toPass({ timeout: 20_000 })
   await page.getByLabel('Quantas questões').fill('1')
   await page.getByRole('button', { name: 'Começar', exact: true }).click()

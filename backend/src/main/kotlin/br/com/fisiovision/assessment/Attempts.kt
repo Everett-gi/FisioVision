@@ -36,6 +36,8 @@ data class Practice(
     val count: Int,
     val timeLimitMin: Int?,
     val onlyMissed: Boolean,
+    /** Questões escolhidas a dedo (as ligadas a um caso ou protocolo). Com elas, o filtro não conta. */
+    val questionIds: List<String> = emptyList(),
 )
 
 data class StudentChoice(val key: String, val text: String)
@@ -126,7 +128,8 @@ class AttemptService(
 
     fun startPractice(userId: String, id: String, practice: Practice): AttemptView {
         existing(userId, id)?.let { return it }
-        var pool = bank.published(practice.filter)
+        val chosen = practice.questionIds
+        var pool = if (chosen.isEmpty()) bank.published(practice.filter) else bank.published(chosen)
         if (practice.onlyMissed) {
             val missed = missed(userId)
             pool = pool.filter { it.id in missed }

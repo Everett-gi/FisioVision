@@ -5,6 +5,7 @@ import br.com.fisiovision.content.Choice
 import br.com.fisiovision.content.Difficulty
 import br.com.fisiovision.content.MatchPair
 import br.com.fisiovision.content.QuestionBody
+import br.com.fisiovision.content.QuestionRef
 import br.com.fisiovision.content.QuestionText
 import br.com.fisiovision.content.QuestionType
 import br.com.fisiovision.content.QuestionType.ASSOCIACAO
@@ -19,8 +20,6 @@ enum class QuestionState { RASCUNHO, PUBLICADO, ARQUIVADO }
 
 /** MANUAL: escrita pelo dono. FICHA: gerada de um campo de ficha publicada. */
 enum class QuestionOrigin { MANUAL, FICHA }
-
-data class QuestionRef(val sourceId: String, val pageStart: Int, val pageEnd: Int)
 
 /** O que o formulário de edição envia. As chaves das alternativas são renumeradas no servidor. */
 data class QuestionDraft(

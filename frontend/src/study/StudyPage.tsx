@@ -19,13 +19,14 @@ import css from './Study.module.css'
 import { clock, FIELD_LABELS, FIELDS } from './words'
 
 /** Visitante vê o convite para entrar; quem tem conta segue. */
-export function NeedsAccount({ children }: { children: React.ReactNode }) {
+export function NeedsAccount(props: { children: React.ReactNode; why?: string }) {
+  const { children, why = 'O progresso de cada cartão é guardado na sua conta.' } = props
   const me = useQuery(meQuery)
   if (me.isPending) return <Skeleton lines={5} label="Carregando" />
   if (!me.data) {
     return (
       <Notice title="Entre para estudar">
-        O progresso de cada cartão é guardado na sua conta.{' '}
+        {why}{' '}
         <Link to="/entrar" search={{}}>
           Entrar
         </Link>{' '}

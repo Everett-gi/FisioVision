@@ -197,7 +197,8 @@ class EditorialStore(private val db: DSLContext, private val json: JsonMapper, p
     }
 
     // Conta excluída deixa o registro sem nome: o identificador sozinho já não aponta para ninguém.
-    private fun userName(id: String): String = db.select(
+    @Transactional(readOnly = true)
+    fun userName(id: String): String = db.select(
         USER_ACCOUNT.DISPLAY_NAME,
     ).from(USER_ACCOUNT).where(USER_ACCOUNT.ID.eq(id)).fetchOne(USER_ACCOUNT.DISPLAY_NAME)
         ?: "Conta excluída"

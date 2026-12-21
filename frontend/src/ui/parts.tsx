@@ -4,6 +4,7 @@ import { CircleDashed, RotateCw } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { type CitedName, type Concept, sourcesQuery } from '../api/client'
 import { displayName } from '../lab/anatomy'
+import { pages } from '../study/words'
 import css from './parts.module.css'
 
 export function Notice({
@@ -64,12 +65,12 @@ export function EditorialBadge({ state }: { state: CitedName['state'] }) {
   )
 }
 
-export function Citation({ sourceId, page }: { sourceId: string; page: number }) {
+export function Citation({ sourceId, page, end = page }: { sourceId: string; page: number; end?: number }) {
   const { data } = useQuery(sourcesQuery)
   const title = data?.find((source) => source.id === sourceId)?.title ?? 'Fonte'
   return (
     <Link to="/acervo" hash={sourceId} className={css.citation}>
-      {title}, p. {page}
+      {title}, {pages(page, end)}
     </Link>
   )
 }

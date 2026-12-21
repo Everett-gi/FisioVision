@@ -2,7 +2,7 @@
 
 Plataforma de estudos de Fisioterapia em que cada informação mostra a fonte e a página de onde saiu.
 
-Fases 0 a 7 do [roadmap](docs/ROADMAP.md) prontas. Funcionam hoje:
+Fases 0 a 8 do [roadmap](docs/ROADMAP.md) prontas. Funcionam hoje:
 
 - laboratório 3D com ossos, músculos e articulações: 723 estruturas, 161 com nome em português citado;
 - navegação pelas quatro regiões do corpo;
@@ -15,9 +15,14 @@ Fases 0 a 7 do [roadmap](docs/ROADMAP.md) prontas. Funcionam hoje:
 - questões: você escreve questões de seis tipos ou gera rascunhos a partir das fichas, e monta simulados. O aluno faz prática rápida (correção na hora ou no fim, com tempo opcional), simulados, refaz as que errou e acompanha o desempenho. A prova interrompida continua de onde parou;
 - leitura de PDF no app, para as fontes que você liberar com o motivo: busca, índice, destaques em quatro cores, marcadores e notas, que voltam no mesmo trecho em qualquer tela;
 - vídeos com legenda, transcrição pesquisável, capítulos, velocidade, retomada de onde parou, favoritos e notas por momento;
-- mapas mentais e linhas do tempo, em desenho e em lista, com o significado de cada ligação e a fonte de cada afirmação; mapa de inervação por região gerado das fichas.
+- mapas mentais e linhas do tempo, em desenho e em lista, com o significado de cada ligação e a fonte de cada afirmação; mapa de inervação por região gerado das fichas;
+- casos clínicos: a história aparece por etapas, quem estuda decide, e cada opção é comentada com a fonte e a página;
+- protocolos de exercícios: fases, dose, progressão, critério para avançar e contraindicações, cada um com a página da diretriz, e alerta quando a evidência é limitada;
+- revisão registrada: caso e protocolo só vão ao ar depois que você confere cada página citada. Fica guardado quem conferiu, quando e com quais páginas.
 
-Casos clínicos e protocolos ainda não existem.
+As telas de casos e protocolos estão prontas, mas vazias: o conteúdo depende dos PDFs das diretrizes e de relatos de caso publicados.
+
+O FisioVision é material de estudo. Não serve para diagnosticar nem para prescrever exercício a uma pessoa real.
 
 ## Rodar no computador
 
