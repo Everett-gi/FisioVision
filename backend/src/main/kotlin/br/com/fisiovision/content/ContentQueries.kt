@@ -24,6 +24,12 @@ class ContentQueries(private val db: DSLContext) {
         .fetch(::toView)
         .distinctBy { it.id } // fonte com mais de uma versão de arquivo: fica a mais nova
 
+    /** Como o dono vê: com a observação editorial, que não vai para quem estuda. */
+    fun editableSources(): List<EditableSource> {
+        val notes = db.select(SOURCE.ID, SOURCE.EDITORIAL_NOTE).from(SOURCE).fetchMap(SOURCE.ID, SOURCE.EDITORIAL_NOTE)
+        return sources().map { EditableSource(it, notes[it.id]) }
+    }
+
     fun source(id: String): SourceView? = selectSources().where(SOURCE.ID.eq(id))
         .orderBy(SOURCE_FILE.REGISTERED_AT.desc()).limit(1).fetchOne(::toView)
 
@@ -44,7 +50,6 @@ class ContentQueries(private val db: DSLContext) {
             url = source.url,
             rights = SourceRights.valueOf(source.rights),
             license = source.license,
-            note = source.editorialNote,
             pageCount = row[SOURCE_FILE.PAGE_COUNT],
             pagesWithoutText = row[SOURCE_FILE.PAGES_WITHOUT_TEXT],
             fileStored = row[SOURCE_FILE.STORAGE_ID] != null,
@@ -60,6 +65,8 @@ enum class SourceType { LIVRO, APOSTILA, AULA, ARTIGO, DOCUMENTO, MODELO_3D, SIT
 
 enum class SourceRights { RESERVADO, LICENCA_ABERTA, NAO_INFORMADO }
 
+data class EditableSource(val source: SourceView, val note: String?)
+
 data class SourceView(
     val id: String,
     val type: SourceType,
@@ -73,7 +80,6 @@ data class SourceView(
     val url: String?,
     val rights: SourceRights,
     val license: String?,
-    val note: String?,
     val pageCount: Int?,
     val pagesWithoutText: Int?,
     /** O PDF está guardado no servidor (cifrado), não só citado. */

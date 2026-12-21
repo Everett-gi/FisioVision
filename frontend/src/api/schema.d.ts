@@ -347,7 +347,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get?: never;
+        get: operations["sources"];
         put?: never;
         post: operations["createSource"];
         delete?: never;
@@ -1691,7 +1691,7 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        get: operations["sources"];
+        get: operations["sources_1"];
         put?: never;
         post?: never;
         delete?: never;
@@ -2414,6 +2414,10 @@ export interface components {
             step?: number | null;
             /** Format: int32 */
             steps?: number | null;
+        };
+        EditableSource: {
+            note?: string | null;
+            source: components["schemas"]["SourceView"];
         };
         EmailRequest: {
             /** Format: email */
@@ -3203,7 +3207,6 @@ export interface components {
             id: string;
             isbn?: string | null;
             license?: string | null;
-            note?: string | null;
             /** Format: int32 */
             pageCount?: number | null;
             /** Format: int32 */
@@ -4039,6 +4042,26 @@ export interface operations {
                 };
                 content: {
                     "*/*": components["schemas"]["ItemView"];
+                };
+            };
+        };
+    };
+    sources: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["EditableSource"][];
                 };
             };
         };
@@ -6172,7 +6195,7 @@ export interface operations {
             };
         };
     };
-    sources: {
+    sources_1: {
         parameters: {
             query?: never;
             header?: never;
