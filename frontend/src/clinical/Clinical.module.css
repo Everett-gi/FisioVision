@@ -239,6 +239,7 @@
 
 .runs {
   display: grid;
+  margin-block-start: var(--space-2);
   border-block-start: 1px solid var(--line);
 }
 

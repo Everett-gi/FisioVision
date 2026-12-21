@@ -15,8 +15,10 @@
   max-inline-size: 48rem;
 }
 
+/* `minmax(0, 1fr)`: lista de escolha com nome comprido encolhe, em vez de alargar a tela do celular. */
 .form {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-4);
 }
 
@@ -27,6 +29,7 @@
 
 .field {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-2);
 }
 
@@ -171,6 +174,10 @@
   display: block;
   color: var(--ink-2);
   font-size: var(--text-sm);
+}
+
+.section .rows > li:last-child {
+  border-block-end: 0;
 }
 
 .tag {

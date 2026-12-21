@@ -5,6 +5,7 @@ import { type AuditPage, api, meQuery, type UserPage, type UserRow, unwrap } fro
 import { formCss as css, FormError } from '../../ui/forms'
 import { Notice, Skeleton } from '../../ui/parts'
 import { AdminNav } from './AdminNav'
+import ad from './admin.module.css'
 
 const ACTIONS: Record<string, string> = {
   CONTA_CRIADA: 'Conta criada',
@@ -41,7 +42,7 @@ export function PeoplePage() {
     )
   }
   return (
-    <div className={`${css.page} ${css.wide}`}>
+    <div className={`${css.page} ${ad.page}`}>
       <h1>Administração</h1>
       <AdminNav />
       {can('usuario:gerenciar') && <Users />}

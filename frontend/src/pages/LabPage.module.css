@@ -5,8 +5,10 @@
 
 .stage {
   position: relative;
-  block-size: 58dvh;
-  min-block-size: 22rem;
+  block-size: 64dvh;
+  min-block-size: 24rem;
+  /* Botões e crédito ficam embaixo do corpo, não em cima dos pés. */
+  padding-block-end: calc(var(--tap) + 2.4rem);
   overflow: hidden;
   border-radius: var(--radius-panel);
   background: var(--stage);

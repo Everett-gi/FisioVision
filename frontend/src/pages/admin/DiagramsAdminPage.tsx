@@ -594,6 +594,7 @@ function TimelineEditor(props: {
             <label>
               Como a fonte escreve a data
               <input
+                className={ad.phrase}
                 value={event.label ?? ''}
                 maxLength={60}
                 placeholder="década de 1950"

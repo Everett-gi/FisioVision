@@ -2,6 +2,11 @@
   max-inline-size: 60rem;
 }
 
+/* Botão solto na página fica do tamanho do texto. */
+.page > button {
+  justify-self: start;
+}
+
 .header {
   display: flex;
   flex-wrap: wrap;
@@ -54,6 +59,7 @@
 
 .new {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-2);
   padding: var(--space-4);
   border: 1px solid var(--line);
@@ -101,12 +107,17 @@
 
 .editor {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-5);
   min-inline-size: 0;
 }
 
 .editor > * {
   min-inline-size: 0;
+}
+
+.editor > div > * + section {
+  margin-block-start: var(--space-5);
 }
 
 @container (min-width: 56rem) {
@@ -123,6 +134,7 @@
 
 .fieldBlock {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-2);
   padding-block: var(--space-4);
   border-block-end: 1px solid var(--line);
@@ -141,6 +153,7 @@
 
 .refs {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-2);
 }
 
@@ -165,15 +178,25 @@
 }
 
 .ref select {
-  max-inline-size: 18rem;
+  max-inline-size: min(18rem, 100%);
 }
 
 .ref input {
   inline-size: 5rem;
 }
 
+.ref .grow {
+  flex: 1 1 12rem;
+}
+
+.ref .phrase {
+  inline-size: 11rem;
+}
+
 .ref label {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-inline-size: 0;
   gap: 0.125rem;
   font-size: var(--text-sm);
 }
@@ -279,6 +302,15 @@
   margin-block-start: 0.2rem;
 }
 
+.ref label.check {
+  display: inline-flex;
+  font-size: inherit;
+}
+
+.ref label.check > input {
+  min-block-size: 0;
+}
+
 .cardRow > div {
   display: grid;
   gap: var(--space-1);
@@ -376,6 +408,15 @@ ul.picked li {
   min-inline-size: 0;
 }
 
+.media > section {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.media > section > button {
+  justify-self: start;
+}
+
 .preview {
   display: block;
   inline-size: 100%;
@@ -387,6 +428,7 @@ ul.picked li {
 
 .itemBox {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-2);
   padding-block: var(--space-3);
   border-block-end: 1px solid var(--line);

@@ -78,6 +78,7 @@ test('linha do tempo publicada sai em ordem, com fonte em cada evento', async ({
     await owner.getByText('Fonte e página (0)').first().click()
     await owner.getByRole('button', { name: 'Fonte', exact: true }).nth(i).click()
   }
+  await axe(owner)
   await owner.getByRole('button', { name: 'Conferi, publicar' }).click()
   await expect(owner.getByRole('heading', { name: 'No ar' })).toBeVisible()
 
