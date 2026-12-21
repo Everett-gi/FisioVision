@@ -1,0 +1,16 @@
+# Atrás do túnel da Cloudflare: o HTTPS termina lá, e só o contêiner do túnel alcança esta porta.
+{
+	admin off
+	auto_https off
+	servers {
+		trusted_proxies static private_ranges
+		# A Cloudflare sobrescreve este cabeçalho. O X-Forwarded-For pode vir com endereço inventado pelo visitante.
+		client_ip_headers Cf-Connecting-Ip
+	}
+}
+
+:80 {
+	@claro header X-Forwarded-Proto http
+	redir @claro https://{host}{uri} permanent
+	import site.caddy
+}

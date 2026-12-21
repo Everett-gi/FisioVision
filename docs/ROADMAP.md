@@ -41,6 +41,18 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Registro
 
+### 21/12/2026, fase 9, servidor e primeiros casos
+
+Feito: instalador do servidor (`deploy/instalar.sh`), cópia de segurança num arquivo (`deploy/copiar.sh`), manual completo ([INSTALACAO.md](INSTALACAO.md)), imagens para ARM e quatro casos fictícios como rascunho (`content/casos`), com página em cada afirmação.
+
+Decidido pelo dono: até 5 alunos no começo; o controlador é ele mesmo, como pessoa física; casos fictícios em vez de relatos; servidor grátis, de preferência na Oracle; Play Store mais para frente.
+
+Medido: com 1 núcleo e 256 MB para o Java, 20 alunos simulados ao mesmo tempo, 95% das respostas em até 0,1 s e nenhum erro.
+
+Verificado: o CI instala com o instalador, em Intel/AMD e em ARM, e faz backup e restauração nos dois. Os quatro casos passam nas regras de revisão.
+
+Não verificado: servidor da Oracle de verdade, Registro.br, Brevo e Google com as contas do dono. As páginas citadas foram lidas no texto extraído dos PDFs publicados; quem confere no arquivo é o dono, antes de publicar.
+
 ### 21/12/2026, fase 9, telas e textos
 
 Feito: cada tela vista em computador e celular, nos temas claro e escuro, como visitante, aluno e administração, inclusive edição, leitor de PDF, sessão de estudo e percurso de caso.

@@ -1,0 +1,299 @@
+{
+  "id": "caso-lombalgia-aguda",
+  "title": "Travou as costas na mudança: dor lombar aguda",
+  "summary": "Dor lombar de cinco dias, da triagem ao que fazer se ela não passar.",
+  "objective": "Priorizar triagem, educação ativa e exercício, e reconhecer o que não funciona sozinho.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "case": {
+    "origin": "FICTICIO",
+    "steps": [
+      {
+        "stage": "APRESENTACAO",
+        "title": "Cinco dias de dor",
+        "facts": [
+          {
+            "text": "Pessoa de 35 anos sentiu dor na parte de baixo das costas ao carregar caixas numa mudança, há 5 dias.",
+            "invented": true
+          },
+          {
+            "text": "A dor não desce para a perna. Ela está faltando ao trabalho e pede \"um exame para ver o que saiu do lugar\".",
+            "invented": true
+          },
+          {
+            "text": "A dor lombar é muito comum e é uma das principais causas de incapacidade no mundo.",
+            "refs": [
+              {
+                "sourceId": "jospt-2021-lombalgia",
+                "pageStart": 3,
+                "pageEnd": 3
+              }
+            ]
+          }
+        ],
+        "conceptIds": [
+          "muscles--multifidus-lumborum-muscle"
+        ]
+      },
+      {
+        "stage": "ANAMNESE",
+        "title": "O que vem primeiro",
+        "facts": [],
+        "decision": {
+          "question": "Por onde você começa?",
+          "multiple": false,
+          "options": [
+            {
+              "text": "Procurar sinais de alerta, perguntar sobre fatores psicossociais e fazer o exame físico",
+              "rating": "ADEQUADA",
+              "feedback": "São passos comuns às diretrizes de boa qualidade reunidas pelos autores: triagem de sinais de alerta, avaliação psicossocial e exame das limitações.",
+              "refs": [
+                {
+                  "sourceId": "jospt-2021-lombalgia",
+                  "pageStart": 4,
+                  "pageEnd": 4
+                }
+              ],
+              "consequence": "Nada sugere doença grave. A pessoa conta que tem medo de se mexer e piorar."
+            },
+            {
+              "text": "Pedir ressonância para achar a causa",
+              "rating": "INADEQUADA",
+              "feedback": "As diretrizes reunidas pelos autores orientam usar exame de imagem de forma seletiva, e não como primeiro passo para todos.",
+              "refs": [
+                {
+                  "sourceId": "jospt-2021-lombalgia",
+                  "pageStart": 4,
+                  "pageEnd": 4
+                }
+              ]
+            },
+            {
+              "text": "Começar já a terapia manual, sem triagem",
+              "rating": "INADEQUADA",
+              "feedback": "A triagem de sinais de alerta e o exame fazem parte do cuidado recomendado, e a terapia manual entra como complemento de tratamentos ativos.",
+              "refs": [
+                {
+                  "sourceId": "jospt-2021-lombalgia",
+                  "pageStart": 4,
+                  "pageEnd": 4
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "stage": "CONDUTA",
+        "title": "A conversa",
+        "facts": [
+          {
+            "text": "A pessoa acha que precisa ficar deitada até a dor sumir.",
+            "invented": true
+          }
+        ],
+        "decision": {
+          "question": "Como você orienta?",
+          "multiple": false,
+          "options": [
+            {
+              "text": "Conversar sobre o que influencia a dor, combinar como seguir ativo no próprio ritmo e contar que a evolução costuma ser favorável",
+              "rating": "ADEQUADA",
+              "feedback": "É a educação ativa que a diretriz indica na dor aguda: conversa individual, autocuidado, manter-se ativo, dosar o esforço e falar da evolução natural favorável.",
+              "refs": [
+                {
+                  "sourceId": "jospt-2021-lombalgia",
+                  "pageStart": 3,
+                  "pageEnd": 3
+                }
+              ],
+              "consequence": "A pessoa volta a caminhar em casa e decide tentar meio período no trabalho."
+            },
+            {
+              "text": "Entregar um folheto sobre postura",
+              "rating": "PARCIAL",
+              "feedback": "Informar ajuda, mas a diretriz prefere estratégias ativas a só dar acesso ao material.",
+              "refs": [
+                {
+                  "sourceId": "jospt-2021-lombalgia",
+                  "pageStart": 3,
+                  "pageEnd": 3
+                }
+              ]
+            },
+            {
+              "text": "Recomendar repouso na cama",
+              "rating": "INADEQUADA",
+              "feedback": "Vai contra a orientação de seguir ativo, que faz parte da educação recomendada.",
+              "refs": [
+                {
+                  "sourceId": "jospt-2021-lombalgia",
+                  "pageStart": 3,
+                  "pageEnd": 3
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "stage": "CONDUTA",
+        "title": "O tratamento",
+        "facts": [
+          {
+            "text": "No exame, a região lombar está dolorida e com pouco movimento. Não há sintoma na perna.",
+            "invented": true
+          }
+        ],
+        "decision": {
+          "question": "O que você usa nesta fase? Pode marcar mais de um.",
+          "multiple": true,
+          "options": [
+            {
+              "text": "Mobilização ou manipulação articular",
+              "rating": "ADEQUADA",
+              "feedback": "Recomendada com evidência forte (grau A) para reduzir dor e incapacidade na dor lombar aguda.",
+              "refs": [
+                {
+                  "sourceId": "jospt-2021-lombalgia",
+                  "pageStart": 2,
+                  "pageEnd": 2
+                }
+              ]
+            },
+            {
+              "text": "Exercício, com ativação dos músculos do tronco",
+              "rating": "ADEQUADA",
+              "feedback": "Pode ser usado na dor aguda. A diretriz dá grau C: a evidência aqui é mais fraca do que na dor crônica.",
+              "refs": [
+                {
+                  "sourceId": "jospt-2021-lombalgia",
+                  "pageStart": 2,
+                  "pageEnd": 2
+                }
+              ]
+            },
+            {
+              "text": "Massagem como único tratamento",
+              "rating": "PARCIAL",
+              "feedback": "Pode aliviar a dor em curto prazo (grau B). Como tratamento único, deixa de fora a parte ativa do cuidado.",
+              "refs": [
+                {
+                  "sourceId": "jospt-2021-lombalgia",
+                  "pageStart": 2,
+                  "pageEnd": 2
+                },
+                {
+                  "sourceId": "jospt-2021-lombalgia",
+                  "pageStart": 4,
+                  "pageEnd": 4
+                }
+              ]
+            }
+          ]
+        },
+        "conceptIds": [
+          "muscles--multifidus-lumborum-muscle",
+          "muscles--transverso-do-abdome"
+        ]
+      },
+      {
+        "stage": "REAVALIACAO",
+        "title": "E se não passar?",
+        "facts": [
+          {
+            "text": "A pessoa melhora, para o tratamento e volta meses depois: a dor virou crônica. Continua sem dor na perna.",
+            "invented": true
+          }
+        ],
+        "decision": {
+          "question": "O que muda no plano?",
+          "multiple": false,
+          "options": [
+            {
+              "text": "Exercício como centro (força e resistência do tronco, aeróbico, na água ou geral), com educação em neurociência da dor junto",
+              "rating": "ADEQUADA",
+              "feedback": "As duas recomendações têm grau A na dor crônica, e a educação em neurociência da dor é indicada ao lado de outras intervenções, como o exercício.",
+              "refs": [
+                {
+                  "sourceId": "jospt-2021-lombalgia",
+                  "pageStart": 2,
+                  "pageEnd": 2
+                },
+                {
+                  "sourceId": "jospt-2021-lombalgia",
+                  "pageStart": 3,
+                  "pageEnd": 3
+                }
+              ]
+            },
+            {
+              "text": "Só explicar a dor, sem exercício",
+              "rating": "INADEQUADA",
+              "feedback": "Na dor crônica, a diretriz pede tratamento ativo no lugar de educação isolada.",
+              "refs": [
+                {
+                  "sourceId": "jospt-2021-lombalgia",
+                  "pageStart": 3,
+                  "pageEnd": 3
+                }
+              ]
+            },
+            {
+              "text": "Só terapia manual, toda semana",
+              "rating": "PARCIAL",
+              "feedback": "Mobilização e manipulação têm grau A também na dor crônica. Mas as diretrizes reunidas pelos autores a colocam como complemento do tratamento ativo.",
+              "refs": [
+                {
+                  "sourceId": "jospt-2021-lombalgia",
+                  "pageStart": 2,
+                  "pageEnd": 2
+                },
+                {
+                  "sourceId": "jospt-2021-lombalgia",
+                  "pageStart": 4,
+                  "pageEnd": 4
+                }
+              ]
+            }
+          ]
+        },
+        "conceptIds": [
+          "muscles--multifidus-lumborum-muscle",
+          "muscles--transverso-do-abdome"
+        ]
+      }
+    ],
+    "closing": [
+      {
+        "text": "Na dor aguda: triagem, educação ativa e movimento. Na crônica: exercício no centro.",
+        "refs": [
+          {
+            "sourceId": "jospt-2021-lombalgia",
+            "pageStart": 2,
+            "pageEnd": 2
+          },
+          {
+            "sourceId": "jospt-2021-lombalgia",
+            "pageStart": 3,
+            "pageEnd": 3
+          },
+          {
+            "sourceId": "jospt-2021-lombalgia",
+            "pageStart": 4,
+            "pageEnd": 4
+          }
+        ]
+      },
+      {
+        "text": "Esta diretriz trata de intervenções. Diagnóstico e exame ficaram fora da atualização, porque outras diretrizes já cobrem o tema.",
+        "refs": [
+          {
+            "sourceId": "jospt-2021-lombalgia",
+            "pageStart": 4,
+            "pageEnd": 4
+          }
+        ]
+      }
+    ]
+  }
+}

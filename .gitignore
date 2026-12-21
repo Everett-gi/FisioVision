@@ -1,5 +1,5 @@
 # Material de terceiros com direitos reservados: nunca versionar (ADR-0007)
-/Fontes/
+/Fontes*/
 
 # Dados, segredos e mídia de execução
 /data/
@@ -10,6 +10,7 @@
 *.db-wal
 *.db-shm
 *.key
+*.key.pub
 *.pem
 *.p8
 

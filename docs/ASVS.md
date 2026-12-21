@@ -139,7 +139,7 @@ Vulnerabilidade crítica ou alta: até 7 dias. Média: até 30. O resto entra na
 | 2.4 Anti-automation | atende: 2.4.1 | `RequestLimits`; limites de login e e-mail em `AccountService` |
 | 3.2 Unintended Content Interpretation | atende: 3.2.1, 3.2.2 | CSP `default-src 'none'` na API e `sandbox` nos arquivos; React sem HTML cru |
 | 3.3 Cookie Setup | atende: 3.3.1, 3.3.2, 3.3.4<br>em parte: 3.3.3 | `AuthHardeningTest`, `RealServerTest` |
-| 3.4 Browser Security Mechanism Headers | atende: 3.4.1, 3.4.2, 3.4.3, 3.4.4, 3.4.5, 3.4.6 | `deploy/Caddyfile`; sem CORS |
+| 3.4 Browser Security Mechanism Headers | atende: 3.4.1, 3.4.2, 3.4.3, 3.4.4, 3.4.5, 3.4.6 | `deploy/site.caddy`; sem CORS |
 | 3.5 Browser Origin Separation | atende: 3.5.1, 3.5.3<br>não se aplica: 3.5.2, 3.5.4, 3.5.5 | CSRF por cookie e cabeçalho; GET não muda dado: `AccountFlowTest` |
 | 3.7 Other Browser Security Considerations | atende: 3.7.1, 3.7.2 | Só padrões atuais; o único destino externo é o Google |
 | 4.1 Generic Web Service Security | atende: 4.1.1, 4.1.3<br>em parte: 4.1.2 | `RealServerTest`: o visitante não escolhe o próprio endereço |
