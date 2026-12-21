@@ -84,6 +84,32 @@ class SourceUploadTest(
     }
 
     @Test
+    fun `observação editorial é recado do dono, quem estuda não recebe`() {
+        val admin = admin()
+        val source = "demo-${UUID.randomUUID().toString().take(8)}"
+        val form = mapOf(
+            "id" to source,
+            "type" to "ARTIGO",
+            "title" to "DEMO — fonte com recado",
+            "rights" to "NAO_INFORMADO",
+            "doi" to "10.1000/demo",
+            "note" to "DEMO recado interno",
+        )
+        assertThat(admin.post("/api/v1/admin/content/sources", form).status).isEqualTo(201)
+
+        val visitor = newBrowser(mvc, json)
+        listOf("/api/v1/sources", "/api/v1/sources/$source").forEach {
+            assertThat(visitor.get(it).contentAsString).contains(source).doesNotContain("recado interno")
+        }
+        assertThat(visitor.get("/api/v1/admin/content/sources").status).isEqualTo(401)
+
+        val mine = json.readTree(admin.get("/api/v1/admin/content/sources").contentAsString)
+            .single { it["source"]["id"].asString() == source }
+        assertThat(mine["note"].asString()).isEqualTo("DEMO recado interno")
+        assertThat(mine["source"]["doi"].asString()).isEqualTo("10.1000/demo")
+    }
+
+    @Test
     fun `PDF só citado na carga inicial é guardado quando o dono envia o mesmo arquivo`() {
         val admin = admin()
         val source = "demo-${UUID.randomUUID().toString().take(8)}"
@@ -122,18 +148,18 @@ class SourceUploadTest(
     @Test
     fun `arquivo que não é PDF é recusado mesmo com nome e tipo de PDF`() {
         val admin = admin()
+        val before = storedFiles()
         val response = admin.upload(
             "/api/v1/admin/content/sources/guia-aparelho-locomotor/file",
             "livro.pdf",
             "<script>alert(1)</script>".toByteArray(),
         )
         assertThat(json.readTree(response.contentAsString)["code"].asString()).isEqualTo("NAO_E_PDF")
-        assertThat(
-            Files.list(workDir.resolve("media")).use {
-                it.toList()
-            }.none { it.toString().endsWith(".pdf") },
-        ).isTrue()
+        assertThat(storedFiles()).isEqualTo(before)
     }
+
+    private fun storedFiles(): Set<String> =
+        workDir.resolve("media").toFile().walk().filter { it.isFile }.map { it.path }.toSet()
 
     @Test
     fun `extração cria rascunho com a página citada em cada campo`() {

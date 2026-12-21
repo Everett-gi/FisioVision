@@ -72,6 +72,23 @@ input {
   color: inherit;
 }
 
+/* Caixa de texto e de escolha já nasce no padrão. `:where` não pesa: qualquer módulo muda o que quiser. */
+:where(select, input:not([type]), input:is([type="text"], [type="search"], [type="number"])) {
+  min-block-size: var(--tap);
+  max-inline-size: 100%;
+  padding-inline: var(--space-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-tape);
+  background: var(--panel);
+  color: inherit;
+  font: inherit;
+}
+
+/* Por padrão, `fieldset` não encolhe abaixo do conteúdo: um título comprido empurrava a tela do celular. */
+fieldset {
+  min-inline-size: 0;
+}
+
 button {
   cursor: pointer;
 }

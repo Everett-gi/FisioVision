@@ -1,18 +1,33 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { Link, Outlet, useNavigate, useRouterState } from '@tanstack/react-router'
-import { Box, House, Layers, LibraryBig, ListChecks, LogIn, ShieldCheck, UserRound } from 'lucide-react'
+import {
+  Box,
+  House,
+  Layers,
+  LibraryBig,
+  ListChecks,
+  LogIn,
+  type LucideIcon,
+  ShieldCheck,
+  UserRound,
+} from 'lucide-react'
 import { useEffect, useRef } from 'react'
 import { api, forgetAccount, meQuery, noticeQuery, sessionEvents, unwrap } from '../api/client'
 import ui from './parts.module.css'
 import css from './Shell.module.css'
 
-const PLACES = [
+const PLACES: {
+  to: '/' | '/estudar' | '/questoes' | '/laboratorio' | '/acervo'
+  label: string
+  short?: string
+  Icon: LucideIcon
+}[] = [
   { to: '/', label: 'Início', Icon: House },
   { to: '/estudar', label: 'Estudar', Icon: Layers },
   { to: '/questoes', label: 'Questões', Icon: ListChecks },
-  { to: '/laboratorio', label: 'Laboratório 3D', Icon: Box },
+  { to: '/laboratorio', label: 'Laboratório 3D', short: 'Lab 3D', Icon: Box },
   { to: '/acervo', label: 'Acervo', Icon: LibraryBig },
-] as const
+]
 
 const TITLES: Record<string, string> = {
   '/': 'Início',
@@ -152,7 +167,7 @@ export function Shell() {
         </Link>
         <nav aria-label="Principal">
           <ul className={css.nav}>
-            {PLACES.map(({ to, label, Icon }) => (
+            {PLACES.map(({ to, label, short, Icon }) => (
               <li key={to}>
                 <Link
                   to={to}
@@ -161,7 +176,8 @@ export function Shell() {
                   inactiveProps={{ className: css.place }}
                 >
                   <Icon size={20} aria-hidden="true" />
-                  {label}
+                  <span className={short && css.long}>{label}</span>
+                  {short && <span className={css.short}>{short}</span>}
                 </Link>
               </li>
             ))}

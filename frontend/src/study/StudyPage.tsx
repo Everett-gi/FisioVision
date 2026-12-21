@@ -55,8 +55,8 @@ function Overview() {
         <div>
           <h1>Estudar</h1>
           <p className={css.lead}>
-            Cada cartão volta quando você está perto de esquecer. Quem decide a data é o FSRS, a partir de
-            como você respondeu antes.
+            Cada cartão volta quando você está perto de esquecer. A data sai de um cálculo aberto, o FSRS, a
+            partir de como você respondeu antes.
           </p>
         </div>
         <Link to="/estudar/progresso" className={css.quietLink}>

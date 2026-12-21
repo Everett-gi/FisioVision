@@ -1,5 +1,7 @@
 package br.com.fisiovision.content.editorial
 
+import br.com.fisiovision.content.ContentQueries
+import br.com.fisiovision.content.EditableSource
 import br.com.fisiovision.content.sources.SourceAdmin
 import br.com.fisiovision.content.sources.SourceForm
 import br.com.fisiovision.content.sources.UploadResult
@@ -53,6 +55,7 @@ class EditorialController(
     private val store: EditorialStore,
     private val extractor: FichaExtractor,
     private val sources: SourceAdmin,
+    private val queries: ContentQueries,
     private val db: DSLContext,
 ) {
     @GetMapping("/items")
@@ -94,6 +97,10 @@ class EditorialController(
     @PreAuthorize("hasAuthority('conteudo:publicar')")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     fun archive(user: CurrentUser, @PathVariable id: String) = service.archive(id, user.id)
+
+    @GetMapping("/sources")
+    @PreAuthorize("hasAuthority('conteudo:publicar')")
+    fun sources(): List<EditableSource> = queries.editableSources()
 
     @PostMapping("/sources")
     @PreAuthorize("hasAuthority('conteudo:publicar')")

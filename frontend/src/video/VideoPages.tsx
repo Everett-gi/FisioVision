@@ -82,15 +82,14 @@ function VideoList() {
               </Link>
             </h2>
             <p className={css.meta}>
+              {v.favorite && (
+                <>
+                  <Star size={14} aria-label="favorito" />{' '}
+                </>
+              )}
               {[v.durationMs && clockOf(v.durationMs), regionName(v.regionId), v.noSpeech && 'sem fala']
                 .filter(Boolean)
                 .join(' · ')}
-              {v.favorite && (
-                <>
-                  {' · '}
-                  <Star size={14} aria-label="favorito" />
-                </>
-              )}
             </p>
             {v.description && <p>{v.description}</p>}
             {v.completed ? (

@@ -317,6 +317,7 @@ function Editor({ view }: { view: VideoAdminView }) {
                   }
                 />
                 <input
+                  className={ad.grow}
                   aria-label={`Título do capítulo ${i + 1}`}
                   value={c.title}
                   maxLength={120}

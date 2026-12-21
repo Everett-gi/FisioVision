@@ -186,30 +186,32 @@ function Reader() {
           <ChevronRight size={18} aria-hidden="true" />
         </button>
         <span className={css.gap} />
-        <button
-          type="button"
-          className={formCss.secondary}
-          onClick={() => setZoom((z) => Math.max(0.5, Math.round((z - 0.25) * 100) / 100))}
-          aria-label="Diminuir"
-        >
-          <Minus size={18} aria-hidden="true" />
-        </button>
-        <button
-          type="button"
-          className={formCss.secondary}
-          onClick={() => setZoom(1)}
-          aria-pressed={zoom === 1}
-        >
-          Ajustar à largura
-        </button>
-        <button
-          type="button"
-          className={formCss.secondary}
-          onClick={() => setZoom((z) => Math.min(3, Math.round((z + 0.25) * 100) / 100))}
-          aria-label="Aumentar"
-        >
-          <Plus size={18} aria-hidden="true" />
-        </button>
+        <span className={css.zoom}>
+          <button
+            type="button"
+            className={formCss.secondary}
+            onClick={() => setZoom((z) => Math.max(0.5, Math.round((z - 0.25) * 100) / 100))}
+            aria-label="Diminuir"
+          >
+            <Minus size={18} aria-hidden="true" />
+          </button>
+          <button
+            type="button"
+            className={formCss.secondary}
+            onClick={() => setZoom(1)}
+            aria-pressed={zoom === 1}
+          >
+            Ajustar à largura
+          </button>
+          <button
+            type="button"
+            className={formCss.secondary}
+            onClick={() => setZoom((z) => Math.min(3, Math.round((z + 0.25) * 100) / 100))}
+            aria-label="Aumentar"
+          >
+            <Plus size={18} aria-hidden="true" />
+          </button>
+        </span>
         <button
           type="button"
           className={formCss.secondary}

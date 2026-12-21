@@ -118,6 +118,8 @@ async function renew(): Promise<boolean> {
       method: 'POST',
       headers: { 'X-XSRF-TOKEN': decodeURIComponent(cookie(CSRF_COOKIE) ?? '') },
     })
+    // Resposta que ninguém lê deixa a conexão presa no navegador.
+    void response.body?.cancel()
     // 409: outra aba renovou primeiro e o cookie novo já está no navegador.
     return response.ok || response.status === 409
   })().finally(() => {

@@ -52,14 +52,6 @@
   color: var(--ink-2);
 }
 
-.note {
-  max-inline-size: 70ch;
-  padding: var(--space-2) var(--space-3);
-  border-radius: 4px;
-  background: var(--review-bg);
-  color: var(--review-ink);
-}
-
 .marksLink,
 .read {
   display: inline-flex;

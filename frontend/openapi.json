@@ -1616,6 +1616,18 @@
         "required" : [ "kind", "overdueDays" ],
         "type" : "object"
       },
+      "EditableSource" : {
+        "properties" : {
+          "note" : {
+            "type" : [ "string", "null" ]
+          },
+          "source" : {
+            "$ref" : "#/components/schemas/SourceView"
+          }
+        },
+        "required" : [ "source" ],
+        "type" : "object"
+      },
       "EmailRequest" : {
         "properties" : {
           "email" : {
@@ -4099,9 +4111,6 @@
           "license" : {
             "type" : [ "string", "null" ]
           },
-          "note" : {
-            "type" : [ "string", "null" ]
-          },
           "pageCount" : {
             "format" : "int32",
             "type" : [ "integer", "null" ]
@@ -5679,6 +5688,25 @@
       }
     },
     "/api/v1/admin/content/sources" : {
+      "get" : {
+        "operationId" : "sources",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/EditableSource"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "editorial-controller" ]
+      },
       "post" : {
         "operationId" : "createSource",
         "requestBody" : {
@@ -8166,7 +8194,7 @@
     },
     "/api/v1/sources" : {
       "get" : {
-        "operationId" : "sources",
+        "operationId" : "sources_1",
         "responses" : {
           "200" : {
             "content" : {

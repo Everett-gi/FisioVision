@@ -66,7 +66,7 @@ export function LibraryPage() {
         </Notice>
       )}
       {sources.data?.length === 0 && (
-        <Notice title="O acervo está vazio">Cadastre as fontes em content/fontes.json.</Notice>
+        <Notice title="O acervo está vazio">Nenhuma fonte foi cadastrada ainda.</Notice>
       )}
       <ul className={css.sources}>
         {sources.data?.map((source) => (
@@ -87,6 +87,7 @@ function SourceEntry({ source }: { source: Source }) {
     ['Tipo', TYPES[source.type]],
     ['Publicação', imprint],
     ['ISBN', source.isbn],
+    ['DOI', source.doi],
     ['Extensão', textCoverage(source)],
     ['Uso', source.license ? `${RIGHTS[source.rights]}: ${source.license}` : RIGHTS[source.rights]],
     ['Leitura no app', source.readable ? `Liberada: ${source.readingBasis}` : undefined],
@@ -103,7 +104,6 @@ function SourceEntry({ source }: { source: Source }) {
           </div>
         ))}
       </dl>
-      {source.note && <p className={css.note}>{source.note}</p>}
       {source.url && (
         <a href={source.url} rel="noreferrer">
           Ver a origem

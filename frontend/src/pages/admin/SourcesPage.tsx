@@ -1,6 +1,6 @@
-import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
+import { type QueryClient, useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { type FormEvent, useState } from 'react'
-import { api, type Source, sourcesQuery, unwrap } from '../../api/client'
+import { api, type Source, unwrap } from '../../api/client'
 import { formCss as css, Done, Field, FormError } from '../../ui/forms'
 import { Notice, Skeleton } from '../../ui/parts'
 import ui from '../../ui/parts.module.css'
@@ -33,6 +33,7 @@ type Form = {
   edition: string
   year: string
   isbn: string
+  doi: string
   url: string
   rights: Source['rights']
   license: string
@@ -48,13 +49,14 @@ const empty: Form = {
   edition: '',
   year: '',
   isbn: '',
+  doi: '',
   url: '',
   rights: 'RESERVADO',
   license: '',
   note: '',
 }
 
-const fromSource = (s: Source): Form => ({
+const fromSource = (s: Source, note?: string | null): Form => ({
   id: s.id,
   type: s.type,
   title: s.title,
@@ -63,10 +65,11 @@ const fromSource = (s: Source): Form => ({
   edition: s.edition ?? '',
   year: s.year?.toString() ?? '',
   isbn: s.isbn ?? '',
+  doi: s.doi ?? '',
   url: s.url ?? '',
   rights: s.rights,
   license: s.license ?? '',
-  note: s.note ?? '',
+  note: note ?? '',
 })
 
 // Campo vazio vai como ausente, não como texto vazio: o servidor valida formato do que vier.
@@ -82,15 +85,29 @@ const toBody = (f: Form) => {
     edition: blank(f.edition),
     year: f.year ? Number(f.year) : undefined,
     isbn: blank(f.isbn),
+    doi: blank(f.doi),
     url: blank(f.url),
     license: blank(f.license),
     note: blank(f.note),
   }
 }
 
+const EDITABLE = ['editable-sources']
+
+/** A lista do dono, com a observação editorial, e a do Acervo, que não a tem, mudam juntas. */
+const refresh = (client: QueryClient) =>
+  Promise.all([
+    client.invalidateQueries({ queryKey: EDITABLE }),
+    client.invalidateQueries({ queryKey: ['sources'] }),
+  ])
+
 export function SourcesPage() {
   const can = useAdmin()
-  const sources = useQuery(sourcesQuery)
+  const sources = useQuery({
+    queryKey: EDITABLE,
+    enabled: can.content,
+    queryFn: async () => unwrap(await api.GET('/api/v1/admin/content/sources')),
+  })
   const [creating, setCreating] = useState(false)
   if (can.loading) return <Skeleton lines={6} label="Carregando" />
   if (!can.content) return <Notice title="Fontes">Sua conta não cadastra fontes.</Notice>
@@ -99,8 +116,8 @@ export function SourcesPage() {
       <header>
         <h1>Fontes</h1>
         <p className={ed.lead}>
-          O PDF enviado fica cifrado no servidor e só a área docente lê o texto. Alunos veem a referência,
-          nunca o arquivo.
+          O PDF enviado fica cifrado no servidor. Quem estuda vê a referência, e só abre o arquivo se você
+          liberar a leitura.
         </p>
       </header>
       <AdminNav />
@@ -112,18 +129,23 @@ export function SourcesPage() {
         </button>
       )}
       {sources.isPending && <Skeleton lines={5} label="Carregando fontes" />}
+      {sources.isError && (
+        <Notice title="Não consegui carregar as fontes" retry={() => void sources.refetch()}>
+          Confira sua conexão.
+        </Notice>
+      )}
       <ul className={css.rows}>
         {sources.data
-          ?.filter((s) => s.type !== 'MODELO_3D')
-          .map((source) => (
-            <SourceRow key={source.id} source={source} />
+          ?.filter(({ source }) => source.type !== 'MODELO_3D')
+          .map(({ source, note }) => (
+            <SourceRow key={source.id} source={source} note={note} />
           ))}
       </ul>
     </div>
   )
 }
 
-function SourceRow({ source }: { source: Source }) {
+function SourceRow({ source, note }: { source: Source; note?: string | null }) {
   const [editing, setEditing] = useState(false)
   return (
     <li style={{ display: 'grid' }}>
@@ -148,7 +170,7 @@ function SourceRow({ source }: { source: Source }) {
       </div>
       {editing && (
         <>
-          <SourceEditor source={source} onDone={() => setEditing(false)} />
+          <SourceEditor source={source} note={note} onDone={() => setEditing(false)} />
           <Upload source={source} />
           {source.fileStored && <Extract source={source} />}
           <Reading source={source} />
@@ -158,9 +180,17 @@ function SourceRow({ source }: { source: Source }) {
   )
 }
 
-function SourceEditor({ source, onDone }: { source?: Source; onDone: () => void }) {
+function SourceEditor({
+  source,
+  note,
+  onDone,
+}: {
+  source?: Source
+  note?: string | null
+  onDone: () => void
+}) {
   const client = useQueryClient()
-  const [form, setForm] = useState<Form>(source ? fromSource(source) : empty)
+  const [form, setForm] = useState<Form>(source ? fromSource(source, note) : empty)
   const set = (key: keyof Form) => (e: { target: { value: string } }) =>
     setForm({ ...form, [key]: e.target.value })
   const save = useMutation({
@@ -174,7 +204,7 @@ function SourceEditor({ source, onDone }: { source?: Source; onDone: () => void 
           )
         : unwrap(await api.POST('/api/v1/admin/content/sources', { body: toBody(form) })),
     onSuccess: async () => {
-      await client.invalidateQueries({ queryKey: ['sources'] })
+      await refresh(client)
       onDone()
     },
   })
@@ -213,6 +243,7 @@ function SourceEditor({ source, onDone }: { source?: Source; onDone: () => void 
       <Field label="Edição" value={form.edition} onChange={set('edition')} />
       <Field label="Ano" inputMode="numeric" value={form.year} onChange={set('year')} />
       <Field label="ISBN" value={form.isbn} onChange={set('isbn')} />
+      <Field label="DOI" value={form.doi} onChange={set('doi')} />
       <Field label="Endereço na internet" type="url" value={form.url} onChange={set('url')} />
       <div className={css.field}>
         <label htmlFor="direitos">Direitos de uso</label>
@@ -227,7 +258,12 @@ function SourceEditor({ source, onDone }: { source?: Source; onDone: () => void 
       {form.rights === 'LICENCA_ABERTA' && (
         <Field label="Qual licença" value={form.license} onChange={set('license')} />
       )}
-      <Field label="Observação editorial" value={form.note} onChange={set('note')} />
+      <Field
+        label="Observação editorial"
+        hint="Só a administração vê."
+        value={form.note}
+        onChange={set('note')}
+      />
       <FormError message={message(save.error)} />
       <div className={css.actions}>
         <button type="submit" className={ui.button} disabled={save.isPending || !form.title.trim()}>
@@ -257,7 +293,7 @@ function Upload({ source }: { source: Source }) {
         }),
       )
     },
-    onSuccess: () => client.invalidateQueries({ queryKey: ['sources'] }),
+    onSuccess: () => refresh(client),
   })
   return (
     <div className={`${css.form} ${ed.new}`}>
@@ -343,7 +379,7 @@ function Reading({ source }: { source: Source }) {
         }),
       ),
     onSuccess: async () => {
-      await client.invalidateQueries({ queryKey: ['sources'] })
+      await refresh(client)
       await client.invalidateQueries({ queryKey: ['library'] })
     },
   })
