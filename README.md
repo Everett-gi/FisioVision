@@ -74,7 +74,7 @@ cd frontend; npm run lint; npm test; npm run build
 cd frontend; npx playwright install chromium; npm run e2e
 ```
 
-Os testes de navegador usam banco, arquivos e portas próprios (`data/e2e/`, 8081 e 4174): não mexem no conteúdo do perfil `dev`.
+Os testes de navegador usam banco, arquivos e portas próprios (`data/e2e/`, 8081 e 4174): não mexem no conteúdo do perfil `dev`. O banco de `data/e2e/` guarda o que sobrou de execuções anteriores; para repetir o que o CI vê, aponte `E2E_DATA` para uma pasta vazia.
 
 Ensaio de operação com o servidor de verdade: leva um banco de teste do computador para produção, perde tudo, restaura e mede a resposta com alunos simulados. Precisa do JDK 25 (`JAVA` aponta para ele, se não for o padrão):
 

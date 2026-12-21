@@ -50,6 +50,8 @@ test('o dono escreve, confere e publica, e a ficha aparece no laboratório', asy
   await expect(owner.getByRole('button', { name: 'Salvo' })).toBeVisible()
 
   await owner.getByRole('button', { name: 'Fonte para origem' }).click()
+  // A primeira fonte da lista pode ser a de outro teste, com PDF de uma página só.
+  await owner.getByRole('combobox', { name: /^Fonte/ }).selectOption('z-anatomy-ta2')
   await owner.getByLabel('Página', { exact: true }).fill('3')
   await owner.getByRole('button', { name: 'Conferi, publicar' }).click()
   await expect(owner.getByRole('heading', { name: 'No ar: versão 1' })).toBeVisible()
