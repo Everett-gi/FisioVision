@@ -104,12 +104,11 @@ uv run --no-project --with fsrs==6.3.4 python tools/fsrs/gerar_vetores.py
 | `frontend/` | React, Vite, three.js |
 | `content/` | Taxonomia, fontes e catálogo 3D. É dado: muda sem mexer em código |
 | `tools/anatomia/` | Monta o catálogo 3D e procura os termos nas fontes |
-| `deploy/` | Caddy, instalador do servidor e cópia de segurança |
 | `tools/ensaio/` | Ensaio de mudança de servidor, restauração e carga |
 | `tools/senhas/` | Gera a lista de senhas vazadas que o cadastro recusa |
 | `tools/asvs/` | Monta o relatório de segurança a partir da norma da OWASP |
 | `tools/fsrs/` | Gera a bateria que compara o agendador com a referência do FSRS |
-| `deploy/` | Caddy: HTTPS, cabeçalhos de segurança, arquivos do site |
+| `deploy/` | Caddy: HTTPS, cabeçalhos de segurança, arquivos do site; instalador do servidor e cópia de segurança |
 | `docs/` | Análise, arquitetura, design, segurança, LGPD, governança, operação e decisões (`adr/`) |
 | `Fontes/` | Material de estudo. Fica só na sua máquina, fora do git |
 
