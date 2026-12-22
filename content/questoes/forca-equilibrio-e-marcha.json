@@ -1,0 +1,1055 @@
+[
+ {
+  "id": "forca-grau-quatro",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A pessoa completa o movimento e segura contra resistência forte, mas cede no fim. Qual é o grau de força?",
+  "choices": [
+   {
+    "text": "5",
+    "correct": false,
+    "explanation": "O grau 5 não cede."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "explanation": "O grau 3 não aguenta resistência da mão."
+   },
+   {
+    "text": "2",
+    "correct": false,
+    "explanation": "O grau 2 só se move sem o peso do braço."
+   },
+   {
+    "text": "4",
+    "correct": true,
+    "explanation": "Aguenta resistência de moderada a forte e pode ceder no fim."
+   }
+  ],
+  "explanation": "O grau 5 aguenta a resistência máxima. O grau 3 completa o movimento, mas não aguenta resistência nenhuma.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 2
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 3
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "forca-sem-vencer-a-gravidade",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A pessoa não consegue abduzir o braço contra a gravidade. Como continuar o teste?",
+  "choices": [
+   {
+    "text": "Apoiar o braço, pedir o movimento e palpar o músculo",
+    "correct": true,
+    "explanation": "Assim dá para separar os graus 2, 1 e 0."
+   },
+   {
+    "text": "Anotar grau 0 e parar",
+    "correct": false,
+    "explanation": "O grau 0 só vale quando nem a palpação acha contração."
+   },
+   {
+    "text": "Aumentar a resistência",
+    "correct": false,
+    "explanation": "A resistência só entra nos graus 4 e 5."
+   },
+   {
+    "text": "Anotar grau 3 e parar",
+    "correct": false,
+    "explanation": "O grau 3 completa o movimento contra a gravidade."
+   }
+  ],
+  "explanation": "Os graus 2, 1 e 0 são testados sem o peso do braço. Na abdução, a pessoa se deita, e o braço desliza apoiado na maca.",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "forca-contracao-sem-movimento",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Você sente o músculo contrair na sua mão, mas nada se move. Qual é o grau de força?",
+  "choices": [
+   {
+    "text": "0",
+    "correct": false,
+    "explanation": "No grau 0 não há contração nenhuma."
+   },
+   {
+    "text": "1",
+    "correct": true,
+    "explanation": "Há contração, mas sem movimento."
+   },
+   {
+    "text": "2",
+    "correct": false,
+    "explanation": "No grau 2 já há movimento, sem o peso do membro."
+   },
+   {
+    "text": "3",
+    "correct": false,
+    "explanation": "No grau 3 o movimento vence a gravidade."
+   }
+  ],
+  "explanation": "Por isso a mão que palpa é tão importante nos graus baixos.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 2
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "forca-triceps-contra-a-gravidade",
+  "type": "ESCOLHA_UNICA",
+  "stem": "De barriga para baixo, com o antebraço pendurado para fora da maca, a pessoa estica o cotovelo até o fim, mas não aguenta resistência. Qual é o grau do tríceps?",
+  "choices": [
+   {
+    "text": "1",
+    "correct": false,
+    "explanation": "Seria só a contração, sem movimento."
+   },
+   {
+    "text": "2",
+    "correct": false,
+    "explanation": "Seria esticar o cotovelo com o braço apoiado, sem a gravidade."
+   },
+   {
+    "text": "3",
+    "correct": true,
+    "explanation": "Completa o movimento contra a gravidade, sem resistência."
+   },
+   {
+    "text": "4",
+    "correct": false,
+    "explanation": "Seria segurar contra resistência de moderada a forte."
+   }
+  ],
+  "explanation": "Nessa posição, o tríceps ergue o antebraço contra a gravidade.",
+  "conceptId": "muscles--triceps-braquial",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "forca-teste-da-quebra",
+  "type": "ORDENACAO",
+  "stem": "Ordene os passos do teste de força em que o examinador tenta vencer o músculo.",
+  "choices": [
+   {
+    "text": "A pessoa contrai o músculo ao máximo",
+    "correct": false
+   },
+   {
+    "text": "O examinador resiste até a força parar de subir",
+    "correct": false
+   },
+   {
+    "text": "O examinador faz um pouco mais de força",
+    "correct": false
+   },
+   {
+    "text": "O examinador vê se o músculo segura ou cede",
+    "correct": false
+   }
+  ],
+  "explanation": "Em inglês, é o \"break test\". A força a mais é pequena e dura no máximo 1 segundo.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "revisao-do-teste-de-forca",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "forca-teste-bem-feito",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que faz parte de um bom teste manual de força?",
+  "choices": [
+   {
+    "text": "Pôr a pessoa na posição em que o músculo testado trabalha mais",
+    "correct": true,
+    "explanation": "Ele precisa ser o principal do movimento."
+   },
+   {
+    "text": "Firmar a região vizinha",
+    "correct": true,
+    "explanation": "Só o músculo testado deve fazer o trabalho."
+   },
+   {
+    "text": "Manter sempre igual o tempo, a pressão e a posição",
+    "correct": true,
+    "explanation": "É o que permite comparar um teste com outro."
+   },
+   {
+    "text": "Decidir antes do teste qual lado está fraco",
+    "correct": false,
+    "explanation": "A ideia já formada atrapalha o resultado."
+   }
+  ],
+  "explanation": "A instrução dada à pessoa também precisa ser clara.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "revisao-do-teste-de-forca",
+    "page": 3
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "forca-quando-nao-testar",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Dor aguda e inflamação no local podem ser motivo para não fazer o teste manual de força.",
+  "statementTrue": true,
+  "explanation": "Idade, doença que debilita e lesão no local também entram na conta. O teste não deve causar dor.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "revisao-do-teste-de-forca",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "forca-graus-nos-dedos",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Nos dedos, é fácil separar o grau 4 do grau 5.",
+  "statementTrue": false,
+  "explanation": "Nos dedos essa diferença é difícil de sentir. Por isso os dois graus são anotados juntos.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "forca-teste-manual-normal",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O teste manual deu grau 5, mas o dinamômetro mostrou 20% de força a menos. O que explica?",
+  "choices": [
+   {
+    "text": "O dinamômetro sempre mede força de menos",
+    "correct": false,
+    "explanation": "O dinamômetro de mão tem boa concordância com o aparelho de referência."
+   },
+   {
+    "text": "O grau 5 quer dizer 80% da força",
+    "correct": false,
+    "explanation": "O grau 5 é a força normal, sem porcentagem."
+   },
+   {
+    "text": "O teste manual percebe mal as perdas leves",
+    "correct": true,
+    "explanation": "Ele depende da mão e do julgamento de quem testa."
+   },
+   {
+    "text": "A pessoa fez força demais no teste manual",
+    "correct": false,
+    "explanation": "O teste já pede a força máxima."
+   }
+  ],
+  "explanation": "Numa doença muscular, isso aconteceu: o teste manual parecia normal, e a perda era de 20,4%.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dinamometro-manual",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "forca-modos-de-medir-forca",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada modo de medir a força ao que ele tem de próprio.",
+  "pairs": [
+   {
+    "left": "Teste manual",
+    "right": "Rápido e sem aparelho, mas subjetivo"
+   },
+   {
+    "left": "Dinamômetro de mão",
+    "right": "Fácil de usar, de preço acessível, e dá a força em número"
+   },
+   {
+    "left": "Dinamômetro isocinético",
+    "right": "É a referência, mas é caro e ocupa espaço"
+   }
+  ],
+  "explanation": "Os três medem a força do músculo. O que muda é o preço, o espaço e a precisão.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dinamometro-manual",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "forca-com-quem-comparar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Você mediu a força com o dinamômetro. Com quem comparar para saber se há fraqueza?",
+  "choices": [
+   {
+    "text": "Com atletas da mesma altura",
+    "correct": false,
+    "explanation": "A referência representa a população em geral."
+   },
+   {
+    "text": "Com pessoas da mesma doença",
+    "correct": false,
+    "explanation": "Elas também podem estar fracas."
+   },
+   {
+    "text": "Com qualquer adulto",
+    "correct": false,
+    "explanation": "A força muda com a idade e com o sexo."
+   },
+   {
+    "text": "Com pessoas saudáveis da mesma idade e do mesmo sexo",
+    "correct": true,
+    "explanation": "É o que as tabelas de referência trazem."
+   }
+  ],
+  "explanation": "Os valores de referência vêm de pessoas saudáveis medidas em condições bem descritas.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "dinamometro-manual",
+    "page": 2
+   },
+   {
+    "source": "dinamometro-manual",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "forca-referencias-do-dinamometro",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Já existem valores de referência completos para o dinamômetro de mão, medidos sempre do mesmo jeito.",
+  "statementTrue": false,
+  "explanation": "Os estudos usaram aparelhos, posições e unidades diferentes. Faltam dados de alguns grupos, como os flexores plantares. Só compare com uma tabela feita do mesmo jeito que o seu teste.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dinamometro-manual",
+    "page": 2
+   },
+   {
+    "source": "dinamometro-manual",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "equilibrio-para-que-serve-cada-teste",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada teste do CDC ao que ele avalia.",
+  "pairs": [
+   {
+    "left": "Timed Up and Go (TUG)",
+    "right": "Mobilidade"
+   },
+   {
+    "left": "Sentar e levantar em 30 segundos",
+    "right": "Força e resistência das pernas"
+   },
+   {
+    "left": "Quatro posições em pé",
+    "right": "Equilíbrio parado"
+   }
+  ],
+  "explanation": "Os três fazem parte do STEADI, o programa do CDC para prevenir quedas em idosos.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "steadi-tug",
+    "page": 1
+   },
+   {
+    "source": "steadi-sentar-e-levantar",
+    "page": 1
+   },
+   {
+    "source": "steadi-equilibrio",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "equilibrio-passos-do-tug",
+  "type": "ORDENACAO",
+  "stem": "Ordene o que a pessoa faz no TUG.",
+  "choices": [
+   {
+    "text": "Levanta da cadeira",
+    "correct": false
+   },
+   {
+    "text": "Anda 3 metros até a linha",
+    "correct": false
+   },
+   {
+    "text": "Vira",
+    "correct": false
+   },
+   {
+    "text": "Volta até a cadeira",
+    "correct": false
+   },
+   {
+    "text": "Senta",
+    "correct": false
+   }
+  ],
+  "explanation": "O cronômetro começa no “já” e só para quando a pessoa se senta de novo.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "steadi-tug",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "equilibrio-regras-do-tug",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que vale no TUG, segundo o CDC?",
+  "choices": [
+   {
+    "text": "Usar o calçado de costume",
+    "correct": true,
+    "explanation": "A pessoa faz o teste como anda no dia a dia."
+   },
+   {
+    "text": "Usar a bengala, se ela precisa",
+    "correct": true,
+    "explanation": "O andador também pode."
+   },
+   {
+    "text": "Andar no passo normal",
+    "correct": true,
+    "explanation": "É assim na ida e na volta."
+   },
+   {
+    "text": "Andar o mais rápido que puder",
+    "correct": false,
+    "explanation": "A instrução é andar no passo normal."
+   }
+  ],
+  "explanation": "O examinador fica ao lado da pessoa o tempo todo, por segurança.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "steadi-tug",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "equilibrio-tug-de-14-segundos",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Uma pessoa idosa fez o TUG em 14 segundos. O que isso indica, pelo CDC?",
+  "choices": [
+   {
+    "text": "Risco de queda",
+    "correct": true,
+    "explanation": "O tempo passou de 12 segundos."
+   },
+   {
+    "text": "Resultado normal",
+    "correct": false,
+    "explanation": "Seria um tempo menor que 12 segundos."
+   },
+   {
+    "text": "Fraqueza dos braços",
+    "correct": false,
+    "explanation": "O TUG avalia a mobilidade."
+   },
+   {
+    "text": "Perda de memória",
+    "correct": false,
+    "explanation": "O TUG sozinho não mostra isso."
+   }
+  ],
+  "explanation": "O CDC usa 12 segundos ou mais. Outros trabalhos usam outro corte, como 13,5. Diga sempre qual você usou.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "steadi-tug",
+    "page": 1
+   },
+   {
+    "source": "exercicio-e-quedas",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "equilibrio-tug-mudou-de-verdade",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Uma pessoa com artrose leve no joelho fez o TUG em 11,0 segundos. Um mês depois, fez em 10,4. Ela melhorou?",
+  "choices": [
+   {
+    "text": "Sim, porque o tempo caiu",
+    "correct": false,
+    "explanation": "O tempo também varia sem que a pessoa mude."
+   },
+   {
+    "text": "Não dá para afirmar, porque a mudança é pequena demais",
+    "correct": true,
+    "explanation": "Foram 0,6 segundo, menos que 1,14."
+   },
+   {
+    "text": "Sim, porque ficou abaixo de 12 segundos",
+    "correct": false,
+    "explanation": "Ela já estava abaixo de 12."
+   },
+   {
+    "text": "Não, porque o TUG não serve para a artrose",
+    "correct": false,
+    "explanation": "O teste foi confiável na artrose leve e moderada."
+   }
+  ],
+  "explanation": "Todo teste varia um pouco, mesmo sem a pessoa mudar. Nesse grupo, só uma diferença maior que 1,14 segundo mostrava mudança de verdade.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "tug-na-artrose",
+    "page": 1
+   },
+   {
+    "source": "tug-na-artrose",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "equilibrio-quatro-posicoes",
+  "type": "ORDENACAO",
+  "stem": "Ordene as posições do teste de equilíbrio do CDC, da mais fácil para a mais difícil.",
+  "choices": [
+   {
+    "text": "Pés lado a lado",
+    "correct": false
+   },
+   {
+    "text": "Um pé meio passo à frente, com o lado de dentro encostado no dedão do outro",
+    "correct": false
+   },
+   {
+    "text": "Um pé na frente do outro, calcanhar encostado nos dedos",
+    "correct": false
+   },
+   {
+    "text": "Apoio num pé só",
+    "correct": false
+   }
+  ],
+  "explanation": "Cada posição dura 10 segundos. Se a pessoa não consegue, o teste para ali.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "steadi-equilibrio",
+    "page": 1
+   },
+   {
+    "source": "steadi-equilibrio",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "equilibrio-posicao-que-indica-risco",
+  "type": "ESCOLHA_UNICA",
+  "stem": "No teste das quatro posições, em qual delas não aguentar 10 segundos já mostra risco maior de queda?",
+  "choices": [
+   {
+    "text": "Pés lado a lado",
+    "correct": false,
+    "explanation": "É a primeira e a mais fácil."
+   },
+   {
+    "text": "Apoio num pé só",
+    "correct": false,
+    "explanation": "É a mais difícil. O corte do CDC vem antes dela."
+   },
+   {
+    "text": "Um pé na frente do outro, calcanhar encostado nos dedos",
+    "correct": true,
+    "explanation": "O corte do CDC é essa posição por 10 segundos."
+   },
+   {
+    "text": "Sentada, com os pés no chão",
+    "correct": false,
+    "explanation": "Ela não faz parte do teste."
+   }
+  ],
+  "explanation": "Nesse caso, o CDC sugere fisioterapia para marcha e equilíbrio ou um programa de prevenção de quedas.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "steadi-equilibrio",
+    "page": 1
+   },
+   {
+    "source": "steadi-equilibrio",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "equilibrio-olhos-fechados",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "No teste das quatro posições, a pessoa fica de olhos fechados.",
+  "statementTrue": false,
+  "explanation": "Os olhos ficam abertos, e a pessoa não usa bengala nem andador. Os braços podem se mexer; os pés, não.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "steadi-equilibrio",
+    "page": 1
+   },
+   {
+    "source": "steadi-equilibrio",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "equilibrio-levantou-com-os-bracos",
+  "type": "ESCOLHA_UNICA",
+  "stem": "No teste de sentar e levantar, a pessoa só levanta empurrando com os braços. O que anotar?",
+  "choices": [
+   {
+    "text": "O número de vezes, com uma observação",
+    "correct": false,
+    "explanation": "A regra é parar o teste."
+   },
+   {
+    "text": "Metade do número de vezes",
+    "correct": false,
+    "explanation": "Não há meia contagem para isso."
+   },
+   {
+    "text": "Só as vezes em que usou um braço",
+    "correct": false,
+    "explanation": "Qualquer ajuda dos braços encerra o teste."
+   },
+   {
+    "text": "Zero",
+    "correct": true,
+    "explanation": "O teste para, e a nota é 0."
+   }
+  ],
+  "explanation": "Os braços ficam cruzados no peito. O teste mede as pernas.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "steadi-sentar-e-levantar",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "equilibrio-levantou-oito-vezes",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Uma mulher de 72 anos levantou 8 vezes em 30 segundos. O que isso indica, pelo CDC?",
+  "choices": [
+   {
+    "text": "Está acima da média",
+    "correct": false,
+    "explanation": "Para ela, o corte é 10."
+   },
+   {
+    "text": "O teste não vale para essa idade",
+    "correct": false,
+    "explanation": "A tabela vai dos 60 aos 94 anos."
+   },
+   {
+    "text": "Está abaixo da média, com risco de queda",
+    "correct": true,
+    "explanation": "São menos de 10 vezes."
+   },
+   {
+    "text": "Está na média",
+    "correct": false,
+    "explanation": "Seriam 10 vezes ou mais."
+   }
+  ],
+  "explanation": "O corte muda com a idade e com o sexo. Dos 70 aos 74 anos, menos de 10 para mulheres e menos de 12 para homens já é pouco.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "steadi-sentar-e-levantar",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "equilibrio-levantada-pela-metade",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "No teste de sentar e levantar, se aos 30 segundos a pessoa já passou da metade do caminho para ficar em pé, essa vez conta.",
+  "statementTrue": true,
+  "explanation": "Antes da metade, não conta. Só vale a vez em que ela chega a ficar em pé ou passa da metade quando o tempo acaba.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "steadi-sentar-e-levantar",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "marcha-medidas-da-passada",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada medida da marcha ao que ela é.",
+  "pairs": [
+   {
+    "left": "Comprimento da passada",
+    "right": "Distância entre dois apoios seguidos do mesmo calcanhar"
+   },
+   {
+    "left": "Largura da passada",
+    "right": "Distância lateral entre os dois calcanhares"
+   },
+   {
+    "left": "Tempo de duplo apoio",
+    "right": "Tempo com os dois pés no chão"
+   },
+   {
+    "left": "Tempo de balanço",
+    "right": "Tempo em que o mesmo pé fica fora do chão"
+   }
+  ],
+  "explanation": "Um tapete com sensores mede tudo isso de uma vez.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avaliacao-da-marcha",
+    "page": 9
+   },
+   {
+    "source": "avaliacao-da-marcha",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "id": "marcha-conta-da-velocidade",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A pessoa andou 4 metros em 5 segundos. Qual é a velocidade da marcha?",
+  "choices": [
+   {
+    "text": "1,25 metro por segundo",
+    "correct": false,
+    "explanation": "Seria 5 ÷ 4, a conta ao contrário."
+   },
+   {
+    "text": "0,8 metro por segundo",
+    "correct": true,
+    "explanation": "São 4 metros divididos por 5 segundos."
+   },
+   {
+    "text": "9 metros por segundo",
+    "correct": false,
+    "explanation": "Aqui os números foram somados."
+   },
+   {
+    "text": "20 metros por segundo",
+    "correct": false,
+    "explanation": "Aqui os números foram multiplicados."
+   }
+  ],
+  "explanation": "Velocidade é a distância dividida pelo tempo: 4 ÷ 5. Em idosos saudáveis de 65 a 74 anos, a média foi de 1,25 metro por segundo.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "avaliacao-da-marcha",
+    "page": 8
+   },
+   {
+    "source": "avaliacao-da-marcha",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "marcha-antes-e-depois-da-marca",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Para medir a velocidade da marcha, a pessoa começa a andar 1 metro antes da marca e para 1 metro depois dela.",
+  "statementTrue": true,
+  "explanation": "No começo a pessoa acelera e no fim ela freia. O que se quer medir é o passo constante do meio.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avaliacao-da-marcha",
+    "page": 7
+   },
+   {
+    "source": "avaliacao-da-marcha",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "marcha-como-avaliar-a-marcha",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Como preparar uma avaliação da marcha de uma pessoa idosa?",
+  "choices": [
+   {
+    "text": "Lugar calmo e bem iluminado",
+    "correct": true,
+    "explanation": "É o que o consenso pede."
+   },
+   {
+    "text": "Calçado da própria pessoa, com salto de até 3 cm",
+    "correct": true,
+    "explanation": "E roupa que não prenda o movimento."
+   },
+   {
+    "text": "Cinto de segurança, se houver risco de queda",
+    "correct": true,
+    "explanation": "Ele vai na cintura da pessoa."
+   },
+   {
+    "text": "Chinelo, para ela ficar à vontade",
+    "correct": false,
+    "explanation": "A orientação pede calçado de andar, sem chinelo."
+   }
+  ],
+  "explanation": "As mesmas condições em todas as vezes deixam as medidas comparáveis.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avaliacao-da-marcha",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "marcha-dupla-tarefa",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na avaliação da marcha, por que pedir que a pessoa ande contando de trás para a frente?",
+  "choices": [
+   {
+    "text": "Para distrair a pessoa da dor",
+    "correct": false,
+    "explanation": "O objetivo é avaliar, e não tratar."
+   },
+   {
+    "text": "Para testar se ela sabe fazer contas",
+    "correct": false,
+    "explanation": "A conta é só a segunda tarefa."
+   },
+   {
+    "text": "Para ela andar mais rápido",
+    "correct": false,
+    "explanation": "Para isso há outro teste: andar o mais rápido possível."
+   },
+   {
+    "text": "Para ver como ela anda quando divide a atenção",
+    "correct": true,
+    "explanation": "Andar também usa o cérebro."
+   }
+  ],
+  "explanation": "É a dupla tarefa. Ela mostra quanto a marcha depende da atenção.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avaliacao-da-marcha",
+    "page": 2
+   },
+   {
+    "source": "avaliacao-da-marcha",
+    "page": 8
+   },
+   {
+    "source": "avaliacao-da-marcha",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "marcha-marcha-e-idade",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Mesmo em idosos saudáveis, o que muda na marcha dos 65 aos 85 anos ou mais?",
+  "choices": [
+   {
+    "text": "A velocidade diminui",
+    "correct": true,
+    "explanation": "De 1,25 para 0,89 metro por segundo."
+   },
+   {
+    "text": "A passada fica mais curta",
+    "correct": true,
+    "explanation": "De 138 para 103 cm, em média."
+   },
+   {
+    "text": "O tempo com os dois pés no chão aumenta",
+    "correct": true,
+    "explanation": "De 0,28 para 0,38 segundo."
+   },
+   {
+    "text": "A largura da passada dobra",
+    "correct": false,
+    "explanation": "Ela quase não muda: fica perto de 10 cm."
+   }
+  ],
+  "explanation": "Dos 65 aos 74 anos, a velocidade média foi de 1,25 metro por segundo. Depois dos 85, caiu para 0,89.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avaliacao-da-marcha",
+    "page": 10
+   },
+   {
+    "source": "avaliacao-da-marcha",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "marcha-andar-mais-devagar",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Um adulto jovem e saudável anda mais devagar que o normal dele. O que muda?",
+  "choices": [
+   {
+    "text": "Dá menos passos por minuto",
+    "correct": true,
+    "explanation": "A cadência cai."
+   },
+   {
+    "text": "O passo encurta",
+    "correct": true,
+    "explanation": "O comprimento do passo diminui."
+   },
+   {
+    "text": "O joelho dobra menos",
+    "correct": true,
+    "explanation": "O efeito no joelho foi grande."
+   },
+   {
+    "text": "O pé bate no chão com mais força",
+    "correct": false,
+    "explanation": "O primeiro pico de força contra o chão diminui."
+   }
+  ],
+  "explanation": "Andar devagar já muda a marcha, mesmo sem doença.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "velocidade-da-marcha",
+    "page": 5
+   },
+   {
+    "source": "velocidade-da-marcha",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "marcha-comparar-com-quem",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Por que olhar a velocidade antes de comparar a marcha de um paciente com a de pessoas saudáveis?",
+  "choices": [
+   {
+    "text": "Porque a velocidade, sozinha, já muda os ângulos e as forças",
+    "correct": true,
+    "explanation": "O ideal é comparar com pessoas saudáveis na mesma velocidade."
+   },
+   {
+    "text": "Porque pessoas saudáveis andam sempre na mesma velocidade",
+    "correct": false,
+    "explanation": "Cada pessoa tem a sua."
+   },
+   {
+    "text": "Porque andar devagar é sempre sinal de doença",
+    "correct": false,
+    "explanation": "Qualquer pessoa pode andar devagar."
+   },
+   {
+    "text": "Porque a velocidade só muda o tempo, e não o movimento",
+    "correct": false,
+    "explanation": "Ela muda também o quanto cada articulação se move."
+   }
+  ],
+  "explanation": "Quem tem uma doença costuma andar mais devagar. Parte da diferença pode vir só disso.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "velocidade-da-marcha",
+    "page": 1
+   },
+   {
+    "source": "velocidade-da-marcha",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "marcha-marcha-todo-ano",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Toda pessoa de 65 anos ou mais deveria ter a marcha avaliada pelo menos uma vez por ano.",
+  "statementTrue": true,
+  "explanation": "É o que o consenso propõe. Quem caiu ou teve uma doença aguda também deve ser avaliado.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "avaliacao-da-marcha",
+    "page": 10
+   }
+  ]
+ }
+]

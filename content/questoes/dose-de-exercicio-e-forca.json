@@ -1,0 +1,776 @@
+[
+ {
+  "id": "exercicio-minutos-por-semana",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Quanta atividade aeróbica moderada a diretriz dos EUA pede para um adulto, por semana?",
+  "choices": [
+   {
+    "text": "De 30 a 60 minutos",
+    "correct": false,
+    "explanation": "Já ajuda quem está parado, mas é menos que a meta."
+   },
+   {
+    "text": "Pelo menos 600 minutos",
+    "correct": false,
+    "explanation": "A faixa pedida vai de 150 a 300."
+   },
+   {
+    "text": "De 150 a 300 minutos",
+    "correct": true,
+    "explanation": "São de 2 horas e meia a 5 horas por semana."
+   },
+   {
+    "text": "Só o que couber no fim de semana",
+    "correct": false,
+    "explanation": "O melhor é espalhar pela semana."
+   }
+  ],
+  "explanation": "Passar de 300 minutos ainda traz mais benefício.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 8
+   },
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 56
+   }
+  ]
+ },
+ {
+  "id": "exercicio-trocar-moderada-por-vigorosa",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A pessoa quer trocar 150 minutos de caminhada rápida por corrida. Quantos minutos dão o mesmo benefício?",
+  "choices": [
+   {
+    "text": "75 minutos",
+    "correct": true,
+    "explanation": "É a metade do tempo."
+   },
+   {
+    "text": "150 minutos",
+    "correct": false,
+    "explanation": "A corrida é vigorosa: pede menos tempo."
+   },
+   {
+    "text": "300 minutos",
+    "correct": false,
+    "explanation": "Seria o dobro, e a conta é ao contrário."
+   },
+   {
+    "text": "15 minutos",
+    "correct": false,
+    "explanation": "É pouco: a conta é de dois para um."
+   }
+  ],
+  "explanation": "Dois minutos de atividade moderada valem cerca de um minuto de atividade vigorosa.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 8
+   },
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 58
+   }
+  ]
+ },
+ {
+  "id": "exercicio-teste-da-fala",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Ao caminhar rápido, a pessoa consegue conversar, mas não consegue cantar. Qual é a intensidade?",
+  "choices": [
+   {
+    "text": "Leve",
+    "correct": false,
+    "explanation": "Na leve, ela conseguiria cantar."
+   },
+   {
+    "text": "Moderada",
+    "correct": true,
+    "explanation": "Conversa, mas não canta."
+   },
+   {
+    "text": "Vigorosa",
+    "correct": false,
+    "explanation": "Na vigorosa, ela só diz poucas palavras antes de tomar fôlego."
+   },
+   {
+    "text": "Máxima",
+    "correct": false,
+    "explanation": "Falar seria ainda mais difícil do que na vigorosa."
+   }
+  ],
+  "explanation": "É o teste da fala. Ele não precisa de aparelho.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 60
+   }
+  ]
+ },
+ {
+  "id": "exercicio-intensidade-em-numeros",
+  "type": "ASSOCIACAO",
+  "stem": "Numa escala de esforço de 0 a 10, ligue cada número ao que ele quer dizer.",
+  "pairs": [
+   {
+    "left": "0",
+    "right": "Sentado, em repouso"
+   },
+   {
+    "left": "5 ou 6",
+    "right": "Intensidade moderada"
+   },
+   {
+    "left": "7 ou 8",
+    "right": "Começo da intensidade vigorosa"
+   },
+   {
+    "left": "10",
+    "right": "Maior esforço possível"
+   }
+  ],
+  "explanation": "É o esforço que a pessoa sente. O mesmo exercício pode ser moderado para um e vigoroso para outro.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 58
+   }
+  ]
+ },
+ {
+  "id": "exercicio-todo-minuto-conta",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Só conta para a meta da semana o exercício feito por pelo menos 10 minutos seguidos.",
+  "statementTrue": false,
+  "explanation": "Toda atividade moderada ou vigorosa conta, mesmo curta. O que importa é o total da semana.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 57
+   },
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 58
+   }
+  ]
+ },
+ {
+  "id": "exercicio-primeiros-minutos",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Quem ganha mais ao se mexer um pouco mais?",
+  "choices": [
+   {
+    "text": "Quem já faz 300 minutos por semana",
+    "correct": false,
+    "explanation": "Ainda ganha, mas menos."
+   },
+   {
+    "text": "Quem já corre todo dia",
+    "correct": false,
+    "explanation": "Ainda pode ganhar, mas menos."
+   },
+   {
+    "text": "Quem não faz nada",
+    "correct": true,
+    "explanation": "Um pouco já é melhor que nada."
+   },
+   {
+    "text": "Todos ganham igual",
+    "correct": false,
+    "explanation": "A curva sobe mais no começo."
+   }
+  ],
+  "explanation": "O maior ganho para a saúde vem de sair do zero e chegar a cerca de 60 minutos por semana.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 57
+   },
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 62
+   }
+  ]
+ },
+ {
+  "id": "exercicio-tipos-de-atividade",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada tipo de atividade a um exemplo.",
+  "pairs": [
+   {
+    "left": "Aeróbica",
+    "right": "Andar de bicicleta"
+   },
+   {
+    "left": "Fortalecimento muscular",
+    "right": "Exercício com faixa elástica"
+   },
+   {
+    "left": "Fortalecimento ósseo",
+    "right": "Pular"
+   },
+   {
+    "left": "Equilíbrio",
+    "right": "Andar de costas"
+   },
+   {
+    "left": "Flexibilidade",
+    "right": "Alongamento"
+   }
+  ],
+  "explanation": "Uma atividade pode ser de mais de um tipo. A corrida, por exemplo, é aeróbica e fortalece o osso.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 29
+   },
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 30
+   }
+  ]
+ },
+ {
+  "id": "exercicio-exercicio-e-atividade-fisica",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Toda atividade física é exercício.",
+  "statementTrue": false,
+  "explanation": "Atividade física é qualquer movimento que gasta energia. Exercício é a parte planejada, estruturada e repetida, com a meta de melhorar a saúde ou a forma física.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 29
+   },
+   {
+    "source": "exercicio-no-idoso",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "exercicio-componentes-do-aerobico",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que define a dose de um exercício aeróbico?",
+  "choices": [
+   {
+    "text": "Intensidade",
+    "correct": true,
+    "explanation": "É o quanto a pessoa se esforça."
+   },
+   {
+    "text": "Frequência",
+    "correct": true,
+    "explanation": "É quantas vezes ela faz."
+   },
+   {
+    "text": "Duração",
+    "correct": true,
+    "explanation": "É quanto tempo dura cada sessão."
+   },
+   {
+    "text": "Número de séries",
+    "correct": false,
+    "explanation": "Séries e repetições são do treino de força."
+   }
+  ],
+  "explanation": "Para a saúde, o total da semana pesa mais do que cada um deles sozinho.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 30
+   }
+  ]
+ },
+ {
+  "id": "exercicio-quem-nao-consegue-a-meta",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Uma pessoa idosa tem uma doença crônica e não consegue fazer 150 minutos por semana. O que orientar?",
+  "choices": [
+   {
+    "text": "Não fazer nada até a doença melhorar",
+    "correct": false,
+    "explanation": "A diretriz pede para evitar ficar parado."
+   },
+   {
+    "text": "Fazer só alongamento",
+    "correct": false,
+    "explanation": "Ele não conta para a meta aeróbica nem para a de força."
+   },
+   {
+    "text": "Fazer os 150 minutos num dia só",
+    "correct": false,
+    "explanation": "O esforço deve caber na capacidade dela."
+   },
+   {
+    "text": "Ser tão ativa quanto a condição dela permitir",
+    "correct": true,
+    "explanation": "A meta se ajusta à pessoa."
+   }
+  ],
+  "explanation": "A regra é evitar ficar parado. Um pouco já ajuda.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 9
+   },
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 61
+   }
+  ]
+ },
+ {
+  "id": "exercicio-semana-do-idoso",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que a semana de atividade de uma pessoa idosa deve ter?",
+  "choices": [
+   {
+    "text": "Exercício aeróbico",
+    "correct": true,
+    "explanation": "Como a caminhada rápida."
+   },
+   {
+    "text": "Fortalecimento muscular",
+    "correct": true,
+    "explanation": "Dois dias ou mais por semana."
+   },
+   {
+    "text": "Treino de equilíbrio",
+    "correct": true,
+    "explanation": "É o que muda em relação ao adulto mais novo."
+   },
+   {
+    "text": "Repouso em cinco dos sete dias",
+    "correct": false,
+    "explanation": "O melhor é se mexer ao longo da semana."
+   }
+  ],
+  "explanation": "É a atividade de vários componentes. Só caminhar não melhora a força nem o equilíbrio.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 9
+   },
+   {
+    "source": "exercicio-no-idoso",
+    "page": 4
+   },
+   {
+    "source": "exercicio-no-idoso",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "exercicio-usar-a-escala-de-esforco",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Em quais situações a frequência cardíaca não serve para medir a intensidade, e é melhor usar uma escala de esforço?",
+  "choices": [
+   {
+    "text": "Uso de betabloqueador",
+    "correct": true,
+    "explanation": "O remédio muda a resposta do coração."
+   },
+   {
+    "text": "Marca-passo",
+    "correct": true,
+    "explanation": "O aparelho comanda o ritmo."
+   },
+   {
+    "text": "Fibrilação atrial",
+    "correct": true,
+    "explanation": "É uma arritmia."
+   },
+   {
+    "text": "Artrose no joelho",
+    "correct": false,
+    "explanation": "Ela não muda a frequência cardíaca."
+   }
+  ],
+  "explanation": "Na escala de Borg de 6 a 20, o esforço moderado fica entre 12 e 14.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-no-idoso",
+    "page": 7
+   },
+   {
+    "source": "exercicio-no-idoso",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "id": "treino-de-forca-quantos-dias",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Quantos dias de fortalecimento por semana um adulto deve fazer, no mínimo?",
+  "choices": [
+   {
+    "text": "Nenhum, se já faz aeróbico",
+    "correct": false,
+    "explanation": "O fortalecimento traz ganhos que o aeróbico não traz."
+   },
+   {
+    "text": "Dois",
+    "correct": true,
+    "explanation": "Em intensidade moderada ou maior."
+   },
+   {
+    "text": "Cinco",
+    "correct": false,
+    "explanation": "Pode ser mais que dois, mas o mínimo é dois."
+   },
+   {
+    "text": "Sete",
+    "correct": false,
+    "explanation": "Não é preciso treinar força todo dia."
+   }
+  ],
+  "explanation": "Deve incluir todos os grandes grupos: pernas, quadris, costas, peito, abdome, ombros e braços.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 8
+   },
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 61
+   }
+  ]
+ },
+ {
+  "id": "treino-de-forca-series-e-repeticoes",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Para ganhar força, o que já funciona em cada exercício, segundo a diretriz dos EUA?",
+  "choices": [
+   {
+    "text": "Uma série de 30 repetições leves",
+    "correct": false,
+    "explanation": "A orientação é de 8 a 12, com carga que canse."
+   },
+   {
+    "text": "Uma repetição por semana",
+    "correct": false,
+    "explanation": "É pouco: são pelo menos dois dias por semana."
+   },
+   {
+    "text": "Uma série de 8 a 12 repetições",
+    "correct": true,
+    "explanation": "Uma série já funciona."
+   },
+   {
+    "text": "Dez séries de 1 repetição",
+    "correct": false,
+    "explanation": "Não é o que a diretriz descreve."
+   }
+  ],
+  "explanation": "Duas ou três séries podem render mais. O peso é aquele em que fica difícil fazer mais uma repetição.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 61
+   }
+  ]
+ },
+ {
+  "id": "treino-de-forca-sobrecarga",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que faz o músculo ficar mais forte?",
+  "choices": [
+   {
+    "text": "Fazer sempre o mesmo peso",
+    "correct": false,
+    "explanation": "Sem aumento, o músculo deixa de ser desafiado."
+   },
+   {
+    "text": "Alongar antes de treinar",
+    "correct": false,
+    "explanation": "O alongamento melhora a flexibilidade."
+   },
+   {
+    "text": "Treinar só um grupo muscular",
+    "correct": false,
+    "explanation": "O ganho fica só no músculo que trabalha."
+   },
+   {
+    "text": "Trabalhar mais do que está acostumado",
+    "correct": true,
+    "explanation": "O músculo se adapta ao esforço maior."
+   }
+  ],
+  "explanation": "É a sobrecarga. Com o tempo, a carga ou o número de dias sobe.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 61
+   }
+  ]
+ },
+ {
+  "id": "treino-de-forca-forca-e-especifica",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Fortalecer as pernas deixa também os braços mais fortes.",
+  "statementTrue": false,
+  "explanation": "O ganho fica nos músculos que trabalharam. Por isso o treino varia os exercícios.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 30
+   },
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 61
+   }
+  ]
+ },
+ {
+  "id": "treino-de-forca-carga-e-objetivo",
+  "type": "ASSOCIACAO",
+  "stem": "Em adultos saudáveis, ligue cada objetivo à carga que mais rendeu nos estudos. 1RM é o maior peso que a pessoa ergue uma vez.",
+  "pairs": [
+   {
+    "left": "Força máxima",
+    "right": "As cargas mais pesadas"
+   },
+   {
+    "left": "Potência",
+    "right": "De 40% a 70% de 1RM"
+   },
+   {
+    "left": "Altura do salto",
+    "right": "Perto de 30% de 1RM"
+   }
+  ],
+  "explanation": "Os números vêm de pessoas saudáveis, muitas delas atletas. Não são dose de tratamento.",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "dose-de-forca",
+    "page": 1
+   },
+   {
+    "source": "dose-de-forca",
+    "page": 12
+   }
+  ]
+ },
+ {
+  "id": "treino-de-forca-mais-tempo-de-treino",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Nos estudos de treino de força com até 26 semanas, o que aumentou o ganho?",
+  "choices": [
+   {
+    "text": "Treinar mais semanas e fazer mais séries",
+    "correct": true,
+    "explanation": "Os dois aumentaram o ganho."
+   },
+   {
+    "text": "Ser homem",
+    "correct": false,
+    "explanation": "O sexo não melhorou a previsão do resultado."
+   },
+   {
+    "text": "Fazer mais repetições por série",
+    "correct": false,
+    "explanation": "Com mais repetições, o efeito tendeu a cair."
+   },
+   {
+    "text": "Trocar de exercício toda semana",
+    "correct": false,
+    "explanation": "O estudo não avaliou isso."
+   }
+  ],
+  "explanation": "Cada semana a mais somou um pouco. O número de dias por semana fez pouca diferença na conta.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dose-de-forca",
+    "page": 1
+   },
+   {
+    "source": "dose-de-forca",
+    "page": 7
+   },
+   {
+    "source": "dose-de-forca",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "treino-de-forca-dose-de-forca-no-idoso",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Qual é a dose de treino de força que o consenso de 2021 recomenda para idosos?",
+  "choices": [
+   {
+    "text": "Todo dia, 1 série de 50 repetições",
+    "correct": false,
+    "explanation": "O músculo precisa de um dia de descanso entre os treinos."
+   },
+   {
+    "text": "Uma vez por mês, com peso máximo",
+    "correct": false,
+    "explanation": "É pouco para ganhar força."
+   },
+   {
+    "text": "De 2 a 3 vezes por semana, de 1 a 3 séries de 8 a 12 repetições",
+    "correct": true,
+    "explanation": "De 8 a 10 grandes grupos musculares."
+   },
+   {
+    "text": "Só exercício sentado, sem peso",
+    "correct": false,
+    "explanation": "O consenso pede carga que aumenta aos poucos."
+   }
+  ],
+  "explanation": "Começa com 1 ou 2 séries e sobe. Entre dois treinos do mesmo músculo, pelo menos um dia de descanso. Já existe um consenso mais novo, de 2025.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-no-idoso",
+    "page": 7
+   },
+   {
+    "source": "exercicio-no-idoso",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "treino-de-forca-subir-a-carga",
+  "type": "ORDENACAO",
+  "stem": "Ordene as cargas dos quatro primeiros treinos de um idoso frágil que vai chegar ao treino intenso.",
+  "choices": [
+   {
+    "text": "50% de 1RM",
+    "correct": false
+   },
+   {
+    "text": "60% de 1RM",
+    "correct": false
+   },
+   {
+    "text": "70% de 1RM",
+    "correct": false
+   },
+   {
+    "text": "80% de 1RM",
+    "correct": false
+   }
+  ],
+  "explanation": "São de 1 a 2 semanas. Depois, a carga sobe pelo esforço que a pessoa sente, entre difícil e muito difícil.",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "exercicio-no-idoso",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "treino-de-forca-fragilidade-extrema",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "A fragilidade extrema proíbe o treino de força.",
+  "statementTrue": false,
+  "explanation": "Ela é um dos maiores motivos para treinar. A carga no começo pode ser bem baixa, e a pessoa pode precisar de alguém por perto.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-no-idoso",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "treino-de-forca-potencia",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que diferencia o treino de potência do treino de força pesado?",
+  "choices": [
+   {
+    "text": "O peso é sempre o máximo",
+    "correct": false,
+    "explanation": "Na potência, a carga fica entre 40% e 60% de 1RM."
+   },
+   {
+    "text": "O movimento é feito o mais rápido possível",
+    "correct": true,
+    "explanation": "Potência é força vezes velocidade."
+   },
+   {
+    "text": "Não se usa carga nenhuma",
+    "correct": false,
+    "explanation": "Há carga, ou então o peso do corpo."
+   },
+   {
+    "text": "O músculo não se move",
+    "correct": false,
+    "explanation": "Isso é a contração isométrica."
+   }
+  ],
+  "explanation": "Com a idade, a potência cai antes e mais depressa que a força.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-no-idoso",
+    "page": 4
+   },
+   {
+    "source": "exercicio-no-idoso",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "treino-de-forca-artrose-em-crise",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Um idoso com artrose está numa crise de dor. Como adaptar o treino de força, segundo o consenso?",
+  "choices": [
+   {
+    "text": "Trocar por contração isométrica, sem mover a articulação",
+    "correct": true,
+    "explanation": "Ela fortalece quando o movimento dói."
+   },
+   {
+    "text": "Voltar ao movimento aos poucos, sem dor",
+    "correct": true,
+    "explanation": "Vai até a amplitude toda, se der."
+   },
+   {
+    "text": "Passar para saltos",
+    "correct": false,
+    "explanation": "A artrose pode impedir os saltos."
+   },
+   {
+    "text": "Parar de treinar para sempre",
+    "correct": false,
+    "explanation": "O treino se adapta e continua."
+   }
+  ],
+  "explanation": "Quando a dor melhora, o movimento volta aos poucos, na parte que não dói.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-no-idoso",
+    "page": 9
+   }
+  ]
+ }
+]

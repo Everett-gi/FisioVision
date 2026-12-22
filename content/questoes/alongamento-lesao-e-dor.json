@@ -1,0 +1,826 @@
+[
+ {
+  "id": "alongamento-tipos-de-alongamento",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada tipo de alongamento ao que a pessoa faz.",
+  "pairs": [
+   {
+    "left": "Estático",
+    "right": "Leva o músculo até sentir alongar e segura"
+   },
+   {
+    "left": "Dinâmico",
+    "right": "Move a articulação de forma controlada por toda a amplitude"
+   },
+   {
+    "left": "Balístico",
+    "right": "Faz balanços rápidos no fim do movimento"
+   },
+   {
+    "left": "FNP",
+    "right": "Alonga, contrai sem mover e alonga de novo"
+   }
+  ],
+  "explanation": "Os quatro aumentam a amplitude logo depois da sessão.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "alongamento",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "alongamento-contrai-relaxa",
+  "type": "ORDENACAO",
+  "stem": "Ordene os passos do “contrai-relaxa”, uma forma de facilitação neuromuscular proprioceptiva (FNP).",
+  "choices": [
+   {
+    "text": "Alongar o músculo e segurar",
+    "correct": false
+   },
+   {
+    "text": "Contrair esse mesmo músculo sem mover",
+    "correct": false
+   },
+   {
+    "text": "Alongar o músculo mais um pouco",
+    "correct": false
+   }
+  ],
+  "explanation": "Existe uma variação em que a pessoa também contrai o músculo oposto antes do último alongamento.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "alongamento",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "alongamento-melhor-tipo",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que tipo de alongamento aumenta mais a amplitude numa sessão?",
+  "choices": [
+   {
+    "text": "O estático",
+    "correct": false,
+    "explanation": "Funciona, mas não ganhou dos outros."
+   },
+   {
+    "text": "O balístico",
+    "correct": false,
+    "explanation": "Funciona, mas não ganhou dos outros."
+   },
+   {
+    "text": "A FNP",
+    "correct": false,
+    "explanation": "Funciona, mas não ganhou dos outros."
+   },
+   {
+    "text": "Nenhum: o ganho foi parecido",
+    "correct": true,
+    "explanation": "Não houve diferença entre as técnicas."
+   }
+  ],
+  "explanation": "A revisão juntou 47 estudos. Escolha o tipo que a pessoa consegue fazer bem.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "alongamento",
+    "page": 1
+   },
+   {
+    "source": "alongamento",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "id": "alongamento-alongar-ate-doer",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Para ganhar amplitude, é preciso alongar até doer.",
+  "statementTrue": false,
+  "explanation": "Alongar com menos força deu um ganho parecido com alongar até o limite.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "alongamento",
+    "page": 1
+   },
+   {
+    "source": "alongamento",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "alongamento-tamanho-do-ganho",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Qual é o tamanho do ganho de amplitude logo depois de uma sessão de alongamento?",
+  "choices": [
+   {
+    "text": "Pequeno",
+    "correct": true,
+    "explanation": "Foi o que a revisão achou, com confiança moderada."
+   },
+   {
+    "text": "Nenhum",
+    "correct": false,
+    "explanation": "Houve ganho em comparação com não alongar."
+   },
+   {
+    "text": "Enorme",
+    "correct": false,
+    "explanation": "O efeito foi classificado como pequeno."
+   },
+   {
+    "text": "Só existe em quem treina",
+    "correct": false,
+    "explanation": "Pessoas ativas e paradas ganharam o mesmo."
+   }
+  ],
+  "explanation": "É um ganho real, mas pequeno. A revisão só mediu o efeito logo depois da sessão, e não o de semanas.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "alongamento",
+    "page": 1
+   },
+   {
+    "source": "alongamento",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "id": "alongamento-sessenta-segundos",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "No aquecimento, segurar o alongamento por menos de 60 segundos em cada músculo é o tempo que os autores consideram adequado.",
+  "statementTrue": true,
+  "explanation": "A discussão sobre perda de desempenho vem do alongamento estático mais longo.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "alongamento",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "alongamento-por-que-aumenta",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que pode explicar a amplitude maior logo depois do alongamento?",
+  "choices": [
+   {
+    "text": "A pessoa tolera mais o alongamento",
+    "correct": true,
+    "explanation": "A sensação incomoda menos."
+   },
+   {
+    "text": "O músculo fica menos rígido por um tempo",
+    "correct": true,
+    "explanation": "Ele resiste menos ao ser esticado."
+   },
+   {
+    "text": "O músculo ganha fibras novas em minutos",
+    "correct": false,
+    "explanation": "A revisão não cita isso."
+   },
+   {
+    "text": "O osso muda de forma",
+    "correct": false,
+    "explanation": "A revisão não cita isso."
+   }
+  ],
+  "explanation": "Parte do ganho não é do músculo, e sim de como a pessoa sente o alongamento.",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "alongamento",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "id": "alongamento-alongar-evita-lesao",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "A diretriz de atividade física dos EUA diz que alongar evita lesão.",
+  "statementTrue": false,
+  "explanation": "Ela diz que o alongamento aumenta a flexibilidade, e que não está claro se diminui o risco de lesão.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 61
+   }
+  ]
+ },
+ {
+  "id": "alongamento-alongamento-e-a-meta",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A pessoa alonga 30 minutos por dia e não faz outro exercício. Ela cumpre a diretriz dos EUA?",
+  "choices": [
+   {
+    "text": "Sim, porque passa de 150 minutos por semana",
+    "correct": false,
+    "explanation": "Esses minutos precisam ser de atividade aeróbica."
+   },
+   {
+    "text": "Não, porque alongamento não conta para as metas",
+    "correct": true,
+    "explanation": "Nem para a aeróbica, nem para a de força."
+   },
+   {
+    "text": "Sim, porque alongar fortalece",
+    "correct": false,
+    "explanation": "O alongamento melhora a flexibilidade."
+   },
+   {
+    "text": "Não, porque alongar todo dia faz mal",
+    "correct": false,
+    "explanation": "A diretriz não diz isso."
+   }
+  ],
+  "explanation": "O alongamento pode fazer parte da semana, mas não substitui o resto.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 56
+   },
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 61
+   }
+  ]
+ },
+ {
+  "id": "lesao-muscular-fases-da-cicatrizacao",
+  "type": "ORDENACAO",
+  "stem": "Ordene as fases da cicatrização do músculo depois de uma lesão.",
+  "choices": [
+   {
+    "text": "Destruição e inflamação",
+    "correct": false
+   },
+   {
+    "text": "Reparo",
+    "correct": false
+   },
+   {
+    "text": "Remodelação",
+    "correct": false
+   }
+  ],
+  "explanation": "A primeira dura de 1 a 3 dias, a segunda de 3 a 4 semanas e a terceira de 3 a 6 meses. As duas últimas se sobrepõem.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "lesao-muscular",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "lesao-muscular-o-que-acontece-em-cada-fase",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada fase da cicatrização do músculo ao que acontece nela.",
+  "pairs": [
+   {
+    "left": "Destruição e inflamação",
+    "right": "Hematoma, e macrófagos limpam as fibras mortas"
+   },
+   {
+    "left": "Reparo",
+    "right": "Fibras se regeneram e forma-se a cicatriz"
+   },
+   {
+    "left": "Remodelação",
+    "right": "Fibras novas amadurecem e a cicatriz se reorganiza"
+   }
+  ],
+  "explanation": "A cicatriz dá apoio ao músculo, mas em excesso atrapalha a volta da função.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lesao-muscular",
+    "page": 1
+   },
+   {
+    "source": "lesao-muscular",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "lesao-muscular-celulas-satelites",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que células dão origem às fibras novas do músculo lesionado?",
+  "choices": [
+   {
+    "text": "Os fibroblastos",
+    "correct": false,
+    "explanation": "Eles formam a cicatriz."
+   },
+   {
+    "text": "Os macrófagos",
+    "correct": false,
+    "explanation": "Eles limpam as fibras mortas."
+   },
+   {
+    "text": "As células satélites",
+    "correct": true,
+    "explanation": "São a reserva do músculo."
+   },
+   {
+    "text": "Os neutrófilos",
+    "correct": false,
+    "explanation": "São os primeiros a chegar na inflamação."
+   }
+  ],
+  "explanation": "Elas ficam paradas junto da fibra até a lesão. Então se multiplicam e se fundem com a fibra ferida.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lesao-muscular",
+    "page": 2
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "id": "lesao-muscular-repouso-e-movimento",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Depois de uma lesão muscular, por que essa revisão pede repouso só nos primeiros 3 a 7 dias?",
+  "choices": [
+   {
+    "text": "Porque o músculo já está curado depois disso",
+    "correct": false,
+    "explanation": "A cicatrização ainda leva semanas ou meses."
+   },
+   {
+    "text": "Porque a dor some em uma semana",
+    "correct": false,
+    "explanation": "A revisão não diz isso."
+   },
+   {
+    "text": "Porque o repouso faz o hematoma crescer",
+    "correct": false,
+    "explanation": "O repouso inicial busca diminuir o hematoma."
+   },
+   {
+    "text": "Porque a cicatriz precisa ganhar força, mas parar demais enfraquece o músculo",
+    "correct": true,
+    "explanation": "Os dois extremos atrapalham."
+   }
+  ],
+  "explanation": "Depois disso, a pessoa se move dentro do que não dói. O exercício entra aos poucos.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lesao-muscular",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "lesao-muscular-progressao-do-exercicio",
+  "type": "ORDENACAO",
+  "stem": "Depois de uma lesão muscular, ordene os tipos de exercício, do primeiro ao último, segundo essa revisão.",
+  "choices": [
+   {
+    "text": "Isométrico",
+    "correct": false
+   },
+   {
+    "text": "Isotônico",
+    "correct": false
+   },
+   {
+    "text": "Isocinético",
+    "correct": false
+   }
+  ],
+  "explanation": "A pessoa só passa para o próximo quando faz o atual sem dor.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lesao-muscular",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "lesao-muscular-gelo-provado",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "O gelo com repouso, compressão e elevação foi provado em estudos clínicos para lesão muscular.",
+  "statementTrue": false,
+  "explanation": "É o tratamento mais conhecido, e muitos autores acham que não faz mal. Mas esta revisão, de 2012, não achou estudo que prove o efeito.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lesao-muscular",
+    "page": 2
+   },
+   {
+    "source": "lesao-muscular",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "dor-dor-cronica",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A partir de quanto tempo a dor costuma ser chamada de crônica?",
+  "choices": [
+   {
+    "text": "3 dias",
+    "correct": false,
+    "explanation": "Nenhuma das definições começa tão cedo."
+   },
+   {
+    "text": "3 meses",
+    "correct": true,
+    "explanation": "É a dor que fica além do tempo normal de cura."
+   },
+   {
+    "text": "3 semanas",
+    "correct": false,
+    "explanation": "Nenhuma das definições começa tão cedo."
+   },
+   {
+    "text": "3 anos",
+    "correct": false,
+    "explanation": "O corte vem bem antes: em meses."
+   }
+  ],
+  "explanation": "As definições variam: além do tempo normal de cura, mais de 3 meses ou de 3 a 6 meses. A revisão usou 3 meses.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "educacao-em-dor",
+    "page": 1
+   },
+   {
+    "source": "educacao-em-dor",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "dor-dor-cronica-primaria",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que é a dor musculoesquelética crônica primária?",
+  "choices": [
+   {
+    "text": "A dor da primeira semana depois da lesão",
+    "correct": false,
+    "explanation": "Essa é a dor aguda."
+   },
+   {
+    "text": "A dor que vem de uma fratura",
+    "correct": false,
+    "explanation": "Aí existe uma lesão conhecida."
+   },
+   {
+    "text": "A dor que passa sozinha",
+    "correct": false,
+    "explanation": "A dor crônica fica."
+   },
+   {
+    "text": "A dor que traz sofrimento ou limita a vida e não se explica por uma doença conhecida",
+    "correct": true,
+    "explanation": "São as duas partes da definição."
+   }
+  ],
+  "explanation": "Ela não vem de uma doença ou lesão conhecida, e mesmo assim é real e atrapalha a vida.",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "educacao-em-dor",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "dor-o-que-e-educacao-em-dor",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Qual é o objetivo da educação em neurociência da dor?",
+  "choices": [
+   {
+    "text": "Mudar o jeito de a pessoa entender a dor e lidar com ela",
+    "correct": true,
+    "explanation": "Também busca diminuir o hábito de evitar o movimento."
+   },
+   {
+    "text": "Ensinar o nome dos músculos",
+    "correct": false,
+    "explanation": "O assunto é a dor, e não a anatomia."
+   },
+   {
+    "text": "Convencer a pessoa de que a dor não existe",
+    "correct": false,
+    "explanation": "Não é isso que ela propõe."
+   },
+   {
+    "text": "Substituir o exercício",
+    "correct": false,
+    "explanation": "Ela funciona melhor junto com o exercício."
+   }
+  ],
+  "explanation": "Ela pode ser feita em conversa, em grupo, por telefone ou por material escrito.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "educacao-em-dor",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "dor-para-quem-educar",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Segundo as recomendações citadas na revisão, em quem a educação em neurociência da dor é indicada?",
+  "choices": [
+   {
+    "text": "Quem tem dor em que predomina a sensibilização central",
+    "correct": true,
+    "explanation": "É a primeira indicação."
+   },
+   {
+    "text": "Quem tem crenças sobre a dor que atrapalham a recuperação",
+    "correct": true,
+    "explanation": "Por exemplo, achar que todo movimento piora a lesão."
+   },
+   {
+    "text": "Quem torceu o pé ontem",
+    "correct": false,
+    "explanation": "A indicação citada não é a dor recente."
+   },
+   {
+    "text": "Qualquer pessoa, em qualquer dor",
+    "correct": false,
+    "explanation": "A revisão diz que ela não se aplica a todos."
+   }
+  ],
+  "explanation": "Ela não serve para todo mundo.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "educacao-em-dor",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "dor-educacao-com-o-que",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na dor lombar crônica, quando a educação em dor ajuda mais?",
+  "choices": [
+   {
+    "text": "Sozinha, por folheto",
+    "correct": false,
+    "explanation": "Só ler rendeu menos que a conversa."
+   },
+   {
+    "text": "No lugar do exercício",
+    "correct": false,
+    "explanation": "O melhor é somar, e não trocar."
+   },
+   {
+    "text": "Junto com o exercício terapêutico",
+    "correct": true,
+    "explanation": "É a conclusão da revisão para a dor lombar crônica."
+   },
+   {
+    "text": "Só por telefone",
+    "correct": false,
+    "explanation": "O contato a distância rendeu menos."
+   }
+  ],
+  "explanation": "O resultado foi melhor com outros tratamentos, principalmente com exercício.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "educacao-em-dor",
+    "page": 40
+   },
+   {
+    "source": "educacao-em-dor",
+    "page": 43
+   }
+  ]
+ },
+ {
+  "id": "dor-como-dar-a-educacao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que formato de educação em dor pareceu funcionar melhor?",
+  "choices": [
+   {
+    "text": "Uma ligação de 5 minutos",
+    "correct": false,
+    "explanation": "O contato a distância rendeu menos."
+   },
+   {
+    "text": "Um texto por e-mail",
+    "correct": false,
+    "explanation": "Só ler rendeu menos."
+   },
+   {
+    "text": "Uma aula única para um auditório",
+    "correct": false,
+    "explanation": "O melhor foi individual e com reforço."
+   },
+   {
+    "text": "Conversa individual, em mais de uma sessão, com reforço",
+    "correct": true,
+    "explanation": "Foi o formato com melhores resultados."
+   }
+  ],
+  "explanation": "O reforço pode ser um folheto ou exercícios para ver se a pessoa entendeu.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "educacao-em-dor",
+    "page": 1
+   },
+   {
+    "source": "educacao-em-dor",
+    "page": 43
+   }
+  ]
+ },
+ {
+  "id": "dor-uma-sessao-basta",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Uma única sessão de educação em dor basta para mudar as crenças da pessoa.",
+  "statementTrue": false,
+  "explanation": "O recomendado é pelo menos duas. Na primeira se explica a dor; na segunda se vê o que a pessoa entendeu.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "educacao-em-dor",
+    "page": 41
+   }
+  ]
+ },
+ {
+  "id": "dor-efeito-a-longo-prazo",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Já está provado que o efeito da educação em dor dura anos.",
+  "statementTrue": false,
+  "explanation": "A maioria dos estudos acompanhou as pessoas por pouco tempo. O efeito a longo prazo ainda não é claro.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "educacao-em-dor",
+    "page": 41
+   }
+  ]
+ },
+ {
+  "id": "quedas-exercicio-que-evita-quedas",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que combinação de exercícios mais ajuda a evitar quedas em idosos?",
+  "choices": [
+   {
+    "text": "Só caminhada",
+    "correct": false,
+    "explanation": "Não melhora a força nem o equilíbrio."
+   },
+   {
+    "text": "Só alongamento",
+    "correct": false,
+    "explanation": "Não é o que o consenso indica para quedas."
+   },
+   {
+    "text": "Força e equilíbrio",
+    "correct": true,
+    "explanation": "É a combinação mais eficaz."
+   },
+   {
+    "text": "Só bicicleta",
+    "correct": false,
+    "explanation": "É exercício aeróbico, que sozinho não treina o equilíbrio."
+   }
+  ],
+  "explanation": "Só caminhar rende menos. Em quem já tem risco de cair, foi até ligado a mais quedas e fraturas.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "exercicio-no-idoso",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "quedas-dificultar-o-equilibrio",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada modo de dificultar o treino de equilíbrio a um exemplo.",
+  "pairs": [
+   {
+    "left": "Diminuir a base",
+    "right": "Ficar num pé só"
+   },
+   {
+    "left": "Tirar a visão",
+    "right": "Fechar os olhos"
+   },
+   {
+    "left": "Mudar o chão",
+    "right": "Ficar em cima de espuma"
+   },
+   {
+    "left": "Dividir a atenção",
+    "right": "Conversar ou contar enquanto se equilibra"
+   }
+  ],
+  "explanation": "Treine em lugar seguro e só passe para o próximo quando o atual ficar fácil.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-no-idoso",
+    "page": 7
+   },
+   {
+    "source": "exercicio-no-idoso",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "id": "quedas-sessao-de-otago",
+  "type": "ORDENACAO",
+  "stem": "Ordene as partes do programa Otago, feito para prevenir quedas, na ordem em que a revisão as descreve.",
+  "choices": [
+   {
+    "text": "Aquecimento",
+    "correct": false
+   },
+   {
+    "text": "Força das pernas",
+    "correct": false
+   },
+   {
+    "text": "Equilíbrio",
+    "correct": false
+   },
+   {
+    "text": "Caminhada",
+    "correct": false
+   }
+  ],
+  "explanation": "São 5 minutos de aquecimento, cerca de 30 de força e equilíbrio e 10 de caminhada, pelo menos 3 vezes por semana.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "programa-otago",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "quedas-exercicio-e-quedas",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na revisão de estudos com pessoas de 65 anos ou mais, o que o exercício mudou?",
+  "choices": [
+   {
+    "text": "Diminuiu as quedas",
+    "correct": true,
+    "explanation": "Caiu o total de quedas e o número de pessoas que caíram."
+   },
+   {
+    "text": "Aumentou as quedas",
+    "correct": false,
+    "explanation": "Foi o contrário."
+   },
+   {
+    "text": "Só melhorou o humor",
+    "correct": false,
+    "explanation": "O equilíbrio e as quedas também mudaram."
+   },
+   {
+    "text": "Não mudou nada",
+    "correct": false,
+    "explanation": "Houve diferença nas quedas e no equilíbrio."
+   }
+  ],
+  "explanation": "Foram 16 estudos, quatro deles com alto risco de viés. O equilíbrio também melhorou.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "exercicio-e-quedas",
+    "page": 1
+   }
+  ]
+ }
+]
