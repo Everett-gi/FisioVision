@@ -43,6 +43,7 @@ O da lombar vem de diretriz. Os dois do pescoço vêm da dose de **um estudo cad
 | Dor lombar, remédio | A diretriz tem recomendações sobre remédios (p. 24 e 25) | Só a questão do opioide, na p. 24 e 25. Remédio não é conduta do fisioterapeuta, e por isso não está nos protocolos |
 | Ressonância cedo | p. 29: um estudo com 405.965 pessoas ligou a ressonância nas primeiras 6 semanas a mais cirurgia e mais opioide | "Veio com mais", sem dizer que foi a causa |
 | Dor cervical aguda | Comparação, p. 5: umas diretrizes usam até 1 mês, outras até 3 | O app só diz o corte da crônica, em que todas concordam |
+| Dor cervical, exercício | Comparação, p. 5: a frase está mal escrita e parece dizer o contrário ("all but one did not include"). O resto da página diz que o exercício é recomendado de forma constante | "Quase todas indicam exercício ativo" |
 | Dor cervical, uso das diretrizes | A busca da comparação foi até março de 2018 | A nota da fonte diz isso. Pode haver diretriz mais nova |
 | Pescoço, programa de 12 semanas | Quadro 2, p. 10: grupo que juntou os dois exercícios. O texto da p. 20 diz que o efeito foi muito grande contra não tratar | A dose, sem prometer o tamanho do efeito |
 | Pescoço, quando avançar | O estudo mudou por semana. O consenso (p. 11) dá os sinais para aumentar | As semanas do estudo com os sinais do consenso, cada um com a sua fonte |
