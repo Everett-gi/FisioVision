@@ -10,7 +10,7 @@ As quantidades são metas. Onde a fonte não sustentar uma afirmação, o campo 
 | --- | --- | --- | --- |
 | 1. Fundamentos | Posição anatômica, planos, eixos e movimentos; osso, articulação, músculo e nervo; como palpar | 40 questões, 2 mapas, 1 simulado | Hands-on Anatomy, cap. 1; manual de Iowa |
 | 2. Membro superior | Cintura escapular, ombro e braço; cotovelo e antebraço; punho e mão; plexo braquial | Fichas de 27 músculos (18 do membro superior e 9 que ligam o tronco à cintura escapular ou ao braço) e dos ossos; 80 questões, 3 mapas, 1 simulado | Hands-on Anatomy, cap. 2 a 4; manual de Iowa; artigo do plexo braquial |
-| 3. Membro inferior | Quadril e coxa; joelho e perna; tornozelo e pé | Fichas de 27 músculos e dos ossos; 80 questões, 3 mapas, 1 simulado | Hands-on Anatomy, cap. 6 a 8; manual de Iowa |
+| 3. Membro inferior | Quadril e coxa; joelho e perna; tornozelo e pé | Fichas de 27 músculos e dos ossos; 80 questões, 3 mapas, 1 simulado | Hands-on Anatomy, cap. 6 a 8; OpenStax, cap. 8, 9 e 11 |
 | 4. Tronco, cabeça e pescoço | Coluna; caixa torácica e respiração; parede abdominal; mastigação, face e pescoço | Fichas de 17 músculos e dos ossos; 70 questões, 3 mapas, 1 simulado | Hands-on Anatomy, cap. 5 e 9; manual de Iowa; livro da USQ |
 | 5. Avaliação | Sinais de alerta; goniometria; teste de força; equilíbrio e função; marcha; questionários | 60 questões, 2 mapas, 1 simulado | CDC (amplitude e STEADI) e os artigos de avaliação |
 | 6. Exercício e dor | Dose de exercício; força; alongamento; educação em dor | 50 questões, 2 mapas, 1 linha do tempo (fases da reabilitação) | Diretriz de atividade física dos EUA e os artigos de exercício |
@@ -49,7 +49,8 @@ Cada lote sai com a lista do que conferir e em que página, e com o registro no 
 | Obra | Edição | Licença | Onde está escrita | Páginas | Tamanho |
 | --- | --- | --- | --- | --- | --- |
 | [Hands-on Anatomy](https://temple.manifoldapp.org/projects/hands-on-anatomy), Phillips e O'Hara, Temple University (revisado por pares) | 2024 | CC BY 4.0 | PDF, p. 5, e página do livro | 231 | 73,7 MB |
-| [Fundamentals of Human Anatomy Laboratory Manual](https://iastate.pressbooks.pub/humananatomylab/), Manz, Iowa State University | 2024 | CC BY 4.0 | Rodapé da página do livro | 379 | 87,1 MB |
+| [Fundamentals of Human Anatomy Laboratory Manual](https://iastate.pressbooks.pub/humananatomylab/), Manz, Iowa State University | 2024 | CC BY 4.0, menos o Lab 6 (CC BY-NC-SA), que não serve | Rodapé de cada laboratório | 379 | 87,1 MB |
+| [Anatomy and Physiology 2e](https://github.com/openstax/osbooks-anatomy-physiology/tree/b0058a743bdd2cc08196abaaa7d5469970c0d80c), OpenStax, Rice University | 2ª, revisão de 11/03/2026 | CC BY 4.0 | Arquivo LICENSE, README e prefácio dessa revisão | Sem páginas fixas | Não baixa |
 | [Fundamentals of Anatomy and Physiology](https://usq.pressbooks.pub/anatomy/), University of Southern Queensland | 2021 | CC BY-SA 4.0 | Rodapé da página do livro | 1.437 | 180,2 MB |
 | [Amplitude de movimento normal](https://stacks.cdc.gov/view/cdc/153156), CDC | 2010 | Domínio público | Ficha da obra no CDC Stacks ("Public Domain") | 5 | 0,1 MB |
 | [Amplitude normal, métodos](https://stacks.cdc.gov/view/cdc/153157), CDC | 2010 | Domínio público | Ficha da obra no CDC Stacks ("Public Domain") | 3 | 0,1 MB |
@@ -158,7 +159,8 @@ Três artigos trazem a licença só no registro do PMC, e não no texto do PDF: 
 
 | Fonte | Motivo |
 | --- | --- |
-| OpenStax Anatomy and Physiology 2e, edição atual | CC BY-NC-SA 4.0 |
+| OpenStax Anatomy and Physiology 2e, de 19/03/2026 em diante | CC BY-NC-SA 4.0. A revisão anterior é CC BY e está na lista |
+| Manual de Iowa, Lab 6 (tecido muscular e músculos do membro inferior) | O rodapé do capítulo diz CC BY-NC-SA 4.0 |
 | StatPearls | NC e ND |
 | Diretrizes da OMS | CC BY-NC-SA 3.0 IGO |
 | Consenso ICFSR 2025 de exercício para idosos | CC BY-NC-ND. Fica a versão de 2021, que é CC BY; o app deve avisar que há uma mais nova |

@@ -28,6 +28,7 @@ Redondo maior e coracobraquial não têm nome em português no laboratório 3D, 
 | --- | --- | --- |
 | [Hands-on Anatomy](https://temple.manifoldapp.org/projects/hands-on-anatomy), Phillips e O'Hara, 2024 | CC BY 4.0, p. 5 do PDF | PDF, 231 páginas, 73,7 MB. A página citada é a do PDF; a impressa é a do PDF menos 9 |
 | [Fundamentals of Human Anatomy Laboratory Manual](https://iastate.pressbooks.pub/humananatomylab/), Manz, 2024 | CC BY 4.0, rodapé da página do livro | Nada: é citado pela página da web. "Item 7" é o Lab 7. O PDF tem 379 páginas e 87,1 MB |
+| [Anatomy and Physiology 2e](https://github.com/openstax/osbooks-anatomy-physiology/tree/b0058a743bdd2cc08196abaaa7d5469970c0d80c), OpenStax, revisão de 11/03/2026 | CC BY 4.0, no arquivo LICENSE, no README e no prefácio dessa revisão. A partir de 19/03/2026 a licença é NC, e não serve | Nada: é citado por capítulo. "Item 10" é o capítulo 10 |
 | [Manual Muscle Testing of the Scapula and the Upper Limb](https://pmc.ncbi.nlm.nih.gov/articles/PMC9984099/), Vijian e outros, 2023 | CC BY, p. 1 do PDF | PDF, 15 páginas, 0,2 MB. A página impressa é a do PDF mais 197 |
 
 **Não liberar o PDF do Hands-on Anatomy para leitura no app.** O texto é CC BY, mas 42 legendas dizem que a figura é "usada com permissão do autor", e essa permissão foi dada ao livro, não a nós. Citar o texto pode. Mostrar o PDF inteiro, não. Você pode enviar o PDF para conferir, com a leitura fechada. Quem quiser ler abre o livro no site dele. O artigo pode ser enviado e liberado.
@@ -77,8 +78,18 @@ Redondo maior e coracobraquial não têm nome em português no laboratório 3D, 
 | 1 |  | `fundamentos-posicao-anatomica`, `fundamentos-termo-nao-muda-com-a-postura`, `fundamentos-punho-e-cotovelo`, `fundamentos-polegar`, `fundamentos-barriga-para-cima`, `fundamentos-plano-frontal`, `fundamentos-sagital-e-mediano` |
 | 4 |  | `fundamentos-formas-dos-ossos`, `fundamentos-funcoes-do-esqueleto`, `fundamentos-periosteo`, `fundamentos-diafise`, `fundamentos-celulas-do-osso`, `fundamentos-numero-de-ossos`, `fundamentos-tuberosidade`, `fundamentos-liquido-sinovial` |
 | 5 | Clavícula (observação); Escápula (observação) | `fundamentos-tuberosidade`, `fundamentos-articulacao-sinovial`, `fundamentos-tipos-de-sinovial`, `fundamentos-ligamento-e-tendao`, `fundamentos-estabilidade-do-ombro`, `fundamentos-liquido-sinovial`, `fundamentos-mobilidade-das-articulacoes`, `fundamentos-quais-sao-sinoviais`, `fundamentos-maior-articulacao`, `fundamentos-tendao-e-aponeurose`, `ombro-do-tronco-ao-braco` |
-| 6 |  | `fundamentos-funcoes-do-esqueleto`, `fundamentos-contracao`, `fundamentos-camadas-do-musculo`, `fundamentos-sarcomero`, `fundamentos-tendao-e-aponeurose` |
 | 7 | Latíssimo do dorso (inserção, ação, observação); Deltoide (inserção); Romboide menor (origem, inserção, ação); Romboide maior (origem, inserção, ação); Supraespinal (inserção, ação, observação); Infraespinal (inserção, observação); Redondo menor (inserção, observação); Subescapular (inserção, ação, observação); Musculus teres major (inserção, observação); Peitoral maior (origem, observação); Peitoral menor (origem, inserção, observação); Serrátil anterior (origem, inserção); Subclávio (origem, inserção, ação); Bíceps braquial (origem, inserção); Braquial (origem, inserção); Tríceps braquial (origem, inserção); Musculus coracobrachialis (origem, inserção, ação) | `fundamentos-papel-do-triceps`, `ombro-tuberculo-maior`, `ombro-manguito-rotador`, `ombro-insercao-do-subescapular`, `ombro-biceps-supina`, `ombro-cabeca-longa-do-triceps`, `ombro-processo-coracoide`, `ombro-primeira-costela-a-clavicula` |
+
+O Lab 6 saiu: o rodapé dele diz CC BY-NC-SA 4.0, diferente do resto do livro. As cinco questões que o citavam passaram para a OpenStax.
+
+## OpenStax, por capítulo
+
+Para ler no navegador, use o endereço de cada seção. A licença que vale é a da [revisão de 11/03/2026](https://github.com/openstax/osbooks-anatomy-physiology/tree/b0058a743bdd2cc08196abaaa7d5469970c0d80c).
+
+| Capítulo | Questões | Onde ler |
+| --- | --- | --- |
+| 10 | `fundamentos-funcoes-do-esqueleto` (só o calor), `fundamentos-camadas-do-musculo`, `fundamentos-sarcomero`, `fundamentos-tendao-e-aponeurose` | [Seção 10.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle) |
+| 10 | `fundamentos-contracao` | [Seção 10.3](https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation) |
 
 ## Artigo do teste de força, página por página
 
