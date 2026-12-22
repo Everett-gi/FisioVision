@@ -76,6 +76,14 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: shellcheck deploy/*.sh
+      # Em algumas máquinas do GitHub, um processo deles (outbound-proxy) escuta em 127.0.0.2:443, e abrir a 443 em
+      # todos os endereços falha: https://github.com/actions/runner-images/issues/15496. Só aqui, abre em 127.0.0.1.
+      - name: Abre as portas só em 127.0.0.1
+        run: |
+          sed -i 's/- "80:80"/- "127.0.0.1:80:80"/; s/- "443:443/- "127.0.0.1:443:443/' docker-compose.yml
+          test "$(grep --count -- '- "127.0.0.1:' docker-compose.yml)" = 3
+      - name: Quem usa as portas 80 e 443 antes de o app subir
+        run: sudo ss --all --tcp --udp --numeric --processes '( sport = :80 or sport = :443 )'
       - name: Instala como no servidor e confere por HTTPS
         run: |
           cp .env.example .env
@@ -146,6 +154,11 @@ jobs:
           docker compose exec -T api bash -c 'until ls /data/backups/fisiovision-*.db; do sleep 1; done'
           pwsh -File deploy/copiar.ps1 -Destino "$PWD/copias"
           ls copias/*/fisiovision-*.db
+      - name: Quem usa as portas 80 e 443 na hora da falha
+        if: failure()
+        run: |
+          sudo ss --all --tcp --udp --numeric --processes '( sport = :80 or sport = :443 )'
+          docker ps --all
       - if: failure()
         run: docker compose logs
 
