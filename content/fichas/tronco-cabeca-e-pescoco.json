@@ -1,0 +1,1887 @@
+[
+ {
+  "conceptId": "muscles--diafragma",
+  "fields": {
+   "origem": {
+    "text": "Processo xifoide do esterno, seis últimas costelas e suas cartilagens, e vértebras lombares.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 122
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Centro tendíneo, no meio do próprio músculo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Ao contrair, desce em direção ao abdome e aumenta o espaço do tórax: o ar entra. Também aumenta a pressão dentro do abdome.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo frênico.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em repouso tem forma de cúpula e separa o tórax do abdome. Tem três aberturas principais: para a veia cava inferior, para o esôfago e para a aorta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--intercostais-externos",
+  "fields": {
+   "origem": {
+    "text": "Costela de cima de cada espaço intercostal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Costela de baixo de cada espaço intercostal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Elevam as costelas e expandem a caixa torácica, na inspiração.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos intercostais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "observacao": {
+    "text": "São 11 pares e formam a camada mais superficial dos intercostais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--intercostais-internos",
+  "fields": {
+   "origem": {
+    "text": "Costela de baixo de cada espaço intercostal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Costela de cima de cada espaço intercostal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aproximam as costelas e estreitam a caixa torácica, na expiração forçada.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos intercostais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "observacao": {
+    "text": "São 11 pares, logo abaixo dos externos. Na respiração calma a expiração é passiva: basta o diafragma e os intercostais relaxarem.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--reto-do-abdome",
+  "fields": {
+   "origem": {
+    "text": "Crista púbica e sínfise púbica.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 121
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo xifoide do esterno e costelas.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 121
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona a coluna, como ao levantar o tronco a partir de deitado.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 121
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos intercostais (T6 a T11) e nervo subcostal (T12).",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 121
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Fica dentro da bainha do reto, um de cada lado da linha alba. Três faixas de fibras, as interseções tendíneas, dividem o músculo em gomos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--obliquo-externo-do-abdome",
+  "fields": {
+   "origem": {
+    "text": "Costelas 5 a 12.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 121
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo xifoide, linha alba, púbis, ligamento inguinal, espinha ilíaca anterossuperior e crista ilíaca.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 121
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona a coluna, inclina o tronco para o lado e o roda para o lado oposto.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 121
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos intercostais (T7 a T11) e nervo subcostal (T12).",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 121
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É a camada mais superficial da parede lateral do abdome. As fibras descem em direção ao meio, como os dedos de quem põe as mãos nos bolsos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 121
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--obliquo-interno-do-abdome",
+  "fields": {
+   "origem": {
+    "text": "Ligamento inguinal e crista ilíaca.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 122
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Linha alba e púbis.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 122
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Roda o tronco para o mesmo lado e o inclina para o lado.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 122
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos intercostais (T7 a T11) e nervo subcostal (T12).",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 122
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É a camada do meio. As fibras sobem em direção ao meio e cruzam as do oblíquo externo. Entre ele e o transverso do abdome passam os nervos da parede.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 122
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--transverso-do-abdome",
+  "fields": {
+   "origem": {
+    "text": "Crista ilíaca, ligamento inguinal, fáscia toracolombar e costelas.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 122
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo xifoide do esterno, linha alba e púbis.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 122
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Comprime o abdome, como na expiração forçada e na evacuação.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 122
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos intercostais (T6 a T11) e nervo subcostal (T12).",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 122
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É a camada mais profunda, com fibras horizontais, como um cinto. A parede do abdome recebe também ramos de L1, os nervos ílio-hipogástrico e ilioinguinal.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 122
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--esternocleidomastoideo",
+  "fields": {
+   "origem": {
+    "text": "Cabeça esternal: manúbrio do esterno. Cabeça clavicular: clavícula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo mastoide do osso temporal e linha nucal superior do osso occipital.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "De um lado só: inclina a cabeça para o mesmo lado e a roda para o lado oposto. Os dois juntos: flexionam o pescoço.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo acessório (XI par craniano).",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 224
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Aparece bem quando a pessoa vira o rosto para o lado oposto. Divide o pescoço em trígono anterior e trígono posterior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--platisma",
+  "fields": {
+   "origem": {
+    "text": "Fáscia que cobre o peitoral maior e a parte anterior do deltoide.",
+    "refs": [
+     {
+      "source": "platisma",
+      "page": 2
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Lábio inferior e músculos que abaixam o lábio e o canto da boca. Na lateral, continua na camada fibromuscular superficial da face (SMAS).",
+    "refs": [
+     {
+      "source": "platisma",
+      "page": 2
+     }
+    ]
+   },
+   "acao": {
+    "text": "Puxa o canto da boca para baixo e a pele do pescoço para cima.",
+    "refs": [
+     {
+      "source": "platisma",
+      "page": 2
+     },
+     {
+      "source": "platisma",
+      "page": 5
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo facial (VII par craniano), pelo ramo cervical.",
+    "refs": [
+     {
+      "source": "platisma",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É fino e largo, fica logo abaixo da pele e cobre a maior parte do pescoço.",
+    "refs": [
+     {
+      "source": "platisma",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--masseter",
+  "fields": {
+   "origem": {
+    "text": "Arco zigomático, formado pelo osso zigomático e pelo osso temporal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 14
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Ângulo e ramo da mandíbula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 211
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 14
+     }
+    ]
+   },
+   "acao": {
+    "text": "Eleva a mandíbula: fecha a boca e aperta os dentes.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 14
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo trigêmeo (V par craniano), pelo nervo mandibular.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 14
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É o principal músculo da mastigação. Tem uma parte superficial e uma profunda. Para palpar, peça que a pessoa aperte os dentes.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--temporal",
+  "fields": {
+   "origem": {
+    "text": "Fossa temporal, na lateral do crânio: osso temporal, osso parietal e osso esfenoide.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 4
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo coronoide da mandíbula e ramo dela.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 4
+     }
+    ]
+   },
+   "acao": {
+    "text": "Eleva a mandíbula e a puxa para trás.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 4
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo trigêmeo (V par craniano), pelo nervo mandibular.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 4
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Para palpar, ponha os dedos na lateral da cabeça, acima do arco zigomático, e peça que a pessoa aperte os dentes.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--pterigoideo-medial",
+  "fields": {
+   "origem": {
+    "text": "Osso esfenoide, osso palatino e maxila.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Face interna do ramo da mandíbula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     }
+    ]
+   },
+   "acao": {
+    "text": "Eleva a mandíbula, ajuda a levá-la para a frente e a desvia para o lado oposto.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo trigêmeo (V par craniano).",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Dá para palpar por fora, pressionando para cima a face interna do ângulo da mandíbula. Por dentro da boca, com luva, siga a face interna dos molares até o ramo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--pterigoideo-lateral",
+  "fields": {
+   "origem": {
+    "text": "Osso esfenoide, no processo pterigoide.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216,
+      "to": 217
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo condilar da mandíbula e articulação temporomandibular.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 210
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 217
+     }
+    ]
+   },
+   "acao": {
+    "text": "Leva a mandíbula para a frente, ajuda a abrir a boca e desvia a mandíbula para o lado oposto.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 217
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo trigêmeo (V par craniano).",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 217
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Há dúvida se a palpação dele é confiável: os estudos não concordam.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 217
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--orbicular-do-olho",
+  "fields": {
+   "origem": {
+    "text": "Parte medial da órbita, nos ossos frontal e lacrimal, e ligamento palpebral medial.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 8
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Contorno da órbita e rafe palpebral lateral.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 8
+     }
+    ]
+   },
+   "acao": {
+    "text": "Fecha as pálpebras.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 8
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo facial (VII par craniano), pelos ramos temporais e zigomáticos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É um músculo circular em volta do olho. Participa do reflexo de piscar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--orbicular-da-boca",
+  "fields": {
+   "origem": {
+    "text": "Parte medial da maxila e da mandíbula, pele e músculos em volta da boca e modíolo.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 15
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Pele e mucosa dos lábios.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 15
+     }
+    ]
+   },
+   "acao": {
+    "text": "Comprime e projeta os lábios e dá forma a eles na fala.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 15
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo facial (VII par craniano), pelo ramo bucal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 15
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É um músculo circular em volta da boca. O modíolo é uma pequena estrutura fibromuscular junto ao canto da boca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--zigomatico-maior",
+  "fields": {
+   "origem": {
+    "text": "Face lateral do osso zigomático.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 13
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Modíolo, no canto da boca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 13
+     }
+    ]
+   },
+   "acao": {
+    "text": "Puxa o canto da boca para cima e para o lado, como no sorriso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 13
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo facial (VII par craniano), pelos ramos bucais e zigomáticos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 13
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Fica lateral ao zigomático menor, e as fibras dos dois podem se misturar.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--zigomatico-menor",
+  "fields": {
+   "origem": {
+    "text": "Osso zigomático.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 12
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Pele do lábio superior.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 12
+     }
+    ]
+   },
+   "acao": {
+    "text": "Eleva o lábio superior.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 12
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo facial (VII par craniano), pelo ramo bucal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 12
+     }
+    ]
+   },
+   "observacao": {
+    "text": "A parte de cima dele fica coberta pelo orbicular do olho. O zigomático maior passa ao lado, mais lateral.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 12,
+      "to": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--mandible",
+  "fields": {
+   "observacao": {
+    "text": "É o único osso móvel do crânio. O corpo sustenta os dentes de baixo. Atrás, ele se junta ao ramo, que sobe, e a quina entre os dois é o ângulo da mandíbula. No alto do ramo há dois processos: o coronoide, na frente, onde se prende o músculo temporal, e o condilar, atrás, que forma a articulação temporomandibular. No ângulo e no ramo se prende o masseter.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 211
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--maxilla",
+  "fields": {
+   "observacao": {
+    "text": "São duas, uma de cada lado, e juntas formam a arcada de cima, com os dentes superiores. Formam também a maior parte do palato duro e parte do soalho da órbita. Dentro delas ficam os maiores seios paranasais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--zygomatic-bone",
+  "fields": {
+   "observacao": {
+    "text": "É o osso da maçã do rosto. Forma boa parte da parede lateral da órbita. Atrás, une-se ao osso temporal e forma com ele o arco zigomático, de onde sai o masseter.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--temporal-bone",
+  "fields": {
+   "observacao": {
+    "text": "Forma a parte lateral de baixo do crânio e guarda a orelha média e a interna. Atrás da orelha se palpa o processo mastoide, onde se prende o esternocleidomastoideo. Na frente do canal da orelha fica a fossa mandibular, onde encaixa a mandíbula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--occipital-bone",
+  "fields": {
+   "observacao": {
+    "text": "Forma a parte de trás e a base do crânio. Pelo forame magno passa a medula espinal. De cada lado dele, um côndilo occipital se apoia no atlas. Atrás, na linha média, palpa-se a protuberância occipital externa, onde se prende o ligamento nucal.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 120
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 124
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--sphenoid-bone",
+  "fields": {
+   "observacao": {
+    "text": "Fica no centro da base do crânio e se une a quase todos os outros ossos dele. No meio, a sela turca abriga a hipófise. Para baixo saem as lâminas do processo pterigoide, onde se prendem músculos da mastigação.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--parietal-bone",
+  "fields": {
+   "observacao": {
+    "text": "São dois, e formam a maior parte da lateral e do alto do crânio. Encontram-se na linha média, na sutura sagital. Na frente deles fica o frontal; embaixo, o temporal; atrás, o occipital.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--frontal-bone",
+  "fields": {
+   "observacao": {
+    "text": "É um osso só e forma a testa, o teto das órbitas e a parte da frente do soalho da cavidade do crânio. Une-se aos dois parietais na sutura coronal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--ethmoid-bone",
+  "fields": {
+   "observacao": {
+    "text": "Fica na linha média. Forma o teto e as paredes laterais da parte alta da cavidade nasal, parte do septo nasal e parte da parede medial da órbita. Pela lâmina cribriforme passam os ramos do nervo do olfato.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--nasal-bone",
+  "fields": {
+   "observacao": {
+    "text": "São dois ossos pequenos que formam a ponte do nariz e apoiam as cartilagens dele. São eles que se partem quando a pessoa quebra o nariz.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--lacrimal-bone",
+  "fields": {
+   "observacao": {
+    "text": "É um osso pequeno e retangular, na frente da parede medial da órbita. Nele começa o canal que leva a lágrima até o nariz.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--palatine-bone",
+  "fields": {
+   "observacao": {
+    "text": "Os dois se unem na linha média e formam o quarto de trás do palato duro. O resto do palato duro é da maxila.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vomer",
+  "fields": {
+   "observacao": {
+    "text": "É um osso único, de forma triangular. Forma a parte de baixo e de trás do septo nasal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--hyoid-bone",
+  "fields": {
+   "observacao": {
+    "text": "Tem forma de U e fica no alto do pescoço, acima da cartilagem tireóidea. Não se articula com nenhum outro osso: quem o segura são músculos. Serve de base para a língua e se move na deglutição e na fala.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 212
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--atlas-c1",
+  "fields": {
+   "observacao": {
+    "text": "É a primeira vértebra cervical e sustenta o crânio. Não tem corpo nem processo espinhoso: é um anel, com um arco anterior e um posterior. Com o occipital, faz a flexão e a extensão da cabeça, o gesto do “sim”.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--axis-c2",
+  "fields": {
+   "observacao": {
+    "text": "É a segunda vértebra cervical. O dente, uma projeção que sobe do corpo dela, encaixa atrás do arco anterior do atlas e é preso ali por um ligamento. O atlas gira em volta do dente: é o gesto do “não”.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-c4",
+  "fields": {
+   "observacao": {
+    "text": "A C4 é uma vértebra cervical típica: corpo pequeno, processo espinhoso curto e geralmente dividido em dois na ponta, e um forame transversário de cada lado. Por esses forames sobe uma artéria que leva sangue ao cérebro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-c7",
+  "fields": {
+   "observacao": {
+    "text": "O processo espinhoso da C7 é bem mais comprido que o das outras cervicais. É a saliência que se palpa na base do pescoço. Nele termina o ligamento nucal e começa o ligamento supraespinal.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 112
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 124
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 125
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-t2",
+  "fields": {
+   "observacao": {
+    "text": "O processo espinhoso da T2 fica na altura do ângulo superior da escápula. Por aí se acha a vértebra na palpação.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 112
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-t7",
+  "fields": {
+   "observacao": {
+    "text": "O processo espinhoso da T7 fica na altura do ângulo inferior da escápula. Por aí se acha a vértebra na palpação.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 113
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-t8",
+  "fields": {
+   "observacao": {
+    "text": "A T8 é uma vértebra torácica típica: processo espinhoso longo e inclinado para baixo, que cobre a vértebra seguinte. No corpo e nos processos transversos há facetas onde as costelas se articulam.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-t12",
+  "fields": {
+   "observacao": {
+    "text": "É a última vértebra torácica. O processo espinhoso da T12 fica na altura da 12ª costela.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 113
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-l3",
+  "fields": {
+   "observacao": {
+    "text": "A L3 é uma vértebra lombar típica: corpo grande e grosso, porque a região lombar carrega mais peso, e processo espinhoso curto e arredondado. A posição das faces articulares deixa flexionar, estender e inclinar, mas quase não deixa rodar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-l4",
+  "fields": {
+   "observacao": {
+    "text": "O processo espinhoso da L4 fica na altura da parte mais alta da crista ilíaca. O disco entre L4 e L5 é um dos dois em que a hérnia é mais comum.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 113
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-l5",
+  "fields": {
+   "observacao": {
+    "text": "É a última vértebra lombar e se articula com o sacro. O disco entre as duas é um dos dois em que a hérnia é mais comum; o outro é o de L4 e L5.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--sacrum",
+  "fields": {
+   "observacao": {
+    "text": "É triangular e nasce da fusão de cinco vértebras. Em cima, recebe a quinta vértebra lombar; embaixo, o cóccix. De cada lado, une-se ao ílio na articulação sacroilíaca, que quase não se move. Pelos forames sacrais saem os ramos dos nervos sacrais. Atrás, na linha média, fica a crista sacral mediana. Nele se prendem os ligamentos sacrotuberal e sacroespinal.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 135,
+      "to": 136
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--coccyx",
+  "fields": {
+   "observacao": {
+    "text": "Nasce da fusão de quatro vértebras pequenas e se articula com a ponta do sacro. Em pé não recebe peso; sentado, pode receber um pouco. Nele se prendem o glúteo máximo e músculos do soalho da pelve.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 136
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--manubrium-of-sternum",
+  "fields": {
+   "observacao": {
+    "text": "É a parte de cima do esterno. No alto dele se palpa a incisura jugular, entre as pontas das duas clavículas. Articula-se com as clavículas e recebe a primeira costela.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 114
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--body-of-sternum",
+  "fields": {
+   "observacao": {
+    "text": "É a parte maior, no meio do esterno. Une-se ao manúbrio no ângulo do esterno, na altura da segunda costela, e recebe da terceira à sétima.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 114
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--xiphoid-process",
+  "fields": {
+   "observacao": {
+    "text": "É a ponta de baixo do esterno. Começa como cartilagem e vai virando osso a partir da meia-idade. Nele se prendem o diafragma, o reto do abdome e o transverso do abdome.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 114
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 121
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 122
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--first-rib",
+  "fields": {
+   "observacao": {
+    "text": "Prende-se ao manúbrio do esterno. Fica escondida atrás da clavícula, e por isso a contagem das costelas não começa por ela. Nela terminam o escaleno anterior e o escaleno médio.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--second-rib",
+  "fields": {
+   "observacao": {
+    "text": "Chega ao esterno na altura do ângulo do esterno. É a costela mais alta que se consegue palpar, e por ela se começa a contar as outras. Nela termina o escaleno posterior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--sixth-rib",
+  "fields": {
+   "observacao": {
+    "text": "É uma costela típica. Atrás, a cabeça se articula com o corpo das vértebras torácicas, e o tubérculo, com o processo transverso. Na margem de baixo há um sulco por onde passam vasos e um nervo. É uma costela verdadeira, como todas da primeira à sétima: a cartilagem dela vai direto ao esterno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--heighth-rib",
+  "fields": {
+   "observacao": {
+    "text": "É a primeira das costelas falsas. A cartilagem dela não chega ao esterno: prende-se à cartilagem da costela de cima. O mesmo acontece com a nona e a décima.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--eleventh-rib",
+  "fields": {
+   "observacao": {
+    "text": "É uma costela flutuante, como a décima segunda. É curta e não chega ao esterno: a ponta termina no meio dos músculos da parede lateral do abdome.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--twelfth-rib",
+  "fields": {
+   "observacao": {
+    "text": "É a última costela, e é flutuante: não chega ao esterno. Fica na altura da vértebra T12. Nela termina o quadrado do lombo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 113
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 120
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ }
+]
