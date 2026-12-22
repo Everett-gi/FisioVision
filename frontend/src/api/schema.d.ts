@@ -2400,12 +2400,18 @@ export interface components {
             events: components["schemas"]["TimelineEvent"][];
             nodes: components["schemas"]["MapNode"][];
             root?: string | null;
+            since?: string | null;
+            /** @enum {string} */
+            unit: "ANO" | "MES" | "SEMANA" | "DIA";
         };
         DiagramBodyRequest: {
             edges?: components["schemas"]["MapEdgeRequest"][];
             events?: components["schemas"]["TimelineEventRequest"][];
             nodes?: components["schemas"]["MapNodeRequest"][];
             root?: string | null;
+            since?: string | null;
+            /** @enum {string} */
+            unit?: "ANO" | "MES" | "SEMANA" | "DIA";
         };
         DiagramDraftRequest: {
             body: components["schemas"]["DiagramBodyRequest"];

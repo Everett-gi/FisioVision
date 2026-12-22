@@ -1504,9 +1504,16 @@
           },
           "root" : {
             "type" : [ "string", "null" ]
+          },
+          "since" : {
+            "type" : [ "string", "null" ]
+          },
+          "unit" : {
+            "enum" : [ "ANO", "MES", "SEMANA", "DIA" ],
+            "type" : "string"
           }
         },
-        "required" : [ "edges", "events", "nodes" ],
+        "required" : [ "edges", "events", "nodes", "unit" ],
         "type" : "object"
       },
       "DiagramBodyRequest" : {
@@ -1531,6 +1538,13 @@
           },
           "root" : {
             "type" : [ "string", "null" ]
+          },
+          "since" : {
+            "type" : [ "string", "null" ]
+          },
+          "unit" : {
+            "enum" : [ "ANO", "MES", "SEMANA", "DIA" ],
+            "type" : "string"
           }
         },
         "type" : "object"

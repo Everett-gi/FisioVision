@@ -96,6 +96,40 @@ test('linha do tempo publicada sai em ordem, com fonte em cada evento', async ({
   await axe(visitor)
 })
 
+test('linha do tempo em semanas diz a partir de quando conta', async ({ browser, page: visitor }, info) => {
+  const title = `DEMO fases ${info.project.name} ${Date.now()}`
+  const owner = await (await browser.newContext()).newPage()
+  await login(owner, 'admin@exemplo.test')
+  await owner.goto('/admin/mapas')
+  await owner.getByLabel('Tipo').selectOption('LINHA_DO_TEMPO')
+  await owner.getByLabel('Título').fill(title)
+  await owner.getByRole('button', { name: 'Criar' }).click()
+  await expect(owner.getByRole('heading', { level: 1 })).toHaveText(title)
+
+  await owner.getByLabel('Conta em').selectOption('SEMANA')
+  await owner.getByRole('button', { name: 'Evento', exact: true }).click()
+  await owner.getByLabel('Semana', { exact: true }).fill('0')
+  await owner.getByLabel('Até (opcional)').fill('2')
+  await owner.getByLabel('Título', { exact: true }).nth(1).fill('fase de demonstração')
+  await owner.getByText('Fonte e página (0)').click()
+  await owner.getByRole('button', { name: 'Fonte', exact: true }).click()
+  await owner.getByRole('combobox', { name: /^Fonte/ }).selectOption('z-anatomy-ta2')
+  await owner.getByRole('button', { name: 'Conferi, publicar' }).click()
+  await expect(owner.getByRole('alert')).toContainText('Diga a partir de quando a linha conta.')
+
+  await owner.getByLabel('A partir de').fill('dia da cirurgia')
+  await axe(owner)
+  await owner.getByRole('button', { name: 'Conferi, publicar' }).click()
+  await expect(owner.getByRole('heading', { name: 'No ar' })).toBeVisible()
+
+  await visitor.goto('/mapas')
+  await visitor.getByRole('link', { name: title }).click()
+  await expect(visitor.getByText('Conta em semanas, a partir de: dia da cirurgia.')).toBeVisible()
+  await expect(visitor.locator('ol li').first()).toContainText('Semanas 0 a 2')
+  await expect(visitor.getByLabel('De (semana)')).toBeVisible()
+  await axe(visitor)
+})
+
 test('quem estuda não entra na edição de mapas', async ({ page }) => {
   await login(page, 'aluno@exemplo.test')
   await page.goto('/admin/mapas')

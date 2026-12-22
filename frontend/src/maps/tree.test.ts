@@ -17,6 +17,7 @@ const body: DiagramBody = {
     { id: '4', from: 'a', to: 'b', label: 'age com', tree: false, refs: [] },
   ],
   events: [],
+  unit: 'ANO',
 }
 
 describe('mapa', () => {

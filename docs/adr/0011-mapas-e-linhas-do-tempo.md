@@ -17,7 +17,8 @@ O acervo não traz linha do tempo. Traz, nas fichas publicadas, a inervação de
 5. **Cores com nome.** Cada nó tem um grupo (conceito, estrutura, nervo, função, avaliação, técnica, outro) com cor de fundo clara, borda escura e texto escuro, e a legenda escreve o nome do grupo. Na lista, o grupo aparece em texto ao lado do nome.
 6. **Linha do tempo em lista ordenada**, que já é a forma acessível: ano de início (e de fim, se for período), a data como a fonte escreve, marco destacado, filtro por assunto e por período, detalhes abrindo com a fonte.
 7. **Mapa de inervação gerado das fichas**, em rascunho, um por região: cada nervo é o texto publicado da ficha (agrupado só quando é o mesmo texto, sem acento e sem caixa), ligado aos músculos com a página da ficha. Gerar de novo atualiza o rascunho, ou cria um novo, só se o conteúdo mudou. O dono confere antes de publicar, porque textos diferentes podem nomear o mesmo nervo.
-8. **Leitura aberta**, como a ficha: mapa e linha do tempo publicados não pedem login. Edição só pelo dono.
+8. **Unidade da linha do tempo** (acrescentado em 22/12/2026). A linha conta em anos do calendário, que é o padrão, ou em meses, semanas ou dias, para as fases da reabilitação. Fora do calendário, ela precisa dizer a partir de quando conta ("dia da cirurgia"), e não vai ao ar sem isso: "semana 6" sem ponto de partida leva a erro na clínica. A tela mostra a frase antes dos eventos.
+9. **Leitura aberta**, como a ficha: mapa e linha do tempo publicados não pedem login. Edição só pelo dono.
 
 ## Consequências
 

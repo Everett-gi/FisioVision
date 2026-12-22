@@ -11,10 +11,12 @@ import {
   type QuestionRef,
   regionsQuery,
   type TimelineEvent,
+  type TimelineUnit,
   unwrap,
 } from '../../api/client'
 import { MapView, TimelineView } from '../../maps/DiagramViews'
 import { GROUP_LABELS, GROUPS } from '../../maps/tree'
+import { UNITS } from '../../maps/when'
 import { Link, useNavigate, useParams } from '../../nav'
 import { formCss as css, Field, FormError } from '../../ui/forms'
 import { Notice, Skeleton } from '../../ui/parts'
@@ -240,7 +242,7 @@ function Draft(props: {
     title: open?.title ?? '',
     description: open?.description ?? '',
     taxonomyId: open?.taxonomyId ?? '',
-    body: open?.body ?? { nodes: [], edges: [], events: [] },
+    body: open?.body ?? { nodes: [], edges: [], events: [], unit: 'ANO' as const },
   })
   const [form, setForm] = useState(initial)
   // biome-ignore lint/correctness/useExhaustiveDependencies: recarrega quando o servidor devolve a versão
@@ -320,11 +322,7 @@ function Draft(props: {
       {view.kind === 'MAPA' ? (
         <MapEditor body={form.body} setBody={setBody} onFocus={onFocus} />
       ) : (
-        <TimelineEditor
-          events={form.body.events}
-          setEvents={(events) => setBody({ events })}
-          onFocus={onFocus}
-        />
+        <TimelineEditor body={form.body} setBody={setBody} onFocus={onFocus} />
       )}
       {open.problems.length > 0 && (
         <div className={ad.warning} role="status">
@@ -560,11 +558,14 @@ function MapEditor(props: {
 }
 
 function TimelineEditor(props: {
-  events: TimelineEvent[]
-  setEvents: (events: TimelineEvent[]) => void
+  body: DiagramBody
+  setBody: (b: Partial<DiagramBody>) => void
   onFocus: (r: QuestionRef) => void
 }) {
-  const { events, setEvents, onFocus } = props
+  const { body, setBody, onFocus } = props
+  const { events, unit } = body
+  const setEvents = (next: TimelineEvent[]) => setBody({ events: next })
+  const last = events.at(-1)
   const set = (i: number, change: Partial<TimelineEvent>) =>
     setEvents(events.map((e, j) => (j === i ? { ...e, ...change } : e)))
   return (
@@ -572,11 +573,34 @@ function TimelineEditor(props: {
       <legend>
         <strong>Eventos</strong> (cada um com fonte e página)
       </legend>
+      <div className={ad.ref}>
+        <label>
+          Conta em
+          <select value={unit} onChange={(e) => setBody({ unit: e.target.value as TimelineUnit })}>
+            <option value="ANO">Anos do calendário</option>
+            <option value="MES">Meses</option>
+            <option value="SEMANA">Semanas</option>
+            <option value="DIA">Dias</option>
+          </select>
+        </label>
+        {unit !== 'ANO' && (
+          <label>
+            A partir de
+            <input
+              className={ad.phrase}
+              value={body.since ?? ''}
+              maxLength={120}
+              placeholder="dia da cirurgia"
+              onChange={(e) => setBody({ since: e.target.value || null })}
+            />
+          </label>
+        )}
+      </div>
       {events.map((event, i) => (
         <div key={event.id || i} className={ad.itemBox}>
           <div className={ad.ref}>
             <label>
-              Ano
+              {UNITS[unit].one}
               <input
                 type="number"
                 value={event.start}
@@ -597,7 +621,7 @@ function TimelineEditor(props: {
                 className={ad.phrase}
                 value={event.label ?? ''}
                 maxLength={60}
-                placeholder="década de 1950"
+                placeholder={unit === 'ANO' ? 'década de 1950' : 'fase inicial'}
                 onChange={(e) => set(i, { label: e.target.value || null })}
               />
             </label>
@@ -649,7 +673,7 @@ function TimelineEditor(props: {
             ...events,
             {
               id: `t${events.length + 1}-${Date.now() % 10000}`,
-              start: new Date().getFullYear(),
+              start: unit === 'ANO' ? new Date().getFullYear() : (last?.end ?? last?.start ?? 0),
               title: '',
               milestone: false,
               refs: [],

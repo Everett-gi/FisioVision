@@ -32,7 +32,10 @@ data class MapEdge(
     val refs: List<QuestionRef> = emptyList(),
 )
 
-/** Evento: ano de início (e de fim, se for período), rótulo da data como a fonte escreve, e a fonte. */
+/** Em que a linha do tempo conta: ano do calendário, ou tempo desde um ponto de partida ([DiagramBody.since]). */
+enum class TimelineUnit { ANO, MES, SEMANA, DIA }
+
+/** Evento: início (e fim, se for período) na unidade da linha, rótulo da data como a fonte escreve, e a fonte. */
 data class TimelineEvent(
     val id: String = "",
     val start: Int,
@@ -50,6 +53,9 @@ data class DiagramBody(
     val nodes: List<MapNode> = emptyList(),
     val edges: List<MapEdge> = emptyList(),
     val events: List<TimelineEvent> = emptyList(),
+    val unit: TimelineUnit = TimelineUnit.ANO,
+    /** A partir de quando conta, como "dia da cirurgia". Só para unidade que não é o ano do calendário. */
+    val since: String? = null,
 )
 
 data class DiagramDraft(val title: String, val description: String?, val taxonomyId: String?, val body: DiagramBody)
@@ -109,6 +115,7 @@ internal object DiagramRules {
     const val MAX_LABEL = 200
     const val MAX_EDGE_LABEL = 120
     const val MAX_NOTE = 1_000
+    const val MAX_SINCE = 120
     const val MIN_YEAR = -10_000
     const val MAX_YEAR = 3_000
 
@@ -156,6 +163,8 @@ internal object DiagramRules {
                     refs = e.refs.distinct(),
                 )
             }.distinctBy { it.id }.sortedWith(compareBy({ it.start }, { it.end ?: it.start })),
+            unit = body.unit,
+            since = body.since.clean(MAX_SINCE).takeIf { body.unit != TimelineUnit.ANO },
         )
     }
 
@@ -165,6 +174,8 @@ internal object DiagramRules {
 
         DiagramKind.LINHA_DO_TEMPO -> buildList {
             if (body.events.isEmpty()) add("Crie pelo menos um evento.")
+            // "Semana 6" sem dizer de quê leva a erro na clínica.
+            if (body.unit != TimelineUnit.ANO && body.since == null) add("Diga a partir de quando a linha conta.")
             body.events.forEach { e ->
                 val name = e.title.ifBlank { "sem título" }
                 if (e.title.isBlank()) add("Há evento sem título.")
