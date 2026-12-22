@@ -28,6 +28,7 @@ class AuthorizationTest(
         "GET /api/v1/anatomy/models/{id}/{version}.glb",
         "GET /api/v1/auth/options",
         "GET /api/v1/auth/privacy-notice",
+        "GET /api/v1/content/fichas",
         "GET /api/v1/content/fichas/{conceptId}",
         "GET /api/v1/diagrams",
         "GET /api/v1/diagrams/{id}",

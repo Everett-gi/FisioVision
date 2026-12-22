@@ -1,0 +1,490 @@
+# nome em português	nome em inglês no modelo, exato (com "|", as partes viram um conceito só)	região	número do termo na TA2	outros nomes, separados por "|"
+# Articulações e o que a camada de músculos tem além dos termos de termos-pt.tsv. Toda linha tem região: sem ela, o filtro do laboratório esconde a estrutura.
+# O número é o da Terminologia Anatomica (TA2), na lista aberta do Z-Anatomy (fonte `z-anatomy-ta2`); "1772*1" na lista vira 1772. Sem número, fica sem nome em português.
+# O nome é a tradução do projeto. Os outros nomes servem só para a busca e para os links nos textos.
+Ligamento pterigoespinhoso	Pterygospinous ligament	cabeca-e-pescoco	1566	
+Ligamento estilo-hióideo	Stylohyoid ligament	cabeca-e-pescoco	1567	
+Ligamento esfenomandibular	Sphenomandibular ligament	cabeca-e-pescoco	1568	
+Ligamento estilomandibular	Stylomandibular ligament	cabeca-e-pescoco	1569	
+Disco articular da articulação temporomandibular	Articular disc of temporomandibular joint	cabeca-e-pescoco	1623	
+Ligamento temporomandibular lateral	Lateral temporomandibular ligament	cabeca-e-pescoco	1624	
+Ligamento tíreo-hióideo mediano	Median thyrohyoid ligament	cabeca-e-pescoco	1652	
+Ligamento tíreo-hióideo lateral	Lateral thyrohyoid ligament	cabeca-e-pescoco	1653	
+Membrana quadrangular	Quadrangular membrane	cabeca-e-pescoco	1658	
+Ligamento cricotireóideo mediano	Median cricothyroid ligament	cabeca-e-pescoco	1662	
+Ligamento cricofaríngeo	Cricopharyngeal ligament	cabeca-e-pescoco	1669	
+Ligamentos interespinais	Interspinous ligaments	tronco	1674	
+Ligamentos amarelos	Ligamenta flava	tronco	1675	Ligamento amarelo
+Ligamentos intertransversos	Intertransverse ligaments	tronco	1676	
+Ligamento supraespinal	Supraspinous ligament	tronco	1677	
+Ligamento nucal	Nuchal ligament	cabeca-e-pescoco	1678	
+Ligamento longitudinal anterior	Anterior longitudinal ligament	tronco	1679	
+Ligamento longitudinal posterior	Posterior longitudinal ligament	tronco	1680	
+Ligamento intercornual	Intercornual ligament	tronco	1681	
+Sínfise intervertebral entre sacro e cóccix	Intervertebral symphysis-Sacrum-Coccyx	tronco	1688	
+Membrana intercostal externa	External intercostal membrane	tronco	1710	
+Membrana intercostal interna	Internal intercostal membrane	tronco	1711	
+Ligamento radiado da cabeça da costela	Radiate ligament of head of rib	tronco	1722	
+Ligamento intra-articular da cabeça da costela	Intra-articular ligament of head of rib	tronco	1723	
+Ligamento costotransverso	Costotransverse ligament	tronco	1725	
+Ligamento coracoacromial	Coraco-acromial ligament	membros-superiores	1740	
+Ligamento transverso superior da escápula	Superior transverse scapular ligament	membros-superiores	1741	
+Ligamento transverso inferior da escápula	Inferior transverse scapular ligament	membros-superiores	1742	
+Cápsula articular da articulação acromioclavicular	Acromioclavicular joint's capsule	membros-superiores	1744	
+Ligamento acromioclavicular	Acromioclavicular ligament	membros-superiores	1745	
+Disco articular da articulação acromioclavicular	Articular disc of acromioclavicular joint	membros-superiores	1746	
+Ligamento trapezoide	Trapezoid ligament	membros-superiores	1748	
+Ligamento conoide	Conoid ligament	membros-superiores	1749	
+Disco articular da articulação esternoclavicular	Articular disc of sternoclavicular joint	membros-superiores	1751	
+Ligamento esternoclavicular anterior	Anterior sternoclavicular ligament	membros-superiores	1754	
+Ligamento esternoclavicular posterior	Posterior sternoclavicular ligament	membros-superiores	1755	
+Ligamento costoclavicular	Costoclavicular ligament	membros-superiores	1756	
+Ligamento interclavicular	Interclavicular ligament	membros-superiores	1757	
+Membrana interóssea do antebraço	Interosseous membrane of forearm|Interosseus membrane of forearm	membros-superiores	1761	
+Corda oblíqua	Oblique cord	membros-superiores	1762	
+Lábio glenoidal	Glenoid labrum	membros-superiores	1765	Labrum glenoidal
+Ligamento glenoumeral superior	Superior glenohumeral ligament	membros-superiores	1767	
+Ligamento glenoumeral médio	Middle glenohumeral ligament	membros-superiores	1768	
+Ligamento glenoumeral inferior	Inferior glenohumeral ligament	membros-superiores	1769	
+Ligamento coracoumeral	Coracohumeral ligament	membros-superiores	1770	
+Ligamento transverso do úmero	Transverse humeral ligament	membros-superiores	1771	
+Cápsula articular do cotovelo	Articular capsule of elbow joint	membros-superiores	1772	
+Ligamento colateral ulnar do cotovelo	Ulnar collateral ligament	membros-superiores	1776	Ligamento colateral ulnar
+Ligamento colateral radial do cotovelo	Radial collateral ligament	membros-superiores	1777	Ligamento colateral radial
+Ligamento anular do rádio	Annular ligament of radius	membros-superiores	1778	Ligamento anular
+Ligamento quadrado	Quadrate ligament	membros-superiores	1779	
+Disco articular da articulação radioulnar distal	Articular disc of distal radio-ulnar joint	membros-superiores	1782	
+Ligamento radioulnar dorsal	Dorsal radio-ulnar ligament	membros-superiores	1784	
+Ligamento radioulnar palmar	Palmar radio-ulnar ligament	membros-superiores	1785	
+Cápsula articular da articulação radiocarpal	Articular capsule of radiocarpal joint	membros-superiores	1786	
+Ligamento radiocarpal dorsal	Dorsal radiocarpal ligament	membros-superiores	1787	
+Ligamento radioescafocapitato	Radioscaphocapitate ligament	membros-superiores	1789	
+Ligamento radiocapitato	Radiocapitate ligament	membros-superiores	1790	
+Ligamento ulnocarpal dorsal	Dorsal ulnocarpal ligament	membros-superiores	1794	
+Ligamento ulnocapitato	Ulnocapitate ligament	membros-superiores	1796	
+Ligamento ulnolunar	Ulnolunate ligament	membros-superiores	1797	
+Ligamento ulnotriquetral	Ulnotriquetral ligament	membros-superiores	1798	
+Ligamento ulnopisiforme	Ulnopisiform ligament	membros-superiores	1799	
+Ligamento colateral ulnar do carpo	Ulnar collateral ligament of wrist joint	membros-superiores	1800	
+Ligamento colateral radial do carpo	Radial collateral ligament of wrist joint	membros-superiores	1801	
+Ligamento radiado do carpo	Radiate carpal ligament	membros-superiores	1805	
+Ligamentos intercarpais dorsais	Dorsal intercarpal ligaments	membros-superiores	1806	
+Ligamento escafotriquetral dorsal	Dorsal scaphotriquetral ligament	membros-superiores	1807	
+Ligamento escafotrapeziotrapezoidal	Scaphotrapeziotrapezoidal ligament	membros-superiores	1809	
+Ligamento escafocapitato	Scaphocapitate ligament	membros-superiores	1810	
+Ligamento escafotriquetral palmar	Palmar scaphotriquetral ligament	membros-superiores	1811	
+Ligamento triquetrocapitato	Triquetrocapitate ligament	membros-superiores	1812	
+Ligamento triquetro-hamato	Triquetrohamate ligament	membros-superiores	1813	
+Ligamento pisotriquetral	Pisotriquetral ligament	membros-superiores	1814	
+Ligamento capitato-hamato palmar	Palmar capitohamate ligament	membros-superiores	1815	
+Ligamento trapezoideocapitato palmar	Palmar trapezoideocapitate ligament	membros-superiores	1816	
+Ligamento lunotriquetral palmar	Palmar lunotriquetral ligament	membros-superiores	1817	
+Ligamento escafolunar interósseo	Scapholunate interosseus ligament	membros-superiores	1819	
+Ligamento trapeziotrapezoidal interósseo	Trapeziotrapezoidal interosseus ligament	membros-superiores	1820	
+Ligamento capitato-hamato interósseo	Capitohamate interosseus ligament	membros-superiores	1821	
+Ligamento trapezoideocapitato interósseo	Trapezoideocapitate interosseus ligament	membros-superiores	1822	
+Ligamento lunotriquetral interósseo	Lunotriquetral interosseus ligament	membros-superiores	1823	
+Ligamento piso-hamato	Pisohamate ligament	membros-superiores	1825	
+Ligamento pisometacarpal	Pisometacarpal ligament	membros-superiores	1826	
+Ligamentos carpometacarpais dorsais	Dorsal carpometacarpal ligaments	membros-superiores	1828	
+Ligamentos carpometacarpais palmares	Palmar carpometacarpal ligaments	membros-superiores	1829	
+Ligamentos metacarpais dorsais	Dorsal metacarpal ligaments	membros-superiores	1832	
+Ligamentos metacarpais palmares	Palmar metacarpal ligaments	membros-superiores	1833	
+Ligamentos metacarpais interósseos	Interosseus metacarpal ligaments	membros-superiores	1834	
+Cápsulas articulares das articulações metacarpofalângicas	Articular capsules of metacarpophalangeal joints	membros-superiores	1835	
+Ligamentos colaterais metacarpofalângicos	Collateral metacarpophalangeal ligaments	membros-superiores	1836	
+Ligamento metacarpal transverso profundo	Deep transverse metacarpal ligament	membros-superiores	1838	
+Ligamentos colaterais interfalângicos da mão	Collateral interphalangeal ligaments of hand	membros-superiores	1843	
+Ligamentos interfalângicos palmares	Palmar interphalangeal ligaments	membros-superiores	1844	
+Membrana obturatória	Obturator membrane	membros-inferiores	1848	
+Ligamento sacrotuberal	Sacrotuberous ligament	membros-inferiores	1850	
+Ligamento sacroespinal	Sacrospinous ligament	membros-inferiores	1852	
+Ligamento iliolombar	Iliolumbar ligament	membros-inferiores	1853	
+Sínfise púbica	Pubic symphysis	membros-inferiores	1855	
+Disco interpúbico	Interpubic disc	membros-inferiores	1856	
+Ligamento púbico superior	Superior pubic ligament	membros-inferiores	1857	
+Ligamento púbico inferior	Inferior pubic ligament	membros-inferiores	1858	
+Cartilagem trirradiada	Triradiate cartilage	membros-inferiores	1859	
+Ligamento sacroilíaco anterior	Anterior sacro-iliac ligament	membros-inferiores	1862	
+Ligamento sacroilíaco interósseo	Interosseous sacro-iliac ligament	membros-inferiores	1863	
+Ligamento sacroilíaco posterior	Posterior sacro-iliac ligament	membros-inferiores	1864	
+Membrana interóssea da perna	Interosseous membrane of leg	membros-inferiores	1867	
+Ligamento tibiofibular anterior	Anterior tibiofibular ligament	membros-inferiores	1869	
+Ligamento tibiofibular posterior	Posterior tibiofibular ligament	membros-inferiores	1870	
+Ligamento tibiofibular transverso	Transverse tibiofibular ligament	membros-inferiores	1871	
+Zona orbicular	Zona orbicularis	membros-inferiores	1874	
+Ligamento iliofemoral	Descending part of iliofemoral ligament|Transverse part of iliofemoral ligament	membros-inferiores	1875	
+Ligamento isquiofemoral	Ischiofemoral ligament	membros-inferiores	1878	
+Ligamento pubofemoral	Pubofemoral ligament	membros-inferiores	1879	
+Lábio do acetábulo	Acetabular labrum	membros-inferiores	1880	Lábio acetabular|Labrum acetabular
+Ligamento transverso do acetábulo	Transverse acetabular ligament	membros-inferiores	1881	
+Ligamento da cabeça do fêmur	Ligament of head of femur	membros-inferiores	1882	
+Cápsula articular do joelho	Articular capsule of knee joint	membros-inferiores	1883	
+Menisco lateral	Lateral meniscus	membros-inferiores	1885	
+Menisco medial	Medial meniscus	membros-inferiores	1888	
+Ligamento transverso do joelho	Transverse ligament of knee	membros-inferiores	1889	
+Ligamento cruzado anterior	Anterior cruciate ligament	membros-inferiores	1890	
+Ligamento cruzado posterior	Posterior cruciate ligament	membros-inferiores	1891	
+Ligamento colateral fibular	Fibular collateral ligament	membros-inferiores	1895	Ligamento colateral lateral
+Ligamento colateral tibial	Deep part of tibial collateral ligament|Superficial part of tibial collateral ligament	membros-inferiores	1896	Ligamento colateral medial
+Ligamento poplíteo oblíquo	Oblique popliteal ligament	membros-inferiores	1899	
+Ligamento poplíteo arqueado	Arcuate ligament	membros-inferiores	1900	
+Ligamento meniscopatelar	Meniscopatellar ligament	membros-inferiores	1904	
+Ligamento popliteofibular	Popliteofibular ligament	membros-inferiores	1906	
+Corpo adiposo infrapatelar	Infrapatellar fat pad	membros-inferiores	1908	Coxim adiposo infrapatelar
+Cápsula articular da articulação tibiofibular superior	Articular capsule of superior tibiofibular head	membros-inferiores	1909	
+Ligamento anterior da cabeça da fíbula	Anterior ligament of fibular head	membros-inferiores	1910	
+Ligamento posterior da cabeça da fíbula	Posterior ligament of fibular head	membros-inferiores	1911	
+Ligamento colateral medial do tornozelo	Posterior tibitalar ligament|Tibiocalcaneal ligament|Tibionavicular ligament	membros-inferiores	1913	Ligamento deltoide
+Ligamento talofibular anterior	Anterior talofibular ligament	membros-inferiores	1919	
+Ligamento talofibular posterior	Posterior talofibular ligament	membros-inferiores	1920	
+Ligamento calcaneofibular	Calcaneofibular ligament	membros-inferiores	1921	
+Ligamento talocalcâneo lateral	Lateral talocalcaneal ligament	membros-inferiores	1925	
+Ligamento talocalcâneo medial	Medial talocalcaneal ligament	membros-inferiores	1926	
+Ligamento talocalcâneo posterior	Posterior talocalcaneal ligament	membros-inferiores	1927	
+Ligamento talocalcâneo interósseo	Talocalcaneal interosseus ligament	membros-inferiores	1928	
+Ligamento talocalcâneo anterior	Anterior talocalcaneal ligament	membros-inferiores	1929	
+Ligamento calcaneonavicular	Calcaneonavicular ligament	membros-inferiores	1932	
+Ligamento calcaneocuboide	Calcaneocuboid ligament	membros-inferiores	1933	
+Ligamento plantar longo	Long plantar ligament	membros-inferiores	1934	
+Ligamento talonavicular	Talonavicular ligament	membros-inferiores	1936	
+Ligamento calcaneonavicular plantar	Plantar calcaneonavivular ligament	membros-inferiores	1937	Ligamento mola
+Ligamento calcaneocuboide dorsal	Dorsal calcaneocuboid ligament	membros-inferiores	1939	
+Ligamento calcaneocuboide plantar	Plantar calcaneocuboid ligament	membros-inferiores	1940	
+Ligamentos cuneonaviculares dorsais	Dorsal cuneonavicular ligaments	membros-inferiores	1942	
+Ligamentos cuneonaviculares plantares	Plantar cuneonavicular ligaments	membros-inferiores	1943	
+Ligamento cuneocuboide interósseo	Cuneocuboid interosseus ligament	membros-inferiores	1945	
+Ligamento cuneocuboide dorsal	Dorsal cuneocuboid ligament	membros-inferiores	1946	
+Ligamento cuneocuboide plantar	Plantar cuneocuboid ligament	membros-inferiores	1947	
+Ligamento cuboideonavicular dorsal	Dorsal cuboidonavicular ligament	membros-inferiores	1949	
+Ligamento cuboideonavicular plantar	Plantar cuboidonavicular ligament	membros-inferiores	1950	
+Ligamentos intercuneiformes interósseos	Intercuneiform interosseus ligaments	membros-inferiores	1952	
+Ligamentos intercuneiformes dorsais	Dorsal intercuneiform ligaments	membros-inferiores	1953	
+Ligamentos intercuneiformes plantares	Plantar intercuneiform ligaments	membros-inferiores	1954	
+Ligamentos tarsometatarsais dorsais	Dorsal tarsometatarsal ligaments	membros-inferiores	1956	
+Ligamentos tarsometatarsais plantares	Plantar tarsometatarsal ligaments	membros-inferiores	1957	
+Ligamentos cuneometatarsais interósseos	Cuneometatarsal interosseus ligaments	membros-inferiores	1958	
+Ligamentos metatarsais interósseos	Metatarsal interosseus ligaments	membros-inferiores	1960	
+Ligamentos metatarsais dorsais	Dorsal metatarsal ligaments	membros-inferiores	1961	
+Ligamentos metatarsais plantares	Plantar metatarsal ligaments	membros-inferiores	1962	
+Ligamento intersesamoide	Intersesamoid ligament	membros-inferiores	1963	
+Ligamentos colaterais metatarsofalângicos	Collateral metatarsophalangeal ligaments	membros-inferiores	1965	
+Ligamentos metatarsofalângicos plantares	Plantar metatarsophalangeal ligaments	membros-inferiores	1966	
+Ligamento metatarsal transverso profundo	Deep transverse metatarsal ligament	membros-inferiores	1967	
+Ligamentos colaterais interfalângicos do pé	Collateral interphalangeal ligaments of foot	membros-inferiores	1972	
+Ligamentos interfalângicos plantares	Plantar interphalangeal ligaments	membros-inferiores	1973	
+Cápsula articular da articulação glenoumeral	Articular capsule of glenohumeral joint	membros-superiores	7138	
+Cápsulas articulares das articulações metatarsofalângicas	Articular capsules of metatarsophalangeal joints*	membros-inferiores	7139	
+Cápsulas articulares das articulações interfalângicas proximais da mão	Articular capsules of proximal interphalangeal joints	membros-superiores	7140	
+Cápsulas articulares das articulações interfalângicas distais da mão	Articular capsules of distal interphalangeal joints	membros-superiores	7141	
+Cápsula articular da articulação do quadril	Articular capsule of hip joint	membros-inferiores	7142	
+Cápsula articular da articulação interfalângica do hálux	Articular capsule of interphalangeal joint of great toe	membros-inferiores	7143	
+Cápsulas articulares das articulações interfalângicas distais do pé	Articular capsules of distal interphalangeal joints of foot	membros-inferiores	7144	
+Cápsulas articulares das articulações interfalângicas proximais do pé	Articular capsules of proximal interphalangeal joints of foot	membros-inferiores	7145	
+Ligamento meniscotibial anterior do menisco lateral	Anterior meniscotibial ligament (Lateral meniscus)	membros-inferiores	7146	
+Ligamento meniscotibial anterior do menisco medial	Anterior meniscotibial ligament (Medial meniscus)	membros-inferiores	7147	
+Ligamento meniscotibial posterior do menisco lateral	Posterior meniscotibial ligament (Lateral meniscus)	membros-inferiores	7148	
+Ligamento meniscotibial posterior do menisco medial	Posterior meniscotibial ligament (Medial meniscus)	membros-inferiores	7149	
+Cápsula articular da articulação temporomandibular	Articular capsule of temporomandibular joint	cabeca-e-pescoco	7151	
+Cápsula articular da articulação esternoclavicular	Articular capsule of sternoclavicular joint*	membros-superiores	7153	
+Disco intervertebral C2-C3	Intervertebral disc C2-C3	cabeca-e-pescoco	7154	
+Disco intervertebral C3-C4	Intervertebral disc C3-C4	cabeca-e-pescoco	7155	
+Disco intervertebral C4-C5	Intervertebral disc C4-C5	cabeca-e-pescoco	7156	
+Disco intervertebral C5-C6	Intervertebral disc C5-C6	cabeca-e-pescoco	7157	
+Disco intervertebral C6-C7	Intervertebral disc C6-C7	cabeca-e-pescoco	7158	
+Disco intervertebral C7-T1	Intervertebral disc C7-T1	cabeca-e-pescoco	7159	
+Disco intervertebral L1-L2	Intervertebral disc L1-L2	tronco	7160	
+Disco intervertebral L2-L3	Intervertebral disc L2-L3	tronco	7161	
+Disco intervertebral L3-L4	Intervertebral disc L3-L4	tronco	7162	
+Disco intervertebral L4-L5	Intervertebral disc L4-L5	tronco	7163	
+Disco intervertebral L5-S1	Intervertebral disc L5-S1	tronco	7164	
+Disco intervertebral T1-T2	Intervertebral disc T1-T2	tronco	7165	
+Disco intervertebral T2-T3	Intervertebral disc T2-T3	tronco	7166	
+Disco intervertebral T3-T4	Intervertebral disc T3-T4	tronco	7167	
+Disco intervertebral T4-T5	Intervertebral disc T4-T5	tronco	7168	
+Disco intervertebral T5-T6	Intervertebral disc T5-T6	tronco	7169	
+Disco intervertebral T6-T7	Intervertebral disc T6-T7	tronco	7170	
+Disco intervertebral T7-T8	Intervertebral disc T7-T8	tronco	7171	
+Disco intervertebral T8-T9	Intervertebral disc T8-T9	tronco	7172	
+Disco intervertebral T9-T10	Intervertebral disc T9-T10	tronco	7173	
+Disco intervertebral T10-T11	Intervertebral disc T10-T11	tronco	7174	
+Disco intervertebral T11-T12	Intervertebral disc T11-T12	tronco	7175	
+Disco intervertebral T12-L1	Intervertebral disc T12-L1	tronco	7176	
+Núcleo pulposo C2-C3	Nucleus pulposus-C2-C3	cabeca-e-pescoco	7178	
+Núcleo pulposo C3-C4	Nucleus pulposus-C3-C4	cabeca-e-pescoco	7179	
+Núcleo pulposo C4-C5	Nucleus pulposus-C4-C5	cabeca-e-pescoco	7180	
+Núcleo pulposo C5-C6	Nucleus pulposus-C5-C6	cabeca-e-pescoco	7181	
+Núcleo pulposo C6-C7	Nucleus pulposus-C6-C7	cabeca-e-pescoco	7182	
+Núcleo pulposo C7-T1	Nucleus pulposus-C7-T1	cabeca-e-pescoco	7183	
+Núcleo pulposo L1-L2	Nucleus pulposus-L1-L2	tronco	7184	
+Núcleo pulposo L2-L3	Nucleus pulposus-L2-L3	tronco	7185	
+Núcleo pulposo L3-L4	Nucleus pulposus-L3-L4	tronco	7186	
+Núcleo pulposo L4-L5	Nucleus pulposus-L4-L5	tronco	7187	
+Núcleo pulposo L5-S1	Nucleus pulposus-L5-S1	tronco	7188	
+Núcleo pulposo T1-T2	Nucleus pulposus-T1-T2	tronco	7189	
+Núcleo pulposo T2-T3	Nucleus pulposus-T2-T3	tronco	7190	
+Núcleo pulposo T3-T4	Nucleus pulposus-T3-T4	tronco	7191	
+Núcleo pulposo T4-T5	Nucleus pulposus-T4-T5	tronco	7192	
+Núcleo pulposo T5-T6	Nucleus pulposus-T5-T6	tronco	7193	
+Núcleo pulposo T6-T7	Nucleus pulposus-T6-T7	tronco	7194	
+Núcleo pulposo T7-T8	Nucleus pulposus-T7-T8	tronco	7195	
+Núcleo pulposo T8-T9	Nucleus pulposus-T8-T9	tronco	7196	
+Núcleo pulposo T9-T10	Nucleus pulposus-T9-T10	tronco	7197	
+Núcleo pulposo T10-T11	Nucleus pulposus-T10-T11	tronco	7198	
+Núcleo pulposo T11-T12	Nucleus pulposus-T11-T12	tronco	7199	
+Núcleo pulposo T12-L1	Nucleus pulposus-T12-L1	tronco	7200	
+	Frenula capsulae	membros-inferiores		
+Reto superior do olho	Superior rectus muscle	cabeca-e-pescoco	2042	
+Reto inferior do olho	Inferior rectus muscle	cabeca-e-pescoco	2043	
+Reto medial do olho	Medial rectus muscle	cabeca-e-pescoco	2044	
+Reto lateral do olho	Lateral rectus muscle	cabeca-e-pescoco	2045	
+Anel tendíneo comum	Common tendinous ring	cabeca-e-pescoco	2047	
+Oblíquo superior do olho	Superior oblique muscle	cabeca-e-pescoco	2048	
+Tróclea do oblíquo superior do olho	Trochlea of superior oblique muscle	cabeca-e-pescoco	2049	
+Oblíquo inferior do olho	Inferior oblique muscle	cabeca-e-pescoco	2051	
+Levantador da pálpebra superior	Levator palpebrae superioris	cabeca-e-pescoco	2052	
+Músculo frontal	Frontalis muscle	cabeca-e-pescoco	2056	
+Músculo occipital	Occipitalis muscle	cabeca-e-pescoco	2057	
+Temporoparietal	Temporoparietalis muscle	cabeca-e-pescoco	2058	
+Aponeurose epicraniana	Epicranial aponeurosis	cabeca-e-pescoco	2059	
+Prócero	Procerus muscle	cabeca-e-pescoco	2061	
+Músculo nasal	Nasalis muscle	cabeca-e-pescoco	2062	
+Abaixador do septo nasal	Depressor septi nasi	cabeca-e-pescoco	2065	
+Corrugador do supercílio	Corrugator supercilii	cabeca-e-pescoco	2071	
+Abaixador do ângulo da boca	Depressor anguli oris	cabeca-e-pescoco	2076	
+Risório	Risorius muscle	cabeca-e-pescoco	2078	
+Levantador do lábio superior	Levator labii superioris	cabeca-e-pescoco	2081	
+Levantador do lábio superior e da asa do nariz	Levator nasolabialis	cabeca-e-pescoco	2082	
+Abaixador do lábio inferior	Depressor labii inferioris	cabeca-e-pescoco	2083	
+Levantador do ângulo da boca	Levator anguli oris	cabeca-e-pescoco	2084	
+Mentual	Mentalis muscle	cabeca-e-pescoco	2087	
+Genioglosso	Genioglossus muscle	cabeca-e-pescoco	2117	
+Hioglosso	Hyoglossus muscle	cabeca-e-pescoco	2118	
+Palatofaríngeo	Palatopharyngeus muscle	cabeca-e-pescoco	2132	
+Fáscia massetérica	Masseteric fascia	cabeca-e-pescoco	2136	
+Lâmina superficial da fáscia temporal	Superficial layer of temporal fascia	cabeca-e-pescoco	2139	
+Longo do pescoço	Longus cervicis muscle	cabeca-e-pescoco	2148	
+Longo da cabeça	Longus capitis muscle	cabeca-e-pescoco	2149	
+Reto anterior da cabeça	Rectus anterior capitis muscle	cabeca-e-pescoco	2150	
+Reto lateral da cabeça	Rectus lateralis capitis muscle	cabeca-e-pescoco	2151	
+Escaleno anterior	Scalenus anterior muscle	cabeca-e-pescoco	2152	
+Escaleno médio	Scalenus medius muscle	cabeca-e-pescoco	2153	
+Escaleno posterior	Scalenus posterior muscle	cabeca-e-pescoco	2154	
+Ventre anterior do digástrico	Anterior belly of digastric muscle	cabeca-e-pescoco	2161	
+Tendão intermédio do digástrico	Intermediate tendon of digastric muscle	cabeca-e-pescoco	2162	
+Ventre posterior do digástrico	Posterior belly of digastric muscle	cabeca-e-pescoco	2163	
+Estilo-hióideo	Stylohyoid muscle	cabeca-e-pescoco	2164	
+Milo-hióideo	Mylohyoid muscle	cabeca-e-pescoco	2165	
+Gênio-hióideo	Geniohyoid muscle	cabeca-e-pescoco	2166	
+Esterno-hióideo	Sternohyoid muscle	cabeca-e-pescoco	2168	
+Omo-hióideo	Omohyoid muscle	cabeca-e-pescoco	2169	
+Esternotireóideo	Sternothyroid muscle	cabeca-e-pescoco	2173	
+Tíreo-hióideo	Thyrohyoid muscle	cabeca-e-pescoco	2174	
+Constritor superior da faringe	Superior pharyngeal constrictor	cabeca-e-pescoco	2179	
+Constritor médio da faringe	Middle pharyngeal constrictor	cabeca-e-pescoco	2184	
+Constritor inferior da faringe	Inferior pharyngeal constrictor	cabeca-e-pescoco	2187	
+Estilofaríngeo	Stylopharyngeus muscle	cabeca-e-pescoco	2190	
+Parte reta do cricotireóideo	Straight part of cricothyroid muscle	cabeca-e-pescoco	2194	
+Parte oblíqua do cricotireóideo	Oblique part of cricothyroid muscle	cabeca-e-pescoco	2195	
+Cricoaritenóideo posterior	Posterior crico-arytenoid muscle	cabeca-e-pescoco	2196	
+Cricoaritenóideo lateral	Lateral crico-arytenoid muscle	cabeca-e-pescoco	2198	
+Parte externa do tireoaritenóideo	External part of thyro-arytenoid muscle	cabeca-e-pescoco	2200	
+Parte tireoepiglótica do tireoaritenóideo	Thyro-epiglottic part of thyro-arytenoid muscle	cabeca-e-pescoco	2201	
+Parte ariepiglótica do aritenóideo oblíquo	Ary-epiglottic part of oblique arytenoid muscle	cabeca-e-pescoco	2204	
+Aritenóideo transverso	Transverse arytenoid muscle	cabeca-e-pescoco	2205	
+Lâmina superficial da fáscia cervical	Superficial investing cervical fascia	cabeca-e-pescoco	2207	
+Serrátil posterior inferior	Serratus posterior inferior muscle	tronco	2235	
+Serrátil posterior superior	Serratus posterior superior muscle	tronco	2236	
+Partes dorsais dos intertransversários laterais do lombo	Dorsal parts of lateral intertransversarii lumborum muscles	tronco	2240	
+Partes ventrais dos intertransversários laterais do lombo	Ventral parts of lateral intertransversarii lumborum muscles	tronco	2241	
+Lâmina posterior da fáscia toracolombar	Posterior layer of thoracolumbar fascia	tronco	2243	
+Lâmina média da fáscia toracolombar	Middle layer of thoracolumbar fascia	tronco	2245	
+Lâmina anterior da fáscia toracolombar	Anterior layer of thoracolumbar fascia	tronco	2246	
+Reto posterior maior da cabeça	Rectus posterior major capitis muscle	cabeca-e-pescoco	2249	
+Reto posterior menor da cabeça	Rectus posterior minor capitis muscle	cabeca-e-pescoco	2250	
+Oblíquo superior da cabeça	Obliquus superior capitis muscle	cabeca-e-pescoco	2251	
+Oblíquo inferior da cabeça	Obliquus inferior capitis muscle	cabeca-e-pescoco	2252	
+Iliocostal do lombo	Iliocostalis lumborum muscle	tronco	2258	
+Iliocostal do tórax	Iliocostalis thoracis muscle	tronco	2260	
+Iliocostal do pescoço	Iliocostalis colli muscle	cabeca-e-pescoco	2261	
+Longuíssimo do tórax	Longissimus thoracis muscle	tronco	2263	
+Longuíssimo do pescoço	Longissimus colli muscle	cabeca-e-pescoco	2265	
+Longuíssimo da cabeça	Longissimus capitis muscle	cabeca-e-pescoco	2266	
+Espinal do tórax	Spinalis thoracis muscle	tronco	2268	
+Espinal do pescoço	Spinalis colli muscle	cabeca-e-pescoco	2269	
+Espinal da cabeça	Spinalis capitis muscle	cabeca-e-pescoco	2270	
+Esplênio da cabeça	Splenius capitis muscle	cabeca-e-pescoco	2273	
+Esplênio do pescoço	Splenius colli muscle	cabeca-e-pescoco	2274	
+Multífido do lombo	Multifidus lumborum muscle	tronco	2277	
+Multífido do tórax	Multifidus thoracis muscle	tronco	2278	
+Multífido do pescoço	Multifidus colli muscle	cabeca-e-pescoco	2279	
+Semiespinal do tórax	Semispinalis thoracis muscle	tronco	2281	
+Semiespinal do pescoço	Semispinalis colli muscle	cabeca-e-pescoco	2282	
+Rotadores	Rotatores	tronco	2284	
+Interespinais do lombo	Interspinales lumborum muscles	tronco	2291	
+Interespinais do tórax	Interspinales thoracis muscles	tronco	2292	
+Interespinais do pescoço	Interspinales colli muscles	cabeca-e-pescoco	2293	
+Levantadores longos das costelas	Levatores longi costarum	tronco	2309	
+Levantadores curtos das costelas	Levatores breves costarum	tronco	2310	
+Intercostais íntimos	Innermost intercostal muscles	tronco	2313	
+Transverso do tórax	Transversus thoracis muscle	tronco	2315	
+Fáscia peitoral	Pectoral fascia	tronco	2317	
+Fáscia clavipeitoral	Clavipectoral fascia	tronco	2318	
+Piramidal do abdome	Pyramidalis muscle	tronco	2363	
+Ligamento inguinal	Inguinal ligament	tronco	2365	
+Linha alba	Linea alba	tronco	2377	
+Quadrado do lombo	Quadratus lumborum muscle	tronco	2382	
+Fáscia de revestimento do abdome	Investing abdominal fascia	tronco	2384	
+Fáscia do iliopsoas	Iliopsoas fascia	tronco	2386	
+Fáscia transversal	Transversalis fascia	tronco	2389	
+Fáscia diafragmática	Diaphragmatic fascia	tronco	2394	
+Iliococcígeo	Iliococcygeus muscle	tronco	2404	
+Pubococcígeo	Pubococcygeus muscle	tronco	2405	
+Puboanal	Pubo-analis muscle	tronco	2406	
+Coccígeo	Coccygeus muscle	tronco	2412	
+Esfíncter externo do ânus	External anal sphincter	tronco	2426	
+Arco tendíneo do levantador do ânus	Tendinous arch of levator ani	tronco	2434	
+Fáscia do piriforme	Piriformis fascia	tronco	2437	
+Redondo maior	Teres major muscle	membros-superiores	2462	
+Coracobraquial	Coracobrachialis muscle	membros-superiores	2468	
+Palmar longo	Palmaris longus muscle	membros-superiores	2482	
+Flexor profundo dos dedos	Flexor digitorum profundus	membros-superiores	2491	
+Pronador quadrado	Pronator quadratus	membros-superiores	2493	
+Braquiorradial	Brachioradialis muscle	membros-superiores	2496	
+Extensor do dedo mínimo	Extensor digiti minimi	membros-superiores	2506	
+Ancôneo	Anconeus muscle	membros-superiores	2510	
+Extensor do indicador	Extensor indicis	membros-superiores	2515	
+Extensor longo do polegar	Extensor pollicis longus	membros-superiores	2516	
+Abdutor longo do polegar	Abductor pollicis longus	membros-superiores	2517	
+Extensor curto do polegar	Extensor pollicis brevis	membros-superiores	2518	
+Abdutor curto do polegar	Abductor pollicis brevis	membros-superiores	2521	
+Cabeça superficial do flexor curto do polegar	Superficial head of flexor pollicis brevis	membros-superiores	2523	
+Cabeça profunda do flexor curto do polegar	Deep head of flexor pollicis brevis	membros-superiores	2524	
+Oponente do polegar	Opponens pollicis muscle	membros-superiores	2525	
+Cabeça oblíqua do adutor do polegar	Oblique head of adductor pollicis	membros-superiores	2527	
+Cabeça transversa do adutor do polegar	Transverse head of adductor pollicis	membros-superiores	2528	
+Abdutor do dedo mínimo da mão	Abductor digiti minimi of hand	membros-superiores	2529	
+Flexor curto do dedo mínimo da mão	Flexor digiti minimi of hand	membros-superiores	2530	
+Oponente do dedo mínimo da mão	Opponens digiti minimi muscle of hand	membros-superiores	2531	
+Lumbricais da mão	Lumbrical muscles of hand	membros-superiores	2532	
+Interósseos dorsais da mão	Dorsal interossei muscles of hand	membros-superiores	2533	
+Interósseos palmares	Palmar interossei muscles	membros-superiores	2534	
+Fáscia do deltoide	Deltoid fascia	membros-superiores	2540	
+Fáscia do braço	Brachial fascia	membros-superiores	2541	
+Septo intermuscular medial do braço	Medial intermuscular septum of arm	membros-superiores	2542	
+Septo intermuscular lateral do braço	Lateral intermuscular septum of arm	membros-superiores	2543	
+Fáscia do antebraço	Antebrachial fascia	membros-superiores	2544	
+Retináculo dos extensores do punho	Extensor retinaculum of wrist	membros-superiores	2546	
+Fáscia dorsal da mão	Dorsal fascia of hand	membros-superiores	2547	
+Ligamento metacarpal transverso superficial	Superficial transverse metacarpal ligament	membros-superiores	2548	
+Aponeurose palmar	Palmar aponeurosis	membros-superiores	2549	Fáscia palmar
+Retináculo dos flexores do punho	Flexor retinaculum of wrist	membros-superiores	2550	Ligamento transverso do carpo
+Bolsa subtendínea do trapézio	Subtendinous bursa of trapezius muscle	membros-superiores	2555	
+Bolsa subcutânea do acrômio	Subcutaneous acromial bursa	membros-superiores	2556	
+Bolsa subacromial	Subacromial bursa	membros-superiores	2557	
+Bolsa subdeltoide	Subdeltoid bursa	membros-superiores	2558	
+Bolsa do coracobraquial	Coracobrachial bursa	membros-superiores	2559	
+Bolsa subtendínea do infraespinal	Subtendinous bursa of infraspinatus muscle	membros-superiores	2560	
+Bolsa subtendínea do redondo maior	Subtendinous bursa of teres major muscle	membros-superiores	2562	
+Bolsa subtendínea do tríceps braquial	Subtendinous bursa of triceps brachii muscle	membros-superiores	2566	
+Bolsa bicipitoradial	Bicipitoradial bursa	membros-superiores	2567	
+Bainha do tendão intertubercular	Intertubercular tendon sheath	membros-superiores	2570	
+Bainha do tendão do flexor longo do polegar	Tendon sheath of flexor pollicis longus	membros-superiores	2573	
+Bainha do tendão do flexor radial do carpo	Tendon sheath of flexor carpi radialis	membros-superiores	2574	
+Bainha comum dos tendões dos flexores	Common flexor tendon sheath	membros-superiores	2575	
+Bainha dos tendões do abdutor longo e do extensor curto do polegar	Tendon sheath - abd. pollicis longus - ext. pollicis brevis	membros-superiores	2577	
+Bainha dos tendões dos extensores radiais do carpo	Tendon sheath of extensors carpi radialis	membros-superiores	2578	
+Bainha do tendão do extensor do dedo mínimo	Tendon sheath of extensor digiti minimi manus	membros-superiores	2579	
+Bainha do tendão do extensor longo do polegar	Tendon sheath of extensor pollicis longus	membros-superiores	2580	
+Bainha dos tendões do extensor dos dedos e do extensor do indicador	Tendon sheath of extensor digitorum and extensor indicis	membros-superiores	2581	
+Bainha do tendão do extensor ulnar do carpo	Tendon sheath of extensor carpi ulnaris	membros-superiores	2582	
+Parte cruciforme da bainha fibrosa dos dedos da mão	Cruciform part of fibrous sheath of digit of hand	membros-superiores	2586	
+Bainhas sinoviais dos dedos da mão	Synovial sheaths of digits of hand	membros-superiores	2587	
+Tensor da fáscia lata	Tensor fasciae latae	membros-inferiores	2602	
+Obturador interno	Obturator internus	membros-inferiores	2605	
+Gêmeo superior	Superior gemellus muscle	membros-inferiores	2606	Gemelo superior
+Gêmeo inferior	Inferior gemellus muscle	membros-inferiores	2607	Gemelo inferior
+Quadrado femoral	Quadratus femoris muscle	membros-inferiores	2608	
+Retináculo patelar medial	Medial patellar retinaculum	membros-inferiores	2623	
+Retináculo patelar lateral	Lateral patellar retinaculum	membros-inferiores	2624	
+Adutor mínimo	Adductor minimus	membros-inferiores	2632	
+Obturador externo	Obturator externus	membros-inferiores	2636	
+Extensor longo dos dedos	Extensor digitorum longus	membros-inferiores	2645	
+Tendão do extensor longo dos dedos	Extensor digitorum longus-tendon	membros-inferiores	2645	
+Fibular terceiro	Fibularis tertius muscle	membros-inferiores	2649	Terceiro fibular
+Extensor longo do hálux	Extensor hallucis longus	membros-inferiores	2650	
+Tendão calcâneo	Calcaneal tendon	membros-inferiores	2662	Tendão de Aquiles
+Flexor longo dos dedos	Flexor digitorum longus	membros-inferiores	2667	
+Flexor longo do hálux	Flexor hallucis longus	membros-inferiores	2668	
+Extensor curto do hálux	Extensor hallucis brevis	membros-inferiores	2670	
+Extensor curto dos dedos	Extensor digitorum brevis	membros-inferiores	2671	
+Abdutor do hálux	Abductor hallucis	membros-inferiores	2672	
+Cabeça medial do flexor curto do hálux	Medial head of flexor hallucis brevis	membros-inferiores	2674	
+Cabeça lateral do flexor curto do hálux	Lateral head of flexor hallucis brevis	membros-inferiores	2675	
+Cabeça oblíqua do adutor do hálux	Oblique head of adductor hallucis	membros-inferiores	2677	
+Cabeça transversa do adutor do hálux	Transverse head of adductor hallucis	membros-inferiores	2678	
+Abdutor do dedo mínimo do pé	Abductor digiti minimi of foot	membros-inferiores	2679	
+Oponente do dedo mínimo do pé	Opponens digiti minimi muscle of foot	membros-inferiores	2681	
+Flexor curto do dedo mínimo do pé	Flexor digiti minimi of foot	membros-inferiores	2682	
+Flexor curto dos dedos	Flexor digitorum brevis	membros-inferiores	2683	
+Quadrado plantar	Quadratus plantae muscle	membros-inferiores	2684	
+Lumbricais do pé	Lumbrical muscles of foot	membros-inferiores	2685	
+Interósseos dorsais do pé	Dorsal interossei muscles of foot	membros-inferiores	2686	
+Interósseos plantares	Plantar interossei muscles	membros-inferiores	2687	
+Fáscia lata	Fascia lata	membros-inferiores	2689	
+Trato iliotibial	Iliotibial tract	membros-inferiores	2690	Banda iliotibial
+Septo intermuscular femoral lateral	Lateral femoral intermuscular septum	membros-inferiores	2691	
+Septo intermuscular femoral medial	Medial femoral intermuscular septum	membros-inferiores	2692	
+Arco iliopectíneo	Iliopectineal arch	membros-inferiores	2695	
+Fáscia poplítea	Popliteal fascia	membros-inferiores	2707	
+Fáscia crural	Crural fascia	membros-inferiores	2708	
+Septo intermuscular anterior da perna	Anterior intermuscular septum of leg	membros-inferiores	2709	
+Septo intermuscular posterior da perna	Posterior intermuscular septum of leg	membros-inferiores	2710	
+Septo intermuscular transverso da perna	Transverse intermuscular septum of leg	membros-inferiores	2711	
+Retináculo superior dos extensores do tornozelo	Superior extensor retinaculum of ankle	membros-inferiores	2712	
+Retináculo inferior dos extensores do tornozelo	Inferior extensor retinaculum of ankle	membros-inferiores	2713	
+Retináculo dos flexores do tornozelo	Flexor retinaculum of ankle	membros-inferiores	2714	
+Retináculo superior dos fibulares	Superior fibular retinaculum	membros-inferiores	2715	
+Retináculo inferior dos fibulares	Inferior fibular retinaculum	membros-inferiores	2716	
+Aponeurose plantar	Plantar aponeurosis	membros-inferiores	2718	Fáscia plantar
+Ligamento metatarsal transverso superficial	Superficial transverse metatarsal ligament	membros-inferiores	2721	
+Bolsa trocantérica subcutânea	Subcutaneous trochanteric bursa	membros-inferiores	2723	
+Bolsa trocantérica do glúteo máximo	Trochanteric bursa of gluteus maximus muscle	membros-inferiores	2724	
+Bolsas trocantéricas do glúteo médio	Trochanteric bursa of gluteus medius muscle	membros-inferiores	2725	
+Bolsa trocantérica do glúteo mínimo	Trochanteric bursa of gluteus minimus muscle	membros-inferiores	2726	
+Bolsa do piriforme	Bursa of piriformis muscle	membros-inferiores	2727	
+Bolsa isquiática do obturador interno	Sciatic bursa of obturator internus	membros-inferiores	2728	
+Bolsa subtendínea do obturador interno	Subtendinous bursa of obturator internus	membros-inferiores	2729	
+Bolsas glúteas intermusculares	Intermuscular gluteal bursae	membros-inferiores	2730	
+Bolsa isquiática do glúteo máximo	Sciatic bursa of gluteus maximus muscle	membros-inferiores	2731	
+Bolsa iliopectínea	Iliopectineal bursa	membros-inferiores	2732	
+Bolsa subtendínea do ilíaco	Subtendinous bursa of iliacus muscle	membros-inferiores	2733	
+Bolsa superior do bíceps femoral	Superior bursa of biceps femoris muscle	membros-inferiores	2734	
+Bolsa subcutânea pré-patelar	Subcutaneous prepatellar bursa	membros-inferiores	2735	
+Bolsa subfascial pré-patelar	Subfacial prepatellar bursa	membros-inferiores	2736	
+Bolsa subtendínea pré-patelar	Subtendinous prepatellar bursa	membros-inferiores	2737	
+Bolsa suprapatelar	Suprapatellar bursa	membros-inferiores	2738	
+Bolsa subcutânea infrapatelar	Subcutaneous infrapatellar bursa	membros-inferiores	2739	
+Bolsa infrapatelar profunda	Deep infrapatellar bursa	membros-inferiores	2740	
+Bolsa subcutânea da tuberosidade da tíbia	Subcutaneous bursa of tuberosity of tibia	membros-inferiores	2741	
+Bolsa subtendínea do sartório	Subtendinous bursa of sartorius muscle	membros-inferiores	2742	
+Bolsa anserina	Anserine bursa	membros-inferiores	2743	Bolsa da pata de ganso
+Bolsa subtendínea inferior do bíceps femoral	Inferior subtendinous bursa of biceps femoris muscle	membros-inferiores	2744	
+Bolsa subtendínea lateral do gastrocnêmio	Lateral subtendinous bursa of gastrocnemius muscle	membros-inferiores	2746	
+Bolsa subtendínea medial do gastrocnêmio	Medial subtendinous bursa of gastrocnemius muscle	membros-inferiores	2747	
+Bolsa do semimembranáceo	Semimembranosus bursa	membros-inferiores	2748	
+Bolsa subcutânea do maléolo lateral	Subcutaneous bursa of lateral malleolus	membros-inferiores	2749	
+Bolsa subcutânea do maléolo medial	Subcutaneous bursa of medial malleolus	membros-inferiores	2750	
+Bolsa subtendínea do tibial anterior	Subtendinous bursa of tibialis anterior	membros-inferiores	2751	
+Bolsa subcutânea calcânea	Subcutaneous calcaneal bursa	membros-inferiores	2752	
+Bolsa subtendínea calcânea	Subtendinous calcaneal bursa	membros-inferiores	2753	
+Bainha do tendão do tibial anterior	Tendon sheath of tibialis anterior	membros-inferiores	2756	
+Bainha do tendão do extensor longo do hálux	Tendon sheath of extensor hallucis longus	membros-inferiores	2757	
+Bainha do tendão do extensor longo dos dedos	Tendon sheath of extensor digitorum longus	membros-inferiores	2758	
+Bainha do tendão do flexor longo dos dedos	Tendon sheath of flexor digitorum longus	membros-inferiores	2760	
+Bainha do tendão do tibial posterior	Tendon sheath of tibialis posterior muscle	membros-inferiores	2761	
+Bainha do tendão do flexor longo do hálux	Tendon sheath of flexor hallucis longus	membros-inferiores	2762	
+Bainha comum dos tendões dos fibulares	Common tendon sheath of fibularis muscles	membros-inferiores	2764	
+Bainha plantar do tendão do fibular longo	Plantar tendon sheath of fibularis longus muscle	membros-inferiores	2765	
+Tarso superior da pálpebra	Superior tarsus	cabeca-e-pescoco	6827	
+Tarso inferior da pálpebra	Inferior tarsus	cabeca-e-pescoco	6829	

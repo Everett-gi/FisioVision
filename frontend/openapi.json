@@ -13,6 +13,12 @@
       },
       "AnatomyCatalogView" : {
         "properties" : {
+          "attachments" : {
+            "items" : {
+              "$ref" : "#/components/schemas/AttachmentView"
+            },
+            "type" : "array"
+          },
           "concepts" : {
             "items" : {
               "$ref" : "#/components/schemas/AnatomyConceptView"
@@ -26,19 +32,40 @@
             "type" : "array"
           }
         },
-        "required" : [ "concepts", "models" ],
+        "required" : [ "attachments", "concepts", "models" ],
         "type" : "object"
       },
       "AnatomyConceptView" : {
         "properties" : {
+          "areas" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
           "englishName" : {
             "type" : "string"
           },
           "id" : {
             "type" : "string"
           },
+          "landmarks" : {
+            "items" : {
+              "$ref" : "#/components/schemas/LandmarkView"
+            },
+            "type" : "array"
+          },
           "latinName" : {
             "type" : [ "string", "null" ]
+          },
+          "modelSourceId" : {
+            "type" : [ "string", "null" ]
+          },
+          "otherNames" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
           },
           "portugueseName" : {
             "oneOf" : [ {
@@ -57,7 +84,7 @@
             "type" : "array"
           }
         },
-        "required" : [ "englishName", "id", "structures" ],
+        "required" : [ "areas", "englishName", "id", "landmarks", "otherNames", "structures" ],
         "type" : "object"
       },
       "AnatomyModelView" : {
@@ -71,6 +98,13 @@
           },
           "id" : {
             "type" : "string"
+          },
+          "light" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/LightModel"
+            }, {
+              "type" : "null"
+            } ]
           },
           "name" : {
             "type" : "string"
@@ -93,15 +127,12 @@
           "modelId" : {
             "type" : "string"
           },
-          "nodeName" : {
-            "type" : "string"
-          },
           "side" : {
             "enum" : [ "ESQUERDO", "DIREITO", "MEDIANO" ],
             "type" : "string"
           }
         },
-        "required" : [ "id", "modelId", "nodeName", "side" ],
+        "required" : [ "id", "modelId", "side" ],
         "type" : "object"
       },
       "AnswerPreview" : {
@@ -206,6 +237,28 @@
           }
         },
         "required" : [ "answered", "attempts", "correct", "evolution", "missed", "regions", "types" ],
+        "type" : "object"
+      },
+      "AttachmentView" : {
+        "properties" : {
+          "at" : {
+            "$ref" : "#/components/schemas/Point"
+          },
+          "boneId" : {
+            "type" : "string"
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "muscleId" : {
+            "type" : "string"
+          },
+          "side" : {
+            "enum" : [ "ESQUERDO", "DIREITO", "MEDIANO" ],
+            "type" : "string"
+          }
+        },
+        "required" : [ "at", "boneId", "id", "muscleId", "side" ],
         "type" : "object"
       },
       "AttemptPoint" : {
@@ -1958,6 +2011,39 @@
         "required" : [ "archived", "id", "kind" ],
         "type" : "object"
       },
+      "LandmarkView" : {
+        "properties" : {
+          "at" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/Point"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "name" : {
+            "type" : "string"
+          },
+          "page" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "sourceId" : {
+            "type" : "string"
+          },
+          "view" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/Point"
+            }, {
+              "type" : "null"
+            } ]
+          }
+        },
+        "required" : [ "id", "name", "page", "sourceId" ],
+        "type" : "object"
+      },
       "LibraryItem" : {
         "properties" : {
           "authors" : {
@@ -2003,6 +2089,19 @@
           }
         },
         "required" : [ "fileSha256", "marks", "open", "pageCount", "pagesWithoutText", "rights", "sourceId", "title", "type" ],
+        "type" : "object"
+      },
+      "LightModel" : {
+        "properties" : {
+          "byteSize" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "version" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "byteSize", "version" ],
         "type" : "object"
       },
       "LinkStart" : {
@@ -2603,6 +2702,24 @@
           }
         },
         "required" : [ "plan" ],
+        "type" : "object"
+      },
+      "Point" : {
+        "properties" : {
+          "x" : {
+            "format" : "double",
+            "type" : "number"
+          },
+          "y" : {
+            "format" : "double",
+            "type" : "number"
+          },
+          "z" : {
+            "format" : "double",
+            "type" : "number"
+          }
+        },
+        "required" : [ "x", "y", "z" ],
         "type" : "object"
       },
       "ProfileRequest" : {
@@ -3210,6 +3327,9 @@
       },
       "QuestionFilter" : {
         "properties" : {
+          "conceptId" : {
+            "type" : [ "string", "null" ]
+          },
           "difficulty" : {
             "enum" : [ "FACIL", "MEDIA", "DIFICIL" ],
             "type" : [ "string", "null" ]
@@ -4196,6 +4316,11 @@
       },
       "StartAttempt" : {
         "properties" : {
+          "conceptId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
           "count" : {
             "format" : "int32",
             "maximum" : 50,
@@ -7377,6 +7502,27 @@
         "tags" : [ "case-controller" ]
       }
     },
+    "/api/v1/content/fichas" : {
+      "get" : {
+        "operationId" : "fichas",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "items" : {
+                    "$ref" : "#/components/schemas/PublishedView"
+                  },
+                  "type" : "array"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "published-content-controller" ]
+      }
+    },
     "/api/v1/content/fichas/{conceptId}" : {
       "get" : {
         "operationId" : "ficha",
@@ -8224,6 +8370,13 @@
         }, {
           "in" : "query",
           "name" : "fonte",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "estrutura",
           "required" : false,
           "schema" : {
             "type" : "string"

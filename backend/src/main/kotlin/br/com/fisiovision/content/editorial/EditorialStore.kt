@@ -152,15 +152,23 @@ class EditorialStore(private val db: DSLContext, private val json: JsonMapper, p
     @Transactional(readOnly = true)
     fun published(kind: ContentKind, conceptId: String): PublishedView? {
         val itemId = itemForConcept(kind, conceptId) ?: return null
-        val version = publishedVersion(itemId) ?: return null
-        return PublishedView(
-            conceptId,
-            version.number,
-            version.publishedAt!!,
-            fields(version),
-            references(itemId, version.number),
-        )
+        return publishedVersion(itemId)?.let { published(conceptId, it) }
     }
+
+    @Transactional(readOnly = true)
+    fun published(kind: ContentKind): List<PublishedView> = db.select(CONTENT_ITEM.CONCEPT_ID, v.asterisk())
+        .from(v).join(CONTENT_ITEM).on(CONTENT_ITEM.ID.eq(v.ITEM_ID))
+        .where(CONTENT_ITEM.KIND.eq(kind.name), v.STATE.eq(VersionState.PUBLICADO.name))
+        .orderBy(CONTENT_ITEM.CONCEPT_ID)
+        .fetch { published(it[CONTENT_ITEM.CONCEPT_ID]!!, it.into(v)) }
+
+    private fun published(conceptId: String, version: ContentVersionRecord) = PublishedView(
+        conceptId,
+        version.number,
+        version.publishedAt!!,
+        fields(version),
+        references(version.itemId, version.number),
+    )
 
     @Transactional(readOnly = true)
     fun sourcePageCount(sourceId: String): Int? =

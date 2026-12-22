@@ -30,3 +30,6 @@ test-results/
 .vscode/
 .claude/settings.local.json
 .DS_Store
+
+# Malhas baixadas para gerar os modelos
+/tools/anatomia/.cache/

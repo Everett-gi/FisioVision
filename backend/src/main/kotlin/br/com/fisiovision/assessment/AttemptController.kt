@@ -32,6 +32,7 @@ data class StartAttempt(
     val type: QuestionType?,
     val difficulty: Difficulty?,
     @field:Size(max = 200) val sourceId: String?,
+    @field:Size(max = 200) val conceptId: String?,
     @field:Min(1) @field:Max(50) val count: Int?,
     @field:Min(1) @field:Max(240) val timeLimitMin: Int?,
     val onlyMissed: Boolean?,
@@ -52,14 +53,23 @@ class AttemptController(private val attempts: AttemptService, private val insigh
         @RequestParam tipo: QuestionType?,
         @RequestParam dificuldade: Difficulty?,
         @RequestParam fonte: String?,
-    ): AssessmentOverview = insights.overview(user.id, QuestionFilter(regiao, tema, tipo, dificuldade, fonte))
+        @RequestParam estrutura: String?,
+    ): AssessmentOverview =
+        insights.overview(user.id, QuestionFilter(regiao, tema, tipo, dificuldade, fonte, estrutura))
 
     @PostMapping("/attempts")
     fun start(user: CurrentUser, @Valid @RequestBody body: StartAttempt): AttemptView {
         if (body.quizId != null) return attempts.startQuiz(user.id, body.id, body.quizId)
         val practice = Practice(
             mode = body.mode ?: throw RuleException("MODO_FALTANDO", "Escolha estudo ou prova."),
-            filter = QuestionFilter(body.regionId, body.topicId, body.type, body.difficulty, body.sourceId),
+            filter = QuestionFilter(
+                body.regionId,
+                body.topicId,
+                body.type,
+                body.difficulty,
+                body.sourceId,
+                body.conceptId,
+            ),
             count = body.count ?: DEFAULT_COUNT,
             timeLimitMin = body.timeLimitMin,
             onlyMissed = body.onlyMissed == true,

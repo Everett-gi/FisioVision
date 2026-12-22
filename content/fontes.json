@@ -125,5 +125,18 @@
    "pages": 11,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "atlas-anatomico-modelos",
+  "type": "MODELO_3D",
+  "title": "Atlas Anatômico Humano: modelos 3D",
+  "authors": "Sacimia; BodyParts3D, The Database Center for Life Science",
+  "publisher": "GitHub, Sacimia/anatomia",
+  "edition": "versão de 09/12/2026",
+  "year": 2026,
+  "url": "https://github.com/Sacimia/anatomia/tree/b336ab7d0f23927164da52ddd8934c7a03b5befc/public/modelos",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY-SA 2.1 JP",
+  "note": "A licença está escrita na página de créditos e no rodapé do site do atlas, e vale para os modelos 3D. O código, as fichas e as questões de lá não têm licença e não são usados aqui. Dele vêm só as peças que o Z-Anatomy não tem: o corpo feminino, os segmentos do pulmão, os bronquíolos, o ceco, o reto e três nervos. Parte delas é esquemática."
  }
 ]

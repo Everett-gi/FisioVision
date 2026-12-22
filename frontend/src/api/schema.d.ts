@@ -1204,6 +1204,22 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/content/fichas": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["fichas"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/content/fichas/{conceptId}": {
         parameters: {
             query?: never;
@@ -1932,13 +1948,18 @@ export interface components {
             noticeVersion: string;
         };
         AnatomyCatalogView: {
+            attachments: components["schemas"]["AttachmentView"][];
             concepts: components["schemas"]["AnatomyConceptView"][];
             models: components["schemas"]["AnatomyModelView"][];
         };
         AnatomyConceptView: {
+            areas: string[];
             englishName: string;
             id: string;
+            landmarks: components["schemas"]["LandmarkView"][];
             latinName?: string | null;
+            modelSourceId?: string | null;
+            otherNames: string[];
             portugueseName?: components["schemas"]["CitedName"] | null;
             regionId?: string | null;
             structures: components["schemas"]["AnatomyStructureView"][];
@@ -1948,6 +1969,7 @@ export interface components {
             /** Format: int32 */
             byteSize: number;
             id: string;
+            light?: components["schemas"]["LightModel"] | null;
             name: string;
             sourceId: string;
             version: string;
@@ -1955,7 +1977,6 @@ export interface components {
         AnatomyStructureView: {
             id: string;
             modelId: string;
-            nodeName: string;
             /** @enum {string} */
             side: "ESQUERDO" | "DIREITO" | "MEDIANO";
         };
@@ -1990,6 +2011,14 @@ export interface components {
             missed: number;
             regions: components["schemas"]["Score"][];
             types: components["schemas"]["Score"][];
+        };
+        AttachmentView: {
+            at: components["schemas"]["Point"];
+            boneId: string;
+            id: string;
+            muscleId: string;
+            /** @enum {string} */
+            side: "ESQUERDO" | "DIREITO" | "MEDIANO";
         };
         AttemptPoint: {
             /** Format: int32 */
@@ -2542,6 +2571,15 @@ export interface components {
             open?: components["schemas"]["VersionView"] | null;
             published?: components["schemas"]["VersionView"] | null;
         };
+        LandmarkView: {
+            at?: components["schemas"]["Point"] | null;
+            id: string;
+            name: string;
+            /** Format: int32 */
+            page: number;
+            sourceId: string;
+            view?: components["schemas"]["Point"] | null;
+        };
         LibraryItem: {
             authors?: string | null;
             fileSha256: string;
@@ -2560,6 +2598,11 @@ export interface components {
             title: string;
             /** @enum {string} */
             type: "LIVRO" | "APOSTILA" | "AULA" | "ARTIGO" | "DOCUMENTO" | "MODELO_3D" | "SITE";
+        };
+        LightModel: {
+            /** Format: int32 */
+            byteSize: number;
+            version: string;
         };
         LinkStart: {
             redirect: string;
@@ -2752,6 +2795,14 @@ export interface components {
             /** @enum {string} */
             plan: "GRATUITO" | "PAGO";
         };
+        Point: {
+            /** Format: double */
+            x: number;
+            /** Format: double */
+            y: number;
+            /** Format: double */
+            z: number;
+        };
         ProfileRequest: {
             name: string;
             timezone: string;
@@ -2922,6 +2973,7 @@ export interface components {
             type: "ESCOLHA_UNICA" | "ESCOLHA_MULTIPLA" | "VERDADEIRO_FALSO" | "ORDENACAO" | "ASSOCIACAO" | "RESPOSTA_CURTA";
         };
         QuestionFilter: {
+            conceptId?: string | null;
             /** @enum {string|null} */
             difficulty?: "FACIL" | "MEDIA" | "DIFICIL" | null;
             regionId?: string | null;
@@ -3255,6 +3307,7 @@ export interface components {
             year?: number | null;
         };
         StartAttempt: {
+            conceptId?: string | null;
             /** Format: int32 */
             count?: number | null;
             /** @enum {string|null} */
@@ -5527,6 +5580,26 @@ export interface operations {
             };
         };
     };
+    fichas: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["PublishedView"][];
+                };
+            };
+        };
+    };
     ficha: {
         parameters: {
             query?: never;
@@ -6212,6 +6285,7 @@ export interface operations {
                 tipo?: "ESCOLHA_UNICA" | "ESCOLHA_MULTIPLA" | "VERDADEIRO_FALSO" | "ORDENACAO" | "ASSOCIACAO" | "RESPOSTA_CURTA";
                 dificuldade?: "FACIL" | "MEDIA" | "DIFICIL";
                 fonte?: string;
+                estrutura?: string;
             };
             header?: never;
             path?: never;

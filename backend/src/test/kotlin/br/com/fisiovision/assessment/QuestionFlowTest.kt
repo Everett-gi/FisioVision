@@ -161,6 +161,20 @@ class QuestionFlowTest(private val mvc: MockMvc, private val json: JsonMapper, p
     }
 
     @Test
+    fun `dá para treinar só com as questões de uma estrutura`() {
+        publishedQuestion(owner())
+        val student = student()
+        assertThat(start(student, mapOf("mode" to "ESTUDO", "conceptId" to "muscles--deltoide")).status).isEqualTo(200)
+        assertThat(start(student, mapOf("mode" to "ESTUDO", "conceptId" to "skeleton--femur")).code())
+            .isEqualTo("SEM_QUESTOES")
+        val available = { concept: String ->
+            student.get("/api/v1/quiz/overview?estrutura=$concept").body()["available"].asInt()
+        }
+        assertThat(available("muscles--deltoide")).isEqualTo(1)
+        assertThat(available("skeleton--femur")).isZero()
+    }
+
+    @Test
     fun `finalizar duas vezes, ou ao mesmo tempo, não muda a nota`() {
         publishedQuestion(owner())
         val student = student()

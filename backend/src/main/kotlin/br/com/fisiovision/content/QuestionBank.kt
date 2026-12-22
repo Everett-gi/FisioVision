@@ -52,6 +52,8 @@ data class QuestionFilter(
     val type: QuestionType? = null,
     val difficulty: Difficulty? = null,
     val sourceId: String? = null,
+    /** Só as questões de uma estrutura do laboratório. */
+    val conceptId: String? = null,
 ) {
     companion object {
         const val NO_REGION = "sem-regiao"

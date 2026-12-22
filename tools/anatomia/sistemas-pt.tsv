@@ -1,0 +1,1064 @@
+# nome em português	nome em inglês no modelo, exato (com "|", as partes viram um conceito só)	sistema	número do termo na TA2	outros nomes, separados por "|"
+# Órgãos, vasos, nervos, linfonodos e regiões da pele. O nome é a tradução do projeto; o número é o da lista aberta do Z-Anatomy (fonte `z-anatomy-ta2`).
+# Sem número, a lista não tem o termo (quase tudo são sulcos e giros da nomenclatura de Destrieux): a tela mostra o nome em inglês.
+Tonsila palatina	Palatine tonsil	endocrino	2853	Amígdala palatina
+Linfonodos occipitais	Occipital nodes	endocrino	5199	
+Linfonodos mastóideos	Mastoid nodes	endocrino	5200	
+Linfonodos parotídeos superficiais	Superficial parotid nodes	endocrino	5201	
+Linfonodos pré-auriculares	Pre-auricular nodes	endocrino	5203	
+Linfonodos infra-auriculares	Infra-auricular nodes	endocrino	5204	
+Linfonodos parotídeos intraglandulares	Intraglandular parotid nodes	endocrino	5205	
+Linfonodo bucinatório	Bucinator node	endocrino	5207	
+Linfonodo nasolabial	Nasolabial node	endocrino	5208	
+Linfonodo mandibular	Mandibular node	endocrino	5210	
+Linfonodos submentais	Submental nodes	endocrino	5213	
+Linfonodos submandibulares	Submandibular nodes	endocrino	5214	
+Linfonodos cervicais anteriores superficiais	Superficial anterior cervical nodes	endocrino	5216	
+Linfonodos tireóideos	Thyroid nodes	endocrino	5220	
+Linfonodos pré-traqueais	Pretracheal nodes	endocrino	5221	
+Linfonodos cervicais paratraqueais	Paratracheal cervical nodes	endocrino	5222	
+Linfonodos cervicais laterais superficiais	Superficial lateral cervical nodes	endocrino	5224	
+Linfonodo jugulodigástrico	Jugulodigastric node	endocrino	5226	
+Linfonodo jugular superior lateral	Lateral superior jugular node	endocrino	5227	
+Linfonodos cervicais laterais profundos inferiores	Inferior deep lateral cervical nodes	endocrino	5229	
+Linfonodos jugulares anteriores inferiores	Anterior inferior jugular nodes	endocrino	5232	
+Linfonodos supraclaviculares	Supraclavicular nodes	endocrino	5233	
+Linfonodos retrofaríngeos	Retropharyngeal nodes	endocrino	5234	
+Linfonodos axilares apicais	Apical axillary nodes	endocrino	5237	
+Linfonodos axilares centrais	Central axillary nodes	endocrino	5238	
+Linfonodos axilares laterais	Lateral axillary nodes	endocrino	5239	
+Linfonodos axilares posteriores	Posterior axillary nodes	endocrino	5240	
+Linfonodos axilares anteriores	Anterior axillary nodes	endocrino	5241	
+Linfonodos interpeitorais	Interpectoral nodes	endocrino	5242	
+Linfonodos infraclaviculares	Infraclavicular nodes	endocrino	5243	
+Linfonodos braquiais	Brachial nodes	endocrino	5244	
+Linfonodos cubitais	Cubital nodes	endocrino	5245	
+Linfonodos supratrocleares	Supratrochlear nodes	endocrino	5246	
+Linfonodos paraesternais	Parasternal nodes	endocrino	5250	
+Linfonodos intercostais	Intercostal nodes	endocrino	5251	
+Linfonodos pré-vertebrais	Prevertebral nodes	endocrino	5252	
+Linfonodos diafragmáticos superiores	Superior diaphragmatic nodes	endocrino	5253	
+Linfonodos braquiocefálicos	Brachiocephalic nodes	endocrino	5255	
+Linfonodo do ligamento arterial	Node of ligamentum arteriosum	endocrino	5256	
+Linfonodo do arco da veia ázigo	Node of arch of azygos vein	endocrino	5257	
+Linfonodos pré-pericárdicos	Prepericardial nodes	endocrino	5258	
+Linfonodos pericárdicos laterais	Lateral pericardial nodes	endocrino	5259	
+Linfonodos torácicos paratraqueais	Paratracheal thoracic nodes	endocrino	5260	
+Linfonodos traqueobronquiais superiores	Superior tracheobronchial nodes	endocrino	5262	
+Linfonodos traqueobronquiais inferiores	Inferior tracheobronchial nodes	endocrino	5263	
+Linfonodos justaesofágicos	Juxta-oesophageal nodes	endocrino	5264	
+Linfonodos intrapulmonares	Intrapulmonary nodes	endocrino	5267	
+Linfonodos aórticos laterais	Lateral aortic nodes	endocrino	5271	
+Linfonodos pré-aórticos	Pre-aortic nodes	endocrino	5272	
+Linfonodos retroaórticos	Retro-aortic nodes	endocrino	5273	
+Linfonodos lombares intermediários	Intermediate lumbar nodes	endocrino	5274	
+Linfonodos cavais laterais	Lateral caval nodes	endocrino	5276	
+Linfonodos pré-cavais	Precaval nodes	endocrino	5277	
+Linfonodos retrocavais	Retrocaval nodes	endocrino	5278	
+Linfonodos diafragmáticos inferiores	Inferior diaphragmatic nodes	endocrino	5279	
+Linfonodos epigástricos inferiores	Inferior epigastric nodes	endocrino	5280	
+Linfonodos celíacos	Coeliac nodes	endocrino	5282	
+Linfonodos gástricos direitos	Right gastric nodes	endocrino	5283	
+Linfonodos gastromentais direitos	Right gastro-omental nodes	endocrino	5286	
+Linfonodo suprapilórico	Suprapyloric node	endocrino	5289	
+Linfonodos subpilóricos	Subpyloric nodes	endocrino	5290	
+Linfonodos retropilóricos	Retropyloric nodes	endocrino	5291	
+Linfonodos pancreáticos superiores	Superior pancreatic nodes	endocrino	5293	
+Linfonodos pancreáticos inferiores	Inferior pancreatic nodes	endocrino	5294	
+Linfonodos esplênicos	Splenic nodes	endocrino	5295	
+Linfonodos pancreaticoduodenais superiores	Superior pancreaticoduodenal nodes	endocrino	5297	
+Linfonodo cístico	Cystic node	endocrino	5300	
+Linfonodos mesentéricos justaintestinais	Juxta-intestinal mesenteric nodes	endocrino	5303	
+Linfonodos mesentéricos superiores centrais	Central superior mesenteric nodes	endocrino	5304	
+Linfonodos ileocólicos	Ileocolic nodes	endocrino	5305	
+Linfonodos pré-cecais	Precaecal nodes	endocrino	5306	
+Linfonodos retrocecais	Retrocaecal nodes	endocrino	5307	
+Linfonodos apendiculares	Appendicular nodes	endocrino	5308	
+Linfonodos mesentéricos superiores paracólicos	Paracolic superior mesenteric nodes	endocrino	5309	
+Linfonodos cólicos direitos	Right colic nodes	endocrino	5310	
+Linfonodos cólicos médios	Middle colic nodes	endocrino	5311	
+Linfonodos cólicos esquerdos	Left colic nodes	endocrino	5314	
+Linfonodos sigmoides	Sigmoid nodes	endocrino	5315	
+Linfonodos ilíacos comuns mediais	Medial common iliac nodes	endocrino	5320	
+Linfonodos ilíacos comuns intermediários	Intermediate common iliac nodes	endocrino	5321	
+Linfonodos ilíacos comuns laterais	Lateral common iliac nodes	endocrino	5322	
+Linfonodos subaórticos	Subaortic nodes	endocrino	5323	
+Linfonodos sacrais medianos	Median sacral nodes	endocrino	5324	
+Linfonodos ilíacos externos mediais	Medial external iliac nodes	endocrino	5326	
+Linfonodos ilíacos externos intermediários	Intermediate external iliac nodes	endocrino	5327	
+Linfonodo lacunar medial	Medial lacunar node	endocrino	5329	
+Linfonodo lacunar intermediário	Intermediate lacunar node	endocrino	5330	
+Linfonodo lacunar lateral	Lateral lacunar node	endocrino	5331	
+Linfonodos obturatórios	Obturator nodes	endocrino	5333	
+Linfonodos glúteos superiores	Superior gluteal nodes	endocrino	5336	
+Linfonodos glúteos inferiores	Inferior gluteal nodes	endocrino	5337	
+Linfonodos sacrais laterais	Lateral sacral nodes	endocrino	5338	
+Linfonodos pré-vesicais	Prevesical nodes	endocrino	5341	
+Linfonodos retrovesicais	Postvesical nodes	endocrino	5342	
+Linfonodos vesicais laterais	Lateral vesical nodes	endocrino	5343	
+Linfonodos pararretais	Pararectal nodes	endocrino	5346	
+Linfonodos inguinais superficiais superomediais	Superomedial superficial inguinal nodes	endocrino	5350	
+Linfonodos inguinais superficiais superolaterais	Superolateral superficial inguinal nodes	endocrino	5351	
+Linfonodos inguinais superficiais inferiores	Inferior superficial inguinal nodes	endocrino	5352	
+Linfonodo inguinal profundo proximal	Proximal deep inguinal node	endocrino	5354	
+Linfonodo inguinal profundo intermediário	Intermediate deep inguinal node	endocrino	5355	
+Linfonodos poplíteos superficiais	Superficial popliteal nodes	endocrino	5358	
+Linfonodos poplíteos profundos	Deep popliteal nodes	endocrino	5359	
+Linfonodo tibial anterior	Anterior tibial node	endocrino	5360	
+Linfonodo tibial posterior	Posterior tibial node	endocrino	5361	
+Linfonodo fibular	Fibular node	endocrino	5362	
+Foice do cérebro	Falx cerebri	nervoso	5374	
+Tentório do cerebelo	Tentorium cerebelli	nervoso	5375	
+Parte espinal da dura-máter	Spinal dura	nervoso	5382	
+Plexo corióideo	Choroid plexus	nervoso	5409	
+Polo temporal	Temporal pole	nervoso	5420	
+Polo occipital	Occipital pole	nervoso	5421	
+Sulco central	Central sulcus	nervoso	5435	
+Sulco lateral	Lat_Fis-ant-Horizont|Lat_Fis-ant-Vertical|Lat_Fis-post	nervoso	5436	
+Sulco parieto-occipital	Parieto-occipital sulcus	nervoso	5437	
+Sulco subparietal	Subparietal sulcus	nervoso	5441	
+Sulco colateral	Collateral sulcus	nervoso	5442	
+Sulco circular da ínsula	Circular sulcus of insula	nervoso	5444	
+Parte orbital do giro frontal inferior	Orbital part of  inferior frontal gyrus	nervoso	5448	
+Parte triangular do giro frontal inferior	Triangular part of inferior frontal gyrus	nervoso	5450	
+Parte opercular do giro frontal inferior	Opercular part of inferior frontal gyrus	nervoso	5452	
+Sulco frontal inferior	Inferior frontal sulcus	nervoso	5453	
+Giro frontal médio	Middle frontal gyrus	nervoso	5454	
+Sulco frontal superior	Superior frontal sulcus	nervoso	5455	
+Giro frontal superior	Superior frontal gyrus	nervoso	5456	
+Sulco pré-central	Precentral sulcus (Superior part)*|Precentral sulcus (inferior part)*	nervoso	5457	
+Giro pré-central	Precentral gyrus	nervoso	5458	
+Sulco paracentral	Paracentral sulcus	nervoso	5460	
+Giro reto	Straight gyrus (Gyrus rectus)	nervoso	5462	
+Sulco olfatório	Olfactory sulcus	nervoso	5463	
+Giros orbitais	Orbital gyri (Frontomarginal gyrus and sulcus*)|Orbital gyri	nervoso	5464	
+Sulcos orbitais	Orbital sulci (H-shaped orbital sulci*)|Orbital sulci (Lateral Orbital sulcus*)	nervoso	5465	
+Lóbulo paracentral	Paracentral gyrus and sulcus*	nervoso	5466	
+Giro pós-central	Postcentral gyrus	nervoso	5469	
+Sulco pós-central	Postcentral sulcus	nervoso	5470	
+Giro angular	Angular gyrus	nervoso	5472	
+Giro supramarginal	Supramarginal gyrus	nervoso	5473	
+Sulco intraparietal	Intraparietal sulcus	nervoso	5475	
+Lóbulo parietal superior	Superior parietal lobule	nervoso	5476	
+Ramo marginal do sulco do cíngulo	Cingulate sulcus (Marginal part*)	nervoso	5478	
+Pré-cúneo	Precuneus	nervoso	5479	Precuneus
+Giros occipitais superiores	Superior occipital gyri	nervoso	5481	
+Sulco semilunar	Lunate sulcus	nervoso	5483	
+Sulco occipital transverso	Transverse occipital sulcus	nervoso	5484	
+Cúneo	Cuneus	nervoso	5485	Cuneus
+Sulco calcarino	Calcarine sulcus	nervoso	5486	
+Giro lingual	Lingual gyrus	nervoso	5487	
+Giro temporal superior	Superior temporal gyrus (Lateral part)	nervoso	5489	
+Giros temporais transversos	Transverse temporal gyri	nervoso	5491	
+Plano temporal	Temporal plane	nervoso	5493	
+Sulco temporal superior	Superior temporal sulcus	nervoso	5494	
+Giro temporal médio	Middle temporal gyrus	nervoso	5495	
+Sulco temporal inferior	Inferior temporal sulcus	nervoso	5496	
+Giro temporal inferior	Inferior temporal gyrus	nervoso	5497	
+Sulco occipitotemporal	Occipitotemporal sulcus (Lateral part*)	nervoso	5498	
+Giro occipitotemporal lateral	Lateral occipitotemporal gyrus	nervoso	5500	
+Ínsula	Insula (Subcentral gyrus and ant. and post. sulci*)	nervoso	5502	
+Giro do cíngulo	Cingulate gyrus (Posteroventral part*)|Cingulate gyrus and sulcus (Middle anterior part)|Cingulate gyrus and sulcus (Middle posterior part)|Cingulate gyrus and sulcus (Posterior dorsal part)	nervoso	5513	
+Giro para-hipocampal	Medial occipitotemporal gyrus (Parahippocampal*)	nervoso	5515	
+Hipocampo	Hippocampus	nervoso	5518	
+Núcleos septais	Septal nuclei	nervoso	5548	
+Corpo amigdaloide	Amygdaloid body	nervoso	5549	
+Núcleo caudado	Caudate nucleus	nervoso	5561	
+Putamen	Putamen	nervoso	5566	
+Núcleo lentiforme	Lentiform nucleus	nervoso	5567	
+Globo pálido	Globus pallidus	nervoso	5569	
+Substância branca do telencéfalo	White matter of telencephalon	nervoso	5573	
+Estria terminal	Stria terminalis	nervoso	5592	
+Corpo caloso	Corpus callosum	nervoso	5604	
+Comissura anterior	Anterior commissure	nervoso	5613	
+Comissura hipocampal	Hippocampal commissure	nervoso	5616	
+Fórnice	Fornix	nervoso	5633	
+Ventrículo lateral	Lateral ventricle	nervoso	5639	
+Septo pelúcido	Septum pellucidum	nervoso	5647	
+Habênula	Habenula	nervoso	5662	
+Corpo geniculado lateral	Lateral geniculate body	nervoso	5666	
+Corpo geniculado medial	Medial geniculate body	nervoso	5667	
+Quiasma óptico	Optic chiasm	nervoso	5668	
+Trato óptico	Optic tract	nervoso	5669	
+Corpo mamilar	Mamillary body	nervoso	5674	
+Tálamo	Thalamus	nervoso	5678	
+Hipotálamo	Hypothalamus	nervoso	5714	
+Estria medular do tálamo	Stria medullaris thalami	nervoso	5747	
+Comissura posterior	Posterior commissure	nervoso	5749	
+Terceiro ventrículo	Third ventricle	nervoso	5769	
+Asa do lóbulo central	Wing of central lobule	nervoso	5805	
+Lóbulo quadrangular anterior	Anterior quadrangular lobule	nervoso	5808	
+Lóbulo quadrangular posterior	Posterior quadrangular lobule	nervoso	5811	
+Lóbulo semilunar superior	Superior semilunar lobule	nervoso	5813	
+Lóbulo semilunar inferior	Inferior semilunar lobule	nervoso	5814	
+Lóbulo grácil	Gracile lobule	nervoso	5815	
+Lóbulo biventral	Biventral lobule	nervoso	5816	
+Tonsila do cerebelo	Tonsil of cerebellum	nervoso	5817	
+Flóculo	Flocculus	nervoso	5818	
+Língula do cerebelo	Lingula of cerebellum	nervoso	5820	
+Lóbulo central	Central lobule	nervoso	5821	
+Cúlmen	Culmen	nervoso	5824	
+Declive	Declive	nervoso	5827	
+Fólio do verme	Folium of vermis	nervoso	5828	
+Túber do verme	Tuber of vermis	nervoso	5829	
+Pirâmide do verme	Pyramis of vermis	nervoso	5830	
+Úvula do verme	Uvula of vermis	nervoso	5831	
+Nódulo do verme	Nodule of vermis	nervoso	5832	
+Pedúnculo do flóculo	Peduncle of flocculus	nervoso	5844	
+Pedúnculo cerebelar superior	Superior cerebellar peduncle	nervoso	5846	
+Mesencéfalo	Midbrain	nervoso	5874	
+Fossa interpeduncular	Interpeduncular fossa	nervoso	5875	
+Base do pedúnculo	Base of peduncle	nervoso	5879	
+Núcleo do nervo troclear	Nucleus of trochlear nerve	nervoso	5890	
+Núcleo do nervo oculomotor	Nucleus of oculomotor nerve	nervoso	5892	
+Núcleo acessório do nervo oculomotor	Accessory nucleus of oculomotor nerve	nervoso	5893	
+Núcleo rubro	Red nucleus	nervoso	5898	
+Aqueduto do mesencéfalo	Aqueduct of midbrain	nervoso	5910	
+Colículo superior	Superior colliculus	nervoso	5912	
+Colículo inferior	Inferior colliculus	nervoso	5916	
+Ponte	Pons	nervoso	5921	
+Núcleos vestibulares	Vestibular nuclei	nervoso	5933	
+Núcleo motor do nervo facial	Motor nucleus of facial nerve	nervoso	5939	
+Núcleo do nervo abducente	Nucleus of abducens nerve	nervoso	5941	
+Núcleo salivatório superior	Superior salivatory nucleus	nervoso	5942	
+Quarto ventrículo	Fourth ventricle	nervoso	5966	
+Bulbo	Medulla oblongata	nervoso	5983	Medula oblonga
+Pirâmide do bulbo	Pyramid of medulla oblongata	nervoso	5985	
+Oliva	Olive	nervoso	5988	
+Núcleo coclear anterior	Anterior cochlear nucleus	nervoso	6006	
+Núcleo coclear posterior	Posterior cochlear nucleus	nervoso	6007	
+Núcleo do trato solitário	Nucleus of solitary tract	nervoso	6008	
+Núcleo do nervo hipoglosso	Nucleus of hypoglossal nerve	nervoso	6010	
+Núcleo ambíguo	Nucleus ambiguus	nervoso	6011	
+Núcleo posterior do nervo vago	Posterior nucleus of vagus nerve	nervoso	6013	
+Núcleo salivatório inferior	Inferior salivatory nucleus	nervoso	6014	
+Corno posterior da medula espinal	Posterior horn of spinal cord	nervoso	6064	
+Núcleo próprio	Nucleus proprius	nervoso	6068	
+Formação reticular espinal	Spinal reticular process	nervoso	6071	
+Substância intermediária lateral	Lateral intermediate substance	nervoso	6075	
+Núcleo intermediolateral	Intermediolateral nucleus	nervoso	6078	
+Corno anterior da medula espinal	Anterior horn of spinal cord	nervoso	6079	
+Núcleo do nervo acessório	Nucleus of accessory nerve	nervoso	6082	
+Substância branca da medula espinal	White matter of spinal cord	nervoso	6085	
+Fascículo próprio posterior	Posterior fasciculus proprius	nervoso	6087	
+Fascículo grácil	Gracile fasciculus	nervoso	6088	
+Fascículo cuneado	Cuneate fasciculus	nervoso	6089	
+Trato posterolateral	Posterolateral tract	nervoso	6092	
+Fascículo próprio lateral	Lateral fasciculus proprius	nervoso	6094	
+Trato corticospinal lateral	Lateral corticospinal tract	nervoso	6095	
+Trato reticuloespinal lateral	Lateral reticulospinal tract	nervoso	6096	
+Trato rubrospinal	Rubrospinal tract	nervoso	6097	
+Trato espinocerebelar posterior	Posterior spinocerebellar tract	nervoso	6099	
+Trato espinocerebelar anterior	Anterior spinocerebellar tract	nervoso	6100	
+Trato espinotalâmico anterior	Anterior spinothalamic tract	nervoso	6103	
+Trato espinotalâmico lateral	Lateral spinothalamic tract	nervoso	6104	
+Trato espinotetal	Spinotectal tract	nervoso	6107	
+Fascículo próprio anterior	Anterior fasciculus proprius	nervoso	6111	
+Trato corticospinal anterior	Anterior corticospinal tract	nervoso	6112	
+Trato vestibuloespinal lateral	Lateral vestibulospinal tract	nervoso	6113	
+Trato vestibuloespinal medial	Medial vestibulospinal tract	nervoso	6114	
+Trato reticuloespinal medial	Medial reticulospinal tract	nervoso	6118	
+Trato tetospinal	Tectospinal tract	nervoso	6119	
+Canal central	Central canal|Central canal'	nervoso	6127	
+Raiz anterior do nervo espinal	Anterior root of spinal nerve	nervoso	6145	
+Raiz posterior do nervo espinal	Posterior root of spinal nerve	nervoso	6146	
+Cauda equina	Cauda equina	nervoso	6163	
+Gânglio espinal	Spinal ganglion	nervoso	6167	
+Nervo olfatório (I)	Olfactory nerve (I)	nervoso	6181	
+Nervo óptico (II)	Optic nerve (II)	nervoso	6183	
+Nervo oculomotor (III)	Oculomotor nerve (III)	nervoso	6187	
+Nervo troclear (IV)	Trochlear nerve (IV)	nervoso	6191	
+Nervo trigêmeo (V)	Trigeminal nerve (V)	nervoso	6192	
+Raiz sensitiva do nervo trigêmeo	Sensory root of trigeminal nerve	nervoso	6193	
+Raiz motora do nervo trigêmeo	Motor root of trigeminal nerve	nervoso	6195	
+Nervo oftálmico	Ophthalmic nerve	nervoso	6196	
+Nervo maxilar	Maxillary nerve	nervoso	6216	
+Ramo meníngeo do nervo maxilar	Meningeal branch of maxillary nerve	nervoso	6217	
+Divisão anterior do nervo mandibular	Anterior division of mandibular nerve	nervoso	6249	
+Nervo bucal	Buccal nerve	nervoso	6258	
+Divisão posterior do nervo mandibular	Posterior division of mandibular nerve	nervoso	6260	
+Nervo lingual	Lingual nerve	nervoso	6267	
+Nervo alveolar inferior	Inferior alveolar nerve	nervoso	6274	
+Nervo para o músculo milo-hióideo	Nerve to mylohyoid muscle	nervoso	6275	
+Nervo mentual	Mental nerve	nervoso	6279	
+Nervo abducente (VI)	Abducens nerve (VI)	nervoso	6283	
+Nervo facial (VII)	Facial nerve (VII)	nervoso	6284	
+Corda do tímpano	Chorda tympani	nervoso	6292	
+Nervo vestibulococlear (VIII)	Vestibulocochlear nerve (VIII)	nervoso	6307	
+Nervo vestibular	Vestibular nerve	nervoso	6308	
+Nervo coclear	Cochlear nerve	nervoso	6318	
+Nervo glossofaríngeo (IX)	Glossopharyngeal nerve (IX)	nervoso	6320	
+Nervo vago (X)	Vagus nerve (X)	nervoso	6332	
+Nervo acessório (XI)	Accessory nerve (XI)	nervoso	6352	
+Nervo hipoglosso (XII)	Hypoglossal nerve (XII)	nervoso	6357	
+Raízes do plexo braquial	Roots of brachial plexus	nervoso	6397	
+Tronco superior do plexo braquial	Superior trunk of brachial plexus	nervoso	6398	
+Divisão anterior do tronco superior do plexo braquial	Anterior division of superior trunk of brachial plexus	nervoso	6399	
+Divisão posterior do tronco superior do plexo braquial	Posterior division of superior trunk of brachial plexus	nervoso	6400	
+Tronco médio do plexo braquial	Middle trunk of brachial plexus	nervoso	6401	
+Divisão anterior do tronco médio do plexo braquial	Anterior division of middle trunk of brachial plexus	nervoso	6402	
+Divisão posterior do tronco médio do plexo braquial	Posterior division of middle trunk of brachial plexus	nervoso	6403	
+Tronco inferior do plexo braquial	Inferior trunk of brachial plexus	nervoso	6404	
+Divisão anterior do tronco inferior do plexo braquial	Anterior division of inferior trunk of brachial plexus	nervoso	6405	
+Divisão posterior do tronco inferior do plexo braquial	Posterior division of inferior trunk of brachial plexus	nervoso	6406	
+Nervo dorsal da escápula	Dorsal scapular nerve	nervoso	6409	
+Nervo torácico longo	Long thoracic nerve	nervoso	6410	
+Nervo supraescapular	Suprascapular nerve	nervoso	6411	
+Nervo subclávio	Subclavian nerve	nervoso	6412	
+Fascículo posterior do plexo braquial	Posterior cord of brachial plexus	nervoso	6416	Cordão posterior do plexo braquial
+Nervo peitoral lateral	Lateral pectoral nerve	nervoso	6419	
+Nervo musculocutâneo	Musculocutaneous nerve	nervoso	6421	
+Nervo cutâneo lateral do antebraço	Lateral antebrachial cutaneous nerve	nervoso	6423	
+Nervo subescapular superior	Superior subscapular nerve	nervoso	6428	
+Nervo subescapular inferior	Inferior subscapular nerve	nervoso	6429	
+Nervo toracodorsal	Thoracodorsal nerve	nervoso	6430	
+Nervo radial	Radial nerve	nervoso	6431	
+Nervo cutâneo lateral inferior do braço	Inferior lateral brachial cutaneous nerve	nervoso	6433	
+Nervo cutâneo posterior do antebraço	Posterior antebrachial cutaneous nerve	nervoso	6434	
+Ramos musculares do nervo radial	Muscular branches of radial nerve	nervoso	6435	
+Ramo profundo do nervo radial	Deep branch of radial nerve	nervoso	6436	
+Nervo interósseo posterior do antebraço	Posterior interosseous nerve of forearm	nervoso	6437	
+Ramo superficial do nervo radial	Superficial branch of radial nerve	nervoso	6438	
+Ramos digitais dorsais do nervo radial	Dorsal digital branches of radial nerve	nervoso	6439	
+Nervo axilar	Axillary nerve	nervoso	6440	
+Ramos musculares do nervo axilar	Muscular branches of axillary nerve	nervoso	6441	
+Nervo cutâneo lateral superior do braço	Superior lateral brachial cutaneous nerve	nervoso	6442	
+Nervo peitoral medial	Medial pectoral nerve	nervoso	6444	
+Nervo cutâneo medial do braço	Medial brachial cutaneous nerve	nervoso	6445	
+Nervo cutâneo medial do antebraço	Medial antebrachial cutaneous nerve	nervoso	6446	
+Ramo anterior do nervo cutâneo medial do antebraço	Anterior branch of medial antebrachial cutaneous nerve	nervoso	6447	
+Ramo posterior do nervo cutâneo medial do antebraço	Posterior branch of medial antebrachial cutaneous nerve	nervoso	6448	
+Nervo ulnar	Ulnar nerve	nervoso	6449	
+Ramos musculares do nervo ulnar	Muscular branches of ulnar nerve	nervoso	6450	
+Ramo dorsal do nervo ulnar	Dorsal branch of ulnar nerve	nervoso	6451	
+Ramos digitais dorsais do nervo ulnar	Dorsal digital branches of ulnar nerve	nervoso	6452	
+Ramo palmar do nervo ulnar	Palmar branch of ulnar nerve	nervoso	6453	
+Ramo superficial do nervo ulnar	Superficial branch of ulnar nerve	nervoso	6454	
+Ramos digitais palmares comuns do nervo ulnar	Common palmar digital branches of ulnar nerve	nervoso	6455	
+Ramos digitais palmares próprios do nervo ulnar	Proper palmar digital branches of ulnar nerve	nervoso	6456	
+Ramo profundo do nervo ulnar	Deep branch of ulnar nerve	nervoso	6457	
+Nervo mediano	Median nerve	nervoso	6459	
+Nervo interósseo anterior do antebraço	Anterior interosseous nerve of forearm	nervoso	6460	
+Ramos musculares do nervo mediano	Muscular branches of median nerve	nervoso	6461	
+Ramo palmar do nervo mediano	Palmar branch of median nerve	nervoso	6462	
+Ramo comunicante do nervo mediano com o nervo ulnar	Communicating branch of median nerve with ulnar nerve	nervoso	6463	
+Ramos digitais palmares comuns do nervo mediano	Common palmar digital branches of median nerve	nervoso	6465	
+Ramos digitais palmares próprios do nervo mediano	Proper palmar digital branches of median nerve	nervoso	6466	
+Nervos intercostais	Intercostal nerves	nervoso	6471	
+Nervo ílio-hipogástrico	Iliohypogastric nerve	nervoso	6496	
+Nervo ilioinguinal	Ilio-inguinal nerve	nervoso	6499	
+Nervo cutâneo femoral lateral	Lateral femoral cutaneous nerve	nervoso	6521	
+Nervo femoral	Femoral nerve	nervoso	6522	
+Ramos cutâneos anteriores do nervo femoral	Anterior cutaneous branches of femoral nerve	nervoso	6524	
+Nervo safeno	Saphenous nerve	nervoso	6525	
+Ramo infrapatelar do nervo safeno	Infrapatellar branch of saphenous nerve	nervoso	6526	
+Ramos cutâneos mediais da perna do nervo safeno	Medial crural cutaneous branches of saphenous nerve	nervoso	6527	
+Nervo genitofemoral	Genitofemoral nerve	nervoso	6529	
+Ramo genital do nervo genitofemoral	Genital branch of genitofemoral nerve	nervoso	6530	
+Ramo femoral do nervo genitofemoral	Femoral branch of genitofemoral nerve	nervoso	6531	
+Nervo obturatório	Obturator nerve	nervoso	6532	
+Ramo anterior do nervo obturatório	Anterior branch of obturator nerve	nervoso	6533	
+Ramo posterior do nervo obturatório	Posterior branch of obturator nerve	nervoso	6536	
+Nervo glúteo superior	Superior gluteal nerve	nervoso	6543	
+Nervo para o músculo piriforme	Nerve to piriformis muscle	nervoso	6545	
+Raiz posterior do nervo cutâneo femoral posterior	Posterior root of posterior femoral cutaneous nerve	nervoso	6547	
+Nervo para o músculo quadrado femoral	Nerve to quadratus femoris muscle	nervoso	6551	
+Nervo pudendo	Pudendal nerve	nervoso	6554	
+Raiz anterior do nervo cutâneo femoral posterior	Anterior root of posterior femoral cutaneous nerve	nervoso	6564	
+Nervo cutâneo femoral posterior	Posterior femoral cutaneous nerve	nervoso	6566	
+Nervo isquiático	Sciatic nerve	nervoso	6569	Nervo ciático
+Nervo fibular comum	Common fibular nerve	nervoso	6571	
+Ramo comunicante fibular do nervo sural	Sural communicating branch of common fibular nerve	nervoso	6573	
+Nervo fibular superficial	Superficial fibular nerve	nervoso	6574	
+Nervo cutâneo dorsal medial do pé	Medial dorsal cutaneous nerve of foot	nervoso	6576	
+Nervo cutâneo dorsal intermediário do pé	Intermediate dorsal cutaneous nerve of foot	nervoso	6577	
+Ramos digitais dorsais do nervo fibular superficial	Dorsal digital branches of superficial fibular nerve	nervoso	6578	
+Nervo fibular profundo	Deep fibular nerve	nervoso	6579	
+Ramos musculares do nervo fibular profundo	Muscular branches of deep fibular nerve	nervoso	6580	
+Ramos digitais dorsais do nervo fibular profundo	Dorsal digital branches of deep fibular nerve	nervoso	6581	
+Nervo tibial	Tibial nerve	nervoso	6582	
+Nervo cutâneo sural medial	Medial sural cutaneous nerve	nervoso	6585	
+Nervo sural	Sural nerve	nervoso	6586	
+Nervo plantar medial	Medial plantar nerve	nervoso	6590	
+Ramos digitais plantares comuns do nervo plantar medial	Common plantar digital branches of medial plantar nerve	nervoso	6591	
+Ramos digitais plantares próprios do nervo plantar medial	Proper plantar digital branches of medial plantar nerve	nervoso	6592	
+Nervo plantar lateral	Lateral plantar nerve	nervoso	6593	
+Ramos digitais plantares comuns do nervo plantar lateral	Common plantar digital branches of lateral plantar nerve	nervoso	6595	
+Ramos digitais plantares próprios do nervo plantar lateral	Proper plantar digital branches of lateral plantar nerve	nervoso	6596	
+Tronco simpático	Sympathetic trunk	nervoso	6602	
+Gânglios do tronco simpático	Ganglia of sympathetic trunk	nervoso	6606	
+Nervos simpáticos	Sympathetic nerves	nervoso	6617	
+Córnea	Cornea	nervoso	6744	
+Esclera	Sclera	nervoso	6750	
+Íris	Iris	nervoso	6753	
+Retina	Retina	nervoso	6776	
+Segmento anterior do bulbo do olho	Anterior segment of eyeball	nervoso	6790	
+Câmara anterior do bulbo do olho	Anterior chamber of eyeball	nervoso	6792	
+Fibras zonulares	Zonular fibres	nervoso	6796	
+Lente (cristalino)	Lens	nervoso	6798	Cristalino
+Segmento posterior do bulbo do olho	Posterior segment of eyeball	nervoso	6806	
+Corpo vítreo	Vitreous body	nervoso	6809	
+Ligamento suspensor do bulbo do olho	Suspensory ligament of eyeball	nervoso	6818	
+Glândula lacrimal	Lacrimal gland	nervoso	6846	
+Canalículo lacrimal	Lacrimal canaliculus	nervoso	6855	
+Ampola do canalículo lacrimal	Ampulla of lacrimal canaliculus	nervoso	6856	
+Saco lacrimal	Lacrimal sac	nervoso	6857	
+Ducto lacrimonasal	Nasolacrimal duct	nervoso	6859	
+Membrana timpânica	Tympanic membrane	nervoso	6870	
+Tuba auditiva	Auditory tube	nervoso	6926	
+Vestíbulo	Vestibule	nervoso	6942	
+Cóclea	Cochlea	nervoso	6964	
+Giro e sulco frontopolares transversos	Transverse frontopolar gyrus and sulcus*	nervoso	7210	
+Núcleo intermediomedial	Intermediomedial nucleus	nervoso	7221	
+	Posterior transverse collateral sulcus	nervoso		
+	Anterior occipital sulcus*	nervoso		
+	Inferior occipital gyrus and sulcus*	nervoso		
+	Lateral occipital gyrus (Middle occipital gyrus*)	nervoso		
+	Sulcus interm_prim-Jensen	nervoso		
+Palato mole	Soft palate	digestorio	2780	
+Úvula do palato	Uvula of palate	digestorio	2781	
+Gengiva	Gingiva	digestorio	2790	
+Glândula parótida	Parotid gland	digestorio	2800	
+Ducto parotídeo	Parotid duct	digestorio	2805	
+Glândula parótida acessória	Accessory parotid gland	digestorio	2806	
+Glândula sublingual	Sublingual gland	digestorio	2807	
+Glândula submandibular	Submandibular gland	digestorio	2810	
+Ducto submandibular	Submandibular duct	digestorio	2811	
+Língua	Tongue	digestorio	2820	
+Nasofaringe	Nasopharynx	digestorio	2862	
+Orofaringe	Oropharynx	digestorio	2875	
+Laringofaringe	Laryngopharynx	digestorio	2879	
+Esôfago	Oesophagus	digestorio	2887	
+Estômago	Stomach	digestorio	2901	
+Mucosa do estômago	Mucosa of stomach	digestorio	2914	
+Duodeno	Duodenum	digestorio	2944	
+Jejuno	Jejunum	digestorio	2958	
+Apêndice vermiforme	Vermiform appendix	digestorio	2976	
+Colo ascendente	Ascending colon	digestorio	2982	Cólon ascendente
+Colo transverso	Transverse colon	digestorio	2984	Cólon transverso
+Colo descendente	Descending colon	digestorio	2986	Cólon descendente
+Colo sigmoide	Sigmoid colon	digestorio	2987	Cólon sigmoide
+Tênia mesocólica	Mesocolic taenia	digestorio	2994	
+Tênia omental	Omental taenia	digestorio	2995	
+Tênia livre	Free taenia	digestorio	2996	
+Fígado	Liver	digestorio	3023	
+Segmento posterolateral esquerdo do fígado (II)	Left posterior lateral segment of liver (II)	digestorio	3068	
+Segmento anterolateral esquerdo do fígado (III)	Left anterior lateral segment of liver (III)	digestorio	3069	
+Segmento medial esquerdo do fígado (IV)	Left medial segment of liver	digestorio	3071	
+Segmento posterior do fígado (I)	Posterior segment of liver (I)	digestorio	3073	
+Segmento anteromedial do fígado (V)	Anterior medial segment of liver (V)	digestorio	3076	
+Segmento posteromedial do fígado (VIII)	Posterior medial segment of liver (VIII)	digestorio	3077	
+Segmento anterolateral do fígado (VI)	Anterior lateral segment of liver (VI)	digestorio	3079	
+Segmento posterolateral do fígado (VII)	Posterior lateral segment of liver (VII)	digestorio	3080	
+Vesícula biliar	Gallbladder	digestorio	3081	
+Ducto colédoco	Bile duct	digestorio	3103	Ducto biliar
+Pâncreas	Pancreas	digestorio	3114	
+Ducto pancreático	Pancreatic duct	digestorio	3129	
+Ducto pancreático acessório	Accessory pancreatic duct	digestorio	3131	
+Mucosa da cavidade nasal	Mucosa of nasal cavity	respiratorio	3158	
+Epiglote	Epiglottis	respiratorio	3190	
+Traqueia	Trachea	respiratorio	3213	
+Brônquio principal direito	Right main bronchus	respiratorio	3237	
+Brônquio lobar superior direito	Right superior lobar bronchus	respiratorio	3238	
+Brônquio segmentar apical do pulmão direito (BI)	Apical segmental bronchus of right lung (BI)	respiratorio	3239	
+Brônquio segmentar posterior do pulmão direito (BII)	Posterior segmental bronchus of right lung	respiratorio	3240	
+Brônquio segmentar anterior do pulmão direito (BIII)	Anterior segmental bronchus of right lung	respiratorio	3241	
+Brônquio intermediário	Intermediate bronchus	respiratorio	3242	
+Brônquio lobar médio	Middle lobar bronchus	respiratorio	3243	
+Brônquio segmentar lateral do pulmão direito (BIV)	Lateral segmental bronchus of right lung	respiratorio	3244	
+Brônquio segmentar medial do pulmão direito (BV)	Medial segmental bronchus of right lung	respiratorio	3245	
+Brônquio lobar inferior direito	Right inferior lobar bronchus	respiratorio	3246	
+Brônquio segmentar superior do pulmão direito (BVI)	Superior segmental bronchus of right lung	respiratorio	3247	
+Brônquio medial basal segmentar do pulmão direito (BVII)	Medial basal segmental bronchus of right lung	respiratorio	3248	
+Brônquio segmentar basal lateral do pulmão direito (BIX)	Lateral basal segmental bronchus of right lung	respiratorio	3250	
+Brônquio segmentar basal posterior do pulmão direito (BX)	Posterior basal segmental bronchus of right lung	respiratorio	3251	
+Brônquio principal esquerdo	Left main bronchus	respiratorio	3252	
+Brônquio lobar superior esquerdo	Left superior lobar bronchus	respiratorio	3253	
+Brônquio segmentar apicoposterior do pulmão esquerdo (BI+BII)	Apicoposterior segmental bronchus of left lung (BI+BII)	respiratorio	3254	
+Brônquio segmentar anterior do pulmão esquerdo (BIII)	Anterior segmental bronchus of left lung (BIII)	respiratorio	3255	
+Brônquio segmentar lingular superior-pulmão esquerdo (BIV)	Superior lingular segmental broncus of left lung (BIV)	respiratorio	3256	
+Brônquio segmentar lingular inferior do pulmão esquerdo (BV)	Inferior lingular segmental bronchus of left lung (BV)	respiratorio	3257	
+Brônquio lobar inferior esquerdo	Left inferior lobar bronchus	respiratorio	3258	
+Brônquio segmentar superior do pulmão esquerdo(BVI)	Superior segmental bronchus of left lung	respiratorio	3259	
+Brônquio medial basal segmentar do pulmão esquerdo(BVII)	Medial basal segmental bronchus of left lung	respiratorio	3260	
+Brônquio segmentar basal anteromedial do pulmão esquerdo	Anteromedial basal segmental bronchus of left lung	respiratorio	3261	
+Brônquio segmentar basal anterior do pulmão esquerdo(BVIII)	Anterior basal segmental bronchus of left lung	respiratorio	3262	
+Brônquio segmentar basal lateral do pulmão esquerdo(BIX)	Lateral basal segmental bronchus of left lung	respiratorio	3263	
+Brônquio segmentar basal posterior do pulmão esquerdo(BX)	Posterior basal segmental bronchus of left lung	respiratorio	3264	
+Lobo superior do pulmão direito	Superior lobe of right lung	respiratorio	3284	
+Lobo médio do pulmão direito	Middle lobe of right lung	respiratorio	3289	
+Lobo inferior do pulmão direito	Inferior lobe of right lung	respiratorio	3293	
+Lobo superior do pulmão esquerdo	Superior lobe of left lung	respiratorio	3300	
+Lobo inferior do pulmão esquerdo	Inferior lobe of left lung	respiratorio	3308	
+Pleura	Pleura	respiratorio	3322	
+Rim	Kidney	urinario	3358	
+Pelve renal	Renal pelvis	urinario	3384	
+Ureter	Ureter	urinario	3394	
+Bexiga urinária	Urinary bladder	urinario	3401	
+Uretra	Urethra	urinario	3425	
+Testículo	Testis	genital-masculino	3576	Testis
+Epidídimo	Epididymis	genital-masculino	3603	
+Ducto deferente	Ductus deferens	genital-masculino	3621	
+Glândula seminal	Seminal gland	genital-masculino	3631	
+Ducto ejaculatório	Ejaculatory duct	genital-masculino	3636	
+Próstata	Prostate	genital-masculino	3637	
+Glande do pênis	Glans penis	genital-masculino	3668	
+Corpo cavernoso do pênis	Corpus cavernosum of penis	genital-masculino	3678	
+Corpo esponjoso do pênis	Corpus spongiosum of penis	genital-masculino	3681	
+Mesocólon	Mesocolon	digestorio	3744	
+Mesoapêndice	Meso-appendix	digestorio	3749	
+Omento menor	Lesser omentum	digestorio	3750	
+Omento maior	Greater omentum	digestorio	3757	
+Adenohipófise	Adenohypophysis	endocrino	3855	
+Neuro-hipófise	Neurohypophysis	endocrino	3859	
+Glândula pineal	Pineal gland	endocrino	3862	
+Glândula tireoide	Thyroid gland	endocrino	3863	
+Glândula paratireoide superior	Superior parathyroid gland	endocrino	3871	
+Glândula paratireoide inferior	Inferior parathyroid gland	endocrino	3872	
+Glândula suprarrenal	Suprarenal gland	endocrino	3874	
+Baço	Spleen	endocrino	5159	
+Lobo direito do timo	Right lobe of thymus	endocrino	7223	
+Lobo esquerdo do timo	Left lobe of thymus	endocrino	7224	
+Lóbulo da orelha	Lobule of auricle	tegumentar	105	
+Hélice	Helix	tegumentar	106	
+Antélice	Antihelix	tegumentar	108	
+Ramos da antélice	Crura of antihelix	tegumentar	109	
+Antítrago	Antitragus	tegumentar	110	
+Trago	Tragus	tegumentar	111	
+Região frontal	Frontal region	tegumentar	180	
+Pelos da sobrancelha	Eyebrow(hair)	tegumentar	181	
+Sobrancelha	Eyebrow	tegumentar	181	
+Região parietal	Parietal region	tegumentar	182	
+Região occipital	Occipital region	tegumentar	183	
+Região temporal	Temporal region	tegumentar	184	
+Região mastóidea	Mastoid region	tegumentar	185	
+Região auricular	Auricular region	tegumentar	186	
+Fossa triangular	Triangular fossa	tegumentar	187	
+Escafa	Scapha	tegumentar	188	
+Concha da orelha	Concha of auricle	tegumentar	189	
+Cimba da concha	Cymba conchae	tegumentar	190	
+Cavidade da concha	Cavity of concha	tegumentar	191	
+Incisura anterior da orelha	Anterior notch of auricle	tegumentar	192	
+Incisura intertrágica	Intertragic incisure	tegumentar	193	
+Tubérculo auricular	Auricular tubercle	tegumentar	194	
+Ápice da orelha	Apex of auricle	tegumentar	195	
+Sulco auricular posterior	Posterior auricular groove	tegumentar	196	
+Fossa da antélice	Fossa antihelica	tegumentar	198	
+Eminência da concha	Eminencia conchae	tegumentar	199	
+Região orbital	Orbital region	tegumentar	203	
+Região infraorbital	Infraorbital region	tegumentar	212	
+Região bucal	Buccal region	tegumentar	213	
+Região zigomática	Zygomatic region	tegumentar	215	
+Região nasal	Nasal region	tegumentar	216	
+Sulco nasolabial	Nasolabial sulcus	tegumentar	220	
+Região oral	Oral region	tegumentar	221	
+Filtro	Philtrum	tegumentar	222	
+Tubérculo do lábio superior	Tubercle of upper lip	tegumentar	223	
+Comissura labial	Labial commissure	tegumentar	224	
+Ângulo da boca	Angle of mouth	tegumentar	225	
+Sulco mentolabial	Mentolabial sulcus	tegumentar	226	
+Região mentual	Mental region	tegumentar	227	
+Trígono submandibular	Submandibular triangle	tegumentar	232	
+Triângulo submentual	Submental triangle	tegumentar	233	
+Trígono carótico	Carotid triangle	tegumentar	235	
+Triângulo muscular	Muscular triangle	tegumentar	236	
+Região esternocleidomastóidea	Sternocleidomastoid region	tegumentar	237	
+Fossa supraclavicular menor	Lesser supraclavicular fossa	tegumentar	238	
+Região lateral do pescoço	Lateral region of neck	tegumentar	239	
+Fossa supraclavicular maior	Greater subclavian fossa	tegumentar	240	
+Região pré-esternal	Presternal region	tegumentar	247	
+Fossa infraclavicular	Infraclavicular fossa	tegumentar	248	
+Trígono clavipeitoral	Deltopectoral triangle	tegumentar	249	
+Região peitoral	Pectoral region	tegumentar	251	
+Região mamária	Mammary region	tegumentar	252	
+Região inframamária	Inframammary region	tegumentar	253	
+Região lateral do tórax	Lateral region of thorax	tegumentar	254	
+Hipocôndrio	Hypochondriac region	tegumentar	256	
+Epigástrio	Epigastric region	tegumentar	257	
+Flanco (região lateral do abdome)	Lateral region of abdomen	tegumentar	259	
+Região umbilical	Umbilical region	tegumentar	260	
+Umbigo	Umbilicus	tegumentar	261	
+Região inguinal	Inguinal region	tegumentar	262	
+Hipogástrio	Hypogastric region	tegumentar	263	
+Região vertebral	Vertebral region	tegumentar	265	
+Região escapular	Scapular region	tegumentar	266	
+Trígono da ausculta	Triangle of auscultation	tegumentar	267	
+Região infraescapular	Infrascapular region	tegumentar	268	
+Região lombar	Lumbar region	tegumentar	269	
+Região sacral	Sacral region	tegumentar	272	
+Região anal	Anal region	tegumentar	277	
+Região urogenital	Urogenital region	tegumentar	279	
+Região deltóidea	Deltoid region	tegumentar	283	
+Região anterior do braço	Anterior region of arm	tegumentar	285	
+Sulco bicipital lateral	Lateral bicipital groove	tegumentar	286	
+Sulco bicipital medial	Medial bicipital groove	tegumentar	287	
+Região posterior do braço	Posterior region of arm	tegumentar	288	
+Região anterior do cotovelo	Anterior region of elbow	tegumentar	290	
+Fossa cubital	Cubital fossa	tegumentar	291	
+Região posterior do cotovelo	Posterior region of elbow	tegumentar	292	
+Região anterior do antebraço	Anterior region of forearm	tegumentar	294	
+Região posterior do antebraço	Posterior region of forearm	tegumentar	295	
+Borda lateral do antebraço	Lateral border of forearm	tegumentar	296	
+Borda medial do antebraço	Medial border of forearm	tegumentar	297	
+Região anterior do punho	Anterior region of wrist	tegumentar	299	
+Região posterior do punho	Posterior region of wrist	tegumentar	300	
+Tabaqueira anatômica (fovéola radial)	Radial foveola	tegumentar	301	Tabaqueira anatômica
+Dorso da mão	Dorsum of hand	tegumentar	304	
+Palma da mão	Palm	tegumentar	305	
+Faces palmares dos dedos da mão	Palmar surface of digits of hand	tegumentar	309	
+Faces dorsais dos dedos da mão	Dorsal surfaces of digits of hand	tegumentar	310	
+Região glútea	Gluteal region	tegumentar	313	
+Sulco glúteo	Gluteal fold	tegumentar	315	
+Região do quadril	Hip region	tegumentar	316	
+Região anterior da coxa	Anterior region of thigh	tegumentar	318	
+Trígono femoral	Femoral triangle	tegumentar	319	
+Região posterior da coxa	Posterior region of thigh	tegumentar	320	
+Região anterior do joelho	Anterior region of knee	tegumentar	322	
+Região posterior do joelho	Posterior region of knee	tegumentar	323	
+Fossa poplítea	Popliteal fossa	tegumentar	324	
+Região anterior da perna	Anterior region of leg	tegumentar	326	
+Região posterior da perna	Posterior region of leg	tegumentar	327	
+Região anterior do tornozelo	Anterior region of ankle	tegumentar	330	
+Região retromaleolar lateral	Lateral retromalleolar region	tegumentar	332	
+Região retromaleolar medial	Medial retromalleolar region	tegumentar	333	
+Região calcânea	Heel region	tegumentar	335	
+Dorso do pé	Dorsum of foot	tegumentar	336	
+Planta do pé	Sole	tegumentar	337	
+Parte lateral do arco longitudinal do pé	Lateral part of longitudinal arch of foot	tegumentar	339	
+Parte medial do arco longitudinal do pé	Medial part of longitudinal arch of foot	tegumentar	340	
+Arco transverso proximal do pé	Proximal transverse arch of foot	tegumentar	341	
+Arco transverso distal do pé	Distal transverse arch of foot	tegumentar	342	
+Borda lateral do pé	Lateral border of foot	tegumentar	343	
+Borda medial do pé	Medial border of foot	tegumentar	344	
+Região metatarsal	Metatarsal region	tegumentar	345	
+Eminência do hálux	Hallucial eminence	tegumentar	346	
+Faces plantares dos dedos do pé	Plantar surfaces of digits of foot	tegumentar	348	
+Faces dorsais dos dedos do pé	Dorsal surfaces of digits of foot	tegumentar	349	
+Maléolo medial (pele)	Medial malleola*	tegumentar	1421	
+Maléolo lateral (pele)	Lateral malleola*	tegumentar	1442	
+Cabelo	Hair	tegumentar	7055	
+Cabelos	Hairs of head	tegumentar	7055	
+Cílios	Eyelashes	tegumentar	7057	
+Pelos pubianos	Pubic hair	tegumentar	7062	
+Lâmina da unha da mão	Nail plate	tegumentar	7066	
+Perioníquio do pé	Peryonix (foot)	tegumentar	7071	
+Perioníquio da mão	Peryonix	tegumentar	7071	
+Lâmina da unha do pé	Nail plate (foot)	tegumentar	7208	
+Região interescapular	Interscapular region*	tegumentar	7209	
+	Eminencia fossae triangularis	tegumentar		
+	Eminencia scaphae	tegumentar		
+	Parotidomassetereic region	tegumentar		
+	Posterior cervical region	tegumentar		
+Válvula inferior da valva atrioventricular direita	Inferior leaflet of right atrioventricular valve	cardiovascular	3985	
+Válvula septal da valva atrioventricular direita	Septal leaflet of right atrioventricular valve	cardiovascular	3986	
+Válvula posterior da valva atrioventricular esquerda	Posterior leaflet of left atrioventricular valve	cardiovascular	3990	
+Válvula coronária direita da valva da aorta	Right coronary leaflet	cardiovascular	3995	
+Válvula coronária esquerda da valva da aorta	Left coronary leaflet	cardiovascular	3996	
+Válvula não coronária da valva da aorta	Non-coronary leaflet	cardiovascular	3997	
+Válvula semilunar direita da valva do tronco pulmonar	Right semilunar leaflet of pulmonary valve	cardiovascular	4010	
+Válvula semilunar esquerda da valva do tronco pulmonar	Left semilunar leaflet of pulmonary valve	cardiovascular	4011	
+Válvula semilunar anterior da valva do tronco pulmonar	Anterior semilunar leaflet of pulmonary valve	cardiovascular	4012	
+Átrio direito	Right atrium	cardiovascular	4022	
+Ventrículo direito	Right ventricle	cardiovascular	4038	
+Músculo papilar anterior do ventrículo direito	Anterior papillary muscle of right ventricle	cardiovascular	4044	
+Músculo papilar inferior do ventrículo direito	Inferior papillary muscle of right ventricle	cardiovascular	4045	
+Músculo papilar septal do ventrículo direito	Septal papillary muscle of right ventricle	cardiovascular	4046	
+Átrio esquerdo	Left atrium	cardiovascular	4054	
+Ventrículo esquerdo	Left ventricle	cardiovascular	4062	
+Músculo papilar inferior do ventrículo esquerdo	Inferior papillary muscle of left ventricle	cardiovascular	4068	
+Tronco pulmonar	Pulmonary trunk	cardiovascular	4075	
+Bifurcação do tronco pulmonar	Bifurcation of pulmonary trunk	cardiovascular	4076	
+Artéria pulmonar direita	Right pulmonary artery	cardiovascular	4077	
+Artéria lobar superior do pulmão direito	Superior lobar artery of right lung	cardiovascular	4078	
+Artéria segmentar apical do pulmão direito	Apical segmental artery of right lung	cardiovascular	4079	
+Artéria segmentar anterior do pulmão direito	Anterior segmental artery of right lung	cardiovascular	4080	
+Artéria segmentar posterior do pulmão direito	Posterior segmental artery of right lung	cardiovascular	4081	
+Artéria lobar média do pulmão direito	Middle lobar artery of right lung	cardiovascular	4082	
+Artéria segmentar medial do pulmão direito	Medial segmental artery of right lung	cardiovascular	4083	
+Artéria segmentar lateral do pulmão direito	Lateral segmental artery of right lung	cardiovascular	4084	
+Artéria lobar inferior do pulmão direito	Inferior lobar artery of right lung	cardiovascular	4085	
+Artéria segmentar superior do pulmão direito	Superior segmental artery of right lung	cardiovascular	4086	
+Artéria segmentar basal anterior do pulmão direito	Anterior basal segmental artery of right lung	cardiovascular	4087	
+Artéria segmentar basal lateral do pulmão direito	Lateral basal segmental artery of right lung	cardiovascular	4088	
+Artéria segmentar basal medial do pulmão direito	Medial basal segmental artery of right lung	cardiovascular	4089	
+Artéria segmentar basal posterior do pulmão direito	Posterior basal segmental artery of right lung	cardiovascular	4090	
+Artéria pulmonar esquerda	Left pulmonary artery	cardiovascular	4091	
+Artéria segmentar apical do pulmão esquerdo	Apical segmental artery of left lung	cardiovascular	4095	
+Artéria segmentar anterior do pulmão esquerdo	Anterior segmental artery of left lung	cardiovascular	4096	
+Artéria segmentar posterior do pulmão esquerdo	Posterior segmental artery of left lung	cardiovascular	4097	
+Artéria lingular inferior do pulmão esquerdo	Inferior lingular artery of left lung	cardiovascular	4099	
+Artéria lingular superior do pulmão esquerdo	Superior lingular artery of left lung	cardiovascular	4100	
+Artéria segmentar superior do pulmão esquerdo	Superior segmental artery of left lung	cardiovascular	4102	
+Artéria segmentar basal anterior do pulmão esquerdo	Anterior basal segmental artery of left lung	cardiovascular	4103	
+Artéria segmentar basal lateral do pulmão esquerdo	Lateral basal segmental artery of left lung	cardiovascular	4104	
+Artéria segmentar basal medial do pulmão esquerdo	Medial basal segmental artery of left lung	cardiovascular	4105	
+Artéria segmentar basal posterior do pulmão esquerdo	Posterior basal segmental artery of left lung	cardiovascular	4106	
+Veia pulmonar superior direita	Right superior pulmonary vein	cardiovascular	4108	
+Veia apical do pulmão direito	Apical vein of right lung	cardiovascular	4109	
+Veia anterior do pulmão direito	Anterior vein of right lung	cardiovascular	4110	
+Veia posterior do pulmão direito	Posterior vein of right lung	cardiovascular	4111	
+Veia lateral do pulmão direito	Lateral vein of right lung	cardiovascular	4113	
+Veia medial do pulmão direito	Medial vein of right lung	cardiovascular	4114	
+Veia pulmonar inferior direita	Right inferior pulmonary vein	cardiovascular	4115	
+Veia superior do pulmão direito	Superior vein of right lung	cardiovascular	4116	
+Veia basal superior do pulmão direito	Superior basal vein of right lung	cardiovascular	4117	
+Veia basal inferior do pulmão direito	Inferior basal vein of right lung	cardiovascular	4118	
+Veia pulmonar superior esquerda	Left superior pulmonary vein	cardiovascular	4119	
+Veia apicoposterior do pulmão esquerdo	Apicoposterior vein of left lung	cardiovascular	4120	
+Veia anterior do pulmão esquerdo	Anterior vein of left lung	cardiovascular	4121	
+Veia lingular do pulmão esquerdo	Lingular vein of left lung	cardiovascular	4122	
+Veia lingular superior do pulmão esquerdo	Superior lingular vein of left lung	cardiovascular	4123	
+Veia lingular inferior do pulmão esquerdo	Inferior lingular vein of left lung	cardiovascular	4124	
+Veia pulmonar inferior esquerda	Left inferior pulmonary vein	cardiovascular	4125	
+Veia superior do pulmão esquerdo	Superior vein of left lung	cardiovascular	4126	
+Veia basal superior do pulmão esquerdo	Superior basal vein of left lung	cardiovascular	4127	
+Veia basal inferior do pulmão esquerdo	Inferior basal vein of left lung	cardiovascular	4128	
+Artéria coronária direita	Right coronary artery	cardiovascular	4131	
+Ramo inferolateral direito da artéria coronária direita	Right inferolateral branch of right coronary artery	cardiovascular	4141	
+Artéria coronária esquerda	Left coronary artery	cardiovascular	4142	
+Artéria interventricular anterior	Anterior interventricular artery	cardiovascular	4143	Artéria descendente anterior
+Ramos septais da artéria interventricular anterior	Septal branches of anterior interventricular artery	cardiovascular	4147	
+Artéria circunflexa do coração	Circumflex artery of heart	cardiovascular	4148	
+Seio coronário	Coronary sinus	cardiovascular	4158	
+Veia cardíaca magna	Great cardiac vein	cardiovascular	4159	
+Veia inferior do ventrículo esquerdo	Inferior vein of left ventricle (//Posterior '')|Inferior vein of left ventricle	cardiovascular	4162	
+Veia cardíaca média	Middle cardiac vein	cardiovascular	4165	
+Parte ascendente da aorta	Ascending aorta	cardiovascular	4176	Aorta ascendente
+Arco da aorta	Aortic arch	cardiovascular	4177	Arco aórtico
+Tronco braquiocefálico	Brachiocephalic trunk	cardiovascular	4179	
+Artéria carótida comum direita	Right common carotid artery	cardiovascular	4181	
+Artéria subclávia direita	Right subclavian artery	cardiovascular	4182	
+Artéria carótida comum esquerda	Left common carotid artery	cardiovascular	4183	
+Artéria subclávia esquerda	Left subclavian artery	cardiovascular	4184	
+Parte torácica da aorta	Thoracic aorta	cardiovascular	4186	Aorta torácica
+Artérias intercostais posteriores	Posterior intercostal arteries	cardiovascular	4191	
+Artérias frênicas superiores	Superior phrenic arteries	cardiovascular	4201	
+Artéria subcostal	Subcostal artery	cardiovascular	4202	
+Parte abdominal da aorta	Abdominal aorta	cardiovascular	4205	Aorta abdominal
+Artéria frênica inferior	Inferior phrenic artery	cardiovascular	4206	
+Artérias lombares	Lumbar arteries	cardiovascular	4208	
+Tronco celíaco	Coeliac trunk	cardiovascular	4211	
+Artéria gástrica esquerda	Left gastric artery	cardiovascular	4212	
+Artéria hepática comum	Common hepatic artery	cardiovascular	4214	
+Artéria gastroduodenal	Gastroduodenal artery	cardiovascular	4215	
+Artéria hepática própria	Proper hepatic artery	cardiovascular	4227	
+Artéria esplênica	Splenic artery	cardiovascular	4239	
+Artéria mesentérica superior	Superior mesenteric artery	cardiovascular	4252	
+Artéria pancreaticoduodenal inferior	Inferior pancreaticoduodenal artery	cardiovascular	4253	
+Artéria pancreaticoduodenal inferior anterior	Anterior inferior pancreaticoduodenal artery	cardiovascular	4254	
+Artéria ileocólica	Ileocolic artery	cardiovascular	4258	
+Artéria apendicular	Appendicular artery	cardiovascular	4261	
+Ramo ileal da artéria ileocólica	Ileal branch of ileocolic artery	cardiovascular	4262	
+Ramo cólico da artéria ileocólica	Colic branch of ileocolic artery	cardiovascular	4263	
+Artéria cólica direita	Right colic artery	cardiovascular	4264	
+Artéria cólica média	Middle colic artery	cardiovascular	4265	
+Artéria marginal do colo	Marginal artery	cardiovascular	4266	
+Artéria suprarrenal inferior	Inferior suprarenal artery	cardiovascular	4271	
+Ramo anterior da artéria renal	Anterior branch of renal artery	cardiovascular	4272	
+Ramo posterior da artéria renal	Posterior branch of renal artery	cardiovascular	4277	
+Artéria mesentérica inferior	Inferior mesenteric artery	cardiovascular	4291	
+Artéria cólica esquerda	Left colic artery	cardiovascular	4292	
+Ramo ascendente da artéria cólica esquerda	Ascending branch of left colic artery	cardiovascular	4293	
+Ramo descendente da artéria cólica esquerda	Descending branch of left colic artery	cardiovascular	4294	
+Artérias sigmoides	Sigmoid arteries	cardiovascular	4295	
+Artéria retal superior	Superior anorectal artery	cardiovascular	4296	
+Artéria sacral mediana	Median sacral artery	cardiovascular	4298	
+Artéria ilíaca comum	Common iliac artery	cardiovascular	4301	
+Artéria ilíaca interna	Internal iliac artery	cardiovascular	4302	
+Divisão posterior da artéria ilíaca interna	Posterior division of internal iliac artery	cardiovascular	4303	
+Artéria iliolombar	Iliolumbar artery	cardiovascular	4304	
+Ramo lombar da artéria iliolombar	Lumbar branch of iliolumbar artery	cardiovascular	4305	
+Ramo espinal da artéria iliolombar	Spinal branch of iliolumbar artery	cardiovascular	4306	
+Ramo ilíaco da artéria iliolombar	Iliacus branch of iliolumbar artery	cardiovascular	4307	
+Artéria glútea superior	Superior gluteal artery	cardiovascular	4310	
+Divisão anterior da artéria ilíaca interna	Anterior division of internal iliac artery	cardiovascular	4315	
+Artéria obturatória	Obturator artery	cardiovascular	4323	
+Artéria pudenda interna	Internal pudendal artery	cardiovascular	4341	
+Artéria profunda do pênis	Deep artery of penis	cardiovascular	4350	
+Artéria dorsal do pênis	Dorsal artery of penis	cardiovascular	4354	
+Artéria glútea inferior	Inferior gluteal artery	cardiovascular	4355	
+Artéria ilíaca externa	External iliac artery	cardiovascular	4357	
+Artéria epigástrica inferior	Inferior epigastric artery	cardiovascular	4358	
+Artéria carótida externa	External carotid artery	cardiovascular	4369	
+Artéria faríngea ascendente	Ascending pharyngeal artery	cardiovascular	4378	
+Artéria facial	Facial artery	cardiovascular	4388	
+Artéria submentual	Submental artery	cardiovascular	4391	
+Artéria labial inferior	Inferior labial artery	cardiovascular	4393	
+Artéria labial superior	Superior labial artery	cardiovascular	4394	
+Artéria angular	Angular artery	cardiovascular	4397	
+Artéria occipital	Occipital artery	cardiovascular	4398	
+Artéria temporal superficial	Superficial temporal artery	cardiovascular	4413	
+Artéria transversa da face	Transverse facial artery	cardiovascular	4416	
+Ramo frontal da artéria temporal superficial	Frontal branch of superficial temporal artery	cardiovascular	4420	
+Artéria maxilar	Maxillary artery	cardiovascular	4422	
+Artéria alveolar inferior	Inferior alveolar artery	cardiovascular	4426	
+Ramo milo-hióideo da artéria alveolar inferior	Mylohyoid branch of inferior alveolar artery	cardiovascular	4427	
+Ramo mentual da artéria alveolar inferior	Mental branch of inferior alveolar artery	cardiovascular	4430	
+Artéria meníngea média	Middle meningeal artery	cardiovascular	4431	
+Ramo acessório da artéria meníngea média	Accessory branch of middle meningeal artery	cardiovascular	4432	
+Artéria temporal profunda anterior	Anterior deep temporal artery	cardiovascular	4440	
+Artéria temporal profunda posterior	Posterior deep temporal artery	cardiovascular	4441	
+Artéria bucal	Buccal artery	cardiovascular	4443	
+Artéria alveolar superior posterior	Posterior superior alveolar artery	cardiovascular	4444	
+Artéria infraorbital	Infra-orbital artery	cardiovascular	4447	
+Artéria do canal pterigóideo	Artery of pterygoid canal	cardiovascular	4454	
+Artéria palatina descendente	Descending palatine artery	cardiovascular	4456	
+Artéria palatina maior	Greater palatine artery	cardiovascular	4457	
+Ramos nasais posteriores laterais da artéria esfenopalatina	Posterior lateral nasal branches of sphenopalatine artery.	cardiovascular	4461	
+Ramos septais posteriores da artéria esfenopalatina	Posterior septal branches of sphenopalatine artery	cardiovascular	4462	
+Artéria carótida interna	Internal carotid artery	cardiovascular	4463	
+Artéria oftálmica	Ophthalmic artery	cardiovascular	4469	
+Artéria central da retina	Central retinal artery	cardiovascular	4470	
+Artéria lacrimal	Lacrimal artery	cardiovascular	4476	
+Artérias ciliares posteriores curtas	Short posterior ciliary arteries	cardiovascular	4479	
+Artérias ciliares posteriores longas	Long posterior ciliary arteries	cardiovascular	4481	
+Artéria supraorbital	Supra-orbital artery	cardiovascular	4486	
+Artéria etmoidal anterior	Anterior ethmoidal artery	cardiovascular	4487	
+Ramos septais anteriores da artéria etmoidal anterior	Anterior septal branches of anterior ethmoidal artery	cardiovascular	4489	
+Artéria etmoidal posterior	Posterior ethmoidal artery	cardiovascular	4492	
+Ramos septais da artéria etmoidal posterior	Septal branches of posterior ethmoidal artery	cardiovascular	4494	
+Artéria supratroclear	Supratrochlear artery	cardiovascular	4499	
+Artéria cerebral anterior	Anterior cerebral artery	cardiovascular	4502	
+Ramos orbitofrontais da artéria cerebral anterior	Orbitofrontal branches of anterior cerebral artery	cardiovascular	4504	
+Artéria calosomarginal	Callosomarginal artery	cardiovascular	4505	
+Ramos frontais da artéria calosomarginal	Frontal branches of callosomarginal artery	cardiovascular	4506	
+Artéria pericalosa	Pericallosal artery	cardiovascular	4507	
+Artéria cerebral média	Middle cerebral artery (M1-segment)|Middle cerebral artery (M3 segment)|Middle cerebral artery (M3-segment)	cardiovascular	4509	
+Artérias insulares	Insular branches of middle cerebral artery (M2-segment)|Insular branches of middle cerebral artery (M2)	cardiovascular	4512	
+Ramos temporais da artéria cerebral média	Temporal branches of middle cerebral artery	cardiovascular	4513	
+Ramos parietais da artéria cerebral média	Parietal branches of middle cerebral artery	cardiovascular	4515	
+Artéria comunicante anterior	Anterior communicating artery	cardiovascular	4517	
+Artéria comunicante posterior	Posterior communicating artery	cardiovascular	4521	
+Artéria espinal anterior	Anterior spinal artery	cardiovascular	4525	
+Ramo arterial pós-central	Postcentral arterial branch	cardiovascular	4530	
+Artéria vertebral	Vertebral artery	cardiovascular	4538	
+Artéria cerebelar inferior posterior	Posterior inferior cerebellar artery	cardiovascular	4542	
+Artéria basilar	Basilar artery	cardiovascular	4548	
+Artéria cerebelar inferior anterior	Anterior inferior cerebellar artery	cardiovascular	4550	
+Ramos pontinos mediais da artéria basilar	Medial pontine branches of basilar artery	cardiovascular	4560	
+Ramos pontinos laterais da artéria basilar	Lateral pontine branches of basilar artery	cardiovascular	4561	
+Artéria cerebelar superior	Superior cerebellar artery	cardiovascular	4563	
+Artéria cerebral posterior	Posterior cerebral artery	cardiovascular	4565	
+Artéria parieto-occipital	Parieto-occipital artery	cardiovascular	4571	
+Artéria occipital lateral	Lateral occipital artery	cardiovascular	4572	
+Artéria occipital medial	Medial occipital artery	cardiovascular	4574	
+Artéria torácica interna	Internal thoracic artery	cardiovascular	4576	
+Artéria musculofrênica	Musculophrenic artery	cardiovascular	4587	
+Artéria epigástrica superior	Superior epigastric artery	cardiovascular	4588	
+Tronco tireocervical	Thyrocervical trunk	cardiovascular	4590	
+Artéria tireóidea inferior	Inferior thyroid artery	cardiovascular	4591	
+Artéria supraescapular	Suprascapular artery	cardiovascular	4599	
+Artéria cervical transversa	Transverse cervical artery	cardiovascular	4601	
+Ramo superficial da artéria cervical transversa	Superficial branch of transverse cervical artery	cardiovascular	4602	
+Ramo profundo da artéria cervical transversa	Deep branch of transverse cervical artery	cardiovascular	4605	
+Tronco costocervical	Costocervical trunk	cardiovascular	4607	
+Artéria cervical profunda	Deep cervical artery	cardiovascular	4608	
+Artéria intercostal suprema	Supreme intercostal artery	cardiovascular	4609	
+Primeira artéria intercostal posterior	First posterior intercostal artery	cardiovascular	4610	
+Segunda artéria intercostal posterior	Second posterior intercostal artery	cardiovascular	4613	
+Artéria axilar	Axillary artery	cardiovascular	4616	
+Artéria toracoacromial	Thoraco-acromial artery	cardiovascular	4619	
+Ramos peitorais da artéria toracoacromial	Pectoral branches of thoraco-acromial artery	cardiovascular	4624	
+Artéria torácica lateral	Lateral thoracic artery	cardiovascular	4625	
+Artéria subescapular	Subscapular artery	cardiovascular	4627	
+Artéria toracodorsal	Thoracodorsal artery	cardiovascular	4628	
+Artéria circunflexa da escápula	Circumflex scapular artery	cardiovascular	4629	
+Artéria circunflexa anterior do úmero	Anterior circumflex humeral artery	cardiovascular	4630	
+Artéria circunflexa posterior do úmero	Posterior circumflex humeral artery	cardiovascular	4631	
+Artéria braquial	Brachial artery	cardiovascular	4632	
+Artéria profunda do braço	Deep brachial artery	cardiovascular	4634	Artéria braquial profunda
+Artéria colateral média	Middle collateral artery	cardiovascular	4637	
+Artéria colateral radial	Radial collateral artery	cardiovascular	4638	
+Artéria colateral ulnar superior	Superior ulnar collateral artery	cardiovascular	4639	
+Artéria colateral ulnar inferior	Inferior ulnar collateral artery	cardiovascular	4640	
+Artéria radial	Radial artery	cardiovascular	4641	
+Ramo carpal palmar da artéria radial	Palmar carpal branch of radial artery	cardiovascular	4644	
+Anastomose dorsal do carpo	Dorsal carpal anastomosis	cardiovascular	4647	
+Artérias metacarpais dorsais	Dorsal metacarpal arteries	cardiovascular	4648	
+Artérias digitais dorsais da mão	Dorsal digital arteries of hand	cardiovascular	4649	
+Arco palmar profundo	Deep palmar arch	cardiovascular	4652	
+Artérias metacarpais palmares	Palmar metacarpal arteries	cardiovascular	4653	
+Artéria ulnar	Ulnar artery	cardiovascular	4655	
+Artéria recorrente ulnar	Ulnar recurrent artery	cardiovascular	4656	
+Artéria interóssea comum	Common interosseous artery	cardiovascular	4661	
+Artéria interóssea posterior	Posterior interosseous artery	cardiovascular	4665	
+Artéria interóssea recorrente	Recurrent interosseous artery	cardiovascular	4666	
+Ramo dorsal do carpo da artéria ulnar	Dorsal carpal branch of ulnar artery	cardiovascular	4668	
+Arco palmar superficial	Superficial palmar arch	cardiovascular	4671	
+Artérias digitais palmares comuns	Common palmar digital arteries	cardiovascular	4672	
+Artérias digitais palmares próprias	Proper palmar digital arteries	cardiovascular	4673	
+Artéria femoral	Femoral artery	cardiovascular	4674	
+Artéria epigástrica superficial	Superficial epigastric artery	cardiovascular	4675	
+Artéria pudenda externa superficial	Superficial external pudendal artery	cardiovascular	4677	
+Artéria pudenda externa profunda	Deep external pudendal artery	cardiovascular	4678	
+Artéria profunda da coxa	Deep femoral artery	cardiovascular	4685	Artéria femoral profunda
+Artéria circunflexa femoral medial	Medial circumflex femoral artery	cardiovascular	4686	
+Artéria circunflexa femoral lateral	Lateral circumflex femoral artery	cardiovascular	4692	
+Ramo descendente da artéria circunflexa femoral lateral	Descending branch of lateral circumflex femoral artery	cardiovascular	4695	
+Artérias perfurantes da coxa	Perforating femoral arteries	cardiovascular	4696	
+Artéria poplítea	Popliteal artery	cardiovascular	4699	
+Artéria superior lateral do joelho	Superior lateral genicular artery	cardiovascular	4700	
+Artéria superior medial do joelho	Superior medial genicular artery	cardiovascular	4701	
+Artéria média do joelho	Middle genicular artery	cardiovascular	4702	
+Artéria inferior lateral do joelho	Inferior lateral genicular artery	cardiovascular	4704	
+Artéria inferior medial do joelho	Inferior medial genicular artery	cardiovascular	4705	
+Anastomose patelar	Patellar anastomosis	cardiovascular	4707	
+Artéria tibial anterior	Anterior tibial artery	cardiovascular	4708	
+Artéria dorsal do pé	Dorsalis pedis artery	cardiovascular	4714	Artéria pediosa
+Artéria tarsal lateral	Lateral tarsal artery	cardiovascular	4715	
+Artéria arqueada	Arcuate artery	cardiovascular	4717	
+Artérias metatarsais dorsais	Dorsal metatarsal arteries	cardiovascular	4718	
+Artérias digitais dorsais do pé	Dorsal digital arteries of foot	cardiovascular	4719	
+Artéria plantar profunda	Deep plantar artery	cardiovascular	4720	
+Artéria tibial posterior	Posterior tibial artery	cardiovascular	4721	
+Ramos calcâneos da artéria tibial posterior	Calcaneal branches of posterior tibial artery	cardiovascular	4726	
+Artéria fibular	Fibular artery	cardiovascular	4727	
+Ramos calcâneos da artéria fibular	Calcaneal branches of fibular artery	cardiovascular	4731	
+Artéria plantar medial	Medial plantar artery	cardiovascular	4734	
+Ramo superficial da artéria plantar medial	Superficial branch of medial plantar artery	cardiovascular	4736	
+Artéria plantar lateral	Lateral plantar artery	cardiovascular	4737	
+Arco plantar	Plantar arch	cardiovascular	4738	
+Artérias metatarsais plantares	Plantar metatarsal arteries	cardiovascular	4739	
+Ramos perfurantes das artérias metatarsais plantares	Perforating branches of plantar metatarsal arteries	cardiovascular	4740	
+Artérias digitais plantares comuns	Common plantar digital arteries	cardiovascular	4741	
+Artérias digitais plantares próprias	Proper plantar digital arteries	cardiovascular	4742	
+Veia cava superior	Superior vena cava	cardiovascular	4745	
+Veia ázigo	Azygos vein	cardiovascular	4747	
+Veia intercostal superior direita	Right superior intercostal vein	cardiovascular	4749	
+Veia frênica superior direita	Right superior phrenic vein	cardiovascular	4755	
+Veia subcostal direita	Right subcostal vein	cardiovascular	4756	
+Veia lombar ascendente direita	Right ascending lumbar vein	cardiovascular	4757	
+Veia hemiázigo acessória	Accessory hemi-azygos vein	cardiovascular	4758	
+Veia hemiázigo	Hemi-azygos vein	cardiovascular	4764	
+Veia subcostal esquerda	Left subcostal vein	cardiovascular	4770	
+Veia lombar ascendente esquerda	Left ascending lumbar vein	cardiovascular	4771	
+Veia vertebral	Vertebral vein	cardiovascular	4780	
+Veia occipital	Occipital vein	cardiovascular	4781	
+Veias torácicas internas	Internal thoracic veins	cardiovascular	4786	
+Veias epigástricas superiores	Superior epigastric veins	cardiovascular	4787	
+Veias musculofrênicas	Musculophrenic veins	cardiovascular	4789	
+Veia braquiocefálica direita	Right brachiocephalic vein	cardiovascular	4792	
+Veia braquiocefálica esquerda	Left brachiocephalic vein	cardiovascular	4794	
+Veia intercostal superior esquerda	Left superior intercostal vein	cardiovascular	4798	
+Veia jugular interna	Internal jugular vein	cardiovascular	4800	
+Veia lingual	Lingual vein	cardiovascular	4807	
+Veia tireóidea superior	Superior thyroid vein	cardiovascular	4812	
+Veia facial comum	Common facial vein	cardiovascular	4816	
+Veia facial	Facial vein	cardiovascular	4817	
+Veia angular	Angular vein	cardiovascular	4818	
+Veia labial superior	Superior labial vein	cardiovascular	4824	
+Veias labiais inferiores	Inferior labial veins	cardiovascular	4825	
+Veia submentual	Submental vein	cardiovascular	4829	
+Divisão anterior da veia retromandibular	Anterior division of retromandibular vein	cardiovascular	4830	
+Veia retromandibular	Retromandibular vein	cardiovascular	4831	
+Veias temporais superficiais	Superficial temporal veins	cardiovascular	4832	
+Veias maxilares	Maxillary veins	cardiovascular	4835	
+Seio sigmoide	Sigmoid sinus	cardiovascular	4847	
+Seio transverso	Transverse sinus	cardiovascular	4849	
+Seio petroso superior	Superior petrosal sinus	cardiovascular	4850	
+Seio reto	Straight sinus	cardiovascular	4853	
+Seio sagital inferior	Inferior sagittal sinus	cardiovascular	4854	
+Seio occipital	Occipital sinus	cardiovascular	4855	
+Seio sagital superior	Superior sagittal sinus	cardiovascular	4856	
+Seio petroso inferior	Inferior petrosal sinus	cardiovascular	4858	
+Seio cavernoso	Cavernous sinus	cardiovascular	4860	
+Seio intercavernoso anterior	Anterior intercavernous sinus	cardiovascular	4863	
+Seio intercavernoso posterior	Posterior intercavernous sinus	cardiovascular	4864	
+Plexo venoso basilar	Basilar venous plexus	cardiovascular	4866	
+Veia oftálmica superior	Superior ophthalmic vein	cardiovascular	4887	
+Veia oftálmica inferior	Inferior ophthalmic vein	cardiovascular	4900	
+Veia jugular externa	External jugular vein	cardiovascular	4956	
+Divisão posterior da veia retromandibular	Posterior division of retromandibular vein	cardiovascular	4957	
+Veia auricular posterior	Posterior auricular vein	cardiovascular	4958	
+Veia jugular anterior	Anterior jugular vein	cardiovascular	4959	
+Veia supraescapular	Suprascapular vein	cardiovascular	4961	
+Veia axilar	Axillary vein	cardiovascular	4963	
+Veia cefálica	Cephalic vein	cardiovascular	4964	
+Rede venosa dorsal da mão	Dorsal venous network of hand	cardiovascular	4967	
+Veias digitais dorsais da mão	Dorsal digital veins of hand	cardiovascular	4970	
+Veia torácica lateral	Lateral thoracic vein	cardiovascular	4971	
+Veia subescapular	Subscapular vein	cardiovascular	4972	
+Veia circunflexa da escápula	Circumflex scapular vein	cardiovascular	4973	
+Veia toracodorsal	Thoracodorsal vein	cardiovascular	4974	
+Veia circunflexa posterior do úmero	Posterior circumflex humeral vein	cardiovascular	4975	
+Veia circunflexa anterior do úmero	Anterior circumflex humeral vein	cardiovascular	4976	
+Veia basílica	Basilic vein	cardiovascular	4979	
+Veia intermédia do cotovelo	Median cubital vein	cardiovascular	4980	Veia mediana do cotovelo
+Veia intermédia do antebraço	Median antebrachial vein	cardiovascular	4981	
+Veias braquiais	Brachial veins	cardiovascular	4982	
+Veias ulnares	Ulnar veins	cardiovascular	4985	
+Arco venoso palmar superficial	Superficial venous palmar arch	cardiovascular	4986	
+Veias digitais palmares	Palmar digital veins	cardiovascular	4987	
+Veias radiais	Radial veins	cardiovascular	4988	
+Arco venoso palmar profundo	Deep venous palmar arch	cardiovascular	4989	
+Veia cava inferior	Inferior vena cava (abdominal part)|Inferior vena cava (thoracic part)	cardiovascular	4991	
+Veias lombares	Lumbar veins	cardiovascular	4993	
+Veias hepáticas	Hepatic veins	cardiovascular	4994	
+Veia renal direita	Right renal vein	cardiovascular	5000	
+Veias intrarrenais do rim direito	Intrarenal veins of right kidney	cardiovascular	5002	
+Veia renal esquerda	Left renal vein	cardiovascular	5006	
+Veias intrarrenais do rim esquerdo	Intrarenal veins of left kidney	cardiovascular	5008	
+Veia testicular esquerda	Left testicular vein	cardiovascular	5015	
+Veia testicular direita	Right testicular vein	cardiovascular	5018	
+Veia ilíaca comum	Common iliac vein	cardiovascular	5021	
+Veia iliolombar	Iliolumbar vein	cardiovascular	5023	
+Veia ilíaca interna	Internal iliac vein	cardiovascular	5024	
+Veias glúteas superiores	Superior gluteal veins	cardiovascular	5025	
+Veias glúteas inferiores	Inferior gluteal veins	cardiovascular	5026	
+Veias sacrais laterais	Lateral sacral veins	cardiovascular	5028	
+Veia pudenda interna	Internal pudendal vein	cardiovascular	5032	
+Veia dorsal profunda do pênis	Deep dorsal vein of penis	cardiovascular	5044	
+Veia ilíaca externa	External iliac vein	cardiovascular	5050	
+Veia epigástrica inferior	Inferior epigastric vein	cardiovascular	5051	
+Veia femoral	Femoral vein	cardiovascular	5055	
+Veias circunflexas femorais mediais	Medial circumflex femoral veins	cardiovascular	5056	
+Veias circunflexas femorais laterais	Lateral circumflex femoral veins	cardiovascular	5057	
+Veia safena magna	Great saphenous vein	cardiovascular	5058	
+Veias pudendas externas	External pudendal veins	cardiovascular	5059	
+Veias dorsais superficiais do pênis	Superficial dorsal veins of penis	cardiovascular	5063	
+Veia epigástrica superficial	Superficial epigastric vein	cardiovascular	5067	
+Veia profunda da coxa	Deep femoral vein	cardiovascular	5070	
+Veias perfurantes	Perforating veins	cardiovascular	5071	
+Veia poplítea	Popliteal vein	cardiovascular	5072	
+Veias do joelho	Genicular veins	cardiovascular	5074	
+Veias tibiais anteriores	Anterior tibial veins	cardiovascular	5075	
+Veias tibiais posteriores	Posterior tibial veins	cardiovascular	5077	
+Veias fibulares	Fibular veins	cardiovascular	5078	
+Veias plantares mediais	Medial plantar veins	cardiovascular	5079	
+Veias plantares laterais	Lateral plantar veins	cardiovascular	5081	
+Arco venoso plantar	Plantar venous arch	cardiovascular	5082	
+Veias metatarsais plantares	Plantar metatarsal veins	cardiovascular	5083	
+Veias digitais plantares	Plantar digital veins	cardiovascular	5084	
+Veia safena parva	Small saphenous vein	cardiovascular	5085	
+Arco venoso dorsal do pé	Dorsal venous arch of foot	cardiovascular	5088	
+Veias metatarsais dorsais	Dorsal metatarsal veins	cardiovascular	5089	
+Veias digitais dorsais do pé	Dorsal digital veins of foot	cardiovascular	5090	
+Veias intercapitulares do pé	Intercapitular veins of foot	cardiovascular	5091	
+Veia porta hepática	Hepatic portal vein	cardiovascular	5092	
+Veia mesentérica superior	Superior mesenteric vein	cardiovascular	5113	
+Veia gastromental direita	Right gastro-omental vein	cardiovascular	5116	
+Veia cólica direita	Right colic vein	cardiovascular	5121	
+Veia cólica média	Middle colic vein	cardiovascular	5122	
+Veia esplênica	Splenic vein	cardiovascular	5123	
+Veia gastromental esquerda	Left gastro-omental vein	cardiovascular	5126	
+Veia mesentérica inferior	Inferior mesenteric vein	cardiovascular	5127	
+Veias sigmoides	Sigmoid veins	cardiovascular	5129	
+Artéria renal esquerda	Left renal artery	cardiovascular	7202	
+Artéria renal direita	Right renal artery	cardiovascular	7203	
+Artérias intrarrenais do rim esquerdo	Intrarenal arteries of left kidney	cardiovascular	7204	
+Artérias intrarrenais do rim direito	Intrarenal arteries of right kidney	cardiovascular	7205	
+Artéria testicular esquerda	Left testicular artery	cardiovascular	7206	
+Artéria testicular direita	Right testicular artery	cardiovascular	7207	
+Veia subclávia esquerda	Left subclavian vein	cardiovascular	7211	
+Veia subclávia direita	Right subclavian vein	cardiovascular	7212	
+	Anterior temporal branch	cardiovascular		
+	Artery of central sulcus	cardiovascular		
+	Artery of precentral sulcus	cardiovascular		
+	Branch to angular gyrus	cardiovascular		
+	Distal lateral striate branches	cardiovascular		
+	Lateral frontobasal artery	cardiovascular		
+	Posterior parietal artery	cardiovascular		
+	Posterior temporal branch	cardiovascular		
+	Prefrontal artery	cardiovascular		
+	Proximal lateral striate branches	cardiovascular		
+	Temporo-occipital branch	cardiovascular		
