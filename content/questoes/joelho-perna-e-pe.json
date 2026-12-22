@@ -295,30 +295,30 @@
  {
   "id": "joelho-cruzado-anterior",
   "type": "ESCOLHA_UNICA",
-  "stem": "O que o ligamento cruzado anterior impede?",
+  "stem": "A que movimento do joelho o ligamento cruzado anterior resiste?",
   "choices": [
    {
-    "text": "Que a tíbia deslize demais para trás",
+    "text": "Flexão",
     "correct": false,
-    "explanation": "Isso é papel do cruzado posterior."
+    "explanation": "Com o joelho flexionado, quem dá apoio é o cruzado posterior."
    },
    {
-    "text": "Que o joelho abra do lado medial",
+    "text": "Abertura do lado medial",
     "correct": false,
-    "explanation": "Isso é papel do colateral medial."
+    "explanation": "Quem resiste a isso é o colateral medial."
    },
    {
-    "text": "Que a tíbia deslize demais para a frente",
+    "text": "Hiperextensão",
     "correct": true,
-    "explanation": "O deslize é visto em relação ao fêmur."
+    "explanation": "Por isso ela é uma das causas da lesão dele."
    },
    {
-    "text": "Que a patela suba",
+    "text": "Subida da patela",
     "correct": false,
-    "explanation": "Ele não se prende na patela."
+    "explanation": "Ele fica dentro da articulação e não se prende na patela."
    }
   ],
-  "explanation": "Ele fica tenso na extensão e também resiste à hiperextensão.",
+  "explanation": "Ele fica tenso quando o joelho chega à extensão completa.",
   "conceptId": "skeleton--tibia",
   "taxonomyId": "membros-inferiores--joelho",
   "difficulty": "MEDIA",
@@ -337,7 +337,7 @@
    {
     "text": "Cruzado posterior",
     "correct": true,
-    "explanation": "Ele segura a tíbia quando ela vai para trás."
+    "explanation": "É ele que apoia o joelho flexionado."
    },
    {
     "text": "Cruzado anterior",

@@ -38,7 +38,7 @@ Em Administração → Fontes: "Nova fonte", preencha os dados e envie o PDF. O 
 
 ## Conteúdo que vem com o app
 
-`content/fichas`, `content/questoes`, `content/mapas` e `content/casos` entram como rascunho quando o app sobe. Cada item entra uma vez: depois disso, vale o que você editou, e o que você descartou não volta. Se você já tem ficha de uma estrutura, a que vem com o app não entra por cima.
+`content/fichas`, `content/questoes`, `content/mapas`, `content/simulados` e `content/casos` entram como rascunho quando o app sobe. Cada item entra uma vez: depois disso, vale o que você editou, e o que você descartou não volta. Se você já tem ficha de uma estrutura, a que vem com o app não entra por cima.
 
 Corrigir um arquivo em `content/` não muda o que já entrou: a correção se faz na tela. Item novo no arquivo entra na próxima vez que o app subir.
 
@@ -67,7 +67,7 @@ Quando uma ficha usada por questão gerada é publicada de novo com texto difere
 
 Resposta curta só serve quando há resposta objetiva: o app compara sem acento, maiúscula e pontuação, e mais nada. Pergunta aberta, que pede avaliação, não entra.
 
-Simulado (Administração → Simulados) é uma lista fixa de questões publicadas, com tempo opcional. Quem estuda faz em modo prova e vê a correção ao finalizar.
+Simulado (Administração → Simulados) é uma lista fixa de questões publicadas, com tempo opcional. Quem estuda faz em modo prova e vê a correção ao finalizar. Descartar uma questão que nunca foi ao ar também a tira dos simulados.
 
 ## Leitura de PDF
 

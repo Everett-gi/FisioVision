@@ -834,7 +834,7 @@
     "id": "lca",
     "label": "Cruzado anterior",
     "group": "ESTRUTURA",
-    "note": "Prende-se no côndilo lateral do fêmur. Segura a tíbia que vai para a frente.",
+    "note": "Prende-se no côndilo lateral do fêmur. Fica tenso na extensão e resiste à hiperextensão.",
     "refs": [
      {
       "source": "hands-on-anatomy",
@@ -850,7 +850,7 @@
     "id": "lcp",
     "label": "Cruzado posterior",
     "group": "ESTRUTURA",
-    "note": "Prende-se no côndilo medial do fêmur. Segura a tíbia que vai para trás.",
+    "note": "Prende-se no côndilo medial do fêmur. É o mais forte dos dois e apoia o joelho flexionado.",
     "refs": [
      {
       "source": "hands-on-anatomy",
