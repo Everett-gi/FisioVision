@@ -23,6 +23,7 @@ As diretrizes já estão no acervo como referência, mas sem PDF enviado. Sem p�
 9. **Percurso prende a versão**, como a tentativa de questionário. Caso que sai do ar continua legível para quem o começou.
 10. **Pede conta.** Fichas e mapas são abertos; caso e protocolo, não. O caso guarda o percurso. O protocolo aberto na internet seria lido como receita por quem não estuda.
 11. **Reaproveitamento.** Etapa e exercício apontam para estruturas (laboratório 3D, com a ficha ao lado). Exercício aponta para vídeo. Caso e protocolo apontam para questões, mapas e um para o outro; em caso, isso só aparece no fim, para não entregar a resposta. As questões ligadas abrem uma prática só com elas.
+12. **O que vem com o app entra como rascunho** (22/12/2026). `content/casos` e `content/protocolos` entram ao subir, um item por arquivo, com `ShippedDrafts`, como as fichas e as questões. Os protocolos vêm antes dos casos, e os dois vêm depois das questões e dos mapas, porque apontam para eles. Item com defeito fica de fora e vira aviso no log. A revisão registrada continua obrigatória para publicar.
 
 ## Consequências
 
