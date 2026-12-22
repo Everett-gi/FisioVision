@@ -1,0 +1,125 @@
+[
+ {
+  "id": "cicatrizacao-do-musculo",
+  "title": "Cicatrização do músculo depois de uma lesão",
+  "description": "As três fases da cicatrização e o repouso do começo. Os tempos são da revisão de 2012 citada em cada item. Eles variam com a lesão e não são um protocolo de tratamento.",
+  "unit": "DIA",
+  "since": "dia da lesão",
+  "events": [
+   {
+    "start": 0,
+    "end": 3,
+    "label": "1 a 3 dias",
+    "title": "Destruição e inflamação",
+    "group": "Fase da cicatrização",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "lesao-muscular",
+      "page": 1
+     },
+     {
+      "source": "lesao-muscular",
+      "page": 2
+     }
+    ],
+    "description": "As fibras se rompem e forma-se um hematoma. Primeiro chegam os neutrófilos e depois os macrófagos, que limpam as fibras mortas e chamam as células do reparo."
+   },
+   {
+    "start": 0,
+    "end": 7,
+    "label": "Primeiros 3 a 7 dias",
+    "title": "Repouso",
+    "group": "Cuidado",
+    "refs": [
+     {
+      "source": "lesao-muscular",
+      "page": 2
+     },
+     {
+      "source": "lesao-muscular",
+      "page": 5
+     }
+    ],
+    "description": "A cicatriz precisa ganhar força antes de ser puxada. Mover cedo demais deixa a cicatriz maior e facilita outra ruptura."
+   },
+   {
+    "start": 3,
+    "end": 28,
+    "label": "3 a 4 semanas",
+    "title": "Reparo",
+    "group": "Fase da cicatrização",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "lesao-muscular",
+      "page": 1
+     },
+     {
+      "source": "lesao-muscular",
+      "page": 2
+     }
+    ],
+    "description": "Duas coisas acontecem ao mesmo tempo. As células satélites se multiplicam e refazem as fibras. E forma-se uma cicatriz, que dá apoio ao músculo."
+   },
+   {
+    "start": 7,
+    "label": "Depois do repouso",
+    "title": "Movimento sem dor",
+    "group": "Cuidado",
+    "refs": [
+     {
+      "source": "lesao-muscular",
+      "page": 2
+     },
+     {
+      "source": "lesao-muscular",
+      "page": 5
+     }
+    ],
+    "description": "A pessoa se move dentro do que não dói. O exercício entra aos poucos: isométrico, isotônico e isocinético. Só passa para o próximo quando faz o atual sem dor. Ficar parado demais enfraquece o músculo e aumenta a cicatriz."
+   },
+   {
+    "start": 7,
+    "end": 14,
+    "label": "2ª semana",
+    "title": "A cicatriz pode crescer demais",
+    "group": "Fase da cicatrização",
+    "refs": [
+     {
+      "source": "lesao-muscular",
+      "page": 1
+     },
+     {
+      "source": "lesao-muscular",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 10
+     }
+    ],
+    "description": "A fibrose aparece na segunda semana. A cicatriz não contrai como o músculo, e o excesso dela atrapalha a volta da função."
+   },
+   {
+    "start": 21,
+    "end": 180,
+    "label": "3 a 6 meses",
+    "title": "Remodelação",
+    "group": "Fase da cicatrização",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "lesao-muscular",
+      "page": 1
+     },
+     {
+      "source": "lesao-muscular",
+      "page": 2
+     }
+    ],
+    "description": "As fibras novas amadurecem, e a cicatriz se reorganiza e encolhe. Essa fase começa antes de o reparo acabar. A fonte dá quanto ela dura, e não o dia em que começa."
+   }
+  ]
+ }
+]

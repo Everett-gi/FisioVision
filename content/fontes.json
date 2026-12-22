@@ -184,6 +184,413 @@
   }
  },
  {
+  "id": "sinais-de-alerta",
+  "type": "ARTIGO",
+  "title": "Standardized Definition of Red Flags in Musculoskeletal Care: A Comprehensive Review of Clinical Practice Guidelines",
+  "authors": "Lorenzo Storari; Jennifer Piai; Mirko Zitti; Graziano Raffaele; Fabio Fiorentino; Rachele Paciotti; Fabiola Garzonio; Giulia Ganassin; James Dunning; Giacomo Rossettini; Daniel Feller; John D. Heick; Firas Mourad; Filippo Maselli",
+  "publisher": "Medicina, 61(6):1002",
+  "year": 2025,
+  "doi": "10.3390/medicina61061002",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12195327/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa. É uma revisão de diretrizes: os sinais vêm do quadro das p. 6 a 13, que resume cada uma. A própria revisão avisa que faltam provas de quanto cada sinal acerta (p. 2 e 15).",
+  "file": {
+   "name": "PMC12195327.pdf",
+   "sha256": "4b2eaab39b01cd1272ea93b99821755d497b50696c77989d47fb3a982a773afd",
+   "pages": 20,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "cdc-amplitude-valores",
+  "type": "DOCUMENTO",
+  "title": "Public Use Dataset for Normal Joint Range of Motion: Data Description and Sample Data Tables",
+  "publisher": "Centers for Disease Control and Prevention (CDC)",
+  "year": 2010,
+  "url": "https://stacks.cdc.gov/view/cdc/153156",
+  "rights": "LICENCA_ABERTA",
+  "license": "Domínio público (governo dos EUA)",
+  "note": "Domínio público: está na ficha da obra no CDC Stacks (\"Public Domain\"), não no PDF. A página citada é a do PDF. As médias juntam pessoas de 2 a 69 anos, homens e mulheres: não são um valor normal por idade.",
+  "file": {
+   "name": "cdc_153156.pdf",
+   "sha256": "7d52ba3e68948c3942da87c781e030c831cab7e2db7f3ddc9b881cbb3d79175d",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "cdc-amplitude-metodo",
+  "type": "DOCUMENTO",
+  "title": "Public Use Dataset for Normal Joint Range of Motion: Methods and Materials",
+  "publisher": "Centers for Disease Control and Prevention (CDC)",
+  "year": 2010,
+  "url": "https://stacks.cdc.gov/view/cdc/153157",
+  "rights": "LICENCA_ABERTA",
+  "license": "Domínio público (governo dos EUA)",
+  "note": "Domínio público: está na ficha da obra no CDC Stacks (\"Public Domain\"), não no PDF. A página citada é a do PDF.",
+  "file": {
+   "name": "cdc_153157.pdf",
+   "sha256": "a16ff5806d61eea128f62ba985cf23ccb46728392e9a8167824258806afad917",
+   "pages": 3,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "goniometria-do-joelho",
+  "type": "ARTIGO",
+  "title": "Accuracy and reliability of knee goniometry methods",
+  "authors": "Graeme Ethan Hancock; Tracey Hepworth; Kevin Wembridge",
+  "publisher": "Journal of Experimental Orthopaedics, 5:46",
+  "year": 2018,
+  "doi": "10.1186/s40634-018-0161-5",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6195503/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa. Estudo pequeno: 6 joelhos de 3 pessoas saudáveis.",
+  "file": {
+   "name": "PMC6195503.pdf",
+   "sha256": "655baebbe9dad12d619839435025e140ff968ccc3b9f91f8ab189c1c5b9ca8ce",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "goniometria-cervical",
+  "type": "ARTIGO",
+  "title": "Reliability of the universal goniometer for assessing active cervical range of motion in asymptomatic healthy persons",
+  "authors": "Muhammad Nazim Farooq; Mohammad Ali Mohseni Bandpei; Mudassar Ali; Ghazanfar Ali Khan",
+  "publisher": "Pakistan Journal of Medical Sciences, 32(2):457–461",
+  "year": 2016,
+  "doi": "10.12669/pjms.322.8747",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4859044/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF; a impressa é a do PDF mais 456. Estudo pequeno: 19 pessoas saudáveis de 20 a 24 anos.",
+  "file": {
+   "name": "PMC4859044.pdf",
+   "sha256": "94f2bdbe5d6e56feb579652ccd1e1374dc57d04eb6eb232275d98e8e09d60b2e",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "revisao-do-teste-de-forca",
+  "type": "ARTIGO",
+  "title": "On the reliability and validity of manual muscle testing: a literature review",
+  "authors": "Scott C Cuthbert; George J Goodheart",
+  "publisher": "Chiropractic & Osteopathy, 15:4",
+  "year": 2007,
+  "doi": "10.1186/1746-1340-15-4",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1847521/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 2.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa. Os autores defendem a cinesiologia aplicada, e o artigo junta estudos a favor dela. Daqui sai só a descrição do teste (p. 3). As conclusões sobre cinesiologia aplicada, alergia e órgãos não foram usadas.",
+  "file": {
+   "name": "PMC1847521.pdf",
+   "sha256": "f252c705565301e46a469b0621370d62f019feb83632845ec8a1d88285f40597",
+   "pages": 23,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "dinamometro-manual",
+  "type": "ARTIGO",
+  "title": "What is Known About Muscle Strength Reference Values for Adults Measured by Hand-Held Dynamometry: A Scoping Review",
+  "authors": "Marika Morin; Elise Duchesne; Jacinthe Bernier; Philippe Blanchette; Daphnée Langlois; Luc J. Hébert",
+  "publisher": "Archives of Rehabilitation Research and Clinical Translation, 4(1):100172",
+  "year": 2022,
+  "doi": "10.1016/j.arrct.2021.100172",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8904874/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa.",
+  "file": {
+   "name": "PMC8904874.pdf",
+   "sha256": "681ddab18c107c5eb05b4edf5151e9d51e10330a70f624e8b5b9e27e5da0bb3c",
+   "pages": 16,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "steadi-tug",
+  "type": "DOCUMENTO",
+  "title": "STEADI: Timed Up & Go (TUG)",
+  "publisher": "Centers for Disease Control and Prevention (CDC)",
+  "year": 2017,
+  "url": "https://www.cdc.gov/steadi/media/pdfs/STEADI-Assessment-TUG-508.pdf",
+  "rights": "LICENCA_ABERTA",
+  "license": "Domínio público (governo dos EUA)",
+  "note": "Domínio público pela política do CDC (www.cdc.gov/other/agencymaterials.html); o PDF não traz a licença. Uma página.",
+  "file": {
+   "name": "STEADI-Assessment-TUG-508.pdf",
+   "sha256": "61de31ded81167056b6e7da339076cd234429febe792e889997fcd2960fe7a73",
+   "pages": 1,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "steadi-sentar-e-levantar",
+  "type": "DOCUMENTO",
+  "title": "STEADI: 30-Second Chair Stand",
+  "publisher": "Centers for Disease Control and Prevention (CDC)",
+  "year": 2017,
+  "url": "https://www.cdc.gov/steadi/media/pdfs/STEADI-Assessment-30Sec-508.pdf",
+  "rights": "LICENCA_ABERTA",
+  "license": "Domínio público (governo dos EUA)",
+  "note": "Domínio público pela política do CDC (www.cdc.gov/other/agencymaterials.html); o PDF não traz a licença. Uma página.",
+  "file": {
+   "name": "STEADI-Assessment-30Sec-508.pdf",
+   "sha256": "eae546f67cb49ccced9cd605272ce591ecd62237798b450d32a05099cc6abd74",
+   "pages": 1,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "steadi-equilibrio",
+  "type": "DOCUMENTO",
+  "title": "STEADI: The 4-Stage Balance Test",
+  "publisher": "Centers for Disease Control and Prevention (CDC)",
+  "year": 2017,
+  "url": "https://www.cdc.gov/steadi/media/pdfs/STEADI-Assessment-4Stage-508.pdf",
+  "rights": "LICENCA_ABERTA",
+  "license": "Domínio público (governo dos EUA)",
+  "note": "Domínio público pela política do CDC (www.cdc.gov/other/agencymaterials.html); o PDF não traz a licença. A página citada é a do PDF.",
+  "file": {
+   "name": "STEADI-Assessment-4Stage-508.pdf",
+   "sha256": "667a80f583b8924c2c20c05b007e6561102dc4abe75655948d2f178c188cd7f1",
+   "pages": 2,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "tug-na-artrose",
+  "type": "ARTIGO",
+  "title": "The reliability and minimal detectable change of Timed Up and Go test in individuals with grade 1 – 3 knee osteoarthritis",
+  "authors": "Ahmad Alghadir; Shahnawaz Anwer; Jean-Michel Brismée",
+  "publisher": "BMC Musculoskeletal Disorders, 16:174",
+  "year": 2015,
+  "doi": "10.1186/s12891-015-0637-8",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4520098/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa. Na discussão (p. 4), o texto chama de \"menor\" o tempo maior das mulheres e da artrose definida. Os números do quadro (p. 3) mostram o contrário, e valem eles.",
+  "file": {
+   "name": "PMC4520098.pdf",
+   "sha256": "0c3692494ed7f002574cd5cc2da2f7be2047462d89f9ca6bde2c89cf391283b6",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "quickdash",
+  "type": "ARTIGO",
+  "title": "The shortened disabilities of the arm, shoulder and hand questionnaire (QuickDASH): validity and reliability based on responses within the full-length DASH",
+  "authors": "Christina Gummesson; Michael M Ward; Isam Atroshi",
+  "publisher": "BMC Musculoskeletal Disorders, 7:44",
+  "year": 2006,
+  "doi": "10.1186/1471-2474-7-44",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1513569/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 2.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa. O questionário em si tem dono e não está aqui: só como ele é pontuado.",
+  "file": {
+   "name": "PMC1513569.pdf",
+   "sha256": "a68a5531d9e1c30d281227521dfbea2c9ff081911ff4692e31b3c21ac6c9a6ce",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "avaliacao-da-marcha",
+  "type": "ARTIGO",
+  "title": "Guidelines for Assessment of Gait and Reference Values for Spatiotemporal Gait Parameters in Older Adults: The Biomathics and Canadian Gait Consortiums Initiative",
+  "authors": "Olivier Beauchet; Gilles Allali; Harmehr Sekhon; Joe Verghese; Sylvie Guilain; Jean-Paul Steinmetz; Reto W. Kressig; John M. Barden; Tony Szturm; Cyrille P. Launay; Sébastien Grenier; Louis Bherer; Teresa Liu-Ambrose; Vicky L. Chester; Michele L. Callisaya; Velandai Srikanth; Guillaume Léonard; Anne-Marie De Cock; Ryuichi Sawa; Gustavo Duque; Richard Camicioli; Jorunn L. Helbostad",
+  "publisher": "Frontiers in Human Neuroscience, 11:353",
+  "year": 2017,
+  "doi": "10.3389/fnhum.2017.00353",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5540886/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 14 do PDF; a versão 4.0 está no registro do artigo no PMC. A página citada é a do PDF, igual à impressa. Vale para pessoas de 65 anos ou mais.",
+  "file": {
+   "name": "PMC5540886.pdf",
+   "sha256": "5e7fba3245df87c195243b12267f21fdcfaaeaf186196c3885a898e4367ed160",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "velocidade-da-marcha",
+  "type": "ARTIGO",
+  "title": "Effects of walking speed on gait biomechanics in healthy participants: a systematic review and meta-analysis",
+  "authors": "Claudiane Arakaki Fukuchi; Reginaldo Kisho Fukuchi; Marcos Duarte",
+  "publisher": "Systematic Reviews, 8:153",
+  "year": 2019,
+  "doi": "10.1186/s13643-019-1063-z",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6595586/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa. Só pessoas saudáveis.",
+  "file": {
+   "name": "PMC6595586.pdf",
+   "sha256": "7ffd5d76826d66100d47cfa83ddcd819ad23331e4a8b47a6ee1870e71e334278",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "diretriz-de-atividade-fisica",
+  "type": "DOCUMENTO",
+  "title": "Physical Activity Guidelines for Americans",
+  "publisher": "U.S. Department of Health and Human Services",
+  "edition": "2ª edição",
+  "year": 2018,
+  "url": "https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf",
+  "rights": "LICENCA_ABERTA",
+  "license": "Domínio público (governo dos EUA)",
+  "note": "Domínio público pela política do ODPHP (odphp.health.gov/copyright-policy); o PDF não traz a licença. A página citada é a do PDF, igual à impressa. É a diretriz dos EUA, não a do Brasil.",
+  "file": {
+   "name": "Physical_Activity_Guidelines_2nd_edition.pdf",
+   "sha256": "0147d4dfc5ae76613a8b8d9d1c95244477527989f1d841845866ae5b5340cda5",
+   "pages": 118,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "dose-de-forca",
+  "type": "ARTIGO",
+  "title": "Dose–Response Modelling of Resistance Exercise Across Outcome Domains in Strength and Conditioning: A Meta-analysis",
+  "authors": "Paul Alan Swinton; Brad J. Schoenfeld; Andrew Murphy",
+  "publisher": "Sports Medicine, 54:1579–1594",
+  "year": 2024,
+  "doi": "10.1007/s40279-024-02006-3",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11239729/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 14 do PDF. A página citada é a do PDF; a impressa é a do PDF mais 1578. Só adultos saudáveis, muitos deles atletas: não é dose para quem está em tratamento.",
+  "file": {
+   "name": "PMC11239729.pdf",
+   "sha256": "3968279f890ce593ce3bfb7b034456db264448adf058515711c5e81af4778cff",
+   "pages": 16,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "alongamento",
+  "type": "ARTIGO",
+  "title": "Acute Effects of Various Stretching Techniques on Range of Motion: A Systematic Review with Meta-Analysis",
+  "authors": "David George Behm; Shahab Alizadeh; Abdolhamid Daneshjoo; Saman Hadjizadeh Anvar; Andrew Graham; Ali Zahiri; Reza Goudini; Chris Edwards; Robyn Culleton; Carina Scharf; Andreas Konrad",
+  "publisher": "Sports Medicine - Open, 9:107",
+  "year": 2023,
+  "doi": "10.1186/s40798-023-00652-x",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10645614/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa. Mede só o efeito de uma sessão, em pessoas saudáveis e jovens (idade média de 23 anos).",
+  "file": {
+   "name": "PMC10645614.pdf",
+   "sha256": "acda825deb3d9c86bb01fec4707940056eb550f960f25f3d31a2e20ebe0ed30c",
+   "pages": 16,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "exercicio-no-idoso",
+  "type": "ARTIGO",
+  "title": "International Exercise Recommendations in Older Adults (ICFSR): Expert Consensus Guidelines",
+  "authors": "Mikel Izquierdo; R.A. Merchant; J.E. Morley; S.D. Anker; I. Aprahamian; H. Arai; M. Aubertin-Leheudre; R. Bernabei; E.L. Cadore; M. Cesari; L.-K. Chen; P. de Souto Barreto; G. Duque; L. Ferrucci; R.A. Fielding; A. García-Hermoso; L.M. Gutiérrez-Robledo; S.D.R. Harridge; B. Kirk; S. Kritchevsky; F. Landi; N. Lazarus; F.C. Martin; E. Marzetti; M. Pahor; R. Ramírez-Vélez; L. Rodriguez-Mañas; Y. Rolland; J.G. Ruiz; O. Theou; D.T. Villareal; D.L. Waters; C. Won Won; J. Woo; B. Vellas; M. Fiatarone Singh",
+  "publisher": "The Journal of Nutrition, Health and Aging, 25(7):824–853",
+  "year": 2021,
+  "doi": "10.1007/s12603-021-1665-8",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12369211/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 24 do PDF. A página citada é a do PDF; a impressa é a do PDF mais 823. Há um consenso mais novo, de 2025, com licença que não permite uso aqui (CC BY-NC-ND).",
+  "file": {
+   "name": "PMC12369211.pdf",
+   "sha256": "94e89f805e74b845195da9b10a2a6a408ca841632dd842297ee95a6d025b09bd",
+   "pages": 30,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "exercicio-e-quedas",
+  "type": "ARTIGO",
+  "title": "The Effects of Physical Exercise on Balance and Prevention of Falls in Older People: A Systematic Review and Meta-Analysis",
+  "authors": "Giuseppe Francesco Papalia; Rocco Papalia; Lorenzo Alirio Diaz Balzani; Guglielmo Torre; Biagio Zampogna; Sebastiano Vasta; Chiara Fossati; Anna Maria Alifano; Vincenzo Denaro",
+  "publisher": "Journal of Clinical Medicine, 9(8):2595",
+  "year": 2020,
+  "doi": "10.3390/jcm9082595",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7466089/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 19 do PDF. A página citada é a do PDF, igual à impressa.",
+  "file": {
+   "name": "PMC7466089.pdf",
+   "sha256": "633bb0cd038e035a22e40b94c7349c5fe4cdf42fa05b633ed4a4fe568555cf78",
+   "pages": 19,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "programa-otago",
+  "type": "ARTIGO",
+  "title": "The impact of Otago exercise programme on the prevention of falls in older adult: A systematic review",
+  "authors": "Yi Yang; Kun Wang; Hengxu Liu; Jiawei Qu; Yan Wang; Peijie Chen; TingRan Zhang; Jiong Luo",
+  "publisher": "Frontiers in Public Health, 10:953593",
+  "year": 2022,
+  "doi": "10.3389/fpubh.2022.953593",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9631473/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI, no Crossref. A página citada é a do PDF, igual à impressa. Usado só para dizer do que o programa é feito.",
+  "file": {
+   "name": "PMC9631473.pdf",
+   "sha256": "f46ba63bce5acd3247166ef15293dd5dad81614806b034af9897552e17daee1e",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "educacao-em-dor",
+  "type": "ARTIGO",
+  "title": "Effectiveness of Pain Neuroscience Education in Patients with Chronic Musculoskeletal Pain and Central Sensitization: A Systematic Review",
+  "authors": "Beatrice Lepri; Daniele Romani; Lorenzo Storari; Valerio Barbari",
+  "publisher": "International Journal of Environmental Research and Public Health, 20(5):4098",
+  "year": 2023,
+  "doi": "10.3390/ijerph20054098",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10001851/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa. São 15 estudos, quase todos com acompanhamento curto.",
+  "file": {
+   "name": "PMC10001851.pdf",
+   "sha256": "c5883c400be1607a6f21db226f2068f1767ec566cbd2cfdfa2befa154fb026bd",
+   "pages": 48,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "lesao-muscular",
+  "type": "ARTIGO",
+  "title": "Treatment of Skeletal Muscle Injury: A Review",
+  "authors": "L. Baoge; E. Van Den Steen; S. Rimbaut; N. Philips; E. Witvrouw; K. F. Almqvist; G. Vanderstraeten; L. C. Vanden Bossche",
+  "publisher": "ISRN Orthopedics, 2012:689012",
+  "year": 2012,
+  "doi": "10.5402/2012/689012",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4063193/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1; a versão 3.0 está no registro do DOI, no Crossref. A página citada é a do PDF, igual à impressa. Revisão de 2012: as fases da cicatrização seguem valendo como descrição, mas a parte de tratamento é antiga. O próprio texto diz que o gelo com repouso e compressão nunca foi provado em estudo clínico (p. 2).",
+  "file": {
+   "name": "PMC4063193.pdf",
+   "sha256": "bb73b5bd88de8a79a2492f41caaa44c3b1aafbbdaeedb5f1293edcc9cf6654e2",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
+ },
+ {
   "id": "atlas-anatomico-modelos",
   "type": "MODELO_3D",
   "title": "Atlas Anatômico Humano: modelos 3D",

@@ -1,0 +1,971 @@
+[
+ {
+  "id": "avaliacao-o-que-e-sinal-de-alerta",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na avaliação, o que é um sinal de alerta?",
+  "choices": [
+   {
+    "text": "A prova de que existe uma doença grave",
+    "correct": false,
+    "explanation": "Ele levanta a suspeita. Quem confirma é a investigação."
+   },
+   {
+    "text": "Um dado da história ou do exame que faz suspeitar de doença grave",
+    "correct": true,
+    "explanation": "Pode ser uma queixa, um achado do exame ou o resultado de um teste."
+   },
+   {
+    "text": "Qualquer dor muito forte",
+    "correct": false,
+    "explanation": "A força da dor, sozinha, não define um sinal de alerta."
+   },
+   {
+    "text": "Um defeito visto na radiografia",
+    "correct": false,
+    "explanation": "O sinal vem antes: ele ajuda a decidir se o exame é preciso."
+   }
+  ],
+  "explanation": "Ele serve para decidir se a pessoa precisa de exame, de encaminhamento ou de outro cuidado antes do tratamento.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "sinais-de-alerta",
+    "page": 4
+   },
+   {
+    "source": "sinais-de-alerta",
+    "page": 15
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-um-sinal-so",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Na dor lombar, um sinal de alerta sozinho, como ter mais de 50 anos, já basta para encaminhar a pessoa.",
+  "statementTrue": false,
+  "explanation": "A idade sozinha não basta. O que pesa é o conjunto: por exemplo, mais de 50 anos, dor que não muda com a posição e dor no tórax. Há exceções que não esperam, como a suspeita de cauda equina.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "sinais-de-alerta",
+    "page": 7
+   },
+   {
+    "source": "sinais-de-alerta",
+    "page": 12
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-cauda-equina",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "A pessoa tem dor lombar. Quais achados fazem suspeitar de síndrome da cauda equina?",
+  "choices": [
+   {
+    "text": "Dormência na região da sela, entre as pernas",
+    "correct": true,
+    "explanation": "É um dos achados mais citados."
+   },
+   {
+    "text": "Bexiga que não esvazia ou perda de urina",
+    "correct": true,
+    "explanation": "A perda de fezes também conta."
+   },
+   {
+    "text": "Rigidez de manhã que melhora com exercício",
+    "correct": false,
+    "explanation": "Isso faz pensar em espondiloartrite."
+   },
+   {
+    "text": "Fraqueza nas pernas que vai piorando",
+    "correct": true,
+    "explanation": "Também pode haver dor nas duas pernas."
+   }
+  ],
+  "explanation": "Os sinais pegam a sensibilidade entre as pernas, a bexiga, o intestino e a força das pernas.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "sinais-de-alerta",
+    "page": 7
+   },
+   {
+    "source": "sinais-de-alerta",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-conduta-na-cauda-equina",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Com dor lombar, a pessoa conta que hoje perdeu a sensibilidade entre as pernas e não consegue urinar. O que fazer?",
+  "choices": [
+   {
+    "text": "Começar exercícios e reavaliar em quatro semanas",
+    "correct": false,
+    "explanation": "Esperar aqui é perigoso."
+   },
+   {
+    "text": "Marcar uma consulta para daqui a um mês",
+    "correct": false,
+    "explanation": "O encaminhamento é na hora."
+   },
+   {
+    "text": "Tratar a dor e pedir para voltar se piorar",
+    "correct": false,
+    "explanation": "Os achados já são de alerta."
+   },
+   {
+    "text": "Encaminhar na hora para atendimento médico",
+    "correct": true,
+    "explanation": "Não se espera pela próxima sessão."
+   }
+  ],
+  "explanation": "A suspeita de cauda equina pede encaminhamento imediato, e pode ser caso de emergência.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "sinais-de-alerta",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-sinais-da-dor-lombar",
+  "type": "ASSOCIACAO",
+  "stem": "Dor lombar: ligue cada doença grave aos sinais que fazem suspeitar dela.",
+  "pairs": [
+   {
+    "left": "Fratura",
+    "right": "Trauma forte, osteoporose ou uso longo de corticoide"
+   },
+   {
+    "left": "Infecção",
+    "right": "Febre, defesa baixa ou infecção recente"
+   },
+   {
+    "left": "Câncer",
+    "right": "História de câncer e perda de peso sem explicação"
+   },
+   {
+    "left": "Aneurisma da aorta abdominal",
+    "right": "Massa que pulsa no abdome"
+   }
+  ],
+  "explanation": "Cada diretriz traz uma lista um pouco diferente. Estes são sinais que se repetem.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "sinais-de-alerta",
+    "page": 7
+   },
+   {
+    "source": "sinais-de-alerta",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-espondiloartrite",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que história faz pensar em espondiloartrite, uma doença inflamatória da coluna?",
+  "choices": [
+   {
+    "text": "Menos de 45 anos, com rigidez de manhã que melhora com exercício",
+    "correct": true,
+    "explanation": "É o contrário da dor que melhora com repouso."
+   },
+   {
+    "text": "Mais de 60 anos, com massa que pulsa no abdome",
+    "correct": false,
+    "explanation": "Faz pensar em aneurisma da aorta abdominal."
+   },
+   {
+    "text": "Queda leve em pessoa com osteoporose",
+    "correct": false,
+    "explanation": "Faz pensar em fratura."
+   },
+   {
+    "text": "Dormência na região da sela",
+    "correct": false,
+    "explanation": "Faz pensar em cauda equina."
+   }
+  ],
+  "explanation": "Também contam a dor que alterna de um lado para o outro da nádega e a que acorda a pessoa na segunda metade da noite.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "sinais-de-alerta",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-urgencia-na-dor-lombar",
+  "type": "ORDENACAO",
+  "stem": "Dor lombar: ordene do que precisa de ajuda mais rápido para o que pode esperar.",
+  "choices": [
+   {
+    "text": "Suspeita de cauda equina",
+    "correct": false
+   },
+   {
+    "text": "Febre acima de 38 °C por mais de 48 horas",
+    "correct": false
+   },
+   {
+    "text": "Mais de 50 anos, dor que não é mecânica e dor no tórax",
+    "correct": false
+   },
+   {
+    "text": "Só a idade acima de 50 anos",
+    "correct": false
+   }
+  ],
+  "explanation": "A primeira situação é de emergência. A segunda pede consulta em até 24 horas. A terceira pede consulta médica. A última, sozinha, não basta para encaminhar.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "sinais-de-alerta",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-mielopatia",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "A pessoa tem dor no pescoço. Quais achados fazem suspeitar de mielopatia, um problema na medula?",
+  "choices": [
+   {
+    "text": "Mãos desajeitadas",
+    "correct": true,
+    "explanation": "Tarefas finas ficam difíceis."
+   },
+   {
+    "text": "Marcha alterada, com espasticidade",
+    "correct": true,
+    "explanation": "As pernas ficam rígidas ao andar."
+   },
+   {
+    "text": "Reflexos aumentados",
+    "correct": true,
+    "explanation": "Os reflexos ficam mais vivos."
+   },
+   {
+    "text": "Rigidez de manhã em várias articulações inchadas",
+    "correct": false,
+    "explanation": "Isso faz pensar em artrite inflamatória."
+   }
+  ],
+  "explanation": "Os sinais aparecem nas mãos e nas pernas, e não só no pescoço.",
+  "taxonomyId": "cabeca-e-pescoco--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "sinais-de-alerta",
+    "page": 8
+   },
+   {
+    "source": "sinais-de-alerta",
+    "page": 13
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-arteria-do-pescoco",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Depois de um movimento brusco do pescoço, a pessoa tem dor de cabeça forte de um lado só, tontura e visão alterada. Qual é a suspeita?",
+  "choices": [
+   {
+    "text": "Fratura por osteoporose",
+    "correct": false,
+    "explanation": "Ela pede história de osteoporose, idade avançada ou uso de corticoide."
+   },
+   {
+    "text": "Infecção na coluna",
+    "correct": false,
+    "explanation": "Ela traz febre, infecção recente ou defesa baixa."
+   },
+   {
+    "text": "Dissecção de uma artéria do pescoço",
+    "correct": true,
+    "explanation": "O trauma ou o movimento brusco e a dor de um lado só são típicos."
+   },
+   {
+    "text": "Artrite inflamatória",
+    "correct": false,
+    "explanation": "Ela traz rigidez de manhã e várias articulações inchadas."
+   }
+  ],
+  "explanation": "Também pode haver sinais de AVC. A suspeita pede encaminhamento.",
+  "taxonomyId": "cabeca-e-pescoco--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "sinais-de-alerta",
+    "page": 8
+   },
+   {
+    "source": "sinais-de-alerta",
+    "page": 13
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-trauma-no-pescoco",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Depois de um trauma, que regra ajuda a decidir quem precisa de radiografia do pescoço?",
+  "choices": [
+   {
+    "text": "Regra Canadense da Coluna Cervical",
+    "correct": true,
+    "explanation": "Em inglês, Canadian C-Spine Rule."
+   },
+   {
+    "text": "Teste de Schober",
+    "correct": false,
+    "explanation": "Ele mede quanto a lombar flexiona."
+   },
+   {
+    "text": "Escala de Borg",
+    "correct": false,
+    "explanation": "Ela mede o esforço que a pessoa sente no exercício."
+   },
+   {
+    "text": "Timed Up and Go",
+    "correct": false,
+    "explanation": "Ele mede a mobilidade."
+   }
+  ],
+  "explanation": "As diretrizes indicam essa regra para afastar fratura e luxação depois de um trauma.",
+  "taxonomyId": "cabeca-e-pescoco--avaliacao-e-escalas",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "sinais-de-alerta",
+    "page": 7
+   },
+   {
+    "source": "sinais-de-alerta",
+    "page": 8
+   },
+   {
+    "source": "sinais-de-alerta",
+    "page": 13
+   },
+   {
+    "source": "exercicio-no-idoso",
+    "page": 8
+   },
+   {
+    "source": "steadi-tug",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-artrose-com-sinal-de-alerta",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Na pessoa com artrose de quadril ou joelho, quais achados pedem avaliação médica?",
+  "choices": [
+   {
+    "text": "Joelho inchado, quente e vermelho",
+    "correct": true,
+    "explanation": "Pode ser infecção."
+   },
+   {
+    "text": "Inchaço na virilha",
+    "correct": true,
+    "explanation": "Pode ser câncer."
+   },
+   {
+    "text": "Joelho que trava de forma importante",
+    "correct": true,
+    "explanation": "Indica um problema sério dentro da articulação."
+   },
+   {
+    "text": "Dor no joelho ao subir escada",
+    "correct": false,
+    "explanation": "Não está entre os sinais de alerta dessa diretriz."
+   }
+  ],
+  "explanation": "São os três sinais que a diretriz de fisioterapia para artrose de quadril e joelho cita.",
+  "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "sinais-de-alerta",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-quanto-os-sinais-acertam",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Já se sabe com segurança quanto cada sinal de alerta acerta sozinho.",
+  "statementTrue": false,
+  "explanation": "Para muitos sinais isso não é conhecido, e há muito alarme falso. Juntar os sinais acerta mais do que olhar um só.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "sinais-de-alerta",
+    "page": 2
+   },
+   {
+    "source": "sinais-de-alerta",
+    "page": 5
+   },
+   {
+    "source": "sinais-de-alerta",
+    "page": 15
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-fim-da-extensao-do-quadril",
+  "type": "ESCOLHA_UNICA",
+  "stem": "No método do CDC, a pessoa fica deitada de lado e o examinador leva a coxa para trás. Quando ler a extensão do quadril?",
+  "choices": [
+   {
+    "text": "Quando a pessoa sentir o alongamento",
+    "correct": false,
+    "explanation": "O ponto é dado pela pelve, não pela sensação."
+   },
+   {
+    "text": "Quando o joelho dobrar",
+    "correct": false,
+    "explanation": "O joelho fica esticado o tempo todo."
+   },
+   {
+    "text": "Quando a pelve começar a inclinar para a frente",
+    "correct": true,
+    "explanation": "É o sinal de que o quadril chegou ao fim."
+   },
+   {
+    "text": "Quando a coxa encostar na maca",
+    "correct": false,
+    "explanation": "O quadril medido é o de cima."
+   }
+  ],
+  "explanation": "Depois desse ponto, quem se move é a pelve, e não mais o quadril.",
+  "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "cdc-amplitude-valores",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-posicoes-para-medir",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada movimento à posição em que o CDC faz a medida.",
+  "pairs": [
+   {
+    "left": "Extensão do quadril",
+    "right": "Deitada de lado"
+   },
+   {
+    "left": "Flexão do joelho",
+    "right": "Deitada de barriga para cima"
+   },
+   {
+    "left": "Pronação",
+    "right": "Sentada, com o cotovelo a 90° junto ao corpo"
+   },
+   {
+    "left": "Dorsiflexão",
+    "right": "Com o joelho dobrado pelo menos 30°"
+   }
+  ],
+  "explanation": "Repetir sempre a mesma posição é o que permite comparar uma medida com outra.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "cdc-amplitude-valores",
+    "page": 1
+   },
+   {
+    "source": "cdc-amplitude-valores",
+    "page": 2
+   },
+   {
+    "source": "cdc-amplitude-valores",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-flexao-do-ombro",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "No método do CDC, o que evita erro ao medir a flexão do ombro?",
+  "choices": [
+   {
+    "text": "Firmar a escápula",
+    "correct": true,
+    "explanation": "Assim ela não sobe, não inclina e não roda."
+   },
+   {
+    "text": "Dobrar os joelhos da pessoa",
+    "correct": true,
+    "explanation": "A lombar fica reta na maca."
+   },
+   {
+    "text": "Medir com a pessoa em pé",
+    "correct": false,
+    "explanation": "A medida é feita com a pessoa deitada de barriga para cima."
+   },
+   {
+    "text": "Começar com o braço rodado para dentro",
+    "correct": false,
+    "explanation": "O ombro começa em 0° de rotação, com a palma virada para o corpo."
+   }
+  ],
+  "explanation": "Escápula e coluna podem se mover junto e fazer o ombro parecer mais móvel.",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "cdc-amplitude-valores",
+    "page": 3
+   },
+   {
+    "source": "cdc-amplitude-valores",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-joelho-que-nao-estica",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Faltam 10° para o joelho da pessoa ficar reto. Como o CDC anota a extensão?",
+  "choices": [
+   {
+    "text": "0°",
+    "correct": false,
+    "explanation": "É o valor de quem estica o joelho até o fim."
+   },
+   {
+    "text": "−10°",
+    "correct": true,
+    "explanation": "O sinal de menos mostra que faltam 10° para o zero."
+   },
+   {
+    "text": "10° de hiperextensão",
+    "correct": false,
+    "explanation": "Seria o joelho que passa de reto."
+   },
+   {
+    "text": "170°",
+    "correct": false,
+    "explanation": "Nesse método, a conta parte do joelho reto, que é 0°."
+   }
+  ],
+  "explanation": "O joelho reto é o zero. O que falta para chegar nele leva sinal de menos.",
+  "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "cdc-amplitude-valores",
+    "page": 1
+   },
+   {
+    "source": "cdc-amplitude-valores",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-hiperextensao",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "No método do CDC, o joelho que passa de reto tem a extensão anotada como 0°, e a hiperextensão é anotada à parte.",
+  "statementTrue": true,
+  "explanation": "A hiperextensão entra como número positivo: quantos graus o joelho passa do zero.",
+  "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "cdc-amplitude-valores",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-medias-do-cdc",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada movimento à média que o CDC encontrou em 674 pessoas sem problema nas articulações.",
+  "pairs": [
+   {
+    "left": "Flexão do quadril",
+    "right": "Cerca de 132°"
+   },
+   {
+    "left": "Flexão do joelho",
+    "right": "Cerca de 140°"
+   },
+   {
+    "left": "Flexão do ombro",
+    "right": "Cerca de 170°"
+   },
+   {
+    "left": "Dorsiflexão do tornozelo",
+    "right": "Cerca de 15°"
+   },
+   {
+    "left": "Flexão plantar do tornozelo",
+    "right": "Cerca de 57°"
+   }
+  ],
+  "explanation": "As médias juntam pessoas de 2 a 69 anos. Servem de ideia geral, não de meta para cada pessoa.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "cdc-amplitude-valores",
+    "page": 1
+   },
+   {
+    "source": "cdc-amplitude-valores",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-pontos-do-joelho",
+  "type": "ORDENACAO",
+  "stem": "Ordene, de cima para baixo, os pontos do osso que alinham o goniômetro no joelho.",
+  "choices": [
+   {
+    "text": "Trocanter maior do fêmur",
+    "correct": false
+   },
+   {
+    "text": "Epicôndilo lateral do fêmur",
+    "correct": false
+   },
+   {
+    "text": "Maléolo lateral",
+    "correct": false
+   }
+  ],
+  "explanation": "Um braço do aparelho segue a coxa e o outro segue a perna. O eixo fica no joelho.",
+  "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "goniometria-do-joelho",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-quem-erra-menos",
+  "type": "ORDENACAO",
+  "stem": "Num estudo com joelhos, ordene do aparelho que errou menos para o que errou mais.",
+  "choices": [
+   {
+    "text": "Goniômetro digital",
+    "correct": false
+   },
+   {
+    "text": "Goniômetro de braço longo",
+    "correct": false
+   },
+   {
+    "text": "Aplicativo de celular",
+    "correct": false
+   },
+   {
+    "text": "Goniômetro de braço curto",
+    "correct": false
+   }
+  ],
+  "explanation": "As diferenças mínimas para confiar na mudança foram 6°, 10°, 12° e 14°. Olhar sem medir errou tanto quanto o goniômetro curto.",
+  "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "goniometria-do-joelho",
+    "page": 1
+   },
+   {
+    "source": "goniometria-do-joelho",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-mudou-mesmo",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Com o goniômetro de braço longo, a flexão do joelho foi de 95° para 101°. O que dá para dizer?",
+  "choices": [
+   {
+    "text": "A pessoa ganhou 6° de verdade",
+    "correct": false,
+    "explanation": "Essa diferença pode ser só erro da medida."
+   },
+   {
+    "text": "O goniômetro está com defeito",
+    "correct": false,
+    "explanation": "Uma diferença assim é esperada entre duas medidas."
+   },
+   {
+    "text": "O goniômetro curto daria um resultado mais certo",
+    "correct": false,
+    "explanation": "No estudo, ele errou mais: 14°."
+   },
+   {
+    "text": "A diferença ainda cabe no erro da medida",
+    "correct": true,
+    "explanation": "São 6°, menos que os 10° do aparelho."
+   }
+  ],
+  "explanation": "Com esse aparelho, só uma diferença maior que 10° mostra mudança de verdade.",
+  "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "goniometria-do-joelho",
+    "page": 1
+   },
+   {
+    "source": "goniometria-do-joelho",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-trocar-de-instrumento",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Para acompanhar a mesma pessoa, tanto faz trocar de aparelho entre uma medida e outra.",
+  "statementTrue": false,
+  "explanation": "Cada método dá valores um pouco diferentes. Use sempre o mesmo aparelho.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "goniometria-do-joelho",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-medir-o-pescoco",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Num estudo com o goniômetro no pescoço, o que foi feito para todas as medidas saírem iguais?",
+  "choices": [
+   {
+    "text": "Costas presas ao encosto da cadeira",
+    "correct": true,
+    "explanation": "Uma faixa segurava o tronco."
+   },
+   {
+    "text": "Braços cruzados na frente do peito",
+    "correct": true,
+    "explanation": "Isso diminui o movimento do tórax."
+   },
+   {
+    "text": "Quadris, joelhos e tornozelos em ângulo reto",
+    "correct": true,
+    "explanation": "A posição sentada foi a mesma para todos."
+   },
+   {
+    "text": "Pessoa em pé, com os braços soltos",
+    "correct": false,
+    "explanation": "Todos foram medidos sentados."
+   }
+  ],
+  "explanation": "Prender o tronco evita que a pessoa ajude o pescoço com as costas.",
+  "taxonomyId": "cabeca-e-pescoco--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "goniometria-cervical",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-o-que-o-quickdash-mede",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Para que serve o questionário QuickDASH?",
+  "choices": [
+   {
+    "text": "Medir a força da mão",
+    "correct": false,
+    "explanation": "Para isso se usa o dinamômetro."
+   },
+   {
+    "text": "Medir a incapacidade e os sintomas do braço, do ombro e da mão",
+    "correct": true,
+    "explanation": "O nome junta braço, ombro e mão, em inglês."
+   },
+   {
+    "text": "Medir o equilíbrio parado",
+    "correct": false,
+    "explanation": "Um teste para isso é o das quatro posições."
+   },
+   {
+    "text": "Medir quantos graus o ombro se move",
+    "correct": false,
+    "explanation": "Para isso se usa o goniômetro."
+   }
+  ],
+  "explanation": "Quem responde é a própria pessoa. É a versão curta do DASH, que tem 30 perguntas.",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "quickdash",
+    "page": 1
+   },
+   {
+    "source": "quickdash",
+    "page": 2
+   },
+   {
+    "source": "dinamometro-manual",
+    "page": 2
+   },
+   {
+    "source": "steadi-equilibrio",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-nota-do-quickdash",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A nota do QuickDASH foi 80. O que isso quer dizer?",
+  "choices": [
+   {
+    "text": "A pessoa está quase sem problema",
+    "correct": false,
+    "explanation": "Seria uma nota perto de 0."
+   },
+   {
+    "text": "A pessoa acertou 80 das 100 perguntas",
+    "correct": false,
+    "explanation": "São só 11 perguntas, e não há resposta certa."
+   },
+   {
+    "text": "O braço tem 80% da força normal",
+    "correct": false,
+    "explanation": "O questionário não mede força."
+   },
+   {
+    "text": "A incapacidade é grande",
+    "correct": true,
+    "explanation": "A nota está perto do máximo, que é 100."
+   }
+  ],
+  "explanation": "A escala vai de 0, sem incapacidade, a 100, a maior incapacidade. Quanto maior a nota, pior.",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "quickdash",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-perguntas-em-branco",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Com 2 das 11 perguntas em branco, ainda dá para calcular a nota do QuickDASH.",
+  "statementTrue": false,
+  "explanation": "São precisas pelo menos 10 respostas. No DASH, que tem 30 perguntas, são pelo menos 27.",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "quickdash",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-dash-ou-quickdash",
+  "type": "ESCOLHA_UNICA",
+  "stem": "No começo, a pessoa respondeu ao DASH. Na reavaliação, dá para usar o QuickDASH e comparar as notas?",
+  "choices": [
+   {
+    "text": "Não, porque a nota do QuickDASH costuma sair um pouco mais alta",
+    "correct": true,
+    "explanation": "Uma diferença pequena pode parecer uma piora."
+   },
+   {
+    "text": "Sim, porque as notas saem sempre iguais",
+    "correct": false,
+    "explanation": "No estudo, a média do QuickDASH ficou 4 pontos acima."
+   },
+   {
+    "text": "Sim, desde que a pessoa responda no mesmo horário",
+    "correct": false,
+    "explanation": "O horário não resolve a diferença entre as versões."
+   },
+   {
+    "text": "Não, porque o QuickDASH não é confiável",
+    "correct": false,
+    "explanation": "No estudo, ele foi tão confiável quanto o DASH."
+   }
+  ],
+  "explanation": "As duas versões servem. O que não serve é trocar de versão no meio.",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "quickdash",
+    "page": 1
+   },
+   {
+    "source": "quickdash",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "avaliacao-escalas-e-o-que-medem",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada escala ao que ela mede.",
+  "pairs": [
+   {
+    "left": "Escala de Berg",
+    "right": "Equilíbrio"
+   },
+   {
+    "left": "Escala Tampa (TSK)",
+    "right": "Medo de se mover"
+   },
+   {
+    "left": "Escala de catastrofização (PCS)",
+    "right": "Pensamento repetido e exagerado sobre a dor"
+   },
+   {
+    "left": "Falls Efficacy Scale (FES)",
+    "right": "Medo de cair"
+   }
+  ],
+  "explanation": "Escolha a escala pelo que você quer acompanhar.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-e-quedas",
+    "page": 5
+   },
+   {
+    "source": "educacao-em-dor",
+    "page": 3
+   },
+   {
+    "source": "educacao-em-dor",
+    "page": 41
+   }
+  ]
+ }
+]
