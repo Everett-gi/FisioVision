@@ -63,6 +63,7 @@ export type DiagramBody = Schemas['DiagramBody']
 export type MapNode = Schemas['MapNode']
 export type MapEdge = Schemas['MapEdge']
 export type TimelineEvent = Schemas['TimelineEvent']
+export type TimelineUnit = DiagramBody['unit']
 export type NodeGroup = NonNullable<Schemas['MapNode']['group']>
 export type DiagramAdminView = Schemas['DiagramAdminView']
 export type DiagramSummary = Schemas['DiagramSummary']

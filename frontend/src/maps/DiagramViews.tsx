@@ -1,6 +1,6 @@
 import { ChevronDown, ChevronRight, Minus, Plus } from 'lucide-react'
 import { useMemo, useState } from 'react'
-import type { DiagramBody, MapEdge, MapNode, TimelineEvent } from '../api/client'
+import type { DiagramBody, MapEdge, MapNode } from '../api/client'
 import { Link } from '../nav'
 import { formCss } from '../ui/forms'
 import { Citation } from '../ui/parts'
@@ -17,6 +17,7 @@ import {
   type Tree,
   tree,
 } from './tree'
+import { counting, UNITS, when } from './when'
 
 type Ref = MapNode['refs'][number]
 
@@ -320,9 +321,6 @@ function Item(props: {
   )
 }
 
-const period = (e: TimelineEvent) =>
-  e.label ?? (e.end && e.end !== e.start ? `${e.start}–${e.end}` : String(e.start))
-
 /** Linha do tempo em lista ordenada: é o desenho e a alternativa em lista ao mesmo tempo. */
 export function TimelineView({ body }: { body: DiagramBody }) {
   const groups = [...new Set(body.events.map((e) => e.group).filter(Boolean))] as string[]
@@ -335,8 +333,11 @@ export function TimelineView({ body }: { body: DiagramBody }) {
       (!from || (e.end ?? e.start) >= Number(from)) &&
       (!to || e.start <= Number(to)),
   )
+  const unit = UNITS[body.unit].one.toLowerCase()
+  const count = counting(body)
   return (
     <div className={css.timeline}>
+      {count && <p>{count}</p>}
       <div className={css.toolbar}>
         {groups.length > 0 && (
           <label className={formCss.field}>
@@ -352,11 +353,11 @@ export function TimelineView({ body }: { body: DiagramBody }) {
           </label>
         )}
         <label className={formCss.field}>
-          <span>De (ano)</span>
+          <span>De ({unit})</span>
           <input type="number" value={from} onChange={(e) => setFrom(e.target.value)} />
         </label>
         <label className={formCss.field}>
-          <span>Até (ano)</span>
+          <span>Até ({unit})</span>
           <input type="number" value={to} onChange={(e) => setTo(e.target.value)} />
         </label>
       </div>
@@ -366,7 +367,7 @@ export function TimelineView({ body }: { body: DiagramBody }) {
       <ol className={css.events}>
         {shown.map((e) => (
           <li key={e.id} data-milestone={e.milestone || undefined}>
-            <span className={css.when}>{period(e)}</span>
+            <span className={css.when}>{when(e, body.unit)}</span>
             <details>
               <summary>
                 <strong>{e.title}</strong>

@@ -3,7 +3,9 @@ package br.com.fisiovision.content
 import br.com.fisiovision.IntegrationTest
 import br.com.fisiovision.content.diagrams.DiagramDraft
 import br.com.fisiovision.content.diagrams.DiagramImporter
+import br.com.fisiovision.content.diagrams.DiagramKind
 import br.com.fisiovision.content.diagrams.DiagramService
+import br.com.fisiovision.content.diagrams.TimelineUnit
 import br.com.fisiovision.content.editorial.ContentKind
 import br.com.fisiovision.content.editorial.Draft
 import br.com.fisiovision.content.editorial.EditorialService
@@ -29,7 +31,7 @@ import tools.jackson.databind.json.JsonMapper
 import java.nio.file.Files
 import java.nio.file.Path
 
-/** Fichas, questões, mapas e simulados que vêm com o app: entram uma vez, como rascunho, e o que o dono faz prevalece. */
+/** O que vem com o app em `content/`: entra uma vez, como rascunho, e o que o dono faz prevalece. */
 class ShippedDraftsTest(
     private val editorial: EditorialService,
     private val fichas: EditorialStore,
@@ -67,6 +69,13 @@ class ShippedDraftsTest(
          "nodes": [{"id": "a", "label": "conceito A", "group": "CONCEITO"},
                    {"id": "b", "label": "conceito B", "group": "NERVO", "note": "nota", "refs": [${ref(page)}]}],
          "edges": [{"from": "a", "to": "b", "label": "inclui", "refs": [${ref(page)}]}]}
+    """.trimIndent()
+
+    private fun timeline(id: String, page: Int = 5) = """
+        {"id": "$id", "title": "DEMO $id", "unit": "SEMANA", "since": "dia da cirurgia",
+         "events": [{"start": 2, "end": 6, "title": "fase dois", "refs": [${ref(page)}]},
+                    {"start": 0, "end": 2, "title": "fase um", "label": "primeiras duas semanas", "group": "proteção",
+                     "description": "o que acontece", "milestone": true, "refs": [${ref(5)}]}]}
     """.trimIndent()
 
     private fun quiz(id: String, vararg questionIds: String) = """
@@ -144,6 +153,35 @@ class ShippedDraftsTest(
     }
 
     @Test
+    fun `linha do tempo entra uma vez, pronta para conferir, e o que o dono fez fica`(@TempDir dir: Path) {
+        val (edited, thrown, broken) = listOf("demo-linha-um", "demo-linha-dois", "demo-linha-tres")
+        write(dir, "linhas-do-tempo", listOf(timeline(edited), timeline(thrown), timeline(broken, page = 9_999)))
+        import(dir)
+
+        val shipped = diagrams.view(edited)!!
+        assertThat(shipped.kind).isEqualTo(DiagramKind.LINHA_DO_TEMPO)
+        assertThat(shipped.published).isNull()
+        assertThat(shipped.open!!.problems).isEmpty()
+        val body = shipped.open.body
+        assertThat(body.unit).isEqualTo(TimelineUnit.SEMANA)
+        assertThat(body.since).isEqualTo("dia da cirurgia")
+        assertThat(body.events.map { it.title }).`as`("em ordem de tempo").containsExactly("fase um", "fase dois")
+        val first = body.events.first()
+        assertThat(first.label).isEqualTo("primeiras duas semanas")
+        assertThat(first.group).isEqualTo("proteção")
+        assertThat(first.description).isEqualTo("o que acontece")
+        assertThat(first.milestone).isTrue()
+        assertThat(first.refs.single().pageEnd).isEqualTo(5)
+        assertThat(diagrams.view(broken)).`as`("página que não existe").isNull()
+
+        diagrams.edit(edited, DiagramDraft("título do dono", null, null, body), "dono")
+        diagrams.discard(thrown, "dono")
+        import(dir)
+        assertThat(diagrams.view(edited)!!.open!!.title).isEqualTo("título do dono")
+        assertThat(diagrams.view(thrown)).isNull()
+    }
+
+    @Test
     fun `simulado entra uma vez, na ordem do arquivo, e o que o dono fez fica`(@TempDir dir: Path) {
         val (one, two) = listOf("demo-simulado-q1", "demo-simulado-q2")
         val (edited, archived) = listOf("demo-simulado-um", "demo-simulado-dois")
@@ -198,7 +236,7 @@ class ShippedDraftsTest(
     @Test
     fun `tudo que vem em content entra completo, com página em cada campo`() {
         val content = repoRoot.resolve("content")
-        fun items(folder: String): List<JsonNode> = content.resolve(folder).toFile().listFiles()!!.sorted()
+        fun items(folder: String): List<JsonNode> = content.resolve(folder).toFile().listFiles().orEmpty().sorted()
             .flatMap { json.readTree(it).toList() }
 
         val sources = json.readTree(content.resolve("fontes.json").toFile()).toList().map { it["id"].asString() }
@@ -236,6 +274,15 @@ class ShippedDraftsTest(
                 val refs = view.body.nodes.flatMap { it.refs } + view.body.edges.flatMap { it.refs }
                 assertThat(refs.map { it.sourceId }).`as`(id).isSubsetOf(sources)
             }
+            val timelines = items("linhas-do-tempo").map { it["id"].asString() }
+            assertThat(maps + timelines).`as`("mapa e linha do tempo dividem a mesma tabela").doesNotHaveDuplicates()
+            assertThat(timelines).allSatisfy { id ->
+                val view = diagrams.view(id)
+                assertThat(view).`as`("$id não entrou").isNotNull()
+                assertThat(view!!.kind).`as`(id).isEqualTo(DiagramKind.LINHA_DO_TEMPO)
+                assertThat(view.open!!.problems).`as`(id).isEmpty()
+                assertThat(view.open.body.events.flatMap { it.refs }.map { it.sourceId }).`as`(id).isSubsetOf(sources)
+            }
             val quizFiles = items("simulados")
             assertThat(quizFiles.map { it["id"].asString() }).isNotEmpty().doesNotHaveDuplicates()
             assertThat(quizFiles).allSatisfy { file ->
@@ -254,8 +301,8 @@ class ShippedDraftsTest(
     /** O rodapé do Lab 6 diz CC BY-NC-SA, e o resto do livro é CC BY. Laboratório novo só entra com o rodapé conferido. */
     @Test
     fun `do manual de Iowa só entram os laboratórios com licença conferida`() {
-        val labs = listOf("fichas", "questoes", "mapas")
-            .flatMap { repoRoot.resolve("content/$it").toFile().listFiles()!!.toList() }
+        val labs = listOf("fichas", "questoes", "mapas", "linhas-do-tempo")
+            .flatMap { repoRoot.resolve("content/$it").toFile().listFiles().orEmpty().toList() }
             .flatMap { json.readTree(it).findParents("source") }
             .filter { it["source"].asString() == "iowa-lab-manual" }
             .flatMap { it["page"].asInt()..(it["to"] ?: it["page"]).asInt() }

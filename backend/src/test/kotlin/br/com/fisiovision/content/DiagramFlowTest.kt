@@ -134,6 +134,60 @@ class DiagramFlowTest(private val mvc: MockMvc, private val json: JsonMapper, pr
     }
 
     @Test
+    fun `linha do tempo em semanas só vai ao ar dizendo a partir de quando conta`() {
+        val owner = owner()
+        val id = owner.post(
+            admin,
+            mapOf("kind" to "LINHA_DO_TEMPO", "title" to "DEMO fases de teste"),
+        ).body()["id"].asString()
+        val event = mapOf("start" to 0, "end" to 2, "title" to "fase de teste", "refs" to listOf(ref))
+        fun save(vararg body: Pair<String, Any?>) =
+            owner.put("$admin/$id/draft", draft(mapOf("events" to listOf(event), *body))).body()["open"]
+
+        val withoutSince = save("unit" to "SEMANA", "since" to "  ")
+        assertThat(withoutSince["problems"].items().map { it.asString() })
+            .containsExactly("Diga a partir de quando a linha conta.")
+        assertThat(owner.post("$admin/$id/publish").status).isEqualTo(422)
+
+        assertThat(save("unit" to "SEMANA", "since" to " dia da cirurgia ")["problems"].size()).isZero()
+        assertThat(owner.post("$admin/$id/publish").status).isEqualTo(200)
+        val public = newBrowser(mvc, json).get("/api/v1/diagrams/$id").body()["body"]
+        assertThat(public["unit"].asString()).isEqualTo("SEMANA")
+        assertThat(public["since"].asString()).isEqualTo("dia da cirurgia")
+    }
+
+    @Test
+    fun `linha do tempo sem unidade conta em anos do calendário, que não pedem ponto de partida`() {
+        val owner = owner()
+        val id = owner.post(
+            admin,
+            mapOf("kind" to "LINHA_DO_TEMPO", "title" to "DEMO história de teste"),
+        ).body()["id"].asString()
+        val event = mapOf("start" to 1950, "title" to "evento de teste", "refs" to listOf(ref))
+        val open = owner.put(
+            "$admin/$id/draft",
+            draft(mapOf("events" to listOf(event), "since" to "sobra de outra unidade")),
+        ).body()["open"]
+        assertThat(open["body"]["unit"].asString()).isEqualTo("ANO")
+        assertThat(open["body"]["since"].isNull).isTrue()
+        assertThat(open["problems"].size()).isZero()
+    }
+
+    @Test
+    fun `linha gravada antes de existir unidade continua em anos`() {
+        val owner = owner()
+        val id = owner.post(
+            admin,
+            mapOf("kind" to "LINHA_DO_TEMPO", "title" to "DEMO linha antiga"),
+        ).body()["id"].asString()
+        val old = """{"root":null,"nodes":[],"edges":[],"events":[{"id":"t1","start":1950,"title":"evento antigo"}]}"""
+        db.execute("update diagram_version set payload = ? where diagram_id = ?", old, id)
+        val body = owner.get("$admin/$id").body()["open"]["body"]
+        assertThat(body["unit"].asString()).isEqualTo("ANO")
+        assertThat(body["events"].items().single()["start"].asInt()).isEqualTo(1950)
+    }
+
+    @Test
     fun `mapa de inervação nasce das fichas publicadas, agrupa o mesmo nervo e cita a página da ficha`() {
         val owner = owner()
         listOf(
