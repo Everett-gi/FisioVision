@@ -53,7 +53,7 @@
   "url": "https://iastate.pressbooks.pub/humananatomylab/",
   "rights": "LICENCA_ABERTA",
   "license": "CC BY 4.0",
-  "note": "Licença escrita no rodapé da página do livro e na página da editora. O número citado é o do laboratório (capítulo): item 7 é o Lab 7. Citado pela versão da web, que não tem páginas fixas."
+  "note": "Licença escrita no rodapé da página do livro e na página da editora. O número citado é o do laboratório (capítulo): item 7 é o Lab 7. Citado pela versão da web, que não tem páginas fixas. O Lab 6 não pode ser usado: o rodapé dele diz CC BY-NC-SA 4.0, diferente do resto do livro. Conferidos os rodapés dos Labs 1, 4, 5 e 7: CC BY 4.0."
  },
  {
   "id": "teste-de-forca-membro-superior",
@@ -92,5 +92,19 @@
    "pages": 13,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "openstax-anatomia-2e",
+  "type": "SITE",
+  "title": "Anatomy and Physiology 2e",
+  "authors": "J. Gordon Betts; Kelly A. Young; James A. Wise; Eddie Johnson; Brandon Poe; Dean H. Kruse; Oksana Korol; Jody E. Johnson; Mark Womble; Peter DeSaix",
+  "publisher": "OpenStax, Rice University",
+  "edition": "2ª edição, revisão de 11/03/2026",
+  "year": 2022,
+  "isbn": "9781951693428",
+  "url": "https://github.com/openstax/osbooks-anatomy-physiology/tree/b0058a743bdd2cc08196abaaa7d5469970c0d80c",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Só esta revisão serve. A OpenStax trocou a licença para CC BY-NC-SA em 19/03/2026, e a troca não alcança o que já tinha saído. Na revisão citada, a licença CC BY 4.0 está no arquivo LICENSE, no README, nos dados da coleção e no prefácio. O número citado é o do capítulo: item 11 é o capítulo 11. Atribuição pedida: acesso grátis em openstax.org."
  }
 ]

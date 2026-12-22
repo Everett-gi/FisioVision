@@ -57,6 +57,14 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Registro
 
+### 21/12/2026, fase 10, correção do lote 1: um capítulo com outra licença
+
+Achado ao ler as fontes do lote 3: o manual de Iowa é CC BY 4.0, mas o rodapé do Lab 6 diz CC BY-NC-SA 4.0. Cinco questões de fundamentos citavam esse capítulo. Passaram a citar o capítulo 10 da OpenStax, conferido frase a frase; o texto delas não mudou. O site no ar ainda não tinha recebido o lote 1.
+
+Os Labs 1, 4, 5 e 7, os outros citados, dizem CC BY 4.0. Um teste recusa qualquer outro laboratório.
+
+Fonte nova: Anatomy and Physiology 2e, da OpenStax, só na revisão de 11/03/2026. A troca para NC foi em 19/03/2026, e o histórico do repositório da editora mostra as duas licenças.
+
 ### 21/12/2026, fase 10, lote 2: cotovelo, antebraço, mão e plexo braquial
 
 Entrou: 38 fichas (28 músculos do antebraço e da mão e 10 ossos), 49 questões e 5 mapas mentais: dois de fundamentos, um do ombro, um do cotovelo aos dedos e um do plexo braquial. Com o lote 1, o membro superior fica com 82 questões. Uma fonte nova, o artigo do plexo braquial (CC BY 3.0). Tudo é rascunho até o dono publicar. O que conferir, página por página, está em [conferencia/lote-2.md](conferencia/lote-2.md).

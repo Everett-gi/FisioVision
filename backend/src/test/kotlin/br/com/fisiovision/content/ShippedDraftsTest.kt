@@ -195,6 +195,17 @@ class ShippedDraftsTest(
         }
     }
 
+    /** O rodapé do Lab 6 diz CC BY-NC-SA, e o resto do livro é CC BY. Laboratório novo só entra com o rodapé conferido. */
+    @Test
+    fun `do manual de Iowa só entram os laboratórios com licença conferida`() {
+        val labs = listOf("fichas", "questoes", "mapas")
+            .flatMap { repoRoot.resolve("content/$it").toFile().listFiles()!!.toList() }
+            .flatMap { json.readTree(it).findParents("source") }
+            .filter { it["source"].asString() == "iowa-lab-manual" }
+            .flatMap { it["page"].asInt()..(it["to"] ?: it["page"]).asInt() }
+        assertThat(labs.toSet()).isNotEmpty().isSubsetOf(1, 4, 5, 7)
+    }
+
     private fun JsonNode?.orEmpty(): Iterable<JsonNode> = this ?: emptyList()
 
     private companion object {
