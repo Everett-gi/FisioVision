@@ -47,14 +47,26 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Pendências
 
-- **Lotes 6 a 9 do conteúdo** (fase 10), na ordem do [mapa aprovado](MAPA_DO_CONTEUDO.md). Os lotes [1](conferencia/lote-1.md), [2](conferencia/lote-2.md) e [3](conferencia/lote-3.md) estão no ar, por ordem do dono. Os lotes [4](conferencia/lote-4.md) e [5](conferencia/lote-5.md) esperam a conferência e a ordem dele para publicar.
-- **Importadores** (fase 10) de protocolos e vídeos, com `ShippedDrafts`, como os de fichas, questões, mapas, linhas do tempo e simulados.
+- **Lotes 7 a 9 do conteúdo** (fase 10), na ordem do [mapa aprovado](MAPA_DO_CONTEUDO.md). Os lotes [1](conferencia/lote-1.md), [2](conferencia/lote-2.md) e [3](conferencia/lote-3.md) estão no ar, por ordem do dono. Os lotes [4](conferencia/lote-4.md), [5](conferencia/lote-5.md) e [6](conferencia/lote-6.md) esperam a conferência e a ordem dele para publicar.
+- **Importador** (fase 10) de vídeos, com `ShippedDrafts`, como os outros. Só faz sentido quando houver um vídeo com licença confirmada.
 - **Limpar o banco no ar** (fase 10): o dono atualiza e apaga as fontes fechadas pela tela ([passos](COMPUTADOR.md)).
 - **Trocar o nome visível** de FisioVision para fisionation (fase 11).
 - **Telas do plano pago** e do "adiantar" (fase 11). O backend está pronto ([ADR-0014](adr/0014-planos.md)).
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 22/12/2026, fase 10, lote 6: ombro, cotovelo e mão na clínica
+
+Entrou: 40 questões, 2 casos clínicos fictícios (ombro congelado e epicondilite lateral), 2 protocolos (ombro congelado por fase e túnel do carpo sem cirurgia) e 1 linha do tempo (fases do ombro congelado). São 5 fontes novas, todas do [mapa aprovado](MAPA_DO_CONTEUDO.md). Tudo é rascunho até o dono publicar, e caso e protocolo pedem a revisão página por página. O que conferir está em [conferencia/lote-6.md](conferencia/lote-6.md).
+
+Feito no app: `content/protocolos` entra sozinho quando o app sobe, com as mesmas regras do resto ([ADR-0012](adr/0012-casos-e-protocolos.md)). Os casos ganharam as mesmas proteções: um item com defeito fica de fora e não derruba a subida, e o caso já entra ligado às questões, aos mapas e aos protocolos dele.
+
+Não há protocolo de dor subacromial nem de epicondilite lateral. As duas fontes dizem que falta definir a dose, e sem dose na fonte não há dose no app.
+
+Verificado: o importador, com teste que falhou antes de existir; o teste que importa todo o `content/`, que agora também confere casos e protocolos e se algum texto foi cortado; e, num banco temporário, a revisão e a publicação de tudo, os 2 protocolos, a linha do tempo e os 2 casos feitos do começo ao fim em tamanho de celular.
+
+Não verificado: aparelho de verdade, Safari e Firefox. A conferência do dono ainda falta.
 
 ### 22/12/2026, fase 10, lote 5: avaliação, exercício e dor
 
