@@ -1,0 +1,1987 @@
+[
+ {
+  "id": "entorse-ligamento-mais-lesado",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na entorse lateral do tornozelo, qual ligamento costuma se machucar primeiro?",
+  "choices": [
+   {
+    "text": "O deltoide",
+    "correct": false,
+    "explanation": "Ele fica do lado de dentro e raramente se machuca aqui."
+   },
+   {
+    "text": "O talofibular posterior",
+    "correct": false,
+    "explanation": "Dos três laterais, não é o primeiro."
+   },
+   {
+    "text": "O calcaneofibular",
+    "correct": false,
+    "explanation": "Costuma romper junto com o talofibular anterior, nas entorses mais fortes."
+   },
+   {
+    "text": "O talofibular anterior",
+    "correct": true,
+    "explanation": "É o mais fraco dos três laterais."
+   }
+  ],
+  "explanation": "É o que aguenta menos carga. O calcaneofibular vem depois, nas entorses mais fortes.",
+  "conceptId": "joints--anterior-talofibular-ligament",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "entorse-de-tornozelo",
+    "page": 2
+   },
+   {
+    "source": "exercicio-apos-entorse",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "entorse-graus",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada grau da entorse do tornozelo ao que aconteceu com os ligamentos.",
+  "pairs": [
+   {
+    "left": "Grau I",
+    "right": "Só esticaram, sem ruptura que se veja"
+   },
+   {
+    "left": "Grau II",
+    "right": "Ruptura parcial, em geral com o talofibular anterior rompido"
+   },
+   {
+    "left": "Grau III",
+    "right": "Ruptura completa do talofibular anterior e do calcaneofibular"
+   }
+  ],
+  "explanation": "A cápsula também pode romper no grau III.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "entorse-de-tornozelo",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "entorse-funcional-ou-imobilizar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na maioria das entorses de tornozelo, qual tratamento funciona melhor?",
+  "choices": [
+   {
+    "text": "Gesso por seis semanas",
+    "correct": false,
+    "explanation": "Imobilizar deixa a volta mais lenta."
+   },
+   {
+    "text": "O funcional: suporte externo e movimento cedo",
+    "correct": true,
+    "explanation": "Junta uma órtese ou bandagem com exercício."
+   },
+   {
+    "text": "Cirurgia logo",
+    "correct": false,
+    "explanation": "Falta prova de que ela seja melhor que o tratamento sem cirurgia."
+   },
+   {
+    "text": "Repouso até parar de doer",
+    "correct": false,
+    "explanation": "O movimento cedo faz parte do tratamento."
+   }
+  ],
+  "explanation": "A pessoa volta antes ao trabalho e ao esporte, incha menos e fica menos rígida.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "entorse-de-tornozelo",
+    "page": 1
+   },
+   {
+    "source": "entorse-de-tornozelo",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "entorse-exercicio-evita-outra",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Fazer reabilitação com exercício depois de uma entorse diminui o risco de torcer de novo.",
+  "statementTrue": true,
+  "explanation": "Em um ano, 16% das pessoas que fizeram exercício torceram de novo. Sem ele, foram 22%.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "exercicio-apos-entorse",
+    "page": 1
+   },
+   {
+    "source": "exercicio-apos-entorse",
+    "page": 14
+   }
+  ]
+ },
+ {
+  "id": "entorse-melhor-exercicio",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Já se sabe qual é o melhor programa de exercício depois de uma entorse.",
+  "statementTrue": false,
+  "explanation": "Os programas dos estudos eram muito diferentes. O exercício ajuda, mas falta definir o tipo e a quantidade.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-apos-entorse",
+    "page": 2
+   },
+   {
+    "source": "exercicio-apos-entorse",
+    "page": 14
+   }
+  ]
+ },
+ {
+  "id": "entorse-metas-da-reabilitacao",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que a reabilitação da entorse precisa recuperar?",
+  "choices": [
+   {
+    "text": "A dorsiflexão do tornozelo",
+    "correct": true,
+    "explanation": "Terapia manual e alongamento da panturrilha ajudam no começo."
+   },
+   {
+    "text": "O equilíbrio e a coordenação",
+    "correct": true,
+    "explanation": "O treino na prancha entra na fase subaguda."
+   },
+   {
+    "text": "A força da perna",
+    "correct": true,
+    "explanation": "O controle do músculo pode mudar depois da entorse."
+   },
+   {
+    "text": "A mobilidade do ombro",
+    "correct": false,
+    "explanation": "Ela não tem relação com a entorse."
+   }
+  ],
+  "explanation": "Perder dorsiflexão aumenta o risco de nova entorse.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "entorse-de-tornozelo",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "entorse-quando-voltar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que decide a volta ao esporte depois de uma entorse?",
+  "choices": [
+   {
+    "text": "O que a pessoa consegue fazer: equilíbrio, força, amplitude, agilidade e confiança",
+    "correct": true,
+    "explanation": "O tempo passou a ser só uma parte da decisão."
+   },
+   {
+    "text": "Só o tempo desde a lesão",
+    "correct": false,
+    "explanation": "Essa ideia ficou para trás."
+   },
+   {
+    "text": "Só o grau da entorse",
+    "correct": false,
+    "explanation": "O grau ajuda pouco nessa decisão."
+   },
+   {
+    "text": "O fim do inchaço",
+    "correct": false,
+    "explanation": "É pouco para voltar com segurança."
+   }
+  ],
+  "explanation": "Não basta contar os dias. O teste deve incluir gestos do esporte da pessoa.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "entorse-de-tornozelo",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "id": "entorse-etapas-da-volta",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada etapa da volta ao esporte ao que ela quer dizer.",
+  "pairs": [
+   {
+    "left": "Volta à participação",
+    "right": "Treina, mas ainda não compete"
+   },
+   {
+    "left": "Volta ao esporte",
+    "right": "Compete, mas abaixo do nível de antes"
+   },
+   {
+    "left": "Volta ao desempenho",
+    "right": "Compete no nível de antes da lesão"
+   }
+  ],
+  "explanation": "É um caminho, e não um dia marcado no calendário.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "entorse-de-tornozelo",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "id": "entorse-instabilidade-cronica",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A pessoa torce o tornozelo várias vezes e sente que ele “falseia”. Que nome se dá a isso?",
+  "choices": [
+   {
+    "text": "Fratura por estresse",
+    "correct": false,
+    "explanation": "Ela dói com a carga, sem falseio."
+   },
+   {
+    "text": "Síndrome do túnel do tarso",
+    "correct": false,
+    "explanation": "É um problema de nervo."
+   },
+   {
+    "text": "Instabilidade crônica do tornozelo",
+    "correct": true,
+    "explanation": "São entorses repetidas e sensação de insegurança."
+   },
+   {
+    "text": "Fascite plantar",
+    "correct": false,
+    "explanation": "Ela dói embaixo do calcanhar."
+   }
+  ],
+  "explanation": "Até 40% das pessoas que torcem o tornozelo podem chegar a esse quadro.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "exercicio-apos-entorse",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "entorse-treino-de-equilibrio",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Nos estudos sobre instabilidade crônica do tornozelo, como foi o treino de equilíbrio mais comum?",
+  "choices": [
+   {
+    "text": "Uma vez por mês, por um ano",
+    "correct": false,
+    "explanation": "Nenhum estudo usou isso."
+   },
+   {
+    "text": "3 vezes por semana, por 4 a 6 semanas",
+    "correct": true,
+    "explanation": "Quase sempre com 20 minutos por sessão."
+   },
+   {
+    "text": "Todo dia, por 1 semana",
+    "correct": false,
+    "explanation": "Os programas duraram pelo menos 4 semanas."
+   },
+   {
+    "text": "5 vezes por semana, por 6 meses",
+    "correct": false,
+    "explanation": "O mais longo durou 6 semanas."
+   }
+  ],
+  "explanation": "O tempo por sessão foi de 5 a 20 minutos. O treino melhorou o equilíbrio e a confiança no tornozelo.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "instabilidade-do-tornozelo",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "entorse-testes-para-voltar",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Que testes simples ajudam a decidir a volta ao esporte na instabilidade do tornozelo?",
+  "choices": [
+   {
+    "text": "Apoio num pé só, de olhos fechados, por 20 segundos",
+    "correct": true,
+    "explanation": "O corte proposto é menos de 3 erros."
+   },
+   {
+    "text": "Alcance com a outra perna em várias direções",
+    "correct": true,
+    "explanation": "É o teste da estrela (SEBT)."
+   },
+   {
+    "text": "Salto lateral num pé só, com tempo",
+    "correct": true,
+    "explanation": "O corte proposto é menos de 10 segundos."
+   },
+   {
+    "text": "Radiografia do pé",
+    "correct": false,
+    "explanation": "Ela não mostra equilíbrio nem controle."
+   }
+  ],
+  "explanation": "Um teste só não basta. Os autores sugerem juntar equilíbrio, saltos e questionários.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "volta-ao-esporte-no-tornozelo",
+    "page": 3
+   },
+   {
+    "source": "volta-ao-esporte-no-tornozelo",
+    "page": 4
+   },
+   {
+    "source": "volta-ao-esporte-no-tornozelo",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "id": "entorse-gelo-na-entorse",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Já está provado que gelo, repouso, compressão e elevação curam mais rápido a entorse do tornozelo.",
+  "statementTrue": false,
+  "explanation": "Uma revisão com 11 estudos não achou prova suficiente. O que tem mais apoio é o tratamento funcional, com movimento cedo.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "entorse-de-tornozelo",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "calcanhar-queixa-tipica",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Qual é a queixa mais típica da dor plantar no calcanhar?",
+  "choices": [
+   {
+    "text": "Dor só à noite, deitado",
+    "correct": false,
+    "explanation": "Dor assim pede procurar outra causa."
+   },
+   {
+    "text": "Dor nos primeiros passos",
+    "correct": true,
+    "explanation": "É muito comum ao sair da cama."
+   },
+   {
+    "text": "Formigamento nos dedos",
+    "correct": false,
+    "explanation": "Isso faz pensar em nervo."
+   },
+   {
+    "text": "Inchaço na frente do tornozelo",
+    "correct": false,
+    "explanation": "A dor é embaixo do calcanhar."
+   }
+  ],
+  "explanation": "Ela também aparece depois de ficar parado e ao passar muito tempo em pé.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "dor-no-calcanhar",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "calcanhar-cuidado-principal",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que entra no cuidado principal da dor no calcanhar, desde o começo?",
+  "choices": [
+   {
+    "text": "Alongar a fáscia plantar",
+    "correct": true,
+    "explanation": "Foi o que mais diminuiu a dor do primeiro passo a curto prazo."
+   },
+   {
+    "text": "Bandagem de apoio na planta do pé",
+    "correct": true,
+    "explanation": "Alivia a curto prazo."
+   },
+   {
+    "text": "Orientar a pessoa",
+    "correct": true,
+    "explanation": "Sobre carga, calçado e o tempo que leva."
+   },
+   {
+    "text": "Infiltração",
+    "correct": false,
+    "explanation": "Falta prova para ela, e ela não vem primeiro."
+   }
+  ],
+  "explanation": "Os três vão juntos, por 4 a 6 semanas, antes de pensar em outra coisa.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-no-calcanhar",
+    "page": 1
+   },
+   {
+    "source": "dor-no-calcanhar",
+    "page": 8
+   },
+   {
+    "source": "dor-no-calcanhar",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "calcanhar-se-nao-melhorar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Depois de 4 a 6 semanas de cuidado bem feito, o calcanhar ainda dói. Qual é o próximo passo do guia?",
+  "choices": [
+   {
+    "text": "Cirurgia",
+    "correct": false,
+    "explanation": "Ela não está nos passos do guia."
+   },
+   {
+    "text": "Palmilha sob medida",
+    "correct": false,
+    "explanation": "Ela vem depois das ondas de choque."
+   },
+   {
+    "text": "Repouso total",
+    "correct": false,
+    "explanation": "O guia pede ajustar a carga, e não parar."
+   },
+   {
+    "text": "Ondas de choque",
+    "correct": true,
+    "explanation": "É o recurso com a melhor prova para quem não melhorou."
+   }
+  ],
+  "explanation": "Primeiro confira se o alongamento e a orientação foram feitos do jeito certo.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-no-calcanhar",
+    "page": 1
+   },
+   {
+    "source": "dor-no-calcanhar",
+    "page": 4
+   },
+   {
+    "source": "dor-no-calcanhar",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "id": "calcanhar-que-calcado",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que calçado o guia orienta durante a dor no calcanhar?",
+  "choices": [
+   {
+    "text": "Confortável, com o calcanhar um pouco mais alto que a frente",
+    "correct": true,
+    "explanation": "Dá apoio e alivia a planta do pé."
+   },
+   {
+    "text": "Chinelo reto",
+    "correct": false,
+    "explanation": "Calçado reto e sem apoio deve ser evitado."
+   },
+   {
+    "text": "Nenhum: andar descalço",
+    "correct": false,
+    "explanation": "O guia pede para não andar descalço."
+   },
+   {
+    "text": "Salto alto",
+    "correct": false,
+    "explanation": "O desnível pedido é pequeno."
+   }
+  ],
+  "explanation": "A orientação vale até os sintomas passarem de vez.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "dor-no-calcanhar",
+    "page": 9
+   },
+   {
+    "source": "dor-no-calcanhar",
+    "page": 10
+   },
+   {
+    "source": "dor-no-calcanhar",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "calcanhar-prognostico-do-calcanhar",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "A dor no calcanhar costuma melhorar, mas pode levar semanas ou meses.",
+  "statementTrue": true,
+  "explanation": "Dizer isso no começo ajuda a pessoa a não desistir do cuidado.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "dor-no-calcanhar",
+    "page": 9
+   },
+   {
+    "source": "dor-no-calcanhar",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "calcanhar-quebrar-o-tempo-em-pe",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A pessoa trabalha o dia todo em pé e tem dor no calcanhar. Que ajuste de carga ajuda?",
+  "choices": [
+   {
+    "text": "Parar de andar",
+    "correct": false,
+    "explanation": "O problema é o tempo parado em pé, e não o andar."
+   },
+   {
+    "text": "Ficar em pé o tempo todo, para acostumar",
+    "correct": false,
+    "explanation": "O tempo parado em pé aumenta a compressão."
+   },
+   {
+    "text": "Interromper os períodos longos em pé",
+    "correct": true,
+    "explanation": "Diminui a compressão no tecido."
+   },
+   {
+    "text": "Trocar o dia pela noite",
+    "correct": false,
+    "explanation": "O horário não muda a carga."
+   }
+  ],
+  "explanation": "Quem corre deve rever também o aumento rápido do treino.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-no-calcanhar",
+    "page": 9
+   },
+   {
+    "source": "dor-no-calcanhar",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "calcanhar-fortalecer-o-pe",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Já está provado que fortalecer o pé resolve a dor no calcanhar.",
+  "statementTrue": false,
+  "explanation": "O guia não achou prova a favor, e os especialistas se dividiram. Há estudos em andamento.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "dor-no-calcanhar",
+    "page": 12
+   }
+  ]
+ },
+ {
+  "id": "lca-sempre-operar",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Toda ruptura do ligamento cruzado anterior (LCA) precisa de cirurgia.",
+  "statementTrue": false,
+  "explanation": "Os dois caminhos são aceitos: com e sem cirurgia. A escolha depende da pessoa, do esporte e das outras lesões.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "lca-consenso",
+    "page": 4
+   },
+   {
+    "source": "lca-consenso",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "lca-quem-mais-se-beneficia",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Quem mais costuma precisar da cirurgia do LCA para continuar no esporte?",
+  "choices": [
+   {
+    "text": "Quem nada",
+    "correct": false,
+    "explanation": "Nadar pede pouco do ligamento."
+   },
+   {
+    "text": "Quem pedala",
+    "correct": false,
+    "explanation": "Pedalar é atividade em linha reta."
+   },
+   {
+    "text": "Quem só caminha",
+    "correct": false,
+    "explanation": "Dá para tentar sem cirurgia."
+   },
+   {
+    "text": "Quem joga futebol ou handebol",
+    "correct": true,
+    "explanation": "São esportes de giro e mudança de direção."
+   }
+  ],
+  "explanation": "Mesmo operando, só cerca de 65% voltam ao nível de antes.",
+  "conceptId": "joints--anterior-cruciate-ligament",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lca-consenso",
+    "page": 8
+   },
+   {
+    "source": "lca-consenso",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "lca-linha-reta",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A pessoa rompeu o LCA e só quer correr e pedalar. Qual é um bom começo?",
+  "choices": [
+   {
+    "text": "Reabilitação sem cirurgia",
+    "correct": true,
+    "explanation": "Atividade em linha reta exige menos do ligamento."
+   },
+   {
+    "text": "Cirurgia na mesma semana",
+    "correct": false,
+    "explanation": "Aqui há tempo para reabilitar primeiro."
+   },
+   {
+    "text": "Parar de correr para sempre",
+    "correct": false,
+    "explanation": "Muita gente volta a correr sem operar."
+   },
+   {
+    "text": "Só gelo e repouso",
+    "correct": false,
+    "explanation": "O tratamento é a reabilitação com exercício."
+   }
+  ],
+  "explanation": "Se o joelho continuar falseando apesar do tratamento, a cirurgia volta para a conversa.",
+  "conceptId": "joints--anterior-cruciate-ligament",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lca-consenso",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "lca-primeiras-metas",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Logo depois da lesão do LCA, o que a reabilitação trata primeiro?",
+  "choices": [
+   {
+    "text": "O inchaço do joelho",
+    "correct": true,
+    "explanation": "É comum logo depois da lesão."
+   },
+   {
+    "text": "A perda de movimento",
+    "correct": true,
+    "explanation": "O joelho precisa voltar a esticar e dobrar."
+   },
+   {
+    "text": "A fraqueza do quadríceps",
+    "correct": true,
+    "explanation": "Ela aparece cedo."
+   },
+   {
+    "text": "O salto máximo",
+    "correct": false,
+    "explanation": "O salto vem bem depois."
+   }
+  ],
+  "explanation": "Vale também para quem vai operar: reabilitar antes da cirurgia melhora o resultado depois.",
+  "conceptId": "joints--anterior-cruciate-ligament",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lca-consenso",
+    "page": 6
+   },
+   {
+    "source": "lca-consenso",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "lca-continua-falseando",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Depois de uma boa reabilitação, o joelho sem LCA ainda falseia no esporte. O que fazer?",
+  "choices": [
+   {
+    "text": "Insistir nos mesmos exercícios",
+    "correct": false,
+    "explanation": "O falseio que continua é motivo para rever o plano."
+   },
+   {
+    "text": "Encaminhar para avaliar a cirurgia",
+    "correct": true,
+    "explanation": "Foi consenso de todos os especialistas."
+   },
+   {
+    "text": "Usar joelheira e seguir jogando",
+    "correct": false,
+    "explanation": "O joelho continua em risco."
+   },
+   {
+    "text": "Esperar um ano",
+    "correct": false,
+    "explanation": "O tempo com falseio aumenta as lesões do menisco."
+   }
+  ],
+  "explanation": "Cada falseio pode machucar o menisco e a cartilagem.",
+  "conceptId": "joints--anterior-cruciate-ligament",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lca-consenso",
+    "page": 4
+   },
+   {
+    "source": "lca-consenso",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "lca-cadeia-aberta-e-fechada",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada tipo de exercício ao que o define.",
+  "pairs": [
+   {
+    "left": "Cadeia aberta",
+    "right": "Cadeira extensora: o pé se move solto"
+   },
+   {
+    "left": "Cadeia fechada",
+    "right": "Agachamento: o pé fica fixo no chão"
+   }
+  ],
+  "explanation": "Na aberta, o pé se move livre. Na fechada, ele fica apoiado.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "cadeia-aberta-e-fechada",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "lca-qual-cadeia-fortalece-mais",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na reabilitação do LCA, que exercício ganhou na força do quadríceps depois de 3 a 4 meses?",
+  "choices": [
+   {
+    "text": "O de cadeia fechada",
+    "correct": false,
+    "explanation": "Ele ajuda, mas ganhou menos força do quadríceps."
+   },
+   {
+    "text": "Os dois foram iguais",
+    "correct": false,
+    "explanation": "Houve diferença na força."
+   },
+   {
+    "text": "Nenhum: a força não muda",
+    "correct": false,
+    "explanation": "A força melhorou."
+   },
+   {
+    "text": "O de cadeia aberta",
+    "correct": true,
+    "explanation": "Ele trabalha mais o quadríceps sozinho."
+   }
+  ],
+  "explanation": "O medo antigo era que a cadeia aberta afrouxasse o joelho. Na revisão, a frouxidão foi igual ou menor.",
+  "conceptId": "joints--anterior-cruciate-ligament",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "cadeia-aberta-e-fechada",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "lca-conta-da-simetria",
+  "type": "ESCOLHA_UNICA",
+  "stem": "No salto num pé só, a pessoa fez 80 cm com a perna operada e 100 cm com a outra. Qual é o índice de simetria?",
+  "choices": [
+   {
+    "text": "125%",
+    "correct": false,
+    "explanation": "Aqui a conta foi feita ao contrário."
+   },
+   {
+    "text": "80%",
+    "correct": true,
+    "explanation": "São 80 divididos por 100, vezes 100."
+   },
+   {
+    "text": "20%",
+    "correct": false,
+    "explanation": "Essa é a diferença entre as pernas."
+   },
+   {
+    "text": "90%",
+    "correct": false,
+    "explanation": "Esse é o corte, e não o resultado."
+   }
+  ],
+  "explanation": "Divide-se a perna operada pela outra e multiplica-se por 100. O corte mais usado é 90%.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "testes-de-salto",
+    "page": 2
+   },
+   {
+    "source": "testes-de-salto",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "lca-passou-no-salto",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Quem passa de 90% no teste de salto já pode voltar ao esporte com segurança.",
+  "statementTrue": false,
+  "explanation": "O salto pode sair igual com um movimento errado. Olhe também o jeito de cair, a força e a confiança da pessoa.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "testes-de-salto",
+    "page": 1
+   },
+   {
+    "source": "testes-de-salto",
+    "page": 2
+   },
+   {
+    "source": "testes-de-salto",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "lca-perna-de-comparacao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "No teste de salto depois da cirurgia do LCA, por que é melhor medir a perna boa antes de operar?",
+  "choices": [
+   {
+    "text": "Porque depois ela fica proibida de saltar",
+    "correct": false,
+    "explanation": "Ela pode ser testada depois."
+   },
+   {
+    "text": "Porque ela fica mais forte com a cirurgia",
+    "correct": false,
+    "explanation": "O que acontece é o contrário."
+   },
+   {
+    "text": "Porque ela também perde capacidade no tempo parado",
+    "correct": true,
+    "explanation": "A medida de antes é uma meta mais justa."
+   },
+   {
+    "text": "Porque a lei exige",
+    "correct": false,
+    "explanation": "É uma recomendação de quem estuda o teste."
+   }
+  ],
+  "explanation": "Comparar com uma perna que piorou faz a operada parecer melhor do que está.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "testes-de-salto",
+    "page": 1
+   },
+   {
+    "source": "testes-de-salto",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "lca-artrose-depois-do-lca",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Operar o LCA garante que o joelho não vai ter artrose.",
+  "statementTrue": false,
+  "explanation": "A artrose pode aparecer nos dois casos. Perder parte do menisco é um dos maiores riscos.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lca-consenso",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "menisco-tirar-ou-suturar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Depois de qual cirurgia a pessoa costuma voltar antes ao esporte?",
+  "choices": [
+   {
+    "text": "Retirada de parte do menisco",
+    "correct": true,
+    "explanation": "Não é preciso esperar o menisco cicatrizar."
+   },
+   {
+    "text": "Sutura do menisco",
+    "correct": false,
+    "explanation": "O menisco precisa de tempo para cicatrizar."
+   },
+   {
+    "text": "Transplante de menisco",
+    "correct": false,
+    "explanation": "É a volta mais longa: 12 meses ou mais."
+   },
+   {
+    "text": "Todas levam o mesmo tempo",
+    "correct": false,
+    "explanation": "O tempo muda muito com a cirurgia."
+   }
+  ],
+  "explanation": "Depois de retirar parte do menisco, são de 4 a 12 semanas. Depois de suturar, de 6 a 9 meses.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "menisco-parte-2",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "menisco-apoio-depois-da-retirada",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Depois de retirar parte do menisco, quando a pessoa pode apoiar o peso todo?",
+  "choices": [
+   {
+    "text": "Depois de seis semanas",
+    "correct": false,
+    "explanation": "Isso vale para algumas suturas."
+   },
+   {
+    "text": "Depois de três meses",
+    "correct": false,
+    "explanation": "É tempo demais."
+   },
+   {
+    "text": "Só com joelheira",
+    "correct": false,
+    "explanation": "O consenso não pede joelheira aqui."
+   },
+   {
+    "text": "Logo, conforme os sintomas deixam",
+    "correct": true,
+    "explanation": "É a recomendação com a melhor prova do consenso."
+   }
+  ],
+  "explanation": "Muletas ajudam até a marcha ficar normal.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "menisco-parte-1",
+    "page": 3
+   },
+   {
+    "source": "menisco-parte-1",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "menisco-o-que-evitar-na-sutura",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Depois de suturar o menisco, o que evitar por pelo menos 4 meses?",
+  "choices": [
+   {
+    "text": "Agachar fundo",
+    "correct": true,
+    "explanation": "Aperta a parte de trás do menisco."
+   },
+   {
+    "text": "Saltar",
+    "correct": true,
+    "explanation": "Junta carga e flexão."
+   },
+   {
+    "text": "Girar sobre o joelho",
+    "correct": true,
+    "explanation": "Torce o menisco suturado."
+   },
+   {
+    "text": "Contrair o quadríceps",
+    "correct": false,
+    "explanation": "Ativar o quadríceps é uma das primeiras metas."
+   }
+  ],
+  "explanation": "São os movimentos que mais apertam ou torcem o menisco.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "menisco-parte-1",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "menisco-mini-agachamento",
+  "type": "ORDENACAO",
+  "stem": "Depois de suturar uma ruptura vertical do menisco, ordene o quanto se pode agachar, da 4ª à 16ª semana.",
+  "choices": [
+   {
+    "text": "Até 30°",
+    "correct": false
+   },
+   {
+    "text": "Até 45°",
+    "correct": false
+   },
+   {
+    "text": "De 60° a 90°",
+    "correct": false
+   }
+  ],
+  "explanation": "Até 30° da 4ª à 8ª semana, até 45° da 8ª à 12ª e de 60° a 90° da 13ª à 16ª. É opinião de especialistas (grau D).",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "menisco-parte-1",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "menisco-sair-da-protecao",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Depois da sutura do menisco, o que precisa estar bem para sair da fase de proteção?",
+  "choices": [
+   {
+    "text": "Amplitude passiva quase completa",
+    "correct": true,
+    "explanation": "O joelho dobra e estica quase tudo."
+   },
+   {
+    "text": "Joelho sem inchaço",
+    "correct": true,
+    "explanation": "O inchaço atrapalha o quadríceps."
+   },
+   {
+    "text": "Bom controle do quadríceps",
+    "correct": true,
+    "explanation": "A pessoa contrai o músculo quando quer."
+   },
+   {
+    "text": "Salto igual ao da outra perna",
+    "correct": false,
+    "explanation": "Isso é de uma fase bem mais adiante."
+   }
+  ],
+  "explanation": "O tempo conta, mas não sozinho. É preciso cumprir também estes critérios.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "menisco-parte-1",
+    "page": 6
+   },
+   {
+    "source": "menisco-parte-1",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "menisco-forca-para-voltar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Depois da sutura do menisco, que força o consenso considera ideal para começar a volta às atividades?",
+  "choices": [
+   {
+    "text": "Metade da força da outra perna",
+    "correct": false,
+    "explanation": "É pouco."
+   },
+   {
+    "text": "Pelo menos 80% da força da outra perna",
+    "correct": true,
+    "explanation": "Meça com um dinamômetro."
+   },
+   {
+    "text": "O dobro da força da outra perna",
+    "correct": false,
+    "explanation": "Ninguém pede isso."
+   },
+   {
+    "text": "Qualquer uma, se não doer",
+    "correct": false,
+    "explanation": "Sem dor não quer dizer com força."
+   }
+  ],
+  "explanation": "Também é preciso ter amplitude ativa completa e bom controle do joelho num pé só.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "menisco-parte-1",
+    "page": 6
+   },
+   {
+    "source": "menisco-parte-1",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "menisco-lesao-degenerativa",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Uma pessoa de 58 anos tem dor no joelho e lesão degenerativa do menisco. Por onde começar?",
+  "choices": [
+   {
+    "text": "Retirar o pedaço rompido",
+    "correct": false,
+    "explanation": "Fica para quando a dor continua apesar do tratamento."
+   },
+   {
+    "text": "Repouso e joelheira por três meses",
+    "correct": false,
+    "explanation": "O tratamento é ativo."
+   },
+   {
+    "text": "Fisioterapia com exercício",
+    "correct": true,
+    "explanation": "É a primeira escolha."
+   },
+   {
+    "text": "Transplante de menisco",
+    "correct": false,
+    "explanation": "Não é indicado para esse caso."
+   }
+  ],
+  "explanation": "O resultado do exercício é parecido com o da cirurgia. Esta é uma recomendação de grau A, o mais alto.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "menisco-parte-2",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "menisco-sem-cirurgia-no-trauma",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Em algumas rupturas do menisco por trauma, 12 semanas de exercício supervisionado deram resultado parecido com o da cirurgia.",
+  "statementTrue": true,
+  "explanation": "Vale para joelho estável. Rupturas maiores, como a em alça de balde, podem precisar de cirurgia cedo.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "menisco-parte-2",
+    "page": 4
+   },
+   {
+    "source": "menisco-parte-2",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "menisco-quando-chamar-o-cirurgiao",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Na reabilitação do menisco, o que pede avaliação do cirurgião?",
+  "choices": [
+   {
+    "text": "Dor que não passa",
+    "correct": true,
+    "explanation": "Não melhorar é um sinal."
+   },
+   {
+    "text": "Joelho que volta a inchar ou a ficar rígido",
+    "correct": true,
+    "explanation": "O quadro piorou depois de ter melhorado."
+   },
+   {
+    "text": "Joelho que trava",
+    "correct": true,
+    "explanation": "É um sintoma mecânico."
+   },
+   {
+    "text": "Cansaço leve depois do exercício",
+    "correct": false,
+    "explanation": "É esperado no treino."
+   }
+  ],
+  "explanation": "Suspeita de infecção ou de trombose também pede encaminhamento.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "menisco-parte-1",
+    "page": 4
+   },
+   {
+    "source": "menisco-parte-2",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "menisco-lateral-ou-medial",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A reabilitação depois da sutura muda se o menisco é o medial ou o lateral?",
+  "choices": [
+   {
+    "text": "Não, porque o que conta é o tipo de ruptura",
+    "correct": true,
+    "explanation": "Radial, na raiz ou vertical, por exemplo."
+   },
+   {
+    "text": "Sim, o medial nunca pode apoiar o peso",
+    "correct": false,
+    "explanation": "O apoio depende do tipo de ruptura."
+   },
+   {
+    "text": "Sim, o lateral não faz fisioterapia",
+    "correct": false,
+    "explanation": "Os dois fazem."
+   },
+   {
+    "text": "Sim, o medial demora o dobro",
+    "correct": false,
+    "explanation": "O consenso não diz isso."
+   }
+  ],
+  "explanation": "O que muda o plano é o tipo de ruptura e a cirurgia feita.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "menisco-parte-1",
+    "page": 5
+   },
+   {
+    "source": "menisco-parte-1",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "artrose-tratamento-central",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na artrose do joelho e do quadril, o que é central no tratamento sem cirurgia?",
+  "choices": [
+   {
+    "text": "Repouso",
+    "correct": false,
+    "explanation": "Ficar parado não trata a artrose."
+   },
+   {
+    "text": "Infiltração mensal",
+    "correct": false,
+    "explanation": "Ela é para a dor que não cede com o resto."
+   },
+   {
+    "text": "Suplemento de colágeno",
+    "correct": false,
+    "explanation": "Falta prova para indicar."
+   },
+   {
+    "text": "Exercício",
+    "correct": true,
+    "explanation": "É a base nas diretrizes do mundo todo."
+   }
+  ],
+  "explanation": "Diminui a dor e melhora a função, com pouco risco.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "artrose-diretriz",
+    "page": 23
+   },
+   {
+    "source": "artrose-diretriz",
+    "page": 35
+   },
+   {
+    "source": "exercicio-na-artrose",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "artrose-melhor-exercicio",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Na artrose, um tipo de exercício já provou ser melhor que os outros.",
+  "statementTrue": false,
+  "explanation": "Força, aeróbico, na água ou no solo: a melhora foi parecida. Escolha o que a pessoa gosta e consegue manter.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "artrose-diretriz",
+    "page": 23
+   },
+   {
+    "source": "artrose-diretriz",
+    "page": 35
+   },
+   {
+    "source": "artrose-diretriz",
+    "page": 36
+   }
+  ]
+ },
+ {
+  "id": "artrose-exame-de-imagem",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Para confirmar a artrose do joelho, a diretriz pede ressonância de rotina?",
+  "choices": [
+   {
+    "text": "Sim, em todos os casos",
+    "correct": false,
+    "explanation": "A diretriz sugere não pedir."
+   },
+   {
+    "text": "Não: ela sugere não usar para isso",
+    "correct": true,
+    "explanation": "Vale também para a tomografia e o ultrassom."
+   },
+   {
+    "text": "Sim, todo ano",
+    "correct": false,
+    "explanation": "Repetir o exame não muda o tratamento."
+   },
+   {
+    "text": "Só antes de começar o exercício",
+    "correct": false,
+    "explanation": "O exercício não depende da ressonância."
+   }
+  ],
+  "explanation": "A ressonância não mostrou vantagem clara sobre a radiografia para esse fim.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "artrose-diretriz",
+    "page": 23
+   },
+   {
+    "source": "artrose-diretriz",
+    "page": 27
+   }
+  ]
+ },
+ {
+  "id": "artrose-peso-e-joelho",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na artrose do joelho com obesidade, qual é a recomendação forte da diretriz?",
+  "choices": [
+   {
+    "text": "Perder peso",
+    "correct": true,
+    "explanation": "Melhora os sintomas."
+   },
+   {
+    "text": "Evitar caminhar",
+    "correct": false,
+    "explanation": "A atividade física é indicada."
+   },
+   {
+    "text": "Tomar opioide",
+    "correct": false,
+    "explanation": "A diretriz sugere não começar opioide."
+   },
+   {
+    "text": "Usar palmilha",
+    "correct": false,
+    "explanation": "Falta prova a favor ou contra."
+   }
+  ],
+  "explanation": "No quadril, a recomendação também existe, mas é fraca, porque há menos estudos.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "artrose-diretriz",
+    "page": 23
+   }
+  ]
+ },
+ {
+  "id": "artrose-efeito-que-passa",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "O ganho do exercício na artrose é maior por volta de dois meses e depois diminui.",
+  "statementTrue": true,
+  "explanation": "Uma das razões pode ser parar de fazer. Por isso o plano precisa caber na vida da pessoa.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-na-artrose",
+    "page": 6
+   },
+   {
+    "source": "exercicio-na-artrose",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "artrose-o-que-mais-ajuda",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Além do exercício, o que a diretriz sugere na artrose do joelho?",
+  "choices": [
+   {
+    "text": "Educação feita para a pessoa",
+    "correct": true,
+    "explanation": "Ajuda no cuidado do dia a dia."
+   },
+   {
+    "text": "Ioga ou tai chi",
+    "correct": true,
+    "explanation": "São opções de movimento."
+   },
+   {
+    "text": "Órtese, em alguns casos",
+    "correct": true,
+    "explanation": "Para pessoas escolhidas."
+   },
+   {
+    "text": "Óleo de canabidiol",
+    "correct": false,
+    "explanation": "A diretriz sugere não usar."
+   }
+  ],
+  "explanation": "São recomendações fracas: valem para muita gente, mas não para todos.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "artrose-diretriz",
+    "page": 23
+   },
+   {
+    "source": "artrose-diretriz",
+    "page": 26
+   }
+  ]
+ },
+ {
+  "id": "artrose-exercicio-gasta",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "O exercício moderado gasta mais depressa o joelho com artrose.",
+  "statementTrue": false,
+  "explanation": "Até 10 mil passos por dia não parecem piorar a artrose. A atividade moderada melhora a dor e a função.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "diretriz-de-atividade-fisica",
+    "page": 38
+   }
+  ]
+ },
+ {
+  "id": "quadril-lateral-onde-doi",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na síndrome da dor do trocanter maior, onde e quando dói?",
+  "choices": [
+   {
+    "text": "Na virilha, ao girar a perna",
+    "correct": false,
+    "explanation": "Isso faz pensar na articulação do quadril."
+   },
+   {
+    "text": "No lado do quadril, ao deitar sobre ele e ao apoiar num pé só",
+    "correct": true,
+    "explanation": "Subir escada e vestir a calça também doem."
+   },
+   {
+    "text": "Atrás da coxa, ao sentar",
+    "correct": false,
+    "explanation": "Isso faz pensar nos isquiotibiais."
+   },
+   {
+    "text": "Abaixo do joelho, ao tossir",
+    "correct": false,
+    "explanation": "Isso faz pensar na coluna."
+   }
+  ],
+  "explanation": "Ponha a mão no trocanter maior: a dor à palpação fica no lado ou atrás dele.",
+  "conceptId": "muscles--gluteo-medio",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "dor-lateral-do-quadril",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "quadril-lateral-testes-do-quadril-lateral",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais testes ajudam a confirmar a dor do trocanter maior?",
+  "choices": [
+   {
+    "text": "Abdução do quadril contra resistência",
+    "correct": true,
+    "explanation": "Puxa os tendões dos glúteos."
+   },
+   {
+    "text": "FABER: flexão, abdução e rotação lateral",
+    "correct": true,
+    "explanation": "Está entre os que mais acertam."
+   },
+   {
+    "text": "Trendelenburg",
+    "correct": true,
+    "explanation": "Mostra a fraqueza dos abdutores."
+   },
+   {
+    "text": "Gaveta anterior do joelho",
+    "correct": false,
+    "explanation": "Testa o ligamento cruzado anterior."
+   }
+  ],
+  "explanation": "Quem não tem dor ao apertar o trocanter dificilmente tem tendinopatia dos glúteos.",
+  "conceptId": "muscles--gluteo-medio",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-lateral-do-quadril",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "quadril-lateral-o-que-tratar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na dor do trocanter maior, em que a fisioterapia deve se basear?",
+  "choices": [
+   {
+    "text": "Na ressonância",
+    "correct": false,
+    "explanation": "A imagem pode mostrar alteração, mas não escolhe o exercício."
+   },
+   {
+    "text": "Num programa igual para todos",
+    "correct": false,
+    "explanation": "O plano muda com a pessoa."
+   },
+   {
+    "text": "Nos problemas achados no exame, como fraqueza dos abdutores",
+    "correct": true,
+    "explanation": "É isso que o tratamento corrige."
+   },
+   {
+    "text": "Só na força da dor",
+    "correct": false,
+    "explanation": "A dor guia a carga, mas não diz o que corrigir."
+   }
+  ],
+  "explanation": "O nome da estrutura lesionada ajuda pouco a escolher o exercício.",
+  "conceptId": "muscles--gluteo-medio",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-lateral-do-quadril",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "quadril-lateral-subir-a-carga-do-gluteo",
+  "type": "ORDENACAO",
+  "stem": "Na dor do trocanter maior, ordene os exercícios do começo para o fim.",
+  "choices": [
+   {
+    "text": "Contração isométrica leve",
+    "correct": false
+   },
+   {
+    "text": "Abdução excêntrica",
+    "correct": false
+   },
+   {
+    "text": "Exercício num pé só, com controle da pelve",
+    "correct": false
+   }
+  ],
+  "explanation": "No começo, evite alongar cruzando a perna: isso aperta os tendões contra o osso.",
+  "conceptId": "muscles--gluteo-medio",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-lateral-do-quadril",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "quadril-lateral-quantos-melhoram",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "A maioria das pessoas com dor do trocanter maior melhora sem cirurgia.",
+  "statementTrue": true,
+  "explanation": "São de 60% a 90%. A cirurgia fica para quem continua com dor e limitação apesar de um bom tratamento.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "dor-lateral-do-quadril",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "quadril-lateral-depois-da-infiltracao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A pessoa fez infiltração de corticoide no trocanter e a dor passou. Ainda precisa de fisioterapia?",
+  "choices": [
+   {
+    "text": "Não, porque a dor passou",
+    "correct": false,
+    "explanation": "A dor pode voltar."
+   },
+   {
+    "text": "Não, porque o exercício desfaz o efeito",
+    "correct": false,
+    "explanation": "O consenso pede exercício depois."
+   },
+   {
+    "text": "Só se a ressonância piorar",
+    "correct": false,
+    "explanation": "A decisão não vem da imagem."
+   },
+   {
+    "text": "Sim, porque a injeção não corrige a fraqueza nem o controle da pelve",
+    "correct": true,
+    "explanation": "São eles que fazem a dor voltar."
+   }
+  ],
+  "explanation": "O efeito do corticoide foi embora em um ano, em um dos estudos.",
+  "conceptId": "muscles--gluteo-medio",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-lateral-do-quadril",
+    "page": 4
+   },
+   {
+    "source": "dor-lateral-do-quadril",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "quadril-lateral-no-dia-a-dia",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que orientação combina com a dor do trocanter maior?",
+  "choices": [
+   {
+    "text": "Ficar em pé apoiado sempre na perna que dói",
+    "correct": false,
+    "explanation": "O apoio num pé só piora a dor."
+   },
+   {
+    "text": "Dormir sobre o lado que dói",
+    "correct": false,
+    "explanation": "Deitar sobre ele piora a dor."
+   },
+   {
+    "text": "Evitar posições que apertam o lado do quadril",
+    "correct": true,
+    "explanation": "Como deitar sobre ele por muito tempo."
+   },
+   {
+    "text": "Parar todo exercício",
+    "correct": false,
+    "explanation": "O exercício é a base do tratamento."
+   }
+  ],
+  "explanation": "O objetivo é apertar menos os tendões contra o osso.",
+  "conceptId": "muscles--gluteo-medio",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "dor-lateral-do-quadril",
+    "page": 3
+   },
+   {
+    "source": "dor-lateral-do-quadril",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "virilha-nomes-da-dor-na-virilha",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada tipo de dor na virilha ao que costuma doer no exame.",
+  "pairs": [
+   {
+    "left": "Relacionada aos adutores",
+    "right": "Palpar e fechar as pernas contra resistência"
+   },
+   {
+    "left": "Relacionada ao iliopsoas",
+    "right": "Palpar e flexionar o quadril contra resistência"
+   },
+   {
+    "left": "Relacionada ao púbis",
+    "right": "Palpar a sínfise púbica"
+   },
+   {
+    "left": "Relacionada à articulação do quadril",
+    "right": "Mover o quadril ou fazer o teste FADIR"
+   }
+  ],
+  "explanation": "Uma pessoa pode ter mais de um tipo ao mesmo tempo.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-na-virilha",
+    "page": 4
+   },
+   {
+    "source": "dor-na-virilha",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "virilha-fadir-sem-dor",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O teste FADIR (flexão, adução e rotação medial) não provoca dor. O que isso indica?",
+  "choices": [
+   {
+    "text": "A articulação do quadril dificilmente é a causa",
+    "correct": true,
+    "explanation": "O teste serve mais para afastar."
+   },
+   {
+    "text": "A pessoa não tem nenhuma lesão",
+    "correct": false,
+    "explanation": "A dor pode vir do músculo ou do púbis."
+   },
+   {
+    "text": "O problema é na coluna",
+    "correct": false,
+    "explanation": "O teste não mostra isso."
+   },
+   {
+    "text": "É preciso operar",
+    "correct": false,
+    "explanation": "O teste não indica cirurgia."
+   }
+  ],
+  "explanation": "Quando dói, ele diz pouco, porque muita coisa pode doer nessa posição.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-na-virilha",
+    "page": 4
+   },
+   {
+    "source": "dor-na-virilha",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "virilha-imagem-sem-queixa",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Achar uma alteração na ressonância do quadril prova que ela é a causa da dor.",
+  "statementTrue": false,
+  "explanation": "Muita gente ativa e sem dor tem alteração na imagem. O exame precisa combinar com a história e com o exame físico.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "dor-na-virilha",
+    "page": 4
+   },
+   {
+    "source": "dor-na-virilha",
+    "page": 6
+   },
+   {
+    "source": "dor-na-virilha",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "virilha-nao-esquecer",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Um jovem atleta tem dor na virilha. O que não se pode esquecer?",
+  "choices": [
+   {
+    "text": "Que jovem não tem doença grave",
+    "correct": false,
+    "explanation": "Pode ter, e é por isso que se investiga."
+   },
+   {
+    "text": "Que toda dor na virilha é do adutor",
+    "correct": false,
+    "explanation": "Há pelo menos cinco tipos."
+   },
+   {
+    "text": "Que pode haver uma doença grave por trás",
+    "correct": true,
+    "explanation": "O consenso faz esse alerta."
+   },
+   {
+    "text": "Que imagem resolve sozinha",
+    "correct": false,
+    "explanation": "Ela só vale junto com o exame."
+   }
+  ],
+  "explanation": "A dor também pode vir da coluna, do sacroilíaco, do abdome e da pelve.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-na-virilha",
+    "page": 4
+   },
+   {
+    "source": "dor-na-virilha",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "virilha-mais-de-uma-causa",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Quem tem dor na virilha tem só uma causa para a dor.",
+  "statementTrue": false,
+  "explanation": "As causas se misturam com frequência. Examine sempre todas.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "dor-na-virilha",
+    "page": 4
+   },
+   {
+    "source": "dor-na-virilha",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "virilha-o-que-palpar",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "No exame da dor na virilha, o que o consenso manda palpar sempre?",
+  "choices": [
+   {
+    "text": "Adutores",
+    "correct": true,
+    "explanation": "São uma causa muito comum."
+   },
+   {
+    "text": "Canal inguinal",
+    "correct": true,
+    "explanation": "A dor pode vir dali."
+   },
+   {
+    "text": "Sínfise púbica",
+    "correct": true,
+    "explanation": "Fica no meio, na frente da pelve."
+   },
+   {
+    "text": "Tendão do calcâneo",
+    "correct": false,
+    "explanation": "Ele fica no tornozelo."
+   }
+  ],
+  "explanation": "Junte também a marcha, o teste de Trendelenburg, a força e a amplitude do quadril.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-na-virilha",
+    "page": 4
+   },
+   {
+    "source": "dor-na-virilha",
+    "page": 6
+   }
+  ]
+ }
+]

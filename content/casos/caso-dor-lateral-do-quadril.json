@@ -1,0 +1,299 @@
+{
+ "id": "caso-dor-lateral-do-quadril",
+ "title": "A dor ao deitar de lado",
+ "summary": "Dor no lado do quadril há cinco meses, que tira o sono.",
+ "objective": "Reconhecer a dor do trocanter maior, afastar quadril e coluna e tratar o que o exame mostra.",
+ "taxonomyId": "membros-inferiores--quadril",
+ "case": {
+  "origin": "FICTICIO",
+  "steps": [
+   {
+    "stage": "ANAMNESE",
+    "title": "A queixa",
+    "facts": [
+     {
+      "text": "Pessoa de 54 anos, dor no lado do quadril direito há cinco meses.",
+      "invented": true
+     },
+     {
+      "text": "Não consegue dormir sobre esse lado. Dói para subir escada e para vestir a calça em pé.",
+      "invented": true
+     },
+     {
+      "text": "A dor não passa do meio da coxa. Não há dor na virilha.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que essa história sugere?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Síndrome da dor do trocanter maior",
+       "rating": "ADEQUADA",
+       "feedback": "Dor no lado do quadril, que piora ao deitar sobre ele e no apoio num pé só, é o quadro típico.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 3,
+         "pageEnd": 3
+        }
+       ]
+      },
+      {
+       "text": "Hérnia de disco lombar",
+       "rating": "INADEQUADA",
+       "feedback": "A dor que vem da coluna costuma passar do joelho ou mudar com o movimento da lombar.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "Artrose do quadril",
+       "rating": "PARCIAL",
+       "feedback": "Ela pode vir junto e precisa ser lembrada. Mas costuma dar dor na virilha e rigidez de manhã.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "EXAME",
+    "title": "O exame",
+    "facts": [
+     {
+      "text": "Dói ao apertar o trocanter maior e ao resistir à abdução.",
+      "invented": true
+     },
+     {
+      "text": "No apoio sobre a perna direita, a pelve cai para a esquerda.",
+      "invented": true
+     },
+     {
+      "text": "A lombar se move sem dor. A flexão com adução e rotação medial do quadril não dói.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que o exame acrescenta?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Pede ressonância antes de tratar",
+       "rating": "INADEQUADA",
+       "feedback": "O tratamento se baseia nos problemas achados no exame.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "Confirma o quadro e mostra fraqueza dos abdutores, que é o alvo",
+       "rating": "ADEQUADA",
+       "feedback": "A abdução contra resistência ajuda a confirmar. A queda da pelve mostra a perda de controle, ligada ao problema.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "Prova que o tendão do glúteo médio rompeu",
+       "rating": "INADEQUADA",
+       "feedback": "Nenhum teste diz qual estrutura está lesionada nem quanto.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      }
+     ]
+    },
+    "conceptIds": [
+     "muscles--gluteo-medio",
+     "muscles--gluteo-minimo"
+    ]
+   },
+   {
+    "stage": "CONDUTA",
+    "title": "O começo",
+    "facts": [
+     {
+      "text": "Ela faz, por conta própria, um alongamento cruzando a perna, várias vezes por dia. Depois dói mais.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que mudar e o que começar? Marque tudo o que couber.",
+     "multiple": true,
+     "options": [
+      {
+       "text": "Começar com saltos, para fortalecer rápido",
+       "rating": "INADEQUADA",
+       "feedback": "O caminho começa leve e só depois vai ao excêntrico e ao apoio num pé só.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      },
+      {
+       "text": "Começar com contração isométrica leve dos abdutores",
+       "rating": "ADEQUADA",
+       "feedback": "É o começo sugerido, junto com exercícios de controle do tronco e da pelve.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      },
+      {
+       "text": "Orientar a não deitar sobre o lado que dói",
+       "rating": "ADEQUADA",
+       "feedback": "A orientação inclui evitar posições que apertam o lado do quadril.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 3,
+         "pageEnd": 3
+        },
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      },
+      {
+       "text": "Parar o alongamento que cruza a perna",
+       "rating": "ADEQUADA",
+       "feedback": "Ele aperta os tendões dos glúteos contra o osso.",
+       "consequence": "Em uma semana, a dor da noite diminui.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      }
+     ]
+    },
+    "conceptIds": [
+     "muscles--gluteo-medio"
+    ]
+   },
+   {
+    "stage": "REAVALIACAO",
+    "title": "Seis semanas depois",
+    "facts": [
+     {
+      "text": "A dor da noite passou. Ela ainda sente ao subir dois lances de escada.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "Qual é o próximo passo?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Avançar para exercício excêntrico e num pé só, com controle da pelve",
+       "rating": "ADEQUADA",
+       "feedback": "É a progressão sugerida quando a pessoa tolera.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      },
+      {
+       "text": "Dar alta",
+       "rating": "INADEQUADA",
+       "feedback": "A escada ainda dói, e falta o controle no apoio num pé só.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 3,
+         "pageEnd": 3
+        },
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      },
+      {
+       "text": "Encaminhar para cirurgia",
+       "rating": "INADEQUADA",
+       "feedback": "De 60% a 90% melhoram sem cirurgia. Ela está melhorando.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      }
+     ]
+    },
+    "conceptIds": [
+     "muscles--gluteo-medio"
+    ]
+   }
+  ],
+  "closing": [
+   {
+    "text": "A dor do trocanter maior se trata pelo que o exame mostra, e não pelo nome da estrutura.",
+    "refs": [
+     {
+      "sourceId": "dor-lateral-do-quadril",
+      "pageStart": 4,
+      "pageEnd": 4
+     }
+    ]
+   },
+   {
+    "text": "Primeiro se tira o que aperta o tendão. Depois se aumenta a carga.",
+    "refs": [
+     {
+      "sourceId": "dor-lateral-do-quadril",
+      "pageStart": 5,
+      "pageEnd": 5
+     }
+    ]
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "quadril-lateral-onde-doi",
+   "quadril-lateral-testes-do-quadril-lateral",
+   "quadril-lateral-o-que-tratar",
+   "quadril-lateral-no-dia-a-dia"
+  ]
+ }
+}

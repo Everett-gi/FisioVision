@@ -1,0 +1,337 @@
+{
+ "id": "caso-entorse-no-volei",
+ "title": "A entorse na quadra",
+ "summary": "Entorse do tornozelo há três dias, em quem joga vôlei e quer jogar no fim de semana.",
+ "objective": "Escolher tratamento funcional, evitar outra entorse e decidir a volta por critério, e não só por dias.",
+ "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+ "case": {
+  "origin": "FICTICIO",
+  "steps": [
+   {
+    "stage": "ANAMNESE",
+    "title": "A queixa",
+    "facts": [
+     {
+      "text": "Pessoa de 24 anos, joga vôlei três vezes por semana.",
+      "invented": true
+     },
+     {
+      "text": "Há três dias, caiu com o pé virado para dentro depois de um bloqueio.",
+      "invented": true
+     },
+     {
+      "text": "O lado de fora do tornozelo inchou. Ela já apoia o pé, mancando.",
+      "invented": true
+     },
+     {
+      "text": "O pronto-socorro afastou fratura.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "Qual estrutura é a mais provável de estar lesionada?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Ligamento calcaneofibular sozinho",
+       "rating": "PARCIAL",
+       "feedback": "Ele pode estar junto. Mas costuma se lesionar depois do talofibular anterior.",
+       "refs": [
+        {
+         "sourceId": "entorse-de-tornozelo",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      },
+      {
+       "text": "Ligamento deltoide",
+       "rating": "INADEQUADA",
+       "feedback": "Ele fica do lado de dentro. Só entra em entorses mais graves.",
+       "refs": [
+        {
+         "sourceId": "exercicio-apos-entorse",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      },
+      {
+       "text": "Ligamento talofibular anterior",
+       "rating": "ADEQUADA",
+       "feedback": "É o mais fraco dos ligamentos laterais e o que mais se machuca quando o pé vira para dentro.",
+       "refs": [
+        {
+         "sourceId": "entorse-de-tornozelo",
+         "pageStart": 2,
+         "pageEnd": 2
+        },
+        {
+         "sourceId": "exercicio-apos-entorse",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      }
+     ]
+    },
+    "conceptIds": [
+     "joints--anterior-talofibular-ligament"
+    ]
+   },
+   {
+    "stage": "CONDUTA",
+    "title": "Os primeiros dias",
+    "facts": [
+     {
+      "text": "Ela comprou uma bota rígida e pergunta se deve ficar duas semanas sem mexer o pé.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que orientar?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Só gelo e repouso, e esperar",
+       "rating": "INADEQUADA",
+       "feedback": "Falta prova de que gelo com repouso, compressão e elevação, sozinho, trate a entorse.",
+       "refs": [
+        {
+         "sourceId": "entorse-de-tornozelo",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "Suporte no tornozelo, sem exercício",
+       "rating": "PARCIAL",
+       "feedback": "O suporte ajuda. O exercício é o que diminui o risco de outra entorse.",
+       "refs": [
+        {
+         "sourceId": "entorse-de-tornozelo",
+         "pageStart": 9,
+         "pageEnd": 9
+        },
+        {
+         "sourceId": "exercicio-apos-entorse",
+         "pageStart": 1,
+         "pageEnd": 1
+        }
+       ]
+      },
+      {
+       "text": "Imobilizar por duas semanas",
+       "rating": "INADEQUADA",
+       "feedback": "Imobilizar deixou a recuperação mais lenta nos estudos.",
+       "refs": [
+        {
+         "sourceId": "entorse-de-tornozelo",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "Usar um suporte no tornozelo e começar a mover cedo",
+       "rating": "ADEQUADA",
+       "feedback": "O tratamento funcional junta apoio externo e movimento. A volta ao trabalho e ao esporte é mais rápida, com menos inchaço e rigidez.",
+       "consequence": "Em poucos dias ela anda sem mancar.",
+       "refs": [
+        {
+         "sourceId": "entorse-de-tornozelo",
+         "pageStart": 4,
+         "pageEnd": 4
+        },
+        {
+         "sourceId": "entorse-de-tornozelo",
+         "pageStart": 9,
+         "pageEnd": 9
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "OBJETIVOS",
+    "title": "O plano",
+    "facts": [
+     {
+      "text": "Uma semana depois, o inchaço diminuiu. A dorsiflexão está menor que a do outro lado, e o apoio num pé só é instável.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que entra no plano? Marque tudo o que couber.",
+     "multiple": true,
+     "options": [
+      {
+       "text": "Recuperar a dorsiflexão, com mobilização e alongamento da panturrilha",
+       "rating": "ADEQUADA",
+       "feedback": "Perder dorsiflexão aumenta o risco de nova entorse. Esses recursos ajudam mais no começo.",
+       "refs": [
+        {
+         "sourceId": "entorse-de-tornozelo",
+         "pageStart": 9,
+         "pageEnd": 9
+        }
+       ]
+      },
+      {
+       "text": "Eletroestimulação como tratamento principal",
+       "rating": "INADEQUADA",
+       "feedback": "Os estudos não mostraram melhora dos sintomas nem da função.",
+       "refs": [
+        {
+         "sourceId": "entorse-de-tornozelo",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      },
+      {
+       "text": "Dizer que existe um programa comprovadamente melhor",
+       "rating": "INADEQUADA",
+       "feedback": "Não existe. O exercício ajuda, mas falta definir o melhor conteúdo e a melhor quantidade.",
+       "refs": [
+        {
+         "sourceId": "exercicio-apos-entorse",
+         "pageStart": 2,
+         "pageEnd": 2
+        },
+        {
+         "sourceId": "exercicio-apos-entorse",
+         "pageStart": 14,
+         "pageEnd": 14
+        }
+       ]
+      },
+      {
+       "text": "Treinar equilíbrio e coordenação",
+       "rating": "ADEQUADA",
+       "feedback": "É a parte mais ligada a prevenir outra entorse. A prancha entra na fase subaguda.",
+       "refs": [
+        {
+         "sourceId": "entorse-de-tornozelo",
+         "pageStart": 9,
+         "pageEnd": 9
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "REAVALIACAO",
+    "title": "Posso jogar?",
+    "facts": [
+     {
+      "text": "Quatro semanas depois, ela anda e corre sem dor. Ainda perde o equilíbrio ao cair do salto num pé só. O campeonato é no sábado.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que responder?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Liberar, porque já passaram quatro semanas",
+       "rating": "INADEQUADA",
+       "feedback": "O tempo sozinho não decide. A entorse leve pode levar de 2 a 6 semanas, mas o critério é a função.",
+       "refs": [
+        {
+         "sourceId": "entorse-de-tornozelo",
+         "pageStart": 10,
+         "pageEnd": 10
+        }
+       ]
+      },
+      {
+       "text": "Proibir o vôlei por seis meses",
+       "rating": "INADEQUADA",
+       "feedback": "Não há base para esse prazo. A decisão deve usar equilíbrio, força, amplitude, agilidade e confiança.",
+       "refs": [
+        {
+         "sourceId": "entorse-de-tornozelo",
+         "pageStart": 10,
+         "pageEnd": 10
+        }
+       ]
+      },
+      {
+       "text": "Voltar a treinar sem competir e trabalhar a queda do salto",
+       "rating": "ADEQUADA",
+       "feedback": "A volta é em etapas e pelo que ela consegue fazer. Falta o gesto do esporte.",
+       "consequence": "Ela treina fundamentos, melhora a queda e joga três semanas depois.",
+       "refs": [
+        {
+         "sourceId": "entorse-de-tornozelo",
+         "pageStart": 10,
+         "pageEnd": 10
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "closing": [
+   {
+    "text": "Exercício depois da entorse diminui o risco de torcer de novo.",
+    "refs": [
+     {
+      "sourceId": "exercicio-apos-entorse",
+      "pageStart": 1,
+      "pageEnd": 1
+     },
+     {
+      "sourceId": "exercicio-apos-entorse",
+      "pageStart": 14,
+      "pageEnd": 14
+     }
+    ]
+   },
+   {
+    "text": "Até 40% das pessoas podem ficar com o tornozelo instável. Por isso não é “só uma torção”.",
+    "refs": [
+     {
+      "sourceId": "exercicio-apos-entorse",
+      "pageStart": 2,
+      "pageEnd": 2
+     },
+     {
+      "sourceId": "exercicio-apos-entorse",
+      "pageStart": 14,
+      "pageEnd": 14
+     }
+    ]
+   },
+   {
+    "text": "A volta ao esporte é uma escada: treinar, competir e voltar ao nível de antes.",
+    "refs": [
+     {
+      "sourceId": "entorse-de-tornozelo",
+      "pageStart": 10,
+      "pageEnd": 10
+     }
+    ]
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "entorse-funcional-ou-imobilizar",
+   "entorse-exercicio-evita-outra",
+   "entorse-quando-voltar",
+   "entorse-gelo-na-entorse"
+  ],
+  "itemIds": [
+   "tornozelo-treino-de-equilibrio"
+  ],
+  "diagramIds": [
+   "entorse-linha"
+  ]
+ }
+}

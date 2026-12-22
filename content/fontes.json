@@ -686,6 +686,271 @@
   }
  },
  {
+  "id": "entorse-de-tornozelo",
+  "type": "ARTIGO",
+  "title": "Acute Ankle Sprain Management: An Umbrella Review of Systematic Reviews",
+  "authors": "Diego Gaddi; Angelo Mosca; Massimiliano Piatti; Daniele Munegato; Marcello Catalano; Giorgia Di Lorenzo; Marco Turati; Nicolò Zanchi; Daniele Piscitelli; Kevin Chui; Giovanni Zatti; Marco Bigoni",
+  "publisher": "Frontiers in Medicine, 9:868474",
+  "year": 2022,
+  "doi": "10.3389/fmed.2022.868474",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9301067/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 12 do PDF; a versão 4.0 está no registro do artigo no PMC. A página citada é a do PDF, igual à impressa. É uma revisão de 24 revisões.",
+  "file": {
+   "name": "PMC9301067.pdf",
+   "sha256": "2d283047e6d76d211db1886200f0151179445327e144473864199e00e71b818c",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "exercicio-apos-entorse",
+  "type": "ARTIGO",
+  "title": "Exercise-based rehabilitation reduces reinjury following acute lateral ankle sprain: A systematic review update with meta-analysis",
+  "authors": "Jente Wagemans; Chris Bleakley; Jan Taeymans; Alexander Philipp Schurz; Kevin Kuppens; Heiner Baur; Dirk Vissers",
+  "publisher": "PLOS ONE, 17(2):e0262023",
+  "year": 2022,
+  "doi": "10.1371/journal.pone.0262023",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8824326/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do artigo no PMC. A página citada é a do PDF, igual à impressa.",
+  "file": {
+   "name": "PMC8824326.pdf",
+   "sha256": "9cb396722b06f0598cfd36481090942ae21382225311e2f5f298ce42fd502f85",
+   "pages": 20,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "instabilidade-do-tornozelo",
+  "type": "ARTIGO",
+  "title": "A systematic review and meta-analysis of balance training in patients with chronic ankle instability",
+  "authors": "Yiwei Guo; Tianyue Cheng; Zihao Yang; Yonglei Huang; Ming Li; Taoli Wang",
+  "publisher": "Systematic Reviews, 13:64",
+  "year": 2024,
+  "doi": "10.1186/s13643-024-02455-x",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10860262/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa. São 9 estudos pequenos, com 341 pessoas.",
+  "file": {
+   "name": "PMC10860262.pdf",
+   "sha256": "abb95b32ae1c4718e01017658b8d38b65fb25802e34ce38418280f0cc690ed0f",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "volta-ao-esporte-no-tornozelo",
+  "type": "ARTIGO",
+  "title": "Which Functional Tests and Self-Reported Questionnaires Can Help Clinicians Make Valid Return to Sport Decisions in Patients With Chronic Ankle Instability? A Narrative Review and Expert Opinion",
+  "authors": "Brice Picot; Alexandre Hardy; Romain Terrier; Bruno Tassignon; Ronny Lopes; François Fourchet",
+  "publisher": "Frontiers in Sports and Active Living, 4:902886",
+  "year": 2022,
+  "doi": "10.3389/fspor.2022.902886",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9204606/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 15 do PDF; a versão 4.0 está no registro do artigo no PMC. A página citada é a do PDF, igual à impressa. É opinião de especialistas: os próprios autores dizem que faltam cortes provados (p. 1).",
+  "file": {
+   "name": "PMC9204606.pdf",
+   "sha256": "c0c3c55a08626aa311686cb8b4223c0632db0e22cffef33397b74d8164071ab2",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "dor-no-calcanhar",
+  "type": "ARTIGO",
+  "title": "Management of plantar heel pain: a best practice guide informed by a systematic review, expert clinical reasoning and patient values",
+  "authors": "Dylan Morrissey; Matthew Cotchett; Ahmed Said J'Bari; Trevor Prior; Ian B Griffiths; Michael Skovdal Rathleff; Halime Gulle; Bill Vicenzino; Christian J Barton",
+  "publisher": "British Journal of Sports Medicine, 55(19):1106–1118",
+  "year": 2021,
+  "doi": "10.1136/bjsports-2019-101970",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8458083/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF; a impressa é a do PDF mais 1105. O guia não diz quantas vezes alongar nem por quanto tempo.",
+  "file": {
+   "name": "PMC8458083.pdf",
+   "sha256": "d30b01f1d5ed344a413a8742526fee31e3a5a34558e9853751fccbc62e202ddb",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "lca-consenso",
+  "type": "ARTIGO",
+  "title": "Treatment after anterior cruciate ligament injury: Panther Symposium ACL Treatment Consensus Group",
+  "authors": "The Panther Symposium ACL Treatment Consensus Group; Theresa Diermeier; Benjamin B. Rothrauff; Lars Engebretsen; Andrew D. Lynch; Olufemi R. Ayeni; Mark V. Paterno; John W. Xerogeanes; Freddie H. Fu; Jon Karlsson; Volker Musahl; Eleonor Svantesson; Eric Hamrin Senorski; Thomas Rauer; Sean J. Meredith",
+  "publisher": "Knee Surgery, Sports Traumatology, Arthroscopy, 28(8):2390–2402",
+  "year": 2020,
+  "doi": "10.1007/s00167-020-06012-6",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7524809/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 10 do PDF. A página citada é a do PDF; a impressa é a do PDF mais 2389. Tem uma correção (doi 10.1007/s00167-020-06280-2), lida em 22/12/2026: ela só troca a licença do artigo para CC BY 4.0 e não muda o texto.",
+  "file": {
+   "name": "PMC7524809.pdf",
+   "sha256": "18671ea23706106ff90eedf8431edd1ef8026ca8ea33a51f218af575f283c34a",
+   "pages": 13,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "testes-de-salto",
+  "type": "ARTIGO",
+  "title": "Is It Time We Better Understood the Tests We are Using for Return to Sport Decision Making Following ACL Reconstruction? A Critical Review of the Hop Tests",
+  "authors": "William T. Davies; Gregory D. Myer; Paul J. Read",
+  "publisher": "Sports Medicine, 50(3):485–495",
+  "year": 2019,
+  "doi": "10.1007/s40279-019-01221-7",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7018781/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 9 do PDF. A página citada é a do PDF; a impressa é a do PDF mais 484.",
+  "file": {
+   "name": "PMC7018781.pdf",
+   "sha256": "661ddf74985080e7ae07fa39217fdeaaa07e24d56f515410cc8ecd44ea556064",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "cadeia-aberta-e-fechada",
+  "type": "ARTIGO",
+  "title": "Effect of open vs. closed kinetic chain exercises in ACL rehabilitation on knee joint pain, laxity, extensor muscles strength, and function: a systematic review with meta-analysis",
+  "authors": "George M. Pamboris; Kyriakos Pavlou; Eleftherios Paraskevopoulos; Amir A. Mohagheghi",
+  "publisher": "Frontiers in Sports and Active Living, 6:1416690",
+  "year": 2024,
+  "doi": "10.3389/fspor.2024.1416690",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11180725/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do artigo no PMC. A página citada é a do PDF, igual à impressa. A certeza da prova é baixa ou muito baixa em vários resultados.",
+  "file": {
+   "name": "PMC11180725.pdf",
+   "sha256": "e8f97a381f3455aa18318a2a13844d88aba48c3a7e6fcf7c86b11fa2516e2cbe",
+   "pages": 21,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "menisco-parte-1",
+  "type": "ARTIGO",
+  "title": "The formal EU‐US Meniscus Rehabilitation 2024 Consensus: An ESSKA‐AOSSM‐AASPT initiative. Part I—Rehabilitation management after meniscus surgery (meniscectomy, repair and reconstruction)",
+  "authors": "Nicolas Pujol; Airelle O. Giordano; Stephanie E. Wong; Philippe Beaufils; Juan Carlos Monllau; Elanna K. Arhos; Roland Becker; Francesco Della Villa; J. Brett Goodloe; James J. Irrgang; Jitka Klugarova; Emma L. Klosterman; Aleksandra Królikowska; Aaron J. Krych; Robert F. LaPrade; Robert Manske; Nicky van Melick; Jill K. Monson; Marko Ostojic; Mark V. Paterno; Tomasz Piontek; Simone Perelli; Alexandre Rambaud; James Robinson; Laura C. Schmitt; Eric Hamrin Senorski; Thorkell Snaebjornsson; Adam J. Tagliero; C. Benjamin Ma; Robert Prill",
+  "publisher": "Knee Surgery, Sports Traumatology, Arthroscopy, 33(8):3002–3013",
+  "year": 2025,
+  "doi": "10.1002/ksa.12674",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310086/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do artigo no PMC. A página citada é a do PDF; a impressa é a do PDF mais 3001. Das 29 recomendações, 17 são opinião de especialistas (grau D). Na ruptura vertical, a p. 5 limita o movimento por 6 semanas, e o quadro 1 (p. 9) não limita.",
+  "file": {
+   "name": "PMC12310086.pdf",
+   "sha256": "1183d0527428634da01cb6e4c8b99ad5a1b931aa1b64cb270147e072fa5947b6",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "menisco-parte-2",
+  "type": "ARTIGO",
+  "title": "The formal EU‐US Meniscus Rehabilitation 2024 Consensus: An ESSKA‐AOSSM‐AASPT initiative. Part II—Prevention, non‐operative treatment and return to sport",
+  "authors": "Robert Prill; C. Benjamin Ma; Stephanie E. Wong; Philippe Beaufils; Juan Carlos Monllau; Elanna K. Arhos; Roland Becker; Francesco Della Villa; J. Brett Goodloe; James J. Irrgang; Jitka Klugarova; Emma L. Klosterman; Aleksandra Królikowska; Aaron J. Krych; Robert F. LaPrade; Robert Manske; Nicky van Melick; Jill K. Monson; Marko Ostojic; Mark V. Paterno; Tomasz Piontek; Simone Perelli; Alexandre Rambaud; James Robinson; Laura C. Schmitt; Eric Hamrin Senorski; Thorkell Snaebjornsson; Adam J. Tagliero; Airelle O. Giordano; Nicolas Pujol",
+  "publisher": "Knee Surgery, Sports Traumatology, Arthroscopy, 33(8):3014–3024",
+  "year": 2025,
+  "doi": "10.1002/ksa.12689",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310080/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do artigo no PMC. A página citada é a do PDF; a impressa é a do PDF mais 3013.",
+  "file": {
+   "name": "PMC12310080.pdf",
+   "sha256": "dff42a18ce917b26f30b3c13fcad2c92f68f4c4386ea6c905839a62b24fd1d13",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "artrose-diretriz",
+  "type": "DOCUMENTO",
+  "title": "VA/DOD Clinical Practice Guideline for the Non-Surgical Management of Hip & Knee Osteoarthritis",
+  "publisher": "U.S. Department of Veterans Affairs; U.S. Department of Defense",
+  "edition": "Versão 3.0",
+  "year": 2026,
+  "url": "https://www.healthquality.va.gov/guidelines/CD/OA/",
+  "rights": "LICENCA_ABERTA",
+  "license": "Domínio público (governo dos EUA)",
+  "note": "Sem direito autoral pela política do VA (department.va.gov/copyright-policy); o PDF não traz a licença. A página citada é a do PDF, igual à impressa. É a diretriz dos EUA para militares e veteranos.",
+  "file": {
+   "name": "oa2026.pdf",
+   "sha256": "0c0218f321eed164a03d657ba79fd3101e13ad8ddc183e38483300a43031021f",
+   "pages": 169,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "exercicio-na-artrose",
+  "type": "ARTIGO",
+  "title": "Efficacy and potential determinants of exercise therapy in knee and hip osteoarthritis: A systematic review and meta-analysis",
+  "authors": "Siew-Li Goh; Monica S.M. Persson; Joanne Stocks; Yunfei Hou; Jianhao Lin; Michelle C. Hall; Michael Doherty; Weiya Zhang",
+  "publisher": "Annals of Physical and Rehabilitation Medicine, 62(5):356–365",
+  "year": 2019,
+  "doi": "10.1016/j.rehab.2019.04.006",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880792/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF; a impressa é a do PDF mais 355.",
+  "file": {
+   "name": "PMC6880792.pdf",
+   "sha256": "4650d91015a1fe13d486cdc34c09fdbc4689378f48eea4fd26d3526003d3df3d",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "dor-lateral-do-quadril",
+  "type": "ARTIGO",
+  "title": "The 2022 International Society for Hip Preservation (ISHA) physiotherapy agreement on assessment and treatment of greater trochanteric pain syndrome (GTPS): an international consensus statement",
+  "authors": "Ashley Disantis; Antonio J Andrade; Alexander Baillou; Nicolas Bonin; Thomas Byrd; Ashley Campbell; Benjamin Domb; Holly Doyle; Keelan Enseki; Barry Getz; Lucie Gosling; Louise Grant; Victor M. Ilizaliturri Jr.; Dave Kohlrieser; Jovan Laskovski; Liran Lifshitz; Ryan P. McGovern; Katie Monnington; John O’Donnell; Amir Takla; Tim Tyler; Mike Voight; Thomas Wuerz; RobRoy L Martin",
+  "publisher": "Journal of Hip Preservation Surgery, 10(1):48–56",
+  "year": 2023,
+  "doi": "10.1093/jhps/hnac050",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10234389/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF; a impressa é a do PDF mais 47. É consenso de especialistas, com pouca pesquisa de qualidade por trás (p. 7).",
+  "file": {
+   "name": "PMC10234389.pdf",
+   "sha256": "6156f87a1e112c5cdbcf6cdcf5dba7920eb57090f57760c60e25f428478ed002",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "dor-na-virilha",
+  "type": "ARTIGO",
+  "title": "Hip and groin pain in physically active adults with a focus on terminology, clinical examination and imaging: A formal ESSKA‐EHPA‐ESMA Consensus",
+  "authors": "Per Hölmich; Adam Weir; Theodora Papadopoulou; Athanasios Papavasiliou; Kristian Thorborg; Gian Luigi Canata; Francesco Della Villa; Lior Laver; Oliver Marin‐Peña; Hannu Paajanen; Neel Badhe; Sufian S. Ahmad; Üstün Aydingöz; David Hanff; Olufemi Ayeni; Patricia Thoreux; Philippe Beaufils; The ESSKA‐EHPA‐ESMA Rating Group; Vikas Khanduja",
+  "publisher": "Knee Surgery, Sports Traumatology, Arthroscopy, 34(10):3844–3855",
+  "year": 2026,
+  "doi": "10.1002/ksa.70565",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13622907/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do artigo no PMC. A página citada é a do PDF; a impressa é a do PDF mais 3843. Todas as recomendações são de grau C.",
+  "file": {
+   "name": "PMC13622907.pdf",
+   "sha256": "347c29302005b593bb696ad3f8ab548bcff8446d4beca0bfd06225814285c57f",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
   "id": "atlas-anatomico-modelos",
   "type": "MODELO_3D",
   "title": "Atlas Anatômico Humano: modelos 3D",

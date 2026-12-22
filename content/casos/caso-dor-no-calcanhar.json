@@ -1,0 +1,330 @@
+{
+ "id": "caso-dor-no-calcanhar",
+ "title": "O primeiro passo da manhã",
+ "summary": "Dor embaixo do calcanhar há quatro meses, em quem dá aula em pé.",
+ "objective": "Montar o cuidado principal da dor no calcanhar e saber quando somar outro recurso.",
+ "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+ "case": {
+  "origin": "FICTICIO",
+  "steps": [
+   {
+    "stage": "ANAMNESE",
+    "title": "A queixa",
+    "facts": [
+     {
+      "text": "Pessoa de 48 anos, dá aula em pé seis horas por dia.",
+      "invented": true
+     },
+     {
+      "text": "Dor embaixo do calcanhar direito há quatro meses.",
+      "invented": true
+     },
+     {
+      "text": "O pior momento é o primeiro passo ao levantar da cama. Melhora andando e volta no fim do dia.",
+      "invented": true
+     },
+     {
+      "text": "Em casa, anda descalça.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que mais perguntar para não perder outra causa?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Doença inflamatória, formigamento e trauma recente",
+       "rating": "ADEQUADA",
+       "feedback": "Dor que vem de doença inflamatória, de nervo ou de tendão pode imitar o quadro.",
+       "consequence": "Ela não tem formigamento, trauma nem dor em outras articulações.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 9,
+         "pageEnd": 9
+        }
+       ]
+      },
+      {
+       "text": "Nada, a história já basta",
+       "rating": "INADEQUADA",
+       "feedback": "A história é o principal, e justamente ela precisa ser completa.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 9,
+         "pageEnd": 9
+        }
+       ]
+      },
+      {
+       "text": "Só o número do calçado",
+       "rating": "PARCIAL",
+       "feedback": "O calçado importa. Mas primeiro é preciso afastar outras causas.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 9,
+         "pageEnd": 9
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "CONDUTA",
+    "title": "O começo",
+    "facts": [
+     {
+      "text": "Ela pede uma injeção “para resolver logo”.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "Qual é o plano para as próximas semanas? Marque tudo o que couber.",
+     "multiple": true,
+     "options": [
+      {
+       "text": "Orientar carga e calçado: pausas do tempo em pé e nada de andar descalça",
+       "rating": "ADEQUADA",
+       "feedback": "A orientação é parte do tratamento, junto com o alongamento e a bandagem.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 9,
+         "pageEnd": 9
+        },
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 10,
+         "pageEnd": 10
+        },
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 11,
+         "pageEnd": 11
+        }
+       ]
+      },
+      {
+       "text": "Alongar a fáscia plantar",
+       "rating": "ADEQUADA",
+       "feedback": "Diminui a dor do primeiro passo.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 1,
+         "pageEnd": 1
+        },
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 8,
+         "pageEnd": 8
+        }
+       ]
+      },
+      {
+       "text": "Injeção logo no começo",
+       "rating": "INADEQUADA",
+       "feedback": "O guia não achou prova suficiente para ela.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 10,
+         "pageEnd": 10
+        }
+       ]
+      },
+      {
+       "text": "Bandagem de apoio na planta do pé",
+       "rating": "ADEQUADA",
+       "feedback": "Alivia a curto prazo e faz parte do cuidado principal.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 1,
+         "pageEnd": 1
+        },
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 8,
+         "pageEnd": 8
+        }
+       ]
+      }
+     ]
+    },
+    "conceptIds": [
+     "muscles--plantar-aponeurosis"
+    ]
+   },
+   {
+    "stage": "OBJETIVOS",
+    "title": "Quanto tempo?",
+    "facts": [
+     {
+      "text": "Ela pergunta se em uma semana estará boa.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que dizer?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Que passa em uma semana",
+       "rating": "INADEQUADA",
+       "feedback": "A melhora costuma ser lenta.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 9,
+         "pageEnd": 9
+        },
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 11,
+         "pageEnd": 11
+        }
+       ]
+      },
+      {
+       "text": "Que costuma melhorar, mas pode levar semanas ou meses",
+       "rating": "ADEQUADA",
+       "feedback": "É preciso ser otimista e realista. Isso ajuda a pessoa a manter o cuidado.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 9,
+         "pageEnd": 9
+        },
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 11,
+         "pageEnd": 11
+        }
+       ]
+      },
+      {
+       "text": "Que não tem cura",
+       "rating": "INADEQUADA",
+       "feedback": "A maioria melhora.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 9,
+         "pageEnd": 9
+        },
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 11,
+         "pageEnd": 11
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "REAVALIACAO",
+    "title": "Seis semanas depois",
+    "facts": [
+     {
+      "text": "Ela alongou todo dia e trocou o calçado. O primeiro passo ainda dói 5, numa escala de 0 a 10. Antes doía 7.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "Qual é o próximo passo?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Trocar tudo por palmilha sob medida",
+       "rating": "PARCIAL",
+       "feedback": "A palmilha é uma opção, mas vem depois das ondas de choque. E o cuidado principal continua.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 4,
+         "pageEnd": 4
+        },
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 10,
+         "pageEnd": 10
+        }
+       ]
+      },
+      {
+       "text": "Manter o cuidado e somar ondas de choque",
+       "rating": "ADEQUADA",
+       "feedback": "Depois de 4 a 6 semanas de cuidado bem feito, é o recurso extra com a melhor prova.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 4,
+         "pageEnd": 4
+        },
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 8,
+         "pageEnd": 8
+        },
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 10,
+         "pageEnd": 10
+        }
+       ]
+      },
+      {
+       "text": "Encaminhar para cirurgia",
+       "rating": "INADEQUADA",
+       "feedback": "A cirurgia não faz parte dos passos do guia. Ainda há o que somar.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 10,
+         "pageEnd": 10
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "closing": [
+   {
+    "text": "O cuidado principal junta alongamento, bandagem e orientação, por 4 a 6 semanas.",
+    "refs": [
+     {
+      "sourceId": "dor-no-calcanhar",
+      "pageStart": 8,
+      "pageEnd": 8
+     }
+    ]
+   },
+   {
+    "text": "Se não bastar, somam-se ondas de choque. Perto de 12 semanas, palmilha sob medida.",
+    "refs": [
+     {
+      "sourceId": "dor-no-calcanhar",
+      "pageStart": 4,
+      "pageEnd": 4
+     }
+    ]
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "calcanhar-cuidado-principal",
+   "calcanhar-se-nao-melhorar",
+   "calcanhar-prognostico-do-calcanhar"
+  ],
+  "itemIds": [
+   "calcanhar-cuidado-em-passos"
+  ]
+ }
+}

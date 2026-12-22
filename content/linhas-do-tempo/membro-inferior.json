@@ -1,0 +1,287 @@
+[
+ {
+  "id": "entorse-linha",
+  "title": "Entorse do tornozelo: do primeiro dia ao primeiro ano",
+  "description": "Quando começar, quanto costuma levar e por que não parar cedo. O tempo é uma ideia geral: quem decide a volta é a função.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "unit": "DIA",
+  "since": "dia da entorse",
+  "events": [
+   {
+    "start": 0,
+    "label": "Primeiros dias",
+    "title": "Suporte e movimento cedo",
+    "group": "Tratamento",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "entorse-de-tornozelo",
+      "page": 4
+     },
+     {
+      "source": "entorse-de-tornozelo",
+      "page": 9
+     }
+    ],
+    "description": "O tratamento funcional começa logo: apoio externo no tornozelo e movimento. A volta é mais rápida do que com imobilização."
+   },
+   {
+    "start": 0,
+    "end": 14,
+    "label": "Até 2 semanas",
+    "title": "Começa a reabilitação",
+    "group": "Tratamento",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "entorse-de-tornozelo",
+      "page": 9
+     }
+    ],
+    "description": "A reabilitação com fisioterapeuta costuma começar nesse prazo, com equilíbrio e coordenação."
+   },
+   {
+    "start": 14,
+    "end": 42,
+    "label": "2 a 6 semanas",
+    "title": "Volta típica na entorse leve",
+    "group": "Volta ao esporte",
+    "refs": [
+     {
+      "source": "entorse-de-tornozelo",
+      "page": 10
+     }
+    ],
+    "description": "É o tempo comum da entorse lateral de grau I. A lesão da sindesmose demora mais: 46 dias, em média."
+   },
+   {
+    "start": 16,
+    "end": 24,
+    "label": "16 a 24 dias",
+    "title": "Tempo médio de volta ao esporte",
+    "group": "Volta ao esporte",
+    "refs": [
+     {
+      "source": "exercicio-apos-entorse",
+      "page": 2
+     }
+    ],
+    "description": "É a média depois da entorse lateral. Muita gente volta e torce de novo."
+   },
+   {
+    "start": 365,
+    "label": "1 ano",
+    "title": "Menos entorses em quem fez exercício",
+    "group": "Depois",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "exercicio-apos-entorse",
+      "page": 1
+     },
+     {
+      "source": "exercicio-apos-entorse",
+      "page": 14
+     }
+    ],
+    "description": "Em um ano, torceram de novo 16% de quem fez exercício e 22% de quem não fez."
+   }
+  ]
+ },
+ {
+  "id": "menisco-sutura-linha",
+  "title": "Sutura do menisco (ruptura vertical): semana a semana",
+  "description": "Os prazos do consenso de 2024 para a ruptura vertical. Só avança quem também cumpre os critérios. A maior parte é opinião de especialistas.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "unit": "SEMANA",
+  "since": "dia da cirurgia",
+  "events": [
+   {
+    "start": 0,
+    "end": 6,
+    "label": "Até 6 semanas",
+    "title": "Proteção",
+    "group": "Fase",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "menisco-parte-1",
+      "page": 5
+     },
+     {
+      "source": "menisco-parte-1",
+      "page": 9
+     }
+    ],
+    "description": "Peso todo liberado na ruptura vertical. O texto do consenso limita o movimento por 6 semanas, e o quadro dele não limita."
+   },
+   {
+    "start": 4,
+    "end": 8,
+    "label": "4ª à 8ª semana",
+    "title": "Mini-agachamento até 30°",
+    "group": "Carga",
+    "refs": [
+     {
+      "source": "menisco-parte-1",
+      "page": 5
+     }
+    ],
+    "description": "É o começo do agachamento, ainda raso."
+   },
+   {
+    "start": 8,
+    "end": 12,
+    "label": "8ª à 12ª semana",
+    "title": "Mini-agachamento até 45°",
+    "group": "Carga",
+    "refs": [
+     {
+      "source": "menisco-parte-1",
+      "page": 5
+     }
+    ],
+    "description": "O ângulo aumenta aos poucos."
+   },
+   {
+    "start": 13,
+    "end": 16,
+    "label": "13ª à 16ª semana",
+    "title": "Agachamento de 60° a 90°",
+    "group": "Carga",
+    "refs": [
+     {
+      "source": "menisco-parte-1",
+      "page": 5
+     }
+    ],
+    "description": "Ainda sem agachar fundo."
+   },
+   {
+    "start": 16,
+    "label": "4 meses",
+    "title": "Fim da proibição de saltar, girar e agachar fundo",
+    "group": "Fase",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "menisco-parte-1",
+      "page": 4
+     },
+     {
+      "source": "menisco-parte-1",
+      "page": 5
+     },
+     {
+      "source": "menisco-parte-1",
+      "page": 6
+     }
+    ],
+    "description": "É o tempo mínimo sem esses movimentos. Também é o tempo mínimo de reabilitação na ruptura vertical."
+   },
+   {
+    "start": 26,
+    "end": 39,
+    "label": "6 a 9 meses",
+    "title": "Volta ao esporte",
+    "group": "Fase",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "menisco-parte-1",
+      "page": 6
+     },
+     {
+      "source": "menisco-parte-2",
+      "page": 6
+     }
+    ],
+    "description": "Com amplitude completa, pelo menos 80% da força da outra perna e bom controle num pé só. O treino termina no campo, com o gesto do esporte."
+   }
+  ]
+ },
+ {
+  "id": "reparo-dos-gluteos-linha",
+  "title": "Depois da cirurgia dos glúteos: cinco fases",
+  "description": "As fases do consenso de 2022 depois do reparo dos glúteos médio e mínimo. São recomendações de especialistas.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "unit": "SEMANA",
+  "since": "dia da cirurgia",
+  "events": [
+   {
+    "start": 1,
+    "end": 6,
+    "label": "Semanas 1 a 6",
+    "title": "Proteção",
+    "group": "Fase",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "dor-lateral-do-quadril",
+      "page": 6
+     }
+    ],
+    "description": "Apoio de até 20% do peso. Flexão até 90°, rotação lateral até 20° e nada de cruzar a perna. Isométricos leves, sem os abdutores."
+   },
+   {
+    "start": 6,
+    "end": 8,
+    "label": "Semanas 6 a 8",
+    "title": "Movimento com cuidado",
+    "group": "Fase",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "dor-lateral-do-quadril",
+      "page": 6
+     }
+    ],
+    "description": "O peso aumenta conforme a pessoa tolera. Bicicleta sem resistência e isométricos em todas as direções."
+   },
+   {
+    "start": 8,
+    "end": 12,
+    "label": "Semanas 8 a 12",
+    "title": "Força",
+    "group": "Fase",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "dor-lateral-do-quadril",
+      "page": 6
+     }
+    ],
+    "description": "A abdução contra a gravidade é liberada a partir da 8ª semana. Entram cadeia fechada e controle num pé só."
+   },
+   {
+    "start": 12,
+    "end": 16,
+    "label": "Semanas 12 a 16",
+    "title": "Impacto leve",
+    "group": "Fase",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "dor-lateral-do-quadril",
+      "page": 6
+     }
+    ],
+    "description": "Corrida e agilidade, sem salto nem giro. A flexão com a perna esticada é liberada a partir da 12ª semana."
+   },
+   {
+    "start": 16,
+    "label": "Da semana 16 em diante",
+    "title": "Volta ao esporte",
+    "group": "Fase",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "dor-lateral-do-quadril",
+      "page": 6
+     }
+    ],
+    "description": "Saltos e mudanças de direção entram aos poucos."
+   }
+  ]
+ }
+]

@@ -1,0 +1,514 @@
+{
+ "id": "menisco-sutura-vertical",
+ "title": "Sutura do menisco (ruptura vertical): fases e critérios",
+ "summary": "Tempo e critério andam juntos: o que liberar, quando e com que condição.",
+ "objective": "Saber o que proteger, quanto dobrar o joelho em cada semana e que critérios cumprir para avançar.",
+ "taxonomyId": "membros-inferiores--joelho",
+ "protocol": {
+  "guidelineId": "menisco-parte-1",
+  "condition": {
+   "text": "Depois da sutura de uma ruptura vertical do menisco. Outros tipos de ruptura têm regras próprias.",
+   "refs": [
+    {
+     "sourceId": "menisco-parte-1",
+     "pageStart": 4,
+     "pageEnd": 4
+    },
+    {
+     "sourceId": "menisco-parte-1",
+     "pageStart": 5,
+     "pageEnd": 5
+    },
+    {
+     "sourceId": "menisco-parte-1",
+     "pageStart": 6,
+     "pageEnd": 6
+    }
+   ]
+  },
+  "criteria": [],
+  "evidence": {
+   "level": "BAIXA",
+   "grade": "a maioria das recomendações é de grau C ou D",
+   "note": "O consenso diz que a prova é de baixa a moderada, e que nenhum protocolo se mostrou melhor que outro.",
+   "refs": [
+    {
+     "sourceId": "menisco-parte-1",
+     "pageStart": 2,
+     "pageEnd": 2
+    },
+    {
+     "sourceId": "menisco-parte-1",
+     "pageStart": 4,
+     "pageEnd": 4
+    },
+    {
+     "sourceId": "menisco-parte-1",
+     "pageStart": 7,
+     "pageEnd": 7
+    }
+   ]
+  },
+  "contraindications": [
+   {
+    "text": "Nos primeiros 4 meses: agachamento fundo, salto e giro sobre o joelho.",
+    "refs": [
+     {
+      "sourceId": "menisco-parte-1",
+      "pageStart": 5,
+      "pageEnd": 5
+     }
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "text": "Ruptura radial, na raiz ou complexa: carga e movimento são limitados por 4 a 6 semanas, e a reabilitação pode durar de 6 a 9 meses.",
+    "refs": [
+     {
+      "sourceId": "menisco-parte-1",
+      "pageStart": 5,
+      "pageEnd": 5
+     },
+     {
+      "sourceId": "menisco-parte-1",
+      "pageStart": 6,
+      "pageEnd": 6
+     },
+     {
+      "sourceId": "menisco-parte-1",
+      "pageStart": 9,
+      "pageEnd": 9
+     }
+    ]
+   }
+  ],
+  "stop": [
+   {
+    "text": "Encaminhe ao cirurgião: dor que não passa, inchaço ou rigidez que voltam, joelho que trava ou falseia, sinal neurológico, suspeita de infecção ou de trombose.",
+    "refs": [
+     {
+      "sourceId": "menisco-parte-1",
+      "pageStart": 4,
+      "pageEnd": 4
+     },
+     {
+      "sourceId": "menisco-parte-2",
+      "pageStart": 7,
+      "pageEnd": 7
+     }
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "name": "Proteção",
+    "goals": [
+     {
+      "text": "Proteger a sutura.",
+      "refs": [
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 4,
+        "pageEnd": 4
+       },
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 6,
+        "pageEnd": 6
+       }
+      ]
+     },
+     {
+      "text": "Tirar o inchaço e acordar o quadríceps.",
+      "refs": [
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 4,
+        "pageEnd": 4
+       },
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 6,
+        "pageEnd": 6
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Apoio do peso",
+      "parameters": [
+       {
+        "kind": "CARGA",
+        "text": "Peso todo liberado na ruptura vertical.",
+        "refs": [
+         {
+          "sourceId": "menisco-parte-1",
+          "pageStart": 5,
+          "pageEnd": 5
+         },
+         {
+          "sourceId": "menisco-parte-1",
+          "pageStart": 9,
+          "pageEnd": 9
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "BAIXA",
+       "grade": "grau C",
+       "refs": [
+        {
+         "sourceId": "menisco-parte-1",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      }
+     },
+     {
+      "name": "Mobilidade do joelho",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "O texto do consenso fala em limitar o movimento por 6 semanas. O quadro dele não põe limite na ruptura vertical estável.",
+        "refs": [
+         {
+          "sourceId": "menisco-parte-1",
+          "pageStart": 5,
+          "pageEnd": 5
+         },
+         {
+          "sourceId": "menisco-parte-1",
+          "pageStart": 9,
+          "pageEnd": 9
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "BAIXA",
+       "grade": "grau C",
+       "refs": [
+        {
+         "sourceId": "menisco-parte-1",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      },
+      "conceptIds": [
+       "joints--medial-meniscus",
+       "joints--lateral-meniscus"
+      ]
+     },
+     {
+      "name": "Ativação do quadríceps",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "A eletroestimulação pode ajudar no começo, quando houve outra cirurgia junto.",
+        "refs": [
+         {
+          "sourceId": "menisco-parte-1",
+          "pageStart": 4,
+          "pageEnd": 4
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "grade": "grau D",
+       "note": "Opinião de especialistas.",
+       "refs": [
+        {
+         "sourceId": "menisco-parte-1",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--reto-femoral",
+       "muscles--vasto-lateral",
+       "muscles--vasto-medial"
+      ]
+     },
+     {
+      "name": "Mini-agachamento",
+      "parameters": [
+       {
+        "kind": "CARGA",
+        "text": "Até 30° de flexão, da 4ª à 8ª semana.",
+        "refs": [
+         {
+          "sourceId": "menisco-parte-1",
+          "pageStart": 5,
+          "pageEnd": 5
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "grade": "grau D",
+       "note": "Opinião de especialistas.",
+       "refs": [
+        {
+         "sourceId": "menisco-parte-1",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      }
+     }
+    ],
+    "advance": [
+     {
+      "text": "Amplitude passiva completa ou quase completa.",
+      "refs": [
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 6,
+        "pageEnd": 6
+       },
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 9,
+        "pageEnd": 9
+       }
+      ]
+     },
+     {
+      "text": "Joelho sem inchaço.",
+      "refs": [
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 6,
+        "pageEnd": 6
+       },
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 9,
+        "pageEnd": 9
+       }
+      ]
+     },
+     {
+      "text": "Bom controle do quadríceps.",
+      "refs": [
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 6,
+        "pageEnd": 6
+       },
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 9,
+        "pageEnd": 9
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Restauração",
+    "goals": [
+     {
+      "text": "Recuperar a amplitude e a força.",
+      "refs": [
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 6,
+        "pageEnd": 6
+       },
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 9,
+        "pageEnd": 9
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Mini-agachamento que aumenta",
+      "parameters": [
+       {
+        "kind": "PROGRESSAO",
+        "text": "Até 45° da 8ª à 12ª semana. De 60° a 90° da 13ª à 16ª.",
+        "refs": [
+         {
+          "sourceId": "menisco-parte-1",
+          "pageStart": 5,
+          "pageEnd": 5
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "grade": "grau D",
+       "note": "Opinião de especialistas.",
+       "refs": [
+        {
+         "sourceId": "menisco-parte-1",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--reto-femoral",
+       "muscles--gluteo-maximo"
+      ]
+     },
+     {
+      "name": "Medir a força do quadríceps",
+      "parameters": [
+       {
+        "kind": "EQUIPAMENTO",
+        "text": "Dinamômetro isocinético, ou de mão bem fixado, em cada fase.",
+        "refs": [
+         {
+          "sourceId": "menisco-parte-1",
+          "pageStart": 6,
+          "pageEnd": 6
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "grade": "grau D",
+       "note": "Opinião de especialistas.",
+       "refs": [
+        {
+         "sourceId": "menisco-parte-1",
+         "pageStart": 6,
+         "pageEnd": 6
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--reto-femoral"
+      ]
+     }
+    ],
+    "advance": [
+     {
+      "text": "Amplitude ativa completa.",
+      "refs": [
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 6,
+        "pageEnd": 6
+       },
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 9,
+        "pageEnd": 9
+       }
+      ]
+     },
+     {
+      "text": "Força de pelo menos 80% da outra perna.",
+      "refs": [
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 6,
+        "pageEnd": 6
+       },
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 9,
+        "pageEnd": 9
+       }
+      ]
+     },
+     {
+      "text": "Bom controle do joelho num pé só.",
+      "refs": [
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 6,
+        "pageEnd": 6
+       },
+       {
+        "sourceId": "menisco-parte-1",
+        "pageStart": 9,
+        "pageEnd": 9
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Volta à atividade e ao esporte",
+    "goals": [
+     {
+      "text": "Voltar ao esporte entre 6 e 9 meses, com critério.",
+      "refs": [
+       {
+        "sourceId": "menisco-parte-2",
+        "pageStart": 6,
+        "pageEnd": 6
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Treino do gesto do esporte no campo",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Saltos, giros e mudança de direção, liberados aos poucos depois dos 4 meses.",
+        "refs": [
+         {
+          "sourceId": "menisco-parte-1",
+          "pageStart": 5,
+          "pageEnd": 5
+         },
+         {
+          "sourceId": "menisco-parte-2",
+          "pageStart": 6,
+          "pageEnd": 6
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "grade": "grau D",
+       "note": "Opinião de especialistas.",
+       "refs": [
+        {
+         "sourceId": "menisco-parte-2",
+         "pageStart": 6,
+         "pageEnd": 6
+        }
+       ]
+      }
+     }
+    ],
+    "advanceMissing": true
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "menisco-o-que-evitar-na-sutura",
+   "menisco-mini-agachamento",
+   "menisco-sair-da-protecao",
+   "menisco-forca-para-voltar",
+   "menisco-quando-chamar-o-cirurgiao"
+  ],
+  "diagramIds": [
+   "menisco-sutura-linha"
+  ]
+ }
+}

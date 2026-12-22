@@ -1,0 +1,407 @@
+{
+ "id": "calcanhar-cuidado-em-passos",
+ "title": "Dor plantar no calcanhar: cuidado em passos",
+ "summary": "Começar pelo simples e só somar recurso se não melhorar.",
+ "objective": "Saber o que vem primeiro, quanto tempo esperar e o que somar quando a dor não cede.",
+ "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+ "protocol": {
+  "guidelineId": "dor-no-calcanhar",
+  "condition": {
+   "text": "Dor plantar no calcanhar: dói nos primeiros passos e ao apoiar o peso, principalmente depois de repouso.",
+   "refs": [
+    {
+     "sourceId": "dor-no-calcanhar",
+     "pageStart": 1,
+     "pageEnd": 1
+    }
+   ]
+  },
+  "criteria": [],
+  "evidence": {
+   "level": "NAO_INFORMADA",
+   "note": "O guia juntou os estudos, a opinião de especialistas e a de pacientes. O alongamento e a bandagem têm estudo para a dor do primeiro passo, a curto prazo.",
+   "refs": [
+    {
+     "sourceId": "dor-no-calcanhar",
+     "pageStart": 1,
+     "pageEnd": 1
+    },
+    {
+     "sourceId": "dor-no-calcanhar",
+     "pageStart": 4,
+     "pageEnd": 4
+    }
+   ]
+  },
+  "contraindicationsMissing": true,
+  "precautions": [
+   {
+    "text": "Afaste outras causas, como doença inflamatória, tendinopatia e problema de nervo.",
+    "refs": [
+     {
+      "sourceId": "dor-no-calcanhar",
+      "pageStart": 9,
+      "pageEnd": 9
+     }
+    ]
+   },
+   {
+    "text": "Diabetes e outras doenças precisam de cuidado junto.",
+    "refs": [
+     {
+      "sourceId": "dor-no-calcanhar",
+      "pageStart": 11,
+      "pageEnd": 11
+     }
+    ]
+   },
+   {
+    "text": "Injeção tem prova insuficiente no guia.",
+    "refs": [
+     {
+      "sourceId": "dor-no-calcanhar",
+      "pageStart": 10,
+      "pageEnd": 10
+     }
+    ]
+   }
+  ],
+  "stop": [],
+  "phases": [
+   {
+    "name": "Passo 1: cuidado principal (4 a 6 semanas)",
+    "goals": [
+     {
+      "text": "Diminuir a dor dos primeiros passos.",
+      "refs": [
+       {
+        "sourceId": "dor-no-calcanhar",
+        "pageStart": 1,
+        "pageEnd": 1
+       }
+      ]
+     },
+     {
+      "text": "Ensinar a pessoa a cuidar da carga.",
+      "refs": [
+       {
+        "sourceId": "dor-no-calcanhar",
+        "pageStart": 9,
+        "pageEnd": 9
+       },
+       {
+        "sourceId": "dor-no-calcanhar",
+        "pageStart": 11,
+        "pageEnd": 11
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Alongamento da fáscia plantar",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Alongar a planta do pé. O guia não diz quantas vezes nem por quanto tempo.",
+        "refs": [
+         {
+          "sourceId": "dor-no-calcanhar",
+          "pageStart": 8,
+          "pageEnd": 8
+         },
+         {
+          "sourceId": "dor-no-calcanhar",
+          "pageStart": 11,
+          "pageEnd": 11
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "MODERADA",
+       "note": "Diminuiu a dor do primeiro passo a curto e a médio prazo.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 8,
+         "pageEnd": 8
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--plantar-aponeurosis"
+      ]
+     },
+     {
+      "name": "Bandagem de apoio na planta do pé",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Bandagem que sustenta o arco (low-dye).",
+        "refs": [
+         {
+          "sourceId": "dor-no-calcanhar",
+          "pageStart": 8,
+          "pageEnd": 8
+         },
+         {
+          "sourceId": "dor-no-calcanhar",
+          "pageStart": 11,
+          "pageEnd": 11
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "MODERADA",
+       "note": "Diminuiu a dor do primeiro passo a curto prazo.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 8,
+         "pageEnd": 8
+        }
+       ]
+      }
+     },
+     {
+      "name": "Orientação",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Interromper os períodos longos em pé, rever aumento rápido de treino e usar calçado confortável, com o calcanhar um pouco mais alto. Não andar descalço até passar.",
+        "refs": [
+         {
+          "sourceId": "dor-no-calcanhar",
+          "pageStart": 9,
+          "pageEnd": 9
+         },
+         {
+          "sourceId": "dor-no-calcanhar",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "dor-no-calcanhar",
+          "pageStart": 11,
+          "pageEnd": 11
+         }
+        ]
+       },
+       {
+        "kind": "PROGRESSAO",
+        "text": "Ensinar a vigiar a dor durante e depois da atividade.",
+        "refs": [
+         {
+          "sourceId": "dor-no-calcanhar",
+          "pageStart": 9,
+          "pageEnd": 9
+         },
+         {
+          "sourceId": "dor-no-calcanhar",
+          "pageStart": 11,
+          "pageEnd": 11
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "Os especialistas consideram indispensável, mas ela nunca foi testada sozinha.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 9,
+         "pageEnd": 9
+        }
+       ]
+      }
+     }
+    ],
+    "advance": [
+     {
+      "text": "Vai para o passo 2 quem não melhorou bem depois de 4 a 6 semanas do cuidado feito direito.",
+      "refs": [
+       {
+        "sourceId": "dor-no-calcanhar",
+        "pageStart": 4,
+        "pageEnd": 4
+       },
+       {
+        "sourceId": "dor-no-calcanhar",
+        "pageStart": 8,
+        "pageEnd": 8
+       },
+       {
+        "sourceId": "dor-no-calcanhar",
+        "pageStart": 10,
+        "pageEnd": 10
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Passo 2: somar ondas de choque",
+    "goals": [
+     {
+      "text": "Aliviar a dor que não cedeu, sem parar o passo 1.",
+      "refs": [
+       {
+        "sourceId": "dor-no-calcanhar",
+        "pageStart": 4,
+        "pageEnd": 4
+       },
+       {
+        "sourceId": "dor-no-calcanhar",
+        "pageStart": 10,
+        "pageEnd": 10
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Ondas de choque",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Focal ou radial.",
+        "refs": [
+         {
+          "sourceId": "dor-no-calcanhar",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "dor-no-calcanhar",
+          "pageStart": 11,
+          "pageEnd": 11
+         }
+        ]
+       },
+       {
+        "kind": "PROGRESSAO",
+        "text": "Entram quando o passo 1 não basta. Não são a primeira escolha na dor recente.",
+        "refs": [
+         {
+          "sourceId": "dor-no-calcanhar",
+          "pageStart": 4,
+          "pageEnd": 4
+         },
+         {
+          "sourceId": "dor-no-calcanhar",
+          "pageStart": 11,
+          "pageEnd": 11
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "MODERADA",
+       "note": "É o recurso extra com a melhor prova. Funcionou a curto, médio e longo prazo.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 1,
+         "pageEnd": 1
+        },
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 11,
+         "pageEnd": 11
+        }
+       ]
+      }
+     }
+    ],
+    "advance": [
+     {
+      "text": "Vai para o passo 3 quem ainda não melhorou bem perto de 12 semanas.",
+      "refs": [
+       {
+        "sourceId": "dor-no-calcanhar",
+        "pageStart": 4,
+        "pageEnd": 4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Passo 3: somar palmilha sob medida",
+    "goals": [
+     {
+      "text": "Aliviar a dor geral do calcanhar.",
+      "refs": [
+       {
+        "sourceId": "dor-no-calcanhar",
+        "pageStart": 1,
+        "pageEnd": 1
+       },
+       {
+        "sourceId": "dor-no-calcanhar",
+        "pageStart": 11,
+        "pageEnd": 11
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Palmilha sob medida",
+      "parameters": [
+       {
+        "kind": "EQUIPAMENTO",
+        "text": "Palmilha feita para a pessoa.",
+        "refs": [
+         {
+          "sourceId": "dor-no-calcanhar",
+          "pageStart": 4,
+          "pageEnd": 4
+         },
+         {
+          "sourceId": "dor-no-calcanhar",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "dor-no-calcanhar",
+          "pageStart": 11,
+          "pageEnd": 11
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "MODERADA",
+       "note": "Efeito menor que o das ondas de choque.",
+       "refs": [
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 1,
+         "pageEnd": 1
+        },
+        {
+         "sourceId": "dor-no-calcanhar",
+         "pageStart": 11,
+         "pageEnd": 11
+        }
+       ]
+      }
+     }
+    ],
+    "advanceMissing": true
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "calcanhar-queixa-tipica",
+   "calcanhar-cuidado-principal",
+   "calcanhar-se-nao-melhorar",
+   "calcanhar-que-calcado"
+  ]
+ }
+}

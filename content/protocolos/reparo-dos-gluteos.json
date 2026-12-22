@@ -1,0 +1,536 @@
+{
+ "id": "reparo-dos-gluteos",
+ "title": "Depois da cirurgia dos glúteos médio e mínimo: cinco fases",
+ "summary": "O que proteger e o que liberar, semana a semana, depois do reparo do tendão.",
+ "objective": "Conhecer as fases, os cuidados e os prazos da reabilitação depois do reparo dos tendões dos glúteos.",
+ "taxonomyId": "membros-inferiores--quadril",
+ "protocol": {
+  "guidelineId": "dor-lateral-do-quadril",
+  "condition": {
+   "text": "Depois da cirurgia de reparo dos tendões dos glúteos, na dor do trocanter maior.",
+   "refs": [
+    {
+     "sourceId": "dor-lateral-do-quadril",
+     "pageStart": 6,
+     "pageEnd": 6
+    }
+   ]
+  },
+  "criteria": [],
+  "evidence": {
+   "level": "OPINIAO",
+   "note": "É consenso de especialistas. Eles avisam que há pouca pesquisa de qualidade.",
+   "refs": [
+    {
+     "sourceId": "dor-lateral-do-quadril",
+     "pageStart": 6,
+     "pageEnd": 6
+    },
+    {
+     "sourceId": "dor-lateral-do-quadril",
+     "pageStart": 7,
+     "pageEnd": 7
+    }
+   ]
+  },
+  "contraindications": [
+   {
+    "text": "Abdução ativa contra a gravidade até a 8ª semana.",
+    "refs": [
+     {
+      "sourceId": "dor-lateral-do-quadril",
+      "pageStart": 6,
+      "pageEnd": 6
+     }
+    ]
+   },
+   {
+    "text": "Flexão ativa do quadril com a perna esticada até a 12ª semana.",
+    "refs": [
+     {
+      "sourceId": "dor-lateral-do-quadril",
+      "pageStart": 6,
+      "pageEnd": 6
+     }
+    ]
+   },
+   {
+    "text": "Salto, giro e mudança de direção até a 16ª semana.",
+    "refs": [
+     {
+      "sourceId": "dor-lateral-do-quadril",
+      "pageStart": 6,
+      "pageEnd": 6
+     }
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "text": "Nas primeiras 6 semanas: flexão até 90°, rotação lateral até 20° e nada de adução além da linha média.",
+    "refs": [
+     {
+      "sourceId": "dor-lateral-do-quadril",
+      "pageStart": 6,
+      "pageEnd": 6
+     }
+    ]
+   },
+   {
+    "text": "Não largar a muleta antes da hora.",
+    "refs": [
+     {
+      "sourceId": "dor-lateral-do-quadril",
+      "pageStart": 6,
+      "pageEnd": 6
+     }
+    ]
+   }
+  ],
+  "stop": [],
+  "phases": [
+   {
+    "name": "Fase 1: proteção (semanas 1 a 6)",
+    "goals": [
+     {
+      "text": "Proteger o tendão reparado.",
+      "refs": [
+       {
+        "sourceId": "dor-lateral-do-quadril",
+        "pageStart": 6,
+        "pageEnd": 6
+       }
+      ]
+     },
+     {
+      "text": "Diminuir a dor e a inflamação.",
+      "refs": [
+       {
+        "sourceId": "dor-lateral-do-quadril",
+        "pageStart": 6,
+        "pageEnd": 6
+       }
+      ]
+     },
+     {
+      "text": "Andar bem com o apoio certo.",
+      "refs": [
+       {
+        "sourceId": "dor-lateral-do-quadril",
+        "pageStart": 6,
+        "pageEnd": 6
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Apoio do peso",
+      "parameters": [
+       {
+        "kind": "CARGA",
+        "text": "Pisar com o pé inteiro, com até 20% do peso do corpo.",
+        "refs": [
+         {
+          "sourceId": "dor-lateral-do-quadril",
+          "pageStart": 6,
+          "pageEnd": 6
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "É a recomendação do grupo de especialistas.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 6,
+         "pageEnd": 6
+        },
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      }
+     },
+     {
+      "name": "Isométricos leves",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Adutores, extensores do quadril e abdome inferior, sem força máxima. Junto, bombear o tornozelo e contrair quadríceps e isquiotibiais.",
+        "refs": [
+         {
+          "sourceId": "dor-lateral-do-quadril",
+          "pageStart": 6,
+          "pageEnd": 6
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "É a recomendação do grupo de especialistas.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 6,
+         "pageEnd": 6
+        },
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--gluteo-maximo"
+      ]
+     }
+    ],
+    "advanceMissing": true
+   },
+   {
+    "name": "Fase 2: movimento com cuidado (semanas 6 a 8)",
+    "goals": [
+     {
+      "text": "Ganhar movimento aos poucos, sem irritar flexores e abdutores.",
+      "refs": [
+       {
+        "sourceId": "dor-lateral-do-quadril",
+        "pageStart": 6,
+        "pageEnd": 6
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Bicicleta parada",
+      "parameters": [
+       {
+        "kind": "CARGA",
+        "text": "Sem resistência.",
+        "refs": [
+         {
+          "sourceId": "dor-lateral-do-quadril",
+          "pageStart": 6,
+          "pageEnd": 6
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "É a recomendação do grupo de especialistas.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 6,
+         "pageEnd": 6
+        },
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      }
+     },
+     {
+      "name": "Isométricos em todas as direções",
+      "parameters": [
+       {
+        "kind": "POSICAO",
+        "text": "Os abdutores, em posição sem gravidade.",
+        "refs": [
+         {
+          "sourceId": "dor-lateral-do-quadril",
+          "pageStart": 6,
+          "pageEnd": 6
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "É a recomendação do grupo de especialistas.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 6,
+         "pageEnd": 6
+        },
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--gluteo-medio",
+       "muscles--gluteo-minimo"
+      ]
+     }
+    ],
+    "advanceMissing": true
+   },
+   {
+    "name": "Fase 3: força (semanas 8 a 12)",
+    "goals": [
+     {
+      "text": "Amplitude quase completa e igual nos dois lados.",
+      "refs": [
+       {
+        "sourceId": "dor-lateral-do-quadril",
+        "pageStart": 6,
+        "pageEnd": 6
+       }
+      ]
+     },
+     {
+      "text": "Mais força e controle do quadril e do tronco.",
+      "refs": [
+       {
+        "sourceId": "dor-lateral-do-quadril",
+        "pageStart": 6,
+        "pageEnd": 6
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Fortalecer os abdutores",
+      "parameters": [
+       {
+        "kind": "PROGRESSAO",
+        "text": "Do isométrico sem gravidade para o movimento contra a gravidade, conforme a pessoa tolera.",
+        "refs": [
+         {
+          "sourceId": "dor-lateral-do-quadril",
+          "pageStart": 6,
+          "pageEnd": 6
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "É a recomendação do grupo de especialistas.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 6,
+         "pageEnd": 6
+        },
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--gluteo-medio",
+       "muscles--gluteo-minimo"
+      ]
+     },
+     {
+      "name": "Cadeia fechada com controle num pé só",
+      "parameters": [
+       {
+        "kind": "PROGRESSAO",
+        "text": "Começa quando a pessoa tolera, com foco na pelve.",
+        "refs": [
+         {
+          "sourceId": "dor-lateral-do-quadril",
+          "pageStart": 6,
+          "pageEnd": 6
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "É a recomendação do grupo de especialistas.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 6,
+         "pageEnd": 6
+        },
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--gluteo-medio"
+      ]
+     },
+     {
+      "name": "Bicicleta e elíptico",
+      "parameters": [
+       {
+        "kind": "PROGRESSAO",
+        "text": "Resistência que aumenta na bicicleta. Elíptico entre a 8ª e a 10ª semana.",
+        "refs": [
+         {
+          "sourceId": "dor-lateral-do-quadril",
+          "pageStart": 6,
+          "pageEnd": 6
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "É a recomendação do grupo de especialistas.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 6,
+         "pageEnd": 6
+        },
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      }
+     }
+    ],
+    "advance": [
+     {
+      "text": "Para largar a muleta: marcha normal e liberação do médico.",
+      "refs": [
+       {
+        "sourceId": "dor-lateral-do-quadril",
+        "pageStart": 6,
+        "pageEnd": 6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Fase 4: impacto leve (semanas 12 a 16)",
+    "goals": [
+     {
+      "text": "Tolerar corrida e agilidade com bom controle.",
+      "refs": [
+       {
+        "sourceId": "dor-lateral-do-quadril",
+        "pageStart": 6,
+        "pageEnd": 6
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Corrida e agilidade",
+      "parameters": [
+       {
+        "kind": "PROGRESSAO",
+        "text": "Aumenta aos poucos, sem provocar sintomas.",
+        "refs": [
+         {
+          "sourceId": "dor-lateral-do-quadril",
+          "pageStart": 6,
+          "pageEnd": 6
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "É a recomendação do grupo de especialistas.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 6,
+         "pageEnd": 6
+        },
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      }
+     }
+    ],
+    "advanceMissing": true
+   },
+   {
+    "name": "Fase 5: volta ao esporte (da semana 16 em diante)",
+    "goals": [
+     {
+      "text": "Tolerar salto e mudança de direção com bom controle.",
+      "refs": [
+       {
+        "sourceId": "dor-lateral-do-quadril",
+        "pageStart": 6,
+        "pageEnd": 6
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Saltos",
+      "parameters": [
+       {
+        "kind": "PROGRESSAO",
+        "text": "Entram aos poucos, com atenção ao controle da perna e da pelve.",
+        "refs": [
+         {
+          "sourceId": "dor-lateral-do-quadril",
+          "pageStart": 6,
+          "pageEnd": 6
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "É a recomendação do grupo de especialistas.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 6,
+         "pageEnd": 6
+        },
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      }
+     }
+    ],
+    "advanceMissing": true
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "quadril-lateral-quantos-melhoram",
+   "quadril-lateral-subir-a-carga-do-gluteo"
+  ],
+  "diagramIds": [
+   "reparo-dos-gluteos-linha"
+  ]
+ }
+}
