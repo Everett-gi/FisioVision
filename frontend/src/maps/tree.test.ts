@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { DiagramBody } from '../api/client'
-import { layout, lines, search, tree } from './tree'
+import { layout, lines, NODE_WIDTH, search, tree } from './tree'
 
 const body: DiagramBody = {
   root: 'r',
@@ -38,6 +38,23 @@ describe('mapa', () => {
     expect(closed.crossed).toHaveLength(0)
   })
 
+  it('põe o nome da ligação no vão entre as colunas, e o da relação cruzada à direita das caixas', () => {
+    const open = layout(tree(body), 'r', new Set())
+    const x = (id: string) => open.nodes.find((p) => p.node.id === id)?.x ?? 0
+    const owns = open.links.find((l) => l.edge.id === '2')
+    expect(owns?.label.x).toBe((x('n') + NODE_WIDTH + x('a')) / 2)
+    const cross = open.crossed[0]
+    expect(cross?.label.x).toBeGreaterThan(x('a') + NODE_WIDTH)
+    expect(open.width).toBeGreaterThan((cross?.label.x ?? 0) + 100)
+  })
+
+  it('afasta os nomes de duas relações cruzadas entre os mesmos nós', () => {
+    const twice = { ...body.edges[3], id: '5', from: 'b', to: 'a' } as DiagramBody['edges'][number]
+    const open = layout(tree({ ...body, edges: [...body.edges, twice] }), 'r', new Set())
+    const [first, second] = open.crossed.map((c) => c.label.y)
+    expect(Math.abs((first ?? 0) - (second ?? 0))).toBeGreaterThanOrEqual(13)
+  })
+
   it('busca sem acento e abre os ancestrais', () => {
     const found = search(tree(body), 'musculo b')
     expect([...found.matches]).toEqual(['b'])
@@ -47,5 +64,10 @@ describe('mapa', () => {
   it('quebra nomes longos em duas linhas', () => {
     expect(lines('Nervo musculocutâneo e ramos de demonstração bem compridos', 20)).toHaveLength(2)
     expect(lines('Curto')).toEqual(['Curto'])
+    expect(lines('move o braço no sentido contrário ao do', 16, 3)).toEqual([
+      'move o braço no',
+      'sentido',
+      'contrário ao do',
+    ])
   })
 })

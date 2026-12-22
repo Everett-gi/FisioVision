@@ -66,8 +66,87 @@ export interface Placed {
 
 export const NODE_WIDTH = 200
 export const NODE_HEIGHT = 48
-const COLUMN = 260
+/** Vão entre as colunas: cabe o nome da ligação em duas linhas de 16 letras. */
+const GAP = 130
+const COLUMN = NODE_WIDTH + GAP
 const ROW = 64
+/** Altura de uma linha do nome da ligação. */
+export const LINE = 13
+/** Quanto a relação cruzada entre nós da mesma coluna sai para a direita das caixas. */
+const BULGE = 60
+/** Espaço à direita da última coluna para o nome dessas relações. */
+const CROSS_ROOM = 210
+
+/** Ligação pronta para desenhar: a linha e o nome dela, já quebrado e fora das caixas. */
+export interface Drawn {
+  edge: MapEdge
+  path: string
+  label: { x: number; y: number; anchor: 'middle' | 'start'; lines: string[] }
+}
+
+const middle = (p: Placed) => p.y + NODE_HEIGHT / 2
+
+/** Da hierarquia: sai da direita do pai e chega na esquerda do filho. */
+function owned(edge: MapEdge, from: Placed, to: Placed): Drawn {
+  const a = { x: from.x + NODE_WIDTH, y: middle(from) }
+  const b = { x: to.x, y: middle(to) }
+  return {
+    edge,
+    path: `M${a.x},${a.y} C${a.x + 60},${a.y} ${b.x - 60},${b.y} ${b.x},${b.y}`,
+    label: { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, anchor: 'middle', lines: lines(edge.label, 16) },
+  }
+}
+
+/**
+ * Relação cruzada. Na mesma coluna, faz a curva pela direita das caixas. Em colunas diferentes, entra
+ * pela esquerda da caixa mais à direita, um pouco abaixo da ligação da hierarquia.
+ */
+function crossing(edge: MapEdge, from: Placed, to: Placed, last: number): Drawn {
+  if (from.x === to.x) {
+    const x = from.x + NODE_WIDTH
+    const [a, b] = [middle(from), middle(to)]
+    return {
+      edge,
+      path: `M${x},${a} C${x + BULGE},${a} ${x + BULGE},${b} ${x},${b}`,
+      label: {
+        x: x + BULGE * 0.75 + 6,
+        y: (a + b) / 2,
+        anchor: 'start',
+        lines: lines(edge.label, from.x === last ? 24 : 12, 3),
+      },
+    }
+  }
+  const [left, right] = from.x < to.x ? [from, to] : [to, from]
+  const a = { x: left.x + NODE_WIDTH, y: middle(left) + 12 }
+  const b = { x: right.x, y: middle(right) + 12 }
+  return {
+    edge,
+    path: `M${a.x},${a.y} C${a.x + 60},${a.y} ${b.x - 60},${b.y} ${b.x},${b.y}`,
+    label: { x: b.x - GAP / 2, y: b.y + 14, anchor: 'middle', lines: lines(edge.label, 16, 3) },
+  }
+}
+
+/** Área que o nome ocupa, estimada pela letra de 11px. */
+function area({ x, y, anchor, lines }: Drawn['label']) {
+  const width = Math.max(...lines.map((l) => l.length)) * 6
+  const left = anchor === 'middle' ? x - width / 2 : x
+  const half = (lines.length * LINE) / 2
+  return { left, right: left + width, top: y - half, bottom: y + half }
+}
+
+/** Sobe ou desce o nome da relação cruzada até não encostar em outro nome. */
+function settle(link: Drawn, others: Drawn[]): Drawn {
+  const taken = others.map((o) => area(o.label))
+  for (let step = 0; step < 12; step++) {
+    const y = link.label.y + Math.ceil(step / 2) * (step % 2 ? LINE : -LINE)
+    const label = { ...link.label, y }
+    const a = area(label)
+    if (a.top < 0) continue
+    if (!taken.some((b) => a.right > b.left && a.left < b.right && a.bottom > b.top && a.top < b.bottom))
+      return { ...link, label }
+  }
+  return link
+}
 
 /**
  * Árvore da esquerda para a direita: cada folha numa linha, o pai no meio dos filhos. Ramo recolhido
@@ -92,32 +171,35 @@ export function layout(t: Tree, root: string | null | undefined, collapsed: Set<
     return y
   }
   if (root) visit(root, 0)
-  const links: { edge: MapEdge; from: Placed; to: Placed }[] = []
+  const all = [...placed.values()]
+  const last = Math.max(...all.map((p) => p.x), 0)
+  const links: Drawn[] = []
   for (const [id, kids] of t.children) {
     const from = placed.get(id)
     if (!from) continue
     for (const k of kids) {
       const to = placed.get(k.node.id)
-      if (to) links.push({ edge: k.edge, from, to })
+      if (to) links.push(owned(k.edge, from, to))
     }
   }
-  const crossed = [...new Set([...t.relations.values()].flat())].flatMap((edge) => {
+  const crossed: Drawn[] = []
+  for (const edge of new Set([...t.relations.values()].flat())) {
     const from = placed.get(edge.from)
     const to = placed.get(edge.to)
-    return from && to ? [{ edge, from, to }] : []
-  })
-  const all = [...placed.values()]
+    if (from && to) crossed.push(settle(crossing(edge, from, to, last), [...links, ...crossed]))
+  }
+  const beside = crossed.some((c) => c.label.x > last + NODE_WIDTH)
   return {
     nodes: all,
     links,
     crossed,
-    width: Math.max(...all.map((p) => p.x), 0) + NODE_WIDTH + 40,
+    width: last + NODE_WIDTH + (beside ? CROSS_ROOM : 40),
     height: Math.max(row, 1) * ROW + 20,
   }
 }
 
-/** Quebra o nome em até duas linhas para caber no retângulo; o nome inteiro fica na lista. */
-export function lines(label: string, size = 24): string[] {
+/** Quebra o nome para caber no desenho, em até duas linhas ou `max`; o nome inteiro fica na lista. */
+export function lines(label: string, size = 24, max = 2): string[] {
   const words = label.split(/\s+/)
   const out: string[] = []
   let current = ''
@@ -130,7 +212,7 @@ export function lines(label: string, size = 24): string[] {
     }
   }
   if (current) out.push(current)
-  if (out.length <= 2) return out.map((l) => (l.length > size ? `${l.slice(0, size - 1)}…` : l))
-  const second = out.slice(1).join(' ')
-  return [out[0] ?? '', `${second.slice(0, size - 1)}…`]
+  if (out.length <= max) return out.map((l) => (l.length > size ? `${l.slice(0, size - 1)}…` : l))
+  const rest = out.slice(max - 1).join(' ')
+  return [...out.slice(0, max - 1), `${rest.slice(0, size - 1)}…`]
 }

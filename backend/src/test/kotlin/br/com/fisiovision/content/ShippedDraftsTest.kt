@@ -1,6 +1,9 @@
 package br.com.fisiovision.content
 
 import br.com.fisiovision.IntegrationTest
+import br.com.fisiovision.content.diagrams.DiagramDraft
+import br.com.fisiovision.content.diagrams.DiagramImporter
+import br.com.fisiovision.content.diagrams.DiagramService
 import br.com.fisiovision.content.editorial.ContentKind
 import br.com.fisiovision.content.editorial.Draft
 import br.com.fisiovision.content.editorial.EditorialService
@@ -10,6 +13,7 @@ import br.com.fisiovision.content.questions.QuestionImporter
 import br.com.fisiovision.content.questions.QuestionService
 import br.com.fisiovision.content.shipped.ShippedDrafts
 import br.com.fisiovision.platform.FisioVisionProperties
+import br.com.fisiovision.platform.persistence.schema.tables.references.ANATOMY_CONCEPT
 import org.assertj.core.api.Assertions.assertThat
 import org.jooq.DSLContext
 import org.junit.jupiter.api.Test
@@ -21,11 +25,12 @@ import tools.jackson.databind.json.JsonMapper
 import java.nio.file.Files
 import java.nio.file.Path
 
-/** Fichas e questões que vêm com o app: entram uma vez, como rascunho, e o que o dono faz prevalece. */
+/** Fichas, questões e mapas que vêm com o app: entram uma vez, como rascunho, e o que o dono faz prevalece. */
 class ShippedDraftsTest(
     private val editorial: EditorialService,
     private val fichas: EditorialStore,
     private val questions: QuestionService,
+    private val diagrams: DiagramService,
     private val json: JsonMapper,
     private val properties: FisioVisionProperties,
     private val db: DSLContext,
@@ -35,6 +40,7 @@ class ShippedDraftsTest(
         val shipped = ShippedDrafts(db, properties.copy(contentDir = dir, contentDrafts = true), transactions, clock)
         FichaImporter(editorial, shipped, json).run(DefaultApplicationArguments())
         QuestionImporter(questions, shipped, json).run(DefaultApplicationArguments())
+        DiagramImporter(diagrams, shipped, json).run(DefaultApplicationArguments())
     }
 
     private fun write(dir: Path, folder: String, items: List<String>) {
@@ -48,6 +54,13 @@ class ShippedDraftsTest(
     private fun question(id: String) = """
         {"id": "$id", "type": "VERDADEIRO_FALSO", "stem": "DEMO $id", "statementTrue": true, "difficulty": "FACIL",
          "explanation": "porque sim", "refs": [${ref(5)}]}
+    """.trimIndent()
+
+    private fun map(id: String, page: Int = 5) = """
+        {"id": "$id", "title": "DEMO $id",
+         "nodes": [{"id": "a", "label": "conceito A", "group": "CONCEITO"},
+                   {"id": "b", "label": "conceito B", "group": "NERVO", "note": "nota", "refs": [${ref(page)}]}],
+         "edges": [{"from": "a", "to": "b", "label": "inclui", "refs": [${ref(page)}]}]}
     """.trimIndent()
 
     private fun ref(page: Int) = """{"source": "demo-superior", "page": $page}"""
@@ -100,6 +113,26 @@ class ShippedDraftsTest(
     }
 
     @Test
+    fun `mapa entra uma vez, pronto para conferir, e o que o dono fez fica`(@TempDir dir: Path) {
+        val (edited, thrown, broken) = listOf("demo-mapa-um", "demo-mapa-dois", "demo-mapa-tres")
+        write(dir, "mapas", listOf(map(edited), map(thrown), map(broken, page = 9_999)))
+        import(dir)
+
+        val shipped = diagrams.view(edited)!!
+        assertThat(shipped.published).isNull()
+        assertThat(shipped.open!!.problems).isEmpty()
+        assertThat(shipped.open.body.root).isEqualTo("a")
+        assertThat(shipped.open.body.edges.single().refs.single().pageEnd).isEqualTo(5)
+        assertThat(diagrams.view(broken)).`as`("página que não existe").isNull()
+
+        diagrams.edit(edited, DiagramDraft("título do dono", null, null, shipped.open.body), "dono")
+        diagrams.discard(thrown, "dono")
+        import(dir)
+        assertThat(diagrams.view(edited)!!.open!!.title).isEqualTo("título do dono")
+        assertThat(diagrams.view(thrown)).isNull()
+    }
+
+    @Test
     fun `questão sem região aparece no filtro do corpo todo, e só nele`(@TempDir dir: Path) {
         val id = "demo-corpo-todo"
         write(dir, "questoes", listOf(question(id)))
@@ -141,6 +174,19 @@ class ShippedDraftsTest(
                 assertThat(view!!.problems).`as`(id).isEmpty()
                 assertThat(view.body.explanation).`as`(id).isNotBlank()
                 assertThat(view.references).`as`(id).allSatisfy { assertThat(it.sourceId).isIn(sources) }
+            }
+            val known = db.select(ANATOMY_CONCEPT.ID).from(ANATOMY_CONCEPT).fetchSet(ANATOMY_CONCEPT.ID)
+            val maps = items("mapas").map { it["id"].asString() }
+            assertThat(maps).isNotEmpty().doesNotHaveDuplicates().allSatisfy { id ->
+                val view = diagrams.view(id)?.open
+                assertThat(view).`as`("$id não entrou").isNotNull()
+                assertThat(view!!.problems).`as`(id).isEmpty()
+                assertThat(view.body.edges).`as`("$id: toda ligação tem página").allSatisfy {
+                    assertThat(it.refs).`as`("${it.from} → ${it.to}").isNotEmpty()
+                }
+                assertThat(view.body.nodes.mapNotNull { it.conceptId }).`as`(id).isSubsetOf(known)
+                val refs = view.body.nodes.flatMap { it.refs } + view.body.edges.flatMap { it.refs }
+                assertThat(refs.map { it.sourceId }).`as`(id).isSubsetOf(sources)
             }
             // Texto acima do limite seria cortado em silêncio.
             val texts = items("questoes").flatMap { q -> q["choices"].orEmpty().toList() + q }

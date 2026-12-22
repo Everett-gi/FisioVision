@@ -1,0 +1,255 @@
+[
+ {
+  "id": "plexo-partes-do-plexo",
+  "type": "ORDENACAO",
+  "stem": "Ordene as partes do plexo braquial, do pescoço para o braço.",
+  "choices": [
+   {
+    "text": "Raízes",
+    "correct": false
+   },
+   {
+    "text": "Troncos",
+    "correct": false
+   },
+   {
+    "text": "Divisões",
+    "correct": false
+   },
+   {
+    "text": "Fascículos",
+    "correct": false
+   },
+   {
+    "text": "Ramos terminais",
+    "correct": false
+   }
+  ],
+  "explanation": "Na descrição clássica, as raízes de C5 a T1 formam três troncos, seis divisões, três fascículos e cinco ramos principais.",
+  "taxonomyId": "membros-superiores--cintura-escapular",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "plexo-braquial",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "plexo-raizes-do-plexo",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Que raízes formam o plexo braquial na descrição clássica? Responda da primeira à última.",
+  "accepted": [
+   "C5 a T1",
+   "C5-T1",
+   "C5 – T1",
+   "De C5 a T1",
+   "C5, C6, C7, C8 e T1",
+   "C5 C6 C7 C8 T1"
+  ],
+  "explanation": "São as raízes de C5 a T1.",
+  "taxonomyId": "membros-superiores--cintura-escapular",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "plexo-braquial",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "plexo-variacao-do-plexo",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Quase toda pessoa tem o plexo braquial igual ao da descrição clássica.",
+  "statementTrue": false,
+  "explanation": "Estudos em cadáveres acharam variação importante em até 53,5% dos plexos.",
+  "taxonomyId": "membros-superiores--cintura-escapular",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "plexo-braquial",
+    "page": 2
+   },
+   {
+    "source": "plexo-braquial",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "plexo-plexo-prefixado",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que é um plexo braquial prefixado?",
+  "choices": [
+   {
+    "text": "O que recebe contribuição de T2",
+    "correct": false,
+    "explanation": "Esse é o posfixado."
+   },
+   {
+    "text": "O que recebe contribuição de C4",
+    "correct": true,
+    "explanation": "A raiz C4 se junta ao plexo."
+   },
+   {
+    "text": "O que não forma o tronco superior",
+    "correct": false,
+    "explanation": "É outra variação, em que C5 e C6 seguem separadas."
+   },
+   {
+    "text": "O que só tem dois fascículos",
+    "correct": false,
+    "explanation": "É outra variação, com um fascículo grande e um pequeno."
+   }
+  ],
+  "explanation": "A contribuição de uma raiz acima ou abaixo do habitual muda o nome.",
+  "taxonomyId": "membros-superiores--cintura-escapular",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "plexo-braquial",
+    "page": 5
+   },
+   {
+    "source": "plexo-braquial",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "plexo-nervos-do-braco-e-antebraco",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada nervo a um músculo que ele inerva.",
+  "pairs": [
+   {
+    "left": "Axilar",
+    "right": "Deltoide"
+   },
+   {
+    "left": "Musculocutâneo",
+    "right": "Bíceps braquial"
+   },
+   {
+    "left": "Radial",
+    "right": "Tríceps braquial"
+   },
+   {
+    "left": "Mediano",
+    "right": "Pronador redondo"
+   },
+   {
+    "left": "Ulnar",
+    "right": "Flexor ulnar do carpo"
+   }
+  ],
+  "explanation": "São os cinco ramos principais do plexo para o membro superior.",
+  "taxonomyId": "membros-superiores--movimentos-e-biomecanica",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 44
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 49
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 51
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 71
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 72
+   },
+   {
+    "source": "plexo-braquial",
+    "page": 1
+   },
+   {
+    "source": "plexo-braquial",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "plexo-fasciculos-e-ramos",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada nervo ao fascículo do plexo de onde ele sai.",
+  "pairs": [
+   {
+    "left": "Axilar",
+    "right": "Fascículo posterior"
+   },
+   {
+    "left": "Musculocutâneo",
+    "right": "Fascículo lateral"
+   },
+   {
+    "left": "Cutâneo medial do antebraço",
+    "right": "Fascículo medial"
+   }
+  ],
+  "explanation": "O axilar e o musculocutâneo saem cedo, já na parte proximal da axila.",
+  "taxonomyId": "membros-superiores--cintura-escapular",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "plexo-braquial",
+    "page": 8
+   },
+   {
+    "source": "plexo-braquial",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "id": "plexo-referencia-dos-fasciculos",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Os fascículos do plexo braquial ficam em volta de que vaso?",
+  "choices": [
+   {
+    "text": "Veia jugular interna",
+    "correct": false,
+    "explanation": "Ela fica no pescoço, perto dos troncos."
+   },
+   {
+    "text": "Artéria axilar",
+    "correct": true,
+    "explanation": "A posição de cada fascículo é descrita em relação a ela."
+   },
+   {
+    "text": "Artéria radial",
+    "correct": false,
+    "explanation": "Ela é palpada no punho."
+   },
+   {
+    "text": "Artéria carótida",
+    "correct": false,
+    "explanation": "Ela fica no pescoço."
+   }
+  ],
+  "explanation": "No corte transversal, o fascículo lateral costuma ficar acima dela, o medial abaixo e o posterior atrás.",
+  "taxonomyId": "membros-superiores--cintura-escapular",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "plexo-braquial",
+    "page": 4
+   },
+   {
+    "source": "plexo-braquial",
+    "page": 6
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 100
+   }
+  ]
+ }
+]

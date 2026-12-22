@@ -47,14 +47,25 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Pendências
 
-- **Lotes 2 a 9 do conteúdo** (fase 10), na ordem do [mapa aprovado](MAPA_DO_CONTEUDO.md). O lote 1 espera a conferência do dono ([lista](conferencia/lote-1.md)).
-- **Importadores** (fase 10) de simulados, mapas, linhas do tempo, protocolos e vídeos, com `ShippedDrafts`, como os de fichas e questões.
+- **Lotes 3 a 9 do conteúdo** (fase 10), na ordem do [mapa aprovado](MAPA_DO_CONTEUDO.md). Os lotes [1](conferencia/lote-1.md) e [2](conferencia/lote-2.md) esperam a conferência do dono.
+- **Simulados** de fundamentos e do membro superior (fase 10): vêm no lote 3, com o importador de simulados.
+- **Importadores** (fase 10) de simulados, linhas do tempo, protocolos e vídeos, com `ShippedDrafts`, como os de fichas, questões e mapas.
 - **Limpar o banco no ar** (fase 10): o dono atualiza e apaga as fontes fechadas pela tela ([passos](COMPUTADOR.md)).
 - **Trocar o nome visível** de FisioVision para fisionation (fase 11).
 - **Telas do plano pago** e do "adiantar" (fase 11). O backend está pronto ([ADR-0014](adr/0014-planos.md)).
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 21/12/2026, fase 10, lote 2: cotovelo, antebraço, mão e plexo braquial
+
+Entrou: 38 fichas (28 músculos do antebraço e da mão e 10 ossos), 49 questões e 5 mapas mentais: dois de fundamentos, um do ombro, um do cotovelo aos dedos e um do plexo braquial. Com o lote 1, o membro superior fica com 82 questões. Uma fonte nova, o artigo do plexo braquial (CC BY 3.0). Tudo é rascunho até o dono publicar. O que conferir, página por página, está em [conferencia/lote-2.md](conferencia/lote-2.md).
+
+Feito no app: `content/mapas` entra sozinho quando o app sobe, com as mesmas regras das fichas e das questões. Nos mapas que vêm com o app, toda ligação tem página, mesmo as da hierarquia, que na tela podem ficar sem. O teste do conteúdo recusa mapa que não esteja pronto para publicar.
+
+No desenho do mapa, o nome da ligação ficava atrás das caixas quando era comprido, e a relação cruzada na mesma coluna passava por trás delas. Agora o vão entre as colunas é maior, o nome quebra em linhas e a relação cruzada passa pela direita. Medido nos cinco mapas: nenhum nome encosta em caixa ou em outro nome.
+
+Conferido na fonte: treze pontos em que as fontes erram, discordam ou não dizem, listados na conferência. O que nenhuma fonte diz ficou de fora: de que nervo saem os interósseos, e de que fascículo saem o radial, o mediano e o ulnar.
 
 ### 21/12/2026, fase 10, lote 1: fundamentos e ombro
 

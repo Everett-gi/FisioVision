@@ -1,0 +1,2881 @@
+[
+ {
+  "id": "membro-superior-ombro",
+  "title": "Cintura escapular e ombro: quem move o quê",
+  "description": "Os músculos agrupados pelo que movem. A nota de cada um traz a ação e o nervo.",
+  "taxonomyId": "membros-superiores--ombro",
+  "nodes": [
+   {
+    "id": "raiz",
+    "label": "Cintura escapular e ombro",
+    "group": "CONCEITO"
+   },
+   {
+    "id": "ossos",
+    "label": "Ossos",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "clavicula",
+    "label": "Clavícula",
+    "group": "ESTRUTURA",
+    "note": "É palpável de ponta a ponta.",
+    "conceptId": "skeleton--clavicle",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 39
+     }
+    ]
+   },
+   {
+    "id": "escapula",
+    "label": "Escápula",
+    "group": "ESTRUTURA",
+    "note": "Pontos de palpação: espinha, acrômio, processo coracoide, ângulos e bordas.",
+    "conceptId": "skeleton--scapula",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 34,
+      "to": 37
+     }
+    ]
+   },
+   {
+    "id": "umero",
+    "label": "Úmero",
+    "group": "ESTRUTURA",
+    "note": "Pontos de palpação: tubérculos maior e menor, sulco entre eles e tuberosidade do deltoide.",
+    "conceptId": "skeleton--humerus",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 38
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 39
+     }
+    ]
+   },
+   {
+    "id": "escapulares",
+    "label": "Movem a escápula",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "trapezio",
+    "label": "Trapézio",
+    "group": "ESTRUTURA",
+    "note": "Fibras superiores: elevam a escápula e inclinam o pescoço para o lado. Fibras médias: retraem a escápula. Fibras inferiores: deprimem a escápula. Nervo acessório (XI par craniano).",
+    "conceptId": "muscles--trapezio",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 43
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 224
+     }
+    ]
+   },
+   {
+    "id": "levantador",
+    "label": "Levantador da escápula",
+    "group": "ESTRUTURA",
+    "note": "Eleva a escápula e a roda para baixo. Nervo dorsal da escápula.",
+    "conceptId": "muscles--levantador-da-escapula",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     }
+    ]
+   },
+   {
+    "id": "romboide-maior",
+    "label": "Romboide maior",
+    "group": "ESTRUTURA",
+    "note": "Retrai a escápula e a roda para baixo. Nervo dorsal da escápula.",
+    "conceptId": "muscles--romboide-maior",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "romboide-menor",
+    "label": "Romboide menor",
+    "group": "ESTRUTURA",
+    "note": "Retrai a escápula e a roda para baixo. Nervo dorsal da escápula.",
+    "conceptId": "muscles--romboide-menor",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "serratil",
+    "label": "Serrátil anterior",
+    "group": "ESTRUTURA",
+    "note": "Protrai a escápula e a roda para cima. Nervo torácico longo.",
+    "conceptId": "muscles--serratil-anterior",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     }
+    ]
+   },
+   {
+    "id": "peitoral-menor",
+    "label": "Peitoral menor",
+    "group": "ESTRUTURA",
+    "note": "Deprime e protrai a escápula e a roda para baixo. Nervo peitoral medial.",
+    "conceptId": "muscles--peitoral-menor",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     }
+    ]
+   },
+   {
+    "id": "manguito",
+    "label": "Manguito rotador",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "supraespinal",
+    "label": "Supraespinal",
+    "group": "ESTRUTURA",
+    "note": "Abduz o ombro. Nervo supraescapular.",
+    "conceptId": "muscles--supraespinal",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "infraespinal",
+    "label": "Infraespinal",
+    "group": "ESTRUTURA",
+    "note": "Roda lateralmente o ombro. Nervo supraescapular.",
+    "conceptId": "muscles--infraespinal",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "redondo-menor",
+    "label": "Redondo menor",
+    "group": "ESTRUTURA",
+    "note": "Roda lateralmente o ombro. Nervo axilar.",
+    "conceptId": "muscles--redondo-menor",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "subescapular",
+    "label": "Subescapular",
+    "group": "ESTRUTURA",
+    "note": "Roda medialmente o ombro. Nervos subescapulares superior e inferior.",
+    "conceptId": "muscles--subescapular",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "braco",
+    "label": "Movem o braço",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "deltoide",
+    "label": "Deltoide",
+    "group": "ESTRUTURA",
+    "note": "Fibras anteriores: flexionam e rodam medialmente o ombro. Fibras médias: abduzem. Fibras posteriores: estendem e rodam lateralmente. Nervo axilar.",
+    "conceptId": "muscles--deltoide",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 44
+     }
+    ]
+   },
+   {
+    "id": "peitoral-maior",
+    "label": "Peitoral maior",
+    "group": "ESTRUTURA",
+    "note": "Aduz, flexiona e roda medialmente o ombro; protrai a escápula. Nervos peitorais lateral e medial.",
+    "conceptId": "muscles--peitoral-maior",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     }
+    ]
+   },
+   {
+    "id": "latissimo",
+    "label": "Latíssimo do dorso",
+    "group": "ESTRUTURA",
+    "note": "Estende, aduz e roda medialmente o ombro. Nervo toracodorsal.",
+    "conceptId": "muscles--latissimo-do-dorso",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 43
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "redondo-maior",
+    "label": "Redondo maior",
+    "group": "ESTRUTURA",
+    "note": "Roda medialmente e aduz o ombro. Nervo subescapular inferior.",
+    "conceptId": "muscles--teres-major-muscle",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     }
+    ]
+   },
+   {
+    "id": "coracobraquial",
+    "label": "Coracobraquial",
+    "group": "ESTRUTURA",
+    "note": "Flexiona e aduz o ombro. Nervo musculocutâneo.",
+    "conceptId": "muscles--coracobrachialis-muscle",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 50
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "cotovelo",
+    "label": "Cruzam ombro e cotovelo",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "biceps",
+    "label": "Bíceps braquial",
+    "group": "ESTRUTURA",
+    "note": "Flexiona o cotovelo, supina o antebraço e flexiona o ombro. Nervo musculocutâneo.",
+    "conceptId": "muscles--biceps-braquial",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     }
+    ]
+   },
+   {
+    "id": "triceps",
+    "label": "Tríceps braquial",
+    "group": "ESTRUTURA",
+    "note": "Estende o cotovelo e o ombro. Nervo radial.",
+    "conceptId": "muscles--triceps-braquial",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 51
+     }
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "from": "raiz",
+    "to": "ossos",
+    "label": "tem três",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 34
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 38
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 39
+     }
+    ]
+   },
+   {
+    "from": "ossos",
+    "to": "clavicula",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 39
+     }
+    ]
+   },
+   {
+    "from": "ossos",
+    "to": "escapula",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 34
+     }
+    ]
+   },
+   {
+    "from": "ossos",
+    "to": "umero",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 38
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "escapulares",
+    "label": "tem músculos que",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 43
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     }
+    ]
+   },
+   {
+    "from": "escapulares",
+    "to": "trapezio",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 43
+     }
+    ]
+   },
+   {
+    "from": "escapulares",
+    "to": "levantador",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     }
+    ]
+   },
+   {
+    "from": "escapulares",
+    "to": "romboide-maior",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     }
+    ]
+   },
+   {
+    "from": "escapulares",
+    "to": "romboide-menor",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     }
+    ]
+   },
+   {
+    "from": "escapulares",
+    "to": "serratil",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     }
+    ]
+   },
+   {
+    "from": "escapulares",
+    "to": "peitoral-menor",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "manguito",
+    "label": "tem o",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "manguito",
+    "to": "supraespinal",
+    "label": "é formado por",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "manguito",
+    "to": "infraespinal",
+    "label": "é formado por",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "manguito",
+    "to": "redondo-menor",
+    "label": "é formado por",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "manguito",
+    "to": "subescapular",
+    "label": "é formado por",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "braco",
+    "label": "tem músculos que",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 43
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 44
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 50
+     }
+    ]
+   },
+   {
+    "from": "braco",
+    "to": "deltoide",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 44
+     }
+    ]
+   },
+   {
+    "from": "braco",
+    "to": "peitoral-maior",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     }
+    ]
+   },
+   {
+    "from": "braco",
+    "to": "latissimo",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 43
+     }
+    ]
+   },
+   {
+    "from": "braco",
+    "to": "redondo-maior",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     }
+    ]
+   },
+   {
+    "from": "braco",
+    "to": "coracobraquial",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 50
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "cotovelo",
+    "label": "tem músculos que",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 51
+     }
+    ]
+   },
+   {
+    "from": "cotovelo",
+    "to": "biceps",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     }
+    ]
+   },
+   {
+    "from": "cotovelo",
+    "to": "triceps",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 51
+     }
+    ]
+   },
+   {
+    "from": "serratil",
+    "to": "romboide-maior",
+    "label": "move a escápula no sentido contrário ao do",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     }
+    ]
+   },
+   {
+    "from": "subescapular",
+    "to": "infraespinal",
+    "label": "roda o ombro no sentido contrário ao do",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     }
+    ]
+   },
+   {
+    "from": "triceps",
+    "to": "biceps",
+    "label": "move o ombro e o cotovelo no sentido contrário ao do",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 51
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "membro-superior-antebraco-e-mao",
+  "title": "Do cotovelo aos dedos: que músculo faz cada movimento",
+  "description": "Cada articulação com os músculos que a movem. A nota de cada um traz a ação e o nervo.",
+  "taxonomyId": "membros-superiores--movimentos-e-biomecanica",
+  "nodes": [
+   {
+    "id": "raiz",
+    "label": "Do cotovelo aos dedos",
+    "group": "CONCEITO"
+   },
+   {
+    "id": "cotovelo",
+    "label": "Cotovelo",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "cot-flexao",
+    "label": "Flexão",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "biceps",
+    "label": "Bíceps braquial",
+    "group": "ESTRUTURA",
+    "note": "Flexiona o cotovelo, supina o antebraço e flexiona o ombro. Nervo musculocutâneo.",
+    "conceptId": "muscles--biceps-braquial",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     }
+    ]
+   },
+   {
+    "id": "braquial",
+    "label": "Braquial",
+    "group": "ESTRUTURA",
+    "note": "Flexiona o cotovelo. Nervo musculocutâneo.",
+    "conceptId": "muscles--braquial",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 50
+     }
+    ]
+   },
+   {
+    "id": "braquiorradial",
+    "label": "Braquiorradial",
+    "group": "ESTRUTURA",
+    "note": "Flexiona o cotovelo. Nervo radial.",
+    "conceptId": "muscles--brachioradialis-muscle",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "cot-extensao",
+    "label": "Extensão",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "triceps",
+    "label": "Tríceps braquial",
+    "group": "ESTRUTURA",
+    "note": "Estende o cotovelo e o ombro. Nervo radial.",
+    "conceptId": "muscles--triceps-braquial",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 51
+     }
+    ]
+   },
+   {
+    "id": "anconeo",
+    "label": "Ancôneo",
+    "group": "ESTRUTURA",
+    "note": "Ajuda a estender o cotovelo.",
+    "conceptId": "muscles--anconeus-muscle",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "antebraco",
+    "label": "Antebraço",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "supinacao",
+    "label": "Supinação",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "supinador",
+    "label": "Supinador",
+    "group": "ESTRUTURA",
+    "note": "Supina o antebraço. Ramo profundo do nervo radial.",
+    "conceptId": "muscles--supinador",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "pronacao",
+    "label": "Pronação",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "pronador-redondo",
+    "label": "Pronador redondo",
+    "group": "ESTRUTURA",
+    "note": "Prona o antebraço. Nervo mediano.",
+    "conceptId": "muscles--pronador-redondo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "pronador-quadrado",
+    "label": "Pronador quadrado",
+    "group": "ESTRUTURA",
+    "note": "Prona o antebraço. Nervo interósseo anterior.",
+    "conceptId": "muscles--pronator-quadratus",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 75
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "punho",
+    "label": "Punho",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "pun-flexao",
+    "label": "Flexão",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "flexor-radial",
+    "label": "Flexor radial do carpo",
+    "group": "ESTRUTURA",
+    "note": "Flexiona o punho e faz o desvio radial. Nervo mediano.",
+    "conceptId": "muscles--flexor-radial-do-carpo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     }
+    ]
+   },
+   {
+    "id": "palmar-longo",
+    "label": "Palmar longo",
+    "group": "ESTRUTURA",
+    "note": "Flexiona o punho. Nervo mediano.",
+    "conceptId": "muscles--palmaris-longus-muscle",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     }
+    ]
+   },
+   {
+    "id": "flexor-ulnar",
+    "label": "Flexor ulnar do carpo",
+    "group": "ESTRUTURA",
+    "note": "Flexiona o punho e faz o desvio ulnar. Nervo ulnar.",
+    "conceptId": "muscles--flexor-ulnar-do-carpo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     }
+    ]
+   },
+   {
+    "id": "pun-extensao",
+    "label": "Extensão",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "extensor-radial-longo",
+    "label": "Extensor radial longo do carpo",
+    "group": "ESTRUTURA",
+    "note": "Estende o punho e faz o desvio radial. Nervo radial.",
+    "conceptId": "muscles--extensor-radial-longo-do-carpo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "extensor-radial-curto",
+    "label": "Extensor radial curto do carpo",
+    "group": "ESTRUTURA",
+    "note": "Estende o punho e faz o desvio radial. Ramo profundo do nervo radial.",
+    "conceptId": "muscles--extensor-radial-curto-do-carpo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "extensor-ulnar",
+    "label": "Extensor ulnar do carpo",
+    "group": "ESTRUTURA",
+    "note": "Estende o punho e faz o desvio ulnar. Ramo profundo do nervo radial.",
+    "conceptId": "muscles--extensor-ulnar-do-carpo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "dedos",
+    "label": "Dedos 2 a 5",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "ded-distal",
+    "label": "Flexão da interfalângica distal",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "flexor-profundo",
+    "label": "Flexor profundo dos dedos",
+    "group": "ESTRUTURA",
+    "note": "Flexiona as articulações interfalângicas distais dos dedos 2 a 5. Metade medial: nervo ulnar. Metade lateral: nervo interósseo anterior.",
+    "conceptId": "muscles--flexor-digitorum-profundus",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "ded-proximal",
+    "label": "Flexão da interfalângica proximal",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "flexor-superficial",
+    "label": "Flexor superficial dos dedos",
+    "group": "ESTRUTURA",
+    "note": "Flexiona as articulações interfalângicas proximais dos dedos 2 a 5. Nervo mediano.",
+    "conceptId": "muscles--flexor-superficial-dos-dedos",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "ded-base",
+    "label": "Flexão da metacarpofalângica",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "lumbricais",
+    "label": "Lumbricais",
+    "group": "ESTRUTURA",
+    "note": "Flexionam as metacarpofalângicas e estendem as interfalângicas. Primeiro e segundo: nervo mediano. Terceiro e quarto: ramo profundo do nervo ulnar.",
+    "conceptId": "muscles--lumbrical-muscles-of-hand",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     }
+    ]
+   },
+   {
+    "id": "ded-extensao",
+    "label": "Extensão",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "extensor-dos-dedos",
+    "label": "Extensor dos dedos",
+    "group": "ESTRUTURA",
+    "note": "Estende o punho e os dedos. Nervo interósseo posterior.",
+    "conceptId": "muscles--extensor-dos-dedos",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     }
+    ]
+   },
+   {
+    "id": "extensor-do-indicador",
+    "label": "Extensor do indicador",
+    "group": "ESTRUTURA",
+    "note": "Estende o indicador.",
+    "conceptId": "muscles--extensor-indicis",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "extensor-do-minimo",
+    "label": "Extensor do dedo mínimo",
+    "group": "ESTRUTURA",
+    "note": "Estende o punho e o dedo mínimo. Nervo interósseo posterior.",
+    "conceptId": "muscles--extensor-digiti-minimi",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     }
+    ]
+   },
+   {
+    "id": "ded-abrir",
+    "label": "Abdução (abrir)",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "interosseos-dorsais",
+    "label": "Interósseos dorsais",
+    "group": "ESTRUTURA",
+    "note": "Abduzem os dedos. Ramo profundo do nervo ulnar.",
+    "conceptId": "muscles--dorsal-interossei-muscles-of-hand",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "id": "abdutor-do-minimo",
+    "label": "Abdutor do dedo mínimo",
+    "group": "ESTRUTURA",
+    "note": "Abduz o dedo mínimo. Ramo profundo do nervo ulnar.",
+    "conceptId": "muscles--abductor-digiti-minimi-of-hand",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "id": "ded-fechar",
+    "label": "Adução (fechar)",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "interosseos-palmares",
+    "label": "Interósseos palmares",
+    "group": "ESTRUTURA",
+    "note": "Aduzem os dedos. Ramo profundo do nervo ulnar.",
+    "conceptId": "muscles--palmar-interossei-muscles",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "id": "polegar",
+    "label": "Polegar",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "pol-flexao",
+    "label": "Flexão",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "flexor-longo-polegar",
+    "label": "Flexor longo do polegar",
+    "group": "ESTRUTURA",
+    "note": "Flexiona o polegar. Nervo interósseo anterior.",
+    "conceptId": "muscles--flexor-longo-do-polegar",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "flexor-curto-polegar",
+    "label": "Flexor curto do polegar",
+    "group": "ESTRUTURA",
+    "note": "Flexiona a metacarpofalângica do polegar. Ramo recorrente do nervo mediano.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     }
+    ]
+   },
+   {
+    "id": "pol-extensao",
+    "label": "Extensão",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "extensor-longo-polegar",
+    "label": "Extensor longo do polegar",
+    "group": "ESTRUTURA",
+    "note": "Estende o polegar. Nervo interósseo posterior.",
+    "conceptId": "muscles--extensor-pollicis-longus",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "extensor-curto-polegar",
+    "label": "Extensor curto do polegar",
+    "group": "ESTRUTURA",
+    "note": "Estende o polegar. Nervo interósseo posterior.",
+    "conceptId": "muscles--extensor-pollicis-brevis",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "pol-abducao",
+    "label": "Abdução",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "abdutor-longo-polegar",
+    "label": "Abdutor longo do polegar",
+    "group": "ESTRUTURA",
+    "note": "Abduz e estende o polegar. Nervo interósseo posterior.",
+    "conceptId": "muscles--abductor-pollicis-longus",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 93
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "abdutor-curto-polegar",
+    "label": "Abdutor curto do polegar",
+    "group": "ESTRUTURA",
+    "note": "Abduz o polegar. Ramo recorrente do nervo mediano.",
+    "conceptId": "muscles--abductor-pollicis-brevis",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "pol-aducao",
+    "label": "Adução",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "adutor-polegar",
+    "label": "Adutor do polegar",
+    "group": "ESTRUTURA",
+    "note": "Aduz o polegar. Ramo profundo do nervo ulnar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     }
+    ]
+   },
+   {
+    "id": "pol-oposicao",
+    "label": "Oposição",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "oponente-polegar",
+    "label": "Oponente do polegar",
+    "group": "ESTRUTURA",
+    "note": "Faz a oposição do polegar. Ramo recorrente do nervo mediano.",
+    "conceptId": "muscles--opponens-pollicis-muscle",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "oponente-minimo",
+    "label": "Oponente do dedo mínimo",
+    "group": "ESTRUTURA",
+    "note": "Faz a oposição do dedo mínimo. Ramo profundo do nervo ulnar.",
+    "conceptId": "muscles--opponens-digiti-minimi-muscle-of-hand",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 13
+     }
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "from": "raiz",
+    "to": "cotovelo",
+    "label": "começa no",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 78
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 8
+     }
+    ]
+   },
+   {
+    "from": "cotovelo",
+    "to": "cot-flexao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 8
+     }
+    ]
+   },
+   {
+    "from": "cot-flexao",
+    "to": "biceps",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 8
+     }
+    ]
+   },
+   {
+    "from": "cot-flexao",
+    "to": "braquial",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 50
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 8
+     }
+    ]
+   },
+   {
+    "from": "cot-flexao",
+    "to": "braquiorradial",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 8
+     }
+    ]
+   },
+   {
+    "from": "cotovelo",
+    "to": "cot-extensao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 8
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "cot-extensao",
+    "to": "triceps",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 51
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "cot-extensao",
+    "to": "anconeo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "antebraco",
+    "label": "passa pelo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 79
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "antebraco",
+    "to": "supinacao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 79
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "supinacao",
+    "to": "supinador",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "antebraco",
+    "to": "pronacao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 79
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "pronacao",
+    "to": "pronador-redondo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "pronacao",
+    "to": "pronador-quadrado",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 75
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "punho",
+    "label": "passa pelo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 100
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 101
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 10
+     }
+    ]
+   },
+   {
+    "from": "punho",
+    "to": "pun-flexao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 100
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 10
+     }
+    ]
+   },
+   {
+    "from": "pun-flexao",
+    "to": "flexor-radial",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 10
+     }
+    ]
+   },
+   {
+    "from": "pun-flexao",
+    "to": "palmar-longo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     }
+    ]
+   },
+   {
+    "from": "pun-flexao",
+    "to": "flexor-ulnar",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 10
+     }
+    ]
+   },
+   {
+    "from": "punho",
+    "to": "pun-extensao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 100
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 10
+     }
+    ]
+   },
+   {
+    "from": "pun-extensao",
+    "to": "extensor-radial-longo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 10
+     }
+    ]
+   },
+   {
+    "from": "pun-extensao",
+    "to": "extensor-radial-curto",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 10
+     }
+    ]
+   },
+   {
+    "from": "pun-extensao",
+    "to": "extensor-ulnar",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 10
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "dedos",
+    "label": "chega aos",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 102
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 10,
+      "to": 12
+     }
+    ]
+   },
+   {
+    "from": "dedos",
+    "to": "ded-distal",
+    "label": "fazem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 102
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "ded-distal",
+    "to": "flexor-profundo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "dedos",
+    "to": "ded-proximal",
+    "label": "fazem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 102
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "ded-proximal",
+    "to": "flexor-superficial",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "dedos",
+    "to": "ded-base",
+    "label": "fazem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 102
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 10
+     }
+    ]
+   },
+   {
+    "from": "ded-base",
+    "to": "lumbricais",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 10
+     }
+    ]
+   },
+   {
+    "from": "dedos",
+    "to": "ded-extensao",
+    "label": "fazem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 102
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "ded-extensao",
+    "to": "extensor-dos-dedos",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "ded-extensao",
+    "to": "extensor-do-indicador",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "ded-extensao",
+    "to": "extensor-do-minimo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "dedos",
+    "to": "ded-abrir",
+    "label": "fazem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 102
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "from": "ded-abrir",
+    "to": "interosseos-dorsais",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "from": "ded-abrir",
+    "to": "abdutor-do-minimo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "from": "dedos",
+    "to": "ded-fechar",
+    "label": "fazem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 102
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "from": "ded-fechar",
+    "to": "interosseos-palmares",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "polegar",
+    "label": "chega ao",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 93,
+      "to": 95
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12,
+      "to": 13
+     }
+    ]
+   },
+   {
+    "from": "polegar",
+    "to": "pol-flexao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "from": "pol-flexao",
+    "to": "flexor-longo-polegar",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "from": "pol-flexao",
+    "to": "flexor-curto-polegar",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "from": "polegar",
+    "to": "pol-extensao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "from": "pol-extensao",
+    "to": "extensor-longo-polegar",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "from": "pol-extensao",
+    "to": "extensor-curto-polegar",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 93,
+      "to": 94
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "from": "polegar",
+    "to": "pol-abducao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "from": "pol-abducao",
+    "to": "abdutor-longo-polegar",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 93
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "from": "pol-abducao",
+    "to": "abdutor-curto-polegar",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "from": "polegar",
+    "to": "pol-aducao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "from": "pol-aducao",
+    "to": "adutor-polegar",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     }
+    ]
+   },
+   {
+    "from": "polegar",
+    "to": "pol-oposicao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "from": "pol-oposicao",
+    "to": "oponente-polegar",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "from": "pol-oposicao",
+    "to": "oponente-minimo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "from": "biceps",
+    "to": "supinacao",
+    "label": "também faz a",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "extensor-dos-dedos",
+    "to": "pun-extensao",
+    "label": "também faz a",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     }
+    ]
+   },
+   {
+    "from": "interosseos-dorsais",
+    "to": "ded-base",
+    "label": "é testado também na",
+    "tree": false,
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 10
+     }
+    ]
+   },
+   {
+    "from": "lumbricais",
+    "to": "ded-extensao",
+    "label": "fazem, nas interfalângicas, a",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "membro-superior-plexo-braquial",
+  "title": "Plexo braquial: das raízes aos músculos",
+  "description": "O caminho do plexo na descrição clássica, os cinco nervos principais e os pontos em que o nervo é comprimido.",
+  "taxonomyId": "membros-superiores--cintura-escapular",
+  "nodes": [
+   {
+    "id": "raiz",
+    "label": "Plexo braquial",
+    "group": "NERVO",
+    "note": "A descrição clássica é uma simplificação: até 53,5% dos plexos estudados em cadáveres tinham variação importante.",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "id": "raizes",
+    "label": "Raízes de C5 a T1",
+    "group": "NERVO"
+   },
+   {
+    "id": "troncos",
+    "label": "Três troncos",
+    "group": "NERVO"
+   },
+   {
+    "id": "divisoes",
+    "label": "Seis divisões",
+    "group": "NERVO"
+   },
+   {
+    "id": "fasciculos",
+    "label": "Três fascículos",
+    "group": "NERVO",
+    "note": "Ficam em volta da artéria axilar.",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 6
+     }
+    ]
+   },
+   {
+    "id": "posterior",
+    "label": "Fascículo posterior",
+    "group": "NERVO",
+    "note": "Costuma ficar atrás da artéria axilar.",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 6
+     }
+    ]
+   },
+   {
+    "id": "lateral",
+    "label": "Fascículo lateral",
+    "group": "NERVO",
+    "note": "No corte transversal, costuma ficar acima da artéria axilar.",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 6
+     }
+    ]
+   },
+   {
+    "id": "medial",
+    "label": "Fascículo medial",
+    "group": "NERVO",
+    "note": "No corte transversal, costuma ficar abaixo da artéria axilar.",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 6
+     }
+    ]
+   },
+   {
+    "id": "ramos",
+    "label": "Cinco nervos principais",
+    "group": "NERVO"
+   },
+   {
+    "id": "axilar",
+    "label": "Nervo axilar",
+    "group": "NERVO"
+   },
+   {
+    "id": "axilar-musculos",
+    "label": "Deltoide e redondo menor",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "musculocutaneo",
+    "label": "Nervo musculocutâneo",
+    "group": "NERVO"
+   },
+   {
+    "id": "musculocutaneo-musculos",
+    "label": "Bíceps, braquial e coracobraquial",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "radial",
+    "label": "Nervo radial",
+    "group": "NERVO"
+   },
+   {
+    "id": "radial-musculos",
+    "label": "Tríceps e extensores do punho",
+    "group": "ESTRUTURA",
+    "note": "Também o braquiorradial e o supinador. Parte deles recebe o ramo profundo do nervo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 51
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     }
+    ]
+   },
+   {
+    "id": "mediano",
+    "label": "Nervo mediano",
+    "group": "NERVO"
+   },
+   {
+    "id": "mediano-musculos",
+    "label": "Flexores do antebraço e base do polegar",
+    "group": "ESTRUTURA",
+    "note": "Pronador redondo, flexor radial do carpo, palmar longo, flexor superficial dos dedos, abdutor curto, flexor curto e oponente do polegar, e os dois primeiros lumbricais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     }
+    ]
+   },
+   {
+    "id": "ulnar",
+    "label": "Nervo ulnar",
+    "group": "NERVO"
+   },
+   {
+    "id": "ulnar-musculos",
+    "label": "Flexor ulnar do carpo e músculos da mão",
+    "group": "ESTRUTURA",
+    "note": "Flexor ulnar do carpo, metade medial do flexor profundo dos dedos, adutor do polegar, músculos da eminência hipotenar, interósseos e os dois últimos lumbricais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     }
+    ]
+   },
+   {
+    "id": "compressoes",
+    "label": "Pontos de compressão",
+    "group": "AVALIACAO"
+   },
+   {
+    "id": "tunel-cubital",
+    "label": "Túnel cubital",
+    "group": "AVALIACAO",
+    "note": "Fica entre o olécrano e o epicôndilo medial. Pode causar fraqueza, dormência e formigamento.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 80
+     }
+    ]
+   },
+   {
+    "id": "tunel-do-carpo",
+    "label": "Túnel do carpo",
+    "group": "AVALIACAO",
+    "note": "Tendões inflamados ocupam espaço e comprimem o nervo. Pode causar dormência e fraqueza.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 103
+     }
+    ]
+   },
+   {
+    "id": "base-da-palma",
+    "label": "Junto à eminência hipotenar",
+    "group": "AVALIACAO",
+    "note": "A pressão prolongada nessa área pode causar dormência, formigamento e fraqueza.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 104
+     }
+    ]
+   },
+   {
+    "id": "variacoes",
+    "label": "Variações",
+    "group": "CONCEITO"
+   },
+   {
+    "id": "prefixado",
+    "label": "Plexo prefixado",
+    "group": "CONCEITO",
+    "note": "A raiz C4 se junta ao plexo.",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 5
+     }
+    ]
+   },
+   {
+    "id": "posfixado",
+    "label": "Plexo posfixado",
+    "group": "CONCEITO",
+    "note": "A raiz T2 contribui para o plexo.",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 5
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 7
+     }
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "from": "raiz",
+    "to": "raizes",
+    "label": "começa nas",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "from": "raizes",
+    "to": "troncos",
+    "label": "juntam-se em",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "from": "troncos",
+    "to": "divisoes",
+    "label": "separam-se em",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "from": "divisoes",
+    "to": "fasciculos",
+    "label": "juntam-se em",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "from": "fasciculos",
+    "to": "posterior",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 6
+     }
+    ]
+   },
+   {
+    "from": "fasciculos",
+    "to": "lateral",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 6
+     }
+    ]
+   },
+   {
+    "from": "fasciculos",
+    "to": "medial",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 6
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "ramos",
+    "label": "termina em",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 1
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "from": "ramos",
+    "to": "axilar",
+    "label": "são",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 1
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "from": "axilar",
+    "to": "axilar-musculos",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 44
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     }
+    ]
+   },
+   {
+    "from": "ramos",
+    "to": "musculocutaneo",
+    "label": "são",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 1
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "from": "musculocutaneo",
+    "to": "musculocutaneo-musculos",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 50
+     }
+    ]
+   },
+   {
+    "from": "ramos",
+    "to": "radial",
+    "label": "são",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 1
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "from": "radial",
+    "to": "radial-musculos",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 51
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     }
+    ]
+   },
+   {
+    "from": "ramos",
+    "to": "mediano",
+    "label": "são",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 1
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "from": "mediano",
+    "to": "mediano-musculos",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     }
+    ]
+   },
+   {
+    "from": "ramos",
+    "to": "ulnar",
+    "label": "são",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 1
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "from": "ulnar",
+    "to": "ulnar-musculos",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "compressoes",
+    "label": "tem ramos que passam por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 80
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 103
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 104
+     }
+    ]
+   },
+   {
+    "from": "compressoes",
+    "to": "tunel-cubital",
+    "label": "no cotovelo, é o",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 80
+     }
+    ]
+   },
+   {
+    "from": "compressoes",
+    "to": "tunel-do-carpo",
+    "label": "no punho, é o",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 103
+     }
+    ]
+   },
+   {
+    "from": "compressoes",
+    "to": "base-da-palma",
+    "label": "na palma, é",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 104
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "variacoes",
+    "label": "pode ter",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 2
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 5
+     }
+    ]
+   },
+   {
+    "from": "variacoes",
+    "to": "prefixado",
+    "label": "incluem o",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 5
+     }
+    ]
+   },
+   {
+    "from": "variacoes",
+    "to": "posfixado",
+    "label": "incluem o",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 5
+     }
+    ]
+   },
+   {
+    "from": "posterior",
+    "to": "axilar",
+    "label": "dá origem ao",
+    "tree": false,
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 8
+     }
+    ]
+   },
+   {
+    "from": "lateral",
+    "to": "musculocutaneo",
+    "label": "dá origem ao",
+    "tree": false,
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 8
+     }
+    ]
+   },
+   {
+    "from": "tunel-cubital",
+    "to": "ulnar",
+    "label": "é onde se comprime o",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 80
+     }
+    ]
+   },
+   {
+    "from": "tunel-do-carpo",
+    "to": "mediano",
+    "label": "é onde se comprime o",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 103
+     }
+    ]
+   },
+   {
+    "from": "base-da-palma",
+    "to": "ulnar",
+    "label": "é onde se comprime o",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 104
+     }
+    ]
+   }
+  ]
+ }
+]
