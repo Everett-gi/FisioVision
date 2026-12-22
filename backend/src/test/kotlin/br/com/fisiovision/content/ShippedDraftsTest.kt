@@ -3,7 +3,9 @@ package br.com.fisiovision.content
 import br.com.fisiovision.IntegrationTest
 import br.com.fisiovision.content.diagrams.DiagramDraft
 import br.com.fisiovision.content.diagrams.DiagramImporter
+import br.com.fisiovision.content.diagrams.DiagramKind
 import br.com.fisiovision.content.diagrams.DiagramService
+import br.com.fisiovision.content.diagrams.TimelineUnit
 import br.com.fisiovision.content.editorial.ContentKind
 import br.com.fisiovision.content.editorial.Draft
 import br.com.fisiovision.content.editorial.EditorialService
@@ -29,7 +31,7 @@ import tools.jackson.databind.json.JsonMapper
 import java.nio.file.Files
 import java.nio.file.Path
 
-/** Fichas, questões, mapas e simulados que vêm com o app: entram uma vez, como rascunho, e o que o dono faz prevalece. */
+/** Fichas, questões, mapas, linhas do tempo e simulados que vêm com o app: entram uma vez, como rascunho, e o que o dono faz prevalece. */
 class ShippedDraftsTest(
     private val editorial: EditorialService,
     private val fichas: EditorialStore,
@@ -67,6 +69,13 @@ class ShippedDraftsTest(
          "nodes": [{"id": "a", "label": "conceito A", "group": "CONCEITO"},
                    {"id": "b", "label": "conceito B", "group": "NERVO", "note": "nota", "refs": [${ref(page)}]}],
          "edges": [{"from": "a", "to": "b", "label": "inclui", "refs": [${ref(page)}]}]}
+    """.trimIndent()
+
+    private fun timeline(id: String, page: Int = 5) = """
+        {"id": "$id", "title": "DEMO $id", "unit": "SEMANA", "since": "dia da cirurgia",
+         "events": [{"start": 2, "end": 6, "title": "fase dois", "refs": [${ref(page)}]},
+                    {"start": 0, "end": 2, "title": "fase um", "label": "primeiras duas semanas", "group": "proteção",
+                     "description": "o que acontece", "milestone": true, "refs": [${ref(5)}]}]}
     """.trimIndent()
 
     private fun quiz(id: String, vararg questionIds: String) = """
@@ -137,6 +146,35 @@ class ShippedDraftsTest(
         assertThat(diagrams.view(broken)).`as`("página que não existe").isNull()
 
         diagrams.edit(edited, DiagramDraft("título do dono", null, null, shipped.open.body), "dono")
+        diagrams.discard(thrown, "dono")
+        import(dir)
+        assertThat(diagrams.view(edited)!!.open!!.title).isEqualTo("título do dono")
+        assertThat(diagrams.view(thrown)).isNull()
+    }
+
+    @Test
+    fun `linha do tempo entra uma vez, pronta para conferir, e o que o dono fez fica`(@TempDir dir: Path) {
+        val (edited, thrown, broken) = listOf("demo-linha-um", "demo-linha-dois", "demo-linha-tres")
+        write(dir, "linhas-do-tempo", listOf(timeline(edited), timeline(thrown), timeline(broken, page = 9_999)))
+        import(dir)
+
+        val shipped = diagrams.view(edited)!!
+        assertThat(shipped.kind).isEqualTo(DiagramKind.LINHA_DO_TEMPO)
+        assertThat(shipped.published).isNull()
+        assertThat(shipped.open!!.problems).isEmpty()
+        val body = shipped.open.body
+        assertThat(body.unit).isEqualTo(TimelineUnit.SEMANA)
+        assertThat(body.since).isEqualTo("dia da cirurgia")
+        assertThat(body.events.map { it.title }).`as`("em ordem de tempo").containsExactly("fase um", "fase dois")
+        val first = body.events.first()
+        assertThat(first.label).isEqualTo("primeiras duas semanas")
+        assertThat(first.group).isEqualTo("proteção")
+        assertThat(first.description).isEqualTo("o que acontece")
+        assertThat(first.milestone).isTrue()
+        assertThat(first.refs.single().pageEnd).isEqualTo(5)
+        assertThat(diagrams.view(broken)).`as`("página que não existe").isNull()
+
+        diagrams.edit(edited, DiagramDraft("título do dono", null, null, body), "dono")
         diagrams.discard(thrown, "dono")
         import(dir)
         assertThat(diagrams.view(edited)!!.open!!.title).isEqualTo("título do dono")
