@@ -100,7 +100,7 @@ O que mais pesa: calcular senha, ler PDF enviado e montar a fila de estudo. Medi
 
 ### Comunicações (13.1)
 
-Entrada: 80 e 443, no Caddy. Saída da API: servidor SMTP configurado e Google (`accounts.google.com`, `oauth2.googleapis.com`, `www.googleapis.com`). Saída do Caddy: emissor do certificado. Uma vez, ao subir: espelho dos modelos 3D, com SHA-256 conferido. Nenhum endereço digitado por alguém é buscado pelo servidor.
+Entrada: 80 e 443, no Caddy. Saída da API: servidor SMTP configurado e Google (`accounts.google.com`, `oauth2.googleapis.com`, `www.googleapis.com`). Saída do Caddy: emissor do certificado. Os modelos 3D vêm na própria imagem. Nenhum endereço digitado por alguém é buscado pelo servidor.
 
 ### Registros (16.1)
 

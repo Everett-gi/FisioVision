@@ -4,14 +4,15 @@ Plataforma de estudos de Fisioterapia em que cada informação mostra a fonte e 
 
 Fases 0 a 8 do [roadmap](docs/ROADMAP.md) prontas; a 9, auditoria e lançamento, começou. O que depende do dono está em [docs/LANCAMENTO.md](docs/LANCAMENTO.md). Funcionam hoje:
 
-- laboratório 3D com ossos, músculos e articulações: 723 estruturas, 161 com nome em português citado;
+- laboratório 3D com todos os sistemas do corpo: 1.830 estruturas, 1.740 com nome em português citado, 594 acidentes ósseos e os pontos em que os músculos se prendem. Tem corte, raio X, vista explodida, caminho do sangue e dos impulsos, corpo masculino e feminino;
 - navegação pelas quatro regiões do corpo;
 - acervo com as fontes, a licença e o crédito de cada uma. Só entra licença que deixa adaptar e usar com fim comercial;
 - banco SQLite cifrado, com backup automático conferido;
 - contas: cadastro com confirmação por e-mail, login Google, aparelhos conectados, papéis, auditoria;
 - privacidade: aviso versionado, exportação e exclusão de dados;
 - conteúdo: você cadastra as fontes, envia os PDFs (guardados cifrados), e confere e publica cada ficha com a página citada. Só o que foi publicado aparece para quem estuda;
-- cartões: cada ficha publicada vira cartões de origem, inserção, ação e inervação, que você confere antes de irem ao ar. O aluno estuda com repetição espaçada (FSRS), vê a fonte de cada resposta e abre a estrutura no laboratório 3D;
+- cartões de leitura: a ficha publicada inteira, sem pergunta e sem conta;
+- cartões de estudo: cada ficha publicada vira cartões de origem, inserção, ação e inervação, que você confere antes de irem ao ar. O aluno estuda com repetição espaçada (FSRS), vê a fonte de cada resposta e abre a estrutura no laboratório 3D;
 - questões: você escreve questões de seis tipos ou gera rascunhos a partir das fichas, e monta simulados. O aluno faz prática rápida (correção na hora ou no fim, com tempo opcional), simulados, refaz as que errou e acompanha o desempenho. A prova interrompida continua de onde parou;
 - leitura de PDF no app, para as fontes que você liberar com o motivo: busca, índice, destaques em quatro cores, marcadores e notas, que voltam no mesmo trecho em qualquer tela;
 - vídeos com legenda, transcrição pesquisável, capítulos, velocidade, retomada de onde parou, favoritos e notas por momento;
@@ -27,10 +28,6 @@ O FisioVision é material de estudo. Não serve para diagnosticar nem para presc
 ## Rodar no computador
 
 Precisa de JDK 25 e Node 24. O Gradle baixa sozinho.
-
-```powershell
-node tools/anatomia/baixar-modelos.mjs
-```
 
 ```powershell
 cd backend; .\gradlew.bat bootRun --args=--spring.profiles.active=dev
@@ -95,9 +92,9 @@ uv run --no-project --with fsrs==6.3.4 python tools/fsrs/gerar_vetores.py
 | Pasta | O que tem |
 |---|---|
 | `backend/` | Kotlin, Spring Boot, jOOQ, Flyway |
-| `frontend/` | React, Vite, three.js |
-| `content/` | Taxonomia, fontes e catálogo 3D. É dado: muda sem mexer em código |
-| `tools/anatomia/` | Monta o catálogo 3D e procura os termos nas fontes |
+| `frontend/` | React, Vite, React Router, zustand, three.js |
+| `content/` | Taxonomia, fontes, catálogo e modelos 3D. É dado: muda sem mexer em código |
+| `tools/anatomia/` | Monta os modelos e o catálogo 3D: `npm install` e `npm run gerar` |
 | `tools/ensaio/` | Ensaio de mudança de servidor, restauração e carga |
 | `tools/senhas/` | Gera a lista de senhas vazadas que o cadastro recusa |
 | `tools/asvs/` | Monta o relatório de segurança a partir da norma da OWASP |
@@ -108,4 +105,4 @@ uv run --no-project --with fsrs==6.3.4 python tools/fsrs/gerar_vetores.py
 
 ## Licenças de terceiros
 
-Os modelos 3D vêm do [Anatomed](https://github.com/pitfa19/anatomed-mcp), derivado de Z-Anatomy e BodyParts3D, sob CC BY-SA 4.0. O catálogo derivado deles segue a mesma licença: [content/anatomia/LICENCA.md](content/anatomia/LICENCA.md). O código deste repositório ainda não tem licença definida.
+Os modelos 3D vêm do [Anatomed](https://github.com/pitfa19/anatomed-mcp), derivado de Z-Anatomy e BodyParts3D, sob CC BY-SA 4.0. 52 estruturas vêm do [Atlas Anatômico Humano](https://github.com/Sacimia/anatomia), CC BY-SA 2.1 Japão. Os modelos e o catálogo derivados deles são CC BY-SA 4.0: [content/anatomia/LICENCA.md](content/anatomia/LICENCA.md). As fontes EB Garamond e Source Sans 3 são SIL Open Font License 1.1. O código deste repositório ainda não tem licença definida.

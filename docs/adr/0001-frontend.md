@@ -1,6 +1,6 @@
 # ADR-0001: React com Vite, como aplicação web responsiva
 
-Aceita em 14/12/2026
+Aceita em 14/12/2026. O TanStack Router deu lugar ao React Router na [ADR-0015](0015-laboratorio-completo.md).
 
 ## Contexto
 
