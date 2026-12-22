@@ -1,0 +1,514 @@
+{
+ "id": "cervicalgia-isometrico-com-faixa",
+ "title": "Dor cervical crônica: isométrico com faixa elástica",
+ "summary": "Seis semanas com carga que começa baixa e aumenta a cada duas.",
+ "objective": "Conhecer a progressão de carga que aliviou mais a dor do pescoço do que a carga fixa.",
+ "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+ "protocol": {
+  "guidelineId": "exercicio-cervical-dose",
+  "condition": {
+   "text": "Dor cervical inespecífica há mais de 3 meses.",
+   "refs": [
+    {
+     "sourceId": "exercicio-cervical-dose",
+     "pageStart": 2,
+     "pageEnd": 2
+    },
+    {
+     "sourceId": "exercicio-cervical-dose",
+     "pageStart": 24,
+     "pageEnd": 24
+    },
+    {
+     "sourceId": "cervicalgia-diretrizes",
+     "pageStart": 5,
+     "pageEnd": 5
+    }
+   ]
+  },
+  "criteria": [],
+  "evidence": {
+   "level": "BAIXA",
+   "note": "A dose vem de um estudo só, com alto risco de viés.",
+   "refs": [
+    {
+     "sourceId": "exercicio-cervical-dose",
+     "pageStart": 22,
+     "pageEnd": 22
+    }
+   ]
+  },
+  "contraindicationsMissing": true,
+  "precautions": [
+   {
+    "text": "Ajuste para cada pessoa e mantenha simples. O exercício precisa caber na rotina.",
+    "refs": [
+     {
+      "sourceId": "exercicio-cervical-consenso",
+      "pageStart": 11,
+      "pageEnd": 11
+     },
+     {
+      "sourceId": "exercicio-cervical-consenso",
+      "pageStart": 12,
+      "pageEnd": 12
+     }
+    ]
+   },
+   {
+    "text": "Observe a técnica, o esforço, a dor e o cansaço, durante e depois.",
+    "refs": [
+     {
+      "sourceId": "exercicio-cervical-consenso",
+      "pageStart": 11,
+      "pageEnd": 11
+     }
+    ]
+   },
+   {
+    "text": "Dor de cabeça ou de pescoço forte e diferente de todas as outras é sinal de risco para as artérias do pescoço.",
+    "refs": [
+     {
+      "sourceId": "cervicalgia-diretrizes",
+      "pageStart": 8,
+      "pageEnd": 8
+     },
+     {
+      "sourceId": "cervicalgia-diretrizes",
+      "pageStart": 9,
+      "pageEnd": 9
+     }
+    ]
+   }
+  ],
+  "stop": [],
+  "phases": [
+   {
+    "name": "Semanas 1 e 2",
+    "goals": [
+     {
+      "text": "Treinar com 30% da força máxima.",
+      "refs": [
+       {
+        "sourceId": "exercicio-cervical-dose",
+        "pageStart": 10,
+        "pageEnd": 10
+       },
+       {
+        "sourceId": "exercicio-cervical-dose",
+        "pageStart": 22,
+        "pageEnd": 22
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Segurar o pescoço reto contra a faixa",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Para a frente, para trás e para os lados, com a faixa presa num ponto fixo. O tronco não se mexe.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       },
+       {
+        "kind": "CARGA",
+        "text": "30% da força máxima, medida no começo.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 22,
+          "pageEnd": 22
+         }
+        ]
+       },
+       {
+        "kind": "SERIES",
+        "text": "1 série.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 22,
+          "pageEnd": 22
+         }
+        ]
+       },
+       {
+        "kind": "REPETICOES",
+        "text": "De 8 a 12.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 22,
+          "pageEnd": 22
+         }
+        ]
+       },
+       {
+        "kind": "DESCANSO",
+        "text": "5 segundos entre as repetições.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 22,
+          "pageEnd": 22
+         }
+        ]
+       },
+       {
+        "kind": "FREQUENCIA",
+        "text": "3 vezes por semana.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 22,
+          "pageEnd": 22
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "BAIXA",
+       "note": "Um estudo só. Aliviou mais a dor do que a carga fixa. A incapacidade melhorou igual.",
+       "refs": [
+        {
+         "sourceId": "exercicio-cervical-dose",
+         "pageStart": 22,
+         "pageEnd": 22
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--esternocleidomastoideo",
+       "muscles--trapezio"
+      ]
+     }
+    ],
+    "advance": [
+     {
+      "text": "Passadas 2 semanas, meça a força de novo.",
+      "refs": [
+       {
+        "sourceId": "exercicio-cervical-dose",
+        "pageStart": 10,
+        "pageEnd": 10
+       },
+       {
+        "sourceId": "exercicio-cervical-dose",
+        "pageStart": 22,
+        "pageEnd": 22
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Semanas 3 e 4",
+    "goals": [
+     {
+      "text": "Treinar com 50% da força máxima.",
+      "refs": [
+       {
+        "sourceId": "exercicio-cervical-dose",
+        "pageStart": 10,
+        "pageEnd": 10
+       },
+       {
+        "sourceId": "exercicio-cervical-dose",
+        "pageStart": 22,
+        "pageEnd": 22
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Segurar o pescoço reto contra a faixa",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Para a frente, para trás e para os lados, com a faixa presa num ponto fixo. O tronco não se mexe.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       },
+       {
+        "kind": "CARGA",
+        "text": "50% da força máxima, medida na 2ª semana.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 22,
+          "pageEnd": 22
+         }
+        ]
+       },
+       {
+        "kind": "SERIES",
+        "text": "1 série.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 22,
+          "pageEnd": 22
+         }
+        ]
+       },
+       {
+        "kind": "REPETICOES",
+        "text": "De 8 a 12.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 22,
+          "pageEnd": 22
+         }
+        ]
+       },
+       {
+        "kind": "DESCANSO",
+        "text": "5 segundos entre as repetições.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 22,
+          "pageEnd": 22
+         }
+        ]
+       },
+       {
+        "kind": "FREQUENCIA",
+        "text": "3 vezes por semana.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 22,
+          "pageEnd": 22
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "BAIXA",
+       "note": "Um estudo só. Aliviou mais a dor do que a carga fixa. A incapacidade melhorou igual.",
+       "refs": [
+        {
+         "sourceId": "exercicio-cervical-dose",
+         "pageStart": 22,
+         "pageEnd": 22
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--esternocleidomastoideo",
+       "muscles--trapezio"
+      ]
+     }
+    ],
+    "advance": [
+     {
+      "text": "Passadas mais 2 semanas, meça a força outra vez.",
+      "refs": [
+       {
+        "sourceId": "exercicio-cervical-dose",
+        "pageStart": 10,
+        "pageEnd": 10
+       },
+       {
+        "sourceId": "exercicio-cervical-dose",
+        "pageStart": 22,
+        "pageEnd": 22
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Semanas 5 e 6",
+    "goals": [
+     {
+      "text": "Treinar com 70% da força máxima.",
+      "refs": [
+       {
+        "sourceId": "exercicio-cervical-dose",
+        "pageStart": 10,
+        "pageEnd": 10
+       },
+       {
+        "sourceId": "exercicio-cervical-dose",
+        "pageStart": 22,
+        "pageEnd": 22
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Segurar o pescoço reto contra a faixa",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Para a frente, para trás e para os lados, com a faixa presa num ponto fixo. O tronco não se mexe.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       },
+       {
+        "kind": "CARGA",
+        "text": "70% da força máxima, medida na 4ª semana.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 22,
+          "pageEnd": 22
+         }
+        ]
+       },
+       {
+        "kind": "SERIES",
+        "text": "1 série.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 22,
+          "pageEnd": 22
+         }
+        ]
+       },
+       {
+        "kind": "REPETICOES",
+        "text": "De 8 a 12.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 22,
+          "pageEnd": 22
+         }
+        ]
+       },
+       {
+        "kind": "DESCANSO",
+        "text": "5 segundos entre as repetições.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 22,
+          "pageEnd": 22
+         }
+        ]
+       },
+       {
+        "kind": "FREQUENCIA",
+        "text": "3 vezes por semana.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 22,
+          "pageEnd": 22
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "BAIXA",
+       "note": "Um estudo só. Aliviou mais a dor do que a carga fixa. A incapacidade melhorou igual.",
+       "refs": [
+        {
+         "sourceId": "exercicio-cervical-dose",
+         "pageStart": 22,
+         "pageEnd": 22
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--esternocleidomastoideo",
+       "muscles--trapezio"
+      ]
+     }
+    ],
+    "advanceMissing": true
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "cervical-carga-que-sobe",
+   "cervical-tipos-de-exercicio-cervical",
+   "cervical-quando-aumentar"
+  ]
+ }
+}

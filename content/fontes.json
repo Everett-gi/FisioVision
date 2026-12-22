@@ -951,6 +951,100 @@
   }
  },
  {
+  "id": "lombalgia-diretriz",
+  "type": "DOCUMENTO",
+  "title": "VA/DoD Clinical Practice Guideline for the Diagnosis and Treatment of Low Back Pain",
+  "publisher": "U.S. Department of Veterans Affairs; U.S. Department of Defense",
+  "edition": "Versão 3.0",
+  "year": 2022,
+  "url": "https://www.healthquality.va.gov/guidelines/Pain/lbp/",
+  "rights": "LICENCA_ABERTA",
+  "license": "Domínio público (governo dos EUA)",
+  "note": "Sem direito autoral pela política do VA (department.va.gov/copyright-policy); o PDF não traz a licença. A página citada é a do PDF, igual à impressa. É a diretriz dos EUA para militares e veteranos. Ela não diz séries, repetições nem frequência de exercício.",
+  "file": {
+   "name": "VADoDLBPCPGFinal508.pdf",
+   "sha256": "8a7ea79572a877d5cf4677bd529c0d69a9c456850f1d3dcb7e64c3247938804b",
+   "pages": 141,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "lombalgia-comparacao",
+  "type": "ARTIGO",
+  "title": "Recent clinical practice guidelines for the management of low back pain: a global comparison",
+  "authors": "Tianyu Zhou; David Salman; Alison H. McGregor",
+  "publisher": "BMC Musculoskeletal Disorders, 25:344",
+  "year": 2024,
+  "doi": "10.1186/s12891-024-07468-0",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11061926/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa. Compara 22 diretrizes de dor lombar.",
+  "file": {
+   "name": "PMC11061926.pdf",
+   "sha256": "9ccdb016e6babe4d4e18b099442e98c6d6814536e9ad5a93063ebf996910dee2",
+   "pages": 13,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "cervicalgia-diretrizes",
+  "type": "ARTIGO",
+  "title": "Comparison of CPG’s for the diagnosis, prognosis and management of non-specific neck pain: a systematic review",
+  "authors": "Pulak Parikh; Pasqualina Santaguida; Joy Macdermid; Anita Gross; Arshia Eshtiaghi",
+  "publisher": "BMC Musculoskeletal Disorders, 20:81",
+  "year": 2019,
+  "doi": "10.1186/s12891-019-2441-3",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6376764/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa. Compara 46 diretrizes de dor cervical, buscadas até março de 2018. As tabelas com cada recomendação ficam em anexos à parte, que não foram usados.",
+  "file": {
+   "name": "PMC6376764.pdf",
+   "sha256": "5555751d09a034399a6aa237d458204a025817dc595d6a585fdb494d5eb98042",
+   "pages": 13,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "exercicio-cervical-dose",
+  "type": "ARTIGO",
+  "title": "Effectiveness and optimal dosage of exercise training for chronic non-specific neck pain: A systematic review with a narrative synthesis",
+  "authors": "Jonathan Price; Alison Rushton; Isaak Tyros; Vasileios Tyros; Nicola R Heneghan",
+  "publisher": "PLOS ONE, 15(6):e0234511",
+  "year": 2020,
+  "doi": "10.1371/journal.pone.0234511",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7286530/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do artigo no PMC. A página citada é a do PDF, igual à impressa. São 26 estudos, quase todos com alto risco de viés.",
+  "file": {
+   "name": "PMC7286530.pdf",
+   "sha256": "b6843a36faf6d58835ec4884cdc01071f27d5ec09f28e6e44ac9f86c789a29a5",
+   "pages": 32,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "exercicio-cervical-consenso",
+  "type": "ARTIGO",
+  "title": "Expert consensus on the important chronic non-specific neck pain motor control and segmental exercise and dosage variables: An international e-Delphi study",
+  "authors": "Jonathan Price; Alison Rushton; Vasileios Tyros; Nicola R. Heneghan",
+  "publisher": "PLOS ONE, 16(7):e0253523",
+  "year": 2021,
+  "doi": "10.1371/journal.pone.0253523",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8248695/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do artigo no PMC. A página citada é a do PDF, igual à impressa. É consenso de especialistas: diz o que levar em conta, e não a dose.",
+  "file": {
+   "name": "PMC8248695.pdf",
+   "sha256": "6818e82469c9e939f075fcbccbc6e7d431c2e639875904d0396403975fe1d2d0",
+   "pages": 20,
+   "pagesWithoutText": 0
+  }
+ },
+ {
   "id": "atlas-anatomico-modelos",
   "type": "MODELO_3D",
   "title": "Atlas Anatômico Humano: modelos 3D",

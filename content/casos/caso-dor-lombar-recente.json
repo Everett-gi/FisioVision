@@ -1,0 +1,450 @@
+{
+ "id": "caso-dor-lombar-recente",
+ "title": "A mudança de casa",
+ "summary": "Dor lombar há cinco dias, em quem carregou móveis e quer fazer uma ressonância.",
+ "objective": "Afastar doença grave, evitar exame sem necessidade e mudar o plano conforme o tempo de dor.",
+ "taxonomyId": "tronco--coluna-vertebral",
+ "case": {
+  "origin": "FICTICIO",
+  "steps": [
+   {
+    "stage": "ANAMNESE",
+    "title": "A queixa",
+    "facts": [
+     {
+      "text": "Pessoa de 34 anos, entrega encomendas de moto.",
+      "invented": true
+     },
+     {
+      "text": "Há cinco dias, a lombar travou depois de uma mudança.",
+      "invented": true
+     },
+     {
+      "text": "A dor é forte ao levantar da cadeira. Não desce para a perna.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que perguntar antes de tudo? Marque tudo o que couber.",
+     "multiple": true,
+     "options": [
+      {
+       "text": "Se teve queda, tem osteoporose ou usa corticoide",
+       "rating": "ADEQUADA",
+       "feedback": "Fazem pensar em fratura.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 6,
+         "pageEnd": 6
+        }
+       ]
+      },
+      {
+       "text": "Se teve febre, infecção recente ou perdeu peso sem motivo",
+       "rating": "ADEQUADA",
+       "feedback": "Fazem pensar em infecção e em câncer. São raros, mas não podem passar.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 6,
+         "pageEnd": 6
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 26,
+         "pageEnd": 26
+        }
+       ]
+      },
+      {
+       "text": "Se está urinando bem e sente a região da sela",
+       "rating": "ADEQUADA",
+       "feedback": "Não conseguir urinar, perder urina ou não sentir a sela fazem pensar na síndrome da cauda equina.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 6,
+         "pageEnd": 6
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 19,
+         "pageEnd": 19
+        }
+       ]
+      },
+      {
+       "text": "Qual é o melhor colchão da casa",
+       "rating": "INADEQUADA",
+       "feedback": "Não muda a decisão de agora. Os sinais de alerta vêm primeiro.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 6,
+         "pageEnd": 6
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 23,
+         "pageEnd": 23
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "EXAME",
+    "title": "O exame e o pedido",
+    "facts": [
+     {
+      "text": "Nenhum sinal de alerta. Força, reflexos e sensibilidade normais nas pernas.",
+      "invented": true
+     },
+     {
+      "text": "Dobrar o tronco dói e vai até a metade.",
+      "invented": true
+     },
+     {
+      "text": "A pessoa insiste: “Quero uma ressonância para saber o que é.”",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que responder?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Pedir o exame para acalmar",
+       "rating": "INADEQUADA",
+       "feedback": "Num estudo grande, a ressonância cedo veio com mais cirurgia, mais opioide e mais dor. O achado de desgaste costuma ter pouca relação com o sintoma.",
+       "consequence": "O laudo fala em “degeneração”, e a pessoa fica com medo de se mexer.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 29,
+         "pageEnd": 29
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 105,
+         "pageEnd": 105
+        }
+       ]
+      },
+      {
+       "text": "Dizer só que não precisa",
+       "rating": "PARCIAL",
+       "feedback": "A conduta está certa. Falta a explicação: muita gente sente que a avaliação ficou incompleta sem o exame.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 27,
+         "pageEnd": 27
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 30,
+         "pageEnd": 30
+        }
+       ]
+      },
+      {
+       "text": "Explicar que o exame não ajuda agora e combinar quando ele seria preciso",
+       "rating": "ADEQUADA",
+       "feedback": "Sem sinal de alerta, a recomendação contra a imagem de rotina é forte. Vale explicar o motivo e ouvir a preocupação.",
+       "consequence": "A pessoa entende e fica mais tranquila.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 23,
+         "pageEnd": 23
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 29,
+         "pageEnd": 29
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 30,
+         "pageEnd": 30
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "CONDUTA",
+    "title": "Os primeiros dias",
+    "facts": [
+     {
+      "text": "A família sugeriu ficar uma semana de cama.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que orientar?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Continuar ativo, no que der, e evitar a cama",
+       "rating": "ADEQUADA",
+       "feedback": "É o conselho para qualquer dor lombar, e aparece nas diretrizes do mundo todo.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 22,
+         "pageEnd": 22
+        },
+        {
+         "sourceId": "lombalgia-comparacao",
+         "pageStart": 8,
+         "pageEnd": 8
+        }
+       ]
+      },
+      {
+       "text": "Uma semana de repouso na cama",
+       "rating": "INADEQUADA",
+       "feedback": "As diretrizes pedem para evitar o repouso na cama.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-comparacao",
+         "pageStart": 8,
+         "pageEnd": 8
+        }
+       ]
+      },
+      {
+       "text": "Ultrassom e TENS todos os dias",
+       "rating": "INADEQUADA",
+       "feedback": "Falta prova a favor ou contra. Não são a base do cuidado.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 24,
+         "pageEnd": 24
+        }
+       ]
+      },
+      {
+       "text": "Tração da coluna",
+       "rating": "INADEQUADA",
+       "feedback": "Falta prova a favor ou contra.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 24,
+         "pageEnd": 24
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "REAVALIACAO",
+    "title": "Cinco semanas depois",
+    "facts": [
+     {
+      "text": "A dor caiu pela metade, mas não passou. O exame neurológico segue normal, e não há sinal de alerta.",
+      "invented": true
+     },
+     {
+      "text": "A pessoa voltou a trabalhar e tem medo de pegar peso.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "Qual é o próximo passo?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Esperar mais dois meses",
+       "rating": "PARCIAL",
+       "feedback": "Ficar ativo continua valendo. Mas já é hora de somar o exercício orientado.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 22,
+         "pageEnd": 22
+        }
+       ]
+      },
+      {
+       "text": "Pedir a ressonância agora",
+       "rating": "INADEQUADA",
+       "feedback": "Está melhorando, sem dor na perna, déficit nem sinal de alerta. O exame não mudaria o plano.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 20,
+         "pageEnd": 20
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 23,
+         "pageEnd": 23
+        }
+       ]
+      },
+      {
+       "text": "Medir o risco com um questionário e montar um programa de exercício com a pessoa",
+       "rating": "ADEQUADA",
+       "feedback": "Passou de 4 semanas: entra o exercício orientado. O questionário acha o medo que pode atrapalhar.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 22,
+         "pageEnd": 22
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 30,
+         "pageEnd": 30
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 38,
+         "pageEnd": 38
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "OBJETIVOS",
+    "title": "Que exercício?",
+    "facts": [
+     {
+      "text": "A pessoa gosta de caminhar e não gosta de academia.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "Como escolher?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Nunca mais pegar peso",
+       "rating": "INADEQUADA",
+       "feedback": "O caminho é continuar ativo. A força também está entre os exercícios sugeridos.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 22,
+         "pageEnd": 22
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 38,
+         "pageEnd": 38
+        }
+       ]
+      },
+      {
+       "text": "Pilates, porque é o melhor para a lombar",
+       "rating": "PARCIAL",
+       "feedback": "Pilates serve. Mas não é melhor que os outros, e a preferência da pessoa conta.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 39,
+         "pageEnd": 39
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 40,
+         "pageEnd": 40
+        }
+       ]
+      },
+      {
+       "text": "Caminhada estruturada, que aumenta aos poucos",
+       "rating": "ADEQUADA",
+       "feedback": "Nenhum tipo se mostrou melhor. Vale o que a pessoa gosta e consegue manter.",
+       "consequence": "Três meses depois, a dor é rara, e a pessoa carrega peso sem medo.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 39,
+         "pageEnd": 39
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 40,
+         "pageEnd": 40
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "closing": [
+   {
+    "text": "Primeiro, sinal de alerta. Depois, o tempo de dor. Por último, o tratamento.",
+    "refs": [
+     {
+      "sourceId": "lombalgia-diretriz",
+      "pageStart": 6,
+      "pageEnd": 6
+     },
+     {
+      "sourceId": "lombalgia-diretriz",
+      "pageStart": 22,
+      "pageEnd": 22
+     },
+     {
+      "sourceId": "lombalgia-diretriz",
+      "pageStart": 23,
+      "pageEnd": 23
+     }
+    ]
+   },
+   {
+    "text": "A imagem tem hora. Cedo demais, pode atrapalhar.",
+    "refs": [
+     {
+      "sourceId": "lombalgia-diretriz",
+      "pageStart": 29,
+      "pageEnd": 29
+     }
+    ]
+   },
+   {
+    "text": "O melhor exercício é o que a pessoa faz.",
+    "refs": [
+     {
+      "sourceId": "lombalgia-diretriz",
+      "pageStart": 39,
+      "pageEnd": 39
+     },
+     {
+      "sourceId": "lombalgia-diretriz",
+      "pageStart": 40,
+      "pageEnd": 40
+     }
+    ]
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "lombar-imagem-na-dor-aguda",
+   "lombar-ficar-na-cama",
+   "lombar-melhor-exercicio",
+   "lombar-fatores-psicossociais"
+  ],
+  "itemIds": [
+   "lombalgia-cuidado-pelo-tempo"
+  ],
+  "diagramIds": [
+   "lombalgia-linha"
+  ]
+ }
+}

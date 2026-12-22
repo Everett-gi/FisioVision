@@ -1,0 +1,452 @@
+{
+ "id": "cervicalgia-controle-e-carga",
+ "title": "Dor cervical crônica: controle motor com carga",
+ "summary": "O programa de 12 semanas de um estudo, com a dose que ele usou.",
+ "objective": "Conhecer uma dose estudada de exercício para o pescoço e saber quando deixar mais difícil.",
+ "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+ "protocol": {
+  "guidelineId": "exercicio-cervical-dose",
+  "condition": {
+   "text": "Dor cervical inespecífica há mais de 3 meses.",
+   "refs": [
+    {
+     "sourceId": "exercicio-cervical-dose",
+     "pageStart": 2,
+     "pageEnd": 2
+    },
+    {
+     "sourceId": "exercicio-cervical-dose",
+     "pageStart": 24,
+     "pageEnd": 24
+    },
+    {
+     "sourceId": "cervicalgia-diretrizes",
+     "pageStart": 5,
+     "pageEnd": 5
+    }
+   ]
+  },
+  "criteria": [],
+  "evidence": {
+   "level": "BAIXA",
+   "note": "Juntar controle motor e exercício com carga deu o melhor resultado a curto prazo. A melhor dose ainda não é conhecida, e falta estudo de longo prazo.",
+   "refs": [
+    {
+     "sourceId": "exercicio-cervical-dose",
+     "pageStart": 2,
+     "pageEnd": 2
+    },
+    {
+     "sourceId": "exercicio-cervical-dose",
+     "pageStart": 20,
+     "pageEnd": 20
+    },
+    {
+     "sourceId": "exercicio-cervical-dose",
+     "pageStart": 23,
+     "pageEnd": 23
+    }
+   ]
+  },
+  "contraindicationsMissing": true,
+  "precautions": [
+   {
+    "text": "Ajuste para cada pessoa e mantenha simples. O exercício precisa caber na rotina.",
+    "refs": [
+     {
+      "sourceId": "exercicio-cervical-consenso",
+      "pageStart": 11,
+      "pageEnd": 11
+     },
+     {
+      "sourceId": "exercicio-cervical-consenso",
+      "pageStart": 12,
+      "pageEnd": 12
+     }
+    ]
+   },
+   {
+    "text": "Observe a técnica, o esforço, a dor e o cansaço, durante e depois.",
+    "refs": [
+     {
+      "sourceId": "exercicio-cervical-consenso",
+      "pageStart": 11,
+      "pageEnd": 11
+     }
+    ]
+   },
+   {
+    "text": "Dor de cabeça ou de pescoço forte e diferente de todas as outras é sinal de risco para as artérias do pescoço.",
+    "refs": [
+     {
+      "sourceId": "cervicalgia-diretrizes",
+      "pageStart": 8,
+      "pageEnd": 8
+     },
+     {
+      "sourceId": "cervicalgia-diretrizes",
+      "pageStart": 9,
+      "pageEnd": 9
+     }
+    ]
+   }
+  ],
+  "stop": [],
+  "phases": [
+   {
+    "name": "Semanas 1 a 4",
+    "goals": [
+     {
+      "text": "Treinar os músculos profundos do pescoço.",
+      "refs": [
+       {
+        "sourceId": "exercicio-cervical-dose",
+        "pageStart": 6,
+        "pageEnd": 6
+       },
+       {
+        "sourceId": "exercicio-cervical-dose",
+        "pageStart": 23,
+        "pageEnd": 23
+       }
+      ]
+     },
+     {
+      "text": "Começar a carga aos poucos.",
+      "refs": [
+       {
+        "sourceId": "exercicio-cervical-dose",
+        "pageStart": 10,
+        "pageEnd": 10
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Flexão craniocervical deitado",
+      "parameters": [
+       {
+        "kind": "POSICAO",
+        "text": "Deitado de barriga para cima.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 6,
+          "pageEnd": 6
+         },
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       },
+       {
+        "kind": "REPETICOES",
+        "text": "15 repetições, segurando 10 segundos cada.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       },
+       {
+        "kind": "DESCANSO",
+        "text": "10 segundos entre elas.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       },
+       {
+        "kind": "FREQUENCIA",
+        "text": "1 vez por dia.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       },
+       {
+        "kind": "CARGA",
+        "text": "Pouco esforço. O estudo usou um aparelho de pressão, de 22 a 30 mmHg.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 6,
+          "pageEnd": 6
+         },
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "BAIXA",
+       "note": "Sozinha, o efeito é incerto. O ganho vem quando se junta com o exercício de carga.",
+       "refs": [
+        {
+         "sourceId": "exercicio-cervical-dose",
+         "pageStart": 20,
+         "pageEnd": 20
+        },
+        {
+         "sourceId": "exercicio-cervical-dose",
+         "pageStart": 23,
+         "pageEnd": 23
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--longus-capitis-muscle",
+       "muscles--longus-cervicis-muscle"
+      ]
+     },
+     {
+      "name": "Flexão e extensão do pescoço com carga",
+      "parameters": [
+       {
+        "kind": "POSICAO",
+        "text": "Flexão deitado de barriga para cima e extensão de barriga para baixo.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       },
+       {
+        "kind": "SERIES",
+        "text": "1 série.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       },
+       {
+        "kind": "REPETICOES",
+        "text": "De 12 a 15, com a maior carga que permita esse número.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       },
+       {
+        "kind": "FREQUENCIA",
+        "text": "1 vez por dia.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "BAIXA",
+       "refs": [
+        {
+         "sourceId": "exercicio-cervical-dose",
+         "pageStart": 20,
+         "pageEnd": 20
+        },
+        {
+         "sourceId": "exercicio-cervical-dose",
+         "pageStart": 23,
+         "pageEnd": 23
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--esternocleidomastoideo"
+      ]
+     }
+    ],
+    "advance": [
+     {
+      "text": "A pessoa já não acha o exercício difícil.",
+      "refs": [
+       {
+        "sourceId": "exercicio-cervical-consenso",
+        "pageStart": 11,
+        "pageEnd": 11
+       }
+      ]
+     },
+     {
+      "text": "A função no dia a dia melhorou.",
+      "refs": [
+       {
+        "sourceId": "exercicio-cervical-consenso",
+        "pageStart": 11,
+        "pageEnd": 11
+       }
+      ]
+     },
+     {
+      "text": "O teste de desempenho melhorou.",
+      "refs": [
+       {
+        "sourceId": "exercicio-cervical-consenso",
+        "pageStart": 11,
+        "pageEnd": 11
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Semanas 5 a 12",
+    "goals": [
+     {
+      "text": "Aumentar a força e a resistência dos músculos do pescoço.",
+      "refs": [
+       {
+        "sourceId": "exercicio-cervical-dose",
+        "pageStart": 6,
+        "pageEnd": 6
+       },
+       {
+        "sourceId": "exercicio-cervical-dose",
+        "pageStart": 23,
+        "pageEnd": 23
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Flexão e extensão do pescoço com mais séries",
+      "parameters": [
+       {
+        "kind": "SERIES",
+        "text": "3 séries.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       },
+       {
+        "kind": "REPETICOES",
+        "text": "15 por série, com a carga que no começo só dava para 12.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       },
+       {
+        "kind": "DESCANSO",
+        "text": "1 minuto entre as séries.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       },
+       {
+        "kind": "FREQUENCIA",
+        "text": "1 vez por dia.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "BAIXA",
+       "refs": [
+        {
+         "sourceId": "exercicio-cervical-dose",
+         "pageStart": 20,
+         "pageEnd": 20
+        },
+        {
+         "sourceId": "exercicio-cervical-dose",
+         "pageStart": 23,
+         "pageEnd": 23
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--esternocleidomastoideo"
+      ]
+     },
+     {
+      "name": "Flexão craniocervical deitado",
+      "parameters": [
+       {
+        "kind": "REPETICOES",
+        "text": "Continua igual: 15 repetições de 10 segundos.",
+        "refs": [
+         {
+          "sourceId": "exercicio-cervical-dose",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "BAIXA",
+       "refs": [
+        {
+         "sourceId": "exercicio-cervical-dose",
+         "pageStart": 20,
+         "pageEnd": 20
+        },
+        {
+         "sourceId": "exercicio-cervical-dose",
+         "pageStart": 23,
+         "pageEnd": 23
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--longus-capitis-muscle",
+       "muscles--longus-cervicis-muscle"
+      ]
+     }
+    ],
+    "advanceMissing": true
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "cervical-melhor-combinacao",
+   "cervical-tipos-de-exercicio-cervical",
+   "cervical-carga-que-sobe",
+   "cervical-quando-aumentar"
+  ]
+ }
+}

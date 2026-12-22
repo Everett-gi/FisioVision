@@ -1,0 +1,130 @@
+[
+ {
+  "id": "lombalgia-linha",
+  "title": "Dor lombar: o que muda com o tempo",
+  "description": "O tempo de dor muda o nome e o cuidado. Os cortes são os da diretriz dos EUA. Outras diretrizes chamam de aguda a dor de até 6 semanas.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "unit": "SEMANA",
+  "since": "começo da dor",
+  "events": [
+   {
+    "start": 0,
+    "label": "Primeiro dia",
+    "title": "Procurar sinal de alerta",
+    "group": "Avaliação",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "lombalgia-diretriz",
+      "page": 6
+     },
+     {
+      "source": "lombalgia-diretriz",
+      "page": 23
+     }
+    ],
+    "description": "História e exame vêm antes de tudo. Com sinal de alerta ou déficit neurológico sério, o caminho é outro."
+   },
+   {
+    "start": 0,
+    "end": 4,
+    "label": "Até 4 semanas",
+    "title": "Dor aguda",
+    "group": "Nome",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "lombalgia-diretriz",
+      "page": 5
+     },
+     {
+      "source": "lombalgia-diretriz",
+      "page": 22
+     },
+     {
+      "source": "lombalgia-comparacao",
+      "page": 8
+     }
+    ],
+    "description": "O conselho principal é continuar ativo e evitar a cama."
+   },
+   {
+    "start": 0,
+    "end": 6,
+    "label": "Até 6 semanas",
+    "title": "Imagem cedo não ajuda",
+    "group": "Imagem",
+    "refs": [
+     {
+      "source": "lombalgia-diretriz",
+      "page": 29
+     }
+    ],
+    "description": "Num estudo grande, quem fez ressonância nesse prazo, sem sinal de alerta, teve mais cirurgia, mais opioide e mais dor."
+   },
+   {
+    "start": 4,
+    "label": "1 mês",
+    "title": "Hora de rever",
+    "group": "Avaliação",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "lombalgia-diretriz",
+      "page": 6
+     },
+     {
+      "source": "lombalgia-diretriz",
+      "page": 20
+     }
+    ],
+    "description": "Não melhorou nada? Procure de novo sinais de alerta. Na suspeita de hérnia ou de estenose, é quando a ressonância pode entrar."
+   },
+   {
+    "start": 4,
+    "end": 12,
+    "label": "4 a 12 semanas",
+    "title": "Dor subaguda",
+    "group": "Nome",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "lombalgia-diretriz",
+      "page": 5
+     },
+     {
+      "source": "lombalgia-diretriz",
+      "page": 22
+     },
+     {
+      "source": "lombalgia-diretriz",
+      "page": 39
+     }
+    ],
+    "description": "Entra o exercício orientado. Nenhum tipo se mostrou melhor: escolha com a pessoa."
+   },
+   {
+    "start": 12,
+    "label": "Mais de 12 semanas",
+    "title": "Dor crônica",
+    "group": "Nome",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "lombalgia-diretriz",
+      "page": 5
+     },
+     {
+      "source": "lombalgia-diretriz",
+      "page": 23
+     },
+     {
+      "source": "lombalgia-diretriz",
+      "page": 25
+     }
+    ],
+    "description": "O exercício continua. Podem entrar terapia cognitivo-comportamental, terapia manual e um programa com vários profissionais."
+   }
+  ]
+ }
+]
