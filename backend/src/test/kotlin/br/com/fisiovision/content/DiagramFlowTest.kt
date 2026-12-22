@@ -174,6 +174,20 @@ class DiagramFlowTest(private val mvc: MockMvc, private val json: JsonMapper, pr
     }
 
     @Test
+    fun `linha gravada antes de existir unidade continua em anos`() {
+        val owner = owner()
+        val id = owner.post(
+            admin,
+            mapOf("kind" to "LINHA_DO_TEMPO", "title" to "DEMO linha antiga"),
+        ).body()["id"].asString()
+        val old = """{"root":null,"nodes":[],"edges":[],"events":[{"id":"t1","start":1950,"title":"evento antigo"}]}"""
+        db.execute("update diagram_version set payload = ? where diagram_id = ?", old, id)
+        val body = owner.get("$admin/$id").body()["open"]["body"]
+        assertThat(body["unit"].asString()).isEqualTo("ANO")
+        assertThat(body["events"].items().single()["start"].asInt()).isEqualTo(1950)
+    }
+
+    @Test
     fun `mapa de inervação nasce das fichas publicadas, agrupa o mesmo nervo e cita a página da ficha`() {
         val owner = owner()
         listOf(
