@@ -1,0 +1,1348 @@
+[
+ {
+  "id": "dor-subacromial-o-que-e",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que é a síndrome da dor subacromial?",
+  "choices": [
+   {
+    "text": "Dor no ombro depois de uma queda",
+    "correct": false,
+    "explanation": "Ela não vem de trauma."
+   },
+   {
+    "text": "Dor no ombro, sem trauma nem doença reumática, que piora ao erguer o braço",
+    "correct": true,
+    "explanation": "São as três partes da definição."
+   },
+   {
+    "text": "Qualquer rigidez do ombro",
+    "correct": false,
+    "explanation": "O ombro congelado ficou fora dessa definição."
+   },
+   {
+    "text": "Artrite do ombro",
+    "correct": false,
+    "explanation": "A doença reumática ficou fora dessa definição."
+   }
+  ],
+  "explanation": "É um nome para um grupo de problemas. Não existe uma definição única no mundo; esta é a da diretriz holandesa de 2026.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "dor-subacromial-parte-1",
+    "page": 1
+   },
+   {
+    "source": "dor-subacromial-parte-1",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "dor-subacromial-o-que-entra",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais problemas fazem parte da síndrome da dor subacromial, na diretriz holandesa?",
+  "choices": [
+   {
+    "text": "Tendinose do supraespinal",
+    "correct": true,
+    "explanation": "É o desgaste do tendão."
+   },
+   {
+    "text": "Tendinite calcária",
+    "correct": true,
+    "explanation": "Há cálcio no tendão."
+   },
+   {
+    "text": "Ruptura por desgaste só do supraespinal",
+    "correct": true,
+    "explanation": "O grupo decidiu incluir, mesmo com debate."
+   },
+   {
+    "text": "Ombro congelado",
+    "correct": false,
+    "explanation": "Tem diretriz própria."
+   }
+  ],
+  "explanation": "Ficaram de fora também a artrose do ombro, a lesão só da cabeça longa do bíceps e a ruptura de vários tendões.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-subacromial-parte-1",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "dor-subacromial-como-examinar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Como o exame físico acerta mais na dor subacromial?",
+  "choices": [
+   {
+    "text": "Com um único teste, o mais doloroso",
+    "correct": false,
+    "explanation": "Um teste só acerta um pouco menos."
+   },
+   {
+    "text": "Só com a palpação",
+    "correct": false,
+    "explanation": "A diretriz pede testes de movimento e resistência."
+   },
+   {
+    "text": "Sem testes, direto para a imagem",
+    "correct": false,
+    "explanation": "O exame vem antes da imagem."
+   },
+   {
+    "text": "Com um conjunto de testes",
+    "correct": true,
+    "explanation": "Junta-se o resultado de vários."
+   }
+  ],
+  "explanation": "O ganho sobre um teste só é pequeno. Os vários testes também ajudam a procurar outras causas, como a lesão do lábio e a do bíceps.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-subacromial-parte-1",
+    "page": 1
+   },
+   {
+    "source": "dor-subacromial-parte-1",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "dor-subacromial-primeira-imagem",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Pelo exame, parece haver ruptura do tendão do supraespinal. Que imagem a diretriz pede primeiro?",
+  "choices": [
+   {
+    "text": "Ultrassonografia",
+    "correct": true,
+    "explanation": "Para ver ruptura do manguito, a ressonância não se mostrou melhor."
+   },
+   {
+    "text": "Ressonância",
+    "correct": false,
+    "explanation": "Fica para quando o ultrassom não resolve."
+   },
+   {
+    "text": "Tomografia",
+    "correct": false,
+    "explanation": "A diretriz não a indica para isso."
+   },
+   {
+    "text": "Nenhuma",
+    "correct": false,
+    "explanation": "Com suspeita de ruptura, a imagem ajuda a escolher o tratamento."
+   }
+  ],
+  "explanation": "A ressonância entra quando não há ultrassom ou quando ele deixa dúvida.",
+  "conceptId": "muscles--supraespinal",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-subacromial-parte-1",
+    "page": 1
+   },
+   {
+    "source": "dor-subacromial-parte-1",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "dor-subacromial-base-do-tratamento",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Qual é a base do tratamento sem cirurgia da dor subacromial?",
+  "choices": [
+   {
+    "text": "Repouso até a dor passar",
+    "correct": false,
+    "explanation": "A diretriz pede carga aos poucos, e não repouso."
+   },
+   {
+    "text": "Infiltração repetida",
+    "correct": false,
+    "explanation": "Ela pede uso contido do corticoide."
+   },
+   {
+    "text": "Exercício terapêutico",
+    "correct": true,
+    "explanation": "É o que resolve a longo prazo."
+   },
+   {
+    "text": "Cirurgia",
+    "correct": false,
+    "explanation": "Ela não traz benefício a mais nesse caso."
+   }
+  ],
+  "explanation": "Sozinho, o exercício pode até ter menos volta da dor do que com a infiltração.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "dor-subacromial-parte-1",
+    "page": 5
+   },
+   {
+    "source": "dor-subacromial-parte-1",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "dor-subacromial-melhor-programa",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Já se sabe qual programa de exercício é o melhor para a dor subacromial.",
+  "statementTrue": false,
+  "explanation": "A diretriz diz que falta prova sobre a forma do exercício. Por isso ela não dá séries nem repetições, e o app também não.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-subacromial-parte-1",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "dor-subacromial-quando-infiltrar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Para que serve a infiltração de corticoide na dor subacromial, segundo a diretriz?",
+  "choices": [
+   {
+    "text": "Curar o tendão",
+    "correct": false,
+    "explanation": "Ela só alivia a dor por um tempo."
+   },
+   {
+    "text": "Permitir o exercício, quando a dor forte não deixa",
+    "correct": true,
+    "explanation": "Ela abre caminho para o tratamento principal."
+   },
+   {
+    "text": "Substituir o exercício",
+    "correct": false,
+    "explanation": "Ela não é tratamento sozinha."
+   },
+   {
+    "text": "Evitar a cirurgia, repetida todo mês",
+    "correct": false,
+    "explanation": "A diretriz pede poucas infiltrações."
+   }
+  ],
+  "explanation": "O alívio é passageiro. Aos 6 e aos 12 meses, somar a infiltração ao exercício não deu menos dor.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-subacromial-parte-1",
+    "page": 5
+   },
+   {
+    "source": "dor-subacromial-parte-1",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "dor-subacromial-descompressao",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "A diretriz holandesa recomenda a cirurgia de descompressão para a maioria das pessoas com dor subacromial.",
+  "statementTrue": false,
+  "explanation": "Ela recomenda fortemente não fazer. Os estudos mostram que a cirurgia não é melhor que o tratamento sem cirurgia.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "dor-subacromial-parte-1",
+    "page": 2
+   },
+   {
+    "source": "dor-subacromial-parte-1",
+    "page": 5
+   },
+   {
+    "source": "dor-subacromial-parte-2",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "dor-subacromial-ruptura-sem-trauma",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Uma pessoa de 60 anos tem ruptura só do supraespinal, com dor e sem trauma. Por onde começar?",
+  "choices": [
+   {
+    "text": "Cirurgia logo",
+    "correct": false,
+    "explanation": "Ela entra se não houver melhora em 3 a 6 meses."
+   },
+   {
+    "text": "Tipoia por 6 semanas",
+    "correct": false,
+    "explanation": "Isso não é tratamento para esse caso."
+   },
+   {
+    "text": "Só remédio para dor",
+    "correct": false,
+    "explanation": "O principal é o exercício."
+   },
+   {
+    "text": "Exercício, com ou sem infiltração",
+    "correct": true,
+    "explanation": "É a primeira escolha antes dos 70 anos."
+   }
+  ],
+  "explanation": "O tratamento sem cirurgia dá certo em cerca de 75% dos casos. É preciso acompanhar, porque a ruptura pode aumentar.",
+  "conceptId": "muscles--supraespinal",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-subacromial-parte-2",
+    "page": 1
+   },
+   {
+    "source": "dor-subacromial-parte-2",
+    "page": 3
+   },
+   {
+    "source": "dor-subacromial-parte-2",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "dor-subacromial-tipoia-depois-da-cirurgia",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Depois da cirurgia de uma ruptura pequena ou média do supraespinal, quanto tempo de tipoia, no máximo?",
+  "choices": [
+   {
+    "text": "Três semanas",
+    "correct": true,
+    "explanation": "Depois disso, o ombro começa a se mover."
+   },
+   {
+    "text": "Seis semanas",
+    "correct": false,
+    "explanation": "Não deu resultado melhor do que três."
+   },
+   {
+    "text": "Três meses",
+    "correct": false,
+    "explanation": "É tempo demais e favorece a rigidez."
+   },
+   {
+    "text": "Nenhuma",
+    "correct": false,
+    "explanation": "A diretriz aceita até três semanas."
+   }
+  ],
+  "explanation": "Mover cedo pode deixar o ombro menos rígido. Em ruptura grande, mover cedo foi ligado a mais nova ruptura.",
+  "conceptId": "muscles--supraespinal",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dor-subacromial-parte-2",
+    "page": 1
+   },
+   {
+    "source": "dor-subacromial-parte-2",
+    "page": 3
+   },
+   {
+    "source": "dor-subacromial-parte-2",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "dor-subacromial-no-trabalho",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que ajuda a evitar que a dor subacromial volte?",
+  "choices": [
+   {
+    "text": "Fazer pausas durante o trabalho",
+    "correct": true,
+    "explanation": "E ajustar o lugar de trabalho."
+   },
+   {
+    "text": "Passar menos tempo com o braço acima do ombro",
+    "correct": true,
+    "explanation": "Alcançar longe e alto força o ombro."
+   },
+   {
+    "text": "Aumentar aos poucos o exercício",
+    "correct": true,
+    "explanation": "O manguito passa a aguentar mais carga."
+   },
+   {
+    "text": "Parar de usar o braço",
+    "correct": false,
+    "explanation": "O movimento continua, dentro do que é confortável."
+   }
+  ],
+  "explanation": "Não há estudo comparando essas medidas. A diretriz se apoia na opinião de especialistas.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "dor-subacromial-parte-1",
+    "page": 4
+   },
+   {
+    "source": "dor-subacromial-parte-1",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "ombro-congelado-fases",
+  "type": "ORDENACAO",
+  "stem": "Ordene as fases do ombro congelado.",
+  "choices": [
+   {
+    "text": "Congelando",
+    "correct": false
+   },
+   {
+    "text": "Congelado",
+    "correct": false
+   },
+   {
+    "text": "Descongelando",
+    "correct": false
+   }
+  ],
+  "explanation": "Cada fase dura meses, e o tempo muda muito de uma pessoa para outra.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "ombro-congelado",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "ombro-congelado-queixa-de-cada-fase",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada fase do ombro congelado à queixa principal.",
+  "pairs": [
+   {
+    "left": "Congelando",
+    "right": "Dor forte, com o movimento começando a diminuir"
+   },
+   {
+    "left": "Congelado",
+    "right": "Dor e rigidez"
+   },
+   {
+    "left": "Descongelando",
+    "right": "Pouca dor, com o movimento voltando"
+   }
+  ],
+  "explanation": "Primeiro a cápsula inflama. Depois ela engrossa e encurta.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "ombro-congelado",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "ombro-congelado-primeiro-movimento",
+  "type": "ESCOLHA_UNICA",
+  "stem": "No ombro congelado, qual movimento costuma ser um dos primeiros a se perder?",
+  "choices": [
+   {
+    "text": "A extensão",
+    "correct": false,
+    "explanation": "Não é o primeiro sinal descrito."
+   },
+   {
+    "text": "A rotação lateral",
+    "correct": true,
+    "explanation": "Com o braço ao lado do corpo."
+   },
+   {
+    "text": "A adução",
+    "correct": false,
+    "explanation": "Não é o primeiro sinal descrito."
+   },
+   {
+    "text": "A elevação da escápula",
+    "correct": false,
+    "explanation": "O problema é na cápsula do ombro."
+   }
+  ],
+  "explanation": "Teste com o braço encostado no corpo e compare com o outro lado.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "ombro-congelado",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "ombro-congelado-ativo-e-passivo",
+  "type": "ESCOLHA_UNICA",
+  "stem": "No ombro congelado, o que acontece quando o examinador move o braço da pessoa?",
+  "choices": [
+   {
+    "text": "O braço vai até o fim",
+    "correct": false,
+    "explanation": "Isso faria pensar em outro problema."
+   },
+   {
+    "text": "Só a rotação medial fica livre",
+    "correct": false,
+    "explanation": "As rotações também diminuem."
+   },
+   {
+    "text": "O movimento também é limitado",
+    "correct": true,
+    "explanation": "A cápsula não deixa."
+   },
+   {
+    "text": "O ombro sai do lugar",
+    "correct": false,
+    "explanation": "O problema é rigidez, e não frouxidão."
+   }
+  ],
+  "explanation": "O movimento ativo e o passivo diminuem juntos. A força do manguito fica quase normal.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "ombro-congelado",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "ombro-congelado-ou-e-o-manguito",
+  "type": "ESCOLHA_UNICA",
+  "stem": "No começo, o ombro congelado parece uma tendinopatia do manguito. O que ajuda a separar os dois com o tempo?",
+  "choices": [
+   {
+    "text": "A dor no ombro",
+    "correct": false,
+    "explanation": "Os dois doem."
+   },
+   {
+    "text": "A dor no fim do movimento",
+    "correct": false,
+    "explanation": "Os dois podem doer no fim do movimento."
+   },
+   {
+    "text": "A idade",
+    "correct": false,
+    "explanation": "A revisão não usa a idade para separar."
+   },
+   {
+    "text": "A perda de movimento que piora a cada consulta",
+    "correct": true,
+    "explanation": "Na tendinopatia, a amplitude não piora sem parar."
+   }
+  ],
+  "explanation": "Por isso vale medir a amplitude em cada consulta.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "ombro-congelado",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "ombro-congelado-doencas-ligadas",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais doenças merecem ser investigadas em quem tem ombro congelado?",
+  "choices": [
+   {
+    "text": "Diabetes",
+    "correct": true,
+    "explanation": "É a ligação mais conhecida."
+   },
+   {
+    "text": "Doença da tireoide",
+    "correct": true,
+    "explanation": "Investigar quando há suspeita."
+   },
+   {
+    "text": "Artrose do joelho",
+    "correct": false,
+    "explanation": "Não está entre as ligações citadas."
+   },
+   {
+    "text": "Asma",
+    "correct": false,
+    "explanation": "Não está entre as ligações citadas."
+   }
+  ],
+  "explanation": "Diabetes mal controlado costuma deixar o quadro mais forte e mais longo.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "ombro-congelado",
+    "page": 1
+   },
+   {
+    "source": "ombro-congelado",
+    "page": 2
+   },
+   {
+    "source": "ombro-congelado",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "ombro-congelado-fase-de-dor-forte",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na fase de dor forte do ombro congelado, o que a fisioterapia deve evitar?",
+  "choices": [
+   {
+    "text": "Mobilização vigorosa",
+    "correct": true,
+    "explanation": "Ela pode aumentar a inflamação e a dor."
+   },
+   {
+    "text": "Calor local",
+    "correct": false,
+    "explanation": "É um dos recursos para aliviar a dor."
+   },
+   {
+    "text": "Movimento leve",
+    "correct": false,
+    "explanation": "Ele entra aos poucos, quando a dor deixa."
+   },
+   {
+    "text": "Orientar o sono",
+    "correct": false,
+    "explanation": "Dormir melhor é uma das metas."
+   }
+  ],
+  "explanation": "Nessa fase, a meta é aliviar a dor e segurar o movimento que resta.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "ombro-congelado",
+    "page": 3
+   },
+   {
+    "source": "ombro-congelado",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "ombro-congelado-dose-do-exercicio",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Quando a dor do ombro congelado diminui, que dose de exercício ativo-assistido a revisão descreve?",
+  "choices": [
+   {
+    "text": "1 vez por semana, por 60 minutos",
+    "correct": false,
+    "explanation": "A revisão pede sessões curtas todo dia."
+   },
+   {
+    "text": "10 vezes por dia, por 1 minuto",
+    "correct": false,
+    "explanation": "São menos sessões, e mais longas."
+   },
+   {
+    "text": "3 a 4 vezes por dia, por 10 a 15 minutos",
+    "correct": true,
+    "explanation": "São sessões curtas e repetidas."
+   },
+   {
+    "text": "Até doer muito, 1 vez por dia",
+    "correct": false,
+    "explanation": "Forçar aumenta a dor."
+   }
+  ],
+  "explanation": "Entram elevação, abdução, rotações e adução cruzando o peito. O treino da escápula e do manguito vai junto.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "ombro-congelado",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "ombro-congelado-quando-operar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Quando a revisão sugere pensar em cirurgia no ombro congelado?",
+  "choices": [
+   {
+    "text": "Logo que a rigidez aparece",
+    "correct": false,
+    "explanation": "A maioria melhora sem cirurgia."
+   },
+   {
+    "text": "Depois de 6 a 9 meses sem melhora com o tratamento",
+    "correct": true,
+    "explanation": "Antes disso, insista no tratamento."
+   },
+   {
+    "text": "Sempre que há diabetes",
+    "correct": false,
+    "explanation": "No diabetes também se tenta primeiro sem cirurgia."
+   },
+   {
+    "text": "Nunca",
+    "correct": false,
+    "explanation": "Ela é uma opção para poucos casos."
+   }
+  ],
+  "explanation": "O tratamento sem cirurgia dá certo em até 90% das pessoas.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "ombro-congelado",
+    "page": 1
+   },
+   {
+    "source": "ombro-congelado",
+    "page": 5
+   },
+   {
+    "source": "ombro-congelado",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "ombro-congelado-radiografia",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "A radiografia do ombro congelado costuma ser normal.",
+  "statementTrue": true,
+  "explanation": "O diagnóstico é pelo exame. A radiografia serve para afastar outras causas, como artrose e tendinite calcária.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "ombro-congelado",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "ombro-congelado-capsulite-adesiva",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "O nome “capsulite adesiva” é o mais certo, porque a cápsula fica colada no osso.",
+  "statementTrue": false,
+  "explanation": "Uma sociedade internacional de cirurgia do ombro e do joelho (ISAKOS) prefere “ombro congelado”. O motivo é que não há aderências na articulação.",
+  "taxonomyId": "membros-superiores--ombro",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "ombro-congelado",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "epicondilite-tendao-mais-atingido",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na epicondilite lateral, que músculo é o mais atingido?",
+  "choices": [
+   {
+    "text": "Bíceps braquial",
+    "correct": false,
+    "explanation": "Ele se prende na frente do cotovelo."
+   },
+   {
+    "text": "Flexor radial do carpo",
+    "correct": false,
+    "explanation": "Os flexores saem do lado de dentro do cotovelo."
+   },
+   {
+    "text": "Tríceps braquial",
+    "correct": false,
+    "explanation": "Ele se prende atrás do cotovelo."
+   },
+   {
+    "text": "Extensor radial curto do carpo",
+    "correct": true,
+    "explanation": "O tendão dele sofre com o esforço repetido."
+   }
+  ],
+  "explanation": "A dor aparece onde o tendão dele se prende, no lado de fora do cotovelo.",
+  "conceptId": "muscles--extensor-radial-curto-do-carpo",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "epicondilite-lateral",
+    "page": 1
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "epicondilite-e-inflamacao",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Na epicondilite lateral crônica, o tendão está cheio de células de inflamação.",
+  "statementTrue": false,
+  "explanation": "Os estudos do tecido mostram desgaste, a tendinose, e não inflamação. Por isso o tratamento busca deixar o tendão mais forte.",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "epicondilite-lateral",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "epicondilite-gestos-que-doem",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais gestos costumam provocar a dor da epicondilite lateral?",
+  "choices": [
+   {
+    "text": "Torcer um pano",
+    "correct": true,
+    "explanation": "É um dos exemplos citados."
+   },
+   {
+    "text": "Segurar um objeto com força",
+    "correct": true,
+    "explanation": "Os extensores firmam o punho."
+   },
+   {
+    "text": "Estender o punho contra resistência",
+    "correct": true,
+    "explanation": "Puxa direto o tendão doente."
+   },
+   {
+    "text": "Descansar o braço na mesa",
+    "correct": false,
+    "explanation": "Sem esforço, a dor costuma diminuir."
+   }
+  ],
+  "explanation": "São gestos em que os extensores do punho trabalham.",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "epicondilite-lateral",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "epicondilite-testes-do-cotovelo",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada teste da epicondilite lateral ao que se faz.",
+  "pairs": [
+   {
+    "left": "Teste da cadeira",
+    "right": "A pessoa ergue uma cadeira com o cotovelo esticado e a palma para baixo"
+   },
+   {
+    "left": "Teste de Mill",
+    "right": "O examinador dobra o punho para baixo e alonga os extensores"
+   },
+   {
+    "left": "Teste do dedo médio",
+    "right": "A pessoa estende o dedo médio contra resistência"
+   }
+  ],
+  "explanation": "O teste é positivo quando dói no epicôndilo lateral.",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "epicondilite-lateral",
+    "page": 2
+   },
+   {
+    "source": "epicondilite-lateral",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "epicondilite-sem-tratar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Sem nenhum tratamento, o que costuma acontecer com a epicondilite lateral?",
+  "choices": [
+   {
+    "text": "Ela piora sempre",
+    "correct": false,
+    "explanation": "A maioria melhora."
+   },
+   {
+    "text": "Até 80% melhoram em um ano",
+    "correct": true,
+    "explanation": "O problema costuma passar sozinho."
+   },
+   {
+    "text": "Ela vira artrose",
+    "correct": false,
+    "explanation": "A revisão não diz isso."
+   },
+   {
+    "text": "Ela melhora em dois dias",
+    "correct": false,
+    "explanation": "Leva semanas ou meses."
+   }
+  ],
+  "explanation": "Isso ajuda a acalmar a pessoa. Quem continua com dor precisa de tratamento.",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "epicondilite-lateral",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "epicondilite-exercicio-de-primeira-linha",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que tipo de exercício virou a primeira escolha na epicondilite lateral?",
+  "choices": [
+   {
+    "text": "O excêntrico",
+    "correct": true,
+    "explanation": "Nos estudos, foi melhor que ultrassom e órtese."
+   },
+   {
+    "text": "O isocinético",
+    "correct": false,
+    "explanation": "Não é o que a revisão destaca."
+   },
+   {
+    "text": "O alongamento sozinho",
+    "correct": false,
+    "explanation": "Ele ajuda, mas o destaque é outro."
+   },
+   {
+    "text": "O de equilíbrio",
+    "correct": false,
+    "explanation": "Ele não trata o tendão do cotovelo."
+   }
+  ],
+  "explanation": "O músculo é alongado enquanto segura uma carga: a mão desce devagar com o peso.",
+  "conceptId": "muscles--extensor-radial-curto-do-carpo",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "epicondilite-lateral",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "epicondilite-dose-do-excentrico",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "A melhor dose do exercício excêntrico para a epicondilite lateral já está definida.",
+  "statementTrue": false,
+  "explanation": "Cada estudo usou um programa diferente. Por isso o app não dá séries nem carga para ele.",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "epicondilite-lateral",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "epicondilite-como-pegar-peso",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que orientação tira carga do lado de fora do cotovelo ao pegar peso?",
+  "choices": [
+   {
+    "text": "Pegar com a palma para baixo",
+    "correct": false,
+    "explanation": "Assim os extensores fazem mais força."
+   },
+   {
+    "text": "Pegar com o cotovelo esticado",
+    "correct": false,
+    "explanation": "É a posição que provoca a dor nos testes."
+   },
+   {
+    "text": "Pegar com a palma para cima",
+    "correct": true,
+    "explanation": "É uma mudança simples do dia a dia."
+   },
+   {
+    "text": "Não pegar peso nunca mais",
+    "correct": false,
+    "explanation": "A orientação é ajustar o gesto, e não parar tudo."
+   }
+  ],
+  "explanation": "Com a palma para cima, a força passa para o lado de dentro do cotovelo.",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "epicondilite-lateral",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "epicondilite-corticoide-no-cotovelo",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Na epicondilite lateral, quem recebe infiltração de corticoide está melhor depois de um ano.",
+  "statementTrue": false,
+  "explanation": "Ela alivia nas primeiras semanas. Depois de um ano, o resultado foi pior que o da fisioterapia e o de só esperar.",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "epicondilite-lateral",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "tunel-do-carpo-onde-formiga",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na síndrome do túnel do carpo, onde a pessoa costuma sentir dor e formigamento?",
+  "choices": [
+   {
+    "text": "Só no dedo mínimo",
+    "correct": false,
+    "explanation": "O dedo mínimo não faz parte dessa área."
+   },
+   {
+    "text": "No dorso da mão inteira",
+    "correct": false,
+    "explanation": "A queixa é mais na palma e nos dedos."
+   },
+   {
+    "text": "No polegar, no indicador, no médio e em metade do anular",
+    "correct": true,
+    "explanation": "Do lado da palma."
+   },
+   {
+    "text": "No cotovelo",
+    "correct": false,
+    "explanation": "O problema é no punho."
+   }
+  ],
+  "explanation": "É a área do nervo mediano, que passa pelo túnel do carpo.",
+  "conceptId": "nerves--median-nerve",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "tunel-do-carpo",
+    "page": 1
+   },
+   {
+    "source": "tunel-do-carpo",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "tunel-do-carpo-sinais-de-gravidade",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais sinais mostram que o túnel do carpo está grave?",
+  "choices": [
+   {
+    "text": "A base do polegar mais fina",
+    "correct": true,
+    "explanation": "É a atrofia da eminência tenar."
+   },
+   {
+    "text": "Fraqueza para abrir e opor o polegar",
+    "correct": true,
+    "explanation": "São músculos do nervo mediano."
+   },
+   {
+    "text": "Sintomas que sobem para o braço",
+    "correct": true,
+    "explanation": "Podem chegar ao ombro."
+   },
+   {
+    "text": "Formigamento só no dedo mínimo",
+    "correct": false,
+    "explanation": "Essa não é a área do nervo mediano."
+   }
+  ],
+  "explanation": "A gravidade nem sempre combina com a força dos sintomas.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "tunel-do-carpo",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "tunel-do-carpo-quem-tem-mais-risco",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Que condições dobram o risco de ter síndrome do túnel do carpo?",
+  "choices": [
+   {
+    "text": "Obesidade",
+    "correct": true,
+    "explanation": "Pode mudar o equilíbrio dos líquidos do corpo."
+   },
+   {
+    "text": "Diabetes",
+    "correct": true,
+    "explanation": "Pode prejudicar os vasos pequenos."
+   },
+   {
+    "text": "Hipotireoidismo",
+    "correct": true,
+    "explanation": "Também está ligado ao risco."
+   },
+   {
+    "text": "Miopia",
+    "correct": false,
+    "explanation": "Não tem relação citada."
+   }
+  ],
+  "explanation": "Elas podem aumentar a pressão no túnel ou diminuir a chegada de sangue ao nervo.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "tunel-do-carpo",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "tunel-do-carpo-leve-ou-grave",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que as diretrizes citadas na revisão indicam para o túnel do carpo?",
+  "choices": [
+   {
+    "text": "Cirurgia para todos",
+    "correct": false,
+    "explanation": "Os casos leves e moderados começam sem cirurgia."
+   },
+   {
+    "text": "Tratamento sem cirurgia nos casos leves e moderados, e cirurgia nos graves",
+    "correct": true,
+    "explanation": "A gravidade decide o caminho."
+   },
+   {
+    "text": "Repouso para todos",
+    "correct": false,
+    "explanation": "Há tratamento com melhor efeito."
+   },
+   {
+    "text": "Tratamento sem cirurgia só nos casos graves",
+    "correct": false,
+    "explanation": "É o contrário."
+   }
+  ],
+  "explanation": "Na cirurgia, de 80% a 90% das pessoas têm bom resultado a longo prazo.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "tunel-do-carpo",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "tunel-do-carpo-posicao-da-tala",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Em que posição a tala deve deixar o punho no túnel do carpo?",
+  "choices": [
+   {
+    "text": "Bem dobrado para baixo",
+    "correct": false,
+    "explanation": "A flexão aliviou menos."
+   },
+   {
+    "text": "Dobrado 20° para trás",
+    "correct": false,
+    "explanation": "Aliviou menos que o punho reto."
+   },
+   {
+    "text": "Desviado para o lado do polegar",
+    "correct": false,
+    "explanation": "O estudo citado não testou essa posição."
+   },
+   {
+    "text": "Reto, em posição neutra",
+    "correct": true,
+    "explanation": "Foi a posição que mais aliviou."
+   }
+  ],
+  "explanation": "A diferença aparece em duas semanas de uso.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "tunel-do-carpo",
+    "page": 28
+   },
+   {
+    "source": "tunel-do-carpo",
+    "page": 29
+   }
+  ]
+ },
+ {
+  "id": "tunel-do-carpo-manual-ou-eletro",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Nos estudos que compararam as duas, qual foi melhor para o túnel do carpo?",
+  "choices": [
+   {
+    "text": "A terapia manual",
+    "correct": true,
+    "explanation": "Melhorou mais os sintomas e a função."
+   },
+   {
+    "text": "A eletroterapia",
+    "correct": false,
+    "explanation": "Sozinha, ela rendeu menos."
+   },
+   {
+    "text": "As duas foram iguais",
+    "correct": false,
+    "explanation": "Houve diferença a favor da terapia manual."
+   },
+   {
+    "text": "Nenhuma ajudou",
+    "correct": false,
+    "explanation": "As duas tiveram algum efeito a curto prazo."
+   }
+  ],
+  "explanation": "A terapia manual juntou mobilização do nervo, dos ossos do carpo e do tecido mole.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "tunel-do-carpo",
+    "page": 26
+   },
+   {
+    "source": "tunel-do-carpo",
+    "page": 29
+   }
+  ]
+ },
+ {
+  "id": "tunel-do-carpo-longo-prazo",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Já se sabe que o tratamento sem cirurgia resolve o túnel do carpo por muitos anos.",
+  "statementTrue": false,
+  "explanation": "O efeito foi visto a curto prazo. Poucos estudos acompanharam por mais tempo.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "tunel-do-carpo",
+    "page": 29
+   },
+   {
+    "source": "tunel-do-carpo",
+    "page": 32
+   }
+  ]
+ },
+ {
+  "id": "tunel-do-carpo-questionario-de-boston",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Para que serve o Questionário de Boston?",
+  "choices": [
+   {
+    "text": "Medir o equilíbrio",
+    "correct": false,
+    "explanation": "Ele é sobre a mão."
+   },
+   {
+    "text": "Medir a força da pinça",
+    "correct": false,
+    "explanation": "Para isso existe aparelho."
+   },
+   {
+    "text": "Medir os sintomas e a função no túnel do carpo",
+    "correct": true,
+    "explanation": "Tem uma parte para cada coisa."
+   },
+   {
+    "text": "Escolher a cirurgia",
+    "correct": false,
+    "explanation": "Ele mede, e não decide o tratamento."
+   }
+  ],
+  "explanation": "A pessoa responde sobre os sintomas e sobre as tarefas da mão.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "tunel-do-carpo",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "tunel-do-carpo-mobilizar-o-mediano",
+  "type": "ORDENACAO",
+  "stem": "Uma forma de mobilizar o nervo mediano começa no ombro e termina no cotovelo. Ordene as posições.",
+  "choices": [
+   {
+    "text": "Abrir o braço até 90°",
+    "correct": false
+   },
+   {
+    "text": "Rodar o braço para fora",
+    "correct": false
+   },
+   {
+    "text": "Estender o punho e os dedos",
+    "correct": false
+   },
+   {
+    "text": "Virar a palma para cima",
+    "correct": false
+   },
+   {
+    "text": "Esticar o cotovelo",
+    "correct": false
+   }
+  ],
+  "explanation": "É uma das descrições usadas nos estudos. Outras mexem só no punho e na mão.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "tunel-do-carpo",
+    "page": 26
+   }
+  ]
+ }
+]

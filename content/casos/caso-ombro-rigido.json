@@ -1,0 +1,426 @@
+{
+ "id": "caso-ombro-rigido",
+ "title": "O ombro que perde movimento a cada mês",
+ "summary": "Dor no ombro há três meses, sem trauma, em uma pessoa com diabetes.",
+ "objective": "Separar ombro congelado de problema do manguito, reconhecer a fase e escolher o tratamento dela.",
+ "taxonomyId": "membros-superiores--ombro",
+ "case": {
+  "origin": "FICTICIO",
+  "steps": [
+   {
+    "stage": "ANAMNESE",
+    "title": "A queixa",
+    "facts": [
+     {
+      "text": "Pessoa de 52 anos, com diabetes, trabalha em escritório.",
+      "invented": true
+     },
+     {
+      "text": "Dor no ombro direito há três meses, sem queda nem pancada.",
+      "invented": true
+     },
+     {
+      "text": "A dor atrapalha o sono quando ela deita sobre esse lado.",
+      "invented": true
+     },
+     {
+      "text": "Ela diz que a cada mês levanta menos o braço.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que examinar primeiro?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Testar só a força",
+       "rating": "PARCIAL",
+       "feedback": "A força ajuda, porque fica quase normal no ombro congelado. Sozinha, ela não mostra a rigidez.",
+       "consequence": "A força está quase igual nos dois lados. Falta medir o movimento.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      },
+      {
+       "text": "Pedir ressonância antes de examinar",
+       "rating": "INADEQUADA",
+       "feedback": "O diagnóstico é pelo exame. A ressonância não é rotina e serve para afastar outra causa.",
+       "consequence": "O exame de imagem demora, e a pessoa continua sem resposta.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 2,
+         "pageEnd": 2
+        },
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 3,
+         "pageEnd": 3
+        }
+       ]
+      },
+      {
+       "text": "Comparar o movimento ativo e o passivo dos dois ombros",
+       "rating": "ADEQUADA",
+       "feedback": "No ombro congelado, os dois ficam limitados. Esse é um dos achados mais importantes.",
+       "consequence": "Você mede os dois lados, com a pessoa mexendo e depois com você mexendo.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "EXAME",
+    "title": "O que o exame mostra",
+    "facts": [
+     {
+      "text": "Flexão de 90°, rotação lateral de 5° com o braço junto ao corpo e mão que não passa da nádega.",
+      "invented": true
+     },
+     {
+      "text": "Com você movendo o braço, os números são os mesmos.",
+      "invented": true
+     },
+     {
+      "text": "A força do manguito está quase igual à do outro lado.",
+      "invented": true
+     },
+     {
+      "text": "A radiografia que ela trouxe é normal.",
+      "invented": true
+     },
+     {
+      "text": "Há restrição global quando a flexão fica abaixo de 100°, a rotação lateral abaixo de 10° e a rotação medial não chega à L5.",
+      "refs": [
+       {
+        "sourceId": "ombro-congelado",
+        "pageStart": 2,
+        "pageEnd": 2
+       }
+      ]
+     }
+    ],
+    "decision": {
+     "question": "Qual é a hipótese mais provável?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Tendinopatia do manguito",
+       "rating": "PARCIAL",
+       "feedback": "No começo, as duas se parecem. Mas na tendinopatia a amplitude não piora a cada consulta, como ela conta.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      },
+      {
+       "text": "Ombro congelado",
+       "rating": "ADEQUADA",
+       "feedback": "O movimento ativo e o passivo estão limitados em mais de uma direção, sem trauma, com radiografia normal.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 1,
+         "pageEnd": 1
+        },
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      },
+      {
+       "text": "Artrose do ombro",
+       "rating": "INADEQUADA",
+       "feedback": "A radiografia serve para afastar artrose, e a dela é normal.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      }
+     ]
+    },
+    "conceptIds": [
+     "joints--articular-capsule-of-glenohumeral-joint",
+     "muscles--supraespinal"
+    ]
+   },
+   {
+    "stage": "HIPOTESE",
+    "title": "Em que fase ela está",
+    "facts": [
+     {
+      "text": "A dor é forte, principalmente à noite. O movimento começou a diminuir e segue diminuindo.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "Qual é a fase?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Descongelando",
+       "rating": "INADEQUADA",
+       "feedback": "Nessa fase quase não há dor, e o movimento está voltando. Com ela é o contrário.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      },
+      {
+       "text": "Congelando",
+       "rating": "ADEQUADA",
+       "feedback": "A dor é a queixa principal, e a perda de movimento está começando. Essa fase dura de 2 a 6 meses.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      },
+      {
+       "text": "Congelado",
+       "rating": "PARCIAL",
+       "feedback": "Ela já perdeu bastante movimento. Mas nessa fase a dor começa a diminuir, e a rigidez passa a mandar.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "CONDUTA",
+    "title": "O começo do tratamento",
+    "facts": [
+     {
+      "text": "Ela quer “soltar o ombro à força” para voltar logo à natação.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que fazer agora? Marque tudo o que couber.",
+     "multiple": true,
+     "options": [
+      {
+       "text": "Imobilizar o braço até a dor sumir",
+       "rating": "INADEQUADA",
+       "feedback": "A meta também é manter o movimento. Nenhum tratamento tira a dor toda, e esperar por isso só atrasa.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 3,
+         "pageEnd": 3
+        }
+       ]
+      },
+      {
+       "text": "Conversar com o médico sobre o controle do diabetes e a dor",
+       "rating": "ADEQUADA",
+       "feedback": "Diabetes mal controlado pode deixar o quadro mais longo. Remédio ou infiltração, decididos pelo médico, ajudam a fazer a fisioterapia.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 3,
+         "pageEnd": 3
+        },
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "Aliviar a dor e manter o movimento leve, sem forçar",
+       "rating": "ADEQUADA",
+       "feedback": "Nessa fase, a meta é diminuir a dor e segurar o movimento que resta.",
+       "consequence": "Ela dorme melhor e aceita fazer sessões curtas em casa.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 3,
+         "pageEnd": 3
+        },
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "Mobilizar com força até o fim do movimento",
+       "rating": "INADEQUADA",
+       "feedback": "A mobilização vigorosa pode aumentar a inflamação e a dor nessa fase.",
+       "consequence": "A dor piora por vários dias, e ela falta à sessão seguinte.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 3,
+         "pageEnd": 3
+        },
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "REAVALIACAO",
+    "title": "Dois meses depois",
+    "facts": [
+     {
+      "text": "A dor à noite quase sumiu. O ombro continua rígido, com 95° de flexão.",
+      "invented": true
+     },
+     {
+      "text": "Ela pergunta se já é hora de operar.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "Qual é o próximo passo?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Passar para um programa mantido de ganho de movimento",
+       "rating": "ADEQUADA",
+       "feedback": "Agora a rigidez manda. Entram sessões curtas ao longo do dia, alongamento e fortalecimento da escápula e do manguito.",
+       "consequence": "Você combina de 3 a 4 sessões por dia, de 10 a 15 minutos.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 3,
+         "pageEnd": 3
+        },
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "Dar alta, porque a dor passou",
+       "rating": "INADEQUADA",
+       "feedback": "Falta recuperar o movimento. A fisioterapia continua até o fim.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 3,
+         "pageEnd": 3
+        }
+       ]
+      },
+      {
+       "text": "Encaminhar para cirurgia",
+       "rating": "INADEQUADA",
+       "feedback": "A cirurgia entra quando 6 a 9 meses de tratamento não resolvem. Ela tem dois.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 5,
+         "pageEnd": 5
+        },
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 8,
+         "pageEnd": 8
+        }
+       ]
+      }
+     ]
+    },
+    "conceptIds": [
+     "joints--articular-capsule-of-glenohumeral-joint"
+    ]
+   }
+  ],
+  "closing": [
+   {
+    "text": "O ombro congelado passa por três fases, e o tratamento muda com a fase.",
+    "refs": [
+     {
+      "sourceId": "ombro-congelado",
+      "pageStart": 2,
+      "pageEnd": 2
+     },
+     {
+      "sourceId": "ombro-congelado",
+      "pageStart": 3,
+      "pageEnd": 3
+     }
+    ]
+   },
+   {
+    "text": "O tratamento sem cirurgia dá certo em até 90% das pessoas. A melhora costuma levar de 12 a 18 meses.",
+    "refs": [
+     {
+      "sourceId": "ombro-congelado",
+      "pageStart": 1,
+      "pageEnd": 1
+     },
+     {
+      "sourceId": "ombro-congelado",
+      "pageStart": 3,
+      "pageEnd": 3
+     }
+    ]
+   },
+   {
+    "text": "Quem tem diabetes pode ter um quadro mais forte e mais longo. Mesmo assim, começa sem cirurgia.",
+    "refs": [
+     {
+      "sourceId": "ombro-congelado",
+      "pageStart": 3,
+      "pageEnd": 3
+     }
+    ]
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "ombro-congelado-ativo-e-passivo",
+   "ombro-congelado-ou-e-o-manguito",
+   "ombro-congelado-doencas-ligadas",
+   "ombro-congelado-quando-operar"
+  ],
+  "diagramIds": [
+   "ombro-congelado-fases"
+  ],
+  "itemIds": [
+   "ombro-congelado-por-fase"
+  ]
+ }
+}

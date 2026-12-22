@@ -1,0 +1,109 @@
+[
+ {
+  "id": "ombro-congelado-fases",
+  "title": "Ombro congelado: quanto dura cada fase",
+  "description": "As três fases e o que muda no tratamento. O tempo varia muito: a fonte dá quanto cada fase dura, e não o mês em que ela começa.",
+  "taxonomyId": "membros-superiores--ombro",
+  "unit": "MES",
+  "since": "começo da dor",
+  "events": [
+   {
+    "start": 0,
+    "end": 6,
+    "label": "Dura de 2 a 6 meses",
+    "title": "Congelando",
+    "group": "Fase",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "ombro-congelado",
+      "page": 2
+     },
+     {
+      "source": "ombro-congelado",
+      "page": 3
+     }
+    ],
+    "description": "A dor manda e atrapalha o sono. O movimento começa a diminuir. A meta é aliviar a dor e segurar o movimento, sem forçar."
+   },
+   {
+    "start": 2,
+    "end": 18,
+    "label": "Dura de 4 a 12 meses",
+    "title": "Congelado",
+    "group": "Fase",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "ombro-congelado",
+      "page": 2
+     },
+     {
+      "source": "ombro-congelado",
+      "page": 3
+     }
+    ],
+    "description": "A dor vai diminuindo e a rigidez passa a mandar. A meta é ganhar movimento aos poucos, com um programa mantido."
+   },
+   {
+    "start": 6,
+    "end": 44,
+    "label": "Dura de 6 a 26 meses",
+    "title": "Descongelando",
+    "group": "Fase",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "ombro-congelado",
+      "page": 2
+     },
+     {
+      "source": "ombro-congelado",
+      "page": 3
+     }
+    ],
+    "description": "Quase não há dor, e o movimento volta. A fisioterapia continua até recuperar o movimento do dia a dia e depois o movimento todo."
+   },
+   {
+    "start": 6,
+    "end": 9,
+    "label": "Depois de 6 a 9 meses de tratamento",
+    "title": "Hora de rever o plano",
+    "group": "Decisão",
+    "refs": [
+     {
+      "source": "ombro-congelado",
+      "page": 1
+     },
+     {
+      "source": "ombro-congelado",
+      "page": 5
+     },
+     {
+      "source": "ombro-congelado",
+      "page": 8
+     }
+    ],
+    "description": "Se o tratamento sem cirurgia não ajudou nesse tempo, a pessoa conversa com o médico sobre outras opções. É a minoria dos casos."
+   },
+   {
+    "start": 12,
+    "end": 18,
+    "label": "12 a 18 meses",
+    "title": "Melhora da maioria",
+    "group": "Decisão",
+    "refs": [
+     {
+      "source": "ombro-congelado",
+      "page": 1
+     },
+     {
+      "source": "ombro-congelado",
+      "page": 3
+     }
+    ],
+    "description": "Com o tratamento sem cirurgia, os sintomas vão embora aos poucos nesse tempo, na maioria das pessoas."
+   }
+  ]
+ }
+]

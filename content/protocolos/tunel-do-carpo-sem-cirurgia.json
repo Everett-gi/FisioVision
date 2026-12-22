@@ -1,0 +1,308 @@
+{
+ "id": "tunel-do-carpo-sem-cirurgia",
+ "title": "Túnel do carpo leve ou moderado: mobilização e tala",
+ "summary": "O que os estudos usaram, com a dose de cada um, para casos leves e moderados.",
+ "objective": "Saber que técnicas têm estudo no túnel do carpo leve e moderado, com que dose, e quando a cirurgia entra.",
+ "taxonomyId": "membros-superiores--punho-e-mao",
+ "protocol": {
+  "guidelineId": "tunel-do-carpo",
+  "condition": {
+   "text": "Síndrome do túnel do carpo leve ou moderada, sem outra doença que explique.",
+   "refs": [
+    {
+     "sourceId": "tunel-do-carpo",
+     "pageStart": 2,
+     "pageEnd": 2
+    },
+    {
+     "sourceId": "tunel-do-carpo",
+     "pageStart": 10,
+     "pageEnd": 10
+    }
+   ]
+  },
+  "criteria": [
+   {
+    "text": "Entra: caso leve ou moderado.",
+    "refs": [
+     {
+      "sourceId": "tunel-do-carpo",
+      "pageStart": 2,
+      "pageEnd": 2
+     }
+    ]
+   },
+   {
+    "text": "Não entra: caso grave, com a base do polegar fina e fraqueza do polegar. Nele, as diretrizes citadas indicam cirurgia.",
+    "refs": [
+     {
+      "sourceId": "tunel-do-carpo",
+      "pageStart": 2,
+      "pageEnd": 2
+     }
+    ]
+   }
+  ],
+  "evidence": {
+   "level": "NAO_INFORMADA",
+   "note": "A revisão achou benefício da terapia manual e da eletroterapia a curto prazo, mas não sabe dizer qual é a melhor combinação.",
+   "refs": [
+    {
+     "sourceId": "tunel-do-carpo",
+     "pageStart": 29,
+     "pageEnd": 29
+    },
+    {
+     "sourceId": "tunel-do-carpo",
+     "pageStart": 32,
+     "pageEnd": 32
+    }
+   ]
+  },
+  "contraindicationsMissing": true,
+  "precautions": [
+   {
+    "text": "Quem tem diabetes ou outra doença do corpo todo ficou de fora da maioria dos estudos. O resultado nessas pessoas é menos certo.",
+    "refs": [
+     {
+      "sourceId": "tunel-do-carpo",
+      "pageStart": 1,
+      "pageEnd": 1
+     },
+     {
+      "sourceId": "tunel-do-carpo",
+      "pageStart": 2,
+      "pageEnd": 2
+     }
+    ]
+   }
+  ],
+  "stop": [],
+  "phases": [
+   {
+    "name": "Tratamento de 10 semanas",
+    "goals": [
+     {
+      "text": "Diminuir a dor e o formigamento.",
+      "refs": [
+       {
+        "sourceId": "tunel-do-carpo",
+        "pageStart": 26,
+        "pageEnd": 26
+       },
+       {
+        "sourceId": "tunel-do-carpo",
+        "pageStart": 29,
+        "pageEnd": 29
+       }
+      ]
+     },
+     {
+      "text": "Melhorar o uso da mão.",
+      "refs": [
+       {
+        "sourceId": "tunel-do-carpo",
+        "pageStart": 26,
+        "pageEnd": 26
+       },
+       {
+        "sourceId": "tunel-do-carpo",
+        "pageStart": 29,
+        "pageEnd": 29
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Mobilização neural do nervo mediano",
+      "parameters": [
+       {
+        "kind": "POSICAO",
+        "text": "Braço aberto a 90° e rodado para fora, punho e dedos estendidos, palma para cima e cotovelo esticado. É uma das descrições usadas nos estudos.",
+        "refs": [
+         {
+          "sourceId": "tunel-do-carpo",
+          "pageStart": 26,
+          "pageEnd": 26
+         }
+        ]
+       },
+       {
+        "kind": "DURACAO",
+        "text": "20 minutos por sessão, por 10 semanas.",
+        "refs": [
+         {
+          "sourceId": "tunel-do-carpo",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       },
+       {
+        "kind": "FREQUENCIA",
+        "text": "2 vezes por semana.",
+        "refs": [
+         {
+          "sourceId": "tunel-do-carpo",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "note": "Sozinha, melhorou sintomas e função em comparação com um grupo sem esse tratamento. O efeito foi medido a curto prazo, em estudos de qualidade metodológica moderada.",
+       "refs": [
+        {
+         "sourceId": "tunel-do-carpo",
+         "pageStart": 10,
+         "pageEnd": 10
+        },
+        {
+         "sourceId": "tunel-do-carpo",
+         "pageStart": 29,
+         "pageEnd": 29
+        }
+       ]
+      },
+      "conceptIds": [
+       "nerves--median-nerve"
+      ]
+     },
+     {
+      "name": "Mobilização dos ossos do carpo",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Tração e deslizamento para o dorso e para a palma na primeira fileira do carpo.",
+        "refs": [
+         {
+          "sourceId": "tunel-do-carpo",
+          "pageStart": 26,
+          "pageEnd": 26
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "note": "Com a tala noturna, foi melhor que só a tala. O efeito foi medido a curto prazo, em estudos de qualidade metodológica moderada.",
+       "refs": [
+        {
+         "sourceId": "tunel-do-carpo",
+         "pageStart": 29,
+         "pageEnd": 29
+        }
+       ]
+      },
+      "conceptIds": [
+       "skeleton--scaphoid-bone",
+       "skeleton--lunate-bone"
+      ]
+     },
+     {
+      "name": "Deslizamento dos tendões e do nervo na mão",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Seis posições: mão fechada, dedos estendidos, punho estendido, polegar estendido, palma para cima e um leve alongamento do polegar com a outra mão.",
+        "refs": [
+         {
+          "sourceId": "tunel-do-carpo",
+          "pageStart": 26,
+          "pageEnd": 26
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "note": "Os estudos usaram junto com outro tratamento.",
+       "refs": [
+        {
+         "sourceId": "tunel-do-carpo",
+         "pageStart": 26,
+         "pageEnd": 26
+        },
+        {
+         "sourceId": "tunel-do-carpo",
+         "pageStart": 30,
+         "pageEnd": 30
+        }
+       ]
+      },
+      "conceptIds": [
+       "nerves--median-nerve"
+      ]
+     },
+     {
+      "name": "Tala de punho à noite",
+      "parameters": [
+       {
+        "kind": "POSICAO",
+        "text": "Punho reto, em posição neutra.",
+        "refs": [
+         {
+          "sourceId": "tunel-do-carpo",
+          "pageStart": 28,
+          "pageEnd": 28
+         },
+         {
+          "sourceId": "tunel-do-carpo",
+          "pageStart": 29,
+          "pageEnd": 29
+         }
+        ]
+       },
+       {
+        "kind": "FREQUENCIA",
+        "text": "À noite. Foi o uso mais comum nos estudos.",
+        "refs": [
+         {
+          "sourceId": "tunel-do-carpo",
+          "pageStart": 26,
+          "pageEnd": 26
+         }
+        ]
+       },
+       {
+        "kind": "EQUIPAMENTO",
+        "text": "Tala de punho. Feita sob medida, deve servir melhor.",
+        "refs": [
+         {
+          "sourceId": "tunel-do-carpo",
+          "pageStart": 29,
+          "pageEnd": 29
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "note": "Somar a tala a outro tratamento pareceu melhor que deixar a tala de fora.",
+       "refs": [
+        {
+         "sourceId": "tunel-do-carpo",
+         "pageStart": 28,
+         "pageEnd": 28
+        }
+       ]
+      }
+     }
+    ],
+    "advanceMissing": true
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "tunel-do-carpo-onde-formiga",
+   "tunel-do-carpo-sinais-de-gravidade",
+   "tunel-do-carpo-leve-ou-grave",
+   "tunel-do-carpo-posicao-da-tala",
+   "tunel-do-carpo-mobilizar-o-mediano"
+  ]
+ }
+}

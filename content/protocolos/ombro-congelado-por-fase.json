@@ -1,0 +1,438 @@
+{
+ "id": "ombro-congelado-por-fase",
+ "title": "Ombro congelado: fisioterapia em cada fase",
+ "summary": "O que fazer quando a dor manda, quando a rigidez manda e quando o movimento volta.",
+ "objective": "Reconhecer a fase do ombro congelado e escolher o tratamento que combina com ela.",
+ "taxonomyId": "membros-superiores--ombro",
+ "protocol": {
+  "guidelineId": "ombro-congelado",
+  "condition": {
+   "text": "Ombro congelado primário: ombro rígido sem trauma, infecção ou doença inflamatória que explique.",
+   "refs": [
+    {
+     "sourceId": "ombro-congelado",
+     "pageStart": 1,
+     "pageEnd": 1
+    }
+   ]
+  },
+  "criteria": [
+   {
+    "text": "Entra: flexão menor que 100°, rotação lateral menor que 10° e rotação medial que não chega à L5, no movimento ativo e no passivo.",
+    "refs": [
+     {
+      "sourceId": "ombro-congelado",
+      "pageStart": 2,
+      "pageEnd": 2
+     }
+    ]
+   },
+   {
+    "text": "Não entra: rigidez depois de trauma, infecção ou doença inflamatória. Essa é a rigidez secundária.",
+    "refs": [
+     {
+      "sourceId": "ombro-congelado",
+      "pageStart": 1,
+      "pageEnd": 1
+     }
+    ]
+   }
+  ],
+  "evidence": {
+   "level": "NAO_INFORMADA",
+   "note": "Nenhum tratamento sem cirurgia se mostrou muito melhor que os outros. A revisão sugere juntar remédio para a dor, infiltração e fisioterapia mantida.",
+   "refs": [
+    {
+     "sourceId": "ombro-congelado",
+     "pageStart": 8,
+     "pageEnd": 8
+    }
+   ]
+  },
+  "contraindicationsMissing": true,
+  "precautions": [
+   {
+    "text": "Na fase de dor forte, evitar a mobilização vigorosa: ela pode aumentar a inflamação e a dor.",
+    "refs": [
+     {
+      "sourceId": "ombro-congelado",
+      "pageStart": 3,
+      "pageEnd": 3
+     },
+     {
+      "sourceId": "ombro-congelado",
+      "pageStart": 4,
+      "pageEnd": 4
+     }
+    ]
+   },
+   {
+    "text": "Investigar diabetes e, com suspeita, doença da tireoide. Sem controle, o quadro pode durar mais.",
+    "refs": [
+     {
+      "sourceId": "ombro-congelado",
+      "pageStart": 2,
+      "pageEnd": 2
+     },
+     {
+      "sourceId": "ombro-congelado",
+      "pageStart": 3,
+      "pageEnd": 3
+     }
+    ]
+   },
+   {
+    "text": "Se não houver melhora em 6 a 9 meses de tratamento, conversar com o médico sobre outras opções.",
+    "refs": [
+     {
+      "sourceId": "ombro-congelado",
+      "pageStart": 5,
+      "pageEnd": 5
+     },
+     {
+      "sourceId": "ombro-congelado",
+      "pageStart": 8,
+      "pageEnd": 8
+     }
+    ]
+   }
+  ],
+  "stop": [],
+  "phases": [
+   {
+    "name": "Congelando: a dor manda (2 a 6 meses)",
+    "goals": [
+     {
+      "text": "Diminuir a dor, para a pessoa dormir e cuidar de si.",
+      "refs": [
+       {
+        "sourceId": "ombro-congelado",
+        "pageStart": 3,
+        "pageEnd": 3
+       }
+      ]
+     },
+     {
+      "text": "Segurar o movimento que ainda existe.",
+      "refs": [
+       {
+        "sourceId": "ombro-congelado",
+        "pageStart": 3,
+        "pageEnd": 3
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Recursos para aliviar a dor",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Calor local, ultrassom, laser ou ondas curtas.",
+        "refs": [
+         {
+          "sourceId": "ombro-congelado",
+          "pageStart": 4,
+          "pageEnd": 4
+         }
+        ]
+       },
+       {
+        "kind": "PROGRESSAO",
+        "text": "Quando a dor diminui, entra o exercício de mobilidade.",
+        "refs": [
+         {
+          "sourceId": "ombro-congelado",
+          "pageStart": 4,
+          "pageEnd": 4
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "refs": []
+      }
+     },
+     {
+      "name": "Exercício ativo-assistido do ombro",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Elevar o braço para a frente, abrir, rodar para dentro e para fora e cruzar na frente do peito, com ajuda do outro braço ou do fisioterapeuta.",
+        "refs": [
+         {
+          "sourceId": "ombro-congelado",
+          "pageStart": 4,
+          "pageEnd": 4
+         }
+        ]
+       },
+       {
+        "kind": "FREQUENCIA",
+        "text": "3 a 4 sessões por dia.",
+        "refs": [
+         {
+          "sourceId": "ombro-congelado",
+          "pageStart": 4,
+          "pageEnd": 4
+         }
+        ]
+       },
+       {
+        "kind": "DURACAO",
+        "text": "10 a 15 minutos por sessão.",
+        "refs": [
+         {
+          "sourceId": "ombro-congelado",
+          "pageStart": 4,
+          "pageEnd": 4
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "refs": []
+      },
+      "conceptIds": [
+       "joints--articular-capsule-of-glenohumeral-joint"
+      ]
+     }
+    ],
+    "advance": [
+     {
+      "text": "A dor diminuiu e deixa a pessoa fazer o exercício de mobilidade.",
+      "refs": [
+       {
+        "sourceId": "ombro-congelado",
+        "pageStart": 3,
+        "pageEnd": 3
+       },
+       {
+        "sourceId": "ombro-congelado",
+        "pageStart": 4,
+        "pageEnd": 4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Congelado: a rigidez manda (4 a 12 meses)",
+    "goals": [
+     {
+      "text": "Ganhar movimento aos poucos, com um programa mantido.",
+      "refs": [
+       {
+        "sourceId": "ombro-congelado",
+        "pageStart": 3,
+        "pageEnd": 3
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Exercício ativo-assistido do ombro",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Elevar o braço para a frente, abrir, rodar para dentro e para fora e cruzar na frente do peito, com ajuda do outro braço ou do fisioterapeuta.",
+        "refs": [
+         {
+          "sourceId": "ombro-congelado",
+          "pageStart": 4,
+          "pageEnd": 4
+         }
+        ]
+       },
+       {
+        "kind": "FREQUENCIA",
+        "text": "3 a 4 sessões por dia.",
+        "refs": [
+         {
+          "sourceId": "ombro-congelado",
+          "pageStart": 4,
+          "pageEnd": 4
+         }
+        ]
+       },
+       {
+        "kind": "DURACAO",
+        "text": "10 a 15 minutos por sessão.",
+        "refs": [
+         {
+          "sourceId": "ombro-congelado",
+          "pageStart": 4,
+          "pageEnd": 4
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "refs": []
+      },
+      "conceptIds": [
+       "joints--articular-capsule-of-glenohumeral-joint"
+      ]
+     },
+     {
+      "name": "Alongamento em quatro direções",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Alongar o ombro em quatro direções. A revisão cita o exercício e não detalha cada uma.",
+        "refs": [
+         {
+          "sourceId": "ombro-congelado",
+          "pageStart": 4,
+          "pageEnd": 4
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "note": "Num estudo, quem estava nessa fase ficou satisfeito com esse alongamento.",
+       "refs": [
+        {
+         "sourceId": "ombro-congelado",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      "conceptIds": [
+       "joints--articular-capsule-of-glenohumeral-joint"
+      ]
+     },
+     {
+      "name": "Mobilização articular",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Graus baixos e altos de mobilização, no fim dessa fase.",
+        "refs": [
+         {
+          "sourceId": "ombro-congelado",
+          "pageStart": 4,
+          "pageEnd": 4
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "refs": []
+      },
+      "conceptIds": [
+       "joints--articular-capsule-of-glenohumeral-joint"
+      ]
+     },
+     {
+      "name": "Fortalecimento da escápula, do manguito e do tronco",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Junto com o ganho de movimento.",
+        "refs": [
+         {
+          "sourceId": "ombro-congelado",
+          "pageStart": 4,
+          "pageEnd": 4
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "refs": []
+      },
+      "conceptIds": [
+       "muscles--supraespinal",
+       "muscles--infraespinal",
+       "muscles--redondo-menor",
+       "muscles--subescapular"
+      ]
+     }
+    ],
+    "advance": [
+     {
+      "text": "Pouca ou nenhuma dor, com o movimento melhorando há várias semanas.",
+      "refs": [
+       {
+        "sourceId": "ombro-congelado",
+        "pageStart": 3,
+        "pageEnd": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Descongelando: o movimento volta (6 a 26 meses)",
+    "goals": [
+     {
+      "text": "Recuperar primeiro o movimento do dia a dia e depois o movimento todo.",
+      "refs": [
+       {
+        "sourceId": "ombro-congelado",
+        "pageStart": 3,
+        "pageEnd": 3
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Fisioterapia mantida",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Continuar a mobilidade e o fortalecimento. É a base do tratamento nessa fase.",
+        "refs": [
+         {
+          "sourceId": "ombro-congelado",
+          "pageStart": 3,
+          "pageEnd": 3
+         },
+         {
+          "sourceId": "ombro-congelado",
+          "pageStart": 4,
+          "pageEnd": 4
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "refs": []
+      },
+      "conceptIds": [
+       "muscles--supraespinal",
+       "muscles--infraespinal",
+       "muscles--redondo-menor",
+       "muscles--subescapular"
+      ]
+     }
+    ],
+    "advanceMissing": true
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "ombro-congelado-fases",
+   "ombro-congelado-queixa-de-cada-fase",
+   "ombro-congelado-fase-de-dor-forte",
+   "ombro-congelado-dose-do-exercicio",
+   "ombro-congelado-quando-operar"
+  ],
+  "diagramIds": [
+   "ombro-congelado-fases"
+  ]
+ }
+}
