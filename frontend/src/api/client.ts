@@ -161,7 +161,11 @@ const session: Middleware = {
   },
 }
 
-export const api = createClient<paths>({ baseUrl: '/', fetch: (request) => globalThis.fetch(request) })
+// Vai uma cópia: o corpo de um pedido só pode ser lido uma vez, e o reenvio depois de renovar a sessão usa o original.
+export const api = createClient<paths>({
+  baseUrl: '/',
+  fetch: (request) => globalThis.fetch(request.clone()),
+})
 api.use(session)
 
 interface Problem {
