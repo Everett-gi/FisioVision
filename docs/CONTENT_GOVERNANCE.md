@@ -38,7 +38,7 @@ Em Administração → Fontes: "Nova fonte", preencha os dados e envie o PDF. O 
 
 ## Conteúdo que vem com o app
 
-`content/fichas`, `content/questoes` e `content/casos` entram como rascunho quando o app sobe. Cada item entra uma vez: depois disso, vale o que você editou, e o que você descartou não volta. Se você já tem ficha de uma estrutura, a que vem com o app não entra por cima.
+`content/fichas`, `content/questoes`, `content/mapas` e `content/casos` entram como rascunho quando o app sobe. Cada item entra uma vez: depois disso, vale o que você editou, e o que você descartou não volta. Se você já tem ficha de uma estrutura, a que vem com o app não entra por cima.
 
 Corrigir um arquivo em `content/` não muda o que já entrou: a correção se faz na tela. Item novo no arquivo entra na próxima vez que o app subir.
 

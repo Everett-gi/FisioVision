@@ -1,0 +1,1916 @@
+[
+ {
+  "conceptId": "muscles--brachioradialis-muscle",
+  "fields": {
+   "origem": {
+    "text": "Crista supracondilar lateral do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo estiloide do rádio.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 87
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona o cotovelo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo radial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo braquiorradial. É testado na flexão do cotovelo com o antebraço em posição neutra.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--supinador",
+  "fields": {
+   "origem": {
+    "text": "Epicôndilo lateral do úmero e crista do supinador, na ulna.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 68
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Diáfise do rádio, na parte proximal.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Supina o antebraço.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo profundo do nervo radial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É testado junto com o bíceps braquial, na supinação com o cotovelo flexionado.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--pronador-redondo",
+  "fields": {
+   "origem": {
+    "text": "Epicôndilo medial do úmero e processo coronoide da ulna.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 68
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Diáfise do rádio, na face lateral.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Prona o antebraço.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo mediano.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Cruza o antebraço em diagonal, do epicôndilo medial ao rádio. É testado junto com o pronador quadrado.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--pronator-quadratus",
+  "fields": {
+   "origem": {
+    "text": "Parte distal da ulna, na face anterior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 75
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Parte distal do rádio, na face anterior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 75
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Prona o antebraço.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 75
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo interósseo anterior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 75
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo pronador quadrado. É profundo e cruza o antebraço perto do punho.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 75
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--flexor-radial-do-carpo",
+  "fields": {
+   "origem": {
+    "text": "Epicôndilo medial do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 68
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base do segundo e do terceiro metacarpos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona o punho e faz o desvio radial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo mediano.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     }
+    ]
+   },
+   "observacao": {
+    "text": "O desvio radial também é chamado de abdução do punho. É testado na flexão do punho, com o flexor ulnar do carpo.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--palmaris-longus-muscle",
+  "fields": {
+   "origem": {
+    "text": "Epicôndilo medial do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 68
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Retináculo dos músculos flexores e aponeurose palmar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona o punho.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo mediano.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo palmar longo. Desce pelo meio da face anterior do antebraço.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--flexor-ulnar-do-carpo",
+  "fields": {
+   "origem": {
+    "text": "Epicôndilo medial do úmero e olécrano da ulna.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 68
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Pisiforme, hâmulo do hamato e quinto metacarpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona o punho e faz o desvio ulnar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo ulnar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     }
+    ]
+   },
+   "observacao": {
+    "text": "O desvio ulnar também é chamado de adução do punho.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--flexor-superficial-dos-dedos",
+  "fields": {
+   "origem": {
+    "text": "Epicôndilo medial do úmero e diáfise do rádio, na face anterior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 68
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falanges médias dos dedos 2 a 5.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona as articulações interfalângicas proximais dos dedos 2 a 5.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo mediano.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É testado na flexão da interfalângica proximal. Fica abaixo do palmar longo.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--flexor-digitorum-profundus",
+  "fields": {
+   "origem": {
+    "text": "Ulna e membrana interóssea.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falanges distais dos dedos 2 a 5.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona as articulações interfalângicas distais dos dedos 2 a 5.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Metade medial: nervo ulnar. Metade lateral: nervo interósseo anterior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo flexor profundo dos dedos. Quando o tendão se lesiona na hiperextensão da ponta do dedo, a pessoa perde força para flexionar a interfalângica distal.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 105
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--flexor-longo-do-polegar",
+  "fields": {
+   "origem": {
+    "text": "Rádio, na face anterior, e membrana interóssea.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falange distal do polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona o polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo interósseo anterior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     }
+    ]
+   },
+   "observacao": {
+    "text": "No teste, a força é aplicada na falange distal. Na falange proximal, avalia-se o flexor curto do polegar.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--extensor-radial-longo-do-carpo",
+  "fields": {
+   "origem": {
+    "text": "Crista supracondilar lateral do úmero.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base do segundo metacarpo.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estende o punho e faz o desvio radial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo radial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     }
+    ]
+   },
+   "observacao": {
+    "text": "O livro Hands-on Anatomy descreve o longo e o curto juntos, com origem no epicôndilo lateral e inserção no segundo e no terceiro metacarpos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--extensor-radial-curto-do-carpo",
+  "fields": {
+   "origem": {
+    "text": "Epicôndilo lateral do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 68
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base do terceiro metacarpo.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estende o punho e faz o desvio radial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo profundo do nervo radial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É testado na extensão do punho, com o extensor radial longo e o extensor ulnar do carpo.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--extensor-dos-dedos",
+  "fields": {
+   "origem": {
+    "text": "Epicôndilo lateral do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 68
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Expansões extensoras dos dedos 2 a 5.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estende o punho e os dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo interósseo posterior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É testado na extensão das metacarpofalângicas, com o extensor do indicador e o extensor do dedo mínimo.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--extensor-digiti-minimi",
+  "fields": {
+   "origem": {
+    "text": "Epicôndilo lateral do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 68
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Expansão extensora do dedo mínimo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estende o punho e o dedo mínimo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo interósseo posterior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo extensor do dedo mínimo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--extensor-ulnar-do-carpo",
+  "fields": {
+   "origem": {
+    "text": "Epicôndilo lateral do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 68
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base do quinto metacarpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estende o punho e faz o desvio ulnar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo profundo do nervo radial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É testado na extensão do punho, com os extensores radiais do carpo.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--anconeus-muscle",
+  "fields": {
+   "origem": {
+    "text": "Epicôndilo lateral do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 68
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Olécrano da ulna, na face lateral.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 68
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Ajuda a estender o cotovelo.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo ancôneo. As fontes usadas não trazem a inervação.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--extensor-indicis",
+  "fields": {
+   "origem": {
+    "text": "Face posterior do rádio e da ulna.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Tendão do extensor dos dedos para o indicador.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estende o indicador.",
+    "refs": [
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo extensor do indicador. É testado na extensão das metacarpofalângicas. As fontes usadas não trazem a inervação.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--abductor-pollicis-longus",
+  "fields": {
+   "origem": {
+    "text": "Ulna, rádio e membrana interóssea.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 93
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base do primeiro metacarpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 93
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Abduz e estende o polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 93
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo interósseo posterior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 93
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo abdutor longo do polegar. O tendão forma, com o do extensor curto, a borda lateral da tabaqueira anatômica.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 93
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 99
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--extensor-pollicis-brevis",
+  "fields": {
+   "origem": {
+    "text": "Rádio e membrana interóssea.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 93
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falange proximal do polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 93
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estende o polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo interósseo posterior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo extensor curto do polegar. O tendão forma, com o do abdutor longo, a borda lateral da tabaqueira anatômica.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 99
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--extensor-pollicis-longus",
+  "fields": {
+   "origem": {
+    "text": "Ulna e membrana interóssea.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falange distal do polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estende o polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo interósseo posterior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo extensor longo do polegar. O tendão contorna o tubérculo dorsal do rádio e forma a borda medial da tabaqueira anatômica.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 88
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 94
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 99
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--abductor-pollicis-brevis",
+  "fields": {
+   "origem": {
+    "text": "Escafoide e trapézio.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 89
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 90
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falange proximal do polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     }
+    ]
+   },
+   "acao": {
+    "text": "Abduz o polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 13
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo recorrente do nervo mediano.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo abdutor curto do polegar. Faz parte da eminência tenar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 99
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--opponens-pollicis-muscle",
+  "fields": {
+   "origem": {
+    "text": "Trapézio e ligamento transverso do carpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 90
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Primeiro metacarpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     }
+    ]
+   },
+   "acao": {
+    "text": "Faz a oposição do polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 13
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo recorrente do nervo mediano.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo oponente do polegar. No teste, a força é aplicada no primeiro metacarpo.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--abductor-digiti-minimi-of-hand",
+  "fields": {
+   "origem": {
+    "text": "Pisiforme e retináculo dos músculos flexores.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 89
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falange proximal do dedo mínimo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     }
+    ]
+   },
+   "acao": {
+    "text": "Abduz o dedo mínimo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo profundo do nervo ulnar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo abdutor do dedo mínimo. É testado com os interósseos dorsais, na abdução dos dedos.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--flexor-digiti-minimi-of-hand",
+  "fields": {
+   "origem": {
+    "text": "Hamato.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falange proximal do dedo mínimo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona o dedo mínimo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo profundo do nervo ulnar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo flexor curto do dedo mínimo. Faz parte da eminência hipotenar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--opponens-digiti-minimi-muscle-of-hand",
+  "fields": {
+   "origem": {
+    "text": "Hamato e retináculo dos músculos flexores.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Quinto metacarpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     }
+    ]
+   },
+   "acao": {
+    "text": "Faz a oposição do dedo mínimo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 13
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo profundo do nervo ulnar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculo oponente do dedo mínimo. No teste, a força é aplicada no quinto metacarpo.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--lumbrical-muscles-of-hand",
+  "fields": {
+   "origem": {
+    "text": "Tendões do flexor profundo dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Expansões extensoras dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexionam as metacarpofalângicas e estendem as interfalângicas.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Primeiro e segundo: nervo mediano. Terceiro e quarto: ramo profundo do nervo ulnar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculos lumbricais da mão. São testados com os interósseos, na flexão das metacarpofalângicas.",
+    "refs": [
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--dorsal-interossei-muscles-of-hand",
+  "fields": {
+   "origem": {
+    "text": "Metacarpos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falanges proximais e expansões extensoras.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     }
+    ]
+   },
+   "acao": {
+    "text": "Abduzem os dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo profundo do nervo ulnar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculos interósseos dorsais da mão. A referência da abdução e da adução dos dedos é o dedo médio.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 102
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--palmar-interossei-muscles",
+  "fields": {
+   "origem": {
+    "text": "Metacarpos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falanges proximais e expansões extensoras.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aduzem os dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     },
+     {
+      "source": "teste-de-forca-membro-superior",
+      "page": 12
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo profundo do nervo ulnar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em português, músculos interósseos palmares.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--radius",
+  "fields": {
+   "observacao": {
+    "text": "É o osso lateral do antebraço. Referências para a palpação: cabeça, logo abaixo do epicôndilo lateral, envolvida pelo ligamento anular; processo estiloide, na ponta lateral do punho; tubérculo dorsal, no dorso do punho, onde o tendão do extensor longo do polegar faz a curva.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 69
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 76
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 87,
+      "to": 88
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--ulna",
+  "fields": {
+   "observacao": {
+    "text": "É o osso medial do antebraço. Referências para a palpação: olécrano, a ponta do cotovelo flexionado, onde se prende o tríceps; cabeça, saliência na ponta distal, no dorso do punho; processo estiloide, no fim do osso. O nervo ulnar passa entre o olécrano e o epicôndilo medial do úmero.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 68
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 76
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 88
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--scaphoid-bone",
+  "fields": {
+   "observacao": {
+    "text": "É palpado no fundo da tabaqueira anatômica, no dorso da mão, com o polegar estendido. Nele se prendem o abdutor curto do polegar e o ligamento transverso do carpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 88,
+      "to": 89
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 99
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--lunate-bone",
+  "fields": {
+   "observacao": {
+    "text": "É palpado no dorso do punho, logo depois das pregas da pele, na linha do terceiro dedo. Com o punho flexionado fica mais fácil de sentir.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 89
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--pisiform-bone",
+  "fields": {
+   "observacao": {
+    "text": "É palpado na face palmar, logo depois das pregas do punho, do lado do dedo mínimo, como uma bolinha. Nele se prendem o flexor ulnar do carpo, o abdutor do dedo mínimo e o ligamento transverso do carpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 89
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--triquetrum-bone",
+  "fields": {
+   "observacao": {
+    "text": "Fica abaixo do pisiforme, em profundidade. É palpado na borda medial da mão, entre a palma e o dorso.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 89
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--trapezium-bone",
+  "fields": {
+   "observacao": {
+    "text": "Fica distal ao escafoide, na base do primeiro metacarpo. Nele se prendem o abdutor curto, o flexor curto e o oponente do polegar, e o ligamento transverso do carpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 89,
+      "to": 90
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--trapezoid-bone",
+  "fields": {
+   "observacao": {
+    "text": "Fica entre o trapézio e o capitato, na linha do segundo metacarpo. Nele se prende o adutor do polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 90
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--capitate-bone",
+  "fields": {
+   "observacao": {
+    "text": "Fica logo distal ao semilunar, na linha do terceiro metacarpo. Nele se prende o adutor do polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 90
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--hamate-bone",
+  "fields": {
+   "observacao": {
+    "text": "É palpado na face palmar, a partir do pisiforme. Nele se prendem o flexor ulnar do carpo, o flexor curto e o oponente do dedo mínimo, e o ligamento transverso do carpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 90,
+      "to": 91
+     }
+    ]
+   }
+  }
+ }
+]

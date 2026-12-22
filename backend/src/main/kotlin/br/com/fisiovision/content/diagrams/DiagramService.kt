@@ -47,11 +47,15 @@ class DiagramService(
 
     fun create(kind: DiagramKind, title: String, actorId: String): DiagramAdminView {
         val id = UUID.randomUUID().toString()
-        db.insertInto(d).set(d.ID, id).set(d.KIND, kind.name).set(d.ORIGIN, DiagramOrigin.MANUAL.name)
-            .set(d.CREATED_AT, now()).set(d.CREATED_BY, actorId).execute()
-        insertVersion(id, 1, DiagramDraft(title(title), null, null, DiagramBody()), actorId)
+        insertManual(id, kind, DiagramDraft(title(title), null, null, DiagramBody()), actorId)
         audit.record(AuditAction.DIAGRAMA_CRIADO, actorId, id)
         return view(id)!!
+    }
+
+    /** Mapa ou linha do tempo que vem com o app: rascunho sem autor, com as mesmas regras da tela. */
+    fun importDraft(id: String, kind: DiagramKind, draft: DiagramDraft) {
+        insertManual(id, kind, checked(kind, draft), actorId = null)
+        audit.record(AuditAction.DIAGRAMA_CRIADO, actorId = null, targetId = id, detail = "veio com o app")
     }
 
     fun edit(id: String, draft: DiagramDraft, actorId: String): DiagramAdminView {
@@ -59,20 +63,10 @@ class DiagramService(
         val open =
             openVersion(id)
                 ?: throw RuleException("ESTADO_ERRADO", "Só rascunho pode ser editado. Comece uma versão nova.")
-        val kind = DiagramKind.valueOf(diagram.kind)
-        if (draft.taxonomyId != null && !db.fetchExists(TAXONOMY_NODE, TAXONOMY_NODE.ID.eq(draft.taxonomyId))) {
-            throw RuleException("TEMA_NAO_ENCONTRADO", "Este tema não existe.")
-        }
-        val body = DiagramRules.clean(kind, draft.body)
-        DiagramRules.refs(body).distinct().forEach(editorial::checkReference)
-        db.update(v).set(v.TITLE, title(draft.title)).set(
-            v.DESCRIPTION,
-            draft.description?.trim()?.take(2_000)?.ifEmpty {
-                null
-            },
-        )
-            .set(v.TAXONOMY_ID, draft.taxonomyId).set(v.PAYLOAD, json.writeValueAsString(body)).set(v.UPDATED_AT, now())
-            .where(v.DIAGRAM_ID.eq(id), v.NUMBER.eq(open.number)).execute()
+        val clean = checked(DiagramKind.valueOf(diagram.kind), draft)
+        db.update(v).set(v.TITLE, clean.title).set(v.DESCRIPTION, clean.description)
+            .set(v.TAXONOMY_ID, clean.taxonomyId).set(v.PAYLOAD, json.writeValueAsString(clean.body))
+            .set(v.UPDATED_AT, now()).where(v.DIAGRAM_ID.eq(id), v.NUMBER.eq(open.number)).execute()
         audit.record(AuditAction.DIAGRAMA_EDITADO, actorId, id)
         return view(id)!!
     }
@@ -300,7 +294,24 @@ class DiagramService(
         return DiagramBody(root = "raiz", nodes = nodes, edges = edges)
     }
 
-    private fun insertVersion(id: String, number: Int, draft: DiagramDraft, actorId: String) {
+    /** Corta o que passa do limite e recusa tema ou fonte que não existe. */
+    private fun checked(kind: DiagramKind, draft: DiagramDraft): DiagramDraft {
+        if (draft.taxonomyId != null && !db.fetchExists(TAXONOMY_NODE, TAXONOMY_NODE.ID.eq(draft.taxonomyId))) {
+            throw RuleException("TEMA_NAO_ENCONTRADO", "Este tema não existe.")
+        }
+        val body = DiagramRules.clean(kind, draft.body)
+        DiagramRules.refs(body).distinct().forEach(editorial::checkReference)
+        val description = draft.description?.trim()?.take(MAX_DESCRIPTION)?.ifEmpty { null }
+        return draft.copy(title = title(draft.title), description = description, body = body)
+    }
+
+    private fun insertManual(id: String, kind: DiagramKind, draft: DiagramDraft, actorId: String?) {
+        db.insertInto(d).set(d.ID, id).set(d.KIND, kind.name).set(d.ORIGIN, DiagramOrigin.MANUAL.name)
+            .set(d.CREATED_AT, now()).set(d.CREATED_BY, actorId).execute()
+        insertVersion(id, 1, draft, actorId)
+    }
+
+    private fun insertVersion(id: String, number: Int, draft: DiagramDraft, actorId: String?) {
         db.insertInto(v).set(v.DIAGRAM_ID, id).set(v.NUMBER, number).set(v.STATE, QuestionState.RASCUNHO.name)
             .set(v.TITLE, draft.title).set(v.DESCRIPTION, draft.description).set(v.TAXONOMY_ID, draft.taxonomyId)
             .set(v.PAYLOAD, json.writeValueAsString(draft.body)).set(v.AUTHOR_ID, actorId)
@@ -348,6 +359,7 @@ class DiagramService(
     private companion object {
         const val FIELD = "inervacao"
         const val MAX_TITLE = 200
+        const val MAX_DESCRIPTION = 2_000
         const val DESCRIPTION =
             "Gerado das fichas publicadas: cada nervo é o texto da ficha, e cada ligação cita a página da ficha do músculo."
     }

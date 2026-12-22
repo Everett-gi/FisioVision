@@ -1,0 +1,759 @@
+[
+ {
+  "id": "antebraco-epicondilos",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada epicôndilo do úmero ao que se prende nele.",
+  "pairs": [
+   {
+    "left": "Epicôndilo medial",
+    "right": "Flexores do punho e pronador redondo"
+   },
+   {
+    "left": "Epicôndilo lateral",
+    "right": "Extensores do punho e supinador"
+   }
+  ],
+  "explanation": "Os flexores do punho saem do lado medial, e os extensores, do lateral.",
+  "conceptId": "skeleton--humerus",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 68
+   }
+  ]
+ },
+ {
+  "id": "antebraco-flexor-em-posicao-neutra",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Com o polegar apontado para cima, a pessoa flexiona o cotovelo contra resistência. Que músculo do antebraço fica mais saliente?",
+  "choices": [
+   {
+    "text": "Pronador redondo",
+    "correct": false,
+    "explanation": "Ele prona o antebraço."
+   },
+   {
+    "text": "Braquiorradial",
+    "correct": true,
+    "explanation": "Vai da crista supracondilar lateral ao processo estiloide do rádio."
+   },
+   {
+    "text": "Extensor dos dedos",
+    "correct": false,
+    "explanation": "Ele estende o punho e os dedos."
+   },
+   {
+    "text": "Flexor radial do carpo",
+    "correct": false,
+    "explanation": "Ele flexiona o punho."
+   }
+  ],
+  "explanation": "A posição neutra do antebraço é a do teste do braquiorradial.",
+  "conceptId": "muscles--brachioradialis-muscle",
+  "taxonomyId": "membros-superiores--antebraco",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 68
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 70
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 71
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 73
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "antebraco-testes-do-cotovelo",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada posição do antebraço ao flexor do cotovelo que ela avalia.",
+  "pairs": [
+   {
+    "left": "Supinado",
+    "right": "Bíceps braquial"
+   },
+   {
+    "left": "Pronado",
+    "right": "Braquial"
+   },
+   {
+    "left": "Neutro",
+    "right": "Braquiorradial"
+   }
+  ],
+  "explanation": "O movimento testado é o mesmo. O que muda é a posição do antebraço.",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "antebraco-pronadores",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais músculos são testados na pronação do antebraço?",
+  "choices": [
+   {
+    "text": "Pronador redondo",
+    "correct": true,
+    "explanation": "Cruza em diagonal do epicôndilo medial ao rádio."
+   },
+   {
+    "text": "Supinador",
+    "correct": false,
+    "explanation": "Faz o movimento contrário."
+   },
+   {
+    "text": "Pronador quadrado",
+    "correct": true,
+    "explanation": "É profundo e vai da ulna ao rádio, perto do punho."
+   },
+   {
+    "text": "Bíceps braquial",
+    "correct": false,
+    "explanation": "É testado na supinação."
+   }
+  ],
+  "explanation": "Um fica perto do cotovelo, e o outro, perto do punho.",
+  "taxonomyId": "membros-superiores--antebraco",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 71
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 75
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "antebraco-cabeca-do-radio",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Como confirmar que você está palpando a cabeça do rádio?",
+  "choices": [
+   {
+    "text": "Pedir flexão e extensão do punho",
+    "correct": false,
+    "explanation": "O teste é feito girando o antebraço."
+   },
+   {
+    "text": "Pedir que a pessoa feche a mão",
+    "correct": false,
+    "explanation": "Isso contrai os flexores dos dedos e não gira a cabeça do rádio."
+   },
+   {
+    "text": "Pedir supinação e pronação e sentir o osso girar",
+    "correct": true,
+    "explanation": "A cabeça do rádio roda sob os dedos do examinador."
+   },
+   {
+    "text": "Sentir o pulso ao lado do osso",
+    "correct": false,
+    "explanation": "O pulso radial é palpado no punho."
+   }
+  ],
+  "explanation": "Ela fica logo abaixo do epicôndilo lateral e é envolvida pelo ligamento anular.",
+  "conceptId": "skeleton--radius",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 69
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 100
+   }
+  ]
+ },
+ {
+  "id": "antebraco-ligamento-anular",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Que ligamento envolve a cabeça do rádio?",
+  "accepted": [
+   "Ligamento anular",
+   "Anular",
+   "Ligamento anular do rádio"
+  ],
+  "explanation": "É o ligamento anular, palpado junto com a cabeça do rádio.",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 69
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 76
+   }
+  ]
+ },
+ {
+  "id": "antebraco-tunel-cubital",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que nervo pode ser comprimido entre o olécrano e o epicôndilo medial?",
+  "choices": [
+   {
+    "text": "Mediano",
+    "correct": false,
+    "explanation": "Ele é comprimido no túnel do carpo, no punho."
+   },
+   {
+    "text": "Radial",
+    "correct": false,
+    "explanation": "Ele não passa por esse sulco."
+   },
+   {
+    "text": "Ulnar",
+    "correct": true,
+    "explanation": "No cotovelo ele fica bem superficial."
+   },
+   {
+    "text": "Musculocutâneo",
+    "correct": false,
+    "explanation": "Ele não passa por esse sulco."
+   }
+  ],
+  "explanation": "Essa passagem superficial é o túnel cubital. A compressão pode causar fraqueza, dormência e formigamento na área do nervo.",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 76
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 80
+   }
+  ]
+ },
+ {
+  "id": "antebraco-epicondilites",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada epicondilite aos tendões envolvidos.",
+  "pairs": [
+   {
+    "left": "Epicondilite medial",
+    "right": "Tendões dos flexores do punho"
+   },
+   {
+    "left": "Epicondilite lateral",
+    "right": "Tendões dos extensores do punho"
+   }
+  ],
+  "explanation": "O movimento repetido do punho, em flexão ou em extensão, causa a inflamação perto da origem dos músculos.",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 79
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 80
+   }
+  ]
+ },
+ {
+  "id": "antebraco-desvios-do-punho",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada músculo ao que ele faz no punho.",
+  "pairs": [
+   {
+    "left": "Flexor radial do carpo",
+    "right": "Flexão e desvio radial"
+   },
+   {
+    "left": "Flexor ulnar do carpo",
+    "right": "Flexão e desvio ulnar"
+   },
+   {
+    "left": "Extensor radial longo do carpo",
+    "right": "Extensão e desvio radial"
+   },
+   {
+    "left": "Extensor ulnar do carpo",
+    "right": "Extensão e desvio ulnar"
+   }
+  ],
+  "explanation": "Quem fica do lado do rádio leva a mão para o lado do rádio. Quem fica do lado da ulna, para o lado da ulna.",
+  "taxonomyId": "membros-superiores--antebraco",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 71
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 72
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 73
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 74
+   }
+  ]
+ },
+ {
+  "id": "antebraco-extensores-radiais",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que diferencia a inserção dos extensores radiais do carpo?",
+  "choices": [
+   {
+    "text": "O longo vai ao segundo metacarpo; o curto, ao terceiro",
+    "correct": true,
+    "explanation": "Cada um chega à base de um metacarpo."
+   },
+   {
+    "text": "O longo vai ao terceiro metacarpo; o curto, ao segundo",
+    "correct": false,
+    "explanation": "Está trocado."
+   },
+   {
+    "text": "Os dois vão ao quinto metacarpo",
+    "correct": false,
+    "explanation": "Ali se insere o extensor ulnar do carpo."
+   },
+   {
+    "text": "Os dois vão às falanges distais",
+    "correct": false,
+    "explanation": "Os dois param nos metacarpos."
+   }
+  ],
+  "explanation": "Os dois estendem o punho e fazem o desvio radial.",
+  "conceptId": "muscles--extensor-radial-longo-do-carpo",
+  "taxonomyId": "membros-superiores--antebraco",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "antebraco-nervo-dos-flexores",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Entre estes flexores do antebraço, qual é inervado pelo nervo ulnar?",
+  "choices": [
+   {
+    "text": "Flexor radial do carpo",
+    "correct": false,
+    "explanation": "Recebe o nervo mediano."
+   },
+   {
+    "text": "Palmar longo",
+    "correct": false,
+    "explanation": "Recebe o nervo mediano."
+   },
+   {
+    "text": "Flexor superficial dos dedos",
+    "correct": false,
+    "explanation": "Recebe o nervo mediano."
+   },
+   {
+    "text": "Flexor ulnar do carpo",
+    "correct": true,
+    "explanation": "O nome do músculo e o do nervo coincidem."
+   }
+  ],
+  "explanation": "Os outros três recebem o nervo mediano.",
+  "conceptId": "muscles--flexor-ulnar-do-carpo",
+  "taxonomyId": "membros-superiores--antebraco",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 71
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 72
+   }
+  ]
+ },
+ {
+  "id": "antebraco-flexor-profundo-dois-nervos",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "O flexor profundo dos dedos é inervado por dois nervos.",
+  "statementTrue": true,
+  "explanation": "A metade medial recebe o nervo ulnar, e a lateral, o interósseo anterior.",
+  "conceptId": "muscles--flexor-digitorum-profundus",
+  "taxonomyId": "membros-superiores--antebraco",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 73
+   }
+  ]
+ },
+ {
+  "id": "antebraco-dobrar-so-a-ponta",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A pessoa não consegue flexionar a articulação interfalângica distal do dedo. Que músculo você testa?",
+  "choices": [
+   {
+    "text": "Flexor superficial dos dedos",
+    "correct": false,
+    "explanation": "É testado na interfalângica proximal."
+   },
+   {
+    "text": "Flexor profundo dos dedos",
+    "correct": true,
+    "explanation": "Ele se insere na falange distal."
+   },
+   {
+    "text": "Lumbricais",
+    "correct": false,
+    "explanation": "São testados na metacarpofalângica."
+   },
+   {
+    "text": "Palmar longo",
+    "correct": false,
+    "explanation": "Flexiona o punho."
+   }
+  ],
+  "explanation": "Cada articulação do dedo tem o seu teste: distal, proximal e metacarpofalângica.",
+  "conceptId": "muscles--flexor-digitorum-profundus",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 72
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 73
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 10
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "antebraco-supinadores",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que músculos são testados na supinação do antebraço?",
+  "choices": [
+   {
+    "text": "Bíceps braquial e supinador",
+    "correct": true,
+    "explanation": "Os dois viram a palma para cima."
+   },
+   {
+    "text": "Braquial e braquiorradial",
+    "correct": false,
+    "explanation": "São testados na flexão do cotovelo."
+   },
+   {
+    "text": "Pronador redondo e pronador quadrado",
+    "correct": false,
+    "explanation": "São testados na pronação."
+   },
+   {
+    "text": "Tríceps braquial, sozinho",
+    "correct": false,
+    "explanation": "É testado na extensão do cotovelo."
+   }
+  ],
+  "explanation": "O teste é feito com a pessoa sentada e o cotovelo flexionado.",
+  "conceptId": "muscles--supinador",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 8
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "antebraco-flexores-de-fora-para-dentro",
+  "type": "ORDENACAO",
+  "stem": "Ordene os flexores do punho na face anterior do antebraço, do lado do rádio para o lado da ulna.",
+  "choices": [
+   {
+    "text": "Flexor radial do carpo",
+    "correct": false
+   },
+   {
+    "text": "Palmar longo",
+    "correct": false
+   },
+   {
+    "text": "Flexor ulnar do carpo",
+    "correct": false
+   }
+  ],
+  "explanation": "Os três partem do epicôndilo medial e se abrem em leque até o punho.",
+  "taxonomyId": "membros-superiores--antebraco",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 71
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 72
+   }
+  ]
+ },
+ {
+  "id": "antebraco-ponta-do-cotovelo",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Que parte da ulna forma a ponta que se vê atrás do cotovelo flexionado?",
+  "accepted": [
+   "Olécrano",
+   "Processo do olécrano",
+   "Olecrano",
+   "Olécrano da ulna"
+  ],
+  "explanation": "É o olécrano, onde se prende o tríceps braquial.",
+  "conceptId": "skeleton--ulna",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 68
+   }
+  ]
+ },
+ {
+  "id": "antebraco-epicondilo-lateral",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais músculos se prendem no epicôndilo lateral do úmero?",
+  "choices": [
+   {
+    "text": "Extensor dos dedos",
+    "correct": true,
+    "explanation": "É um dos extensores do punho."
+   },
+   {
+    "text": "Palmar longo",
+    "correct": false,
+    "explanation": "Ele se prende no epicôndilo medial."
+   },
+   {
+    "text": "Supinador",
+    "correct": true,
+    "explanation": "Ele se prende também na ulna."
+   },
+   {
+    "text": "Pronador redondo",
+    "correct": false,
+    "explanation": "Ele se prende no epicôndilo medial."
+   },
+   {
+    "text": "Extensor ulnar do carpo",
+    "correct": true,
+    "explanation": "É um dos extensores do punho."
+   }
+  ],
+  "explanation": "Do lado lateral ficam os extensores do punho, o supinador e o ancôneo.",
+  "conceptId": "skeleton--humerus",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 68
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 70
+   }
+  ]
+ },
+ {
+  "id": "antebraco-onde-resistir-a-pronacao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Para resistir à pronação e à supinação, onde o examinador deve segurar?",
+  "choices": [
+   {
+    "text": "Na mão",
+    "correct": false,
+    "explanation": "Pegar pela mão favorece movimentos acessórios."
+   },
+   {
+    "text": "Nos dedos",
+    "correct": false,
+    "explanation": "Fica longe do osso que gira e envolve outras articulações."
+   },
+   {
+    "text": "No antebraço",
+    "correct": true,
+    "explanation": "Ali a força age sobre a ponta distal do rádio."
+   },
+   {
+    "text": "No braço",
+    "correct": false,
+    "explanation": "Ali a força não age sobre o antebraço, que é quem gira."
+   }
+  ],
+  "explanation": "A resistência no antebraço age sobre o rádio, que gira em torno da ulna.",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 79
+   }
+  ]
+ },
+ {
+  "id": "antebraco-ligamentos-do-cotovelo",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada ligamento do cotovelo ao seu trajeto.",
+  "pairs": [
+   {
+    "left": "Colateral ulnar",
+    "right": "Do epicôndilo medial à parte proximal da ulna"
+   },
+   {
+    "left": "Colateral radial",
+    "right": "Do epicôndilo lateral à cabeça do rádio"
+   },
+   {
+    "left": "Anular",
+    "right": "Em volta da cabeça do rádio"
+   }
+  ],
+  "explanation": "Os dois colaterais partem dos epicôndilos, um de cada lado.",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 76
+   }
+  ]
+ },
+ {
+  "id": "antebraco-nervo-dos-extensores",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que nervo inerva o extensor dos dedos?",
+  "choices": [
+   {
+    "text": "Interósseo anterior",
+    "correct": false,
+    "explanation": "Inerva o pronador quadrado e a metade lateral do flexor profundo dos dedos."
+   },
+   {
+    "text": "Mediano",
+    "correct": false,
+    "explanation": "Inerva flexores do punho e dos dedos."
+   },
+   {
+    "text": "Ulnar",
+    "correct": false,
+    "explanation": "Inerva o flexor ulnar do carpo."
+   },
+   {
+    "text": "Interósseo posterior",
+    "correct": true,
+    "explanation": "Inerva também os extensores do polegar."
+   }
+  ],
+  "explanation": "Ele também inerva o extensor do dedo mínimo e os músculos que formam as bordas da tabaqueira anatômica.",
+  "conceptId": "muscles--extensor-dos-dedos",
+  "taxonomyId": "membros-superiores--antebraco",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 71,
+    "to": 75
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 93
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 94
+   }
+  ]
+ },
+ {
+  "id": "antebraco-arteria-do-cotovelo",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Que artéria se palpa na frente do cotovelo, para dentro do tendão do bíceps?",
+  "accepted": [
+   "Artéria braquial",
+   "Braquial"
+  ],
+  "explanation": "É a artéria braquial. A partir do tendão, os dedos vão para cima e para o lado medial.",
+  "taxonomyId": "membros-superiores--cotovelo",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 77
+   }
+  ]
+ },
+ {
+  "id": "antebraco-superficial-na-ponta",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "O flexor superficial dos dedos se insere na falange distal.",
+  "statementTrue": false,
+  "explanation": "Ele para na falange média. Quem chega à falange distal é o flexor profundo.",
+  "conceptId": "muscles--flexor-superficial-dos-dedos",
+  "taxonomyId": "membros-superiores--antebraco",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 72
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 73
+   }
+  ]
+ }
+]

@@ -5,7 +5,18 @@ import type { DiagramBody, MapEdge, MapNode, TimelineEvent } from '../api/client
 import { formCss } from '../ui/forms'
 import { Citation } from '../ui/parts'
 import css from './Maps.module.css'
-import { GROUP_LABELS, GROUPS, layout, lines, NODE_HEIGHT, NODE_WIDTH, search, type Tree, tree } from './tree'
+import {
+  GROUP_LABELS,
+  GROUPS,
+  LINE,
+  layout,
+  lines,
+  NODE_HEIGHT,
+  NODE_WIDTH,
+  search,
+  type Tree,
+  tree,
+} from './tree'
 
 type Ref = MapNode['refs'][number]
 
@@ -113,10 +124,6 @@ function Drawing(props: {
 }) {
   const { t, root, collapsed, matches, zoom, setZoom, onToggle } = props
   const placed = layout(t, root, collapsed)
-  const mid = (a: { x: number; y: number }, b: { x: number; y: number }) => ({
-    x: (a.x + NODE_WIDTH + b.x) / 2,
-    y: (a.y + b.y) / 2 + NODE_HEIGHT / 2,
-  })
   return (
     <div>
       <div className={css.zoom}>
@@ -156,42 +163,26 @@ function Drawing(props: {
           aria-hidden="true"
           className={css.svg}
         >
-          {placed.links.map(({ edge, from, to }) => {
-            const a = { x: from.x + NODE_WIDTH, y: from.y + NODE_HEIGHT / 2 }
-            const b = { x: to.x, y: to.y + NODE_HEIGHT / 2 }
-            const m = mid(from, to)
-            return (
-              <g key={edge.id}>
-                <path
-                  d={`M${a.x},${a.y} C${a.x + 40},${a.y} ${b.x - 40},${b.y} ${b.x},${b.y}`}
-                  className={css.link}
-                />
-                <text x={m.x} y={m.y - 4} className={css.linkLabel} textAnchor="middle">
-                  {edge.label}
-                </text>
-              </g>
-            )
-          })}
-          {placed.crossed.map(({ edge, from, to }) => {
-            const a = { x: from.x + NODE_WIDTH / 2, y: from.y + NODE_HEIGHT }
-            const b = { x: to.x + NODE_WIDTH / 2, y: to.y }
-            return (
-              <g key={edge.id}>
-                <path
-                  d={`M${a.x},${a.y} C${a.x + 60},${a.y + 40} ${b.x + 60},${b.y - 40} ${b.x},${b.y}`}
-                  className={css.cross}
-                />
-                <text
-                  x={(a.x + b.x) / 2 + 40}
-                  y={(a.y + b.y) / 2}
-                  className={css.linkLabel}
-                  textAnchor="middle"
+          {placed.links.map((link) => (
+            <path key={link.edge.id} d={link.path} className={css.link} />
+          ))}
+          {placed.crossed.map((link) => (
+            <path key={link.edge.id} d={link.path} className={css.cross} />
+          ))}
+          {[...placed.links, ...placed.crossed].map(({ edge, label }) => (
+            <text key={edge.id} className={css.linkLabel} textAnchor={label.anchor}>
+              {label.lines.map((line, i, all) => (
+                <tspan
+                  // biome-ignore lint/suspicious/noArrayIndexKey: linhas fixas do nome
+                  key={i}
+                  x={label.x}
+                  y={label.y + (i - (all.length - 1) / 2) * LINE + 4}
                 >
-                  {edge.label}
-                </text>
-              </g>
-            )
-          })}
+                  {line}
+                </tspan>
+              ))}
+            </text>
+          ))}
           {placed.nodes.map((p) => (
             <g
               key={p.node.id}

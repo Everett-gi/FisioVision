@@ -1,0 +1,739 @@
+[
+ {
+  "id": "mao-tabaqueira",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que osso se palpa no fundo da tabaqueira anatômica?",
+  "choices": [
+   {
+    "text": "Pisiforme",
+    "correct": false,
+    "explanation": "É palpado na face palmar, do lado do dedo mínimo."
+   },
+   {
+    "text": "Escafoide",
+    "correct": true,
+    "explanation": "Forma o assoalho da depressão."
+   },
+   {
+    "text": "Semilunar",
+    "correct": false,
+    "explanation": "Fica no meio do punho, na linha do terceiro dedo."
+   },
+   {
+    "text": "Hamato",
+    "correct": false,
+    "explanation": "É palpado na face palmar, a partir do pisiforme."
+   }
+  ],
+  "explanation": "A tabaqueira aparece no dorso da mão, na base do polegar, quando ele se estende.",
+  "conceptId": "skeleton--scaphoid-bone",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 88,
+    "to": 90
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 99
+   }
+  ]
+ },
+ {
+  "id": "mao-bordas-da-tabaqueira",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada borda da tabaqueira anatômica ao que a forma.",
+  "pairs": [
+   {
+    "left": "Borda medial",
+    "right": "Extensor longo do polegar"
+   },
+   {
+    "left": "Borda lateral",
+    "right": "Extensor curto e abdutor longo do polegar"
+   },
+   {
+    "left": "Assoalho",
+    "right": "Escafoide"
+   }
+  ],
+  "explanation": "Os tendões ficam salientes quando a pessoa estende o polegar.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 88
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 99
+   }
+  ]
+ },
+ {
+  "id": "mao-tunel-do-carpo",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que nervo é comprimido na síndrome do túnel do carpo?",
+  "choices": [
+   {
+    "text": "Ulnar",
+    "correct": false,
+    "explanation": "Na mão, ele passa por outro túnel, perto da eminência hipotenar."
+   },
+   {
+    "text": "Radial",
+    "correct": false,
+    "explanation": "Não é ele que passa no túnel do carpo."
+   },
+   {
+    "text": "Mediano",
+    "correct": true,
+    "explanation": "A compressão pode dar dormência e fraqueza na área dele."
+   },
+   {
+    "text": "Axilar",
+    "correct": false,
+    "explanation": "Ele inerva músculos do ombro."
+   }
+  ],
+  "explanation": "O túnel é estreito e abriga tendões e um nervo. Tendão inflamado ocupa espaço e comprime o nervo.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 44
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 103
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 104
+   }
+  ]
+ },
+ {
+  "id": "mao-eminencias",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada eminência da palma ao seu lugar.",
+  "pairs": [
+   {
+    "left": "Eminência tenar",
+    "right": "Base do polegar"
+   },
+   {
+    "left": "Eminência hipotenar",
+    "right": "Base do dedo mínimo"
+   }
+  ],
+  "explanation": "As duas são formadas pelos ventres de músculos pequenos da mão.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 95
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 96
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 99
+   }
+  ]
+ },
+ {
+  "id": "mao-interosseos",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada grupo de músculos à sua ação nos dedos.",
+  "pairs": [
+   {
+    "left": "Interósseos dorsais",
+    "right": "Abduzem os dedos"
+   },
+   {
+    "left": "Interósseos palmares",
+    "right": "Aduzem os dedos"
+   },
+   {
+    "left": "Lumbricais",
+    "right": "Flexionam as metacarpofalângicas e estendem as interfalângicas"
+   }
+  ],
+  "explanation": "A linha de referência para abduzir e aduzir os dedos passa pelo dedo médio.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 96
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 97
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 102
+   }
+  ]
+ },
+ {
+  "id": "mao-referencia-dos-dedos",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Na abdução dos dedos, a linha de referência passa pelo dedo indicador.",
+  "statementTrue": false,
+  "explanation": "A linha passa pelo terceiro dedo, o médio. Afastar-se dela é abdução.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 102
+   }
+  ]
+ },
+ {
+  "id": "mao-nervo-do-adutor-do-polegar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que nervo inerva o adutor do polegar?",
+  "choices": [
+   {
+    "text": "Ramo recorrente do nervo mediano",
+    "correct": false,
+    "explanation": "Inerva o abdutor curto, o flexor curto e o oponente do polegar."
+   },
+   {
+    "text": "Nervo interósseo posterior",
+    "correct": false,
+    "explanation": "Inerva os extensores e o abdutor longo do polegar."
+   },
+   {
+    "text": "Nervo interósseo anterior",
+    "correct": false,
+    "explanation": "Inerva o flexor longo do polegar."
+   },
+   {
+    "text": "Ramo profundo do nervo ulnar",
+    "correct": true,
+    "explanation": "É o mesmo ramo dos interósseos."
+   }
+  ],
+  "explanation": "Entre os músculos do polegar na palma, ele é a exceção: os outros três recebem o ramo recorrente do mediano.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 93
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 94
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 95
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 97
+   }
+  ]
+ },
+ {
+  "id": "mao-ramo-profundo-do-ulnar",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais recebem o ramo profundo do nervo ulnar?",
+  "choices": [
+   {
+    "text": "Interósseos dorsais e palmares",
+    "correct": true,
+    "explanation": "Todos recebem esse ramo."
+   },
+   {
+    "text": "Oponente do polegar",
+    "correct": false,
+    "explanation": "Recebe o ramo recorrente do mediano."
+   },
+   {
+    "text": "Abdutor do dedo mínimo",
+    "correct": true,
+    "explanation": "É da eminência hipotenar."
+   },
+   {
+    "text": "Primeiro e segundo lumbricais",
+    "correct": false,
+    "explanation": "Recebem o nervo mediano."
+   },
+   {
+    "text": "Terceiro e quarto lumbricais",
+    "correct": true,
+    "explanation": "São a metade ulnar dos lumbricais."
+   }
+  ],
+  "explanation": "Ele cobre a eminência hipotenar, os interósseos, o adutor do polegar e parte dos lumbricais.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 95
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 96
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 97
+   }
+  ]
+ },
+ {
+  "id": "mao-jersey-finger",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Um atleta segura a camisa do adversário, e a ponta do dedo é puxada para a hiperextensão. Depois, não flexiona a interfalângica distal. Que tendão foi lesionado?",
+  "choices": [
+   {
+    "text": "Extensor dos dedos",
+    "correct": false,
+    "explanation": "Ele estende o dedo, e o que falta é a flexão."
+   },
+   {
+    "text": "Flexor superficial dos dedos",
+    "correct": false,
+    "explanation": "Ele flexiona a interfalângica proximal."
+   },
+   {
+    "text": "Flexor profundo dos dedos",
+    "correct": true,
+    "explanation": "O tendão fica na face palmar e chega à falange distal."
+   },
+   {
+    "text": "Palmar longo",
+    "correct": false,
+    "explanation": "Ele não chega aos dedos."
+   }
+  ],
+  "explanation": "A lesão é conhecida em inglês como jersey finger, dedo da camisa.",
+  "conceptId": "muscles--flexor-digitorum-profundus",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 72
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 73
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 105
+   }
+  ]
+ },
+ {
+  "id": "mao-oposicao",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Que movimento junta o polegar e o dedo mínimo e é feito pelos músculos oponentes?",
+  "accepted": [
+   "Oposição",
+   "Oposição do polegar"
+  ],
+  "explanation": "É a oposição. No teste, a força tenta separar as duas eminências da palma.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 95
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 96
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 12
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 13
+   }
+  ]
+ },
+ {
+  "id": "mao-testes-dos-dedos",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada articulação ao músculo testado na flexão dela.",
+  "pairs": [
+   {
+    "left": "Metacarpofalângica",
+    "right": "Lumbricais e interósseos"
+   },
+   {
+    "left": "Interfalângica proximal",
+    "right": "Flexor superficial dos dedos"
+   },
+   {
+    "left": "Interfalângica distal",
+    "right": "Flexor profundo dos dedos"
+   }
+  ],
+  "explanation": "O examinador aplica a força no sentido da extensão da articulação testada.",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 10
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "mao-forca-na-falange",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Para testar o flexor longo do polegar, onde o examinador aplica a força?",
+  "choices": [
+   {
+    "text": "Na falange distal",
+    "correct": true,
+    "explanation": "O flexor longo se insere nela."
+   },
+   {
+    "text": "Na falange proximal",
+    "correct": false,
+    "explanation": "Ali se testa o flexor curto."
+   },
+   {
+    "text": "No primeiro metacarpo",
+    "correct": false,
+    "explanation": "Ali se testa o oponente do polegar."
+   },
+   {
+    "text": "No quinto metacarpo",
+    "correct": false,
+    "explanation": "Ali se testa o oponente do dedo mínimo."
+   }
+  ],
+  "explanation": "O ponto de aplicação separa o flexor longo do curto.",
+  "conceptId": "muscles--flexor-longo-do-polegar",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 12
+   },
+   {
+    "source": "teste-de-forca-membro-superior",
+    "page": 13
+   }
+  ]
+ },
+ {
+  "id": "mao-amplitude-dos-desvios",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "É normal que os desvios radial e ulnar do punho tenham pouca amplitude.",
+  "statementTrue": true,
+  "explanation": "Na medida, a mão se move no plano frontal, sem girar o antebraço nem flexionar ou estender o punho.",
+  "taxonomyId": "membros-superiores--avaliacao-e-escalas",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 101
+   }
+  ]
+ },
+ {
+  "id": "mao-fileira-proximal",
+  "type": "ORDENACAO",
+  "stem": "Ordene os ossos da fileira proximal do carpo, do lado do polegar para o lado do dedo mínimo.",
+  "choices": [
+   {
+    "text": "Escafoide",
+    "correct": false
+   },
+   {
+    "text": "Semilunar",
+    "correct": false
+   },
+   {
+    "text": "Piramidal",
+    "correct": false
+   },
+   {
+    "text": "Pisiforme",
+    "correct": false
+   }
+  ],
+  "explanation": "O pisiforme fica por último e se projeta para a frente, sobre o piramidal.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "mao-fileira-distal",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais ossos ficam na fileira distal do carpo?",
+  "choices": [
+   {
+    "text": "Trapézio",
+    "correct": true,
+    "explanation": "Fica do lado do polegar."
+   },
+   {
+    "text": "Semilunar",
+    "correct": false,
+    "explanation": "Fica na fileira proximal, ao lado do escafoide."
+   },
+   {
+    "text": "Capitato",
+    "correct": true,
+    "explanation": "Fica entre o trapezoide e o hamato."
+   },
+   {
+    "text": "Hamato",
+    "correct": true,
+    "explanation": "Fica do lado do dedo mínimo e tem um gancho na frente."
+   },
+   {
+    "text": "Pisiforme",
+    "correct": false,
+    "explanation": "Fica na fileira proximal."
+   }
+  ],
+  "explanation": "Do polegar para o dedo mínimo, a fileira distal tem trapézio, trapezoide, capitato e hamato.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "iowa-lab-manual",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "mao-pulso-radial",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Onde se palpa o pulso da artéria radial?",
+  "choices": [
+   {
+    "text": "Na frente do punho, na parte mais lateral",
+    "correct": true,
+    "explanation": "É o ponto em que a artéria fica mais superficial."
+   },
+   {
+    "text": "Na frente do punho, junto ao pisiforme",
+    "correct": false,
+    "explanation": "Ali é o lado medial, da ulna."
+   },
+   {
+    "text": "No sulco entre o olécrano e o epicôndilo medial",
+    "correct": false,
+    "explanation": "Ali passa o nervo ulnar."
+   },
+   {
+    "text": "Na frente do cotovelo, junto ao tendão do bíceps",
+    "correct": false,
+    "explanation": "Ali se palpa a artéria braquial."
+   }
+  ],
+  "explanation": "O examinador usa o segundo e o terceiro dedos.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 76
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 77
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 89
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 100
+   }
+  ]
+ },
+ {
+  "id": "mao-pressao-na-palma",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Depois de muita pressão na base da palma, do lado do dedo mínimo, surgem formigamento e fraqueza na mão. Que nervo passa por um túnel nessa região?",
+  "choices": [
+   {
+    "text": "Mediano",
+    "correct": false,
+    "explanation": "Ele passa no túnel do carpo."
+   },
+   {
+    "text": "Radial",
+    "correct": false,
+    "explanation": "Não é ele que passa junto à eminência hipotenar."
+   },
+   {
+    "text": "Ulnar",
+    "correct": true,
+    "explanation": "O túnel fica junto à eminência hipotenar."
+   },
+   {
+    "text": "Musculocutâneo",
+    "correct": false,
+    "explanation": "Ele não é o nervo dessa região da mão."
+   }
+  ],
+  "explanation": "O efeito costuma ser passageiro, mas pode ser mais grave.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 99
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 103
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 104
+   }
+  ]
+ },
+ {
+  "id": "mao-falanges",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada falange ao flexor que se insere nela.",
+  "pairs": [
+   {
+    "left": "Distal, dedos 2 a 5",
+    "right": "Flexor profundo dos dedos"
+   },
+   {
+    "left": "Média, dedos 2 a 5",
+    "right": "Flexor superficial dos dedos"
+   },
+   {
+    "left": "Distal do polegar",
+    "right": "Flexor longo do polegar"
+   },
+   {
+    "left": "Proximal do polegar",
+    "right": "Flexor curto do polegar"
+   }
+  ],
+  "explanation": "O nível da inserção diz que articulação o músculo consegue mover.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 72
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 73
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 91
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 94
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 95
+   }
+  ]
+ },
+ {
+  "id": "mao-tuberculo-dorsal",
+  "type": "RESPOSTA_CURTA",
+  "stem": "No dorso do punho, o tendão do extensor longo do polegar faz a curva em uma saliência do rádio. Que nome ela tem?",
+  "accepted": [
+   "Tubérculo dorsal",
+   "Tubérculo dorsal do rádio",
+   "Tubérculo de Lister",
+   "Lister"
+  ],
+  "explanation": "É o tubérculo dorsal do rádio, também chamado de tubérculo de Lister.",
+  "conceptId": "skeleton--radius",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 87,
+    "to": 88
+   }
+  ]
+ },
+ {
+  "id": "mao-origem-dos-lumbricais",
+  "type": "ESCOLHA_UNICA",
+  "stem": "De onde partem os músculos lumbricais?",
+  "choices": [
+   {
+    "text": "Do epicôndilo medial",
+    "correct": false,
+    "explanation": "Dali partem os flexores do punho."
+   },
+   {
+    "text": "Do pisiforme",
+    "correct": false,
+    "explanation": "Dali parte o abdutor do dedo mínimo."
+   },
+   {
+    "text": "Dos metacarpos",
+    "correct": false,
+    "explanation": "Dali partem os interósseos."
+   },
+   {
+    "text": "Dos tendões do flexor profundo dos dedos",
+    "correct": true,
+    "explanation": "Eles nascem de tendões, e não de osso."
+   }
+  ],
+  "explanation": "Eles seguem os tendões até a expansão extensora dos dedos.",
+  "taxonomyId": "membros-superiores--punho-e-mao",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 68
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 96,
+    "to": 97
+   }
+  ]
+ }
+]

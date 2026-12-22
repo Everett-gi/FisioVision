@@ -114,7 +114,7 @@ O bloco de licença de cada artigo foi lido no registro do PMC, e nenhum consta 
 | [Clinical Guidelines in the Management of Frozen Shoulder: An Update!](https://pmc.ncbi.nlm.nih.gov/articles/PMC8046676/) | Indian J Orthop, 2021 | CC BY 4.0 | p. 8 | 11 |
 | [Management of Lateral Epicondylitis: A Narrative Literature Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7222600/) | Pain Res Manag, 2020 | CC BY | p. 1 | 9 |
 | [Effectiveness of Conservative Treatment According to Severity and Systemic Disease in Carpal Tunnel Syndrome: A Systematic Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7957741/) | Int J Environ Res Public Health, 2021 | CC BY 4.0 | p. 1 | 34 |
-| [Brachial plexus anatomy: normal and variant](https://pmc.ncbi.nlm.nih.gov/articles/PMC5823154/) | ScientificWorldJournal, 2009 | CC BY | Registro do PMC | 13 |
+| [Brachial plexus anatomy: normal and variant](https://pmc.ncbi.nlm.nih.gov/articles/PMC5823154/) | ScientificWorldJournal, 2009 | CC BY 3.0 | Registro do PMC; a versão está no registro do DOI | 13 |
 
 **Avaliação**
 

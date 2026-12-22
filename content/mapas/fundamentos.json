@@ -1,0 +1,1107 @@
+[
+ {
+  "id": "fundamentos-planos-e-movimentos",
+  "title": "Posição anatômica, planos e movimentos",
+  "description": "O vocabulário que todo o resto do curso usa: de onde se parte, para que lado se vai e em que plano cada movimento acontece.",
+  "nodes": [
+   {
+    "id": "raiz",
+    "label": "Vocabulário do corpo",
+    "group": "CONCEITO"
+   },
+   {
+    "id": "posicao-anatomica",
+    "label": "Posição anatômica",
+    "group": "CONCEITO",
+    "note": "Em pé, olhando para a frente, com as palmas para a frente.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 14
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 17
+     }
+    ]
+   },
+   {
+    "id": "termos",
+    "label": "Termos de direção",
+    "group": "CONCEITO"
+   },
+   {
+    "id": "termo-1",
+    "label": "Anterior e posterior",
+    "group": "CONCEITO",
+    "note": "Para a frente e para trás.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 14
+     }
+    ]
+   },
+   {
+    "id": "termo-2",
+    "label": "Superior e inferior",
+    "group": "CONCEITO",
+    "note": "Mais acima e mais abaixo no corpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 14
+     }
+    ]
+   },
+   {
+    "id": "termo-3",
+    "label": "Medial e lateral",
+    "group": "CONCEITO",
+    "note": "Mais perto e mais longe da linha mediana.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 14
+     }
+    ]
+   },
+   {
+    "id": "termo-4",
+    "label": "Proximal e distal",
+    "group": "CONCEITO",
+    "note": "Mais perto e mais longe do tronco.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 14
+     }
+    ]
+   },
+   {
+    "id": "termo-5",
+    "label": "Superficial e profundo",
+    "group": "CONCEITO",
+    "note": "Mais perto e mais longe da superfície do corpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 14
+     }
+    ]
+   },
+   {
+    "id": "planos",
+    "label": "Planos",
+    "group": "CONCEITO"
+   },
+   {
+    "id": "sagital",
+    "label": "Plano sagital",
+    "group": "CONCEITO"
+   },
+   {
+    "id": "frontal",
+    "label": "Plano frontal",
+    "group": "CONCEITO"
+   },
+   {
+    "id": "transversal",
+    "label": "Plano transversal",
+    "group": "CONCEITO"
+   },
+   {
+    "id": "flexao",
+    "label": "Flexão e extensão",
+    "group": "FUNCAO",
+    "note": "Flexão dobra a articulação. Extensão a endireita, de volta à posição anatômica.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 24
+     }
+    ]
+   },
+   {
+    "id": "abducao",
+    "label": "Abdução e adução",
+    "group": "FUNCAO",
+    "note": "Afastar da linha mediana e aproximar dela. Nos dedos da mão, a linha passa pelo dedo médio.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 24
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 102
+     }
+    ]
+   },
+   {
+    "id": "rotacao",
+    "label": "Rotação medial e lateral",
+    "group": "FUNCAO",
+    "note": "O osso longo gira no próprio eixo, para a linha mediana ou para longe dela.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 24
+     }
+    ]
+   },
+   {
+    "id": "horizontal",
+    "label": "Abdução e adução horizontais",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "protracao",
+    "label": "Protração e retração",
+    "group": "FUNCAO",
+    "note": "Ir para a frente e ir para trás.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 24
+     }
+    ]
+   },
+   {
+    "id": "proprios",
+    "label": "Movimentos com nome próprio",
+    "group": "CONCEITO"
+   },
+   {
+    "id": "antebraco",
+    "label": "Supinação e pronação",
+    "group": "FUNCAO",
+    "note": "A palma vira para cima na supinação e para baixo na pronação.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 24
+     }
+    ]
+   },
+   {
+    "id": "tornozelo",
+    "label": "Dorsiflexão e flexão plantar",
+    "group": "FUNCAO",
+    "note": "O pé dobra para o lado do dorso ou para o lado da planta.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 24
+     }
+    ]
+   },
+   {
+    "id": "pe",
+    "label": "Inversão e eversão",
+    "group": "FUNCAO",
+    "note": "A planta vira para a linha mediana na inversão e para longe dela na eversão.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 24
+     }
+    ]
+   },
+   {
+    "id": "posicoes",
+    "label": "Posições para o exame",
+    "group": "TECNICA"
+   },
+   {
+    "id": "posicao-1",
+    "label": "Decúbito dorsal",
+    "group": "TECNICA",
+    "note": "Barriga para cima.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 17
+     }
+    ]
+   },
+   {
+    "id": "posicao-2",
+    "label": "Decúbito ventral",
+    "group": "TECNICA",
+    "note": "Barriga para baixo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 17
+     }
+    ]
+   },
+   {
+    "id": "posicao-3",
+    "label": "Decúbito lateral",
+    "group": "TECNICA",
+    "note": "Deitado de lado, às vezes com quadris e joelhos dobrados.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 17
+     }
+    ]
+   },
+   {
+    "id": "posicao-4",
+    "label": "Sentado com as pernas estendidas",
+    "group": "TECNICA",
+    "note": "As pernas ficam à frente do corpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 17
+     }
+    ]
+   },
+   {
+    "id": "posicao-5",
+    "label": "Sentado na beira da maca ou cadeira",
+    "group": "TECNICA",
+    "note": "As pernas ficam pendentes.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 17
+     }
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "from": "raiz",
+    "to": "posicao-anatomica",
+    "label": "parte da",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 13
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 17
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "termos",
+    "label": "usa os",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 13
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 14
+     }
+    ]
+   },
+   {
+    "from": "termos",
+    "to": "termo-1",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 14
+     }
+    ]
+   },
+   {
+    "from": "termos",
+    "to": "termo-2",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 14
+     }
+    ]
+   },
+   {
+    "from": "termos",
+    "to": "termo-3",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 14
+     }
+    ]
+   },
+   {
+    "from": "termos",
+    "to": "termo-4",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 14
+     }
+    ]
+   },
+   {
+    "from": "termos",
+    "to": "termo-5",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 14
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "planos",
+    "label": "divide o corpo em",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 15
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 16
+     }
+    ]
+   },
+   {
+    "from": "planos",
+    "to": "sagital",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 16
+     }
+    ]
+   },
+   {
+    "from": "planos",
+    "to": "frontal",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 16
+     }
+    ]
+   },
+   {
+    "from": "planos",
+    "to": "transversal",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 16
+     }
+    ]
+   },
+   {
+    "from": "sagital",
+    "to": "flexao",
+    "label": "é onde ocorrem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 16
+     }
+    ]
+   },
+   {
+    "from": "frontal",
+    "to": "abducao",
+    "label": "é onde ocorrem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 16
+     }
+    ]
+   },
+   {
+    "from": "transversal",
+    "to": "rotacao",
+    "label": "é onde ocorrem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 16
+     }
+    ]
+   },
+   {
+    "from": "transversal",
+    "to": "horizontal",
+    "label": "é onde ocorrem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 24
+     }
+    ]
+   },
+   {
+    "from": "transversal",
+    "to": "protracao",
+    "label": "é onde ocorrem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 24
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "proprios",
+    "label": "inclui",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 24
+     }
+    ]
+   },
+   {
+    "from": "proprios",
+    "to": "antebraco",
+    "label": "no antebraço, são",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 24
+     }
+    ]
+   },
+   {
+    "from": "proprios",
+    "to": "tornozelo",
+    "label": "no pé, são",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 24
+     }
+    ]
+   },
+   {
+    "from": "proprios",
+    "to": "pe",
+    "label": "na planta do pé, são",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 24
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "posicoes",
+    "label": "nomeia as",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 17
+     }
+    ]
+   },
+   {
+    "from": "posicoes",
+    "to": "posicao-1",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 17
+     }
+    ]
+   },
+   {
+    "from": "posicoes",
+    "to": "posicao-2",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 17
+     }
+    ]
+   },
+   {
+    "from": "posicoes",
+    "to": "posicao-3",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 17
+     }
+    ]
+   },
+   {
+    "from": "posicoes",
+    "to": "posicao-4",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 17
+     }
+    ]
+   },
+   {
+    "from": "posicoes",
+    "to": "posicao-5",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 17
+     }
+    ]
+   },
+   {
+    "from": "rotacao",
+    "to": "antebraco",
+    "label": "no antebraço, recebe o nome de",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 24
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fundamentos-musculo-e-exame",
+  "title": "Do osso ao exame: músculo, amplitude e palpação",
+  "description": "Como o relevo do osso, o músculo e o movimento se juntam na hora de examinar.",
+  "nodes": [
+   {
+    "id": "raiz",
+    "label": "Do osso ao exame",
+    "group": "CONCEITO"
+   },
+   {
+    "id": "osso",
+    "label": "Relevos do osso",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "projecoes",
+    "label": "Projeções",
+    "group": "ESTRUTURA",
+    "note": "Côndilo, crista, processo, espinha, tuberosidade e tubérculo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "id": "depressoes",
+    "label": "Depressões",
+    "group": "ESTRUTURA",
+    "note": "Fossa, sulco e fissura.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "id": "aberturas",
+    "label": "Aberturas",
+    "group": "ESTRUTURA",
+    "note": "Meato, forame e seio.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "id": "musculo",
+    "label": "Músculo",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "tendao",
+    "label": "Tendão",
+    "group": "ESTRUTURA",
+    "note": "Tecido conjuntivo em forma de cordão.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "id": "aponeurose",
+    "label": "Aponeurose",
+    "group": "ESTRUTURA",
+    "note": "Tecido conjuntivo em forma de lâmina.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "id": "origem",
+    "label": "Origem",
+    "group": "CONCEITO",
+    "note": "Em geral é a ponta mais proximal.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 23
+     }
+    ]
+   },
+   {
+    "id": "insercao",
+    "label": "Inserção",
+    "group": "CONCEITO",
+    "note": "Em geral é a ponta mais distal.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 23
+     }
+    ]
+   },
+   {
+    "id": "agonista",
+    "label": "Agonista",
+    "group": "FUNCAO",
+    "note": "É quem produz a maior parte da força do movimento.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 23
+     }
+    ]
+   },
+   {
+    "id": "antagonista",
+    "label": "Antagonista",
+    "group": "FUNCAO",
+    "note": "Na extensão do ombro, é o músculo que flexiona o ombro.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 23
+     }
+    ]
+   },
+   {
+    "id": "sinergista",
+    "label": "Sinergista",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "amplitude",
+    "label": "Amplitude de movimento",
+    "group": "AVALIACAO",
+    "note": "É quanto a articulação se move. Compare sempre os dois lados.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 26,
+      "to": 27
+     }
+    ]
+   },
+   {
+    "id": "ativa",
+    "label": "Ativa",
+    "group": "AVALIACAO",
+    "note": "A pessoa move sozinha. Mostra a disposição para mover.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 27
+     }
+    ]
+   },
+   {
+    "id": "passiva",
+    "label": "Passiva",
+    "group": "AVALIACAO",
+    "note": "O examinador move, e a pessoa relaxa. Mostra a amplitude disponível e o limite da estrutura.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 27
+     }
+    ]
+   },
+   {
+    "id": "resistida",
+    "label": "Resistida",
+    "group": "AVALIACAO",
+    "note": "A pessoa move contra a resistência do examinador.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 27
+     }
+    ]
+   },
+   {
+    "id": "palpacao",
+    "label": "Palpação",
+    "group": "TECNICA",
+    "note": "A validade e a confiabilidade dela são discutidas. Por isso, não decide sozinha.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 28
+     }
+    ]
+   },
+   {
+    "id": "consentimento",
+    "label": "Consentimento",
+    "group": "TECNICA",
+    "note": "Explique o que vai fazer e peça permissão antes de tocar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 28
+     }
+    ]
+   },
+   {
+    "id": "maos",
+    "label": "Mãos leves",
+    "group": "TECNICA",
+    "note": "Comece com pouca pressão, aumente aos poucos e observe a reação.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 28
+     }
+    ]
+   },
+   {
+    "id": "dedos",
+    "label": "Um dedo ou vários",
+    "group": "TECNICA",
+    "note": "Vários dedos para achar a região. Um dedo para estrutura pequena.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 29
+     }
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "from": "raiz",
+    "to": "osso",
+    "label": "começa pelos",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "from": "osso",
+    "to": "projecoes",
+    "label": "podem ser",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "from": "osso",
+    "to": "depressoes",
+    "label": "podem ser",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "from": "osso",
+    "to": "aberturas",
+    "label": "podem ser",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "musculo",
+    "label": "passa pelo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 22,
+      "to": 23
+     }
+    ]
+   },
+   {
+    "from": "musculo",
+    "to": "tendao",
+    "label": "pode se prender por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "from": "musculo",
+    "to": "aponeurose",
+    "label": "pode se prender por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "from": "musculo",
+    "to": "origem",
+    "label": "tem como ponta mais fixa a",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 23
+     }
+    ]
+   },
+   {
+    "from": "musculo",
+    "to": "insercao",
+    "label": "tem como ponta mais móvel a",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 23
+     }
+    ]
+   },
+   {
+    "from": "musculo",
+    "to": "agonista",
+    "label": "pode agir como",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 23
+     }
+    ]
+   },
+   {
+    "from": "musculo",
+    "to": "antagonista",
+    "label": "pode agir como",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 23
+     }
+    ]
+   },
+   {
+    "from": "musculo",
+    "to": "sinergista",
+    "label": "pode agir como",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 23
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "amplitude",
+    "label": "chega à",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 26,
+      "to": 27
+     }
+    ]
+   },
+   {
+    "from": "amplitude",
+    "to": "ativa",
+    "label": "pode ser",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 27
+     }
+    ]
+   },
+   {
+    "from": "amplitude",
+    "to": "passiva",
+    "label": "pode ser",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 27
+     }
+    ]
+   },
+   {
+    "from": "amplitude",
+    "to": "resistida",
+    "label": "pode ser",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 27
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "palpacao",
+    "label": "chega à",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 28,
+      "to": 29
+     }
+    ]
+   },
+   {
+    "from": "palpacao",
+    "to": "consentimento",
+    "label": "só começa depois do",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 28
+     }
+    ]
+   },
+   {
+    "from": "palpacao",
+    "to": "maos",
+    "label": "pede",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 28
+     }
+    ]
+   },
+   {
+    "from": "palpacao",
+    "to": "dedos",
+    "label": "usa",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 29
+     }
+    ]
+   },
+   {
+    "from": "antagonista",
+    "to": "agonista",
+    "label": "faz a ação contrária à do",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 23
+     }
+    ]
+   },
+   {
+    "from": "sinergista",
+    "to": "agonista",
+    "label": "ajuda o",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 23
+     }
+    ]
+   },
+   {
+    "from": "osso",
+    "to": "palpacao",
+    "label": "servem de guia para a",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 29
+     }
+    ]
+   },
+   {
+    "from": "resistida",
+    "to": "musculo",
+    "label": "mostra a força do",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 27
+     }
+    ]
+   },
+   {
+    "from": "amplitude",
+    "to": "palpacao",
+    "label": "completa a",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 28
+     }
+    ]
+   }
+  ]
+ }
+]
