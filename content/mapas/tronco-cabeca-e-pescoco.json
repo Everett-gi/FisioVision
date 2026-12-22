@@ -1,0 +1,1606 @@
+[
+ {
+  "id": "tronco-coluna",
+  "title": "Coluna: regiões, disco, ligamentos e músculos",
+  "description": "O que muda de uma região para outra, o que segura as vértebras e quem move a coluna.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "nodes": [
+   {
+    "id": "raiz",
+    "label": "Coluna vertebral",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "cervical",
+    "label": "Região cervical",
+    "group": "ESTRUTURA",
+    "note": "Sete vértebras, com corpo pequeno e um forame em cada processo transverso. Move-se muito em todas as direções.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "id": "atlas",
+    "label": "Atlas (C1)",
+    "group": "ESTRUTURA",
+    "note": "Não tem corpo nem processo espinhoso. Com o occipital, faz o gesto do “sim”.",
+    "conceptId": "skeleton--atlas-c1",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "id": "axis",
+    "label": "Áxis (C2)",
+    "group": "ESTRUTURA",
+    "note": "O atlas gira em volta do dente dele, no gesto do “não”.",
+    "conceptId": "skeleton--axis-c2",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "id": "toracica",
+    "label": "Região torácica",
+    "group": "ESTRUTURA",
+    "note": "Doze vértebras, com facetas para as costelas e processo espinhoso longo, inclinado para baixo. Move-se pouco.",
+    "conceptId": "skeleton--vertebra-t8",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "id": "lombar",
+    "label": "Região lombar",
+    "group": "ESTRUTURA",
+    "note": "Cinco vértebras, com corpo grande e grosso. Flexiona e estende bem, mas quase não roda.",
+    "conceptId": "skeleton--vertebra-l3",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "id": "sacro",
+    "label": "Sacro",
+    "group": "ESTRUTURA",
+    "note": "Cinco vértebras fundidas. Une-se aos dois ílios. Abaixo dele fica só o cóccix.",
+    "conceptId": "skeleton--sacrum",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   {
+    "id": "disco",
+    "label": "Disco intervertebral",
+    "group": "ESTRUTURA",
+    "note": "Tem por fora o ânulo fibroso, firme, e por dentro o núcleo pulposo, macio e com muita água.",
+    "conceptId": "joints--intervertebral-disc-l4-l5",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "hernia",
+    "label": "Hérnia de disco",
+    "group": "AVALIACAO",
+    "note": "O núcleo pulposo sai pelo ânulo e pode comprimir um nervo. É mais comum em L4-L5 e L5-S1.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 129
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "ligamentos",
+    "label": "Ligamentos",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "long-anterior",
+    "label": "Longitudinal anterior",
+    "group": "ESTRUTURA",
+    "note": "Corre pela frente dos corpos das vértebras e freia a extensão. Pode romper na lesão em chicote.",
+    "conceptId": "joints--anterior-longitudinal-ligament",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "supraespinal",
+    "label": "Supraespinal",
+    "group": "ESTRUTURA",
+    "note": "Liga os processos espinhosos, da C7 ao sacro, e freia a flexão.",
+    "conceptId": "joints--supraspinous-ligament",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 125
+     }
+    ]
+   },
+   {
+    "id": "nucal",
+    "label": "Nucal",
+    "group": "ESTRUTURA",
+    "note": "Vai da C7 à protuberância occipital externa e sustenta a cabeça.",
+    "conceptId": "joints--nuchal-ligament",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 124
+     }
+    ]
+   },
+   {
+    "id": "musculos",
+    "label": "Músculos",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "eretores",
+    "label": "Eretores da espinha",
+    "group": "ESTRUTURA",
+    "note": "Iliocostal, longuíssimo e espinal, do lateral para o medial. São os principais extensores.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 228
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "transversoespinais",
+    "label": "Transversoespinais",
+    "group": "ESTRUTURA",
+    "note": "Semiespinal, multífido e rotadores. Vão do processo transverso ao espinhoso.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "quadrado",
+    "label": "Quadrado do lombo",
+    "group": "ESTRUTURA",
+    "note": "Vai da crista ilíaca à 12ª costela e às vértebras lombares. Ramos anteriores dos nervos espinais.",
+    "conceptId": "muscles--quadratus-lumborum-muscle",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 120
+     }
+    ]
+   },
+   {
+    "id": "reto",
+    "label": "Reto do abdome",
+    "group": "ESTRUTURA",
+    "note": "Flexiona a coluna, como ao levantar o tronco a partir de deitado. Nervos intercostais (T6 a T11) e nervo subcostal (T12).",
+    "conceptId": "muscles--reto-do-abdome",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 121
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     }
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "from": "raiz",
+    "to": "cervical",
+    "label": "tem no pescoço a",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "cervical",
+    "to": "atlas",
+    "label": "começa no",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "cervical",
+    "to": "axis",
+    "label": "inclui o",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "toracica",
+    "label": "tem no tórax a",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "lombar",
+    "label": "tem embaixo a",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "sacro",
+    "label": "termina no",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "disco",
+    "label": "é acolchoada pelo",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "disco",
+    "to": "hernia",
+    "label": "pode sofrer",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 129
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "ligamentos",
+    "label": "é segura por",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "ligamentos",
+    "to": "long-anterior",
+    "label": "na frente, o",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "ligamentos",
+    "to": "supraespinal",
+    "label": "atrás, o",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 125
+     }
+    ]
+   },
+   {
+    "from": "ligamentos",
+    "to": "nucal",
+    "label": "no pescoço, o",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 124
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "musculos",
+    "label": "é movida por",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "musculos",
+    "to": "eretores",
+    "label": "estendem: os",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "musculos",
+    "to": "transversoespinais",
+    "label": "estendem e rodam: os",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     }
+    ]
+   },
+   {
+    "from": "musculos",
+    "to": "quadrado",
+    "label": "inclina: o",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 120
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "musculos",
+    "to": "reto",
+    "label": "flexiona: o",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 121
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "hernia",
+    "to": "lombar",
+    "label": "é mais comum na",
+    "tree": false,
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "nucal",
+    "to": "cervical",
+    "label": "fica atrás da",
+    "tree": false,
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tronco-respiracao",
+  "title": "Respiração: quem faz o ar entrar e sair",
+  "description": "Os músculos da respiração calma e da forçada, com o nervo de cada um.",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "nodes": [
+   {
+    "id": "raiz",
+    "label": "Respiração",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "insp-calma",
+    "label": "Inspiração calma",
+    "group": "FUNCAO",
+    "note": "O tórax aumenta, a pressão nos pulmões cai e o ar entra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "id": "diafragma",
+    "label": "Diafragma",
+    "group": "ESTRUTURA",
+    "note": "Ao contrair, desce em direção ao abdome e aumenta o espaço do tórax: o ar entra. Também aumenta a pressão dentro do abdome. Nervo frênico.",
+    "conceptId": "muscles--diafragma",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "int-externos",
+    "label": "Intercostais externos",
+    "group": "ESTRUTURA",
+    "note": "Elevam as costelas e expandem a caixa torácica, na inspiração. Nervos intercostais.",
+    "conceptId": "muscles--intercostais-externos",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "insp-forcada",
+    "label": "Inspiração forçada",
+    "group": "FUNCAO",
+    "note": "Outros músculos ajudam a levantar o tórax e a encher mais os pulmões.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "id": "escalenos",
+    "label": "Escalenos",
+    "group": "ESTRUTURA",
+    "note": "Levantam as duas primeiras costelas. Ramos anteriores dos nervos espinais.",
+    "conceptId": "muscles--scalenus-anterior-muscle",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "exp-calma",
+    "label": "Expiração calma",
+    "group": "FUNCAO",
+    "note": "É passiva: os músculos da inspiração relaxam, e o pulmão, elástico, volta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "id": "exp-forcada",
+    "label": "Expiração forçada",
+    "group": "FUNCAO",
+    "note": "O tórax se estreita, e o abdome empurra o diafragma para cima.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "id": "int-internos",
+    "label": "Intercostais internos",
+    "group": "ESTRUTURA",
+    "note": "Aproximam as costelas e estreitam a caixa torácica, na expiração forçada. Nervos intercostais.",
+    "conceptId": "muscles--intercostais-internos",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "obl-externo",
+    "label": "Oblíquo externo do abdome",
+    "group": "ESTRUTURA",
+    "note": "Flexiona a coluna, inclina o tronco para o lado e o roda para o lado oposto. Nervos intercostais (T7 a T11) e nervo subcostal (T12).",
+    "conceptId": "muscles--obliquo-externo-do-abdome",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 121
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "id": "obl-interno",
+    "label": "Oblíquo interno do abdome",
+    "group": "ESTRUTURA",
+    "note": "Roda o tronco para o mesmo lado e o inclina para o lado. Nervos intercostais (T7 a T11) e nervo subcostal (T12).",
+    "conceptId": "muscles--obliquo-interno-do-abdome",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 122
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "id": "transverso",
+    "label": "Transverso do abdome",
+    "group": "ESTRUTURA",
+    "note": "Comprime o abdome, como na expiração forçada e na evacuação. Nervos intercostais (T6 a T11) e nervo subcostal (T12).",
+    "conceptId": "muscles--transverso-do-abdome",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 122
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "id": "nervos",
+    "label": "Nervos",
+    "group": "NERVO"
+   },
+   {
+    "id": "frenico",
+    "label": "Nervo frênico",
+    "group": "NERVO",
+    "note": "Sai do plexo cervical e desce até o diafragma.",
+    "conceptId": "atlas--nervo-frenico",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "n-intercostais",
+    "label": "Nervos intercostais",
+    "group": "NERVO",
+    "note": "Vêm dos nervos espinais torácicos e correm entre as costelas. Os de baixo chegam também ao abdome.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     }
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "from": "raiz",
+    "to": "insp-calma",
+    "label": "começa com a",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "from": "insp-calma",
+    "to": "diafragma",
+    "label": "é feita pelo",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     }
+    ]
+   },
+   {
+    "from": "insp-calma",
+    "to": "int-externos",
+    "label": "é feita pelos",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "insp-forcada",
+    "label": "no esforço: a",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "from": "insp-forcada",
+    "to": "escalenos",
+    "label": "pede ajuda dos",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "exp-calma",
+    "label": "segue com a",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "exp-forcada",
+    "label": "no esforço: a",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "from": "exp-forcada",
+    "to": "int-internos",
+    "label": "é feita pelos",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "from": "exp-forcada",
+    "to": "obl-externo",
+    "label": "é ajudada pelo",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "from": "exp-forcada",
+    "to": "obl-interno",
+    "label": "é ajudada pelo",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   {
+    "from": "exp-forcada",
+    "to": "transverso",
+    "label": "é ajudada pelo",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "nervos",
+    "label": "depende dos",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "from": "nervos",
+    "to": "frenico",
+    "label": "incluem o",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "from": "nervos",
+    "to": "n-intercostais",
+    "label": "incluem os",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "from": "frenico",
+    "to": "diafragma",
+    "label": "inerva o",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     }
+    ]
+   },
+   {
+    "from": "n-intercostais",
+    "to": "int-externos",
+    "label": "inervam os",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     }
+    ]
+   },
+   {
+    "from": "n-intercostais",
+    "to": "int-internos",
+    "label": "inervam os",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     }
+    ]
+   },
+   {
+    "from": "exp-calma",
+    "to": "diafragma",
+    "label": "acontece quando relaxa o",
+    "tree": false,
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cabeca-e-pescoco-nervos",
+  "title": "Cabeça e pescoço: que nervo move cada músculo",
+  "description": "Três nervos cranianos, os músculos que eles movem e a articulação da mandíbula.",
+  "taxonomyId": "cabeca-e-pescoco--nervos-e-plexos",
+  "nodes": [
+   {
+    "id": "raiz",
+    "label": "Cabeça e pescoço",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "trigemeo",
+    "label": "Nervo trigêmeo (V)",
+    "group": "NERVO",
+    "note": "Move os músculos da mastigação e dá a sensibilidade da face.",
+    "conceptId": "nerves--trigeminal-nerve-v",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "masseter",
+    "label": "Masseter",
+    "group": "ESTRUTURA",
+    "note": "Eleva a mandíbula: fecha a boca e aperta os dentes. Nervo trigêmeo (V par craniano), pelo nervo mandibular.",
+    "conceptId": "muscles--masseter",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 14
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "temporal",
+    "label": "Temporal",
+    "group": "ESTRUTURA",
+    "note": "Eleva a mandíbula e a puxa para trás. Nervo trigêmeo (V par craniano), pelo nervo mandibular.",
+    "conceptId": "muscles--temporal",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 4
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "pt-medial",
+    "label": "Pterigoideo medial",
+    "group": "ESTRUTURA",
+    "note": "Eleva a mandíbula, ajuda a levá-la para a frente e a desvia para o lado oposto. Nervo trigêmeo (V par craniano).",
+    "conceptId": "muscles--pterigoideo-medial",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "pt-lateral",
+    "label": "Pterigoideo lateral",
+    "group": "ESTRUTURA",
+    "note": "Leva a mandíbula para a frente, ajuda a abrir a boca e desvia a mandíbula para o lado oposto. Nervo trigêmeo (V par craniano).",
+    "conceptId": "muscles--pterigoideo-lateral",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 217
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "facial",
+    "label": "Nervo facial (VII)",
+    "group": "NERVO",
+    "note": "Move os músculos da expressão facial.",
+    "conceptId": "nerves--facial-nerve-vii",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "orb-olho",
+    "label": "Orbicular do olho",
+    "group": "ESTRUTURA",
+    "note": "Fecha as pálpebras. Nervo facial (VII par craniano), pelos ramos temporais e zigomáticos.",
+    "conceptId": "muscles--orbicular-do-olho",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 8
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "orb-boca",
+    "label": "Orbicular da boca",
+    "group": "ESTRUTURA",
+    "note": "Comprime e projeta os lábios e dá forma a eles na fala. Nervo facial (VII par craniano), pelo ramo bucal.",
+    "conceptId": "muscles--orbicular-da-boca",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 15
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "zig-maior",
+    "label": "Zigomático maior",
+    "group": "ESTRUTURA",
+    "note": "Puxa o canto da boca para cima e para o lado, como no sorriso. Nervo facial (VII par craniano), pelos ramos bucais e zigomáticos.",
+    "conceptId": "muscles--zigomatico-maior",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "iowa-lab-manual",
+      "page": 7
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "zig-menor",
+    "label": "Zigomático menor",
+    "group": "ESTRUTURA",
+    "note": "Eleva o lábio superior. Nervo facial (VII par craniano), pelo ramo bucal.",
+    "conceptId": "muscles--zigomatico-menor",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 12
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "platisma",
+    "label": "Platisma",
+    "group": "ESTRUTURA",
+    "note": "Puxa o canto da boca para baixo e a pele do pescoço para cima. Nervo facial (VII par craniano), pelo ramo cervical.",
+    "conceptId": "muscles--platisma",
+    "refs": [
+     {
+      "source": "platisma",
+      "page": 2
+     },
+     {
+      "source": "platisma",
+      "page": 5
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "acessorio",
+    "label": "Nervo acessório (XI)",
+    "group": "NERVO",
+    "note": "Move o esternocleidomastoideo e o trapézio. A lesão dele enfraquece os dois e muda o movimento do ombro.",
+    "conceptId": "nerves--accessory-nerve-xi",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 224
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "ecm",
+    "label": "Esternocleidomastoideo",
+    "group": "ESTRUTURA",
+    "note": "De um lado só: inclina a cabeça para o mesmo lado e a roda para o lado oposto. Os dois juntos: flexionam o pescoço. Nervo acessório (XI par craniano).",
+    "conceptId": "muscles--esternocleidomastoideo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 224
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "id": "trapezio",
+    "label": "Trapézio",
+    "group": "ESTRUTURA",
+    "note": "Fibras superiores: elevam a escápula e inclinam o pescoço para o lado. Fibras médias: retraem a escápula. Fibras inferiores: deprimem a escápula. Nervo acessório (XI par craniano).",
+    "conceptId": "muscles--trapezio",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 43
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 224
+     }
+    ]
+   },
+   {
+    "id": "atm",
+    "label": "Articulação temporomandibular",
+    "group": "ESTRUTURA",
+    "note": "Une a mandíbula ao osso temporal, com um disco no meio. Ao abrir, o côndilo gira e desliza para a frente.",
+    "conceptId": "joints--articular-disc-of-temporomandibular-joint",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 210
+     }
+    ]
+   },
+   {
+    "id": "fechar",
+    "label": "Fechar a boca",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "abrir",
+    "label": "Abrir a boca",
+    "group": "FUNCAO"
+   }
+  ],
+  "edges": [
+   {
+    "from": "raiz",
+    "to": "trigemeo",
+    "label": "é movida pelo",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "from": "trigemeo",
+    "to": "masseter",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 14
+     }
+    ]
+   },
+   {
+    "from": "trigemeo",
+    "to": "temporal",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 4
+     }
+    ]
+   },
+   {
+    "from": "trigemeo",
+    "to": "pt-medial",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     }
+    ]
+   },
+   {
+    "from": "trigemeo",
+    "to": "pt-lateral",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 217
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "facial",
+    "label": "é movida pelo",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "from": "facial",
+    "to": "orb-olho",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 8
+     }
+    ]
+   },
+   {
+    "from": "facial",
+    "to": "orb-boca",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 15
+     }
+    ]
+   },
+   {
+    "from": "facial",
+    "to": "zig-maior",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "from": "facial",
+    "to": "zig-menor",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "from": "facial",
+    "to": "platisma",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "platisma",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "acessorio",
+    "label": "é movida pelo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 224
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   {
+    "from": "acessorio",
+    "to": "ecm",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 224
+     }
+    ]
+   },
+   {
+    "from": "acessorio",
+    "to": "trapezio",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 224
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "atm",
+    "label": "abre e fecha a boca na",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "atm",
+    "to": "fechar",
+    "label": "permite",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "atm",
+    "to": "abrir",
+    "label": "permite",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "masseter",
+    "to": "fechar",
+    "label": "ajuda a",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "temporal",
+    "to": "fechar",
+    "label": "ajuda a",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "pt-medial",
+    "to": "fechar",
+    "label": "ajuda a",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "pt-lateral",
+    "to": "abrir",
+    "label": "ajuda a",
+    "tree": false,
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  ]
+ }
+]

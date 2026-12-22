@@ -1,0 +1,870 @@
+[
+ {
+  "id": "coluna-numero-de-vertebras",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada região da coluna às vértebras dela.",
+  "pairs": [
+   {
+    "left": "Cervical",
+    "right": "Sete soltas"
+   },
+   {
+    "left": "Torácica",
+    "right": "Doze soltas"
+   },
+   {
+    "left": "Lombar",
+    "right": "Cinco soltas"
+   },
+   {
+    "left": "Sacro",
+    "right": "Cinco fundidas num osso só"
+   }
+  ],
+  "explanation": "São 24 vértebras soltas, mais o sacro e o cóccix.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "coluna-curvaturas-primarias",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais curvaturas da coluna vêm da vida fetal, ou seja, são primárias?",
+  "choices": [
+   {
+    "text": "Cervical",
+    "correct": false,
+    "explanation": "Aparece quando o bebê sustenta a cabeça."
+   },
+   {
+    "text": "Torácica",
+    "correct": true,
+    "explanation": "Guarda a curva do feto."
+   },
+   {
+    "text": "Lombar",
+    "correct": false,
+    "explanation": "Aparece quando a criança fica em pé e anda."
+   },
+   {
+    "text": "Sacrococcígea",
+    "correct": true,
+    "explanation": "Guarda a curva do feto."
+   }
+  ],
+  "explanation": "As primárias guardam a curva do feto. As secundárias aparecem depois do nascimento.",
+  "taxonomyId": "tronco--biomecanica-e-postura",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "coluna-desvios-da-coluna",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada alteração ao que se vê na coluna.",
+  "pairs": [
+   {
+    "left": "Cifose aumentada",
+    "right": "Curva torácica exagerada para trás"
+   },
+   {
+    "left": "Lordose aumentada",
+    "right": "Curva lombar exagerada para a frente"
+   },
+   {
+    "left": "Escoliose",
+    "right": "Desvio para o lado, com torção"
+   }
+  ],
+  "explanation": "Cifose e lordose se procuram com a pessoa em pé, de lado e depois por trás. A escoliose aparece quando ela inclina o tronco para a frente.",
+  "taxonomyId": "tronco--biomecanica-e-postura",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "coluna-teste-de-inclinacao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A pessoa em pé inclina o tronco para a frente, e um lado das costas fica mais alto que o outro. O que isso sugere?",
+  "choices": [
+   {
+    "text": "Lordose aumentada",
+    "correct": false,
+    "explanation": "É a curva lombar exagerada para a frente."
+   },
+   {
+    "text": "Hérnia de disco",
+    "correct": false,
+    "explanation": "Ela pode comprimir um nervo, e o sinal é dor ou fraqueza."
+   },
+   {
+    "text": "Escoliose",
+    "correct": true,
+    "explanation": "Os dois lados das costas ficam em alturas diferentes."
+   },
+   {
+    "text": "Cifose aumentada",
+    "correct": false,
+    "explanation": "É a curva torácica exagerada para trás."
+   }
+  ],
+  "explanation": "A escoliose tem desvio lateral e também torção das vértebras. Por isso os dois lados ficam desnivelados.",
+  "taxonomyId": "tronco--biomecanica-e-postura",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "coluna-partes-da-vertebra",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada parte da vértebra ao papel dela.",
+  "pairs": [
+   {
+    "left": "Corpo da vértebra",
+    "right": "Sustenta o peso"
+   },
+   {
+    "left": "Forame vertebral",
+    "right": "Dá passagem à medula espinal"
+   },
+   {
+    "left": "Forame intervertebral",
+    "right": "Dá saída ao nervo espinal"
+   },
+   {
+    "left": "Processo espinhoso",
+    "right": "É a ponta que se palpa no meio das costas"
+   }
+  ],
+  "explanation": "O corpo fica na frente e o arco, atrás. Entre os dois passa a medula espinal.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "coluna-parte-que-sai-na-hernia",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na hérnia de disco, o que sai do lugar?",
+  "choices": [
+   {
+    "text": "O núcleo pulposo",
+    "correct": true,
+    "explanation": "É a parte de dentro do disco, macia e com muita água."
+   },
+   {
+    "text": "O corpo da vértebra",
+    "correct": false,
+    "explanation": "O osso fica no lugar."
+   },
+   {
+    "text": "O processo espinhoso",
+    "correct": false,
+    "explanation": "Ele faz parte do arco da vértebra."
+   },
+   {
+    "text": "O ligamento amarelo",
+    "correct": false,
+    "explanation": "Ele une as lâminas de vértebras vizinhas."
+   }
+  ],
+  "explanation": "O ânulo fibroso enfraquece, e o núcleo pulposo passa por ele, em geral para trás. Ali ele pode comprimir um nervo espinal.",
+  "conceptId": "joints--intervertebral-disc-l4-l5",
+  "taxonomyId": "tronco--articulacoes-e-ligamentos",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "coluna-onde-a-hernia-e-mais-comum",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Em que discos a hérnia é mais comum?",
+  "choices": [
+   {
+    "text": "C2-C3 e C3-C4",
+    "correct": false,
+    "explanation": "No pescoço, os citados são C5-C6 e C6-C7, lesados em batidas que dobram o pescoço com força."
+   },
+   {
+    "text": "T6-T7 e T7-T8",
+    "correct": false,
+    "explanation": "A região torácica se move pouco."
+   },
+   {
+    "text": "L1-L2 e L2-L3",
+    "correct": false,
+    "explanation": "São lombares, mas não são os mais atingidos."
+   },
+   {
+    "text": "L4-L5 e L5-S1",
+    "correct": true,
+    "explanation": "São os dois últimos discos, na base da coluna."
+   }
+  ],
+  "explanation": "A hérnia ali pode causar ciática: dor que desce da região lombar para a coxa e a perna.",
+  "conceptId": "joints--intervertebral-disc-l5-s1",
+  "taxonomyId": "tronco--articulacoes-e-ligamentos",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "coluna-disco-ao-inclinar",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Quando a pessoa inclina o tronco para a frente, a parte da frente dos discos é comprimida.",
+  "statementTrue": true,
+  "explanation": "A parte de trás se alarga. Se o ânulo fibroso estiver fraco ali, levantar peso nessa posição pode empurrar o núcleo pulposo para trás.",
+  "taxonomyId": "tronco--biomecanica-e-postura",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "coluna-so-nas-cervicais",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que ajuda a reconhecer uma vértebra cervical típica, como a C4?",
+  "choices": [
+   {
+    "text": "Um forame transversário de cada lado",
+    "correct": true,
+    "explanation": "Por ele sobe uma artéria que leva sangue ao cérebro."
+   },
+   {
+    "text": "Facetas para as costelas",
+    "correct": false,
+    "explanation": "São das vértebras torácicas."
+   },
+   {
+    "text": "Ponta de trás dividida em duas",
+    "correct": true,
+    "explanation": "Nas cervicais, o processo espinhoso costuma ser assim."
+   },
+   {
+    "text": "Corpo grande e grosso",
+    "correct": false,
+    "explanation": "É das vértebras lombares."
+   }
+  ],
+  "explanation": "As cervicais carregam pouco peso, e por isso o corpo delas é pequeno.",
+  "conceptId": "skeleton--vertebra-c4",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "coluna-sem-corpo",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Que vértebra não tem corpo nem processo espinhoso?",
+  "accepted": [
+   "Atlas",
+   "C1",
+   "Atlas (C1)",
+   "Vértebra C1",
+   "Primeira vértebra cervical",
+   "Primeira cervical"
+  ],
+  "explanation": "É o atlas, a primeira cervical. Ele é um anel, com um arco na frente e outro atrás.",
+  "conceptId": "skeleton--atlas-c1",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "coluna-gesto-do-nao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Entre que ossos a cabeça gira no gesto de “não”?",
+  "choices": [
+   {
+    "text": "Occipital e atlas",
+    "correct": false,
+    "explanation": "Ali acontece o gesto de “sim”: flexão e extensão da cabeça."
+   },
+   {
+    "text": "Atlas e áxis",
+    "correct": true,
+    "explanation": "É uma articulação em pivô."
+   },
+   {
+    "text": "C7 e T1",
+    "correct": false,
+    "explanation": "É a passagem do pescoço para o tórax."
+   },
+   {
+    "text": "Temporal e mandíbula",
+    "correct": false,
+    "explanation": "É a articulação que abre e fecha a boca."
+   }
+  ],
+  "explanation": "O atlas roda em volta do dente do áxis e leva o crânio junto.",
+  "conceptId": "skeleton--axis-c2",
+  "taxonomyId": "tronco--articulacoes-e-ligamentos",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "coluna-dente-do-axis",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que segura o dente do áxis contra o arco anterior do atlas?",
+  "choices": [
+   {
+    "text": "Um disco intervertebral",
+    "correct": false,
+    "explanation": "O disco une corpos de vértebras, e o atlas não tem corpo."
+   },
+   {
+    "text": "O ligamento nucal",
+    "correct": false,
+    "explanation": "Ele fica atrás, dos processos espinhosos do pescoço até o crânio."
+   },
+   {
+    "text": "O ligamento transverso",
+    "correct": true,
+    "explanation": "É um ligamento forte, atrás do dente."
+   },
+   {
+    "text": "O ligamento longitudinal anterior",
+    "correct": false,
+    "explanation": "Ele corre pela frente dos corpos das vértebras."
+   }
+  ],
+  "explanation": "Ele passa por trás do dente e deixa o atlas girar sem sair do lugar.",
+  "conceptId": "skeleton--axis-c2",
+  "taxonomyId": "tronco--articulacoes-e-ligamentos",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "coluna-saliencia-do-pescoco",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Ao descer o dedo pelo meio da nuca, que processo espinhoso é a saliência na base do pescoço?",
+  "choices": [
+   {
+    "text": "O da C7",
+    "correct": true,
+    "explanation": "É a referência na base do pescoço."
+   },
+   {
+    "text": "O da C3",
+    "correct": false,
+    "explanation": "De C3 a C6 eles são curtos."
+   },
+   {
+    "text": "O da T7",
+    "correct": false,
+    "explanation": "Fica na altura do ângulo inferior da escápula."
+   },
+   {
+    "text": "O da L4",
+    "correct": false,
+    "explanation": "Fica na altura da crista ilíaca."
+   }
+  ],
+  "explanation": "O processo espinhoso da C7 é bem mais comprido que o das vértebras de cima.",
+  "conceptId": "skeleton--vertebra-c7",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 112
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 113
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "coluna-niveis-de-palpacao",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada vértebra à referência que fica na mesma altura.",
+  "pairs": [
+   {
+    "left": "T2",
+    "right": "Ângulo superior da escápula"
+   },
+   {
+    "left": "T7",
+    "right": "Ângulo inferior da escápula"
+   },
+   {
+    "left": "T12",
+    "right": "Décima segunda costela"
+   },
+   {
+    "left": "L4",
+    "right": "Parte mais alta da crista ilíaca"
+   }
+  ],
+  "explanation": "Ache primeiro a referência e depois vá para o meio, até o processo espinhoso.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 112
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 113
+   }
+  ]
+ },
+ {
+  "id": "coluna-papel-dos-ligamentos",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada ligamento da coluna ao que ele faz.",
+  "pairs": [
+   {
+    "left": "Ligamento longitudinal anterior",
+    "right": "Freia a inclinação para trás"
+   },
+   {
+    "left": "Ligamento supraespinal",
+    "right": "Liga os processos espinhosos e freia a inclinação para a frente"
+   },
+   {
+    "left": "Ligamento nucal",
+    "right": "Sustenta o crânio e não deixa a cabeça cair para a frente"
+   },
+   {
+    "left": "Ligamento amarelo",
+    "right": "Une as lâminas e tem muitas fibras elásticas"
+   }
+  ],
+  "explanation": "Os da frente freiam a extensão. Os de trás freiam a flexão.",
+  "taxonomyId": "tronco--articulacoes-e-ligamentos",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "coluna-chicote",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Numa batida por trás, a cabeça é jogada para trás com força. Que ligamento da coluna pode esticar ou romper?",
+  "choices": [
+   {
+    "text": "Ligamento supraespinal",
+    "correct": false,
+    "explanation": "Ele freia a flexão."
+   },
+   {
+    "text": "Ligamento longitudinal anterior",
+    "correct": true,
+    "explanation": "Ele corre pela frente dos corpos das vértebras."
+   },
+   {
+    "text": "Ligamento amarelo",
+    "correct": false,
+    "explanation": "Ele fica atrás da medula e apoia a coluna na flexão."
+   },
+   {
+    "text": "Ligamento sacrotuberal",
+    "correct": false,
+    "explanation": "Ele fica na pelve."
+   }
+  ],
+  "explanation": "É a lesão em chicote. O longitudinal anterior é quem freia a extensão.",
+  "conceptId": "joints--anterior-longitudinal-ligament",
+  "taxonomyId": "tronco--articulacoes-e-ligamentos",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "coluna-movimento-por-regiao",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada região da coluna ao movimento que ela permite.",
+  "pairs": [
+   {
+    "left": "Cervical",
+    "right": "Move-se muito em todas as direções"
+   },
+   {
+    "left": "Torácica",
+    "right": "Flexiona, estende e inclina pouco"
+   },
+   {
+    "left": "Lombar",
+    "right": "Flexiona e estende bem, mas quase não roda"
+   }
+  ],
+  "explanation": "Quem decide é a posição das faces articulares. Na torácica, as costelas também limitam.",
+  "taxonomyId": "tronco--biomecanica-e-postura",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "coluna-plano-da-inclinacao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Em que plano o tronco se move na inclinação lateral?",
+  "choices": [
+   {
+    "text": "Sagital",
+    "correct": false,
+    "explanation": "É o plano da flexão e da extensão."
+   },
+   {
+    "text": "Transverso",
+    "correct": false,
+    "explanation": "É o plano da rotação."
+   },
+   {
+    "text": "Mediano",
+    "correct": false,
+    "explanation": "É o plano sagital que passa no meio do corpo."
+   },
+   {
+    "text": "Frontal",
+    "correct": true,
+    "explanation": "A coluna se curva para a direita ou para a esquerda."
+   }
+  ],
+  "explanation": "Ao medir, confira se a pessoa fica nesse plano. Assim outros movimentos não entram na medida.",
+  "taxonomyId": "tronco--biomecanica-e-postura",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 16
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 128
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "coluna-eretores-da-espinha",
+  "type": "ORDENACAO",
+  "stem": "Ordene os músculos eretores da espinha, do mais lateral para o mais medial.",
+  "choices": [
+   {
+    "text": "Iliocostal",
+    "correct": false
+   },
+   {
+    "text": "Longuíssimo",
+    "correct": false
+   },
+   {
+    "text": "Espinal",
+    "correct": false
+   }
+  ],
+  "explanation": "Os três sobem ao lado da coluna. O espinal é o que fica mais perto dos processos espinhosos.",
+  "taxonomyId": "tronco--musculos-do-tronco",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 228
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "coluna-acao-dos-eretores",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Qual é a principal ação dos eretores da espinha?",
+  "choices": [
+   {
+    "text": "Estender a coluna",
+    "correct": true,
+    "explanation": "São os principais extensores."
+   },
+   {
+    "text": "Flexionar a coluna",
+    "correct": false,
+    "explanation": "É a ação do reto do abdome."
+   },
+   {
+    "text": "Comprimir o abdome",
+    "correct": false,
+    "explanation": "É a ação do transverso do abdome."
+   },
+   {
+    "text": "Elevar as costelas",
+    "correct": false,
+    "explanation": "É a ação dos intercostais externos."
+   }
+  ],
+  "explanation": "Eles formam a maior parte da massa muscular das costas.",
+  "taxonomyId": "tronco--musculos-do-tronco",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 118
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "coluna-transversoespinais",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Os músculos transversoespinais, como o multífido, vão de onde para onde?",
+  "choices": [
+   {
+    "text": "Da crista ilíaca à 12ª costela",
+    "correct": false,
+    "explanation": "É o caminho do quadrado do lombo."
+   },
+   {
+    "text": "Do esterno ao crânio",
+    "correct": false,
+    "explanation": "É o caminho do esternocleidomastoideo."
+   },
+   {
+    "text": "Do processo transverso ao processo espinhoso",
+    "correct": true,
+    "explanation": "O nome do grupo já diz o caminho."
+   },
+   {
+    "text": "Do púbis às costelas",
+    "correct": false,
+    "explanation": "É o caminho do reto do abdome."
+   }
+  ],
+  "explanation": "Eles ficam embaixo dos eretores da espinha e mais perto do meio. Estendem e rodam a coluna.",
+  "conceptId": "muscles--multifidus-lumborum-muscle",
+  "taxonomyId": "tronco--musculos-do-tronco",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 119
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "coluna-quadrado-do-lombo",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que o quadrado do lombo faz?",
+  "choices": [
+   {
+    "text": "Roda a cabeça",
+    "correct": false,
+    "explanation": "É uma das ações do esternocleidomastoideo."
+   },
+   {
+    "text": "Inclina a coluna para o lado",
+    "correct": true,
+    "explanation": "Ele puxa a 12ª costela e a crista ilíaca uma para a outra."
+   },
+   {
+    "text": "Flexiona a coluna para a frente",
+    "correct": false,
+    "explanation": "É a ação do reto do abdome."
+   },
+   {
+    "text": "Eleva a escápula",
+    "correct": false,
+    "explanation": "É a ação do levantador da escápula."
+   }
+  ],
+  "explanation": "Ele vai da crista ilíaca à 12ª costela e às vértebras lombares.",
+  "conceptId": "muscles--quadratus-lumborum-muscle",
+  "taxonomyId": "tronco--musculos-do-tronco",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 45
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 120
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "coluna-sobre-o-sacro",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que é verdade sobre o sacro?",
+  "choices": [
+   {
+    "text": "Nasce da fusão de cinco vértebras",
+    "correct": true,
+    "explanation": "As linhas da fusão ficam na face da frente."
+   },
+   {
+    "text": "Tem um disco móvel entre cada parte",
+    "correct": false,
+    "explanation": "As partes se fundem num osso só."
+   },
+   {
+    "text": "Une-se ao ílio na articulação sacroilíaca",
+    "correct": true,
+    "explanation": "Essa articulação quase não se move."
+   },
+   {
+    "text": "Prende os ligamentos sacrotuberal e sacroespinal",
+    "correct": true,
+    "explanation": "Eles vão do sacro ao ísquio."
+   }
+  ],
+  "explanation": "Ele liga a coluna aos dois ossos do quadril.",
+  "conceptId": "skeleton--sacrum",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 136
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "coluna-oito-nervos-cervicais",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Por que há oito pares de nervos cervicais e só sete vértebras cervicais?",
+  "choices": [
+   {
+    "text": "Porque o oitavo nasce no sacro",
+    "correct": false,
+    "explanation": "Os nervos do sacro têm outro nome: S1 a S5."
+   },
+   {
+    "text": "Porque a C2 dá dois nervos de cada lado",
+    "correct": false,
+    "explanation": "Cada nível dá um par."
+   },
+   {
+    "text": "Porque o oitavo é um nervo craniano",
+    "correct": false,
+    "explanation": "Os nervos cranianos saem do encéfalo."
+   },
+   {
+    "text": "Porque o primeiro sai acima da C1 e o oitavo, abaixo da C7",
+    "correct": true,
+    "explanation": "O primeiro passa entre o occipital e o atlas."
+   }
+  ],
+  "explanation": "De C1 a C7, o nervo sai acima da vértebra de mesmo número. De T1 para baixo, sai abaixo.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 13
+   }
+  ]
+ }
+]

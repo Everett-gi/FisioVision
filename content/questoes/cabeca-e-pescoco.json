@@ -1,0 +1,855 @@
+[
+ {
+  "id": "cabeca-osso-movel",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Qual é o único osso móvel do crânio?",
+  "choices": [
+   {
+    "text": "Maxila",
+    "correct": false,
+    "explanation": "Ela é fixa e sustenta os dentes de cima."
+   },
+   {
+    "text": "Osso zigomático",
+    "correct": false,
+    "explanation": "É fixo e forma a maçã do rosto."
+   },
+   {
+    "text": "Mandíbula",
+    "correct": true,
+    "explanation": "Ela se move na articulação temporomandibular."
+   },
+   {
+    "text": "Osso temporal",
+    "correct": false,
+    "explanation": "É fixo e recebe a mandíbula."
+   }
+  ],
+  "explanation": "Os outros se unem por suturas, que não se movem.",
+  "conceptId": "skeleton--mandible",
+  "taxonomyId": "cabeca-e-pescoco--ossos-e-acidentes-osseos",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "cabeca-arco-zigomatico",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que dois ossos formam o arco zigomático?",
+  "choices": [
+   {
+    "text": "Zigomático e temporal",
+    "correct": true,
+    "explanation": "Cada um manda um processo, e os dois se encontram."
+   },
+   {
+    "text": "Zigomático e maxila",
+    "correct": false,
+    "explanation": "A maxila fica mais para o meio da face."
+   },
+   {
+    "text": "Frontal e parietal",
+    "correct": false,
+    "explanation": "Eles se unem na sutura coronal."
+   },
+   {
+    "text": "Temporal e mandíbula",
+    "correct": false,
+    "explanation": "Eles formam a articulação temporomandibular."
+   }
+  ],
+  "explanation": "O arco vai da maçã do rosto até logo acima do canal da orelha. Dele sai o masseter.",
+  "conceptId": "skeleton--zygomatic-bone",
+  "taxonomyId": "cabeca-e-pescoco--ossos-e-acidentes-osseos",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "musculos-da-face",
+    "page": 14
+   }
+  ]
+ },
+ {
+  "id": "cabeca-fecham-a-boca",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais músculos elevam a mandíbula e fecham a boca?",
+  "choices": [
+   {
+    "text": "Masseter",
+    "correct": true,
+    "explanation": "É o principal músculo da mastigação."
+   },
+   {
+    "text": "Pterigoideo lateral",
+    "correct": false,
+    "explanation": "Ele leva a mandíbula para a frente e ajuda a abrir a boca."
+   },
+   {
+    "text": "Temporal",
+    "correct": true,
+    "explanation": "Ele também puxa a mandíbula para trás."
+   },
+   {
+    "text": "Pterigoideo medial",
+    "correct": true,
+    "explanation": "Fica por dentro do ramo da mandíbula."
+   }
+  ],
+  "explanation": "São três. O quarto músculo da mastigação ajuda a abrir.",
+  "conceptId": "skeleton--mandible",
+  "taxonomyId": "cabeca-e-pescoco--musculos-da-face-e-da-mastigacao",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 215
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 216
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 231
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "cabeca-ajuda-a-abrir",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que músculo da mastigação leva a mandíbula para a frente e ajuda a abrir a boca?",
+  "choices": [
+   {
+    "text": "Masseter",
+    "correct": false,
+    "explanation": "Ele fecha a boca."
+   },
+   {
+    "text": "Temporal",
+    "correct": false,
+    "explanation": "Ele fecha a boca e puxa a mandíbula para trás."
+   },
+   {
+    "text": "Bucinador",
+    "correct": false,
+    "explanation": "Ele comprime a bochecha."
+   },
+   {
+    "text": "Pterigoideo lateral",
+    "correct": true,
+    "explanation": "É o único dos quatro que ajuda a abrir."
+   }
+  ],
+  "explanation": "Ele termina no processo condilar e na articulação temporomandibular.",
+  "conceptId": "muscles--pterigoideo-lateral",
+  "taxonomyId": "cabeca-e-pescoco--musculos-da-face-e-da-mastigacao",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 217
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "cabeca-para-que-lado-vai",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Os pterigoideos do lado direito contraem sozinhos. Para onde a mandíbula vai?",
+  "choices": [
+   {
+    "text": "Para a direita",
+    "correct": false,
+    "explanation": "O desvio é para o lado oposto ao do músculo."
+   },
+   {
+    "text": "Para a esquerda",
+    "correct": true,
+    "explanation": "Eles empurram a mandíbula para o outro lado."
+   },
+   {
+    "text": "Para trás",
+    "correct": false,
+    "explanation": "É a ação do temporal."
+   },
+   {
+    "text": "Não sai do lugar",
+    "correct": false,
+    "explanation": "Isso não acontece com um lado só contraindo."
+   }
+  ],
+  "explanation": "O medial e o lateral desviam a mandíbula para o lado oposto. Eles ajudam a mastigar e a mover a comida na boca.",
+  "conceptId": "muscles--pterigoideo-medial",
+  "taxonomyId": "cabeca-e-pescoco--musculos-da-face-e-da-mastigacao",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 216
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 217
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "cabeca-nervo-de-cada-musculo",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada músculo ao nervo craniano que o move.",
+  "pairs": [
+   {
+    "left": "Masseter",
+    "right": "Trigêmeo (V)"
+   },
+   {
+    "left": "Zigomático maior",
+    "right": "Facial (VII)"
+   },
+   {
+    "left": "Esternocleidomastoideo",
+    "right": "Acessório (XI)"
+   }
+  ],
+  "explanation": "Mastigar é com o trigêmeo. Fazer expressões é com o facial.",
+  "taxonomyId": "cabeca-e-pescoco--nervos-e-plexos",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 214
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 215
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 13
+   },
+   {
+    "source": "musculos-da-face",
+    "page": 13
+   },
+   {
+    "source": "musculos-da-face",
+    "page": 14
+   }
+  ]
+ },
+ {
+  "id": "cabeca-condilo-ao-abrir",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que o côndilo da mandíbula faz quando a boca se abre bem?",
+  "choices": [
+   {
+    "text": "Só gira no lugar",
+    "correct": false,
+    "explanation": "O giro sozinho abre só o começo, cerca de 2 cm."
+   },
+   {
+    "text": "Desliza para trás",
+    "correct": false,
+    "explanation": "Ele vai na direção contrária."
+   },
+   {
+    "text": "Gira e desliza para a frente",
+    "correct": true,
+    "explanation": "Ele sai da fossa mandibular e vai até o tubérculo articular."
+   },
+   {
+    "text": "Fica parado",
+    "correct": false,
+    "explanation": "Sem ele, a boca não abre."
+   }
+  ],
+  "explanation": "A abertura começa com o giro. Para abrir mais, o côndilo e o disco também deslizam.",
+  "conceptId": "joints--articular-disc-of-temporomandibular-joint",
+  "taxonomyId": "cabeca-e-pescoco--articulacoes",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 210
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "cabeca-onde-palpar-a-atm",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Onde se palpa a articulação temporomandibular?",
+  "choices": [
+   {
+    "text": "Logo na frente do trago, na orelha",
+    "correct": true,
+    "explanation": "O côndilo fica ali, embaixo da articulação."
+   },
+   {
+    "text": "Atrás do lóbulo da orelha",
+    "correct": false,
+    "explanation": "Ali fica o processo mastoide."
+   },
+   {
+    "text": "No ângulo da mandíbula",
+    "correct": false,
+    "explanation": "Ali se palpa o masseter."
+   },
+   {
+    "text": "Na ponta do queixo",
+    "correct": false,
+    "explanation": "Ali fica a protuberância mentual."
+   }
+  ],
+  "explanation": "Peça que a pessoa abra e feche a boca: dá para sentir o côndilo se mover.",
+  "conceptId": "joints--articular-capsule-of-temporomandibular-joint",
+  "taxonomyId": "cabeca-e-pescoco--avaliacao-e-escalas",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 210
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 217
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "cabeca-luxacao-da-atm",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Na luxação da articulação temporomandibular, o côndilo passa para a frente do tubérculo articular, e a pessoa não consegue fechar a boca.",
+  "statementTrue": true,
+  "explanation": "Pode acontecer ao abrir demais a boca ou depois de uma pancada na mandíbula.",
+  "conceptId": "joints--articular-capsule-of-temporomandibular-joint",
+  "taxonomyId": "cabeca-e-pescoco--articulacoes",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "cabeca-sentir-a-mastigacao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que pedir à pessoa para sentir o masseter e o temporal contraírem?",
+  "choices": [
+   {
+    "text": "Abrir bem a boca",
+    "correct": false,
+    "explanation": "Os dois fecham a boca."
+   },
+   {
+    "text": "Virar a cabeça",
+    "correct": false,
+    "explanation": "Isso mostra o esternocleidomastoideo."
+   },
+   {
+    "text": "Sorrir",
+    "correct": false,
+    "explanation": "Isso é com os músculos da expressão facial."
+   },
+   {
+    "text": "Apertar os dentes",
+    "correct": true,
+    "explanation": "Os dois elevam a mandíbula."
+   }
+  ],
+  "explanation": "O masseter se palpa do ângulo da mandíbula ao osso zigomático. O temporal, na lateral da cabeça, acima do arco zigomático.",
+  "conceptId": "muscles--masseter",
+  "taxonomyId": "cabeca-e-pescoco--avaliacao-e-escalas",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 215
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 216
+   }
+  ]
+ },
+ {
+  "id": "cabeca-presos-na-pele",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Em que os músculos da expressão facial são diferentes da maioria?",
+  "choices": [
+   {
+    "text": "Não têm nervo",
+    "correct": false,
+    "explanation": "Quem os move é o nervo facial."
+   },
+   {
+    "text": "Terminam na pele",
+    "correct": true,
+    "explanation": "A maioria dos músculos move osso."
+   },
+   {
+    "text": "Só existem de um lado",
+    "correct": false,
+    "explanation": "Há músculos nos dois lados do rosto."
+   },
+   {
+    "text": "Movem a articulação temporomandibular",
+    "correct": false,
+    "explanation": "Isso é com os músculos da mastigação."
+   }
+  ],
+  "explanation": "Por isso, quando eles contraem, é a pele que se move.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-da-face-e-da-mastigacao",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 13
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "cabeca-acoes-da-face",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada músculo ao que ele faz no rosto.",
+  "pairs": [
+   {
+    "left": "Orbicular do olho",
+    "right": "Fecha as pálpebras"
+   },
+   {
+    "left": "Orbicular da boca",
+    "right": "Comprime e projeta os lábios"
+   },
+   {
+    "left": "Zigomático maior",
+    "right": "Puxa o canto da boca para cima e para o lado"
+   },
+   {
+    "left": "Platisma",
+    "right": "Puxa o canto da boca para baixo"
+   }
+  ],
+  "explanation": "Todos recebem o nervo facial.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-da-face-e-da-mastigacao",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 13
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   },
+   {
+    "source": "musculos-da-face",
+    "page": 8
+   },
+   {
+    "source": "musculos-da-face",
+    "page": 13
+   },
+   {
+    "source": "musculos-da-face",
+    "page": 15
+   },
+   {
+    "source": "platisma",
+    "page": 2
+   },
+   {
+    "source": "platisma",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "cabeca-paralisia-facial",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Numa paralisia do nervo facial, que ações ficam fracas do lado afetado?",
+  "choices": [
+   {
+    "text": "Fechar o olho com força",
+    "correct": true,
+    "explanation": "É a ação do orbicular do olho."
+   },
+   {
+    "text": "Apertar os dentes",
+    "correct": false,
+    "explanation": "O masseter e o temporal recebem o nervo trigêmeo."
+   },
+   {
+    "text": "Sorrir",
+    "correct": true,
+    "explanation": "É a ação do zigomático maior."
+   },
+   {
+    "text": "Virar a cabeça",
+    "correct": false,
+    "explanation": "O esternocleidomastoideo recebe o nervo acessório."
+   }
+  ],
+  "explanation": "O nervo facial move os músculos da expressão. Mastigar e virar a cabeça dependem de outros nervos.",
+  "conceptId": "nerves--facial-nerve-vii",
+  "taxonomyId": "cabeca-e-pescoco--nervos-e-plexos",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 214
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 215
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 13
+   },
+   {
+    "source": "musculos-da-face",
+    "page": 3
+   },
+   {
+    "source": "musculos-da-face",
+    "page": 8
+   },
+   {
+    "source": "musculos-da-face",
+    "page": 13
+   }
+  ]
+ },
+ {
+  "id": "pescoco-ecm-de-um-lado",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O esternocleidomastoideo direito contrai sozinho. O que a cabeça faz?",
+  "choices": [
+   {
+    "text": "Inclina para a esquerda e vira o rosto para a direita",
+    "correct": false,
+    "explanation": "É o que o músculo esquerdo faz."
+   },
+   {
+    "text": "Inclina e vira para a direita",
+    "correct": false,
+    "explanation": "A inclinação está certa, mas o rosto vira para o outro lado."
+   },
+   {
+    "text": "Inclina para a direita e vira o rosto para a esquerda",
+    "correct": true,
+    "explanation": "Inclina para o próprio lado e roda para o lado oposto."
+   },
+   {
+    "text": "Vai para trás, sem virar",
+    "correct": false,
+    "explanation": "Os que estendem a cabeça ficam atrás do pescoço."
+   }
+  ],
+  "explanation": "Para ver o músculo aparecer de um lado, peça que a pessoa olhe para o lado oposto.",
+  "conceptId": "muscles--esternocleidomastoideo",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 214
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 231
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "pescoco-nervo-do-ecm",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Que nervo craniano move o esternocleidomastoideo e o trapézio?",
+  "accepted": [
+   "Acessório",
+   "Nervo acessório",
+   "XI",
+   "XI par",
+   "Nervo craniano XI",
+   "Nervo acessório (XI)",
+   "Acessório espinal",
+   "Nervo acessório espinal"
+  ],
+  "explanation": "Quando ele é lesado, costuma haver dor no pescoço e no ombro, fraqueza e mudança no movimento do ombro.",
+  "conceptId": "muscles--esternocleidomastoideo",
+  "taxonomyId": "cabeca-e-pescoco--nervos-e-plexos",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 214
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 224
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 13
+   }
+  ]
+ },
+ {
+  "id": "pescoco-ponta-de-baixo",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada músculo do pescoço ao lugar onde ele se prende embaixo.",
+  "pairs": [
+   {
+    "left": "Escaleno anterior",
+    "right": "Primeira costela"
+   },
+   {
+    "left": "Escaleno posterior",
+    "right": "Segunda costela"
+   },
+   {
+    "left": "Esternocleidomastoideo",
+    "right": "Manúbrio e clavícula"
+   },
+   {
+    "left": "Platisma",
+    "right": "Fáscia do peitoral maior e do deltoide"
+   }
+  ],
+  "explanation": "Os escalenos chegam às costelas e, por isso, ajudam na inspiração forçada.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 214
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 215
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "platisma",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "pescoco-hioide-solto",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que o hioide tem de diferente dos outros ossos?",
+  "choices": [
+   {
+    "text": "Não se articula com nenhum outro osso",
+    "correct": true,
+    "explanation": "Quem o segura são músculos, por cima e por baixo."
+   },
+   {
+    "text": "É o osso mais duro do corpo",
+    "correct": false,
+    "explanation": "A diferença está em como ele se prende."
+   },
+   {
+    "text": "Fica dentro da laringe",
+    "correct": false,
+    "explanation": "Ele fica acima dela."
+   },
+   {
+    "text": "Faz parte do crânio",
+    "correct": false,
+    "explanation": "Ele é um osso do pescoço, separado do crânio."
+   }
+  ],
+  "explanation": "Ele fica no alto do pescoço, acima da cartilagem tireóidea, e serve de base para a língua.",
+  "conceptId": "skeleton--hyoid-bone",
+  "taxonomyId": "cabeca-e-pescoco--ossos-e-acidentes-osseos",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 212
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "pescoco-hioide-na-degluticao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Ao engolir, que grupo de músculos levanta o hioide?",
+  "choices": [
+   {
+    "text": "Infra-hióideos",
+    "correct": false,
+    "explanation": "Eles ficam embaixo e abaixam o hioide."
+   },
+   {
+    "text": "Escalenos",
+    "correct": false,
+    "explanation": "Eles vão da coluna às costelas."
+   },
+   {
+    "text": "Supra-hióideos",
+    "correct": true,
+    "explanation": "Eles ficam em cima e levantam o hioide, o soalho da boca e a laringe."
+   },
+   {
+    "text": "Suboccipitais",
+    "correct": false,
+    "explanation": "Eles ficam na nuca, entre o occipital e as duas primeiras vértebras."
+   }
+  ],
+  "explanation": "O nome diz onde o músculo fica em relação ao hioide.",
+  "conceptId": "skeleton--hyoid-bone",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 120
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 215
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "pescoco-trigono-posterior",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que limita o trígono posterior do pescoço?",
+  "choices": [
+   {
+    "text": "Esternocleidomastoideo",
+    "correct": true,
+    "explanation": "Ele fica na frente."
+   },
+   {
+    "text": "Trapézio",
+    "correct": true,
+    "explanation": "A parte de cima dele fica atrás."
+   },
+   {
+    "text": "Mandíbula",
+    "correct": false,
+    "explanation": "Ela fica acima, na frente do pescoço."
+   },
+   {
+    "text": "Clavícula",
+    "correct": true,
+    "explanation": "Ela fica embaixo."
+   }
+  ],
+  "explanation": "Dentro dele se palpam os escalenos.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 215
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "pescoco-pulso-da-carotida",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Onde se palpa o pulso da carótida?",
+  "choices": [
+   {
+    "text": "No meio do trígono posterior",
+    "correct": false,
+    "explanation": "Ali se palpam os escalenos."
+   },
+   {
+    "text": "No terço médio do pescoço, entre a traqueia e o esternocleidomastoideo",
+    "correct": true,
+    "explanation": "Fica na borda da frente e de dentro do músculo."
+   },
+   {
+    "text": "Logo acima da clavícula, atrás do trapézio",
+    "correct": false,
+    "explanation": "O livro indica outro lugar."
+   },
+   {
+    "text": "Atrás do processo mastoide",
+    "correct": false,
+    "explanation": "O livro indica outro lugar."
+   }
+  ],
+  "explanation": "Palpe de leve, na altura da cartilagem cricóidea.",
+  "taxonomyId": "cabeca-e-pescoco--vasos-e-outras-estruturas",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 219
+   }
+  ]
+ }
+]
