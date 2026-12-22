@@ -48,13 +48,25 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 ## Pendências
 
 - **Lotes 5 a 9 do conteúdo** (fase 10), na ordem do [mapa aprovado](MAPA_DO_CONTEUDO.md). Os lotes [1](conferencia/lote-1.md), [2](conferencia/lote-2.md) e [3](conferencia/lote-3.md) estão no ar, por ordem do dono. O lote [4](conferencia/lote-4.md) espera a conferência e a ordem dele para publicar.
-- **Importadores** (fase 10) de linhas do tempo, protocolos e vídeos, com `ShippedDrafts`, como os de fichas, questões, mapas e simulados.
+- **Importadores** (fase 10) de protocolos e vídeos, com `ShippedDrafts`, como os de fichas, questões, mapas, linhas do tempo e simulados.
 - **Limpar o banco no ar** (fase 10): o dono atualiza e apaga as fontes fechadas pela tela ([passos](COMPUTADOR.md)).
 - **Trocar o nome visível** de FisioVision para fisionation (fase 11).
 - **Telas do plano pago** e do "adiantar" (fase 11). O backend está pronto ([ADR-0014](adr/0014-planos.md)).
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 22/12/2026, fase 10, lote 5: importador de linhas do tempo
+
+Feito no app: `content/linhas-do-tempo` entra sozinho quando o app sobe, com as mesmas regras dos mapas: uma vez só, como rascunho, e o que o dono editou ou descartou prevalece.
+
+A linha do tempo só contava em anos do calendário, e a do lote 5, como as dos lotes 6 a 8, é de fases da reabilitação. Agora ela conta também em meses, semanas ou dias ([ADR-0011](adr/0011-mapas-e-linhas-do-tempo.md)). Fora do calendário, só vai ao ar dizendo a partir de quando conta, como "dia da cirurgia". As linhas que já existem continuam em anos.
+
+Ainda não há linha do tempo em `content/`: a primeira vem com o conteúdo do lote 5.
+
+Verificado no CI: 133 testes do backend, 65 do frontend e 108 de navegador, em computador e celular. Entre eles: a linha entra uma vez e não volta depois de descartada; em semanas, não publica sem ponto de partida; a gravada antes desta mudança continua em anos.
+
+Não verificado: linha do tempo com conteúdo real, porque ainda não há nenhuma.
 
 ### 22/12/2026, fase 10, lote 4: tronco, cabeça e pescoço
 
