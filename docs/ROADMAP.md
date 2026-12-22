@@ -47,7 +47,7 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Pendências
 
-- **Lotes 4 a 9 do conteúdo** (fase 10), na ordem do [mapa aprovado](MAPA_DO_CONTEUDO.md). Os lotes [1](conferencia/lote-1.md), [2](conferencia/lote-2.md) e [3](conferencia/lote-3.md) esperam a conferência do dono.
+- **Lotes 5 a 9 do conteúdo** (fase 10), na ordem do [mapa aprovado](MAPA_DO_CONTEUDO.md). Os lotes [1](conferencia/lote-1.md), [2](conferencia/lote-2.md) e [3](conferencia/lote-3.md) estão no ar, por ordem do dono. O lote [4](conferencia/lote-4.md) espera a conferência e a ordem dele para publicar.
 - **Importadores** (fase 10) de linhas do tempo, protocolos e vídeos, com `ShippedDrafts`, como os de fichas, questões, mapas e simulados.
 - **Limpar o banco no ar** (fase 10): o dono atualiza e apaga as fontes fechadas pela tela ([passos](COMPUTADOR.md)).
 - **Trocar o nome visível** de FisioVision para fisionation (fase 11).
@@ -55,6 +55,23 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 22/12/2026, fase 10, lote 4: tronco, cabeça e pescoço
+
+Entrou: 53 fichas (os 17 músculos que faltavam e 36 ossos, com o sacro), 70 questões, 3 mapas mentais (coluna, respiração, nervos da cabeça e do pescoço) e o simulado 4. Com isso, os 71 músculos do mapa têm ficha. Três fontes novas, todas CC BY 4.0: artigos sobre os músculos da face, o platisma e os nervos da parede do abdome. Deles só entrou a anatomia. Tudo é rascunho até o dono publicar. O que conferir, página por página, está em [conferencia/lote-4.md](conferencia/lote-4.md).
+
+Achado ao ler as fontes: o manual de Iowa e o livro da USQ são adaptados da OpenStax. Eles não valem como segunda opinião sobre ela, e o da USQ ficou de fora. O Hands-on Anatomy foi cruzado com a OpenStax e, na face e no abdome, com os artigos.
+
+Corrigido no laboratório, ao abrir cada estrutura do lote:
+
+- o nome de um músculo depois de "plexo", "artéria", "veia", "nervo" ou "ligamento" não vira mais link para o músculo. "Plexo braquial" levava ao braquial;
+- "processo espinhoso" e outros acidentes que só têm ponto na L3 não viram link quando o texto fala de outra vértebra;
+- nervo craniano vira link também sem o número: "nervo facial";
+- as áreas da maxila e do palatino passaram do pterigoideo lateral para o medial, como dizem as fontes.
+
+Verificado: 129 testes do backend, 60 do frontend e 106 de navegador, em computador e celular, com banco vazio. Num banco temporário, tudo foi publicado sem erro, e as 69 estruturas citadas por ficha, questão ou mapa do lote abriram no laboratório com o nome, a peça e a ficha certos. Nos três mapas, nenhum nome encosta em caixa ou em outro nome.
+
+Não verificado: aparelho de verdade, Safari e Firefox. A conferência das páginas foi feita no texto e no desenho dos PDFs; a do dono ainda falta.
 
 ### 22/12/2026, laboratório 3D completo e o retorno das alunas
 

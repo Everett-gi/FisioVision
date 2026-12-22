@@ -102,5 +102,43 @@
    "pe-tibial-posterior-osso",
    "pe-aponeurose-plantar"
   ]
+ },
+ {
+  "id": "simulado-tronco-cabeca-e-pescoco",
+  "title": "Simulado 4: tronco, cabeça e pescoço",
+  "description": "Coluna, caixa torácica, respiração, parede do abdome, mastigação, face e pescoço.",
+  "timeLimitMin": 45,
+  "questionIds": [
+   "coluna-numero-de-vertebras",
+   "coluna-curvaturas-primarias",
+   "coluna-teste-de-inclinacao",
+   "coluna-partes-da-vertebra",
+   "coluna-onde-a-hernia-e-mais-comum",
+   "coluna-gesto-do-nao",
+   "coluna-niveis-de-palpacao",
+   "coluna-papel-dos-ligamentos",
+   "coluna-movimento-por-regiao",
+   "coluna-eretores-da-espinha",
+   "coluna-sobre-o-sacro",
+   "torax-tipos-de-costela",
+   "torax-por-onde-contar",
+   "torax-musculos-da-inspiracao-calma",
+   "torax-sequencia-da-inspiracao",
+   "torax-expiracao-calma",
+   "torax-nervo-do-diafragma",
+   "torax-acessorios-da-inspiracao",
+   "abdome-camadas",
+   "abdome-rodar-para-a-direita",
+   "abdome-levantar-o-tronco",
+   "abdome-onde-passam-os-nervos",
+   "cabeca-fecham-a-boca",
+   "cabeca-ajuda-a-abrir",
+   "cabeca-nervo-de-cada-musculo",
+   "cabeca-condilo-ao-abrir",
+   "cabeca-paralisia-facial",
+   "pescoco-ecm-de-um-lado",
+   "pescoco-nervo-do-ecm",
+   "pescoco-trigono-posterior"
+  ]
  }
 ]

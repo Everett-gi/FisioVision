@@ -37,6 +37,12 @@ const glossary = buildGlossary({
     concept('organs--rectum', 'Reto'),
     concept('organs--liver', 'Fígado'),
     concept('nerves--axillary-nerve', 'Nervo axilar'),
+    concept('nerves--trigeminal', 'Nervo trigêmeo (V)'),
+    concept('muscles--braquial', 'Braquial'),
+    concept('muscles--supraespinal', 'Supraespinal'),
+    concept('skeleton--vertebra-l3', 'Vértebra L3', {
+      landmarks: [landmark('l3--espinhoso', 'Processo espinhoso')],
+    }),
     concept('muscles--trapezio', 'Trapézio'),
     concept('skeleton--trapezium', 'Trapézio'),
     concept('skeleton--humerus', 'Úmero', {
@@ -82,6 +88,27 @@ describe('nomes que levam ao laboratório', () => {
       ['nervo axilar', 'nerves--axillary-nerve'],
       ['fígado', 'organs--liver'],
     ])
+  })
+
+  it('acha o nervo craniano sem o número dele', () => {
+    expect(links('Nervo trigêmeo, pelo nervo mandibular')).toEqual([['Nervo trigêmeo', 'nerves--trigeminal']])
+    expect(links('Nervo trigêmeo (V)')).toEqual([['Nervo trigêmeo (V)', 'nerves--trigeminal']])
+  })
+
+  it('não troca o plexo, o vaso ou o ligamento pelo músculo de mesmo nome', () => {
+    expect(links('Plexo braquial e ligamento supraespinal')).toEqual([])
+    expect(links('O braquial e o músculo supraespinal')).toEqual([
+      ['braquial', 'muscles--braquial'],
+      ['músculo supraespinal', 'muscles--supraespinal'],
+    ])
+  })
+
+  it('só leva à vértebra de exemplo quando o texto não fala de outra', () => {
+    const example = [['processo espinhoso', 'l3--espinhoso']]
+    expect(links('O processo espinhoso é a ponta que se palpa')).toEqual(example)
+    expect(links('O processo espinhoso da L3')).toEqual(example)
+    expect(links('O processo espinhoso da C7 é comprido')).toEqual([])
+    expect(links('Nas vértebras torácicas, o processo espinhoso é longo')).toEqual([])
   })
 
   it('leva ao acidente ósseo e liga cada nome uma vez só', () => {

@@ -1,0 +1,969 @@
+[
+ {
+  "id": "torax-partes-do-esterno",
+  "type": "ORDENACAO",
+  "stem": "Ordene as partes do esterno, de cima para baixo.",
+  "choices": [
+   {
+    "text": "Manúbrio",
+    "correct": false
+   },
+   {
+    "text": "Corpo",
+    "correct": false
+   },
+   {
+    "text": "Processo xifoide",
+    "correct": false
+   }
+  ],
+  "explanation": "O alto do manúbrio, entre as clavículas, é a incisura jugular. É por ela que se começa a palpar.",
+  "conceptId": "skeleton--body-of-sternum",
+  "taxonomyId": "tronco--caixa-toracica",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 114
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "torax-tipos-de-costela",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada grupo de costelas ao modo como ele chega ao esterno.",
+  "pairs": [
+   {
+    "left": "Da 1ª à 7ª",
+    "right": "A cartilagem vai direto ao esterno"
+   },
+   {
+    "left": "Da 8ª à 10ª",
+    "right": "A cartilagem se prende à da costela de cima"
+   },
+   {
+    "left": "11ª e 12ª",
+    "right": "Não chegam ao esterno"
+   }
+  ],
+  "explanation": "Da oitava à décima segunda, todas são chamadas de falsas. As duas últimas são também flutuantes.",
+  "taxonomyId": "tronco--caixa-toracica",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "torax-por-onde-contar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na palpação, por que se começa a contar as costelas pela segunda?",
+  "choices": [
+   {
+    "text": "Porque a segunda é a mais comprida",
+    "correct": false,
+    "explanation": "O que conta é o lugar dela, no ângulo do esterno."
+   },
+   {
+    "text": "Porque a primeira não chega ao esterno",
+    "correct": false,
+    "explanation": "Ela chega: prende-se ao manúbrio."
+   },
+   {
+    "text": "Porque a primeira fica escondida atrás da clavícula",
+    "correct": true,
+    "explanation": "A segunda é a mais alta que se consegue palpar."
+   },
+   {
+    "text": "Porque a segunda é flutuante",
+    "correct": false,
+    "explanation": "Flutuantes são a 11ª e a 12ª."
+   }
+  ],
+  "explanation": "Ache o ângulo do esterno, onde o manúbrio encontra o corpo. A segunda costela chega ali.",
+  "conceptId": "skeleton--second-rib",
+  "taxonomyId": "tronco--caixa-toracica",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "torax-cabeca-da-costela",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Com que osso a cabeça da costela se articula?",
+  "choices": [
+   {
+    "text": "Com o corpo das vértebras torácicas",
+    "correct": true,
+    "explanation": "Ali há facetas próprias para ela."
+   },
+   {
+    "text": "Com o esterno",
+    "correct": false,
+    "explanation": "Na frente, quem chega ao esterno é a cartilagem."
+   },
+   {
+    "text": "Com a clavícula",
+    "correct": false,
+    "explanation": "A clavícula se articula com o manúbrio."
+   },
+   {
+    "text": "Com a escápula",
+    "correct": false,
+    "explanation": "A escápula se articula com a clavícula e com o úmero."
+   }
+  ],
+  "explanation": "Atrás, a costela tem dois contatos com as vértebras torácicas: a cabeça, no corpo, e o tubérculo, no processo transverso.",
+  "conceptId": "skeleton--sixth-rib",
+  "taxonomyId": "tronco--caixa-toracica",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "torax-sulco-da-costela",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "O nervo e os vasos de cada costela correm num sulco na margem de cima dela.",
+  "statementTrue": false,
+  "explanation": "O sulco fica na margem de baixo.",
+  "conceptId": "skeleton--sixth-rib",
+  "taxonomyId": "tronco--caixa-toracica",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "torax-musculos-da-inspiracao-calma",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais músculos trabalham na inspiração calma?",
+  "choices": [
+   {
+    "text": "Diafragma",
+    "correct": true,
+    "explanation": "Contrai e desce."
+   },
+   {
+    "text": "Intercostais internos",
+    "correct": false,
+    "explanation": "Trabalham na expiração forçada."
+   },
+   {
+    "text": "Oblíquos do abdome",
+    "correct": false,
+    "explanation": "Trabalham na expiração forçada."
+   },
+   {
+    "text": "Intercostais externos",
+    "correct": true,
+    "explanation": "Elevam as costelas."
+   }
+  ],
+  "explanation": "Os dois aumentam o espaço do tórax, e o ar entra.",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 22
+   }
+  ]
+ },
+ {
+  "id": "torax-diafragma-contrai",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que o diafragma faz quando contrai?",
+  "choices": [
+   {
+    "text": "Sobe e empurra o ar para fora",
+    "correct": false,
+    "explanation": "Na expiração ele relaxa."
+   },
+   {
+    "text": "Desce e aumenta o espaço do tórax",
+    "correct": true,
+    "explanation": "Com mais espaço, a pressão nos pulmões cai e o ar entra."
+   },
+   {
+    "text": "Puxa as costelas para baixo",
+    "correct": false,
+    "explanation": "O movimento principal dele é descer em direção ao abdome."
+   },
+   {
+    "text": "Fecha a passagem do ar",
+    "correct": false,
+    "explanation": "Ele fica embaixo dos pulmões, não na via aérea."
+   }
+  ],
+  "explanation": "Em repouso ele tem forma de cúpula. Ao contrair, ele se achata.",
+  "conceptId": "muscles--diafragma",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 22
+   }
+  ]
+ },
+ {
+  "id": "torax-sequencia-da-inspiracao",
+  "type": "ORDENACAO",
+  "stem": "Ordene o que acontece quando o ar entra nos pulmões.",
+  "choices": [
+   {
+    "text": "O diafragma e os intercostais externos contraem",
+    "correct": false
+   },
+   {
+    "text": "O volume do tórax aumenta",
+    "correct": false
+   },
+   {
+    "text": "A pressão dentro dos pulmões cai",
+    "correct": false
+   },
+   {
+    "text": "O ar entra",
+    "correct": false
+   }
+  ],
+  "explanation": "O ar vai sempre de onde a pressão é maior para onde ela é menor.",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 22
+   }
+  ]
+ },
+ {
+  "id": "torax-expiracao-calma",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Na respiração calma, é preciso contrair os músculos do abdome para soltar o ar.",
+  "statementTrue": false,
+  "explanation": "A expiração calma é passiva: os músculos da inspiração relaxam, e o pulmão, que é elástico, volta.",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 22
+   }
+  ]
+ },
+ {
+  "id": "torax-expiracao-forcada",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais músculos ajudam na expiração forçada?",
+  "choices": [
+   {
+    "text": "Escalenos",
+    "correct": false,
+    "explanation": "Ajudam na inspiração forçada."
+   },
+   {
+    "text": "Intercostais internos",
+    "correct": true,
+    "explanation": "Aproximam as costelas."
+   },
+   {
+    "text": "Transverso do abdome",
+    "correct": true,
+    "explanation": "Comprime o abdome."
+   },
+   {
+    "text": "Oblíquos do abdome",
+    "correct": true,
+    "explanation": "Empurram os órgãos contra o diafragma."
+   }
+  ],
+  "explanation": "Os do abdome empurram os órgãos para cima, contra o diafragma. Os intercostais internos estreitam a caixa torácica.",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 22
+   }
+  ]
+ },
+ {
+  "id": "torax-nervo-do-diafragma",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Que nervo move o diafragma?",
+  "accepted": [
+   "Frênico",
+   "Nervo frênico",
+   "O frênico"
+  ],
+  "explanation": "O frênico sai do plexo cervical e desce até o diafragma.",
+  "conceptId": "muscles--diafragma",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 123
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 13
+   }
+  ]
+ },
+ {
+  "id": "torax-plexo-do-frenico",
+  "type": "ESCOLHA_UNICA",
+  "stem": "De que plexo sai o nervo frênico?",
+  "choices": [
+   {
+    "text": "Plexo braquial",
+    "correct": false,
+    "explanation": "Ele dá os nervos do membro superior."
+   },
+   {
+    "text": "Plexo lombar",
+    "correct": false,
+    "explanation": "Dele sai o nervo femoral."
+   },
+   {
+    "text": "Plexo sacral",
+    "correct": false,
+    "explanation": "Dele sai o nervo isquiático."
+   },
+   {
+    "text": "Plexo cervical",
+    "correct": true,
+    "explanation": "Ele junta os nervos espinais de cima do pescoço."
+   }
+  ],
+  "explanation": "O músculo fica embaixo do tórax, mas o nervo dele vem do pescoço.",
+  "conceptId": "atlas--nervo-frenico",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 13
+   }
+  ]
+ },
+ {
+  "id": "torax-acessorios-da-inspiracao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Numa inspiração forçada, que músculos do pescoço ajudam a levantar o tórax?",
+  "choices": [
+   {
+    "text": "Escalenos",
+    "correct": true,
+    "explanation": "São músculos acessórios da inspiração."
+   },
+   {
+    "text": "Platisma",
+    "correct": false,
+    "explanation": "Ele puxa a pele do pescoço e o canto da boca."
+   },
+   {
+    "text": "Esplênios",
+    "correct": false,
+    "explanation": "Eles estendem, inclinam e rodam a cabeça."
+   },
+   {
+    "text": "Infra-hióideos",
+    "correct": false,
+    "explanation": "Eles abaixam o hioide."
+   }
+  ],
+  "explanation": "Eles vão das vértebras cervicais às duas primeiras costelas e puxam essas costelas para cima.",
+  "conceptId": "muscles--scalenus-anterior-muscle",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 215
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 22
+   }
+  ]
+ },
+ {
+  "id": "torax-passam-pelo-diafragma",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que atravessa o diafragma, entre o tórax e o abdome?",
+  "choices": [
+   {
+    "text": "Aorta",
+    "correct": true,
+    "explanation": "Passa pela abertura de trás, junto com o ducto torácico."
+   },
+   {
+    "text": "Medula espinal",
+    "correct": false,
+    "explanation": "Ela desce por dentro do canal vertebral."
+   },
+   {
+    "text": "Esôfago",
+    "correct": true,
+    "explanation": "Passa pelo hiato esofágico."
+   },
+   {
+    "text": "Veia cava inferior",
+    "correct": true,
+    "explanation": "Tem uma abertura própria."
+   }
+  ],
+  "explanation": "São três aberturas principais: a da veia cava, a do esôfago e a da aorta.",
+  "conceptId": "muscles--diafragma",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 7
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "torax-volumes",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada volume de ar ao que ele quer dizer.",
+  "pairs": [
+   {
+    "left": "Volume corrente",
+    "right": "O que entra numa respiração calma"
+   },
+   {
+    "left": "Volume de reserva inspiratório",
+    "right": "O que ainda entra depois de uma inspiração calma"
+   },
+   {
+    "left": "Volume de reserva expiratório",
+    "right": "O que ainda sai depois de uma expiração calma"
+   },
+   {
+    "left": "Volume residual",
+    "right": "O que fica no pulmão depois de soprar tudo"
+   }
+  ],
+  "explanation": "O volume residual não deixa os alvéolos se fecharem e facilita a respiração seguinte.",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 22
+   }
+  ]
+ },
+ {
+  "id": "abdome-camadas",
+  "type": "ORDENACAO",
+  "stem": "Ordene os músculos da parede lateral do abdome, de fora para dentro.",
+  "choices": [
+   {
+    "text": "Oblíquo externo",
+    "correct": false
+   },
+   {
+    "text": "Oblíquo interno",
+    "correct": false
+   },
+   {
+    "text": "Transverso do abdome",
+    "correct": false
+   }
+  ],
+  "explanation": "As fibras de cada camada correm numa direção diferente. Isso protege os órgãos onde não há osso.",
+  "taxonomyId": "tronco--abdome-e-parede-abdominal",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   },
+   {
+    "source": "nervos-da-parede-do-abdome",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "abdome-direcao-das-fibras",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada músculo do abdome à direção das fibras dele.",
+  "pairs": [
+   {
+    "left": "Oblíquo externo",
+    "right": "Descem em direção ao meio"
+   },
+   {
+    "left": "Oblíquo interno",
+    "right": "Sobem em direção ao meio"
+   },
+   {
+    "left": "Transverso do abdome",
+    "right": "Horizontais, como um cinto"
+   },
+   {
+    "left": "Reto do abdome",
+    "right": "Verticais, do púbis às costelas"
+   }
+  ],
+  "explanation": "Pense nas mãos nos bolsos da frente: os dedos seguem o oblíquo externo, e os polegares, o interno.",
+  "taxonomyId": "tronco--abdome-e-parede-abdominal",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 121
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 122
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "abdome-rodar-para-a-direita",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que dupla de músculos roda o tronco para a direita?",
+  "choices": [
+   {
+    "text": "Oblíquo externo direito e interno esquerdo",
+    "correct": false,
+    "explanation": "Essa dupla roda para a esquerda."
+   },
+   {
+    "text": "Os dois retos do abdome",
+    "correct": false,
+    "explanation": "Eles flexionam a coluna."
+   },
+   {
+    "text": "Oblíquo externo esquerdo e interno direito",
+    "correct": true,
+    "explanation": "O externo esquerdo roda para o lado oposto, e o interno direito, para o próprio lado."
+   },
+   {
+    "text": "Os dois transversos do abdome",
+    "correct": false,
+    "explanation": "Eles comprimem o abdome."
+   }
+  ],
+  "explanation": "O oblíquo externo roda para o lado oposto, e o interno, para o mesmo lado. Por isso eles trabalham em pares cruzados.",
+  "taxonomyId": "tronco--abdome-e-parede-abdominal",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 121
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 122
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 228
+   }
+  ]
+ },
+ {
+  "id": "abdome-levantar-o-tronco",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Deitada de barriga para cima, a pessoa levanta o tronco. Que músculo do abdome flexiona a coluna?",
+  "choices": [
+   {
+    "text": "Transverso do abdome",
+    "correct": false,
+    "explanation": "Ele comprime o abdome."
+   },
+   {
+    "text": "Reto do abdome",
+    "correct": true,
+    "explanation": "É o principal nesse movimento."
+   },
+   {
+    "text": "Quadrado do lombo",
+    "correct": false,
+    "explanation": "Ele inclina a coluna para o lado."
+   },
+   {
+    "text": "Diafragma",
+    "correct": false,
+    "explanation": "Ele é o músculo principal da respiração."
+   }
+  ],
+  "explanation": "Ele vai do púbis às costelas e ao processo xifoide, e aproxima as duas pontas.",
+  "conceptId": "muscles--reto-do-abdome",
+  "taxonomyId": "tronco--abdome-e-parede-abdominal",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 121
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 122
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "abdome-gomos-do-reto",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que divide o reto do abdome em gomos?",
+  "choices": [
+   {
+    "text": "A linha alba",
+    "correct": false,
+    "explanation": "Ela separa o reto direito do esquerdo."
+   },
+   {
+    "text": "O ligamento inguinal",
+    "correct": false,
+    "explanation": "Ele vai da espinha ilíaca anterossuperior ao púbis."
+   },
+   {
+    "text": "A bainha do reto",
+    "correct": false,
+    "explanation": "Ela envolve o músculo inteiro."
+   },
+   {
+    "text": "As interseções tendíneas",
+    "correct": true,
+    "explanation": "São faixas de colágeno atravessadas no músculo."
+   }
+  ],
+  "explanation": "São três faixas que cruzam o músculo. Entre elas, cada parte cresce com o treino.",
+  "conceptId": "muscles--reto-do-abdome",
+  "taxonomyId": "tronco--abdome-e-parede-abdominal",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 151
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "abdome-faixa-do-meio",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Como se chama a faixa branca de fibras que desce pelo meio do abdome, onde se juntam as bainhas dos dois retos?",
+  "accepted": [
+   "Linha alba",
+   "A linha alba",
+   "Linea alba"
+  ],
+  "explanation": "Nela se prendem também os oblíquos e o transverso do abdome.",
+  "conceptId": "muscles--linea-alba",
+  "taxonomyId": "tronco--abdome-e-parede-abdominal",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 121
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 122
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "abdome-diastase",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que é a diástase do reto do abdome?",
+  "choices": [
+   {
+    "text": "O afastamento dos dois lados do músculo",
+    "correct": true,
+    "explanation": "O abdome cresce e estica os músculos além do limite."
+   },
+   {
+    "text": "A saída de um disco entre duas vértebras",
+    "correct": false,
+    "explanation": "É a hérnia de disco."
+   },
+   {
+    "text": "A perda do nervo do músculo",
+    "correct": false,
+    "explanation": "O problema é no próprio músculo, que se separa."
+   },
+   {
+    "text": "A inflamação do ligamento inguinal",
+    "correct": false,
+    "explanation": "O livro fala da separação do reto do abdome."
+   }
+  ],
+  "explanation": "É comum na gestação. Muitas vezes melhora com exercício orientado, e em alguns casos se opera.",
+  "conceptId": "muscles--reto-do-abdome",
+  "taxonomyId": "tronco--abdome-e-parede-abdominal",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 130
+   }
+  ]
+ },
+ {
+  "id": "abdome-onde-passam-os-nervos",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Entre que músculos passam os nervos da parede lateral do abdome?",
+  "choices": [
+   {
+    "text": "Entre a pele e o oblíquo externo",
+    "correct": false,
+    "explanation": "Eles correm mais fundo."
+   },
+   {
+    "text": "Entre o oblíquo interno e o transverso",
+    "correct": true,
+    "explanation": "É ali que se aplica a anestesia da parede do abdome."
+   },
+   {
+    "text": "Entre o oblíquo externo e o interno",
+    "correct": false,
+    "explanation": "Falta passar mais uma camada."
+   },
+   {
+    "text": "Atrás do quadrado do lombo",
+    "correct": false,
+    "explanation": "O T12 cruza esse músculo antes, mas o caminho na parede lateral é outro."
+   }
+  ],
+  "explanation": "São os ramos anteriores dos nervos de T6 a L1. Eles depois chegam ao reto do abdome.",
+  "conceptId": "muscles--transverso-do-abdome",
+  "taxonomyId": "tronco--abdome-e-parede-abdominal",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "nervos-da-parede-do-abdome",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "abdome-nervos-do-reto",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que nervos movem o reto do abdome?",
+  "choices": [
+   {
+    "text": "Nervo frênico",
+    "correct": false,
+    "explanation": "Ele move o diafragma."
+   },
+   {
+    "text": "Nervo femoral",
+    "correct": false,
+    "explanation": "Ele move o quadríceps."
+   },
+   {
+    "text": "Intercostais de T6 a T11 e subcostal",
+    "correct": true,
+    "explanation": "O subcostal é o nervo de T12."
+   },
+   {
+    "text": "Nervo acessório",
+    "correct": false,
+    "explanation": "Ele move o trapézio e o esternocleidomastoideo."
+   }
+  ],
+  "explanation": "Vários nervos chegam ao mesmo músculo, de cima a baixo.",
+  "conceptId": "muscles--reto-do-abdome",
+  "taxonomyId": "tronco--abdome-e-parede-abdominal",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 121
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 123
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 141
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 214
+   },
+   {
+    "source": "nervos-da-parede-do-abdome",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "abdome-forca-para-evacuar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A pessoa prende o ar e faz força para evacuar. O que aumenta a pressão dentro do abdome?",
+  "choices": [
+   {
+    "text": "Os intercostais externos contraem sozinhos",
+    "correct": false,
+    "explanation": "Eles elevam as costelas."
+   },
+   {
+    "text": "O diafragma relaxa e sobe",
+    "correct": false,
+    "explanation": "Ele fica contraído e não deixa a pressão escapar para cima."
+   },
+   {
+    "text": "Os eretores da espinha contraem",
+    "correct": false,
+    "explanation": "Eles estendem a coluna."
+   },
+   {
+    "text": "O diafragma e os músculos do abdome contraem juntos",
+    "correct": true,
+    "explanation": "O diafragma segura em cima, e a parede do abdome aperta."
+   }
+  ],
+  "explanation": "Essa cooperação tem o nome de manobra de Valsalva.",
+  "taxonomyId": "tronco--abdome-e-parede-abdominal",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 122
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 123
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "abdome-parede-de-tras",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais músculos formam a parede de trás do abdome?",
+  "choices": [
+   {
+    "text": "Quadrado do lombo",
+    "correct": true,
+    "explanation": "Vai da crista ilíaca à 12ª costela."
+   },
+   {
+    "text": "Reto do abdome",
+    "correct": false,
+    "explanation": "Fica na parede da frente."
+   },
+   {
+    "text": "Psoas maior",
+    "correct": true,
+    "explanation": "Sai das vértebras lombares."
+   },
+   {
+    "text": "Ilíaco",
+    "correct": true,
+    "explanation": "Fica na face interna do ílio."
+   }
+  ],
+  "explanation": "Com eles ficam as vértebras lombares e parte dos ossos do quadril.",
+  "taxonomyId": "tronco--abdome-e-parede-abdominal",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 120
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 148
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "iowa-lab-manual",
+    "page": 7
+   }
+  ]
+ }
+]

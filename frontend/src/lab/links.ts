@@ -55,6 +55,8 @@ function namesOf(concept: Concept): string[] {
     const own = [name]
     // "Cruzado anterior" e "colateral medial" bastam numa lista de ligamentos.
     if (/^Ligamento (cruzado|colateral) /.test(name)) own.push(name.replace('Ligamento ', ''))
+    // "Nervo trigêmeo (V)": no texto o número costuma vir de outro jeito, ou não vir.
+    if (/^Nervo .+ \([IVX]+\)$/.test(name)) own.push(name.replace(/ \([IVX]+\)$/, ''))
     if (!kind || name.includes(' ')) return own
     return ADJECTIVES.has(plain(name)) ? [`${kind} ${name}`] : [...own, `${kind} ${name}`]
   })
@@ -90,6 +92,17 @@ const elsewhere = (name: string, target: Target, text: string) => {
   return /tornozelo|talo|talus|punho|carpo|dedo|polegar/.test(text) || (!elbow && text.includes('cotovelo'))
 }
 
+// "Plexo braquial", "artéria braquial", "ligamento supraespinal": o nome do músculo é só adjetivo do que vem antes.
+const isAdjective = (name: string, before: string) =>
+  !name.includes(' ') && /(^|[^\p{L}])(plexo|arteria|veia|nervo|ligamento)s? $/u.test(before)
+
+// "Processo espinhoso" só tem ponto na L3, que serve de exemplo. Se o texto fala de outra vértebra, levaria ao lugar errado.
+const EXAMPLE_VERTEBRA = 'skeleton--vertebra-l3'
+const OTHER_VERTEBRA =
+  /(^|[^\p{L}\p{N}])(c[1-7]|t([1-9]|1[0-2])|l[1245]|atlas|axis|cervica(l|is)|toracicas?|sacro)(?![\p{L}\p{N}])/u
+const otherVertebra = (target: Target, text: string) =>
+  target.estrutura === EXAMPLE_VERTEBRA && target.acidente !== undefined && OTHER_VERTEBRA.test(text)
+
 /** Parte o texto onde há nome conhecido. Só a primeira vez de cada um vira link: o resto seria ruído. */
 export function linkify(text: string, glossary: Glossary): Piece[] {
   const source = text.normalize('NFC')
@@ -109,7 +122,11 @@ export function linkify(text: string, glossary: Glossary): Piece[] {
       if (isLetter(flat[i + length])) continue
       const name = flat.slice(i, i + length)
       target = glossary.get(name)
-      if (target && elsewhere(name, target, flat)) target = undefined
+      if (
+        target &&
+        (elsewhere(name, target, flat) || otherVertebra(target, flat) || isAdjective(name, flat.slice(0, i)))
+      )
+        target = undefined
       if (target) break
     }
     const key = target && `${target.estrutura}|${target.acidente ?? ''}`

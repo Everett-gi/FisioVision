@@ -127,6 +127,63 @@
   }
  },
  {
+  "id": "musculos-da-face",
+  "type": "ARTIGO",
+  "title": "Ultrasound Imaging of the Facial Muscles and Relevance with Botulinum Toxin Injections: A Pictorial Essay and Narrative Review",
+  "authors": "Wei-Ting Wu; Ke-Vin Chang; Hsiang-Chi Chang; Lan-Rong Chen; Chen-Hsiang Kuan; Jung-Ting Kao; Ling-Ying Wei; Yunn-Jy Chen; Der-Sheng Han; Levent Özçakar",
+  "publisher": "Toxins, 14(2):101",
+  "year": 2022,
+  "doi": "10.3390/toxins14020101",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8878462/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1 do PDF. A página citada é a do PDF, igual à impressa. Usado só para a anatomia dos músculos da face e da mastigação. As figuras mostram o rosto de uma autora, com autorização dela para a publicação.",
+  "file": {
+   "name": "PMC8878462.pdf",
+   "sha256": "dd54ca9759c328ca725d97ed34d2b31c9a24f8c47bc4982b683b254e6d4fc913",
+   "pages": 23,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "platisma",
+  "type": "ARTIGO",
+  "title": "Anatomical Proposal for Botulinum Neurotoxin Injection Targeting the Platysma Muscle for Treating Platysmal Band and Jawline Lifting: A Review",
+  "authors": "Kyu-Ho Yi; Ji-Hyun Lee; Kangwoo Lee; Hye-Won Hu; Hyung-Jin Lee; Hee-Jin Kim",
+  "publisher": "Toxins, 14(12):868",
+  "year": 2022,
+  "doi": "10.3390/toxins14120868",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9783622/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1 do PDF. A página citada é a do PDF, igual à impressa. Usado só para a anatomia do platisma.",
+  "file": {
+   "name": "PMC9783622.pdf",
+   "sha256": "d477f41978b180ea1db1decaa96f144a0a1f5a94013435060ed55eff000634bf",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "nervos-da-parede-do-abdome",
+  "type": "ARTIGO",
+  "title": "Transversus Abdominis Plane Block: An Updated Review of Anatomy and Techniques",
+  "authors": "Hsiao-Chien Tsai; Takayuki Yoshida; Tai-Yuan Chuang; Sheng-Feng Yang; Chuen-Chau Chang; Han-Yun Yao; Yu-Ting Tai; Jui-An Lin; Kung-Yen Chen",
+  "publisher": "BioMed Research International, 2017:8284363",
+  "year": 2017,
+  "doi": "10.1155/2017/8284363",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5684553/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1 do PDF; a versão 4.0 está no registro do DOI, no Crossref, e no PMC. A página citada é a do PDF. Usado só para as camadas e os nervos da parede do abdome.",
+  "file": {
+   "name": "PMC5684553.pdf",
+   "sha256": "222e5f0b3c76bfa046fa4fa5148731f7ec6f2efe7c281572710686a099276561",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
   "id": "atlas-anatomico-modelos",
   "type": "MODELO_3D",
   "title": "Atlas Anatômico Humano: modelos 3D",

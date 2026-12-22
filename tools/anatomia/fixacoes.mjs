@@ -16,6 +16,8 @@ const ALIASES = [
   [/extensor radialis longus/i, ['Extensor carpi radialis longus']],
   [/extensor radialis brevis/i, ['Extensor carpi radialis brevis']],
   [/buccinator/i, ['Bucinator']],
+  // O modelo dá ao lateral as áreas da maxila e do palatino. As fontes do app as dão ao medial.
+  [/lateral pterygoid muscle\W+(maxillar|palatine)/i, ['Medial pterygoid']],
   [/transverse abdominal/i, ['Transversus abdominis']],
   [/scalene anterior/i, ['Scalenus anterior']],
   [/scalenus medius and posterior/i, ['Scalenus medius', 'Scalenus posterior']],
