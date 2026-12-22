@@ -69,7 +69,7 @@ Feito no laboratório, escrito do zero:
 - os ossos em que cada músculo se prende, com origem e inserção quando a ficha publicada diz;
 - corte sagital, coronal e transversal, com a lista do que ele atravessa, e fatia preenchida, como na tomografia;
 - vista explodida, caminho do sangue e dos impulsos, segmentos e interior dos pulmões, favoritas, busca por qualquer nome, atalhos de teclado, imagem salva com o crédito da licença, tela cheia;
-- versão leve dos modelos, que celular e computador sem placa de vídeo usam sozinhos.
+- versão leve dos modelos, que celular e computador sem placa de vídeo usam sozinhos. Sem placa, a luz também é mais simples: montar a de estúdio congelava a página por segundos.
 
 Feito fora dele: nome de estrutura vira link para o laboratório em ficha, cartão e correção de questão; cartões de leitura, só com informação, em Estudar; treino só com as questões de uma estrutura; fontes EB Garamond e Source Sans 3; React Router no lugar do TanStack Router.
 

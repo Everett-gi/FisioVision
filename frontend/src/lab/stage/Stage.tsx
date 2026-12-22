@@ -21,7 +21,7 @@ import { offsetOf, type Piece, readyToTouch } from './piece'
 import { Rig, type RigHandle } from './Rig'
 import css from './Stage.module.css'
 import { shared } from './tissues'
-import type { Loaded } from './useModels'
+import { drawsWithoutCard, type Loaded } from './useModels'
 
 export interface StageHandle extends RigHandle {
   /** Foto do que está na tela, sem os botões. */
@@ -75,18 +75,22 @@ function Lights({ detailed }: { detailed: boolean }) {
   const { gl, scene, camera, invalidate } = useThree()
   const key = useRef<DirectionalLight>(null)
   const rim = useRef<DirectionalLight>(null)
+  // Montar a sala que ilumina as peças congela a página por segundos quando não há placa de vídeo.
+  // Sem ela, a luz do céu mais forte deixa a mesma claridade.
+  const room = useMemo(() => detailed || !drawsWithoutCard(gl.getContext()), [gl, detailed])
   useEffect(() => {
+    if (!room) return
     const generator = new PMREMGenerator(gl)
-    const room = generator.fromScene(new RoomEnvironment(), 0.04).texture
-    scene.environment = room
+    const { texture } = generator.fromScene(new RoomEnvironment(), 0.04)
+    scene.environment = texture
     scene.environmentIntensity = detailed ? 0.34 : 0.26
     invalidate()
     return () => {
       scene.environment = null
-      room.dispose()
+      texture.dispose()
       generator.dispose()
     }
-  }, [gl, scene, detailed, invalidate])
+  }, [gl, scene, room, detailed, invalidate])
   useFrame(() => {
     const place = (light: DirectionalLight | null, x: number, y: number, z: number) =>
       light?.position.set(x, y, z).applyQuaternion(camera.quaternion)
@@ -95,7 +99,7 @@ function Lights({ detailed }: { detailed: boolean }) {
   })
   return (
     <>
-      <hemisphereLight args={['#ffffff', '#8d8272', 0.62]} />
+      <hemisphereLight args={['#ffffff', '#8d8272', room ? 0.62 : 2.2]} />
       <directionalLight ref={key} intensity={1.7} color="#fffaf2" />
       <directionalLight ref={rim} intensity={0.5} color="#e8f0ff" />
     </>
