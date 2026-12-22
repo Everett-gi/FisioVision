@@ -11,7 +11,7 @@ As quantidades são metas. Onde a fonte não sustentar uma afirmação, o campo 
 | 1. Fundamentos | Posição anatômica, planos, eixos e movimentos; osso, articulação, músculo e nervo; como palpar | 40 questões, 2 mapas, 1 simulado | Hands-on Anatomy, cap. 1; manual de Iowa |
 | 2. Membro superior | Cintura escapular, ombro e braço; cotovelo e antebraço; punho e mão; plexo braquial | Fichas de 27 músculos (18 do membro superior e 9 que ligam o tronco à cintura escapular ou ao braço) e dos ossos; 80 questões, 3 mapas, 1 simulado | Hands-on Anatomy, cap. 2 a 4; manual de Iowa; artigo do plexo braquial |
 | 3. Membro inferior | Quadril e coxa; joelho e perna; tornozelo e pé | Fichas de 27 músculos e dos ossos; 80 questões, 3 mapas, 1 simulado | Hands-on Anatomy, cap. 6 a 8; OpenStax, cap. 8, 9 e 11 |
-| 4. Tronco, cabeça e pescoço | Coluna; caixa torácica e respiração; parede abdominal; mastigação, face e pescoço | Fichas de 17 músculos e dos ossos; 70 questões, 3 mapas, 1 simulado | Hands-on Anatomy, cap. 5 e 9; manual de Iowa; livro da USQ |
+| 4. Tronco, cabeça e pescoço | Coluna; caixa torácica e respiração; parede abdominal; mastigação, face e pescoço | Fichas de 17 músculos e dos ossos; 70 questões, 3 mapas, 1 simulado | Hands-on Anatomy, cap. 5 e 9; OpenStax, cap. 7, 9, 11, 13 e 22; manual de Iowa; os artigos da face, do platisma e da parede do abdome |
 | 5. Avaliação | Sinais de alerta; goniometria; teste de força; equilíbrio e função; marcha; questionários | 60 questões, 2 mapas, 1 simulado | CDC (amplitude e STEADI) e os artigos de avaliação |
 | 6. Exercício e dor | Dose de exercício; força; alongamento; educação em dor | 50 questões, 2 mapas, 1 linha do tempo (fases da reabilitação) | Diretriz de atividade física dos EUA e os artigos de exercício |
 | 7. Ombro, cotovelo e mão na clínica | Dor subacromial; ombro congelado; epicondilite lateral; túnel do carpo | 40 questões, 2 casos, 2 protocolos, 1 linha do tempo | Diretriz holandesa de 2026 e os artigos da região |
@@ -61,7 +61,7 @@ Cada lote sai com a lista do que conferir e em que página, e com o registro no 
 | [Physical Activity Guidelines for Americans](https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf), HHS | 2ª edição, 2018 | Domínio público | [Política do ODPHP](https://odphp.health.gov/copyright-policy), não no PDF | 118 | 14,6 MB |
 | [Decreto-Lei 938/1969](https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del0938.htm) | Texto oficial | Sem direito autoral | [Lei 9.610/1998, art. 8º, IV](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm) | Por artigo | |
 
-O livro da USQ passa do limite de 100 MB para enviar PDF. Ele serve para citar, mas não para ler no app.
+O livro da USQ passa do limite de 100 MB para enviar PDF, e ainda não foi usado. Ele e o manual de Iowa são adaptados da OpenStax: não valem como segunda opinião sobre ela. Para cruzar com o Hands-on Anatomy, a fonte independente é a OpenStax.
 
 O Hands-on Anatomy também só serve para citar. O texto é CC BY, mas 42 legendas dizem que a figura é "usada com permissão do autor", e essa permissão não passa para o app. Antes de liberar a leitura de qualquer PDF, conferir as legendas das figuras.
 
@@ -88,6 +88,14 @@ O bloco de licença de cada artigo foi lido no registro do PMC, e nenhum consta 
 | [Effect of open vs. closed kinetic chain exercises in ACL rehabilitation on knee joint pain, laxity, extensor muscles strength, and function: a systematic review with meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11180725/) | Front Sports Act Living, 2024 | CC BY 4.0 | p. 1 | 21 |
 | [The formal EU-US Meniscus Rehabilitation 2024 Consensus: An ESSKA-AOSSM-AASPT initiative. Part I-Rehabilitation management after meniscus surgery (meniscectomy, repair and reconstruction)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12310086/) | Knee Surg Sports Traumatol Arthrosc, 2025 | CC BY 4.0 | p. 1 | 12 |
 | [The formal EU-US Meniscus Rehabilitation 2024 Consensus: An ESSKA-AOSSM-AASPT initiative. Part II-Prevention, non-operative treatment and return to sport](https://pmc.ncbi.nlm.nih.gov/articles/PMC12310080/) | Knee Surg Sports Traumatol Arthrosc, 2025 | CC BY 4.0 | p. 1 | 11 |
+
+**Face, pescoço e abdome**, só para a anatomia
+
+| Obra | Revista, ano | Licença | Onde está escrita | Páginas |
+| --- | --- | --- | --- | --- |
+| [Ultrasound Imaging of the Facial Muscles and Relevance with Botulinum Toxin Injections: A Pictorial Essay and Narrative Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8878462/) | Toxins, 2022 | CC BY 4.0 | p. 1 | 23 |
+| [Anatomical Proposal for Botulinum Neurotoxin Injection Targeting the Platysma Muscle for Treating Platysmal Band and Jawline Lifting: A Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9783622/) | Toxins, 2022 | CC BY 4.0 | p. 1 | 7 |
+| [Transversus Abdominis Plane Block: An Updated Review of Anatomy and Techniques](https://pmc.ncbi.nlm.nih.gov/articles/PMC5684553/) | Biomed Res Int, 2017 | CC BY 4.0 | p. 1; a versão está no registro do DOI | 12 |
 
 **Quadril e artrose**
 
@@ -175,11 +183,11 @@ Três artigos trazem a licença só no registro do PMC, e não no texto do PDF: 
 - **Amplitude normal da coluna lombar, do punho e da mão:** o CDC mede só ombro, cotovelo, quadril, joelho e tornozelo.
 - **Testes especiais, um por um:** só os que as diretrizes e consensos da lista descrevem.
 - **Eletroterapia, recursos térmicos, pediatria, saúde da mulher e cardiologia:** fora desta primeira versão.
-- **Onze músculos do laboratório** não têm ficha no Hands-on Anatomy: vasto intermédio, adutor curto, diafragma, intercostais externos e internos, subclávio, platisma, orbicular do olho, orbicular da boca, zigomático maior e zigomático menor. A OpenStax dá origem, inserção e ação dos dois da coxa, e o manual de Iowa, dos outros; a inervação fica vazia se nenhuma fonte aberta a trouxer. O adutor curto já tem a dele; o vasto intermédio, não.
+- **Nervo do vasto intermédio, do subclávio, do ancôneo e do extensor do indicador:** nenhuma fonte da lista traz. O campo fica vazio. Os outros músculos com ficha têm origem, inserção, ação e inervação.
 - **Leis 6.316/1975 e 8.856/1994:** faltam os endereços oficiais.
 
 ## Cuidado com o livro principal
 
-O Hands-on Anatomy tem erros. Na p. 43 do PDF, o nervo acessório aparece como CN XII; na p. 214, como CN XI. Na p. 45, a origem do romboide maior aparece nas vértebras cervicais; o manual de Iowa diz T2 a T5. Por isso cada campo de ficha será cruzado com uma segunda fonte aberta quando ela existir, e a divergência vai para a lista do que conferir.
+O Hands-on Anatomy tem erros. Na p. 43 do PDF, o nervo acessório aparece como CN XII; na p. 214, como CN XI. Na p. 228, o gabarito diz seis vértebras cervicais; são sete. Na p. 222, as dicas para medir o pescoço falam do pé. Na p. 45, a origem do romboide maior aparece nas vértebras cervicais; o manual de Iowa diz T2 a T5. Por isso cada campo de ficha será cruzado com uma segunda fonte aberta quando ela existir, e a divergência vai para a lista do que conferir.
 
 A página impressa do livro é a do PDF menos 9. O app cita a página do PDF, que é a que ele abre.
