@@ -1,7 +1,7 @@
 import { useQuery } from '@tanstack/react-query'
-import { Link } from '@tanstack/react-router'
 import { useState } from 'react'
 import { catalogQuery, regionsQuery } from '../api/client'
+import { Link } from '../nav'
 import { Notice, Skeleton } from '../ui/parts'
 import { BodyFigure } from './BodyFigure'
 import css from './HomePage.module.css'
@@ -34,7 +34,7 @@ export function HomePage() {
               return (
                 <li key={region.id}>
                   <Link
-                    to="/regioes/$regionId"
+                    to="/regioes/:regionId"
                     params={{ regionId: region.id }}
                     className={pointed === region.id ? `${css.region} fita` : css.region}
                     onPointerEnter={() => setPointed(region.id)}
@@ -62,6 +62,10 @@ export function HomePage() {
           revisar cartões
         </Link>
         ,{' '}
+        <Link to="/estudar/leitura" search={{}}>
+          ler os cartões sem pergunta
+        </Link>
+        ,{' '}
         <Link to="/questoes" search={{}}>
           responder questões
         </Link>
@@ -81,7 +85,7 @@ export function HomePage() {
         <Link to="/protocolos" search={{}}>
           protocolos de exercícios
         </Link>
-        , explorar a anatomia em 3D, ler as fichas já revisadas e consultar o acervo e os PDFs liberados.
+        , explorar a anatomia em 3D e consultar o acervo e os PDFs liberados.
       </p>
     </div>
   )

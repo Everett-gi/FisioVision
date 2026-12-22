@@ -166,6 +166,9 @@ class EditorialController(
 @RestController
 @RequestMapping("/api/v1/content")
 class PublishedContentController(private val store: EditorialStore) {
+    @GetMapping("/fichas")
+    fun fichas(): List<PublishedView> = store.published(ContentKind.FICHA_ANATOMICA)
+
     @GetMapping("/fichas/{conceptId}")
     fun ficha(@PathVariable conceptId: String): PublishedView = store.published(ContentKind.FICHA_ANATOMICA, conceptId)
         ?: throw NotFoundException("SEM_FICHA_PUBLICADA", "Esta estrutura ainda não tem ficha publicada.")

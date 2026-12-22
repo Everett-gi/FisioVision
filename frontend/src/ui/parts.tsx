@@ -1,9 +1,9 @@
 import { useQuery } from '@tanstack/react-query'
-import { Link } from '@tanstack/react-router'
 import { CircleDashed, RotateCw } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { type CitedName, type Concept, sourcesQuery } from '../api/client'
 import { displayName } from '../lab/anatomy'
+import { Link } from '../nav'
 import { items, pages } from '../study/words'
 import css from './parts.module.css'
 

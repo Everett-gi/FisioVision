@@ -1,7 +1,7 @@
 import { useQuery } from '@tanstack/react-query'
-import { Link, useParams } from '@tanstack/react-router'
 import { useState } from 'react'
 import { ApiError, diagramQuery, diagramsQuery, regionsQuery } from '../api/client'
+import { Link, useParams } from '../nav'
 import { Choice } from '../study/StudyPage'
 import { Notice, Skeleton } from '../ui/parts'
 import { MapView, TimelineView } from './DiagramViews'
@@ -52,7 +52,7 @@ export function MapsPage() {
         {shown.map((d) => (
           <li key={d.id}>
             <h2>
-              <Link to="/mapas/$diagramId" params={{ diagramId: d.id }}>
+              <Link to="/mapas/:diagramId" params={{ diagramId: d.id }}>
                 {d.title}
               </Link>
             </h2>
@@ -71,7 +71,7 @@ export function MapsPage() {
 }
 
 export function DiagramPage() {
-  const { diagramId } = useParams({ from: '/mapas/$diagramId' })
+  const { diagramId } = useParams('/mapas/:diagramId')
   const diagram = useQuery(diagramQuery(diagramId))
   if (diagram.isPending) return <Skeleton lines={8} label="Carregando" />
   if (diagram.isError) {

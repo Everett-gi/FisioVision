@@ -1,7 +1,7 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useNavigate, useSearch } from '@tanstack/react-router'
 import { type FormEvent, useState } from 'react'
 import { ApiError, api, noticeQuery, optionsQuery, unwrap } from '../../api/client'
+import { Link, useNavigate, useSearch } from '../../nav'
 import { formCss as css, Done, Field, FormError, tokenFromHash } from '../../ui/forms'
 import ui from '../../ui/parts.module.css'
 
@@ -48,7 +48,7 @@ function GoogleButton() {
 }
 
 export function LoginPage() {
-  const { erro } = useSearch({ from: '/entrar' })
+  const { erro } = useSearch('/entrar')
   const enter = useEnter()
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')

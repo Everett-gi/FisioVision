@@ -1,7 +1,7 @@
 import { useQuery } from '@tanstack/react-query'
-import { Link } from '@tanstack/react-router'
 import type { ReactNode } from 'react'
 import { type QuestionType, type QuizStats, quizStatsQuery, regionsQuery } from '../api/client'
+import { Link } from '../nav'
 import css from '../study/Study.module.css'
 import { NeedsAccount } from '../study/StudyPage'
 import { Notice, Skeleton } from '../ui/parts'
@@ -122,7 +122,7 @@ function Report({ stats }: { stats: QuizStats }) {
                 <strong>{a.title}</strong> · {MODE_LABELS[a.mode]} · {when(a.startedAt)} ·{' '}
                 {a.finishedAt ? score(a.correct ?? 0, a.total) : `em andamento, ${a.answered} de ${a.total}`}
               </span>
-              <Link to="/questoes/tentativa/$attemptId" params={{ attemptId: a.id }}>
+              <Link to="/questoes/tentativa/:attemptId" params={{ attemptId: a.id }}>
                 {a.finishedAt ? 'Ver correção' : 'Continuar'}
               </Link>
             </li>

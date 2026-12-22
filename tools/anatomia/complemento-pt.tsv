@@ -1,0 +1,55 @@
+# peça nos modelos do Atlas Anatômico	nome em português	modelo de destino	número do termo na TA2	nome em inglês	tecido	outros nomes, separados por "|"
+# O corpo do Z-Anatomy é masculino e não tem estas peças. Elas vêm dos modelos de https://github.com/Sacimia/anatomia (CC BY-SA 2.1 JP, derivados do BodyParts3D),
+# encaixadas no nosso esqueleto. O genital feminino, a pele feminina, os bronquíolos, os nervos e o ducto torácico são esquemáticos: mostram lugar e relação, não medida.
+utero	Útero	genital-feminino	3500	uterus	utero	
+ovario	Ovário	genital-feminino	3470	ovary	ovario	
+tuba-uterina	Tuba uterina	genital-feminino	3486	uterine tube	utero	Trompa de Falópio
+vagina	Vagina	genital-feminino	3523	vagina	utero	
+himen	Hímen	genital-feminino	3530	hymen	mucosa	
+monte-do-pubis	Monte do púbis	genital-feminino	3548	mons pubis	pele	
+labios-maiores	Lábio maior do pudendo	genital-feminino	3549	labium majus of vulva	pele	
+labios-menores	Lábio menor do pudendo	genital-feminino	3553	labium minus of vulva	mucosa	
+vestibulo-da-vagina	Vestíbulo da vagina	genital-feminino	3558	vestibule of vagina	mucosa	
+bulbos-do-vestibulo	Bulbo do vestíbulo	genital-feminino	3560	bulb of vestibule	eretil	
+glandulas-vestibulares-maiores	Glândula vestibular maior	genital-feminino	3563	greater vestibular gland	glandula	Glândula de Bartholin
+clitoris	Clitóris	genital-feminino	3565	clitoris	eretil	
+ligamento-largo-do-utero	Ligamento largo do útero	genital-feminino	3800	broad ligament of uterus	ligamento	
+ligamento-suspensor-do-ovario	Ligamento suspensor do ovário	genital-feminino	3805	suspensory ligament of ovary	ligamento	
+ligamento-utero-ovarico	Ligamento útero-ovárico	genital-feminino	3834	proper ovarian ligament	ligamento	Ligamento próprio do ovário
+ligamento-redondo-do-utero	Ligamento redondo do útero	genital-feminino	3835	round ligament of uterus	ligamento	
+glandula-mamaria	Glândula mamária	genital-feminino	7099	mammary gland	glandula	
+corpo-adiposo-da-mama	Corpo da mama	genital-feminino	7098	body of breast	gordura	
+ductos-lactiferos	Ductos lactíferos	genital-feminino	7103	lactiferous ducts	mucosa	
+papila-mamaria	Papila mamária	genital-feminino	7105	nipple	mucosa	Mamilo
+areola-mamaria	Aréola da mama	genital-feminino	7106	areola	mucosa	
+ligamentos-suspensores-da-mama	Ligamentos suspensores da mama	genital-feminino	7109	suspensory ligaments of breast	ligamento	
+pele-feminina	Pele do corpo feminino	tegumentar-feminino	7041	skin	pele	
+uretra-feminina	Uretra feminina	genital-feminino	3426	female urethra	bexiga	
+piramides-renais	Pirâmides renais	urinario	3379	renal pyramids	rim-interno	
+trigono-da-bexiga	Trígono da bexiga	urinario	3421	trigone of bladder	mucosa	
+ceco	Ceco	digestorio	2970	caecum	intestino	
+reto	Reto	digestorio	2998	rectum	intestino	
+pregas-vocais	Pregas vocais	respiratorio	3198	vocal folds	mucosa	
+bronquiolos	Bronquíolos	respiratorio-interno	3282	bronchioles	bronquio	
+segmento-apical-direito	Segmento apical do pulmão direito (SI)	respiratorio-segmentos	3285	apical segment of right lung	segmento	
+segmento-posterior-direito	Segmento posterior do pulmão direito (SII)	respiratorio-segmentos	3286	posterior segment of right lung	segmento	
+segmento-anterior-direito	Segmento anterior do pulmão direito (SIII)	respiratorio-segmentos	3287	anterior segment of right lung	segmento	
+segmento-lateral-medio	Segmento lateral do pulmão direito (SIV)	respiratorio-segmentos	3290	lateral segment of right lung	segmento	
+segmento-medial-medio	Segmento medial do pulmão direito (SV)	respiratorio-segmentos	3291	medial segment of right lung	segmento	
+segmento-superior-direito	Segmento superior do pulmão direito (SVI)	respiratorio-segmentos	3294	superior segment of right lung	segmento	
+segmento-basal-medial-direito	Segmento basal medial do pulmão direito (SVII)	respiratorio-segmentos	3295	medial basal segment of right lung	segmento	
+segmento-basal-anterior-direito	Segmento basal anterior do pulmão direito (SVIII)	respiratorio-segmentos	3296	anterior basal segment of right lung	segmento	
+segmento-basal-lateral-direito	Segmento basal lateral do pulmão direito (SIX)	respiratorio-segmentos	3297	lateral basal segment of right lung	segmento	
+segmento-basal-posterior-direito	Segmento basal posterior do pulmão direito (SX)	respiratorio-segmentos	3298	posterior basal segment of right lung	segmento	
+segmento-apicoposterior-esquerdo	Segmento apicoposterior do pulmão esquerdo (SI+SII)	respiratorio-segmentos	3301	apicoposterior segment of left lung	segmento	
+segmento-anterior-esquerdo	Segmento anterior do pulmão esquerdo (SIII)	respiratorio-segmentos	3302	anterior segment of left lung	segmento	
+segmento-lingular-superior	Segmento lingular superior do pulmão esquerdo (SIV)	respiratorio-segmentos	3305	superior lingular segment of left lung	segmento	
+segmento-lingular-inferior	Segmento lingular inferior do pulmão esquerdo (SV)	respiratorio-segmentos	3306	inferior lingular segment of left lung	segmento	
+segmento-superior-esquerdo	Segmento superior do pulmão esquerdo (SVI)	respiratorio-segmentos	3309	superior segment of left lung	segmento	
+segmento-basal-anteromedial-esquerdo	Segmento basal anteromedial do pulmão esquerdo	respiratorio-segmentos	3311	anteromedial basal segment of left lung	segmento	
+segmento-basal-lateral-esquerdo	Segmento basal lateral do pulmão esquerdo (SIX)	respiratorio-segmentos	3313	lateral basal segment of left lung	segmento	
+segmento-basal-posterior-esquerdo	Segmento basal posterior do pulmão esquerdo (SX)	respiratorio-segmentos	3314	posterior basal segment of left lung	segmento	
+nervo-frenico	Nervo frênico	nervoso	6380	phrenic nerve	nervo	
+nervo-gluteo-inferior	Nervo glúteo inferior	nervoso	6544	inferior gluteal nerve	nervo	
+nervos-esplancnicos	Nervos esplâncnicos torácicos	nervoso	6631	thoracic splanchnic nerves	nervo	
+ducto-toracico	Ducto torácico	endocrino	5137	thoracic duct	linfa	

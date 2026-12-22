@@ -1,8 +1,8 @@
 import { useQuery } from '@tanstack/react-query'
-import { Link, useParams } from '@tanstack/react-router'
-import { Box, Layers } from 'lucide-react'
+import { BookOpenText, Box, Layers } from 'lucide-react'
 import { useEffect } from 'react'
 import { type Concept, catalogQuery, regionsQuery } from '../api/client'
+import { Link, useParams } from '../nav'
 import { ConceptName, Notice, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
 import { BodyFigure } from './BodyFigure'
@@ -10,7 +10,7 @@ import css from './RegionPage.module.css'
 import { citedIn } from './regionStats'
 
 export function RegionPage() {
-  const { regionId } = useParams({ from: '/regioes/$regionId' })
+  const { regionId } = useParams('/regioes/:regionId')
   const regions = useQuery(regionsQuery)
   const catalog = useQuery(catalogQuery)
   const region = regions.data?.find((r) => r.id === regionId)
@@ -39,7 +39,7 @@ export function RegionPage() {
     )
   }
 
-  const { bones, muscles } = citedIn(catalog.data, regionId)
+  const { bones, muscles, joints } = citedIn(catalog.data, regionId)
   return (
     <div className={css.page}>
       <div className={css.figure}>
@@ -50,7 +50,7 @@ export function RegionPage() {
           <h1>{region.name}</h1>
           <Link
             to="/laboratorio"
-            search={{ regiao: regionId, camadas: 'skeleton,muscles' }}
+            search={{ regiao: regionId, camadas: 'esqueletico,muscular' }}
             className={ui.button}
           >
             <Box size={18} aria-hidden="true" /> Abrir em 3D
@@ -58,9 +58,18 @@ export function RegionPage() {
           <Link to="/estudar" search={{ regiao: regionId }} className={css.studyLink}>
             <Layers size={18} aria-hidden="true" /> Revisar cartões desta região
           </Link>
+          <Link to="/estudar/leitura" search={{ regiao: regionId }} className={css.studyLink}>
+            <BookOpenText size={18} aria-hidden="true" /> Só ler os cartões
+          </Link>
         </header>
-        <Structures title="Ossos" concepts={bones} regionId={regionId} layers="skeleton" />
-        <Structures title="Músculos" concepts={muscles} regionId={regionId} layers="skeleton,muscles" />
+        <Structures title="Ossos" concepts={bones} regionId={regionId} layers="esqueletico" />
+        <Structures title="Músculos" concepts={muscles} regionId={regionId} layers="esqueletico,muscular" />
+        <Structures
+          title="Ligamentos e articulações"
+          concepts={joints}
+          regionId={regionId}
+          layers="esqueletico,articular"
+        />
         <section>
           <h2>Assuntos</h2>
           <p className={css.note}>Cada assunto abre quando tiver material revisado.</p>

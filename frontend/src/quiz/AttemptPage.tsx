@@ -1,5 +1,4 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useNavigate, useParams } from '@tanstack/react-router'
 import { ArrowDown, ArrowUp, Box, Check, Clock, X } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
@@ -13,9 +12,11 @@ import {
   type StudentQuestion,
   unwrap,
 } from '../api/client'
+import { Link, useNavigate, useParams, useSearch } from '../nav'
 import css from '../study/Study.module.css'
 import { NeedsAccount } from '../study/StudyPage'
 import { FormError, formCss } from '../ui/forms'
+import { LinkedText } from '../ui/LinkedText'
 import { Notice, Place, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
 import q from './Quiz.module.css'
@@ -42,7 +43,7 @@ export function AttemptPage() {
 }
 
 function Loader() {
-  const { attemptId } = useParams({ from: '/questoes/tentativa/$attemptId' })
+  const { attemptId } = useParams('/questoes/tentativa/:attemptId')
   const attempt = useQuery({ ...attemptQuery(attemptId), refetchOnWindowFocus: false })
   if (attempt.isPending) return <Skeleton lines={8} label="Carregando a tentativa" />
   if (attempt.isError) {
@@ -69,8 +70,19 @@ function Loader() {
 function Runner({ attempt }: { attempt: Attempt }) {
   const client = useQueryClient()
   const key = attemptQuery(attempt.id).queryKey
-  const first = attempt.questions.findIndex((x) => !x.response)
-  const [index, setIndex] = useState(Math.max(first, 0))
+  // A questão fica no endereço: quem vai ao laboratório pela correção e volta cai no mesmo lugar.
+  const { questao } = useSearch('/questoes/tentativa/:attemptId')
+  const navigate = useNavigate()
+  const [first] = useState(() => attempt.questions.findIndex((x) => !x.response))
+  const asked = attempt.questions.findIndex((x) => x.position === questao)
+  const index = Math.max(asked >= 0 ? asked : first, 0)
+  const setIndex = (next: number) =>
+    void navigate({
+      to: '/questoes/tentativa/:attemptId',
+      params: { attemptId: attempt.id },
+      search: { questao: attempt.questions[next]?.position },
+      replace: true,
+    })
   const [confirming, setConfirming] = useState(false)
   const [expired, setExpired] = useState(false)
   const question = attempt.questions[index]
@@ -600,7 +612,9 @@ function FeedbackView({ question, feedback }: { question: StudentQuestion; feedb
           <p>Ordem certa:</p>
           <ol>
             {feedback.order.map((key) => (
-              <li key={key}>{text.get(key)}</li>
+              <li key={key}>
+                <LinkedText text={text.get(key) ?? ''} />
+              </li>
             ))}
           </ol>
         </>
@@ -609,7 +623,7 @@ function FeedbackView({ question, feedback }: { question: StudentQuestion; feedb
         <ul>
           {question.lefts.map((left) => (
             <li key={left.key}>
-              {left.text} → {rights.get(feedback.matches[left.key] ?? '')}
+              <LinkedText text={`${left.text} → ${rights.get(feedback.matches[left.key] ?? '') ?? ''}`} />
               {question.response?.matches?.[left.key] && question.response.matches[left.key] !== left.key && (
                 <small> (você ligou a {rights.get(question.response.matches[left.key] ?? '')})</small>
               )}
@@ -620,29 +634,35 @@ function FeedbackView({ question, feedback }: { question: StudentQuestion; feedb
       {question.type === 'RESPOSTA_CURTA' && (
         <p>
           {feedback.accepted.length === 1 ? 'Resposta aceita' : 'Respostas aceitas'}:{' '}
-          {feedback.accepted.join('; ')}
+          <LinkedText text={feedback.accepted.join('; ')} />
         </p>
       )}
       {(question.type === 'ESCOLHA_UNICA' || question.type === 'ESCOLHA_MULTIPLA') && (
         <p>
           {feedback.choices.filter((c) => c.correct).length === 1 ? 'Certa' : 'Certas'}:{' '}
-          {question.choices
-            .map((c, i) => (feedback.choices.find((f) => f.key === c.key)?.correct ? letter(i) : null))
-            .filter(Boolean)
-            .join(', ')}
-          .
+          <LinkedText
+            text={question.choices
+              .flatMap((c, i) =>
+                feedback.choices.find((f) => f.key === c.key)?.correct ? `${letter(i)}. ${c.text}` : [],
+              )
+              .join('; ')}
+          />
         </p>
       )}
       {explained.length > 0 && (
         <ul className={q.explanations}>
           {explained.map((c) => (
             <li key={c.key}>
-              <strong>{letter(c.i)}.</strong> {c.note?.explanation}
+              <strong>{letter(c.i)}.</strong> <LinkedText text={c.note?.explanation ?? ''} />
             </li>
           ))}
         </ul>
       )}
-      {feedback.explanation && <p>{feedback.explanation}</p>}
+      {feedback.explanation && (
+        <p>
+          <LinkedText text={feedback.explanation} />
+        </p>
+      )}
       <ul className={css.sources} aria-label="Fonte">
         {feedback.sources.map((s) => (
           <li key={`${s.sourceId}-${s.pageStart}`}>
@@ -681,7 +701,7 @@ function Result({ attempt }: { attempt: Attempt }) {
           },
         }),
       ),
-    onSuccess: (next) => navigate({ to: '/questoes/tentativa/$attemptId', params: { attemptId: next.id } }),
+    onSuccess: (next) => navigate({ to: '/questoes/tentativa/:attemptId', params: { attemptId: next.id } }),
   })
   const regionName = (id: string) => regions.data?.find((r) => r.id === id)?.name ?? WHOLE_BODY.name
 

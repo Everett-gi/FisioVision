@@ -1,5 +1,4 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, Outlet, useNavigate, useRouterState } from '@tanstack/react-router'
 import {
   Box,
   House,
@@ -11,8 +10,11 @@ import {
   ShieldCheck,
   UserRound,
 } from 'lucide-react'
-import { useEffect, useRef } from 'react'
+import { Suspense, useEffect, useRef } from 'react'
+import { Outlet, ScrollRestoration, useLocation } from 'react-router-dom'
 import { api, forgetAccount, meQuery, noticeQuery, sessionEvents, unwrap } from '../api/client'
+import { Link, MenuLink, useNavigate } from '../nav'
+import { Skeleton } from './parts'
 import ui from './parts.module.css'
 import css from './Shell.module.css'
 
@@ -33,6 +35,7 @@ const TITLES: Record<string, string> = {
   '/': 'Início',
   '/estudar': 'Estudar',
   '/estudar/sessao': 'Revisão',
+  '/estudar/leitura': 'Cartões de leitura',
   '/estudar/progresso': 'Seu progresso',
   '/questoes': 'Questões',
   '/questoes/desempenho': 'Desempenho nas questões',
@@ -144,7 +147,7 @@ function NoticeGate() {
 }
 
 export function Shell() {
-  const path = useRouterState({ select: (state) => state.location.pathname })
+  const { pathname: path } = useLocation()
   const main = useRef<HTMLElement>(null)
   const previous = useRef(path)
 
@@ -156,7 +159,7 @@ export function Shell() {
   }, [path])
 
   return (
-    <div className={css.shell}>
+    <div className={css.shell} data-atlas={path === '/laboratorio'}>
       <a className={css.skip} href="#conteudo">
         Pular para o conteúdo
       </a>
@@ -169,25 +172,28 @@ export function Shell() {
           <ul className={css.nav}>
             {PLACES.map(({ to, label, short, Icon }) => (
               <li key={to}>
-                <Link
+                <MenuLink
                   to={to}
-                  activeOptions={{ exact: to === '/', includeSearch: false }}
-                  activeProps={{ className: `${css.place} fita` }}
-                  inactiveProps={{ className: css.place }}
+                  exact={to === '/'}
+                  className={css.place}
+                  activeClassName={`${css.place} fita`}
                 >
                   <Icon size={20} aria-hidden="true" />
                   <span className={short && css.long}>{label}</span>
                   {short && <span className={css.short}>{short}</span>}
-                </Link>
+                </MenuLink>
               </li>
             ))}
           </ul>
         </nav>
         <AccountLinks />
       </header>
+      <ScrollRestoration />
       <main id="conteudo" ref={main} tabIndex={-1} className={css.main}>
         <NoticeGate />
-        <Outlet />
+        <Suspense fallback={<Skeleton lines={8} label="Carregando a página" />}>
+          <Outlet />
+        </Suspense>
       </main>
     </div>
   )

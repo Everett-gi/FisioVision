@@ -1,8 +1,8 @@
 import { useMutation, useQuery } from '@tanstack/react-query'
-import { Link, useNavigate, useSearch } from '@tanstack/react-router'
 import { useMemo, useState } from 'react'
 import { api, catalogQuery, type ItemSummary, unwrap } from '../../api/client'
 import { displayName, normalize } from '../../lab/anatomy'
+import { Link, useNavigate, useSearch } from '../../nav'
 import { formCss as css, FormError } from '../../ui/forms'
 import { ConceptName, Notice, Skeleton } from '../../ui/parts'
 import { AdminNav, useAdmin } from './AdminNav'
@@ -29,7 +29,7 @@ const NOT_FICHA = /fascia|bursa|sheath|septum|ligament|retinaculum/i
 
 export function ContentPage() {
   const can = useAdmin()
-  const search = useSearch({ from: '/admin/conteudo' })
+  const search = useSearch('/admin/conteudo')
   const tab = search.aba ?? 'CONFERIR'
   const items = useQuery({
     queryKey: ['content', 'items'],
@@ -102,7 +102,7 @@ export function ContentPage() {
         {shown.map((item) => (
           <li key={item.id}>
             <span>
-              <Link to="/admin/conteudo/$itemId" params={{ itemId: item.id }}>
+              <Link to="/admin/conteudo/:itemId" params={{ itemId: item.id }}>
                 {item.conceptName ?? 'Sem nome'}
               </Link>
               <small>
@@ -148,7 +148,7 @@ function NewFicha({ items }: { items: ItemSummary[] | undefined }) {
   const create = useMutation({
     mutationFn: async (conceptId: string) =>
       unwrap(await api.POST('/api/v1/admin/content/fichas', { body: { conceptId } })),
-    onSuccess: (item) => navigate({ to: '/admin/conteudo/$itemId', params: { itemId: item.id } }),
+    onSuccess: (item) => navigate({ to: '/admin/conteudo/:itemId', params: { itemId: item.id } }),
   })
   return (
     <section className={ad.new} aria-label="Nova ficha">

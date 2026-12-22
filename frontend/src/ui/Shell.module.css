@@ -210,3 +210,92 @@
     justify-content: start;
   }
 }
+
+/*
+ * Laboratório 3D: a tela toda é do atlas. O menu vira uma faixa no alto, na cor do papel,
+ * e a página não rola; quem rola são os painéis.
+ */
+.shell[data-atlas="true"] {
+  --rail: var(--atlas-paper);
+  --rail-2: var(--atlas-hover);
+  --on-rail: var(--atlas-ink);
+  --on-rail-2: var(--atlas-ink-2);
+  --tape: var(--atlas-accent);
+  --on-tape: var(--atlas-on-accent);
+  --link: var(--atlas-accent);
+  --line: var(--atlas-line);
+  --panel: var(--atlas-card);
+  --panel-2: var(--atlas-hover);
+  --ink: var(--atlas-ink);
+  --ink-2: var(--atlas-ink-2);
+  block-size: 100dvh;
+  background: var(--atlas-paper);
+  color: var(--atlas-ink);
+}
+
+.shell[data-atlas="true"] .rail {
+  border-block-end: 1px solid var(--atlas-line);
+}
+
+.shell[data-atlas="true"] .rail :focus-visible {
+  outline-color: var(--atlas-accent);
+}
+
+.shell[data-atlas="true"] .nav {
+  border-block-start: 1px solid var(--atlas-line);
+}
+
+.shell[data-atlas="true"] .main {
+  min-block-size: 0;
+  padding: 0 0 calc(4.3rem + env(safe-area-inset-bottom));
+}
+
+.shell[data-atlas="true"] .gate {
+  margin: var(--space-3);
+}
+
+@media (min-width: 60rem) {
+  .shell[data-atlas="true"] {
+    grid-template: auto minmax(0, 1fr) / 1fr;
+  }
+
+  .shell[data-atlas="true"] .rail {
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-5);
+    block-size: auto;
+    padding: var(--space-1) var(--space-4);
+  }
+
+  .shell[data-atlas="true"] .brand {
+    min-block-size: 3rem;
+    padding: 0;
+    font-family: var(--font-title);
+    font-size: var(--text-xl);
+  }
+
+  .shell[data-atlas="true"] .nav {
+    grid-auto-flow: column;
+    grid-auto-columns: auto;
+    border: 0;
+  }
+
+  .shell[data-atlas="true"] .place > svg {
+    display: none;
+  }
+
+  .shell[data-atlas="true"] .accountGroup {
+    flex-direction: row;
+    align-items: center;
+    margin: 0 0 0 auto;
+  }
+
+  .shell[data-atlas="true"] .rail > .account {
+    margin-inline-start: auto;
+  }
+
+  .shell[data-atlas="true"] .main {
+    padding: 0;
+  }
+}

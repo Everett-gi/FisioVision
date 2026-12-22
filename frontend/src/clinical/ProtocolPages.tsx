@@ -1,5 +1,4 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useParams } from '@tanstack/react-router'
 import { TriangleAlert } from 'lucide-react'
 import { useState } from 'react'
 import {
@@ -18,6 +17,7 @@ import {
   unwrap,
 } from '../api/client'
 import m from '../maps/Maps.module.css'
+import { Link, useParams } from '../nav'
 import { when } from '../quiz/words'
 import { Choice, NeedsAccount } from '../study/StudyPage'
 import { FormError, formCss } from '../ui/forms'
@@ -74,7 +74,7 @@ function ProtocolList() {
         {(protocols.data ?? []).map((p) => (
           <li key={p.id}>
             <h2>
-              <Link to="/protocolos/$protocolId" params={{ protocolId: p.id }}>
+              <Link to="/protocolos/:protocolId" params={{ protocolId: p.id }}>
                 {p.title}
               </Link>
             </h2>
@@ -109,7 +109,7 @@ export function ProtocolPage() {
 }
 
 function ProtocolLoader() {
-  const { protocolId } = useParams({ from: '/protocolos/$protocolId' })
+  const { protocolId } = useParams('/protocolos/:protocolId')
   const protocol = useQuery(protocolQuery(protocolId))
   if (protocol.isPending) return <Skeleton lines={8} label="Carregando o protocolo" />
   if (protocol.isError) {
@@ -302,7 +302,7 @@ function Exercise({ exercise, extras }: { exercise: ProtocolExercise; extras?: C
       {video && (
         <p>
           Vídeo:{' '}
-          <Link to="/videos/$videoId" params={{ videoId: video.id }}>
+          <Link to="/videos/:videoId" params={{ videoId: video.id }}>
             {video.title}
           </Link>
         </p>

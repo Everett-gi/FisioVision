@@ -37,8 +37,7 @@ As fontes cobrem anatomia e músculos. Não há material para questionários pro
 | Conteúdo errado publicado | média | alto | O banco recusa nome em português sem fonte, página e estado editorial | Feito na fase 3: nada vai ao ar sem você conferir com a página |
 | Direito autoral das fontes | alta | alto | Arquivos fora do git, direitos de cada fonte à vista no app | Autorização do docente das aulas |
 | Perda da chave do banco | baixa | total | Aviso em OPERATIONS e no `.env.example` | Guardar a chave em cofre, fora do servidor |
-| Espelho dos modelos 3D sair do ar | média | baixo | SHA-256 conferido, app funciona sem 3D, aceita espelho próprio | Hospedar cópia nossa |
-| 3D pesado em celular fraco | média | médio | Camadas sob demanda, renderização só quando algo muda | Medir em aparelho real |
+| 3D pesado em celular fraco | média | médio | Camadas sob demanda, versão leve dos modelos, renderização só quando algo muda | Medir em aparelho real |
 | Driver SQLite cifrado é um fork mantido por poucos | baixa | médio | Formato SQLCipher 4, que outras ferramentas abrem | Acompanhar versões pelo Dependabot |
 
 ## Ferramentas

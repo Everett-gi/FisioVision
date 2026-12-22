@@ -1,0 +1,15 @@
+{
+  "name": "fisiovision-anatomia",
+  "private": true,
+  "type": "module",
+  "description": "Gera o catálogo e os modelos 3D do laboratório. Só quem mantém o conteúdo precisa instalar.",
+  "scripts": {
+    "gerar": "node gerar-catalogo.mjs"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.4.1",
+    "@gltf-transform/extensions": "^4.4.1",
+    "@gltf-transform/functions": "^4.4.1",
+    "meshoptimizer": "^1.0.0"
+  }
+}

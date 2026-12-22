@@ -54,6 +54,13 @@ class EditorialFlowTest(private val mvc: MockMvc, private val json: JsonMapper, 
         assertThat(published["fields"]["origem"].asString()).startsWith("face anterior")
         assertThat(published["references"][0]["pageStart"].asInt()).isEqualTo(38)
         assertThat(published.toString()).doesNotContain("Admin")
+        val listed = {
+            newBrowser(mvc, json).get("/api/v1/content/fichas").body().filter {
+                it["conceptId"].asString() ==
+                    concept
+            }
+        }
+        assertThat(listed()).containsExactly(published)
 
         owner.post("$base/items/$id/revision")
         owner.put(
@@ -78,6 +85,7 @@ class EditorialFlowTest(private val mvc: MockMvc, private val json: JsonMapper, 
 
         assertThat(owner.post("$base/items/$id/archive").status).isEqualTo(204)
         assertThat(newBrowser(mvc, json).get("/api/v1/content/fichas/$concept").status).isEqualTo(404)
+        assertThat(listed()).isEmpty()
     }
 
     @Test

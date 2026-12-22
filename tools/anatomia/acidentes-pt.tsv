@@ -1,0 +1,597 @@
+# osso (id do conceito, sem "skeleton--")	nome em português	rótulo do modelo 3D (vazio: o modelo não marca o ponto)	número do termo na TA2
+# O número é o da Terminologia Anatomica (TA2), na lista aberta do Z-Anatomy (fonte `z-anatomy-ta2`). O nome é a tradução do projeto.
+# O ponto 3D vem do traço do rótulo dentro de skeleton.glb. Osso repetido (costela, vértebra, falange) tem rótulo em um só do grupo.
+3d-metacarpal-bone	Base do metacarpo	Metacarpal base	1266
+3d-metacarpal-bone	Corpo do metacarpo	Body of metacarpal bone	1267
+3d-metacarpal-bone	Cabeça do metacarpo	Head of metacarpal bone	1268
+3d-metacarpal-bone	Processo estiloide do metacarpo III	Styloid process of third metacarpal bone	1270
+atlas-c1	Massa lateral	Lateral mass	1039
+atlas-c1	Face articular superior do atlas	Superior articular surface of atlas	1040
+atlas-c1	Face articular inferior do atlas	Inferior articular surface of atlas	1041
+atlas-c1	Tubérculo do ligamento transverso	Transverse ligament tubercle	1042
+atlas-c1	Arco anterior do atlas	Anterior arch of atlas	1043
+atlas-c1	Faceta para o dente	Facet for dens	1044
+atlas-c1	Tubérculo anterior do atlas	Anterior tubercle of atlas	1045
+atlas-c1	Arco posterior do atlas	Posterior arch of atlas	1046
+atlas-c1	Sulco para a artéria vertebral	Groove for vertebral artery	1047
+atlas-c1	Canal para a artéria vertebral	Canal for vertebral artery	1048
+atlas-c1	Tubérculo posterior do atlas	Posterior tubercle of atlas	1049
+axis-c2	Dente do áxis	Dens axis	1051
+axis-c2	Ápice do dente do áxis	Apex of dens axis	1052
+axis-c2	Faceta articular anterior do dente do áxis	Anterior articular facet of dens axis	1053
+axis-c2	Faceta articular posterior do dente do áxis	Posterior articular facet of dens axis	1054
+body-of-sternum	Ângulo esternal	Sternal angle	1133
+body-of-sternum	Incisuras costais	Costal notches	1136
+calcaneus	Tuberosidade do calcâneo	Calcaneal tuberosity	1469
+calcaneus	Processo medial da tuberosidade do calcâneo	Medial process of calcaneal tuberosity	1470
+calcaneus	Processo lateral da tuberosidade do calcâneo	Lateral process of calcaneal tuberosity	1471
+calcaneus	Tubérculo do calcâneo	Calcaneal tubercle	1472
+calcaneus	Sustentáculo do tálus	Sustentaculum tali	1473
+calcaneus	Sulco do calcâneo	Calcaneal sulcus	1475
+calcaneus	Seio do tarso	Tarsal sinus	1476
+calcaneus	Face articular talar anterior		1477
+calcaneus	Face articular talar média		1478
+calcaneus	Face articular talar posterior		1479
+calcaneus	Sulco para o tendão do fibular longo no calcâneo		1480
+calcaneus	Tróclea fibular		1481
+calcaneus	Face articular para o cuboide	Articular surface for cuboid	1482
+calcaneus	Processo anterior do calcâneo	Anterior process of calcaneus	1483
+clavicle	Extremidade esternal	Sternal end	1169
+clavicle	Face articular esternal	Sternal articular surface	1170
+clavicle	Impressão para o ligamento costoclavicular	Impression for costoclavicular ligament	1171
+clavicle	Corpo da clavícula	Body of clavicle	1172
+clavicle	Sulco para o músculo subclávio	Groove for subclavius muscle	1173
+clavicle	Extremidade acromial	Acromial end	1174
+clavicle	Faceta acromial	Acromial facet	1175
+clavicle	Tuberosidade para o ligamento coracoclavicular	Tuberosity for coracoclavicular ligament	1176
+clavicle	Tubérculo conoide	Conoid tubercle	1177
+clavicle	Linha trapezóidea	Trapezoid line	1178
+coccyx	Base do cóccix	Base of coccyx	1093
+coccyx	Corno coccígeo	Coccygeal horn	1094
+coccyx	Ápice do cóccix	Apex of coccyx	1095
+cuboid-bone	Sulco para o tendão do fibular longo no cuboide	Groove for tendon of fibularis longus muscle of cuboid bone	1490
+cuboid-bone	Tuberosidade do cuboide	Tuberosity of cuboid	1491
+cuboid-bone	Processo calcâneo do cuboide		1492
+distal-phalanx-of-3d-finger	Tuberosidade da falange distal da mão	Tuberosity of distal phalanx of hand	1280
+distal-phalanx-of-third-finger-of-foot	Tuberosidade da falange distal do pé	Tuberosity of distal phalanx of foot	1513
+ethmoid-bone	Lâmina cribriforme		722
+ethmoid-bone	Crista galli		724
+ethmoid-bone	Lâmina perpendicular do etmoide		726
+ethmoid-bone	Labirinto etmoidal		727
+ethmoid-bone	Concha nasal superior		734
+ethmoid-bone	Concha nasal média		735
+ethmoid-bone	Processo uncinado do etmoide		737
+femur	Cabeça do fêmur	Head of femur	1361
+femur	Fóvea para o ligamento da cabeça do fêmur	Fovea for ligament of head of femur	1362
+femur	Colo do fêmur	Neck of femur	1363
+femur	Trocanter maior	Greater trochanter	1364
+femur	Fossa trocantérica	Trochanteric fossa	1365
+femur	Trocanter menor	Lesser trochanter	1366
+femur	Terceiro trocanter	Third trochanter	1367
+femur	Linha intertrocantérica	Intertrochanteric line	1368
+femur	Crista intertrocantérica	Intertrochanteric crest	1369
+femur	Tubérculo quadrado	Quadrate tubercle	1370
+femur	Corpo do fêmur	Body of femur	1371
+femur	Linha áspera	Linea aspera	1372
+femur	Lábio lateral da linha áspera	Lateral lip of linea aspera	1373
+femur	Lábio medial da linha áspera	Medial lip of linea aspera	1374
+femur	Linha pectínea	Pectineal line of femur	1375
+femur	Tuberosidade glútea	Gluteal tuberosity	1376
+femur	Face poplítea do fêmur	Popliteal surface of femur	1377
+femur	Linha supracondilar medial	Medial supracondylar line	1378
+femur	Linha supracondilar lateral	Lateral supracondylar line	1379
+femur	Côndilo medial do fêmur	Medial condyle of femur	1380
+femur	Epicôndilo medial do fêmur	Medial epicondyle of femur	1381
+femur	Tubérculo adutor	Adductor tubercle	1382
+femur	Côndilo lateral do fêmur	Lateral condyle of femur	1383
+femur	Epicôndilo lateral do fêmur	Lateral epicondyle of femur	1384
+femur	Sulco para o músculo poplíteo	Groove for popliteus muscle	1385
+femur	Face patelar do fêmur	Patellar surface of femur	1386
+femur	Fossa intercondilar	Intercondylar fossa	1387
+femur	Linha intercondilar	Intercondylar line	1388
+fibula	Cabeça da fíbula	Head of fibula	1428
+fibula	Faceta articular da cabeça da fíbula	Articular facet of head of fibula	1429
+fibula	Ápice da cabeça da fíbula	Apex of head of fibula	1430
+fibula	Colo da fíbula	Neck of fibula	1431
+fibula	Corpo da fíbula	Body of fibula	1432
+fibula	Face lateral da fíbula	Lateral surface of fibula	1433
+fibula	Borda anterior da fíbula	Anterior border of fibula	1434
+fibula	Face medial da fíbula	Medial surface of fibula	1435
+fibula	Face anteromedial da fíbula	Anteromedial surface of fibula	1436
+fibula	Crista interóssea da fíbula	Interosseous crest of fibula	1437
+fibula	Face posteromedial da fíbula	Posteromedial surface of fibula	1438
+fibula	Borda medial da fíbula	Medial border of fibula	1439
+fibula	Face posterior da fíbula	Posterior surface of fibula	1440
+fibula	Borda posterior da fíbula	Posterior border of fibula	1441
+fibula	Maléolo lateral	Lateral malleolus	1442
+fibula	Faceta articular do maléolo lateral	Articular facet of lateral malleolus	1443
+fibula	Fossa maleolar	Malleolar fossa	1444
+fibula	Sulco maleolar da fíbula	Malleolar groove of fibula	1445
+fifth-metatarsal-bone	Tuberosidade do metatarso V		1503
+first-metatarsal-bone	Tuberosidade do metatarso I		1501
+first-rib	Tubérculo do escaleno		1108
+first-rib	Sulco da artéria subclávia		1109
+first-rib	Sulco da veia subclávia		1110
+frontal-bone	Parte escamosa do osso frontal	Squamous part of frontal bone	521
+frontal-bone	Face externa da parte escamosa do osso frontal	External surface of squamous part of frontal bone	522
+frontal-bone	Eminência frontal	Frontal eminence	523
+frontal-bone	Arco superciliar	Superciliary arch	524
+frontal-bone	Glabela	Glabella	525
+frontal-bone	Parte frontal da margem orbital	Frontal part of orbital margin	526
+frontal-bone	Incisura supraorbital	Supra-orbital notch	528
+frontal-bone	Face temporal do osso frontal	Temporal surface of frontal bone	531
+frontal-bone	Margem parietal do osso frontal	Parietal margin of frontal bone	532
+frontal-bone	Linha temporal	Temporal line	533
+frontal-bone	Processo zigomático do osso frontal	Zygomatic process of frontal bone	534
+frontal-bone	Face interna da parte escamosa do osso frontal	Internal surface of squamous part of frontal bone	535
+frontal-bone	Crista frontal	Frontal crest	536
+frontal-bone	Forame cego do osso frontal	Foramen caecum of frontal bone	537
+frontal-bone	Parte nasal do osso frontal	Nasal part of frontal bone	538
+frontal-bone	Espinha nasal do osso frontal	Nasal spine of frontal bone	539
+frontal-bone	Margem nasal do osso frontal	Nasal margin of frontal bone	540
+frontal-bone	Parte orbital do osso frontal	Orbital part of frontal bone	541
+frontal-bone	Lâmina orbital do osso frontal	Orbital plate of frontal bone	542
+frontal-bone	Face orbital do osso frontal	Orbital surface of frontal bone	543
+frontal-bone	Espinha troclear	Trochlear spine	544
+frontal-bone	Fóvea troclear	Trochlear fovea	545
+frontal-bone	Fossa da glândula lacrimal	Fossa for lacrimal gland	546
+frontal-bone	Margem esfenoidal do osso frontal	Sphenoidal margin of frontal bone	547
+frontal-bone	Incisura etmoidal	Ethmoidal notch	548
+frontal-bone	Abertura do seio frontal	Opening of frontal sinus	550
+hamate-bone	Hâmulo do hamato	Hook of hamate bone	1260
+hip-bone	Acetábulo	Acetabulum	1308
+hip-bone	Margem acetabular	Acetabular margin	1309
+hip-bone	Fossa acetabular	Acetabular fossa	1310
+hip-bone	Incisura do acetábulo	Acetabular notch	1311
+hip-bone	Face semilunar	Lunate surface	1312
+hip-bone	Ramo isquiopúbico	Ischiopubic ramus	1313
+hip-bone	Forame obturado	Obturator foramen	1314
+hip-bone	Incisura isquiática maior	Greater sciatic notch	1315
+hip-bone	Forame isquiático maior	Greater sciatic foramen	1316
+hip-bone	Ílio	Ilium	1317
+hip-bone	Corpo do ílio	Body of ilium	1318
+hip-bone	Sulco supra-acetabular	Supra-acetabular groove	1319
+hip-bone	Linha arqueada do ílio	Arcuate line of ilium	1320
+hip-bone	Asa do ílio	Ala of ilium	1321
+hip-bone	Crista ilíaca	Iliac crest	1322
+hip-bone	Lábio externo da crista ilíaca	Outer lip of iliac crest	1323
+hip-bone	Tubérculo ilíaco	Iliac tubercle	1324
+hip-bone	Zona intermediária da crista ilíaca	Intermediate zone	1325
+hip-bone	Lábio interno da crista ilíaca	Inner lip of iliac crest	1326
+hip-bone	Espinha ilíaca anterossuperior	Anterior superior iliac spine	1327
+hip-bone	Espinha ilíaca anteroinferior	Anterior inferior iliac spine	1328
+hip-bone	Espinha ilíaca posterossuperior	Posterior superior iliac spine	1329
+hip-bone	Espinha ilíaca posteroinferior	Posterior inferior iliac spine	1330
+hip-bone	Fossa ilíaca	Iliac fossa	1331
+hip-bone	Face glútea do ílio	Gluteal surface of ilium	1332
+hip-bone	Linha glútea anterior	Anterior gluteal line	1333
+hip-bone	Linha glútea posterior	Posterior gluteal line	1334
+hip-bone	Linha glútea inferior	Inferior gluteal line	1335
+hip-bone	Face sacropélvica do ílio	Sacropelvic surface of ilium	1336
+hip-bone	Face auricular do ílio	Auricular surface of ilium	1337
+hip-bone	Tuberosidade ilíaca	Iliac tuberosity	1338
+hip-bone	Ísquio	Ischium	1339
+hip-bone	Corpo do ísquio	Body of ischium	1340
+hip-bone	Ramo do ísquio	Ramus of ischium	1341
+hip-bone	Tuberosidade isquiática	Ischial tuberosity	1342
+hip-bone	Espinha isquiática	Ischial spine	1343
+hip-bone	Incisura isquiática menor	Lesser sciatic notch	1344
+hip-bone	Forame isquiático menor	Lesser sciatic foramen	1345
+hip-bone	Púbis	Pubis	1346
+hip-bone	Corpo do púbis	Body of pubis	1347
+hip-bone	Tubérculo púbico	Pubic tubercle	1348
+hip-bone	Face sinfisial do púbis	Symphysial surface of pubis	1349
+hip-bone	Crista púbica	Pubic crest	1350
+hip-bone	Ramo superior do púbis	Superior pubic ramus	1351
+hip-bone	Eminência iliopúbica	Iliopubic eminence	1352
+hip-bone	Pécten do púbis	Pecten pubis	1353
+hip-bone	Crista obturatória	Obturator crest	1354
+hip-bone	Sulco obturatório	Obturator groove	1355
+hip-bone	Tubérculo obturatório anterior	Anterior obturator tubercle	1356
+hip-bone	Tubérculo obturatório posterior	Posterior obturator tubercle	1357
+hip-bone	Ramo inferior do púbis	Inferior pubic ramus	1358
+humerus	Cabeça do úmero	Head of humerus	1181
+humerus	Colo anatômico do úmero	Anatomical neck of humerus	1182
+humerus	Colo cirúrgico do úmero	Surgical neck of humerus	1183
+humerus	Tubérculo maior	Greater tubercle	1184
+humerus	Tubérculo menor	Lesser tubercle	1185
+humerus	Sulco intertubercular	Intertubercular sulcus	1186
+humerus	Crista do tubérculo maior	Crest of greater tubercle	1187
+humerus	Crista do tubérculo menor	Crest of lesser tubercle	1188
+humerus	Corpo do úmero	Body of humerus	1189
+humerus	Face anteromedial do úmero	Anteromedial surface of humerus	1190
+humerus	Borda anterior do úmero	Anterior border of humerus	1191
+humerus	Face anterolateral do úmero	Anterolateral surface of humerus	1192
+humerus	Tuberosidade do deltoide	Deltoid tuberosity	1193
+humerus	Borda lateral do úmero	Lateral border of humerus	1194
+humerus	Crista supracondilar lateral	Lateral supracondylar ridge	1195
+humerus	Face posterior do úmero	Posterior surface of humerus	1196
+humerus	Sulco radial	Radial groove	1197
+humerus	Borda medial do úmero	Medial border of humerus	1198
+humerus	Crista supracondilar medial	Medial supracondylar ridge	1199
+humerus	Côndilo do úmero	Condyle of humerus	1201
+humerus	Capítulo do úmero	Capitulum of humerus	1202
+humerus	Tróclea do úmero	Trochlea of humerus	1203
+humerus	Fossa do olécrano	Olecranon fossa	1204
+humerus	Fossa coronóidea	Coronoid fossa	1205
+humerus	Fossa radial	Radial fossa	1206
+humerus	Epicôndilo medial do úmero	Medial epicondyle of humerus	1207
+humerus	Sulco do nervo ulnar	Groove for ulnar nerve	1208
+humerus	Epicôndilo lateral do úmero	Lateral epicondyle of humerus	1209
+hyoid-bone	Corpo do osso hioide	Body of hyoid bone	877
+hyoid-bone	Corno menor do osso hioide	Lesser horn of hyoid bone	878
+hyoid-bone	Corno maior do osso hioide	Greater horn of hyoid bone	879
+incus	Corpo da bigorna	Body of incus	889
+incus	Faceta articular para o martelo	Articular facet for malleus	890
+incus	Ramo longo da bigorna	Long limb of incus	891
+incus	Processo lenticular da bigorna	Lenticular process of incus	892
+incus	Faceta articular para o estribo	Articular facet for stapes	893
+inferior-nasal-concha-bone	Processo lacrimal		741
+inferior-nasal-concha-bone	Processo maxilar da concha nasal inferior		742
+inferior-nasal-concha-bone	Processo etmoidal		743
+lacrimal-bone	Crista lacrimal posterior		745
+lacrimal-bone	Sulco lacrimal do osso lacrimal		746
+lacrimal-bone	Hâmulo lacrimal		747
+malleus	Cabo do martelo	Handle of malleus	882
+malleus	Cabeça do martelo	Head of malleus	883
+malleus	Faceta articular da cabeça do martelo	Articular facet of head of malleus	884
+malleus	Colo do martelo	Neck of malleus	885
+malleus	Processo lateral do martelo	Lateral process of malleus	886
+malleus	Processo anterior do martelo	Anterior process of malleus	887
+mandible	Corpo da mandíbula	Body of mandible	836
+mandible	Base da mandíbula	Base of mandible	837
+mandible	Sínfise da mandíbula	Mandibular symphysis	838
+mandible	Protuberância mentual	Mental protuberance	840
+mandible	Tubérculo mentual	Mental tubercle	841
+mandible	Espinha mental superior	Superior mental spine	842
+mandible	Espinha mental inferior	Inferior mental spine	843
+mandible	Forame mentual	Mental foramen	845
+mandible	Linha oblíqua da mandíbula	Oblique line	846
+mandible	Fossa digástrica	Digastric fossa	847
+mandible	Linha milo-hióidea	Mylohyoid line	848
+mandible	Fossa sublingual	Sublingual fossa	850
+mandible	Fossa submandibular		851
+mandible	Parte alveolar da mandíbula		852
+mandible	Fossa retromolar		859
+mandible	Ramo da mandíbula		860
+mandible	Ângulo da mandíbula		861
+mandible	Forame da mandíbula		865
+mandible	Língula da mandíbula		866
+mandible	Sulco milo-hióideo		868
+mandible	Processo coronoide da mandíbula		869
+mandible	Crista temporal		870
+mandible	Incisura da mandíbula		871
+mandible	Processo condilar da mandíbula		872
+mandible	Côndilo da mandíbula		873
+mandible	Colo da mandíbula		874
+mandible	Fóvea pterigóidea		875
+manubrium-of-sternum	Incisura clavicular	Clavicular notch	1131
+manubrium-of-sternum	Incisura jugular do esterno		1132
+maxilla	Corpo da maxila		757
+maxilla	Face orbital da maxila		758
+maxilla	Sulco infraorbital		760
+maxilla	Face anterior da maxila		762
+maxilla	Forame infraorbital		763
+maxilla	Fossa canina		764
+maxilla	Incisura nasal		765
+maxilla	Espinha nasal anterior		766
+maxilla	Face infratemporal da maxila		767
+maxilla	Tuberosidade da maxila		773
+maxilla	Face nasal da maxila		774
+maxilla	Processo frontal da maxila		781
+maxilla	Crista lacrimal anterior		782
+maxilla	Processo zigomático da maxila		785
+maxilla	Processo palatino da maxila		786
+maxilla	Processo alveolar da maxila		791
+maxilla	Forames incisivos		797
+nasal-bone	Sulco etmoidal		749
+navicular-bone	Tuberosidade do navicular	Tuberosity of navicular bone	1485
+occipital-bone	Forame magno	Foramen magnum	553
+occipital-bone	Parte basilar do osso occipital	Basilar part of occipital bone	554
+occipital-bone	Tubérculo faríngeo	Pharyngeal tubercle	555
+occipital-bone	Parte lateral do osso occipital	Lateral part of occipital bone	556
+occipital-bone	Côndilo occipital	Occipital condyle	557
+occipital-bone	Canal condilar	Condylar canal	558
+occipital-bone	Canal do nervo hipoglosso	Hypoglossal canal	559
+occipital-bone	Fossa condilar	Condylar fossa	560
+occipital-bone	Incisura jugular do osso occipital	Jugular notch of occipital bone	562
+occipital-bone	Processo jugular	Jugular process	563
+occipital-bone	Processo intrajugular do osso occipital	Intrajugular process of occipital bone	564
+occipital-bone	Parte escamosa do osso occipital	Squamous part of occipital bone	565
+occipital-bone	Borda mastóidea do osso occipital	Mastoid border of occipital bone	566
+occipital-bone	Protuberância occipital externa	External occipital protuberance	568
+occipital-bone	Crista occipital externa	External occipital crest	569
+occipital-bone	Linha nucal suprema	Supreme nuchal line	570
+occipital-bone	Linha nucal superior	Superior nuchal line	571
+occipital-bone	Linha nucal inferior	Inferior nuchal line	572
+occipital-bone	Plano occipital	Occipital plane	573
+occipital-bone	Eminência cruciforme	Cruciform eminence	574
+occipital-bone	Protuberância occipital interna	Internal occipital protuberance	575
+occipital-bone	Crista occipital interna	Internal occipital crest	576
+occipital-bone	Sulco do seio transverso	Groove for transverse sinus	577
+occipital-bone	Sulco do seio occipital	Groove for occipital sinus	578
+occipital-bone	Sulco do seio marginal	Groove for marginal sinus	579
+occipital-bone	Fossa cerebral	Cerebral fossa	581
+occipital-bone	Fossa cerebelar	Cerebellar fossa	582
+occipital-bone	Fossa vermiana	Vermian fossa	583
+palatine-bone	Lâmina perpendicular do osso palatino		799
+palatine-bone	Processo piramidal		804
+palatine-bone	Lâmina horizontal do osso palatino		811
+palatine-bone	Espinha nasal posterior		815
+parietal-bone	Face interna do osso parietal	Internal surface of parietal bone	505
+parietal-bone	Sulco para a artéria meníngea média	Groove for middle meningeal artery	506
+parietal-bone	Face externa do osso parietal	External surface of parietal bone	507
+parietal-bone	Linha temporal superior	Superior temporal line	508
+parietal-bone	Linha temporal inferior	Inferior temporal line	509
+parietal-bone	Eminência parietal	Parietal eminence	510
+parietal-bone	Borda occipital do osso parietal	Occipital border of parietal bone	511
+parietal-bone	Borda escamosa do osso parietal	Squamosal border of parietal bone	512
+parietal-bone	Borda sagital do osso parietal	Sagittal border of parietal bone	513
+parietal-bone	Borda frontal do osso parietal	Frontal border of parietal bone	514
+parietal-bone	Ângulo frontal do osso parietal	Frontal angle of parietal bone	515
+parietal-bone	Ângulo occipital do osso parietal	Occipital angle of parietal bone	516
+parietal-bone	Ângulo esfenoidal do osso parietal	Sphenoidal angle of parietal bone	517
+parietal-bone	Ângulo mastóideo do osso parietal	Mastoid angle of parietal bone	518
+parietal-bone	Forame parietal	Parietal foramen	519
+patella	Base da patela		1391
+patella	Ápice da patela		1392
+patella	Face articular da patela		1393
+patella	Face anterior da patela		1394
+proximal-phalanx-of-3rd-finger	Base da falange da mão	Base of phalanx of hand	1273
+proximal-phalanx-of-3rd-finger	Corpo da falange da mão	Body of phalanx of hand	1274
+proximal-phalanx-of-3rd-finger	Cabeça da falange da mão	Head of phalanx of hand	1275
+proximal-phalanx-of-3rd-finger	Tróclea da falange da mão	Trochlea of phalanx of hand	1276
+proximal-phalanx-of-third-finger-of-foot	Base da falange do pé	Base of phalanx of foot	1506
+proximal-phalanx-of-third-finger-of-foot	Corpo da falange do pé	Body of phalanx of foot	1507
+proximal-phalanx-of-third-finger-of-foot	Cabeça da falange do pé	Head of phalanx of foot	1508
+proximal-phalanx-of-third-finger-of-foot	Tróclea da falange do pé	Trochlea of phalanx of foot	1509
+radius	Cabeça do rádio	Head of radius	1211
+radius	Faceta articular da cabeça do rádio	Articular facet of head of radius	1212
+radius	Circunferência articular da cabeça do rádio	Articular circumference of head of radius	1213
+radius	Colo do rádio	Neck of radius	1214
+radius	Corpo do rádio	Body of radius	1215
+radius	Tuberosidade do rádio	Radial tuberosity	1216
+radius	Face anterior do rádio	Anterior surface of radius	1217
+radius	Borda interóssea do rádio	Interosseous border of radius	1218
+radius	Face posterior do rádio	Posterior surface of radius	1219
+radius	Borda posterior do rádio	Posterior border of radius	1220
+radius	Face lateral do rádio	Lateral surface of radius	1221
+radius	Tuberosidade para o pronador	Pronator tuberosity	1222
+radius	Borda anterior do rádio	Anterior border of radius	1223
+radius	Crista supraestilóidea	Suprastyloid crest	1224
+radius	Processo estiloide do rádio	Radial styloid process	1225
+radius	Tubérculo dorsal do rádio	Dorsal radial tubercle	1226
+radius	Sulcos para os tendões dos extensores	Grooves for extensor tendons	1227
+radius	Incisura ulnar	Ulnar notch	1228
+radius	Face articular carpal do rádio	Carpal articular surface	1229
+sacrum	Base do sacro	Base of sacrum	1072
+sacrum	Promontório	Promontory	1073
+sacrum	Asa do sacro	Ala of sacrum	1074
+sacrum	Processo articular superior do sacro	Superior articular process of sacrum	1075
+sacrum	Parte lateral do sacro	Lateral part of sacrum	1076
+sacrum	Face auricular do sacro	Auricular surface of sacrum	1077
+sacrum	Tuberosidade do sacro	Sacral tuberosity	1078
+sacrum	Face pélvica do sacro	Pelvic surface of sacrum	1079
+sacrum	Cristas transversas	Transverse ridges	1080
+sacrum	Forames intervertebrais	Intervertebral foramina	1081
+sacrum	Forames sacrais anteriores	Anterior sacral foramina	1082
+sacrum	Face dorsal do sacro	Dorsal surface of sacrum	1083
+sacrum	Crista sacral mediana	Median sacral crest	1084
+sacrum	Forames sacrais posteriores	Posterior sacral foramina	1085
+sacrum	Crista sacral intermediária	Intermediate sacral crest	1086
+sacrum	Crista sacral lateral	Lateral sacral crest	1087
+sacrum	Corno sacral	Sacral horn	1088
+sacrum	Canal sacral	Sacral canal	1089
+sacrum	Hiato sacral	Sacral hiatus	1090
+sacrum	Ápice do sacro	Apex of sacrum	1091
+scaphoid-bone	Tubérculo do escafoide	Tubercle of scaphoid bone	1251
+scapula	Face costal da escápula	Costal surface of scapula	1144
+scapula	Fossa subescapular	Subscapular fossa	1145
+scapula	Face posterior da escápula	Posterior surface of scapula	1146
+scapula	Espinha da escápula	Spine of scapula	1147
+scapula	Tubérculo do deltoide	Deltoid tubercle	1148
+scapula	Incisura espinoglenoidal	Spinoglenoid notch	1149
+scapula	Fossa supraespinal	Supraspinous fossa	1150
+scapula	Fossa infraespinal	Infraspinous fossa	1151
+scapula	Acrômio	Acromion	1152
+scapula	Faceta clavicular	Clavicular facet	1153
+scapula	Ângulo acromial	Acromial angle	1154
+scapula	Borda medial da escápula	Medial border of scapula	1155
+scapula	Ângulo superior da escápula	Superior angle of scapula	1156
+scapula	Borda superior da escápula	Superior border of scapula	1157
+scapula	Incisura da escápula	Scapular notch	1158
+scapula	Processo coracoide	Coracoid process	1159
+scapula	Ângulo lateral da escápula	Lateral angle of scapula	1160
+scapula	Processo glenoidal da escápula	Glenoid process of scapula	1161
+scapula	Cavidade glenoidal	Glenoid fossa	1162
+scapula	Tubérculo supraglenoidal	Supraglenoid tubercle	1163
+scapula	Tubérculo infraglenoidal	Infraglenoid tubercle	1164
+scapula	Colo da escápula	Neck of scapula	1165
+scapula	Borda lateral da escápula	Lateral border of scapula	1166
+scapula	Ângulo inferior da escápula	Inferior angle of scapula	1167
+second-rib	Tuberosidade para o serrátil anterior		1112
+sixth-rib	Cabeça da costela	Head of rib	1119
+sixth-rib	Facetas articulares da cabeça da costela	Articular facets of head of rib	1120
+sixth-rib	Crista da cabeça da costela	Crest of head of rib	1121
+sixth-rib	Colo da costela	Neck of rib	1122
+sixth-rib	Crista do colo da costela	Crest of neck of rib	1123
+sixth-rib	Corpo da costela	Body of rib	1124
+sixth-rib	Tubérculo da costela	Tubercle of rib	1125
+sixth-rib	Faceta articular do tubérculo da costela	Articular facet of tubercle of rib	1126
+sixth-rib	Ângulo da costela	Angle of rib	1127
+sixth-rib	Sulco costal	Costal groove	1128
+sphenoid-bone	Corpo do esfenoide	Body of sphenoid bone	585
+sphenoid-bone	Jugo esfenoidal	Sphenoidal yoke	586
+sphenoid-bone	Limbo do esfenoide	Limbus of sphenoid	587
+sphenoid-bone	Sulco quiasmático	Chiasmatic sulcus	588
+sphenoid-bone	Sela turca	Sella turcica	589
+sphenoid-bone	Tubérculo da sela	Tuberculum sellae	590
+sphenoid-bone	Processo clinoide médio	Middle clinoid process	591
+sphenoid-bone	Fossa hipofisial	Hypophysial fossa	592
+sphenoid-bone	Dorso da sela	Dorsum sellae	594
+sphenoid-bone	Processo clinoide posterior	Posterior clinoid process	595
+sphenoid-bone	Sulco carotídeo	Carotid sulcus	596
+sphenoid-bone	Língula esfenoidal	Sphenoidal lingula	597
+sphenoid-bone	Crista esfenoidal	Sphenoidal crest	598
+sphenoid-bone	Asa menor	Lesser wing	604
+sphenoid-bone	Canal óptico	Optic canal	605
+sphenoid-bone	Processo clinoide anterior	Anterior clinoid process	607
+sphenoid-bone	Asa maior	Greater wing	610
+sphenoid-bone	Face cerebral da asa maior	Cerebral surface of greater wing	611
+sphenoid-bone	Face temporal da asa maior	Temporal surface of greater wing	612
+sphenoid-bone	Face infratemporal da asa maior	Infratemporal surface of greater wing	613
+sphenoid-bone	Face maxilar da asa maior	Maxillary surface of greater wing	615
+sphenoid-bone	Face orbital da asa maior	Orbital surface of greater wing	616
+sphenoid-bone	Margem zigomática da asa maior	Zygomatic margin of greater wing	617
+sphenoid-bone	Margem frontal da asa maior	Frontal margin of greater wing	618
+sphenoid-bone	Margem parietal da asa maior	Parietal margin of greater wing	619
+sphenoid-bone	Margem escamosa da asa maior	Squamosal margin of greater wing	620
+sphenoid-bone	Forame redondo	Foramen rotundum	621
+sphenoid-bone	Forame oval	Foramen ovale	622
+sphenoid-bone	Forame espinhoso	Foramen spinosum	624
+sphenoid-bone	Espinha do esfenoide	Spine of sphenoid bone	626
+sphenoid-bone	Sulco da tuba auditiva	Sulcus of auditory tube	627
+sphenoid-bone	Processo pterigoide	Pterygoid process	628
+sphenoid-bone	Lâmina lateral do processo pterigoide	Lateral pterygoid plate	629
+sphenoid-bone	Lâmina medial do processo pterigoide	Medial pterygoid plate	630
+sphenoid-bone	Incisura pterigóidea	Pterygoid notch	631
+sphenoid-bone	Fossa pterigóidea	Pterygoid fossa	632
+sphenoid-bone	Fossa escafóidea	Scaphoid fossa	633
+sphenoid-bone	Processo vaginal do esfenoide	Vaginal process of sphenoid bone	634
+sphenoid-bone	Hâmulo pterigóideo	Pterygoid hamulus	637
+sphenoid-bone	Sulco do hâmulo pterigóideo	Groove of the pterygoid hamulus	638
+sphenoid-bone	Canal pterigóideo	Pterygoid canal	639
+sphenoid-bone	Processo pterigoespinhoso	Pterygospinous process	640
+stapes	Faceta articular da cabeça do estribo	Articular facet of head of stapes	897
+stapes	Ramo anterior do estribo	Anterior limb of stapes	898
+stapes	Ramo posterior do estribo	Posterior limb of stapes	899
+stapes	Base do estribo	Base of stapes	900
+talus	Cabeça do tálus	Head of talus	1449
+talus	Face articular para o navicular	Navicular articular surface	1450
+talus	Faceta anterior para o calcâneo		1453
+talus	Colo do tálus	Neck of talus	1454
+talus	Faceta média para o calcâneo	Middle facet for calcaneus	1455
+talus	Sulco do tálus	Talar sulcus	1456
+talus	Corpo do tálus	Body of talus	1457
+talus	Tróclea do tálus	Trochlea of talus	1458
+talus	Faceta superior do tálus	Superior facet of talus	1459
+talus	Faceta maleolar lateral	Lateral malleolar facet	1460
+talus	Processo lateral do tálus	Lateral process of talus	1461
+talus	Faceta maleolar medial	Medial malleolar facet	1462
+talus	Processo posterior do tálus	Posterior process of talus	1463
+talus	Sulco para o tendão do flexor longo do hálux no tálus	Groove for flexor hallucis longus of talus	1464
+talus	Tubérculo lateral do tálus	Lateral tubercle	1465
+talus	Tubérculo medial do tálus	Medial tubercle	1466
+talus	Faceta posterior para o calcâneo	Posterior calcaneal articular facet	1467
+temporal-bone	Parte petrosa do osso temporal	Petrous part of temporal bone	642
+temporal-bone	Margem occipital do osso temporal	Occipital margin of temporal bone	643
+temporal-bone	Processo mastoide	Mastoid process	644
+temporal-bone	Incisura mastóidea	Mastoid notch	647
+temporal-bone	Forame mastóideo		649
+temporal-bone	Ápice da parte petrosa	Apex of petrous part	650
+temporal-bone	Abertura externa do canal carotídeo		652
+temporal-bone	Face anterior da parte petrosa	Anterior surface of petrous part	659
+temporal-bone	Tegme timpânico	Tegmen tympani	660
+temporal-bone	Eminência arqueada	Arcuate eminence	661
+temporal-bone	Face posterior da parte petrosa	Posterior surface of petrous part	669
+temporal-bone	Meato acústico interno		671
+temporal-bone	Fossa jugular		678
+temporal-bone	Processo estiloide do osso temporal	Styloid process of temporal bone	683
+temporal-bone	Forame estilomastóideo		684
+temporal-bone	Parte timpânica do osso temporal	Tympanic part of temporal bone	693
+temporal-bone	Meato acústico externo		696
+temporal-bone	Parte escamosa do osso temporal	Squamous part of temporal bone	702
+temporal-bone	Borda parietal do osso temporal		703
+temporal-bone	Processo zigomático do osso temporal		708
+temporal-bone	Crista supramastóidea		709
+temporal-bone	Fossa mandibular		712
+temporal-bone	Tubérculo articular do osso temporal		714
+third-metatarsal-bone	Base do metatarso	Base of metatarsal bone	1497
+third-metatarsal-bone	Corpo do metatarso	Body of metatarsal bone	1498
+third-metatarsal-bone	Cabeça do metatarso	Head of metatarsal bone	1499
+tibia	Platô tibial	Tibial plateau	1398
+tibia	Faces articulares superiores da tíbia	Superior articular surfaces of tibia	1399
+tibia	Face articular do côndilo medial da tíbia	Articular surface of medial condyle	1400
+tibia	Face articular superior do côndilo lateral da tíbia	Superior articular surface of lateral condyle	1401
+tibia	Área intercondilar	Intercondylar area	1402
+tibia	Área intercondilar anterior	Anterior intercondylar area	1403
+tibia	Área intercondilar posterior	Posterior intercondylar area	1404
+tibia	Eminência intercondilar	Intercondylar eminence	1405
+tibia	Tubérculo intercondilar medial	Medial intercondylar tubercle	1406
+tibia	Tubérculo intercondilar lateral	Lateral intercondylar tubercle	1407
+tibia	Côndilo medial da tíbia	Medial condyle of tibia	1408
+tibia	Côndilo lateral da tíbia	Lateral condyle of tibia	1409
+tibia	Faceta articular fibular da tíbia	Fibular articular facet	1410
+tibia	Tubérculo do trato iliotibial	Tubercle of iliotibial tract	1411
+tibia	Corpo da tíbia	Body of tibia	1412
+tibia	Tuberosidade da tíbia	Tibial tuberosity	1413
+tibia	Face medial da tíbia	Medial surface of tibia	1414
+tibia	Borda medial da tíbia	Medial border of tibia	1415
+tibia	Face posterior da tíbia	Posterior surface of tibia	1416
+tibia	Linha para o músculo sóleo	Soleal line	1417
+tibia	Borda interóssea da tíbia	Interosseous border of tibia	1418
+tibia	Face lateral da tíbia	Lateral surface of tibia	1419
+tibia	Borda anterior da tíbia	Anterior border of tibia	1420
+tibia	Maléolo medial	Medial malleolus	1421
+tibia	Sulco maleolar da tíbia	Malleolar groove of tibia	1422
+tibia	Faceta articular do maléolo medial	Articular facet of medial malleolus	1423
+tibia	Maléolo posterior	Posterior malleolus	1424
+tibia	Incisura fibular	Fibular notch	1425
+tibia	Face articular inferior da tíbia	Inferior articular surface of tibia	1426
+trapezium-bone	Tubérculo do trapézio	Tubercle of trapezium bone	1256
+ulna	Olécrano	Olecranon	1231
+ulna	Processo coronoide da ulna	Coronoid process of ulna	1232
+ulna	Tuberosidade da ulna	Tuberosity of ulna	1233
+ulna	Incisura radial	Radial notch	1234
+ulna	Incisura troclear	Trochlear notch	1235
+ulna	Tubérculo sublime	Sublime tubercle	1236
+ulna	Corpo da ulna	Body of ulna	1237
+ulna	Crista do supinador	Supinator crest	1238
+ulna	Borda interóssea da ulna	Interosseous border of ulna	1240
+ulna	Face posterior da ulna	Posterior surface of ulna	1241
+ulna	Borda posterior da ulna	Posterior border of ulna	1242
+ulna	Face medial da ulna	Medial surface of ulna	1243
+ulna	Borda anterior da ulna	Anterior border of ulna	1244
+ulna	Cabeça da ulna	Head of ulna	1245
+ulna	Circunferência articular da cabeça da ulna	Articular circumference of head of ulna	1246
+ulna	Processo estiloide da ulna	Ulnar styloid process	1247
+vertebra-c4	Processo uncinado da vértebra cervical	Uncinate process of cervical vertebra	1033
+vertebra-c4	Forame transversário	Foramen transversarium	1034
+vertebra-c4	Tubérculo anterior do processo transverso	Anterior tubercle of transverse process	1035
+vertebra-c4	Tubérculo posterior do processo transverso	Posterior tubercle of transverse process	1036
+vertebra-c4	Sulco do nervo espinal	Groove for spinal nerve	1037
+vertebra-c6	Tubérculo carotídeo		1056
+vertebra-l3	Corpo vertebral	Vertebral body	1012
+vertebra-l3	Face intervertebral	Intervertebral surface	1013
+vertebra-l3	Epífise anular	Annular epiphysis	1014
+vertebra-l3	Arco vertebral	Vertebral arch	1015
+vertebra-l3	Pedículo do arco vertebral	Pedicle of vertebral arch	1016
+vertebra-l3	Lâmina do arco vertebral	Lamina of vertebral arch	1017
+vertebra-l3	Parte interarticular do arco vertebral	Pars interarticularis of vertebral arch	1018
+vertebra-l3	Forame intervertebral	Intervertebral foramen	1019
+vertebra-l3	Incisura vertebral superior	Superior vertebral notch	1020
+vertebra-l3	Incisura vertebral inferior	Inferior vertebral notch	1021
+vertebra-l3	Forame vertebral	Vertebral foramen	1022
+vertebra-l3	Processo espinhoso	Spinous process	1023
+vertebra-l3	Processo transverso	Transverse process	1024
+vertebra-l3	Parte lateral do processo transverso	Lateral part of transverse process	1025
+vertebra-l3	Parte costal do processo transverso	Costal part of transverse process	1026
+vertebra-l3	Processo articular superior da vértebra	Superior articular process of vertebra	1027
+vertebra-l3	Faceta articular superior da vértebra	Superior articular facet of vertebra	1028
+vertebra-l3	Faceta articular inferior da vértebra	Inferior articular facet of vertebra	1030
+vertebra-l3	Processo acessório		1069
+vertebra-l3	Processo mamilar		1070
+vertebra-t1	Processo uncinado da primeira vértebra torácica	Uncinate process of first thoracic vertebra	1064
+vertebra-t8	Faceta costal superior	Superior costal facet	1060
+vertebra-t8	Faceta costal inferior	Inferior costal facet	1061
+vertebra-t8	Faceta costal do processo transverso	Transverse costal facet	1062
+vomer	Asa do vômer		752
+vomer	Sulco do vômer		753
+vomer	Crista coanal do vômer		754
+zygomatic-bone	Face lateral do osso zigomático		820
+zygomatic-bone	Face temporal do osso zigomático		821
+zygomatic-bone	Face orbital do osso zigomático		822
+zygomatic-bone	Processo temporal do osso zigomático		823
+zygomatic-bone	Processo frontal do osso zigomático		824
+zygomatic-bone	Forame zigomaticofacial		828
+zygomatic-bone	Forame zigomaticotemporal		829

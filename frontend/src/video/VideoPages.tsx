@@ -1,5 +1,4 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useParams } from '@tanstack/react-router'
 import { Box, Captions, Star, Trash2 } from 'lucide-react'
 import { type FormEvent, useEffect, useMemo, useRef, useState } from 'react'
 import {
@@ -13,6 +12,7 @@ import {
   videosQuery,
 } from '../api/client'
 import { normalize } from '../lab/anatomy'
+import { Link, useParams } from '../nav'
 import { Choice, NeedsAccount } from '../study/StudyPage'
 import { FormError, formCss } from '../ui/forms'
 import { Notice, Place, Skeleton } from '../ui/parts'
@@ -76,7 +76,7 @@ function VideoList() {
         {shown.map((v) => (
           <li key={v.id}>
             <h2>
-              <Link to="/videos/$videoId" params={{ videoId: v.id }}>
+              <Link to="/videos/:videoId" params={{ videoId: v.id }}>
                 {v.title}
               </Link>
             </h2>
@@ -115,7 +115,7 @@ export function VideoPage() {
 }
 
 function Player() {
-  const { videoId } = useParams({ from: '/videos/$videoId' })
+  const { videoId } = useParams('/videos/:videoId')
   const video = useQuery(videoQuery(videoId))
   if (video.isPending) return <Skeleton lines={8} label="Carregando o vídeo" />
   if (video.isError) {

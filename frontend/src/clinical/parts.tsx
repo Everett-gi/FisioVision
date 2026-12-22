@@ -1,5 +1,4 @@
 import { useMutation, useQuery } from '@tanstack/react-query'
-import { Link, useNavigate } from '@tanstack/react-router'
 import { Box, ShieldCheck, TriangleAlert } from 'lucide-react'
 import {
   api,
@@ -11,6 +10,7 @@ import {
   type ReviewSeal,
   unwrap,
 } from '../api/client'
+import { Link, useNavigate } from '../nav'
 import { FormError, formCss } from '../ui/forms'
 import { Citation, ConceptName, Place } from '../ui/parts'
 import css from './Clinical.module.css'
@@ -141,7 +141,7 @@ export function Related({ extras }: { extras: ClinicalExtras }) {
         }),
       ),
     onSuccess: (attempt) =>
-      navigate({ to: '/questoes/tentativa/$attemptId', params: { attemptId: attempt.id } }),
+      navigate({ to: '/questoes/tentativa/:attemptId', params: { attemptId: attempt.id } }),
   })
   const { questionIds, diagrams, cases, protocols } = extras
   if (questionIds.length + diagrams.length + cases.length + protocols.length === 0) return null
@@ -152,7 +152,7 @@ export function Related({ extras }: { extras: ClinicalExtras }) {
         {cases.map((c) => (
           <li key={c.id}>
             Caso:{' '}
-            <Link to="/casos/$caseId" params={{ caseId: c.id }}>
+            <Link to="/casos/:caseId" params={{ caseId: c.id }}>
               {c.title}
             </Link>
           </li>
@@ -160,7 +160,7 @@ export function Related({ extras }: { extras: ClinicalExtras }) {
         {protocols.map((p) => (
           <li key={p.id}>
             Protocolo:{' '}
-            <Link to="/protocolos/$protocolId" params={{ protocolId: p.id }}>
+            <Link to="/protocolos/:protocolId" params={{ protocolId: p.id }}>
               {p.title}
             </Link>
           </li>
@@ -168,7 +168,7 @@ export function Related({ extras }: { extras: ClinicalExtras }) {
         {diagrams.map((d) => (
           <li key={d.id}>
             Mapa:{' '}
-            <Link to="/mapas/$diagramId" params={{ diagramId: d.id }}>
+            <Link to="/mapas/:diagramId" params={{ diagramId: d.id }}>
               {d.title}
             </Link>
           </li>

@@ -8,7 +8,6 @@ import org.junit.jupiter.api.Test
 import org.springframework.boot.DefaultApplicationArguments
 import org.springframework.test.web.servlet.MockMvc
 import org.springframework.test.web.servlet.get
-import java.nio.file.Files
 
 class AnatomyApiTest(
     private val mvc: MockMvc,
@@ -25,10 +24,53 @@ class AnatomyApiTest(
         assertThat(pectoral.portugueseName.state).isEqualTo(EditorialState.EM_REVISAO)
     }
 
+    /** Sem região, o filtro do laboratório esconde a estrutura: foi assim que as articulações sumiram. */
     @Test
-    fun `todo osso do modelo pertence a uma região`() {
-        val bones = queries.catalog().concepts.filter { c -> c.structures.any { it.modelId == "skeleton" } }
-        assertThat(bones).hasSizeGreaterThan(150).allMatch { it.regionId != null }
+    fun `toda estrutura do modelo pertence a uma região`() {
+        val concepts = queries.catalog().concepts
+        assertThat(concepts).hasSizeGreaterThan(1700).allMatch { it.regionId != null && it.areas.isNotEmpty() }
+        listOf("esqueletico", "muscular", "articular", "nervoso", "cardiovascular").forEach { system ->
+            val regions = concepts.filter { c -> c.structures.any { it.modelId == system } }.map { it.regionId }
+            assertThat(regions.toSet()).`as`(system).hasSize(4)
+        }
+    }
+
+    @Test
+    fun `ligamento em partes é um conceito só e atende pelo outro nome`() {
+        val tibial = queries.catalog().concepts.single { it.portugueseName?.name == "Ligamento colateral tibial" }
+        assertThat(tibial.structures).hasSize(4) // superficial e profunda, dois lados
+        assertThat(tibial.otherNames).containsExactly("Ligamento colateral medial")
+        assertThat(tibial.regionId).isEqualTo("membros-inferiores")
+    }
+
+    @Test
+    fun `osso traz os acidentes com fonte, e o ponto só quando o modelo marca`() {
+        val concepts = queries.catalog().concepts.associateBy { it.id }
+        val trochanter = concepts.getValue("skeleton--femur").landmarks.single { it.name == "Trocanter maior" }
+        assertThat(trochanter.sourceId).isEqualTo("z-anatomy-ta2")
+        assertThat(trochanter.page).isEqualTo(1364)
+        assertThat(trochanter.at).isNotNull()
+        assertThat(trochanter.view).isNotNull()
+
+        val patella = concepts.getValue("skeleton--patella").landmarks
+        assertThat(patella.map { it.name }).contains("Ápice da patela")
+        assertThat(patella).allMatch { it.at == null && it.view == null }
+    }
+
+    @Test
+    fun `o que saiu do catálogo some do laboratório e o conceito fica no banco`() {
+        db.execute("insert into anatomy_concept (id, name_en) values ('joints--antigo', 'Old')")
+        db.execute(
+            "insert into anatomy_structure (id, concept_id, model_id, node_name, side) " +
+                "values ('joints--antigo', 'joints--antigo', 'articular', 'Old', 'MEDIANO')",
+        )
+        try {
+            importer.run(DefaultApplicationArguments())
+            assertThat(queries.catalog().concepts).noneMatch { it.id == "joints--antigo" }
+            assertThat(db.fetchValue("select count(*) from anatomy_concept where id = 'joints--antigo'")).isEqualTo(1)
+        } finally {
+            db.execute("delete from anatomy_concept where id = 'joints--antigo'")
+        }
     }
 
     @Test
@@ -60,26 +102,39 @@ class AnatomyApiTest(
     }
 
     @Test
-    fun `modelo só é servido na versão atual e some sem derrubar o catálogo`() {
-        val model = queries.catalog().models.first { it.id == "skeleton" }
-        val url = "/api/v1/anatomy/models/skeleton/${model.version}.glb"
-        assertThat(model.available).isFalse()
-        mvc.get(url).andExpect {
-            status { isNotFound() }
-            jsonPath("$.code") { value("MODELO_INDISPONIVEL") }
-        }
+    fun `todo sistema tem o arquivo dele, normal e leve, e só na versão atual`() {
+        val catalog = queries.catalog()
+        val systems = catalog.concepts.flatMap { c -> c.structures.map { it.modelId } }.toSet()
+        assertThat(catalog.models.map { it.id }).containsAll(systems)
+        assertThat(catalog.models).allMatch { it.available && it.light!!.byteSize < it.byteSize }
 
-        val file = Files.createDirectories(workDir.resolve("media/anatomia")).resolve("skeleton.glb")
-        Files.writeString(file, "glTF")
-        try {
-            mvc.get(url).andExpect {
+        val bones = catalog.models.single { it.id == "esqueletico" }
+        listOf(
+            bones.version to bones.byteSize,
+            bones.light!!.version to bones.light.byteSize,
+        ).forEach { (version, size) ->
+            val response = mvc.get("/api/v1/anatomy/models/esqueletico/$version.glb").andExpect {
                 status { isOk() }
                 header { string("Cache-Control", "max-age=31536000, public, immutable") }
                 content { contentType("model/gltf-binary") }
-            }
-            mvc.get("/api/v1/anatomy/models/skeleton/000000000000.glb").andExpect { status { isNotFound() } }
-        } finally {
-            Files.delete(file)
+            }.andReturn().response
+            assertThat(response.contentAsByteArray).hasSize(size)
         }
+        mvc.get("/api/v1/anatomy/models/esqueletico/000000000000.glb").andExpect {
+            status { isNotFound() }
+            jsonPath("$.code") { value("MODELO_INDISPONIVEL") }
+        }
+    }
+
+    @Test
+    fun `músculo sabe em que ossos se prende, e a peça de outra fonte diz de onde veio`() {
+        val catalog = queries.catalog()
+        val deltoid = catalog.attachments.filter { it.muscleId == "muscles--deltoide" }.map { it.boneId }.toSet()
+        assertThat(deltoid).containsExactlyInAnyOrder("skeleton--clavicle", "skeleton--scapula", "skeleton--humerus")
+        assertThat(
+            catalog.concepts.single {
+                it.id == "atlas--utero"
+            }.modelSourceId,
+        ).isEqualTo("atlas-anatomico-modelos")
     }
 }

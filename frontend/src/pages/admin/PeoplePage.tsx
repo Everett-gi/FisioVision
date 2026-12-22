@@ -1,7 +1,7 @@
 import { useInfiniteQuery, useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link } from '@tanstack/react-router'
 import { useDeferredValue, useEffect, useState } from 'react'
 import { type AuditPage, api, meQuery, type UserPage, type UserRow, unwrap } from '../../api/client'
+import { Link } from '../../nav'
 import { formCss as css, FormError } from '../../ui/forms'
 import { Notice, Skeleton } from '../../ui/parts'
 import { AdminNav } from './AdminNav'

@@ -22,11 +22,11 @@ Estados: rascunho, em revisão, aprovado, publicado, arquivado.
 
 ## Como os nomes em português foram obtidos
 
-A lista em `tools/anatomia/termos-pt.tsv` traz a tradução do projeto para cada estrutura do modelo e o número do termo na Terminologia Anatomica (TA2). O número foi conferido na lista aberta do Z-Anatomy, que traz o termo em latim, inglês e português. No app, a citação aparece como "item 2464", não como página.
+As listas `tools/anatomia/*-pt.tsv` trazem a tradução do projeto para cada estrutura e cada acidente ósseo, e o número do termo na Terminologia Anatomica (TA2). O número foi conferido na lista aberta do Z-Anatomy, que traz o termo em latim, inglês e português. No app, a citação aparece como "item 2464", não como página.
 
-Resultado: 161 conceitos com citação e 562 sem, que mostram o nome em latim.
+Resultado: 1.740 conceitos com citação e 90 sem, que mostram o nome em latim. Dos 594 acidentes ósseos, 498 têm ponto no modelo; os outros aparecem só como nome.
 
-A citação garante qual é a estrutura. A grafia é do projeto e às vezes difere da lista, que deixa parte dos nomes em latim ("Adutor brevis") ou usa outra forma ("Músculo grande dorsal" para o latíssimo do dorso). Costela, vértebra, metacarpo e metatarso sem termo próprio na TA2 citam o termo do grupo. Os 161 aguardam a sua conferência.
+A citação garante qual é a estrutura. A grafia é do projeto e às vezes difere da lista, que deixa parte dos nomes em latim ("Adutor brevis") ou usa outra forma ("Músculo grande dorsal" para o latíssimo do dorso). Costela, vértebra, metacarpo e metatarso sem termo próprio na TA2 citam o termo do grupo. Todos aguardam a sua conferência.
 
 A região de cada músculo é agrupamento do projeto, para estudo. Por isso o trapézio está em tronco, e não em cabeça e pescoço. Quem revisar pode discordar.
 

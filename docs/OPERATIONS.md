@@ -6,7 +6,7 @@
 |---|---|---|
 | Banco, WAL e backups | disco | AES-256, formato SQLCipher 4, chave de 256 bits |
 | Tráfego público | rede | TLS 1.3, sem versões anteriores |
-| Modelos 3D | disco | em claro. São públicos |
+| Modelos 3D | dentro da imagem da API | em claro. São públicos |
 | Tráfego entre Caddy e API | rede interna do Docker | em claro, no mesmo host |
 | Senhas | banco | Argon2id, sem volta |
 | Tokens de sessão e links de e-mail | banco | só o hash SHA-256 |

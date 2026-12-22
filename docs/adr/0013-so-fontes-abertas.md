@@ -30,7 +30,7 @@ Feito no mesmo dia: as fontes, os casos e os testes foram trocados, e o banco no
 
 Os PDFs em `Fontes/` continuam fora do git e não vão para o app.
 
-**O laboratório 3D não muda**, por decisão do dono: os modelos e o catálogo vêm do Z-Anatomy e do BodyParts3D, com licença CC BY-SA.
+**O laboratório 3D não muda**, por decisão do dono (que em 22/12/2026 pediu o laboratório novo, com fontes também abertas: [ADR-0015](0015-laboratorio-completo.md)): os modelos e o catálogo vêm do Z-Anatomy e do BodyParts3D, com licença CC BY-SA.
 
 ## Consequências
 

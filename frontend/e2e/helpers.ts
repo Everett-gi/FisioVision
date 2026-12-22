@@ -26,3 +26,15 @@ export async function givePaidPlan(owner: Page, email: string) {
   }, email)
   expect(status).toBe(204)
 }
+
+/** Busca do laboratório, pelo teclado, como quem não usa o mouse. */
+export async function findStructure(page: Page, name: string) {
+  await page.getByRole('button', { name: 'Buscar estrutura' }).press('Enter')
+  const field = page.getByRole('combobox', { name: 'Buscar estrutura' })
+  await expect(field).toBeFocused()
+  await field.fill(name)
+  const found = page.getByRole('listbox', { name: 'Estruturas encontradas' })
+  await expect(found.getByRole('option').first()).toContainText(name)
+  await field.press('Enter')
+  await expect(field).toHaveCount(0)
+}

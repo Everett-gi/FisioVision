@@ -6,21 +6,6 @@ x-log: &log
   options: { max-size: 10m, max-file: "10" }
 
 services:
-  # Roda uma vez, confere os modelos 3D e sai. Se o espelho estiver fora do ar, o app sobe sem 3D.
-  modelos:
-    image: node:24-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
-    command: ["sh", "-c", "node /repo/tools/anatomia/baixar-modelos.mjs /data/media/anatomia || echo 'Modelos 3D não baixados'"]
-    user: "10001:10001"
-    environment:
-      FISIOVISION_MODELS_URL: ${FISIOVISION_MODELS_URL:-}
-    volumes:
-      - ./tools:/repo/tools:ro
-      - ./content:/repo/content:ro
-      - dados:/data
-    depends_on:
-      permissoes:
-        condition: service_completed_successfully
-
   # Volume novo nasce do root; a aplicação roda sem privilégio.
   permissoes:
     image: node:24-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
@@ -69,7 +54,7 @@ services:
     stop_grace_period: 30s
     restart: unless-stopped
     depends_on:
-      modelos:
+      permissoes:
         condition: service_completed_successfully
 
   web:

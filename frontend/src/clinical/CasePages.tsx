@@ -1,5 +1,4 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useNavigate, useParams } from '@tanstack/react-router'
 import { useEffect, useState } from 'react'
 import {
   ApiError,
@@ -15,6 +14,7 @@ import {
   unwrap,
 } from '../api/client'
 import m from '../maps/Maps.module.css'
+import { Link, useNavigate, useParams } from '../nav'
 import q from '../quiz/Quiz.module.css'
 import { letter, when } from '../quiz/words'
 import { NeedsAccount } from '../study/StudyPage'
@@ -65,7 +65,7 @@ function CaseList() {
         {(cases.data ?? []).map((c) => (
           <li key={c.id}>
             <h2>
-              <Link to="/casos/$caseId" params={{ caseId: c.id }}>
+              <Link to="/casos/:caseId" params={{ caseId: c.id }}>
                 {c.title}
               </Link>
             </h2>
@@ -76,7 +76,7 @@ function CaseList() {
             {c.summary && <p>{c.summary}</p>}
             {c.openRunId ? (
               <p>
-                <Link to="/casos/percurso/$runId" params={{ runId: c.openRunId }}>
+                <Link to="/casos/percurso/:runId" params={{ runId: c.openRunId }}>
                   Continuar de onde parou
                 </Link>
               </p>
@@ -103,7 +103,7 @@ export function CasePage() {
 }
 
 function CaseLoader() {
-  const { caseId } = useParams({ from: '/casos/$caseId' })
+  const { caseId } = useParams('/casos/:caseId')
   const intro = useQuery(caseQuery(caseId))
   if (intro.isPending) return <Skeleton lines={8} label="Carregando o caso" />
   if (intro.isError) {
@@ -149,7 +149,7 @@ function Intro({ intro }: { intro: CaseIntro }) {
       </dl>
       <div className={formCss.actions}>
         {open && (
-          <Link to="/casos/percurso/$runId" params={{ runId: open.id }} className={ui.button}>
+          <Link to="/casos/percurso/:runId" params={{ runId: open.id }} className={ui.button}>
             Continuar de onde parou
           </Link>
         )}
@@ -169,7 +169,7 @@ function Intro({ intro }: { intro: CaseIntro }) {
           <ul className={css.runs}>
             {intro.runs.map((r) => (
               <li key={r.id}>
-                <Link to="/casos/percurso/$runId" params={{ runId: r.id }}>
+                <Link to="/casos/percurso/:runId" params={{ runId: r.id }}>
                   {when(r.startedAt)}
                 </Link>
                 <span>
@@ -201,7 +201,7 @@ function useStart(caseId: string) {
       client.setQueryData(runQuery(run.id).queryKey, run)
       await client.invalidateQueries({ queryKey: caseQuery(caseId).queryKey })
       await client.invalidateQueries({ queryKey: casesQuery.queryKey, exact: true })
-      await navigate({ to: '/casos/percurso/$runId', params: { runId: run.id } })
+      await navigate({ to: '/casos/percurso/:runId', params: { runId: run.id } })
     },
   })
 }
@@ -215,7 +215,7 @@ export function RunPage() {
 }
 
 function RunLoader() {
-  const { runId } = useParams({ from: '/casos/percurso/$runId' })
+  const { runId } = useParams('/casos/percurso/:runId')
   const run = useQuery(runQuery(runId))
   if (run.isPending) return <Skeleton lines={8} label="Carregando o caso" />
   if (run.isError) {
@@ -261,7 +261,7 @@ function Run({ run }: { run: RunView }) {
     <div className={css.page}>
       <header>
         <p>
-          <Link to="/casos/$caseId" params={{ caseId: run.caseId }}>
+          <Link to="/casos/:caseId" params={{ caseId: run.caseId }}>
             {done ? 'Voltar ao caso' : 'Sair (fica guardado)'}
           </Link>
         </p>

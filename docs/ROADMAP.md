@@ -41,7 +41,7 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 **Fase 9.** Verificação pelo OWASP ASVS nível 2, restauração ensaiada em servidor, teste de carga com o número de alunos esperado, aviso de privacidade com revisão jurídica.
 
-**Fase 10.** Todo o conteúdo de estudo que o app comporta (fichas, cartões, questões, simulados, mapas, linhas do tempo, casos, protocolos, vídeos e PDFs de leitura), escolhido como faria um fisioterapeuta professor, de fontes oficiais, atuais e de licença aberta que permite uso comercial ([ADR-0013](adr/0013-so-fontes-abertas.md)). Tudo entra como rascunho, com página em toda afirmação, e o dono confere antes de publicar. Nenhuma fonte fechada fica no app: fontes da carga, casos, testes e o banco no ar. O laboratório 3D não muda.
+**Fase 10.** Todo o conteúdo de estudo que o app comporta (fichas, cartões, questões, simulados, mapas, linhas do tempo, casos, protocolos, vídeos e PDFs de leitura), escolhido como faria um fisioterapeuta professor, de fontes oficiais, atuais e de licença aberta que permite uso comercial ([ADR-0013](adr/0013-so-fontes-abertas.md)). Tudo entra como rascunho, com página em toda afirmação, e o dono confere antes de publicar. Nenhuma fonte fechada fica no app: fontes da carga, casos, testes e o banco no ar. O laboratório 3D ganha todos os sistemas ([ADR-0015](adr/0015-laboratorio-completo.md)).
 
 **Fase 11.** Estudar pelo celular e pelo tablet é o motivo principal do app. Cartões, questões, casos, PDFs, vídeos e laboratório funcionam com o toque, em retrato e paisagem, testados em tamanhos de celular e de tablet. O nome visível é fisionation, como o domínio. O app é um APK instalado fora da Play Store, registrado numa conta de distribuição limitada do Android (até 50 aparelhos, sem custo). Mudança nas telas e no conteúdo chega sem reinstalar o APK. As telas do plano pago e do "adiantar" ([ADR-0014](adr/0014-planos.md)) entram aqui.
 
@@ -55,6 +55,31 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 22/12/2026, laboratório 3D completo e o retorno das alunas
+
+O dono trouxe o que as alunas acharam e pediu o laboratório igual ao Atlas Anatômico Humano ([ADR-0015](adr/0015-laboratorio-completo.md)).
+
+Feito no laboratório, escrito do zero:
+
+- todos os sistemas: ossos, articulações, músculos, nervos, vasos, órgãos, linfonodos e pele, em corpo masculino ou feminino. São 1.830 estruturas; antes eram 723;
+- cor por tecido, no lugar da transparência que confundia osso, músculo e articulação. Raio X e opacidade ficam para quem quiser;
+- articulação aparece com qualquer região escolhida. Antes só aparecia no corpo todo, porque o catálogo não dizia a região dela;
+- 594 acidentes ósseos com nome; os 498 que o modelo marca têm ponto no osso, e tocar leva a câmera até lá;
+- os ossos em que cada músculo se prende, com origem e inserção quando a ficha publicada diz;
+- corte sagital, coronal e transversal, com a lista do que ele atravessa, e fatia preenchida, como na tomografia;
+- vista explodida, caminho do sangue e dos impulsos, segmentos e interior dos pulmões, favoritas, busca por qualquer nome, atalhos de teclado, imagem salva com o crédito da licença, tela cheia;
+- versão leve dos modelos, que celular e computador sem placa de vídeo usam sozinhos. Sem placa, a luz também é mais simples: montar a de estúdio congelava a página por segundos.
+
+Feito fora dele: nome de estrutura vira link para o laboratório em ficha, cartão e correção de questão; cartões de leitura, só com informação, em Estudar; treino só com as questões de uma estrutura; fontes EB Garamond e Source Sans 3; React Router no lugar do TanStack Router.
+
+Corrigido: "Conferir" numa questão dava erro quando a sessão tinha vencido. O app renovava a sessão, mas reenviava um pedido que já tinha sido lido. E quem estava com a sessão perdida não via nem o que é aberto a visitante.
+
+Saiu: o serviço que baixava os modelos de fora ao subir. Eles vêm com o app.
+
+Verificado: 129 testes do backend, 57 do frontend e 106 de navegador, em computador e celular, com axe nos dois temas. Um banco criado pela versão anterior, com 104 fichas, 292 cartões, 484 questões, 8 mapas e 3 simulados publicados e uma prova feita, abre na versão nova sem perder nada, e nenhum item fica sem peça no 3D.
+
+Não verificado: aparelho de verdade, desempenho num celular fraco, Safari e Firefox, leitor de tela com uma pessoa usando. Os nomes em português são tradução do projeto, com o número da TA2, e esperam a conferência do dono. Parte das 52 peças que vieram do atlas é esquemática; a tela avisa.
 
 ### 21/12/2026, fase 10, lote 3: membro inferior e simulados
 

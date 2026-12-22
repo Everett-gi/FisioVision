@@ -1,7 +1,7 @@
-import { Link } from '@tanstack/react-router'
 import { ChevronDown, ChevronRight, Minus, Plus } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import type { DiagramBody, MapEdge, MapNode, TimelineEvent } from '../api/client'
+import { Link } from '../nav'
 import { formCss } from '../ui/forms'
 import { Citation } from '../ui/parts'
 import css from './Maps.module.css'

@@ -1,8 +1,8 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useNavigate, useParams } from '@tanstack/react-router'
 import { ArrowDown, ArrowUp, Trash2 } from 'lucide-react'
 import { type FormEvent, useEffect, useState } from 'react'
 import { api, type QuizAdminView, unwrap } from '../../api/client'
+import { Link, useNavigate, useParams } from '../../nav'
 import { move, TYPE_LABELS } from '../../quiz/words'
 import { formCss as css, Field, FormError } from '../../ui/forms'
 import { Notice, Skeleton } from '../../ui/parts'
@@ -31,7 +31,7 @@ export function QuizzesPage() {
   })
   const create = useMutation({
     mutationFn: async () => unwrap(await api.POST('/api/v1/admin/quizzes', { body: { title } })),
-    onSuccess: (quiz) => navigate({ to: '/admin/simulados/$quizId', params: { quizId: quiz.id } }),
+    onSuccess: (quiz) => navigate({ to: '/admin/simulados/:quizId', params: { quizId: quiz.id } }),
   })
   const submit = (e: FormEvent) => {
     e.preventDefault()
@@ -78,7 +78,7 @@ export function QuizzesPage() {
           <li key={quiz.id} className={ad.cardRow}>
             <div>
               <p className={ad.cardTitle}>
-                <Link to="/admin/simulados/$quizId" params={{ quizId: quiz.id }}>
+                <Link to="/admin/simulados/:quizId" params={{ quizId: quiz.id }}>
                   {quiz.title}
                 </Link>
               </p>
@@ -98,7 +98,7 @@ export function QuizzesPage() {
 }
 
 export function QuizEditPage() {
-  const { quizId } = useParams({ from: '/admin/simulados/$quizId' })
+  const { quizId } = useParams('/admin/simulados/:quizId')
   const can = useAdmin()
   const quiz = useQuery({
     queryKey: [...quizzesKey, quizId],

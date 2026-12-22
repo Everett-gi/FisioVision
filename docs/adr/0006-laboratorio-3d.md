@@ -1,6 +1,6 @@
 # ADR-0006: three.js com os modelos do Anatomed
 
-Aceita em 14/12/2026
+Aceita em 14/12/2026. A escolha das peças, os modelos fora do git e a lista de sistemas foram substituídos pela [ADR-0015](0015-laboratorio-completo.md).
 
 ## Contexto
 

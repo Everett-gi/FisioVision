@@ -1,5 +1,4 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useParams } from '@tanstack/react-router'
 import { ArrowDown, ArrowUp, Plus, Trash2 } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import {
@@ -15,6 +14,7 @@ import {
   sourcesQuery,
   unwrap,
 } from '../../api/client'
+import { Link, useParams } from '../../nav'
 import { DIFFICULTIES, DIFFICULTY_LABELS, letter, move, TYPE_LABELS, TYPES } from '../../quiz/words'
 import { formCss as css, FormError } from '../../ui/forms'
 import { Citation, ConceptName, Notice, Skeleton } from '../../ui/parts'
@@ -29,7 +29,7 @@ const message = (error: unknown) => (error instanceof Error ? error.message : un
 const questionKey = (id: string) => ['content', 'question', id]
 
 export function QuestionEditPage() {
-  const { questionId } = useParams({ from: '/admin/questoes/$questionId' })
+  const { questionId } = useParams('/admin/questoes/:questionId')
   const can = useAdmin()
   const question = useQuery({
     queryKey: questionKey(questionId),

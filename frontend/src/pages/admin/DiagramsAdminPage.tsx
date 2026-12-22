@@ -1,5 +1,4 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useNavigate, useParams } from '@tanstack/react-router'
 import { Plus, Trash2 } from 'lucide-react'
 import { type FormEvent, useEffect, useState } from 'react'
 import {
@@ -16,6 +15,7 @@ import {
 } from '../../api/client'
 import { MapView, TimelineView } from '../../maps/DiagramViews'
 import { GROUP_LABELS, GROUPS } from '../../maps/tree'
+import { Link, useNavigate, useParams } from '../../nav'
 import { formCss as css, Field, FormError } from '../../ui/forms'
 import { Notice, Skeleton } from '../../ui/parts'
 import ui from '../../ui/parts.module.css'
@@ -40,7 +40,7 @@ export function DiagramsAdminPage() {
   })
   const create = useMutation({
     mutationFn: async () => unwrap(await api.POST('/api/v1/admin/diagrams', { body: { kind, title } })),
-    onSuccess: (view) => navigate({ to: '/admin/mapas/$diagramId', params: { diagramId: view.id } }),
+    onSuccess: (view) => navigate({ to: '/admin/mapas/:diagramId', params: { diagramId: view.id } }),
   })
   const generate = useMutation({
     mutationFn: async () => unwrap(await api.POST('/api/v1/admin/diagrams/generate')),
@@ -116,7 +116,7 @@ export function DiagramsAdminPage() {
           <li key={d.id} className={ad.cardRow}>
             <div>
               <p className={ad.cardTitle}>
-                <Link to="/admin/mapas/$diagramId" params={{ diagramId: d.id }}>
+                <Link to="/admin/mapas/:diagramId" params={{ diagramId: d.id }}>
                   {d.title}
                 </Link>
               </p>
@@ -139,7 +139,7 @@ export function DiagramsAdminPage() {
 }
 
 export function DiagramEditPage() {
-  const { diagramId } = useParams({ from: '/admin/mapas/$diagramId' })
+  const { diagramId } = useParams('/admin/mapas/:diagramId')
   const can = useAdmin()
   const view = useQuery({
     queryKey: [...key, diagramId],

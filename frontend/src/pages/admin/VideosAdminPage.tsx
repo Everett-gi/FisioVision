@@ -1,8 +1,8 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useNavigate, useParams } from '@tanstack/react-router'
 import { Plus, Trash2 } from 'lucide-react'
 import { type FormEvent, useEffect, useState } from 'react'
 import { api, regionsQuery, sourcesQuery, unwrap, type VideoAdminView } from '../../api/client'
+import { Link, useNavigate, useParams } from '../../nav'
 import { formCss as css, Field, FormError } from '../../ui/forms'
 import { Notice, Skeleton } from '../../ui/parts'
 import ui from '../../ui/parts.module.css'
@@ -29,7 +29,7 @@ export function VideosAdminPage() {
   })
   const create = useMutation({
     mutationFn: async () => unwrap(await api.POST('/api/v1/admin/videos', { body: { title } })),
-    onSuccess: (view) => navigate({ to: '/admin/videos/$videoId', params: { videoId: view.video.id } }),
+    onSuccess: (view) => navigate({ to: '/admin/videos/:videoId', params: { videoId: view.video.id } }),
   })
   const submit = (e: FormEvent) => {
     e.preventDefault()
@@ -74,7 +74,7 @@ export function VideosAdminPage() {
           <li key={video.id} className={ad.cardRow}>
             <div>
               <p className={ad.cardTitle}>
-                <Link to="/admin/videos/$videoId" params={{ videoId: video.id }}>
+                <Link to="/admin/videos/:videoId" params={{ videoId: video.id }}>
                   {video.title}
                 </Link>
               </p>
@@ -92,7 +92,7 @@ export function VideosAdminPage() {
 }
 
 export function VideoEditPage() {
-  const { videoId } = useParams({ from: '/admin/videos/$videoId' })
+  const { videoId } = useParams('/admin/videos/:videoId')
   const can = useAdmin()
   const view = useQuery({
     queryKey: [...videosKey, videoId],

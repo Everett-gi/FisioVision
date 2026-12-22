@@ -7,9 +7,9 @@ flowchart LR
   navegador -->|HTTPS, TLS 1.3| caddy[Caddy: site e proxy]
   caddy -->|/api| api[Spring Boot]
   api --> db[(SQLite cifrado)]
-  api --> midia[/modelos 3D em disco/]
+  api --> midia[/PDFs e vídeos cifrados/]
   api -->|todo dia, 3h UTC| backup[/backups cifrados/]
-  content[content/*.json] -->|ao iniciar| api
+  content[content: textos, catálogo e modelos 3D] -->|ao iniciar| api
 ```
 
 ## Módulos do backend
@@ -35,8 +35,11 @@ Dentro do módulo, um controller fino chama uma classe de consulta ou caso de us
 - `taxonomy_node`: árvore de assuntos. As quatro regiões são fixas por gatilho no banco; o que vem abaixo é editável.
 - `source` e `source_file`: a obra e cada versão do arquivo, identificada por SHA-256.
 - `anatomy_concept`: o que se estuda ("Deltoide"). É nele que cartões, questões e casos vão se apoiar.
-- `anatomy_structure`: cada malha de um conceito no modelo, com lado.
-- `anatomy_model`: o arquivo GLB, com hash e fonte.
+- `anatomy_other_name`, `anatomy_concept_area`: outros nomes, para a busca, e as oito áreas do laboratório em que a estrutura aparece.
+- `anatomy_landmark`: acidente ósseo, com o ponto no modelo quando ele marca.
+- `anatomy_attachment`: ponto em que um músculo se prende num osso.
+- `anatomy_structure`: cada malha de um conceito no modelo, com lado. O nome do nó no arquivo é o id dela.
+- `anatomy_model`: o arquivo GLB e a versão leve, com hash e fonte.
 - `user_account`, `user_role`, `role_permission`: conta e permissões. Hoje há dois papéis, Aluno e Admin (ADR-0008); papel novo é só linha no banco.
 - `source_page`: texto de cada página dos PDFs enviados, para conferir as fichas. O PDF fica fora do banco, cifrado em `media/fontes/` com a chave guardada em `app_secret`.
 - `content_item`, `content_version`, `content_reference`: a ficha, cada versão dela e a fonte e página de cada campo. Gatilhos impedem mudar o texto de versão que já saiu de rascunho.

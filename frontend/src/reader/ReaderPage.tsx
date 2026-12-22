@@ -1,10 +1,10 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useNavigate, useParams, useSearch } from '@tanstack/react-router'
 import { Bookmark, ChevronLeft, ChevronRight, Highlighter, Minus, Plus, Search, Trash2 } from 'lucide-react'
 import { GlobalWorkerOptions, getDocument, type PDFDocumentProxy, TextLayer } from 'pdfjs-dist'
 import workerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url'
 import { type FormEvent, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { ApiError, api, type Mark, type MarkColor, marksQuery, type ShelfSearch, unwrap } from '../api/client'
+import { Link, useNavigate, useParams, useSearch } from '../nav'
 import { NeedsAccount } from '../study/StudyPage'
 import { FormError, formCss } from '../ui/forms'
 import { Notice, Skeleton } from '../ui/parts'
@@ -69,8 +69,8 @@ interface Selected {
 }
 
 function Reader() {
-  const { sourceId } = useParams({ from: '/acervo/ler/$sourceId' })
-  const search = useSearch({ from: '/acervo/ler/$sourceId' })
+  const { sourceId } = useParams('/acervo/ler/:sourceId')
+  const search = useSearch('/acervo/ler/:sourceId')
   const navigate = useNavigate()
   const client = useQueryClient()
   const item = useQuery({
@@ -89,7 +89,7 @@ function Reader() {
     (to: number) => {
       setSelected(null)
       void navigate({
-        to: '/acervo/ler/$sourceId',
+        to: '/acervo/ler/:sourceId',
         params: { sourceId },
         search: { pagina: to },
         replace: true,

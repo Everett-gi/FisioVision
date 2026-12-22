@@ -1,22 +1,37 @@
 import { describe, expect, it } from 'vitest'
 import type { Concept } from '../api/client'
-import { displayName, listConcepts, lookOf, parseLayers, type View } from './anatomy'
+import { displayName, isMuscle, listConcepts, modelBones, search } from './anatomy'
 
 const concept = (id: string, over: Partial<Concept> = {}): Concept => ({
   id,
   englishName: id,
   latinName: null,
   portugueseName: null,
+  otherNames: [],
   regionId: 'membros-superiores',
-  structures: [{ id: `${id}-l`, modelId: 'skeleton', nodeName: `${id}.l`, side: 'ESQUERDO' }],
+  areas: ['membro-superior'],
+  modelSourceId: null,
+  structures: [{ id: `${id}-l`, modelId: 'esqueletico', side: 'ESQUERDO' }],
+  landmarks: [],
   ...over,
 })
 const cited = (name: string) => ({ name, sourceId: 'guia', page: 43, state: 'EM_REVISAO' as const })
+const landmark = (id: string, name: string) => ({
+  id,
+  name,
+  sourceId: 'ta2',
+  page: 1364,
+  at: null,
+  view: null,
+})
 
 const humerus = concept('humerus', { latinName: 'Humerus', portugueseName: cited('Úmero') })
-const femur = concept('femur', { regionId: 'membros-inferiores', portugueseName: cited('Fêmur') })
+const femur = concept('femur', {
+  portugueseName: cited('Fêmur'),
+  areas: ['membro-inferior'],
+  landmarks: [landmark('femur--trocanter-maior', 'Trocânter maior')],
+})
 const phalanx = concept('phalanx', { latinName: 'Phalanx distalis' })
-const view: View = { layers: ['skeleton'], isolated: false, hidden: new Set() }
 
 describe('nome exibido', () => {
   it('prefere português citado, depois latim, depois inglês', () => {
@@ -26,42 +41,69 @@ describe('nome exibido', () => {
   })
 })
 
-describe('aparência no palco', () => {
-  it('sem seleção, mostra inteiro o que está na camada e na região', () => {
-    expect(lookOf(humerus, view)).toBe('full')
-    expect(lookOf(humerus, { ...view, region: 'membros-inferiores' })).toBe('hidden')
-    expect(lookOf(humerus, { ...view, layers: ['muscles'] })).toBe('hidden')
-  })
-
-  it('com seleção, o resto vira contexto ou some quando isolado', () => {
-    expect(lookOf(humerus, { ...view, selected: 'humerus' })).toBe('selected')
-    expect(lookOf(femur, { ...view, selected: 'humerus' })).toBe('ghost')
-    expect(lookOf(femur, { ...view, selected: 'humerus', isolated: true })).toBe('hidden')
-  })
-
-  it('a estrutura escolhida aparece mesmo com a camada desligada ou ocultada antes', () => {
-    const off: View = { ...view, layers: ['joints'], selected: 'humerus', hidden: new Set(['humerus']) }
-    expect(lookOf(humerus, off)).toBe('selected')
-  })
-})
-
-describe('lista e busca', () => {
+describe('busca', () => {
   const all = [phalanx, femur, humerus]
+  const ids = (text: string) => search(all, text).map((f) => f.landmark?.id ?? f.concept.id)
 
   it('ignora acento e acha por qualquer idioma', () => {
-    expect(listConcepts(all, view, 'umero')).toEqual([humerus])
-    expect(listConcepts(all, view, 'distalis phal')).toEqual([phalanx])
+    expect(ids('umero')).toEqual(['humerus'])
+    expect(ids('distalis phal')).toEqual(['phalanx'])
+    expect(ids('  ')).toEqual([])
   })
 
-  it('põe nomes citados antes dos demais', () => {
-    expect(listConcepts(all, view, '').map((c) => c.id)).toEqual(['femur', 'humerus', 'phalanx'])
+  it('acha pelo outro nome', () => {
+    const tibial = concept('mcl', { otherNames: ['Ligamento colateral medial'] })
+    expect(search([humerus, tibial], 'colateral medial')).toEqual([{ concept: tibial }])
+  })
+
+  it('acha o acidente e diz de que osso é', () => {
+    expect(search(all, 'trocanter')).toEqual([{ concept: femur, landmark: femur.landmarks[0] }])
+  })
+
+  it('põe antes quem começa com o que foi digitado', () => {
+    const nerve = concept('nerve', { portugueseName: cited('Nervo radial') })
+    const radius = concept('radius', { portugueseName: cited('Radial longo') })
+    expect(search([nerve, radius], 'radial').map((f) => f.concept.id)).toEqual(['radius', 'nerve'])
   })
 })
 
-describe('camadas na URL', () => {
-  it('aceita só o que existe e nunca fica vazia', () => {
-    expect(parseLayers('muscles,skeleton,xyz')).toEqual(['skeleton', 'muscles'])
-    expect(parseLayers('xyz')).toEqual(['skeleton'])
-    expect(parseLayers(undefined)).toEqual(['skeleton'])
+describe('índice', () => {
+  it('lista um sistema por vez, com nome citado antes, e respeita a região', () => {
+    const nerve = concept('nerve', { structures: [{ id: 'n', modelId: 'nervoso', side: 'MEDIANO' }] })
+    const all = [phalanx, nerve, humerus, femur]
+    expect(listConcepts(all, 'esqueletico').map((c) => c.id)).toEqual(['femur', 'humerus', 'phalanx'])
+    expect(listConcepts(all, 'esqueletico', ['membro-inferior'])).toEqual([femur])
+    expect(listConcepts(all, 'nervoso')).toEqual([nerve])
+  })
+})
+
+describe('músculo de verdade', () => {
+  it('não conta o que só envolve ou prende', () => {
+    const of = (englishName: string) =>
+      concept('x', { englishName, structures: [{ id: 'x', modelId: 'muscular', side: 'DIREITO' }] })
+    expect(isMuscle(of('Biceps brachii'))).toBe(true)
+    expect(isMuscle(of('Calcaneal tendon'))).toBe(false)
+    expect(isMuscle(of('Fascia lata'))).toBe(false)
+    expect(isMuscle(humerus)).toBe(false)
+  })
+})
+
+describe('osso que se repete', () => {
+  it('aponta o osso do grupo em que o modelo marca os acidentes', () => {
+    expect(modelBones(concept('skeleton--third-rib'))).toEqual(['skeleton--sixth-rib'])
+    expect(modelBones(concept('skeleton--vertebra-t5'))).toEqual([
+      'skeleton--vertebra-t8',
+      'skeleton--vertebra-l3',
+    ])
+    expect(modelBones(concept('skeleton--middle-phalanx-of-second-finger-of-foot'))).toEqual([
+      'skeleton--proximal-phalanx-of-third-finger-of-foot',
+    ])
+  })
+
+  it('não aponta para si mesmo, nem inventa grupo para osso único ou cartilagem', () => {
+    expect(modelBones(concept('skeleton--sixth-rib'))).toEqual([])
+    expect(modelBones(concept('skeleton--femur'))).toEqual([])
+    expect(modelBones(concept('skeleton--costal-cartilage-of-6th-rib'))).toEqual([])
+    expect(modelBones(concept('joints--vertebra-c4'))).toEqual([])
   })
 })

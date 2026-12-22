@@ -1,5 +1,4 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useNavigate, useParams } from '@tanstack/react-router'
 import { ShieldCheck } from 'lucide-react'
 import { type FormEvent, useEffect, useState } from 'react'
 import {
@@ -17,6 +16,7 @@ import cl from '../../clinical/Clinical.module.css'
 import { ProtocolContent } from '../../clinical/ProtocolPages'
 import { CitedList, EducationalNotice } from '../../clinical/parts'
 import { openSteps } from '../../clinical/words'
+import { Link, useNavigate, useParams } from '../../nav'
 import { when } from '../../quiz/words'
 import { formCss as css, Field, FormError } from '../../ui/forms'
 import { Citation, Notice, Skeleton } from '../../ui/parts'
@@ -51,11 +51,11 @@ export const ProtocolsAdminPage = () => <ClinicalList kind="PROTOCOLO" />
 
 function ItemLink({ kind, id, title }: { kind: ClinicalKind; id: string; title: string }) {
   return kind === 'CASO' ? (
-    <Link to="/admin/casos/$itemId" params={{ itemId: id }}>
+    <Link to="/admin/casos/:itemId" params={{ itemId: id }}>
       {title}
     </Link>
   ) : (
-    <Link to="/admin/protocolos/$itemId" params={{ itemId: id }}>
+    <Link to="/admin/protocolos/:itemId" params={{ itemId: id }}>
       {title}
     </Link>
   )
@@ -75,8 +75,8 @@ function ClinicalList({ kind }: { kind: ClinicalKind }) {
     mutationFn: async () => unwrap(await api.POST('/api/v1/admin/clinical', { body: { kind, title } })),
     onSuccess: (view) =>
       kind === 'CASO'
-        ? navigate({ to: '/admin/casos/$itemId', params: { itemId: view.id } })
-        : navigate({ to: '/admin/protocolos/$itemId', params: { itemId: view.id } }),
+        ? navigate({ to: '/admin/casos/:itemId', params: { itemId: view.id } })
+        : navigate({ to: '/admin/protocolos/:itemId', params: { itemId: view.id } }),
   })
   const submit = (e: FormEvent) => {
     e.preventDefault()
@@ -143,12 +143,12 @@ function ClinicalList({ kind }: { kind: ClinicalKind }) {
 }
 
 export function CaseEditPage() {
-  const { itemId } = useParams({ from: '/admin/casos/$itemId' })
+  const { itemId } = useParams('/admin/casos/:itemId')
   return <Loader id={itemId} />
 }
 
 export function ProtocolEditPage() {
-  const { itemId } = useParams({ from: '/admin/protocolos/$itemId' })
+  const { itemId } = useParams('/admin/protocolos/:itemId')
   return <Loader id={itemId} />
 }
 

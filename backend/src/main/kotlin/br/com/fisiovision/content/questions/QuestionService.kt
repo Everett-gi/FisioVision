@@ -315,7 +315,8 @@ class QuestionService(
     ).filter { question ->
         (filter.regionId == null || (question.regionId ?: QuestionFilter.NO_REGION) == filter.regionId) &&
             (filter.topicId == null || filter.topicId in question.topicIds || filter.topicId == question.regionId) &&
-            (filter.sourceId == null || question.sources.any { it.sourceId == filter.sourceId })
+            (filter.sourceId == null || question.sources.any { it.sourceId == filter.sourceId }) &&
+            (filter.conceptId == null || question.conceptId == filter.conceptId)
     }
 
     @Transactional(readOnly = true)

@@ -1,0 +1,140 @@
+import AxeBuilder from '@axe-core/playwright'
+import { expect, type Page, test } from '@playwright/test'
+import { findStructure } from './helpers'
+
+const detail = (page: Page) => page.getByRole('region', { name: 'Estrutura escolhida' })
+const stage = (page: Page) => page.getByRole('region', { name: 'Modelo 3D' })
+
+/** No celular os painéis da esquerda abrem de baixo, por dois botões. */
+async function openSheet(page: Page, name: 'Camadas e ferramentas' | 'Índice') {
+  const button = page.getByRole('button', { name, exact: true })
+  if (await button.isVisible()) await button.click()
+  else if (name === 'Índice') await page.getByRole('button', { name: 'Índice de estruturas' }).click()
+}
+
+async function modelsReady(page: Page) {
+  await expect(stage(page).getByRole('toolbar', { name: 'Câmera' })).toBeVisible({ timeout: 30_000 })
+  await expect(stage(page).getByRole('status')).toHaveCount(0, { timeout: 30_000 })
+}
+
+// Sem placa de vídeo, como no CI, desenhar o corpo demora.
+test.slow()
+
+test.beforeEach(({ page }) => page.emulateMedia({ reducedMotion: 'reduce' }))
+
+test('funciona pelo teclado, com a escolha no endereço', async ({ page }) => {
+  await page.goto('/laboratorio')
+  await findStructure(page, 'Úmero')
+  await expect(page).toHaveURL(/estrutura=skeleton--humerus/)
+
+  await page.reload()
+  await expect(detail(page).getByRole('heading', { level: 2 })).toHaveText('Úmero')
+  const isolate = detail(page).getByRole('button', { name: 'Isolar' })
+  await isolate.press('Enter')
+  await expect(isolate).toHaveAttribute('aria-pressed', 'true')
+
+  await detail(page).getByRole('button', { name: 'Esconder' }).press('Enter')
+  await expect(detail(page)).toHaveCount(0)
+  await openSheet(page, 'Camadas e ferramentas')
+  await page.getByRole('button', { name: 'Mostrar tudo (1)' }).press('Enter')
+  await expect(page.getByRole('button', { name: 'Mostrar tudo' })).toBeDisabled()
+})
+
+test('tocar no modelo escolhe a estrutura', async ({ page }) => {
+  await page.goto('/laboratorio?regiao=membro-inferior&camadas=esqueletico')
+  await modelsReady(page)
+  const box = await stage(page).locator('canvas').boundingBox()
+  if (!box) throw new Error('canvas sem tamanho')
+  // A pose do modelo é fixa, mas a tela muda: varre uma linha na altura das coxas até acertar um osso.
+  for (let step = 0.25; step <= 0.5 && !(await detail(page).isVisible()); step += 0.02) {
+    await page.mouse.click(box.x + box.width * step, box.y + box.height * 0.35)
+  }
+  await expect(detail(page)).toBeVisible()
+  await expect(page).toHaveURL(/estrutura=skeleton--/)
+})
+
+test('articulação aparece com a região escolhida, e não só no corpo todo', async ({ page }) => {
+  await page.goto('/laboratorio?regiao=membro-inferior&camadas=articular')
+  await modelsReady(page)
+  await openSheet(page, 'Índice')
+  await page.getByRole('combobox', { name: 'Sistema do índice' }).selectOption('articular')
+  const ligament = page.getByRole('button', { name: 'Ligamento cruzado anterior', exact: true })
+  await ligament.click()
+  await expect(page).toHaveURL(/estrutura=joints--anterior-cruciate-ligament/)
+  await expect(page).toHaveURL(/regiao=membro-inferior/)
+  await expect(detail(page)).toContainText('Ligamentum cruciatum anterius')
+})
+
+test('osso mostra os acidentes, e o escolhido fica no endereço', async ({ page }) => {
+  await page.goto('/laboratorio?estrutura=skeleton--femur&lado=direito')
+  const landmarks = page.getByRole('region', { name: 'Acidentes ósseos' })
+  await landmarks.getByRole('button', { name: 'Trocanter maior', exact: true }).click()
+  await expect(page).toHaveURL(/acidente=femur--trocanter-maior/)
+  await modelsReady(page)
+  await expect(stage(page).locator('[data-chosen="true"]')).toHaveText('Trocanter maior')
+})
+
+test('camadas, opacidade e corte: o endereço guarda, e o corte diz o que atravessa', async ({ page }) => {
+  await page.goto('/laboratorio')
+  await modelsReady(page)
+  await openSheet(page, 'Camadas e ferramentas')
+  await page.getByRole('button', { name: 'Neuro', exact: true }).click()
+  await expect(page.getByRole('checkbox', { name: 'Nervoso', exact: true })).toBeChecked()
+  await expect(page).toHaveURL(/camadas=[^&]*nervoso/)
+  await page.getByRole('slider', { name: 'Opacidade do sistema Esquelético' }).fill('40')
+  await expect(page).toHaveURL(/esqueletico\.40/)
+
+  await page.getByRole('button', { name: 'Plano de corte' }).click()
+  await page.getByRole('checkbox', { name: 'Ativar corte' }).check()
+  await expect(page.getByText(/^\d+ estruturas neste corte$/)).toBeVisible({ timeout: 15_000 })
+  await expect(page.locator('summary', { hasText: /Esquelético \(\d+\)/ })).toBeVisible()
+})
+
+test('sem WebGL, o índice e as fontes continuam', async ({ page }) => {
+  await page.addInitScript(() => {
+    HTMLCanvasElement.prototype.getContext = () => null
+  })
+  await page.goto('/laboratorio')
+  await expect(page.getByText('Este navegador não abre 3D.', { exact: false })).toBeVisible()
+  const index = page.getByRole('button', { name: 'Índice', exact: true })
+  if (await index.isVisible()) await index.click()
+  await page.getByRole('button', { name: 'Fêmur', exact: true }).click()
+  await expect(
+    detail(page)
+      .getByRole('link', { name: /Z-Anatomy.*item 1360/ })
+      .first(),
+  ).toBeVisible()
+})
+
+test('modelo que falha avisa e deixa tentar de novo', async ({ page }) => {
+  let broken = true
+  await page.route('**/*.glb', (route) => (broken ? route.abort() : route.continue()))
+  await page.goto('/laboratorio')
+  // O app ainda tenta mais uma vez sozinho antes de avisar.
+  await expect(stage(page).getByText('Um modelo 3D não baixou.', { exact: false })).toBeVisible({
+    timeout: 20_000,
+  })
+  broken = false
+  await stage(page).getByRole('button', { name: 'Tentar de novo' }).click()
+  await modelsReady(page)
+})
+
+test('busca aberta, corte e nomes no palco passam no axe', async ({ page }) => {
+  await page.goto('/laboratorio?estrutura=skeleton--scapula&lado=direito')
+  await modelsReady(page)
+  await openSheet(page, 'Camadas e ferramentas')
+  await page.getByRole('button', { name: 'Plano de corte' }).click()
+  await page.getByRole('checkbox', { name: 'Ativar corte' }).check()
+  await expect(page.getByText(/estruturas? neste corte$/)).toBeVisible()
+  // Rolado, o botão de fechar do celular cobre um pedaço do que passa por baixo dele, como todo cabeçalho fixo.
+  await page
+    .getByRole('complementary', { name: 'Camadas e ferramentas' })
+    .evaluate((panel) => panel.scrollTo(0, 0))
+  await page.keyboard.press('/')
+  await page.getByRole('combobox', { name: 'Buscar estrutura' }).fill('radial')
+  await expect(page.getByRole('listbox', { name: 'Estruturas encontradas' })).toBeVisible()
+  const { violations } = await new AxeBuilder({ page })
+    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'])
+    .analyze()
+  expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(' | ')}`)).toEqual([])
+})
