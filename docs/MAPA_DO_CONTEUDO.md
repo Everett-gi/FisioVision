@@ -60,6 +60,7 @@ Cada lote sai com a lista do que conferir e em que página, e com o registro no 
 | [Reabilitação do AVC](https://www.healthquality.va.gov/guidelines/Rehab/stroke/), VA/DoD | Versão 5.0, 2024 | Sem direito autoral (governo dos EUA) | Política do VA, não no PDF | 242 | 2,8 MB |
 | [Physical Activity Guidelines for Americans](https://odphp.health.gov/sites/default/files/2019-09/Physical_Activity_Guidelines_2nd_edition.pdf), HHS | 2ª edição, 2018 | Domínio público | [Política do ODPHP](https://odphp.health.gov/copyright-policy), não no PDF | 118 | 14,6 MB |
 | [Decreto-Lei 938/1969](https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del0938.htm) | Texto oficial | Sem direito autoral | [Lei 9.610/1998, art. 8º, IV](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm) | Por artigo | |
+| [Lei 6.316/1975](https://www.planalto.gov.br/ccivil_03/leis/1970-1979/l6316.htm) e [Lei 8.856/1994](https://www.planalto.gov.br/ccivil_03/leis/l8856.htm), endereços achados em 22/12/2026 | Texto oficial | Sem direito autoral | Lei 9.610/1998, art. 8º, IV | Por artigo | |
 
 O livro da USQ passa do limite de 100 MB para enviar PDF, e ainda não foi usado. Ele e o manual de Iowa são adaptados da OpenStax: não valem como segunda opinião sobre ela. Para cruzar com o Hands-on Anatomy, a fonte independente é a OpenStax.
 
@@ -185,7 +186,6 @@ Três artigos trazem a licença só no registro do PMC, e não no texto do PDF: 
 - **Testes especiais, um por um:** só os que as diretrizes e consensos da lista descrevem.
 - **Eletroterapia, recursos térmicos, pediatria, saúde da mulher e cardiologia:** fora desta primeira versão.
 - **Nervo do vasto intermédio, do subclávio, do ancôneo e do extensor do indicador:** nenhuma fonte da lista traz. O campo fica vazio. Os outros músculos com ficha têm origem, inserção, ação e inervação.
-- **Leis 6.316/1975 e 8.856/1994:** faltam os endereços oficiais.
 
 ## Cuidado com o livro principal
 
