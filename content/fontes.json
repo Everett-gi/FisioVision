@@ -106,5 +106,24 @@
   "rights": "LICENCA_ABERTA",
   "license": "CC BY 4.0",
   "note": "Só esta revisão serve. A OpenStax trocou a licença para CC BY-NC-SA em 19/03/2026, e a troca não alcança o que já tinha saído. Na revisão citada, a licença CC BY 4.0 está no arquivo LICENSE, no README, nos dados da coleção e no prefácio. O número citado é o do capítulo: item 11 é o capítulo 11. Atribuição pedida: acesso grátis em openstax.org."
+ },
+ {
+  "id": "nervos-dos-adutores",
+  "type": "ARTIGO",
+  "title": "Hip Adductor Intramuscular Nerve Distribution Pattern of Children: A Guide for BTX-A Treatment to Muscle Spasticity in Cerebral Palsy",
+  "authors": "Yan Yan; Fu Xiaoyun; Xie Xiadan; Ji Songling; Luo Huaixiang; Yang Fangjiu; Zhang Xiaoming; Yang Shengbo; Xie Peng",
+  "publisher": "Frontiers in Neurology, 10:616",
+  "year": 2019,
+  "doi": "10.3389/fneur.2019.00616",
+  "url": "https://www.frontiersin.org/articles/10.3389/fneur.2019.00616/full",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 11 do PDF; a versão 4.0 está no registro do artigo no PMC (PMC6587062). A página citada é a do PDF, igual à impressa. Usado só para a inervação dos adutores.",
+  "file": {
+   "name": "fneur-10-00616.pdf",
+   "sha256": "efe2cff1554215a30bd172151585c6d64b0d7a4494cae1eaf429495599693e8e",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
  }
 ]

@@ -153,7 +153,11 @@ class QuestionService(
         require(id)
         val open = openVersion(id) ?: throw RuleException("ESTADO_ERRADO", "Não há rascunho para descartar.")
         db.deleteFrom(v).where(v.QUESTION_ID.eq(id), v.NUMBER.eq(open.number)).execute()
-        if (!db.fetchExists(v, v.QUESTION_ID.eq(id))) db.deleteFrom(q).where(q.ID.eq(id)).execute()
+        if (!db.fetchExists(v, v.QUESTION_ID.eq(id))) {
+            // Nunca foi ao ar: some também dos simulados que a listavam.
+            db.deleteFrom(QUIZ_QUESTION).where(QUIZ_QUESTION.QUESTION_ID.eq(id)).execute()
+            db.deleteFrom(q).where(q.ID.eq(id)).execute()
+        }
         audit.record(AuditAction.QUESTAO_DESCARTADA, actorId, id)
     }
 

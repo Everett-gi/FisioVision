@@ -1,0 +1,1624 @@
+[
+ {
+  "id": "membro-inferior-quadril",
+  "title": "Quadril: que músculo faz cada movimento",
+  "description": "Cada movimento do quadril com os músculos que o fazem. A nota de cada um traz a ação e o nervo.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "nodes": [
+   {
+    "id": "raiz",
+    "label": "Quadril",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "flexao",
+    "label": "Flexão",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "psoas",
+    "label": "Psoas maior",
+    "group": "ESTRUTURA",
+    "note": "Flexiona o quadril. Ramos anteriores dos nervos lombares.",
+    "conceptId": "muscles--psoas-maior",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 148
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "iliaco",
+    "label": "Ilíaco",
+    "group": "ESTRUTURA",
+    "note": "Flexiona o quadril. Nervo femoral.",
+    "conceptId": "muscles--iliaco",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 148
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "reto-femoral",
+    "label": "Reto femoral",
+    "group": "ESTRUTURA",
+    "note": "Estende o joelho e flexiona o quadril. Nervo femoral.",
+    "conceptId": "muscles--reto-femoral",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 141
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "sartorio",
+    "label": "Sartório",
+    "group": "ESTRUTURA",
+    "note": "Flexiona, abduz e roda lateralmente o quadril e flexiona o joelho. Nervo femoral.",
+    "conceptId": "muscles--sartorio",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "pectineo",
+    "label": "Pectíneo",
+    "group": "ESTRUTURA",
+    "note": "Aduz, flexiona e roda medialmente o quadril. Nervo femoral. Pode receber também o nervo obturatório.",
+    "conceptId": "muscles--pectineo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 146
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "extensao",
+    "label": "Extensão",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "gluteo-maximo",
+    "label": "Glúteo máximo",
+    "group": "ESTRUTURA",
+    "note": "Estende e roda lateralmente o quadril. Nervo glúteo inferior.",
+    "conceptId": "muscles--gluteo-maximo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     }
+    ]
+   },
+   {
+    "id": "biceps-femoral",
+    "label": "Bíceps femoral",
+    "group": "ESTRUTURA",
+    "note": "Flexiona o joelho e estende o quadril. Cabeça longa: nervo tibial. Cabeça curta: nervo fibular comum.",
+    "conceptId": "muscles--biceps-femoral",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "semitendineo",
+    "label": "Semitendíneo",
+    "group": "ESTRUTURA",
+    "note": "Flexiona o joelho e estende o quadril. Nervo tibial.",
+    "conceptId": "muscles--semitendineo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "semimembranaceo",
+    "label": "Semimembranáceo",
+    "group": "ESTRUTURA",
+    "note": "Flexiona o joelho e estende o quadril. Nervo tibial.",
+    "conceptId": "muscles--semimembranaceo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 150
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "abducao",
+    "label": "Abdução",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "gluteo-medio",
+    "label": "Glúteo médio",
+    "group": "ESTRUTURA",
+    "note": "Abduz e roda medialmente o quadril. Nervo glúteo superior.",
+    "conceptId": "muscles--gluteo-medio",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 143
+     }
+    ]
+   },
+   {
+    "id": "gluteo-minimo",
+    "label": "Glúteo mínimo",
+    "group": "ESTRUTURA",
+    "note": "Abduz e roda medialmente o quadril. Nervo glúteo superior.",
+    "conceptId": "muscles--gluteo-minimo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 143
+     }
+    ]
+   },
+   {
+    "id": "aducao",
+    "label": "Adução",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "adutor-longo",
+    "label": "Adutor longo",
+    "group": "ESTRUTURA",
+    "note": "Aduz o quadril e ajuda a flexioná-lo. Nervo obturatório.",
+    "conceptId": "muscles--adutor-longo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "adutor-curto",
+    "label": "Adutor curto",
+    "group": "ESTRUTURA",
+    "note": "Aduz o quadril e ajuda a flexioná-lo. Nervo obturatório, pelo ramo anterior.",
+    "conceptId": "muscles--adutor-curto",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "nervos-dos-adutores",
+      "page": 4
+     }
+    ]
+   },
+   {
+    "id": "adutor-magno",
+    "label": "Adutor magno",
+    "group": "ESTRUTURA",
+    "note": "Porção adutora: aduz e flexiona o quadril. Porção isquiotibial: estende o quadril. Porção adutora: nervo obturatório. Porção isquiotibial: nervo tibial.",
+    "conceptId": "muscles--adutor-magno",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 145
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "nervos-dos-adutores",
+      "page": 5
+     }
+    ]
+   },
+   {
+    "id": "gracil",
+    "label": "Grácil",
+    "group": "ESTRUTURA",
+    "note": "Aduz e roda medialmente o quadril e flexiona o joelho. Nervo obturatório.",
+    "conceptId": "muscles--gracil",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 145
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "rotacao-medial",
+    "label": "Rotação medial",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "rotacao-lateral",
+    "label": "Rotação lateral",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "piriforme",
+    "label": "Piriforme",
+    "group": "ESTRUTURA",
+    "note": "Roda lateralmente o quadril estendido e abduz o quadril flexionado. Ramos anteriores dos nervos sacrais.",
+    "conceptId": "muscles--piriforme",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "trendelenburg",
+    "label": "Marcha de Trendelenburg",
+    "group": "AVALIACAO",
+    "note": "A pelve cai para o lado oposto ao da perna de apoio.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 157
+     }
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "from": "raiz",
+    "to": "flexao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 154
+     }
+    ]
+   },
+   {
+    "from": "flexao",
+    "to": "psoas",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 148
+     }
+    ]
+   },
+   {
+    "from": "flexao",
+    "to": "iliaco",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 148
+     }
+    ]
+   },
+   {
+    "from": "flexao",
+    "to": "reto-femoral",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 141
+     }
+    ]
+   },
+   {
+    "from": "flexao",
+    "to": "sartorio",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     }
+    ]
+   },
+   {
+    "from": "flexao",
+    "to": "pectineo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 146
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "extensao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 154
+     }
+    ]
+   },
+   {
+    "from": "extensao",
+    "to": "gluteo-maximo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     }
+    ]
+   },
+   {
+    "from": "extensao",
+    "to": "biceps-femoral",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     }
+    ]
+   },
+   {
+    "from": "extensao",
+    "to": "semitendineo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     }
+    ]
+   },
+   {
+    "from": "extensao",
+    "to": "semimembranaceo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 150
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "abducao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 155
+     }
+    ]
+   },
+   {
+    "from": "abducao",
+    "to": "gluteo-medio",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 143
+     }
+    ]
+   },
+   {
+    "from": "abducao",
+    "to": "gluteo-minimo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 143
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "aducao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 155
+     }
+    ]
+   },
+   {
+    "from": "aducao",
+    "to": "adutor-longo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     }
+    ]
+   },
+   {
+    "from": "aducao",
+    "to": "adutor-curto",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "aducao",
+    "to": "adutor-magno",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 145
+     }
+    ]
+   },
+   {
+    "from": "aducao",
+    "to": "gracil",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 145
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "rotacao-medial",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 155
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "rotacao-lateral",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 155
+     }
+    ]
+   },
+   {
+    "from": "rotacao-lateral",
+    "to": "piriforme",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "trendelenburg",
+    "label": "pode mostrar a",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 157
+     }
+    ]
+   },
+   {
+    "from": "gluteo-medio",
+    "to": "rotacao-medial",
+    "label": "também faz a",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 143
+     }
+    ]
+   },
+   {
+    "from": "gluteo-minimo",
+    "to": "rotacao-medial",
+    "label": "também faz a",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 143
+     }
+    ]
+   },
+   {
+    "from": "gluteo-maximo",
+    "to": "rotacao-lateral",
+    "label": "também faz a",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     }
+    ]
+   },
+   {
+    "from": "trendelenburg",
+    "to": "gluteo-medio",
+    "label": "aponta falha do",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 157
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "membro-inferior-joelho",
+  "title": "Joelho: músculos, ligamentos e exame",
+  "description": "Quem estende, quem flexiona, o que segura a articulação e o que o exame procura depois de um trauma.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "nodes": [
+   {
+    "id": "raiz",
+    "label": "Joelho",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "extensao",
+    "label": "Extensão",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "reto-femoral",
+    "label": "Reto femoral",
+    "group": "ESTRUTURA",
+    "note": "Estende o joelho e flexiona o quadril. Nervo femoral.",
+    "conceptId": "muscles--reto-femoral",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 141
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "vasto-lateral",
+    "label": "Vasto lateral",
+    "group": "ESTRUTURA",
+    "note": "Estende o joelho. Nervo femoral.",
+    "conceptId": "muscles--vasto-lateral",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "vasto-medial",
+    "label": "Vasto medial",
+    "group": "ESTRUTURA",
+    "note": "Estende o joelho. Nervo femoral.",
+    "conceptId": "muscles--vasto-medial",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "vasto-intermedio",
+    "label": "Vasto intermédio",
+    "group": "ESTRUTURA",
+    "note": "Estende o joelho.",
+    "conceptId": "muscles--vasto-intermedio",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "flexao",
+    "label": "Flexão",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "biceps-femoral",
+    "label": "Bíceps femoral",
+    "group": "ESTRUTURA",
+    "note": "Flexiona o joelho e estende o quadril. Cabeça longa: nervo tibial. Cabeça curta: nervo fibular comum.",
+    "conceptId": "muscles--biceps-femoral",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "semitendineo",
+    "label": "Semitendíneo",
+    "group": "ESTRUTURA",
+    "note": "Flexiona o joelho e estende o quadril. Nervo tibial.",
+    "conceptId": "muscles--semitendineo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "semimembranaceo",
+    "label": "Semimembranáceo",
+    "group": "ESTRUTURA",
+    "note": "Flexiona o joelho e estende o quadril. Nervo tibial.",
+    "conceptId": "muscles--semimembranaceo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 150
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "gracil",
+    "label": "Grácil",
+    "group": "ESTRUTURA",
+    "note": "Aduz e roda medialmente o quadril e flexiona o joelho. Nervo obturatório.",
+    "conceptId": "muscles--gracil",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 145
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "sartorio",
+    "label": "Sartório",
+    "group": "ESTRUTURA",
+    "note": "Flexiona, abduz e roda lateralmente o quadril e flexiona o joelho. Nervo femoral.",
+    "conceptId": "muscles--sartorio",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "gastrocnemio",
+    "label": "Gastrocnêmio",
+    "group": "ESTRUTURA",
+    "note": "Faz a flexão plantar do tornozelo e flexiona o joelho. Nervo tibial.",
+    "conceptId": "muscles--gastrocnemio",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 168
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "popliteo",
+    "label": "Poplíteo",
+    "group": "ESTRUTURA",
+    "note": "Roda medialmente e flexiona o joelho. Destrava o joelho estendido. Nervo tibial.",
+    "conceptId": "muscles--popliteo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 170
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "ligamentos",
+    "label": "Ligamentos",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "lca",
+    "label": "Cruzado anterior",
+    "group": "ESTRUTURA",
+    "note": "Prende-se no côndilo lateral do fêmur. Fica tenso na extensão e resiste à hiperextensão.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 164
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "id": "lcp",
+    "label": "Cruzado posterior",
+    "group": "ESTRUTURA",
+    "note": "Prende-se no côndilo medial do fêmur. É o mais forte dos dois e apoia o joelho flexionado.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 164
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "id": "lcm",
+    "label": "Colateral medial",
+    "group": "ESTRUTURA",
+    "note": "Do epicôndilo medial do fêmur à parte proximal da tíbia.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 164
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 176
+     }
+    ]
+   },
+   {
+    "id": "lcl",
+    "label": "Colateral lateral",
+    "group": "ESTRUTURA",
+    "note": "Do epicôndilo lateral do fêmur à cabeça da fíbula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 164
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 167
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 176
+     }
+    ]
+   },
+   {
+    "id": "meniscos",
+    "label": "Meniscos",
+    "group": "ESTRUTURA",
+    "note": "São dois, em forma de C, sobre a tíbia. O medial se move menos, porque está preso ao colateral medial.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "id": "pata-de-ganso",
+    "label": "Pata de ganso",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "ottawa",
+    "label": "Regras de Ottawa",
+    "group": "TECNICA",
+    "note": "Triam quem precisa de radiografia: 55 anos ou mais, dor na cabeça da fíbula, dor isolada na patela, não flexionar até 90 graus ou não dar quatro passos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 179
+     }
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "from": "raiz",
+    "to": "extensao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 178
+     }
+    ]
+   },
+   {
+    "from": "extensao",
+    "to": "reto-femoral",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 141
+     }
+    ]
+   },
+   {
+    "from": "extensao",
+    "to": "vasto-lateral",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     }
+    ]
+   },
+   {
+    "from": "extensao",
+    "to": "vasto-medial",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     }
+    ]
+   },
+   {
+    "from": "extensao",
+    "to": "vasto-intermedio",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "flexao",
+    "label": "faz",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 178
+     }
+    ]
+   },
+   {
+    "from": "flexao",
+    "to": "biceps-femoral",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     }
+    ]
+   },
+   {
+    "from": "flexao",
+    "to": "semitendineo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     }
+    ]
+   },
+   {
+    "from": "flexao",
+    "to": "semimembranaceo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 150
+     }
+    ]
+   },
+   {
+    "from": "flexao",
+    "to": "gracil",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 145
+     }
+    ]
+   },
+   {
+    "from": "flexao",
+    "to": "sartorio",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     }
+    ]
+   },
+   {
+    "from": "flexao",
+    "to": "gastrocnemio",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 168
+     }
+    ]
+   },
+   {
+    "from": "flexao",
+    "to": "popliteo",
+    "label": "é feita por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 170
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "ligamentos",
+    "label": "é seguro por",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 164
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 176
+     }
+    ]
+   },
+   {
+    "from": "ligamentos",
+    "to": "lca",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 164
+     }
+    ]
+   },
+   {
+    "from": "ligamentos",
+    "to": "lcp",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 164
+     }
+    ]
+   },
+   {
+    "from": "ligamentos",
+    "to": "lcm",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 164
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 176
+     }
+    ]
+   },
+   {
+    "from": "ligamentos",
+    "to": "lcl",
+    "label": "incluem",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 164
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 167
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 176
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "meniscos",
+    "label": "é acolchoado pelos",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "pata-de-ganso",
+    "label": "tem, do lado medial, a",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 165
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "ottawa",
+    "label": "depois de trauma, pede as",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 179
+     }
+    ]
+   },
+   {
+    "from": "sartorio",
+    "to": "pata-de-ganso",
+    "label": "se insere na",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 165
+     }
+    ]
+   },
+   {
+    "from": "gracil",
+    "to": "pata-de-ganso",
+    "label": "se insere na",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 145
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 165
+     }
+    ]
+   },
+   {
+    "from": "semitendineo",
+    "to": "pata-de-ganso",
+    "label": "se insere na",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 165
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "membro-inferior-perna-e-pe",
+  "title": "Tornozelo e pé: músculos, nervos e entorse",
+  "description": "Os músculos da perna pelo nervo que recebem, e o que olhar depois de uma entorse.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "nodes": [
+   {
+    "id": "raiz",
+    "label": "Tornozelo e pé",
+    "group": "ESTRUTURA"
+   },
+   {
+    "id": "tibial",
+    "label": "Nervo tibial",
+    "group": "NERVO"
+   },
+   {
+    "id": "gastrocnemio",
+    "label": "Gastrocnêmio",
+    "group": "ESTRUTURA",
+    "note": "Faz a flexão plantar do tornozelo e flexiona o joelho. Nervo tibial.",
+    "conceptId": "muscles--gastrocnemio",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 168
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "soleo",
+    "label": "Sóleo",
+    "group": "ESTRUTURA",
+    "note": "Faz a flexão plantar do tornozelo. Nervo tibial.",
+    "conceptId": "muscles--soleo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 169
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "plantar",
+    "label": "Plantar",
+    "group": "ESTRUTURA",
+    "note": "Faz a flexão plantar do tornozelo e ajuda a flexionar o joelho. Nervo tibial.",
+    "conceptId": "muscles--plantar",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 169
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "tibial-posterior",
+    "label": "Tibial posterior",
+    "group": "ESTRUTURA",
+    "note": "Faz a flexão plantar do tornozelo e a inversão do pé. Nervo tibial.",
+    "conceptId": "muscles--tibial-posterior",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     }
+    ]
+   },
+   {
+    "id": "fibular-superficial",
+    "label": "Nervo fibular superficial",
+    "group": "NERVO"
+   },
+   {
+    "id": "fibular-longo",
+    "label": "Fibular longo",
+    "group": "ESTRUTURA",
+    "note": "Faz a eversão do pé e a flexão plantar do tornozelo. Nervo fibular superficial.",
+    "conceptId": "muscles--fibular-longo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 170
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "fibular-curto",
+    "label": "Fibular curto",
+    "group": "ESTRUTURA",
+    "note": "Faz a eversão do pé e a flexão plantar do tornozelo. Nervo fibular superficial.",
+    "conceptId": "muscles--fibular-curto",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 171
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "fibular-profundo",
+    "label": "Nervo fibular profundo",
+    "group": "NERVO"
+   },
+   {
+    "id": "tibial-anterior",
+    "label": "Tibial anterior",
+    "group": "ESTRUTURA",
+    "note": "Faz a dorsiflexão do tornozelo e a inversão do pé. Nervo fibular profundo.",
+    "conceptId": "muscles--tibial-anterior",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "entorse",
+    "label": "Entorse lateral",
+    "group": "AVALIACAO",
+    "note": "Costuma vir da flexão plantar com inversão. É a entorse mais comum do tornozelo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 204
+     }
+    ]
+   },
+   {
+    "id": "talofibular",
+    "label": "Ligamento talofibular anterior",
+    "group": "ESTRUTURA",
+    "note": "Vai do maléolo lateral ao colo do tálus.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 198
+     }
+    ]
+   },
+   {
+    "id": "arcos",
+    "label": "Arcos do pé",
+    "group": "ESTRUTURA",
+    "note": "São três: o longitudinal medial, que é o mais alto, o longitudinal lateral e o transverso. Absorvem o choque da pisada.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   {
+    "id": "ottawa",
+    "label": "Regras de Ottawa",
+    "group": "TECNICA",
+    "note": "Triam quem precisa de radiografia: dor óssea nos maléolos, no navicular ou na base do quinto metatarso, ou não dar quatro passos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 204
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 205
+     }
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "from": "raiz",
+    "to": "tibial",
+    "label": "é movido pelo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 168
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 169
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     }
+    ]
+   },
+   {
+    "from": "tibial",
+    "to": "gastrocnemio",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 168
+     }
+    ]
+   },
+   {
+    "from": "tibial",
+    "to": "soleo",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 169
+     }
+    ]
+   },
+   {
+    "from": "tibial",
+    "to": "plantar",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 169
+     }
+    ]
+   },
+   {
+    "from": "tibial",
+    "to": "tibial-posterior",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "fibular-superficial",
+    "label": "é movido pelo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 170
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 171
+     }
+    ]
+   },
+   {
+    "from": "fibular-superficial",
+    "to": "fibular-longo",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 170
+     }
+    ]
+   },
+   {
+    "from": "fibular-superficial",
+    "to": "fibular-curto",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 171
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "fibular-profundo",
+    "label": "é movido pelo",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     }
+    ]
+   },
+   {
+    "from": "fibular-profundo",
+    "to": "tibial-anterior",
+    "label": "inerva",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "entorse",
+    "label": "pode sofrer",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 204
+     }
+    ]
+   },
+   {
+    "from": "entorse",
+    "to": "talofibular",
+    "label": "atinge mais o",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 204
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "arcos",
+    "label": "apoia o peso nos",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   {
+    "from": "entorse",
+    "to": "ottawa",
+    "label": "pede as",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 204
+     }
+    ]
+   },
+   {
+    "from": "tibial-anterior",
+    "to": "tibial-posterior",
+    "label": "faz a inversão junto com o",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     }
+    ]
+   },
+   {
+    "from": "soleo",
+    "to": "gastrocnemio",
+    "label": "faz a flexão plantar junto com o",
+    "tree": false,
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 168
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 169
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -93,6 +93,7 @@ O bloco de licença de cada artigo foi lido no registro do PMC, e nenhum consta 
 
 | Obra | Revista, ano | Licença | Onde está escrita | Páginas |
 | --- | --- | --- | --- | --- |
+| [Hip Adductor Intramuscular Nerve Distribution Pattern of Children](https://doi.org/10.3389/fneur.2019.00616), só para os nervos dos adutores | Front Neurol, 2019 | CC BY 4.0 | p. 11; a versão está no registro do PMC | 11 |
 | [The 2022 International Society for Hip Preservation (ISHA) physiotherapy agreement on assessment and treatment of greater trochanteric pain syndrome (GTPS): an international consensus statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC10234389/) | J Hip Preserv Surg, 2023 | CC BY 4.0 | p. 1 | 9 |
 | [Hip and groin pain in physically active adults with a focus on terminology, clinical examination and imaging: A formal ESSKA-EHPA-ESMA Consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC13622907/) | Knee Surg Sports Traumatol Arthrosc, 2026 | CC BY 4.0 | p. 1 | 12 |
 | [Efficacy and potential determinants of exercise therapy in knee and hip osteoarthritis: A systematic review and meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC6880792/) | Ann Phys Rehabil Med, 2019 | CC BY 4.0 | p. 1 | 10 |
@@ -174,7 +175,7 @@ Três artigos trazem a licença só no registro do PMC, e não no texto do PDF: 
 - **Amplitude normal da coluna lombar, do punho e da mão:** o CDC mede só ombro, cotovelo, quadril, joelho e tornozelo.
 - **Testes especiais, um por um:** só os que as diretrizes e consensos da lista descrevem.
 - **Eletroterapia, recursos térmicos, pediatria, saúde da mulher e cardiologia:** fora desta primeira versão.
-- **Onze músculos do laboratório** não têm ficha no Hands-on Anatomy: vasto intermédio, adutor curto, diafragma, intercostais externos e internos, subclávio, platisma, orbicular do olho, orbicular da boca, zigomático maior e zigomático menor. O manual de Iowa dá origem, inserção e ação; a inervação fica vazia se nenhuma fonte aberta a trouxer.
+- **Onze músculos do laboratório** não têm ficha no Hands-on Anatomy: vasto intermédio, adutor curto, diafragma, intercostais externos e internos, subclávio, platisma, orbicular do olho, orbicular da boca, zigomático maior e zigomático menor. A OpenStax dá origem, inserção e ação dos dois da coxa, e o manual de Iowa, dos outros; a inervação fica vazia se nenhuma fonte aberta a trouxer. O adutor curto já tem a dele; o vasto intermédio, não.
 - **Leis 6.316/1975 e 8.856/1994:** faltam os endereços oficiais.
 
 ## Cuidado com o livro principal

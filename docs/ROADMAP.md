@@ -47,15 +47,22 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Pendências
 
-- **Lotes 3 a 9 do conteúdo** (fase 10), na ordem do [mapa aprovado](MAPA_DO_CONTEUDO.md). Os lotes [1](conferencia/lote-1.md) e [2](conferencia/lote-2.md) esperam a conferência do dono.
-- **Simulados** de fundamentos e do membro superior (fase 10): vêm no lote 3, com o importador de simulados.
-- **Importadores** (fase 10) de simulados, linhas do tempo, protocolos e vídeos, com `ShippedDrafts`, como os de fichas, questões e mapas.
+- **Lotes 4 a 9 do conteúdo** (fase 10), na ordem do [mapa aprovado](MAPA_DO_CONTEUDO.md). Os lotes [1](conferencia/lote-1.md), [2](conferencia/lote-2.md) e [3](conferencia/lote-3.md) esperam a conferência do dono.
+- **Importadores** (fase 10) de linhas do tempo, protocolos e vídeos, com `ShippedDrafts`, como os de fichas, questões, mapas e simulados.
 - **Limpar o banco no ar** (fase 10): o dono atualiza e apaga as fontes fechadas pela tela ([passos](COMPUTADOR.md)).
 - **Trocar o nome visível** de FisioVision para fisionation (fase 11).
 - **Telas do plano pago** e do "adiantar" (fase 11). O backend está pronto ([ADR-0014](adr/0014-planos.md)).
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 21/12/2026, fase 10, lote 3: membro inferior e simulados
+
+Entrou: 44 fichas (os 27 músculos do membro inferior e 17 ossos), 80 questões, 3 mapas mentais (quadril, joelho, tornozelo e pé) e 3 simulados: fundamentos, membro superior e membro inferior. Uma fonte nova, o artigo dos nervos dos adutores (CC BY 4.0). O sacro fica para o lote 4, com o tronco. Tudo é rascunho até o dono publicar. O que conferir, página por página, está em [conferencia/lote-3.md](conferencia/lote-3.md).
+
+Feito no app: `content/simulados` entra sozinho quando o app sobe, depois das questões, com as mesmas regras. Questão que o dono já descartou fica de fora do simulado.
+
+Corrigido: descartar uma questão que estava num simulado dava erro de banco. Agora ela sai do simulado junto.
 
 ### 21/12/2026, fase 10, correção do lote 1: um capítulo com outra licença
 
