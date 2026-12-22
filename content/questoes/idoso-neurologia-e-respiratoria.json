@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "idoso-quantos-caem",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A cada ano, quantas pessoas idosas caem?",
+  "choices": [
+   {
+    "text": "Quase uma em cada três",
+    "correct": true,
+    "explanation": "É um dos motivos para treinar equilíbrio e força."
+   },
+   {
+    "text": "Uma em cada vinte",
+    "correct": false,
+    "explanation": "É bem mais comum que isso."
+   },
+   {
+    "text": "Uma em cada cem",
+    "correct": false,
+    "explanation": "É bem mais comum que isso."
+   },
+   {
+    "text": "Todas",
+    "correct": false,
+    "explanation": "A maioria não cai em um ano."
+   }
+  ],
+  "explanation": "Por isso perguntar sobre quedas faz parte da avaliação do idoso.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "exercicio-e-quedas",
+    "page": 1,
+    "to": 2
+   }
+  ]
+ },
+ {
+  "id": "idoso-cai-de-novo",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Quando se diz que a pessoa cai de forma recorrente?",
+  "choices": [
+   {
+    "text": "Uma queda na vida",
+    "correct": false,
+    "explanation": "Uma queda só não basta."
+   },
+   {
+    "text": "Uma queda por ano",
+    "correct": false,
+    "explanation": "Pede atenção, mas não é essa a definição."
+   },
+   {
+    "text": "Pelo menos duas quedas em seis meses",
+    "correct": true,
+    "explanation": "É a definição da revisão."
+   },
+   {
+    "text": "Só se houver fratura",
+    "correct": false,
+    "explanation": "A definição não depende de lesão."
+   }
+  ],
+  "explanation": "Vale anotar a data de cada queda.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-e-quedas",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "idoso-numeros-de-risco",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada medida ao resultado que mostra risco maior de queda, segundo a revisão.",
+  "pairs": [
+   {
+    "left": "Timed Up and Go",
+    "right": "13,5 segundos ou mais"
+   },
+   {
+    "left": "Velocidade da marcha",
+    "right": "Menos de 1 metro por segundo"
+   },
+   {
+    "left": "Tempo em pé no Romberg modificado",
+    "right": "19 segundos ou menos"
+   }
+  ],
+  "explanation": "O CDC usa outro corte para o TUG: 12 segundos ou mais. Diga sempre qual corte você usou.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "exercicio-e-quedas",
+    "page": 2
+   },
+   {
+    "source": "steadi-tug",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "idoso-perna-fraca",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Perna fraca aumenta o risco de queda no idoso.",
+  "statementTrue": true,
+  "explanation": "Por isso o treino de força das pernas entra na prevenção.",
+  "conceptId": "muscles--reto-femoral",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "exercicio-e-quedas",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "idoso-otago-por-semana",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Quantas vezes por semana fazer o programa Otago, no mínimo?",
+  "choices": [
+   {
+    "text": "1",
+    "correct": false,
+    "explanation": "É pouco para esse programa."
+   },
+   {
+    "text": "3",
+    "correct": true,
+    "explanation": "É o mínimo que a revisão descreve."
+   },
+   {
+    "text": "7",
+    "correct": false,
+    "explanation": "Não precisa ser todo dia."
+   },
+   {
+    "text": "Uma vez por mês",
+    "correct": false,
+    "explanation": "É pouco."
+   }
+  ],
+  "explanation": "O fisioterapeuta acompanha por telefone e por visitas em casa.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "programa-otago",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "idoso-otago-tempo",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada parte da sessão de Otago ao tempo dela.",
+  "pairs": [
+   {
+    "left": "Aquecimento",
+    "right": "5 minutos"
+   },
+   {
+    "left": "Força e equilíbrio",
+    "right": "Cerca de 30 minutos"
+   },
+   {
+    "left": "Caminhada",
+    "right": "10 minutos"
+   }
+  ],
+  "explanation": "A sessão inteira dura uns 45 minutos.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "programa-otago",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "idoso-otago-aumentar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Como o programa Otago fica mais difícil?",
+  "choices": [
+   {
+    "text": "A pessoa treina cada vez mais rápido",
+    "correct": false,
+    "explanation": "Velocidade não é a regra do programa."
+   },
+   {
+    "text": "Troca de aparelho toda semana",
+    "correct": false,
+    "explanation": "Ele não precisa de aparelho de academia."
+   },
+   {
+    "text": "Não fica: é sempre igual",
+    "correct": false,
+    "explanation": "Ele aumenta aos poucos."
+   },
+   {
+    "text": "Por níveis, de A a D",
+    "correct": true,
+    "explanation": "A intensidade sobe a cada nível."
+   }
+  ],
+  "explanation": "Cada pessoa sobe de nível no seu tempo.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "programa-otago",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "idoso-tai-chi",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "O tai chi também ajuda na prevenção de quedas do idoso.",
+  "statementTrue": true,
+  "explanation": "Num estudo que comparou os dois, tai chi e Otago melhoraram o equilíbrio. O CDC também cita o tai chi.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "programa-otago",
+    "page": 6
+   },
+   {
+    "source": "steadi-equilibrio",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "idoso-exercicio-zera-quedas",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "O idoso que treina força e equilíbrio não cai mais.",
+  "statementTrue": false,
+  "explanation": "O número de quedas diminui bastante. O número de pessoas que caem diminui menos. O risco baixa, mas não some.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-e-quedas",
+    "page": 11
+   },
+   {
+    "source": "exercicio-e-quedas",
+    "page": 14
+   }
+  ]
+ },
+ {
+  "id": "idoso-nao-sustenta-o-peso",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O idoso não consegue sustentar o próprio peso em pé. Por onde começar?",
+  "choices": [
+   {
+    "text": "Força e equilíbrio",
+    "correct": true,
+    "explanation": "São a prioridade antes de andar."
+   },
+   {
+    "text": "Caminhada longa",
+    "correct": false,
+    "explanation": "Ainda não é segura."
+   },
+   {
+    "text": "Bicicleta na rua",
+    "correct": false,
+    "explanation": "Ainda não é segura."
+   },
+   {
+    "text": "Repouso",
+    "correct": false,
+    "explanation": "Ficar parado piora a força."
+   }
+  ],
+  "explanation": "A caminhada vem depois, quando ele já consegue ficar em pé.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-no-idoso",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "idoso-caminhada-no-comeco",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Quanto tempo de exercício aeróbico para um idoso que está começando?",
+  "choices": [
+   {
+    "text": "60 minutos",
+    "correct": false,
+    "explanation": "É muito para começar."
+   },
+   {
+    "text": "45 minutos",
+    "correct": false,
+    "explanation": "É muito para começar."
+   },
+   {
+    "text": "De 5 a 10 minutos, ou menos",
+    "correct": true,
+    "explanation": "Aumente aos poucos."
+   },
+   {
+    "text": "2 horas",
+    "correct": false,
+    "explanation": "É muito para começar."
+   }
+  ],
+  "explanation": "Depois de algumas semanas, a meta é chegar a 20 ou 30 minutos.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-no-idoso",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "idoso-um-tipo-de-cada-vez",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Para o idoso parado há muito tempo, vale começar com um tipo só de exercício e somar os outros depois.",
+  "statementTrue": true,
+  "explanation": "Assim ele se adapta e desiste menos. A meta continua sendo juntar força, equilíbrio, aeróbico e flexibilidade.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-no-idoso",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "avc-tipo-mais-comum",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Qual é o tipo mais comum de AVC?",
+  "choices": [
+   {
+    "text": "Hemorrágico",
+    "correct": false,
+    "explanation": "É de 10% a 20% dos casos."
+   },
+   {
+    "text": "Isquêmico",
+    "correct": true,
+    "explanation": "Um vaso entope, e falta sangue no cérebro."
+   },
+   {
+    "text": "Os dois são iguais",
+    "correct": false,
+    "explanation": "O isquêmico é bem mais comum."
+   },
+   {
+    "text": "Traumático",
+    "correct": false,
+    "explanation": "AVC não é pancada na cabeça."
+   }
+  ],
+  "explanation": "Ele responde por 80% a 90% dos casos. O hemorrágico fica com o resto.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "avc-diretriz",
+    "page": 23
+   }
+  ]
+ },
+ {
+  "id": "avc-sinais-de-avc",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que faz suspeitar de AVC quando começa de repente?",
+  "choices": [
+   {
+    "text": "Rosto torto de um lado",
+    "correct": true,
+    "explanation": "É um dos sinais."
+   },
+   {
+    "text": "Fraqueza em um braço",
+    "correct": true,
+    "explanation": "É um dos sinais."
+   },
+   {
+    "text": "Fala enrolada",
+    "correct": true,
+    "explanation": "Não entender o que os outros dizem também conta."
+   },
+   {
+    "text": "Dor no joelho ao subir escada",
+    "correct": false,
+    "explanation": "Não é sinal de AVC."
+   }
+  ],
+  "explanation": "Chame a emergência na hora. Cada minuto conta.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "avc-diretriz",
+    "page": 23
+   }
+  ]
+ },
+ {
+  "id": "avc-fases-do-avc",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada fase do AVC ao tempo dela.",
+  "pairs": [
+   {
+    "left": "Hiperaguda",
+    "right": "Até 24 horas"
+   },
+   {
+    "left": "Aguda",
+    "right": "De 1 a 7 dias"
+   },
+   {
+    "left": "Subaguda",
+    "right": "De 7 dias a 6 meses"
+   },
+   {
+    "left": "Crônica",
+    "right": "Mais de 6 meses"
+   }
+  ],
+  "explanation": "A fase ajuda a escolher o que fazer. O que mais muda o plano é o estado da pessoa.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avc-diretriz-brasileira",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "avc-primeiras-24-horas",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Tirar a pessoa da cama com muita intensidade nas primeiras 24 horas depois do AVC é uma boa ideia?",
+  "choices": [
+   {
+    "text": "Sim, quanto mais cedo e mais forte, melhor",
+    "correct": false,
+    "explanation": "O estudo mostrou o contrário."
+   },
+   {
+    "text": "Sim, mas só no AVC grave",
+    "correct": false,
+    "explanation": "No grave, o risco é ainda maior."
+   },
+   {
+    "text": "Tanto faz",
+    "correct": false,
+    "explanation": "Faz diferença no resultado."
+   },
+   {
+    "text": "Não",
+    "correct": true,
+    "explanation": "As duas fontes brasileiras não recomendam."
+   }
+  ],
+  "explanation": "Num estudo com 2.104 pessoas, isso diminuiu a chance de um bom resultado.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avc-diretriz-brasileira",
+    "page": 5
+   },
+   {
+    "source": "avc-primeiros-dias",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "avc-quando-tirar-da-cama",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Quando o protocolo brasileiro sugere começar a tirar da cama depois do AVC?",
+  "choices": [
+   {
+    "text": "Na primeira hora",
+    "correct": false,
+    "explanation": "É cedo demais."
+   },
+   {
+    "text": "Entre 24 e 48 horas",
+    "correct": true,
+    "explanation": "Se a pessoa cumprir os critérios de segurança."
+   },
+   {
+    "text": "Depois de uma semana",
+    "correct": false,
+    "explanation": "É tarde: o repouso longo também faz mal."
+   },
+   {
+    "text": "Só depois da alta",
+    "correct": false,
+    "explanation": "Começa no hospital."
+   }
+  ],
+  "explanation": "Antes, confira os critérios de segurança.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avc-primeiros-dias",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "avc-ir-ao-banheiro",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "No AVC leve, a pessoa que anda com pouca ou nenhuma ajuda pode ir ao banheiro nas primeiras 24 horas.",
+  "statementTrue": true,
+  "explanation": "O protocolo libera quando a nota da escala NIHSS vai de 0 a 7.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avc-primeiros-dias",
+    "page": 9
+   },
+   {
+    "source": "avc-primeiros-dias",
+    "page": 10
+   }
+  ]
+ },
+ {
+  "id": "avc-dose-no-hospital",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Nos primeiros dias do AVC, como dividir o tempo fora da cama?",
+  "choices": [
+   {
+    "text": "Uma sessão de 1 hora",
+    "correct": false,
+    "explanation": "Sessão longa piorou o resultado."
+   },
+   {
+    "text": "Uma sessão por semana",
+    "correct": false,
+    "explanation": "É pouco."
+   },
+   {
+    "text": "De 2 a 4 sessões por dia, de uns 10 minutos",
+    "correct": true,
+    "explanation": "Conta só o tempo ativo, sem as pausas."
+   },
+   {
+    "text": "O dia todo em pé",
+    "correct": false,
+    "explanation": "É demais."
+   }
+  ],
+  "explanation": "Sessões curtas e frequentes deram melhor resultado que uma longa.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avc-primeiros-dias",
+    "page": 10
+   },
+   {
+    "source": "avc-primeiros-dias",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "avc-movimento-passivo",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Mexer as pernas da pessoa deitada, sem ela participar, conta como mobilização depois do AVC.",
+  "statementTrue": false,
+  "explanation": "Mobilizar é sentar na beira da cama, levantar, ficar na cadeira e andar, com a pessoa participando.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "avc-primeiros-dias",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "avc-quando-nao-comecar",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Nos primeiros dias do AVC, o que impede começar a mobilização?",
+  "choices": [
+   {
+    "text": "Coração a 130 batimentos por minuto em repouso",
+    "correct": true,
+    "explanation": "O limite é de 40 a 110."
+   },
+   {
+    "text": "Febre de 39 °C",
+    "correct": true,
+    "explanation": "O limite é 38,5 °C."
+   },
+   {
+    "text": "Sangramento que não parou",
+    "correct": true,
+    "explanation": "Primeiro é preciso controlar."
+   },
+   {
+    "text": "Ter dormido mal",
+    "correct": false,
+    "explanation": "Não está entre os critérios."
+   }
+  ],
+  "explanation": "Reavalie sempre antes de cada sessão. Na dúvida, fale com a equipe.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avc-diretriz-brasileira",
+    "page": 4
+   },
+   {
+    "source": "avc-primeiros-dias",
+    "page": 8
+   },
+   {
+    "source": "avc-primeiros-dias",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "avc-quando-parar",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Durante a mobilização depois do AVC, quando parar e voltar para a cama?",
+  "choices": [
+   {
+    "text": "O coração fica acima de 120",
+    "correct": true,
+    "explanation": "É critério para parar."
+   },
+   {
+    "text": "A saturação fica abaixo de 90%",
+    "correct": true,
+    "explanation": "É critério para parar."
+   },
+   {
+    "text": "Dor no peito",
+    "correct": true,
+    "explanation": "É preciso pensar no coração."
+   },
+   {
+    "text": "A pessoa consegue conversar",
+    "correct": false,
+    "explanation": "Isso mostra que o esforço está leve."
+   }
+  ],
+  "explanation": "Avise a equipe e anote o que aconteceu.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avc-primeiros-dias",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "avc-avc-grave",
+  "type": "ESCOLHA_UNICA",
+  "stem": "No AVC muito grave (NIHSS acima de 16), como deve ser a mobilização?",
+  "choices": [
+   {
+    "text": "No máximo 10 minutos, com pouca intensidade",
+    "correct": true,
+    "explanation": "Muita intensidade pode fazer mal."
+   },
+   {
+    "text": "Igual à do AVC leve, sem limite",
+    "correct": false,
+    "explanation": "O grave tolera menos."
+   },
+   {
+    "text": "Proibida até a alta",
+    "correct": false,
+    "explanation": "Ela pode ser feita, com critério."
+   },
+   {
+    "text": "Só com peso",
+    "correct": false,
+    "explanation": "O começo é leve."
+   }
+  ],
+  "explanation": "Idade acima de 80 anos e AVC hemorrágico também pedem mais cuidado.",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "avc-primeiros-dias",
+    "page": 10
+   },
+   {
+    "source": "avc-primeiros-dias",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "avc-niveis-de-mobilidade",
+  "type": "ORDENACAO",
+  "stem": "Ordene os níveis de mobilidade depois do AVC, do mais dependente ao mais independente.",
+  "choices": [
+   {
+    "text": "Só fica deitado",
+    "correct": false
+   },
+   {
+    "text": "Senta com ajuda",
+    "correct": false
+   },
+   {
+    "text": "Fica em pé com ajuda",
+    "correct": false
+   },
+   {
+    "text": "Anda com ajuda",
+    "correct": false
+   },
+   {
+    "text": "Anda sozinho",
+    "correct": false
+   }
+  ],
+  "explanation": "O plano muda a cada nível. A meta de cada sessão é ir um pouco além da anterior.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "avc-primeiros-dias",
+    "page": 12
+   }
+  ]
+ },
+ {
+  "id": "avc-ombro-doloroso",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Depois do AVC, o que ajuda a evitar dor no ombro fraco?",
+  "choices": [
+   {
+    "text": "Apoiar o braço todo, sem deixar cair",
+    "correct": true,
+    "explanation": "Nenhuma parte deve ficar pendurada."
+   },
+   {
+    "text": "Não puxar a pessoa pelo braço",
+    "correct": true,
+    "explanation": "Nem segurar pelas axilas ao transferir."
+   },
+   {
+    "text": "Elevar acima de 90° só com rotação lateral",
+    "correct": true,
+    "explanation": "Assim o tubérculo maior não aperta contra o acrômio."
+   },
+   {
+    "text": "Usar polia para elevar o braço",
+    "correct": false,
+    "explanation": "A polia não deve ser usada."
+   }
+  ],
+  "explanation": "A dor no ombro é comum e atrapalha a reabilitação.",
+  "conceptId": "skeleton--humerus",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avc-primeiros-dias",
+    "page": 14
+   },
+   {
+    "source": "avc-diretriz-brasileira",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "avc-treino-principal",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que mais ajuda a recuperar o movimento depois do AVC?",
+  "choices": [
+   {
+    "text": "Repetir a tarefa que a pessoa quer voltar a fazer",
+    "correct": true,
+    "explanation": "É o treino orientado à tarefa. Pode ser alcançar, levantar ou andar."
+   },
+   {
+    "text": "Só alongar",
+    "correct": false,
+    "explanation": "Alongar não treina a tarefa."
+   },
+   {
+    "text": "Esperar o cérebro se recuperar",
+    "correct": false,
+    "explanation": "O treino faz parte da recuperação."
+   },
+   {
+    "text": "Só massagem",
+    "correct": false,
+    "explanation": "Ela não treina o movimento."
+   }
+  ],
+  "explanation": "É a única recomendação forte da diretriz dos EUA para o treino motor.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "avc-diretriz",
+    "page": 28
+   },
+   {
+    "source": "avc-diretriz",
+    "page": 29
+   },
+   {
+    "source": "avc-diretriz",
+    "page": 38
+   }
+  ]
+ },
+ {
+  "id": "avc-como-e-o-espelho",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Como é a terapia do espelho depois do AVC?",
+  "choices": [
+   {
+    "text": "A pessoa anda olhando para o espelho",
+    "correct": false,
+    "explanation": "O espelho fica parado, na frente do corpo."
+   },
+   {
+    "text": "O terapeuta faz o movimento, e ela imita",
+    "correct": false,
+    "explanation": "Quem se move é a própria pessoa."
+   },
+   {
+    "text": "Ela fecha os olhos e imagina",
+    "correct": false,
+    "explanation": "Isso é imagética motora."
+   },
+   {
+    "text": "Ela move o lado bom e olha o reflexo, como se fosse o lado fraco",
+    "correct": true,
+    "explanation": "Ao mesmo tempo, tenta mover o lado fraco."
+   }
+  ],
+  "explanation": "O estudo típico usou de 15 a 60 minutos, de 3 a 7 vezes por semana.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avc-diretriz",
+    "page": 40
+   }
+  ]
+ },
+ {
+  "id": "avc-negligencia",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A pessoa ignora o que está do lado esquerdo do corpo depois do AVC. Em que lado do cérebro a lesão é mais comum?",
+  "choices": [
+   {
+    "text": "Esquerdo",
+    "correct": false,
+    "explanation": "É bem menos comum."
+   },
+   {
+    "text": "Direito",
+    "correct": true,
+    "explanation": "A pessoa não percebe o lado oposto ao da lesão."
+   },
+   {
+    "text": "Nos dois iguais",
+    "correct": false,
+    "explanation": "O direito é bem mais comum."
+   },
+   {
+    "text": "No cerebelo",
+    "correct": false,
+    "explanation": "Ele cuida mais da coordenação."
+   }
+  ],
+  "explanation": "É a negligência espacial unilateral. A terapia do espelho pode ajudar.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avc-diretriz",
+    "page": 40
+   }
+  ]
+ },
+ {
+  "id": "avc-exercicio-depois-do-avc",
+  "type": "ASSOCIACAO",
+  "stem": "Com a pessoa estável, ligue cada item do exercício aeróbico depois do AVC à recomendação brasileira.",
+  "pairs": [
+   {
+    "left": "Vezes por semana",
+    "right": "3"
+   },
+   {
+    "left": "Tempo de cada sessão",
+    "right": "Mais de 20 minutos"
+   },
+   {
+    "left": "Aquecimento e relaxamento",
+    "right": "5 minutos cada"
+   },
+   {
+    "left": "Tempo mínimo de programa",
+    "right": "8 semanas"
+   }
+  ],
+  "explanation": "Depois das 8 semanas, o exercício continua para sempre, e a pessoa aprende a fazer sozinha.",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "avc-diretriz-brasileira",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "avc-robo-e-realidade-virtual",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "A diretriz dos EUA diz que robô e realidade virtual já provaram ser melhores que o treino comum depois do AVC.",
+  "statementTrue": false,
+  "explanation": "Ela diz que falta prova a favor ou contra. A esteira com suporte de peso está na mesma situação.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avc-diretriz",
+    "page": 29
+   }
+  ]
+ },
+ {
+  "id": "avc-cabeceira-da-cama",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Nas primeiras 24 horas do AVC, deitar reto ou com a cabeceira a 30° muda a recuperação?",
+  "choices": [
+   {
+    "text": "Sim, reto é muito melhor",
+    "correct": false,
+    "explanation": "Num estudo com 11.093 pessoas, não houve diferença."
+   },
+   {
+    "text": "Sim, sentado cura mais rápido",
+    "correct": false,
+    "explanation": "Não houve diferença."
+   },
+   {
+    "text": "Não",
+    "correct": true,
+    "explanation": "O resultado, as mortes e a pneumonia foram parecidos."
+   },
+   {
+    "text": "Só no AVC hemorrágico",
+    "correct": false,
+    "explanation": "Também não houve diferença nele."
+   }
+  ],
+  "explanation": "Escolha a posição mais confortável. Com risco de aspirar ou com falta de ar, mantenha a cabeceira a pelo menos 30°.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "avc-primeiros-dias",
+    "page": 12
+   },
+   {
+    "source": "avc-diretriz-brasileira",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "dpoc-parte-principal",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Qual é a parte mais importante da reabilitação pulmonar na DPOC?",
+  "choices": [
+   {
+    "text": "Repouso",
+    "correct": false,
+    "explanation": "O treino é o centro do programa."
+   },
+   {
+    "text": "Só exercício de respirar",
+    "correct": false,
+    "explanation": "Sozinho, ele deixa de fora o principal."
+   },
+   {
+    "text": "Exercício aeróbico e de força, ajustado e que aumenta aos poucos",
+    "correct": true,
+    "explanation": "Ele melhora o fôlego, a força e a qualidade de vida."
+   },
+   {
+    "text": "Inalação",
+    "correct": false,
+    "explanation": "Ela não é o centro da reabilitação."
+   }
+  ],
+  "explanation": "DPOC é a doença pulmonar obstrutiva crônica.",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "dpoc-pouco-equipamento",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "dpoc-dose-aerobica",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada item do treino aeróbico na DPOC ao que as diretrizes pedem.",
+  "pairs": [
+   {
+    "left": "Tempo",
+    "right": "De 20 a 30 minutos, pelo menos"
+   },
+   {
+    "left": "Frequência",
+    "right": "De 3 a 5 vezes por semana"
+   },
+   {
+    "left": "Intensidade",
+    "right": "Mais de 60% do máximo do teste"
+   }
+  ],
+  "explanation": "A carga sai de um teste, como o de caminhada de 6 minutos.",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dpoc-pouco-equipamento",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "dpoc-dose-de-forca",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Quantas vezes por semana fazer treino de força na DPOC?",
+  "choices": [
+   {
+    "text": "Todo dia",
+    "correct": false,
+    "explanation": "O músculo precisa descansar."
+   },
+   {
+    "text": "2 a 3",
+    "correct": true,
+    "explanation": "Nos músculos grandes."
+   },
+   {
+    "text": "1 por mês",
+    "correct": false,
+    "explanation": "É pouco."
+   },
+   {
+    "text": "Nenhuma: força é proibida",
+    "correct": false,
+    "explanation": "A força faz parte do programa."
+   }
+  ],
+  "explanation": "A carga é a que permite de 8 a 10 repetições. Comece com 1 série e vá até 3.",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dpoc-pouco-equipamento",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "dpoc-sem-academia",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Sem esteira e aparelhos de academia, não dá para fazer reabilitação pulmonar.",
+  "statementTrue": false,
+  "explanation": "Com pouco equipamento, o ganho no teste de caminhada e na força foi parecido com o da academia.",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "dpoc-pouco-equipamento",
+    "page": 1
+   },
+   {
+    "source": "dpoc-pouco-equipamento",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "dpoc-o-que-usar",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que serve para um programa de DPOC com pouco equipamento?",
+  "choices": [
+   {
+    "text": "Caminhada no chão",
+    "correct": true,
+    "explanation": "Foi a mais usada."
+   },
+   {
+    "text": "Faixa ou tubo elástico",
+    "correct": true,
+    "explanation": "Serve para a força."
+   },
+   {
+    "text": "Peso do corpo e subir escada",
+    "correct": true,
+    "explanation": "Também foram usados."
+   },
+   {
+    "text": "Só esteira",
+    "correct": false,
+    "explanation": "Ela é da academia, e não é obrigatória."
+   }
+  ],
+  "explanation": "São as opções dos estudos.",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "dpoc-pouco-equipamento",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "dpoc-intensidade-da-caminhada",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Como acertar a intensidade da caminhada na DPOC?",
+  "choices": [
+   {
+    "text": "Bem devagar, sem sentir nada",
+    "correct": false,
+    "explanation": "É fraco demais para treinar."
+   },
+   {
+    "text": "Até não conseguir respirar",
+    "correct": false,
+    "explanation": "É forte demais."
+   },
+   {
+    "text": "Pela idade",
+    "correct": false,
+    "explanation": "A idade não mostra a capacidade da pessoa."
+   },
+   {
+    "text": "De 75% a 80% da velocidade do teste, ou falta de ar de 3 a 4 numa escala de 0 a 10",
+    "correct": true,
+    "explanation": "As duas formas foram usadas nos estudos."
+   }
+  ],
+  "explanation": "Meça de novo ao longo do programa e ajuste.",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dpoc-pouco-equipamento",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "dpoc-como-aumentar",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Como deixar o treino da DPOC mais difícil sem aparelho?",
+  "choices": [
+   {
+    "text": "Andar por mais tempo",
+    "correct": true,
+    "explanation": "Foi um jeito comum."
+   },
+   {
+    "text": "Andar mais rápido",
+    "correct": true,
+    "explanation": "Foi um jeito comum."
+   },
+   {
+    "text": "Usar elástico mais grosso",
+    "correct": true,
+    "explanation": "Ou somar mais um elástico."
+   },
+   {
+    "text": "Prender a respiração",
+    "correct": false,
+    "explanation": "Não está nos estudos e não treina nada disso."
+   }
+  ],
+  "explanation": "Mude uma coisa de cada vez.",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "dpoc-pouco-equipamento",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "dpoc-metros-a-mais",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Com pouco equipamento, quanto as pessoas com DPOC ganharam no teste de caminhada de 6 minutos, contra o cuidado comum?",
+  "choices": [
+   {
+    "text": "Cerca de 85 metros",
+    "correct": true,
+    "explanation": "É quase três vezes o mínimo que importa."
+   },
+   {
+    "text": "Cerca de 5 metros",
+    "correct": false,
+    "explanation": "Seria pequeno demais."
+   },
+   {
+    "text": "Cerca de 500 metros",
+    "correct": false,
+    "explanation": "É exagero."
+   },
+   {
+    "text": "Nada",
+    "correct": false,
+    "explanation": "Houve ganho."
+   }
+  ],
+  "explanation": "Um ganho de 30 metros já faz diferença na vida.",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "dpoc-pouco-equipamento",
+    "page": 1
+   },
+   {
+    "source": "dpoc-pouco-equipamento",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "dpoc-falta-de-ar",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Já está provado que o programa com pouco equipamento diminui a falta de ar na DPOC.",
+  "statementTrue": false,
+  "explanation": "O fôlego para andar e a qualidade de vida melhoraram. Na falta de ar, os estudos não concordam.",
+  "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "dpoc-pouco-equipamento",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "uti-o-que-e-a-sindrome",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que é a síndrome pós-cuidados intensivos?",
+  "choices": [
+   {
+    "text": "Infecção pega na UTI",
+    "correct": false,
+    "explanation": "É outro problema."
+   },
+   {
+    "text": "Problema novo ou pior no corpo, na mente ou nas emoções, que continua depois da UTI",
+    "correct": true,
+    "explanation": "Basta um dos três estar afetado."
+   },
+   {
+    "text": "Medo de hospital",
+    "correct": false,
+    "explanation": "O medo pode fazer parte, mas a síndrome é maior."
+   },
+   {
+    "text": "Falta de ar para sempre",
+    "correct": false,
+    "explanation": "Não é essa a definição."
+   }
+  ],
+  "explanation": "Em inglês, a sigla é PICS. Ela pode durar anos.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "apos-a-uti",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "uti-tres-areas",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada área da síndrome pós-UTI a um exemplo.",
+  "pairs": [
+   {
+    "left": "Física",
+    "right": "Fraqueza dos músculos"
+   },
+   {
+    "left": "Cognitiva",
+    "right": "Falha de memória e de atenção"
+   },
+   {
+    "left": "Psicológica",
+    "right": "Estresse pós-traumático"
+   }
+  ],
+  "explanation": "Uma área piora a outra. A tristeza, por exemplo, atrapalha o treino.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "apos-a-uti",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "uti-quantos-tem",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Três meses depois da UTI, quantas pessoas ainda têm pelo menos um desses problemas?",
+  "choices": [
+   {
+    "text": "64%",
+    "correct": true,
+    "explanation": "São quase duas em cada três."
+   },
+   {
+    "text": "5%",
+    "correct": false,
+    "explanation": "É muito mais comum."
+   },
+   {
+    "text": "15%",
+    "correct": false,
+    "explanation": "É muito mais comum."
+   },
+   {
+    "text": "100%",
+    "correct": false,
+    "explanation": "Parte das pessoas se recupera."
+   }
+  ],
+  "explanation": "Um ano depois, ainda são mais da metade: 56%.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "apos-a-uti",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "uti-quando-mobilizar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Quando começar a mobilização de quem está na UTI?",
+  "choices": [
+   {
+    "text": "Depois da alta da UTI",
+    "correct": false,
+    "explanation": "É tarde."
+   },
+   {
+    "text": "Depois de duas semanas",
+    "correct": false,
+    "explanation": "É tarde."
+   },
+   {
+    "text": "Nos primeiros dias, em até 72 horas",
+    "correct": true,
+    "explanation": "Vai do exercício na cama até andar."
+   },
+   {
+    "text": "Só quando sair do respirador",
+    "correct": false,
+    "explanation": "Dá para começar antes, com critério."
+   }
+  ],
+  "explanation": "O começo depende de como a pessoa está. É uma recomendação forte.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "apos-a-uti",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "uti-para-que-mobilizar",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que a mobilização precoce na UTI pode melhorar a curto prazo?",
+  "choices": [
+   {
+    "text": "Tempo no respirador",
+    "correct": true,
+    "explanation": "Pode diminuir."
+   },
+   {
+    "text": "Tempo de internação",
+    "correct": true,
+    "explanation": "Pode diminuir."
+   },
+   {
+    "text": "Delírio",
+    "correct": true,
+    "explanation": "A confusão mental aguda fica menos frequente."
+   },
+   {
+    "text": "A cor dos olhos",
+    "correct": false,
+    "explanation": "Não tem relação."
+   }
+  ],
+  "explanation": "Há menos certeza sobre o longo prazo: ali não se viu diferença clara contra o cuidado comum.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "apos-a-uti",
+    "page": 6
+   },
+   {
+    "source": "apos-a-uti",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "uti-musculo-da-inspiracao",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Depois da UTI, treinar os músculos da inspiração com aparelho é recomendado junto com a fisioterapia.",
+  "statementTrue": true,
+  "explanation": "Aumenta a força desses músculos e a qualidade de vida a curto prazo.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "apos-a-uti",
+    "page": 6
+   },
+   {
+    "source": "apos-a-uti",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "uti-antes-de-comer",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A pessoa tem traqueostomia e quer voltar a comer pela boca. O que vem antes?",
+  "choices": [
+   {
+    "text": "Testar com água sozinho no quarto",
+    "correct": false,
+    "explanation": "É perigoso."
+   },
+   {
+    "text": "Esperar um ano",
+    "correct": false,
+    "explanation": "Não há esse prazo."
+   },
+   {
+    "text": "Nada: é só começar",
+    "correct": false,
+    "explanation": "A comida pode ir para o pulmão."
+   },
+   {
+    "text": "Uma avaliação padronizada da deglutição",
+    "correct": true,
+    "explanation": "É feita pela equipe, em geral com a fonoaudiologia."
+   }
+  ],
+  "explanation": "Problema para engolir é comum nessa situação.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "apos-a-uti",
+    "page": 6
+   },
+   {
+    "source": "apos-a-uti",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "uti-evitar-delirio",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que ajuda a evitar o delírio na UTI?",
+  "choices": [
+   {
+    "text": "Mobilizar",
+    "correct": true,
+    "explanation": "É parte da prevenção."
+   },
+   {
+    "text": "Ajudar a pessoa a se orientar",
+    "correct": true,
+    "explanation": "Por exemplo, dizer que dia é."
+   },
+   {
+    "text": "Contato com a família",
+    "correct": true,
+    "explanation": "Diminui o delírio."
+   },
+   {
+    "text": "Haloperidol para todos no respirador",
+    "correct": false,
+    "explanation": "Não teve efeito contra o placebo."
+   }
+  ],
+  "explanation": "Dormir bem e ter menos barulho também ajudam.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "apos-a-uti",
+    "page": 6
+   },
+   {
+    "source": "apos-a-uti",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "uti-diario-da-uti",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Para que serve o diário da UTI?",
+  "choices": [
+   {
+    "text": "Para cobrar a conta",
+    "correct": false,
+    "explanation": "Não é esse o uso."
+   },
+   {
+    "text": "Para diminuir ansiedade, depressão e estresse pós-traumático",
+    "correct": true,
+    "explanation": "Ele ajuda a entender um tempo de que a pessoa não se lembra."
+   },
+   {
+    "text": "Para trocar o prontuário",
+    "correct": false,
+    "explanation": "O prontuário continua."
+   },
+   {
+    "text": "Para marcar remédio",
+    "correct": false,
+    "explanation": "Isso fica no prontuário."
+   }
+  ],
+  "explanation": "A equipe e a família escrevem. Depois, a pessoa lê junto com um profissional.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "apos-a-uti",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "uti-quando-reavaliar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Depois da alta do hospital, quando avaliar de novo quem passou pela UTI?",
+  "choices": [
+   {
+    "text": "Só se a pessoa reclamar",
+    "correct": false,
+    "explanation": "Muita gente não liga o problema à UTI."
+   },
+   {
+    "text": "Em 5 anos",
+    "correct": false,
+    "explanation": "É tarde."
+   },
+   {
+    "text": "Em 2 a 4 semanas",
+    "correct": true,
+    "explanation": "Olhe as três áreas: corpo, mente e emoções."
+   },
+   {
+    "text": "Nunca",
+    "correct": false,
+    "explanation": "O acompanhamento faz parte do cuidado."
+   }
+  ],
+  "explanation": "Depois, repita com regularidade. Os problemas podem aparecer mais tarde.",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "apos-a-uti",
+    "page": 5
+   }
+  ]
+ }
+]

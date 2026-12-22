@@ -1,0 +1,342 @@
+{
+ "id": "caso-queda-no-idoso",
+ "title": "O tapete da cozinha",
+ "summary": "Duas quedas em cinco meses, em pessoa de 78 anos que parou de sair de casa.",
+ "objective": "Reconhecer o risco de queda, medir com testes simples e montar um programa de força e equilíbrio.",
+ "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+ "case": {
+  "origin": "FICTICIO",
+  "steps": [
+   {
+    "stage": "ANAMNESE",
+    "title": "A queixa",
+    "facts": [
+     {
+      "text": "Pessoa de 78 anos, mora com a filha.",
+      "invented": true
+     },
+     {
+      "text": "Caiu na cozinha há cinco meses e no banheiro há um mês. Não quebrou nada.",
+      "invented": true
+     },
+     {
+      "text": "Parou de ir à feira por medo.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que essa história mostra?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "É quem cai de forma recorrente: precisa de avaliação e de um plano",
+       "rating": "ADEQUADA",
+       "feedback": "Duas quedas em seis meses já entram na definição. O medo faz a pessoa se mexer menos, e isso piora a força.",
+       "refs": [
+        {
+         "sourceId": "exercicio-e-quedas",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      },
+      {
+       "text": "É normal da idade",
+       "rating": "INADEQUADA",
+       "feedback": "É comum, mas dá para prevenir com exercício.",
+       "refs": [
+        {
+         "sourceId": "exercicio-e-quedas",
+         "pageStart": 1,
+         "pageEnd": 1
+        },
+        {
+         "sourceId": "exercicio-e-quedas",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      },
+      {
+       "text": "Só seria problema se tivesse quebrado algo",
+       "rating": "INADEQUADA",
+       "feedback": "A definição não depende de fratura. A próxima queda pode ser pior.",
+       "refs": [
+        {
+         "sourceId": "exercicio-e-quedas",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "EXAME",
+    "title": "Os testes",
+    "facts": [
+     {
+      "text": "Timed Up and Go: 15 segundos.",
+      "invented": true
+     },
+     {
+      "text": "No teste das quatro posições, segura 4 segundos com um pé na frente do outro.",
+      "invented": true
+     },
+     {
+      "text": "Levanta da cadeira 7 vezes em 30 segundos.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "Como ler esses testes?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Só o TUG está alterado",
+       "rating": "PARCIAL",
+       "feedback": "O TUG está alterado, sim. Os 4 segundos nas quatro posições também mostram risco.",
+       "refs": [
+        {
+         "sourceId": "steadi-tug",
+         "pageStart": 1,
+         "pageEnd": 1
+        },
+        {
+         "sourceId": "steadi-equilibrio",
+         "pageStart": 1,
+         "pageEnd": 1
+        }
+       ]
+      },
+      {
+       "text": "Os testes mostram risco de queda",
+       "rating": "ADEQUADA",
+       "feedback": "No TUG, 12 segundos ou mais já é risco para o CDC. Não segurar 10 segundos com um pé na frente do outro também.",
+       "refs": [
+        {
+         "sourceId": "steadi-tug",
+         "pageStart": 1,
+         "pageEnd": 1
+        },
+        {
+         "sourceId": "steadi-equilibrio",
+         "pageStart": 1,
+         "pageEnd": 1
+        }
+       ]
+      },
+      {
+       "text": "Está tudo normal para a idade",
+       "rating": "INADEQUADA",
+       "feedback": "Os resultados passam dos cortes de risco.",
+       "refs": [
+        {
+         "sourceId": "steadi-tug",
+         "pageStart": 1,
+         "pageEnd": 1
+        },
+        {
+         "sourceId": "steadi-equilibrio",
+         "pageStart": 1,
+         "pageEnd": 1
+        },
+        {
+         "sourceId": "exercicio-e-quedas",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      }
+     ]
+    },
+    "conceptIds": [
+     "muscles--reto-femoral",
+     "muscles--vasto-lateral",
+     "muscles--vasto-medial"
+    ]
+   },
+   {
+    "stage": "CONDUTA",
+    "title": "O plano",
+    "facts": [
+     {
+      "text": "A filha pergunta se não é melhor a pessoa ficar sentada, para não cair.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que propor? Marque tudo o que couber.",
+     "multiple": true,
+     "options": [
+      {
+       "text": "Só alongamento",
+       "rating": "INADEQUADA",
+       "feedback": "O que diminui quedas é equilíbrio com força.",
+       "refs": [
+        {
+         "sourceId": "exercicio-no-idoso",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      },
+      {
+       "text": "Programa em casa, pelo menos 3 vezes por semana, com visitas e telefonemas",
+       "rating": "ADEQUADA",
+       "feedback": "É assim o programa Otago.",
+       "refs": [
+        {
+         "sourceId": "programa-otago",
+         "pageStart": 3,
+         "pageEnd": 3
+        }
+       ]
+      },
+      {
+       "text": "Treino de força das pernas e de equilíbrio",
+       "rating": "ADEQUADA",
+       "feedback": "É a combinação que mais diminui quedas.",
+       "refs": [
+        {
+         "sourceId": "exercicio-no-idoso",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      },
+      {
+       "text": "Ficar mais tempo sentada",
+       "rating": "INADEQUADA",
+       "feedback": "Ficar parada enfraquece e aumenta o risco.",
+       "refs": [
+        {
+         "sourceId": "exercicio-e-quedas",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      }
+     ]
+    },
+    "conceptIds": [
+     "muscles--reto-femoral",
+     "muscles--vasto-lateral",
+     "muscles--vasto-medial",
+     "muscles--gluteo-medio"
+    ]
+   },
+   {
+    "stage": "REAVALIACAO",
+    "title": "Três meses depois",
+    "facts": [
+     {
+      "text": "O TUG caiu para 11 segundos. Não caiu mais e voltou à feira.",
+      "invented": true
+     },
+     {
+      "text": "Pergunta se já pode parar o exercício.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que responder?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Continuar e subir de nível",
+       "rating": "ADEQUADA",
+       "feedback": "O programa aumenta aos poucos, de A a D. O exercício baixa o risco, mas não o tira de vez.",
+       "consequence": "Um ano depois, continua treinando e saindo de casa.",
+       "refs": [
+        {
+         "sourceId": "programa-otago",
+         "pageStart": 3,
+         "pageEnd": 3
+        },
+        {
+         "sourceId": "exercicio-e-quedas",
+         "pageStart": 14,
+         "pageEnd": 14
+        }
+       ]
+      },
+      {
+       "text": "Continuar igual para sempre",
+       "rating": "PARCIAL",
+       "feedback": "Continuar é certo. Falta aumentar a dificuldade.",
+       "refs": [
+        {
+         "sourceId": "programa-otago",
+         "pageStart": 3,
+         "pageEnd": 3
+        }
+       ]
+      },
+      {
+       "text": "Pode parar: o risco acabou",
+       "rating": "INADEQUADA",
+       "feedback": "O risco baixou, mas não some.",
+       "refs": [
+        {
+         "sourceId": "exercicio-e-quedas",
+         "pageStart": 14,
+         "pageEnd": 14
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "closing": [
+   {
+    "text": "Pergunte sempre sobre quedas. Quase um em cada três idosos cai por ano.",
+    "refs": [
+     {
+      "sourceId": "exercicio-e-quedas",
+      "pageStart": 1,
+      "pageEnd": 2
+     }
+    ]
+   },
+   {
+    "text": "Força com equilíbrio é o que mais previne.",
+    "refs": [
+     {
+      "sourceId": "exercicio-no-idoso",
+      "pageStart": 5,
+      "pageEnd": 5
+     }
+    ]
+   },
+   {
+    "text": "O medo de cair também se trata com exercício.",
+    "refs": [
+     {
+      "sourceId": "programa-otago",
+      "pageStart": 1,
+      "pageEnd": 1
+     },
+     {
+      "sourceId": "exercicio-e-quedas",
+      "pageStart": 1,
+      "pageEnd": 1
+     }
+    ]
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "idoso-cai-de-novo",
+   "idoso-numeros-de-risco",
+   "idoso-otago-por-semana",
+   "idoso-exercicio-zera-quedas"
+  ],
+  "itemIds": [
+   "quedas-otago"
+  ]
+ }
+}

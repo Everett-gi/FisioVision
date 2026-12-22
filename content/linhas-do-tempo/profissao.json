@@ -1,0 +1,139 @@
+[
+ {
+  "id": "fisioterapia-no-brasil",
+  "title": "A fisioterapia no Brasil: de ofício a profissão",
+  "description": "Os marcos na lei e no ensino. A parte antes de 1969 conta principalmente o que aconteceu em São Paulo.",
+  "unit": "ANO",
+  "events": [
+   {
+    "start": 1932,
+    "label": "1932",
+    "title": "Licença para massagistas e banhistas",
+    "group": "Lei",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "historia-da-fisioterapia",
+      "page": 5
+     }
+    ],
+    "description": "O Decreto 20.931 passa a exigir licença e supervisão. Os dois ofícios usavam técnicas que hoje são da fisioterapia."
+   },
+   {
+    "start": 1939,
+    "label": "1939",
+    "title": "São Paulo reconhece os enfermeiros práticos",
+    "group": "Lei",
+    "refs": [
+     {
+      "source": "historia-da-fisioterapia",
+      "page": 6
+     },
+     {
+      "source": "historia-da-fisioterapia",
+      "page": 7
+     }
+    ],
+    "description": "O decreto paulista inclui a massagem e o banho entre os recursos da enfermagem."
+   },
+   {
+    "start": 1951,
+    "label": "1951",
+    "title": "Primeiro curso",
+    "group": "Ensino",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "historia-da-fisioterapia",
+      "page": 3
+     },
+     {
+      "source": "historia-da-fisioterapia",
+      "page": 6
+     }
+    ],
+    "description": "Começa o curso Raphael de Barros, para técnicos, na Faculdade de Medicina da USP. Os professores eram médicos."
+   },
+   {
+    "start": 1967,
+    "label": "1967",
+    "title": "O curso da USP é regulamentado",
+    "group": "Ensino",
+    "refs": [
+     {
+      "source": "historia-da-fisioterapia",
+      "page": 6
+     }
+    ],
+    "description": "Acaba a formação de técnicos. Uma portaria regula os cursos de fisioterapia e de terapia ocupacional."
+   },
+   {
+    "start": 1969,
+    "label": "1969",
+    "title": "A fisioterapia vira profissão",
+    "group": "Lei",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "decreto-lei-938",
+      "page": 1
+     },
+     {
+      "source": "decreto-lei-938",
+      "page": 2
+     },
+     {
+      "source": "decreto-lei-938",
+      "page": 3
+     }
+    ],
+    "description": "O Decreto-Lei 938 garante o exercício, exige nível superior e diz o que só o fisioterapeuta pode fazer."
+   },
+   {
+    "start": 1975,
+    "label": "1975",
+    "title": "Criação dos conselhos",
+    "group": "Lei",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "lei-6316",
+      "page": 1
+     }
+    ],
+    "description": "A Lei 6.316 cria o Conselho Federal e os Regionais, para fiscalizar a profissão."
+   },
+   {
+    "start": 1978,
+    "label": "1978",
+    "title": "Conselhos instalados",
+    "group": "Lei",
+    "refs": [
+     {
+      "source": "historia-da-fisioterapia",
+      "page": 2
+     },
+     {
+      "source": "historia-da-fisioterapia",
+      "page": 3
+     }
+    ],
+    "description": "O registro passa a ser feito nos conselhos. Antes, era num serviço do Estado."
+   },
+   {
+    "start": 1994,
+    "label": "1994",
+    "title": "Jornada de 30 horas",
+    "group": "Lei",
+    "milestone": true,
+    "refs": [
+     {
+      "source": "lei-8856",
+      "page": 1
+     }
+    ],
+    "description": "A Lei 8.856 limita a jornada a 30 horas por semana."
+   }
+  ]
+ }
+]

@@ -1,0 +1,343 @@
+{
+ "id": "caso-avc-no-hospital",
+ "title": "O segundo dia",
+ "summary": "AVC isquêmico há 30 horas, com fraqueza do lado esquerdo.",
+ "objective": "Decidir se é seguro mobilizar, acertar a dose e cuidar do ombro fraco.",
+ "taxonomyId": null,
+ "case": {
+  "origin": "FICTICIO",
+  "steps": [
+   {
+    "stage": "EXAME",
+    "title": "Antes de começar",
+    "facts": [
+     {
+      "text": "Pessoa de 66 anos, AVC isquêmico há 30 horas, sem trombólise nem trombectomia.",
+      "invented": true
+     },
+     {
+      "text": "Está acordada e entende o que se fala. NIHSS de 9.",
+      "invented": true
+     },
+     {
+      "text": "Pressão de 160 por 90, coração a 84, saturação de 95%, sem febre.",
+      "invented": true
+     },
+     {
+      "text": "Senta com ajuda de uma pessoa e ainda não fica em pé.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "Dá para tirar da cama hoje?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Sim: passou de 24 horas e cumpre os critérios de segurança",
+       "rating": "ADEQUADA",
+       "feedback": "O protocolo brasileiro sugere começar entre 24 e 48 horas. Pressão, coração, saturação e temperatura estão nos limites.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 8,
+         "pageEnd": 8
+        },
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 9,
+         "pageEnd": 9
+        }
+       ]
+      },
+      {
+       "text": "Não: tem que esperar uma semana",
+       "rating": "INADEQUADA",
+       "feedback": "Não há motivo para esperar tanto se os critérios estão cumpridos.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 9,
+         "pageEnd": 9
+        }
+       ]
+      },
+      {
+       "text": "Sim, e deveria ter sido na primeira hora, com bastante intensidade",
+       "rating": "INADEQUADA",
+       "feedback": "Muita intensidade nas primeiras 24 horas diminuiu a chance de um bom resultado.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 9,
+         "pageEnd": 9
+        },
+        {
+         "sourceId": "avc-diretriz-brasileira",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "CONDUTA",
+    "title": "A dose",
+    "facts": [
+     {
+      "text": "A equipe tem um fisioterapeuta de manhã e outro à tarde.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "Como dividir o treino do dia?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Uma sessão de 50 minutos",
+       "rating": "INADEQUADA",
+       "feedback": "Aumentar o tempo de cada sessão piorou o resultado.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 10,
+         "pageEnd": 10
+        }
+       ]
+      },
+      {
+       "text": "Duas ou mais sessões curtas, de uns 10 minutos",
+       "rating": "ADEQUADA",
+       "feedback": "Sessões curtas e frequentes deram melhor resultado. O mínimo sugerido são 2 por dia.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 10,
+         "pageEnd": 10
+        },
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 11,
+         "pageEnd": 11
+        }
+       ]
+      },
+      {
+       "text": "Só exercício passivo na cama",
+       "rating": "INADEQUADA",
+       "feedback": "Isso não conta como mobilização: a pessoa precisa participar.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "CONDUTA",
+    "title": "O que treinar",
+    "facts": [
+     {
+      "text": "Senta com ajuda, mas não fica em pé.",
+      "invented": true
+     },
+     {
+      "text": "O braço esquerdo quase não se move. O ombro ainda não dói.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que entra na sessão? Marque tudo o que couber.",
+     "multiple": true,
+     "options": [
+      {
+       "text": "Apoiar todo o braço esquerdo",
+       "rating": "ADEQUADA",
+       "feedback": "O braço não deve ficar pendurado. Isso ajuda a evitar a dor no ombro.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 14,
+         "pageEnd": 14
+        }
+       ]
+      },
+      {
+       "text": "Treino de transferência e de controle do tronco, sentado",
+       "rating": "ADEQUADA",
+       "feedback": "É o plano de quem senta com ajuda e ainda não fica em pé.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 12,
+         "pageEnd": 12
+        }
+       ]
+      },
+      {
+       "text": "Treino de uma tarefa, sentado",
+       "rating": "ADEQUADA",
+       "feedback": "Treinar a tarefa é a recomendação mais forte para o movimento.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 12,
+         "pageEnd": 12
+        },
+        {
+         "sourceId": "avc-diretriz",
+         "pageStart": 28,
+         "pageEnd": 28
+        }
+       ]
+      },
+      {
+       "text": "Polia para elevar o braço",
+       "rating": "INADEQUADA",
+       "feedback": "A polia não deve ser usada.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 14,
+         "pageEnd": 14
+        },
+        {
+         "sourceId": "avc-diretriz-brasileira",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      }
+     ]
+    },
+    "conceptIds": [
+     "skeleton--humerus"
+    ]
+   },
+   {
+    "stage": "REAVALIACAO",
+    "title": "No meio da sessão",
+    "facts": [
+     {
+      "text": "Sentada na beira da cama, a pessoa fica pálida, sua e diz que está enjoada.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que fazer?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Parar, deitar de novo e avisar a equipe",
+       "rating": "ADEQUADA",
+       "feedback": "Palidez, suor e enjoo são sinais para interromper. Nos primeiros dias, podem ser piora do AVC.",
+       "consequence": "A pressão tinha caído. A equipe ajusta o remédio, e o treino volta no dia seguinte.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 9,
+         "pageEnd": 9
+        },
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 11,
+         "pageEnd": 11
+        }
+       ]
+      },
+      {
+       "text": "Dar água e esperar sentada",
+       "rating": "INADEQUADA",
+       "feedback": "A pessoa deve voltar para a cama. E, depois do AVC, engolir pode não ser seguro.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 11,
+         "pageEnd": 11
+        },
+        {
+         "sourceId": "avc-diretriz-brasileira",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      },
+      {
+       "text": "Continuar mais um pouco para acostumar",
+       "rating": "INADEQUADA",
+       "feedback": "É preciso interromper quando a pessoa não tolera.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 11,
+         "pageEnd": 11
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "closing": [
+   {
+    "text": "Primeiro a segurança, depois a dose, depois a tarefa.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 7,
+      "pageEnd": 7
+     },
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 10,
+      "pageEnd": 10
+     },
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 12,
+      "pageEnd": 12
+     }
+    ]
+   },
+   {
+    "text": "Curto e frequente é melhor que longo.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 10,
+      "pageEnd": 10
+     }
+    ]
+   },
+   {
+    "text": "O ombro fraco se protege desde o primeiro dia.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 14,
+      "pageEnd": 14
+     }
+    ]
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "avc-quando-tirar-da-cama",
+   "avc-dose-no-hospital",
+   "avc-ombro-doloroso",
+   "avc-quando-parar"
+  ],
+  "itemIds": [
+   "avc-hospital"
+  ],
+  "diagramIds": [
+   "avc-do-hospital-a-casa"
+  ]
+ }
+}

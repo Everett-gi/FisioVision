@@ -1,0 +1,692 @@
+{
+ "id": "avc-hospital",
+ "title": "AVC no hospital: os primeiros dias",
+ "summary": "Quando tirar da cama, por quanto tempo, quando não começar e quando parar.",
+ "objective": "Saber os critérios de segurança e a dose da mobilização nos primeiros dias depois do AVC.",
+ "taxonomyId": null,
+ "protocol": {
+  "guidelineId": "avc-primeiros-dias",
+  "condition": {
+   "text": "Pessoa internada depois de um AVC isquêmico ou hemorrágico, com ou sem trombólise ou trombectomia.",
+   "refs": [
+    {
+     "sourceId": "avc-primeiros-dias",
+     "pageStart": 2,
+     "pageEnd": 2
+    }
+   ]
+  },
+  "criteria": [
+   {
+    "text": "Confira os critérios de segurança antes de cada sessão.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 7,
+      "pageEnd": 7
+     }
+    ]
+   },
+   {
+    "text": "A pressão não cai mais de 30 mmHg ao sentar ou levantar.",
+    "refs": [
+     {
+      "sourceId": "avc-diretriz-brasileira",
+      "pageStart": 4,
+      "pageEnd": 4
+     }
+    ]
+   }
+  ],
+  "evidence": {
+   "level": "OPINIAO",
+   "note": "É consenso de especialistas brasileiros. A regra de não forçar nas primeiras 24 horas vem de um estudo grande, com 2.104 pessoas.",
+   "refs": [
+    {
+     "sourceId": "avc-primeiros-dias",
+     "pageStart": 1,
+     "pageEnd": 1
+    },
+    {
+     "sourceId": "avc-primeiros-dias",
+     "pageStart": 9,
+     "pageEnd": 9
+    }
+   ]
+  },
+  "contraindications": [
+   {
+    "text": "Coração abaixo de 40 ou acima de 110 batimentos por minuto em repouso.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 8,
+      "pageEnd": 8
+     },
+     {
+      "sourceId": "avc-diretriz-brasileira",
+      "pageStart": 4,
+      "pageEnd": 4
+     }
+    ]
+   },
+   {
+    "text": "Temperatura de 38,5 °C ou mais.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 9,
+      "pageEnd": 9
+     }
+    ]
+   },
+   {
+    "text": "Piora neurológica, com aumento de mais de 4 pontos na NIHSS, até descobrir a causa.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 8,
+      "pageEnd": 8
+     }
+    ]
+   },
+   {
+    "text": "Convulsão sem controle, sangramento ativo, fratura instável ou aneurisma roto sem tratamento.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 8,
+      "pageEnd": 8
+     },
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 9,
+      "pageEnd": 9
+     }
+    ]
+   },
+   {
+    "text": "AVC isquêmico sem trombólise nem trombectomia: pressão acima de 220 por 120.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 8,
+      "pageEnd": 8
+     }
+    ]
+   },
+   {
+    "text": "Depois de trombólise ou trombectomia: pressão acima de 180 por 105.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 8,
+      "pageEnd": 8
+     }
+    ]
+   },
+   {
+    "text": "AVC hemorrágico: pressão máxima acima de 140 ou abaixo de 110.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 8,
+      "pageEnd": 8
+     }
+    ]
+   },
+   {
+    "text": "Saturação abaixo de 90%: converse com a equipe médica.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 9,
+      "pageEnd": 9
+     }
+    ]
+   }
+  ],
+  "precautions": [
+   {
+    "text": "Tontura, enjoo e vômito nos primeiros 2 dias podem ser piora do AVC. Peça a liberação médica.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 8,
+      "pageEnd": 8
+     },
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 9,
+      "pageEnd": 9
+     }
+    ]
+   },
+   {
+    "text": "Depois de trombectomia, espere 6 horas do procedimento ou da retirada do curativo de compressão, o que vier por último.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 10,
+      "pageEnd": 10
+     }
+    ]
+   },
+   {
+    "text": "Depois de trombólise ou trombectomia, espere a tomografia de controle e a liberação médica.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 9,
+      "pageEnd": 9
+     }
+    ]
+   },
+   {
+    "text": "Mais cuidado no AVC hemorrágico e acima dos 80 anos.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 11,
+      "pageEnd": 11
+     }
+    ]
+   },
+   {
+    "text": "Suspeita de trombose ou embolia: só com anticoagulante e liberação médica.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 8,
+      "pageEnd": 8
+     }
+    ]
+   },
+   {
+    "text": "Os limites não são absolutos: casos especiais se discutem com a chefia da equipe.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 7,
+      "pageEnd": 7
+     }
+    ]
+   }
+  ],
+  "stop": [
+   {
+    "text": "Coração que fica acima de 120 batimentos por minuto.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 11,
+      "pageEnd": 11
+     }
+    ]
+   },
+   {
+    "text": "Saturação que fica abaixo de 90%.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 11,
+      "pageEnd": 11
+     }
+    ]
+   },
+   {
+    "text": "Dor no peito.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 11,
+      "pageEnd": 11
+     }
+    ]
+   },
+   {
+    "text": "Menos resposta, tontura, enjoo, dor de cabeça, palidez ou suor.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 11,
+      "pageEnd": 11
+     }
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "name": "Primeiras 24 horas",
+    "goals": [
+     {
+      "text": "Avaliar todos, se possível no primeiro dia.",
+      "refs": [
+       {
+        "sourceId": "avc-primeiros-dias",
+        "pageStart": 10,
+        "pageEnd": 10
+       }
+      ]
+     },
+     {
+      "text": "Proteger o cérebro, a pele e o ombro.",
+      "refs": [
+       {
+        "sourceId": "avc-primeiros-dias",
+        "pageStart": 12,
+        "pageEnd": 12
+       },
+       {
+        "sourceId": "avc-primeiros-dias",
+        "pageStart": 14,
+        "pageEnd": 14
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Posição na cama",
+      "parameters": [
+       {
+        "kind": "POSICAO",
+        "text": "A que for mais confortável. Com sonda, risco de aspirar ou falta de ar, cabeceira a pelo menos 30°.",
+        "refs": [
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 12,
+          "pageEnd": 12
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "ALTA",
+       "grade": "nível A na diretriz brasileira",
+       "note": "Num estudo com 11.093 pessoas, deitar reto ou com a cabeceira alta deu o mesmo resultado.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 12,
+         "pageEnd": 12
+        },
+        {
+         "sourceId": "avc-diretriz-brasileira",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      }
+     },
+     {
+      "name": "Ir ao banheiro andando",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Só no AVC leve (NIHSS até 7) e se a pessoa anda com pouca ou nenhuma ajuda.",
+        "refs": [
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 9,
+          "pageEnd": 9
+         },
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "Consenso de especialistas brasileiros.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 9,
+         "pageEnd": 9
+        },
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 10,
+         "pageEnd": 10
+        }
+       ]
+      }
+     },
+     {
+      "name": "Cuidado com o ombro fraco",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Apoie o braço todo. Não puxe pelo braço nem segure pelas axilas.",
+        "refs": [
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 14,
+          "pageEnd": 14
+         }
+        ]
+       },
+       {
+        "kind": "ERRO_COMUM",
+        "text": "Usar polia ou elevar acima de 90° sem rotação lateral.",
+        "refs": [
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 14,
+          "pageEnd": 14
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "A diretriz brasileira de 2022 também é contra a polia.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 14,
+         "pageEnd": 14
+        },
+        {
+         "sourceId": "avc-diretriz-brasileira",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      },
+      "conceptIds": [
+       "skeleton--humerus"
+      ]
+     }
+    ],
+    "advance": [
+     {
+      "text": "Passaram 24 horas do começo do AVC, e a pessoa cumpre os critérios de segurança.",
+      "refs": [
+       {
+        "sourceId": "avc-primeiros-dias",
+        "pageStart": 9,
+        "pageEnd": 9
+       },
+       {
+        "sourceId": "avc-primeiros-dias",
+        "pageStart": 10,
+        "pageEnd": 10
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Depois de 24 horas: mobilização",
+    "goals": [
+     {
+      "text": "Sair da cama entre 24 e 48 horas.",
+      "refs": [
+       {
+        "sourceId": "avc-primeiros-dias",
+        "pageStart": 9,
+        "pageEnd": 9
+       }
+      ]
+     },
+     {
+      "text": "Ir um pouco além da sessão anterior.",
+      "refs": [
+       {
+        "sourceId": "avc-primeiros-dias",
+        "pageStart": 11,
+        "pageEnd": 11
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Mobilização fora da cama",
+      "parameters": [
+       {
+        "kind": "FREQUENCIA",
+        "text": "De 2 a 4 vezes por dia.",
+        "refs": [
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       },
+       {
+        "kind": "DURACAO",
+        "text": "Cerca de 10 minutos por vez. Conta só o tempo ativo.",
+        "refs": [
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 11,
+          "pageEnd": 11
+         }
+        ]
+       },
+       {
+        "kind": "CARGA",
+        "text": "Leve nos 3 primeiros dias: a pessoa consegue falar e não se cansa (de 6 a 10 na escala de Borg de 6 a 20).",
+        "refs": [
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 7,
+          "pageEnd": 7
+         },
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 11,
+          "pageEnd": 11
+         }
+        ]
+       },
+       {
+        "kind": "PROGRESSAO",
+        "text": "Conforme a pessoa tolera. Reavalie todo dia.",
+        "refs": [
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 11,
+          "pageEnd": 11
+         }
+        ]
+       },
+       {
+        "kind": "REGRESSAO",
+        "text": "NIHSS acima de 16: no máximo 10 minutos, com pouca intensidade.",
+        "refs": [
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 10,
+          "pageEnd": 10
+         },
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 11,
+          "pageEnd": 11
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "Sessões curtas e frequentes deram melhor resultado que uma longa. O tempo de 10 minutos é uma estimativa do grupo.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 10,
+         "pageEnd": 10
+        },
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 11,
+         "pageEnd": 11
+        }
+       ]
+      }
+     },
+     {
+      "name": "Nível 1: só fica deitado",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Exercícios na cama e treino de transferência na cama.",
+        "refs": [
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 12,
+          "pageEnd": 12
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "Consenso de especialistas brasileiros.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 12,
+         "pageEnd": 12
+        }
+       ]
+      }
+     },
+     {
+      "name": "Nível 2: senta com ajuda",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Transferências, controle do tronco sentado e treino da tarefa sentado.",
+        "refs": [
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 12,
+          "pageEnd": 12
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "Consenso de especialistas brasileiros.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 12,
+         "pageEnd": 12
+        }
+       ]
+      }
+     },
+     {
+      "name": "Nível 3: fica em pé com ajuda",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Transferências, controle da postura e treino da tarefa, sentado e em pé.",
+        "refs": [
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 12,
+          "pageEnd": 12
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "Consenso de especialistas brasileiros.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 12,
+         "pageEnd": 12
+        }
+       ]
+      }
+     },
+     {
+      "name": "Nível 4: anda com ajuda",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "O mesmo do nível 3, com treino de marcha.",
+        "refs": [
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 12,
+          "pageEnd": 12
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "Consenso de especialistas brasileiros.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 12,
+         "pageEnd": 12
+        }
+       ]
+      }
+     },
+     {
+      "name": "Nível 5: anda sozinho",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Controle da postura em pé e marcha em piso irregular, na rua e com obstáculos.",
+        "refs": [
+         {
+          "sourceId": "avc-primeiros-dias",
+          "pageStart": 12,
+          "pageEnd": 12
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "Consenso de especialistas brasileiros.",
+       "refs": [
+        {
+         "sourceId": "avc-primeiros-dias",
+         "pageStart": 12,
+         "pageEnd": 12
+        }
+       ]
+      }
+     }
+    ],
+    "advanceMissing": true
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "avc-primeiras-24-horas",
+   "avc-dose-no-hospital",
+   "avc-quando-nao-comecar",
+   "avc-quando-parar",
+   "avc-ombro-doloroso"
+  ],
+  "diagramIds": [
+   "avc-do-hospital-a-casa"
+  ]
+ }
+}

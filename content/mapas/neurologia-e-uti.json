@@ -1,0 +1,851 @@
+[
+ {
+  "id": "avc-do-hospital-a-casa",
+  "title": "AVC: do hospital à casa",
+  "description": "O que a fisioterapia faz em cada momento depois do AVC, e o que as diretrizes não recomendam.",
+  "nodes": [
+   {
+    "id": "raiz",
+    "label": "Depois do AVC",
+    "group": "TECNICA"
+   },
+   {
+    "id": "reconhecer",
+    "label": "Reconhecer",
+    "group": "AVALIACAO",
+    "note": "De repente: rosto torto, braço fraco, fala enrolada, visão ruim ou perda de equilíbrio. Emergência na hora.",
+    "refs": [
+     {
+      "source": "avc-diretriz",
+      "page": 23
+     }
+    ]
+   },
+   {
+    "id": "dia-1",
+    "label": "Primeiras 24 horas",
+    "group": "CONCEITO",
+    "note": "Sem intensidade. No AVC leve, dá para ir ao banheiro andando.",
+    "refs": [
+     {
+      "source": "avc-primeiros-dias",
+      "page": 9
+     },
+     {
+      "source": "avc-primeiros-dias",
+      "page": 10
+     },
+     {
+      "source": "avc-diretriz-brasileira",
+      "page": 5
+     }
+    ]
+   },
+   {
+    "id": "posicao",
+    "label": "Posição confortável",
+    "group": "TECNICA",
+    "note": "Reto ou com a cabeceira alta, o resultado foi igual. Com risco de aspirar, cabeceira a pelo menos 30°.",
+    "refs": [
+     {
+      "source": "avc-primeiros-dias",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "id": "ombro",
+    "label": "Proteger o ombro fraco",
+    "group": "TECNICA",
+    "note": "Braço apoiado, sem puxar. Nada de polia.",
+    "conceptId": "skeleton--humerus",
+    "refs": [
+     {
+      "source": "avc-primeiros-dias",
+      "page": 14
+     },
+     {
+      "source": "avc-diretriz-brasileira",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "hospital",
+    "label": "Depois de 24 horas",
+    "group": "CONCEITO",
+    "note": "Sair da cama entre 24 e 48 horas, se for seguro.",
+    "refs": [
+     {
+      "source": "avc-primeiros-dias",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "id": "seguranca",
+    "label": "Critérios de segurança",
+    "group": "AVALIACAO",
+    "note": "Coração de 40 a 110, sem febre de 38,5 °C, sem piora neurológica e com a pressão nos limites.",
+    "refs": [
+     {
+      "source": "avc-primeiros-dias",
+      "page": 8
+     },
+     {
+      "source": "avc-primeiros-dias",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "id": "dose",
+    "label": "Curto e frequente",
+    "group": "TECNICA",
+    "note": "De 2 a 4 vezes por dia, uns 10 minutos cada.",
+    "refs": [
+     {
+      "source": "avc-primeiros-dias",
+      "page": 10
+     },
+     {
+      "source": "avc-primeiros-dias",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "parar",
+    "label": "Quando parar",
+    "group": "AVALIACAO",
+    "note": "Coração acima de 120, saturação abaixo de 90%, dor no peito, palidez, suor ou enjoo.",
+    "refs": [
+     {
+      "source": "avc-primeiros-dias",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "id": "reabilitar",
+    "label": "Reabilitar o movimento",
+    "group": "TECNICA"
+   },
+   {
+    "id": "tarefa",
+    "label": "Repetir a tarefa",
+    "group": "TECNICA",
+    "note": "Alcançar, levantar, andar. É o centro do treino.",
+    "refs": [
+     {
+      "source": "avc-diretriz",
+      "page": 28
+     },
+     {
+      "source": "avc-diretriz",
+      "page": 38
+     }
+    ]
+   },
+   {
+    "id": "espelho",
+    "label": "Terapia do espelho",
+    "group": "TECNICA",
+    "note": "A pessoa move o lado bom e olha o reflexo. Ajuda também na negligência.",
+    "refs": [
+     {
+      "source": "avc-diretriz",
+      "page": 28
+     },
+     {
+      "source": "avc-diretriz",
+      "page": 40
+     }
+    ]
+   },
+   {
+    "id": "eletro",
+    "label": "Eletroestimulação",
+    "group": "TECNICA",
+    "note": "Recomendação fraca a favor.",
+    "refs": [
+     {
+      "source": "avc-diretriz",
+      "page": 29
+     },
+     {
+      "source": "avc-diretriz",
+      "page": 54
+     }
+    ]
+   },
+   {
+    "id": "duvida",
+    "label": "Robô e realidade virtual",
+    "group": "TECNICA",
+    "note": "Falta prova a favor ou contra.",
+    "refs": [
+     {
+      "source": "avc-diretriz",
+      "page": 29
+     }
+    ]
+   },
+   {
+    "id": "casa",
+    "label": "Em casa",
+    "group": "CONCEITO"
+   },
+   {
+    "id": "aerobico",
+    "label": "Exercício aeróbico",
+    "group": "TECNICA",
+    "note": "Três vezes por semana, mais de 20 minutos, por pelo menos 8 semanas. Depois, para sempre.",
+    "refs": [
+     {
+      "source": "avc-diretriz-brasileira",
+      "page": 6
+     }
+    ]
+   },
+   {
+    "id": "quedas",
+    "label": "Prevenir quedas",
+    "group": "AVALIACAO",
+    "note": "Cair é comum depois do AVC. Treine força e equilíbrio.",
+    "refs": [
+     {
+      "source": "avc-diretriz-brasileira",
+      "page": 11
+     }
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "from": "raiz",
+    "to": "reconhecer",
+    "label": "começa por",
+    "refs": [
+     {
+      "source": "avc-diretriz",
+      "page": 23
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "dia-1",
+    "label": "passa pelas",
+    "refs": [
+     {
+      "source": "avc-primeiros-dias",
+      "page": 9
+     },
+     {
+      "source": "avc-primeiros-dias",
+      "page": 10
+     },
+     {
+      "source": "avc-diretriz-brasileira",
+      "page": 5
+     }
+    ]
+   },
+   {
+    "from": "dia-1",
+    "to": "posicao",
+    "label": "pede",
+    "refs": [
+     {
+      "source": "avc-primeiros-dias",
+      "page": 12
+     }
+    ]
+   },
+   {
+    "from": "dia-1",
+    "to": "ombro",
+    "label": "pede",
+    "refs": [
+     {
+      "source": "avc-primeiros-dias",
+      "page": 14
+     },
+     {
+      "source": "avc-diretriz-brasileira",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "hospital",
+    "label": "segue",
+    "refs": [
+     {
+      "source": "avc-primeiros-dias",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "hospital",
+    "to": "seguranca",
+    "label": "confere os",
+    "refs": [
+     {
+      "source": "avc-primeiros-dias",
+      "page": 8
+     },
+     {
+      "source": "avc-primeiros-dias",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "hospital",
+    "to": "dose",
+    "label": "treina",
+    "refs": [
+     {
+      "source": "avc-primeiros-dias",
+      "page": 10
+     },
+     {
+      "source": "avc-primeiros-dias",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "hospital",
+    "to": "parar",
+    "label": "sabe",
+    "refs": [
+     {
+      "source": "avc-primeiros-dias",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "reabilitar",
+    "label": "continua para",
+    "refs": [
+     {
+      "source": "avc-diretriz",
+      "page": 28
+     },
+     {
+      "source": "avc-diretriz",
+      "page": 38
+     }
+    ]
+   },
+   {
+    "from": "reabilitar",
+    "to": "tarefa",
+    "label": "com recomendação forte:",
+    "refs": [
+     {
+      "source": "avc-diretriz",
+      "page": 28
+     },
+     {
+      "source": "avc-diretriz",
+      "page": 38
+     }
+    ]
+   },
+   {
+    "from": "reabilitar",
+    "to": "espelho",
+    "label": "pode somar",
+    "refs": [
+     {
+      "source": "avc-diretriz",
+      "page": 28
+     },
+     {
+      "source": "avc-diretriz",
+      "page": 40
+     }
+    ]
+   },
+   {
+    "from": "reabilitar",
+    "to": "eletro",
+    "label": "pode somar",
+    "refs": [
+     {
+      "source": "avc-diretriz",
+      "page": 29
+     },
+     {
+      "source": "avc-diretriz",
+      "page": 54
+     }
+    ]
+   },
+   {
+    "from": "reabilitar",
+    "to": "duvida",
+    "label": "ainda sem prova:",
+    "refs": [
+     {
+      "source": "avc-diretriz",
+      "page": 29
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "casa",
+    "label": "segue",
+    "refs": [
+     {
+      "source": "avc-diretriz-brasileira",
+      "page": 6
+     },
+     {
+      "source": "avc-diretriz-brasileira",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "casa",
+    "to": "aerobico",
+    "label": "com",
+    "refs": [
+     {
+      "source": "avc-diretriz-brasileira",
+      "page": 6
+     }
+    ]
+   },
+   {
+    "from": "casa",
+    "to": "quedas",
+    "label": "cuida de",
+    "refs": [
+     {
+      "source": "avc-diretriz-brasileira",
+      "page": 11
+     }
+    ]
+   },
+   {
+    "from": "quedas",
+    "to": "tarefa",
+    "label": "também treina com",
+    "tree": false,
+    "refs": [
+     {
+      "source": "avc-diretriz",
+      "page": 38
+     },
+     {
+      "source": "avc-diretriz-brasileira",
+      "page": 11
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "depois-da-uti",
+  "title": "Depois da UTI: o que fica e o que ajuda",
+  "description": "As três áreas da síndrome pós-cuidados intensivos e o que a diretriz recomenda em cada uma.",
+  "nodes": [
+   {
+    "id": "raiz",
+    "label": "Depois da UTI",
+    "group": "CONCEITO"
+   },
+   {
+    "id": "fisica",
+    "label": "Corpo",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "fraqueza",
+    "label": "Fraqueza muscular",
+    "group": "CONCEITO",
+    "note": "Atrapalha andar, respirar e engolir.",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 2
+     },
+     {
+      "source": "apos-a-uti",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "mobilizar",
+    "label": "Mobilizar cedo",
+    "group": "TECNICA",
+    "note": "Nos primeiros dias, em até 72 horas, conforme a pessoa está. Recomendação forte.",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 6
+     }
+    ]
+   },
+   {
+    "id": "inspirar",
+    "label": "Treino inspiratório",
+    "group": "TECNICA",
+    "note": "Com aparelho, junto da fisioterapia.",
+    "conceptId": "muscles--diafragma",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 6
+     },
+     {
+      "source": "apos-a-uti",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "extras",
+    "label": "Força e bicicleta",
+    "group": "TECNICA",
+    "note": "São opções, junto com a eletroestimulação da coxa. A diretriz deixa a equipe escolher.",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 6
+     },
+     {
+      "source": "apos-a-uti",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "engolir",
+    "label": "Avaliar a deglutição",
+    "group": "AVALIACAO",
+    "note": "Principalmente com traqueostomia.",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 6
+     },
+     {
+      "source": "apos-a-uti",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "id": "mente",
+    "label": "Mente",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "memoria",
+    "label": "Memória e atenção",
+    "group": "CONCEITO",
+    "note": "De 25% a 40% das pessoas, três meses depois.",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "id": "delirio",
+    "label": "Evitar o delírio",
+    "group": "TECNICA",
+    "note": "Mobilizar, orientar no tempo e trazer a família. Haloperidol para prevenir não funciona.",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 6
+     },
+     {
+      "source": "apos-a-uti",
+      "page": 8
+     }
+    ]
+   },
+   {
+    "id": "emocao",
+    "label": "Emoções",
+    "group": "FUNCAO"
+   },
+   {
+    "id": "sofrimento",
+    "label": "Ansiedade e depressão",
+    "group": "CONCEITO",
+    "note": "Também pode haver estresse pós-traumático. Atrapalha a recuperação do corpo.",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 2
+     },
+     {
+      "source": "apos-a-uti",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "id": "diario",
+    "label": "Diário da UTI",
+    "group": "TECNICA",
+    "note": "A equipe e a família escrevem. A pessoa lê depois, com um profissional.",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "id": "apoio",
+    "label": "Apoio psicológico",
+    "group": "TECNICA",
+    "note": "Começa na UTI e segue no primeiro ano. Vale para a família também.",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 6
+     },
+     {
+      "source": "apos-a-uti",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "id": "acompanhar",
+    "label": "Avaliar de novo",
+    "group": "AVALIACAO",
+    "note": "De 2 a 4 semanas depois da alta. Depois, com regularidade.",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 5
+     }
+    ]
+   }
+  ],
+  "edges": [
+   {
+    "from": "raiz",
+    "to": "fisica",
+    "label": "afeta o",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "from": "fisica",
+    "to": "fraqueza",
+    "label": "causa",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 2
+     },
+     {
+      "source": "apos-a-uti",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "fisica",
+    "to": "mobilizar",
+    "label": "trata com",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 6
+     }
+    ]
+   },
+   {
+    "from": "fisica",
+    "to": "inspirar",
+    "label": "trata com",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 6
+     },
+     {
+      "source": "apos-a-uti",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "fisica",
+    "to": "extras",
+    "label": "pode somar",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 6
+     },
+     {
+      "source": "apos-a-uti",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "fisica",
+    "to": "engolir",
+    "label": "antes de comer:",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 6
+     },
+     {
+      "source": "apos-a-uti",
+      "page": 7
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "mente",
+    "label": "afeta a",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "from": "mente",
+    "to": "memoria",
+    "label": "prejudica",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 2
+     },
+     {
+      "source": "apos-a-uti",
+      "page": 8
+     }
+    ]
+   },
+   {
+    "from": "mente",
+    "to": "delirio",
+    "label": "cuida ao",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 6
+     },
+     {
+      "source": "apos-a-uti",
+      "page": 8
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "emocao",
+    "label": "afeta as",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 2
+     }
+    ]
+   },
+   {
+    "from": "emocao",
+    "to": "sofrimento",
+    "label": "causa",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 2
+     },
+     {
+      "source": "apos-a-uti",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "emocao",
+    "to": "diario",
+    "label": "trata com",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "emocao",
+    "to": "apoio",
+    "label": "trata com",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 6
+     },
+     {
+      "source": "apos-a-uti",
+      "page": 9
+     }
+    ]
+   },
+   {
+    "from": "raiz",
+    "to": "acompanhar",
+    "label": "precisa",
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 5
+     }
+    ]
+   },
+   {
+    "from": "mobilizar",
+    "to": "delirio",
+    "label": "também ajuda a",
+    "tree": false,
+    "refs": [
+     {
+      "source": "apos-a-uti",
+      "page": 6
+     },
+     {
+      "source": "apos-a-uti",
+      "page": 8
+     }
+    ]
+   }
+  ]
+ }
+]

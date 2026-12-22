@@ -1,0 +1,501 @@
+[
+ {
+  "id": "profissao-ano-da-profissao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Em que ano a fisioterapia virou profissão reconhecida por lei no Brasil?",
+  "choices": [
+   {
+    "text": "1951",
+    "correct": false,
+    "explanation": "Foi o ano do primeiro curso."
+   },
+   {
+    "text": "1969",
+    "correct": true,
+    "explanation": "O mesmo texto reconheceu a terapia ocupacional."
+   },
+   {
+    "text": "1975",
+    "correct": false,
+    "explanation": "Foi o ano da lei dos conselhos."
+   },
+   {
+    "text": "1994",
+    "correct": false,
+    "explanation": "Foi o ano da lei da jornada."
+   }
+  ],
+  "explanation": "Foi pelo Decreto-Lei 938, de 13 de outubro.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "decreto-lei-938",
+    "page": 1
+   },
+   {
+    "source": "historia-da-fisioterapia",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "profissao-nivel-superior",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Pela lei, o fisioterapeuta é um profissional de nível superior.",
+  "statementTrue": true,
+  "explanation": "Precisa de diploma de escola ou curso reconhecido.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "decreto-lei-938",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "id": "profissao-o-que-e-so-do-fisioterapeuta",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que a lei reserva só ao fisioterapeuta?",
+  "choices": [
+   {
+    "text": "Aplicar injeção",
+    "correct": false,
+    "explanation": "Não é o que o artigo diz."
+   },
+   {
+    "text": "Dar diagnóstico de câncer",
+    "correct": false,
+    "explanation": "Não é o que o artigo diz."
+   },
+   {
+    "text": "Vender remédio",
+    "correct": false,
+    "explanation": "Não é o que o artigo diz."
+   },
+   {
+    "text": "Executar métodos e técnicas fisioterápicos",
+    "correct": true,
+    "explanation": "É a atividade privativa do art. 3º."
+   }
+  ],
+  "explanation": "A finalidade é restaurar, desenvolver e conservar a capacidade física.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "decreto-lei-938",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "profissao-fisio-e-terapia-ocupacional",
+  "type": "ASSOCIACAO",
+  "stem": "No texto de 1969, ligue cada profissão à capacidade que ela cuida.",
+  "pairs": [
+   {
+    "left": "Fisioterapeuta",
+    "right": "Capacidade física"
+   },
+   {
+    "left": "Terapeuta ocupacional",
+    "right": "Capacidade mental"
+   }
+  ],
+  "explanation": "O texto é antigo. Hoje a terapia ocupacional é vista de forma bem mais ampla.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "decreto-lei-938",
+    "page": 3
+   },
+   {
+    "source": "decreto-lei-938",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "profissao-o-que-mais-pode",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que mais a lei permite ao fisioterapeuta, no campo dele?",
+  "choices": [
+   {
+    "text": "Dirigir serviços",
+    "correct": true,
+    "explanation": "Em lugar público ou particular."
+   },
+   {
+    "text": "Dar aula",
+    "correct": true,
+    "explanation": "Em nível médio ou superior."
+   },
+   {
+    "text": "Supervisionar profissionais e alunos",
+    "correct": true,
+    "explanation": "Em trabalhos técnicos e práticos."
+   },
+   {
+    "text": "Fazer cirurgia",
+    "correct": false,
+    "explanation": "Não está na lei."
+   }
+  ],
+  "explanation": "Está no art. 5º do Decreto-Lei 938.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "decreto-lei-938",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "profissao-lei-dos-conselhos",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que a Lei 6.316, de 1975, criou?",
+  "choices": [
+   {
+    "text": "O primeiro curso de fisioterapia",
+    "correct": false,
+    "explanation": "Ele é de 1951."
+   },
+   {
+    "text": "O SUS",
+    "correct": false,
+    "explanation": "Ele veio por outra lei."
+   },
+   {
+    "text": "O Conselho Federal e os Conselhos Regionais",
+    "correct": true,
+    "explanation": "Eles são de fisioterapia e terapia ocupacional."
+   },
+   {
+    "text": "O sindicato",
+    "correct": false,
+    "explanation": "Sindicato não é conselho."
+   }
+  ],
+  "explanation": "São o COFFITO e os CREFITOs.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "lei-6316",
+    "page": 1
+   },
+   {
+    "source": "historia-da-fisioterapia",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "id": "profissao-para-que-serve-o-conselho",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Qual é a tarefa principal dos conselhos?",
+  "choices": [
+   {
+    "text": "Fiscalizar o exercício da profissão",
+    "correct": true,
+    "explanation": "É o motivo da criação deles."
+   },
+   {
+    "text": "Dar aula",
+    "correct": false,
+    "explanation": "Isso é das escolas."
+   },
+   {
+    "text": "Atender pacientes",
+    "correct": false,
+    "explanation": "Isso é dos serviços."
+   },
+   {
+    "text": "Pagar salário",
+    "correct": false,
+    "explanation": "Isso é do empregador."
+   }
+  ],
+  "explanation": "Fiscalizar protege quem é atendido.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "lei-6316",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "profissao-federal-e-regional",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada conselho ao que ele faz.",
+  "pairs": [
+   {
+    "left": "Conselho Federal",
+    "right": "Cria normas e cuida do Código de Ética"
+   },
+   {
+    "left": "Conselho Regional",
+    "right": "Registra, entrega a carteira e fiscaliza na sua área"
+   }
+  ],
+  "explanation": "Dúvida sobre registro se resolve no regional.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lei-6316",
+    "page": 5
+   },
+   {
+    "source": "lei-6316",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "id": "profissao-so-com-o-diploma",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Com o diploma na mão, já dá para trabalhar como fisioterapeuta, sem registro no conselho.",
+  "statementTrue": false,
+  "explanation": "A lei exige a carteira profissional em todo o país.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "lei-6316",
+    "page": 12
+   }
+  ]
+ },
+ {
+  "id": "profissao-infracoes",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que é infração na lei dos conselhos?",
+  "choices": [
+   {
+    "text": "Contar o segredo de um paciente",
+    "correct": true,
+    "explanation": "É violar o sigilo profissional."
+   },
+   {
+    "text": "Ajudar quem não tem registro a trabalhar",
+    "correct": true,
+    "explanation": "Vale para leigos também."
+   },
+   {
+    "text": "Desrespeitar o Código de Ética",
+    "correct": true,
+    "explanation": "É o primeiro item da lista."
+   },
+   {
+    "text": "Discordar de um colega",
+    "correct": false,
+    "explanation": "Discordar com respeito não é infração."
+   }
+  ],
+  "explanation": "Deixar de pagar o conselho no prazo também está na lista.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lei-6316",
+    "page": 16
+   }
+  ]
+ },
+ {
+  "id": "profissao-penas",
+  "type": "ORDENACAO",
+  "stem": "Ordene as penas da lei, da mais leve à mais grave.",
+  "choices": [
+   {
+    "text": "Advertência",
+    "correct": false
+   },
+   {
+    "text": "Repreensão",
+    "correct": false
+   },
+   {
+    "text": "Multa",
+    "correct": false
+   },
+   {
+    "text": "Suspensão",
+    "correct": false
+   },
+   {
+    "text": "Cancelamento do registro",
+    "correct": false
+   }
+  ],
+  "explanation": "Em geral, a pena segue essa ordem. Num caso muito grave, ela pode começar mais alta.",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "lei-6316",
+    "page": 17
+   }
+  ]
+ },
+ {
+  "id": "profissao-jornada",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Qual é a jornada máxima do fisioterapeuta por semana, pela lei?",
+  "choices": [
+   {
+    "text": "20 horas",
+    "correct": false,
+    "explanation": "O limite é maior."
+   },
+   {
+    "text": "30 horas",
+    "correct": true,
+    "explanation": "É o máximo."
+   },
+   {
+    "text": "40 horas",
+    "correct": false,
+    "explanation": "Passa do limite."
+   },
+   {
+    "text": "44 horas",
+    "correct": false,
+    "explanation": "Passa do limite."
+   }
+  ],
+  "explanation": "É a Lei 8.856, de 1994. Vale também para o terapeuta ocupacional.",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "lei-8856",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "id": "profissao-primeiro-curso",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Onde começou, em 1951, o curso de fisioterapia para técnicos?",
+  "choices": [
+   {
+    "text": "Na Universidade do Brasil, no Rio",
+    "correct": false,
+    "explanation": "Não é o curso que a fonte descreve."
+   },
+   {
+    "text": "Numa escola de enfermagem",
+    "correct": false,
+    "explanation": "A enfermagem também ensinava técnicas, mas o curso não ficou lá."
+   },
+   {
+    "text": "Num hospital militar",
+    "correct": false,
+    "explanation": "Não é o que a fonte conta."
+   },
+   {
+    "text": "Na Faculdade de Medicina da USP",
+    "correct": true,
+    "explanation": "Foi em São Paulo."
+   }
+  ],
+  "explanation": "Chamava-se Raphael de Barros. As aulas eram dadas por médicos.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "historia-da-fisioterapia",
+    "page": 3
+   },
+   {
+    "source": "historia-da-fisioterapia",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "profissao-antes-da-profissao",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Nas décadas de 1930 e 1940, em São Paulo, quem fazia o que hoje é da fisioterapia?",
+  "choices": [
+   {
+    "text": "Massagistas",
+    "correct": true,
+    "explanation": "Eram a maioria."
+   },
+   {
+    "text": "Banhistas",
+    "correct": true,
+    "explanation": "Usavam a água no tratamento."
+   },
+   {
+    "text": "Enfermeiros de fisioterapia",
+    "correct": true,
+    "explanation": "O estudo achou dois registros."
+   },
+   {
+    "text": "Fisioterapeutas formados",
+    "correct": false,
+    "explanation": "O curso só veio em 1951."
+   }
+  ],
+  "explanation": "Eram registrados como enfermeiros práticos. O estudo achou 86 registros, quase todos de massagistas.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "historia-da-fisioterapia",
+    "page": 3
+   },
+   {
+    "source": "historia-da-fisioterapia",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "id": "profissao-ordem-dos-fatos",
+  "type": "ORDENACAO",
+  "stem": "Ordene os fatos da história da fisioterapia no Brasil.",
+  "choices": [
+   {
+    "text": "Decreto exige licença de massagistas e banhistas",
+    "correct": false
+   },
+   {
+    "text": "Primeiro curso de fisioterapia",
+    "correct": false
+   },
+   {
+    "text": "A profissão é reconhecida por lei",
+    "correct": false
+   },
+   {
+    "text": "Criação dos conselhos",
+    "correct": false
+   },
+   {
+    "text": "Lei das 30 horas",
+    "correct": false
+   }
+  ],
+  "explanation": "São 1932, 1951, 1969, 1975 e 1994.",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "historia-da-fisioterapia",
+    "page": 5
+   },
+   {
+    "source": "historia-da-fisioterapia",
+    "page": 6
+   },
+   {
+    "source": "decreto-lei-938",
+    "page": 1
+   },
+   {
+    "source": "lei-6316",
+    "page": 1
+   },
+   {
+    "source": "lei-8856",
+    "page": 1
+   }
+  ]
+ }
+]
