@@ -1,7 +1,7 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useSearch } from '@tanstack/react-router'
 import { Fragment, useState } from 'react'
 import { api, type CardView, unwrap } from '../../api/client'
+import { Link, useSearch } from '../../nav'
 import { FIELD_LABELS } from '../../study/words'
 import { formCss as css, FormError } from '../../ui/forms'
 import { Notice, Place, Skeleton } from '../../ui/parts'
@@ -32,7 +32,7 @@ const message = (error: unknown) => (error instanceof Error ? error.message : un
 export function CardsPage() {
   const can = useAdmin()
   const client = useQueryClient()
-  const search = useSearch({ from: '/admin/cartoes' })
+  const search = useSearch('/admin/cartoes')
   const tab: CardTab = search.aba ?? 'CONFERIR'
   const [chosen, setChosen] = useState<Set<string>>(new Set())
   const cards = useQuery({
@@ -210,7 +210,7 @@ export function CardsPage() {
                   </Fragment>
                 ))}
                 {card.contentRevision > 1 && ` · conteúdo mudou ${card.contentRevision - 1}×`}{' '}
-                <Link to="/admin/conteudo/$itemId" params={{ itemId: card.itemId }}>
+                <Link to="/admin/conteudo/:itemId" params={{ itemId: card.itemId }}>
                   Abrir ficha
                 </Link>
               </small>

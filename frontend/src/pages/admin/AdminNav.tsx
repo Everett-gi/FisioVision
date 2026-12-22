@@ -1,6 +1,6 @@
 import { useQuery } from '@tanstack/react-query'
-import { Link } from '@tanstack/react-router'
 import { meQuery } from '../../api/client'
+import { MenuLink } from '../../nav'
 import css from './admin.module.css'
 
 /** Só o dono do app chega aqui. Cada parte aparece se a conta tiver a permissão dela. */
@@ -45,16 +45,16 @@ export function AdminNav() {
   return (
     <nav aria-label="Administração" className={css.tabs}>
       {links.map(({ to, label }) => (
-        <Link
+        <MenuLink
           key={to}
           to={to}
           search={{}}
-          activeOptions={{ exact: to === '/admin' }}
-          activeProps={{ className: `${css.tab} fita`, 'aria-current': 'page' }}
-          inactiveProps={{ className: css.tab }}
+          exact={to === '/admin'}
+          className={css.tab}
+          activeClassName={`${css.tab} fita`}
         >
           {label}
-        </Link>
+        </MenuLink>
       ))}
     </nav>
   )

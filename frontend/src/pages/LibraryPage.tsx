@@ -1,7 +1,7 @@
 import { useQuery } from '@tanstack/react-query'
-import { Link } from '@tanstack/react-router'
 import { BookOpen, Clapperboard, Dumbbell, Highlighter, Network, Stethoscope } from 'lucide-react'
 import { meQuery, type Source, sourcesQuery } from '../api/client'
+import { Link } from '../nav'
 import { Notice, Skeleton } from '../ui/parts'
 import { useAdmin } from './admin/AdminNav'
 import css from './LibraryPage.module.css'
@@ -113,7 +113,7 @@ function SourceEntry({ source }: { source: Source }) {
         <p>
           {me.data ? (
             <Link
-              to="/acervo/ler/$sourceId"
+              to="/acervo/ler/:sourceId"
               params={{ sourceId: source.id }}
               search={{}}
               className={css.read}

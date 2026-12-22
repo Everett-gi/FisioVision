@@ -1,7 +1,7 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useNavigate, useSearch } from '@tanstack/react-router'
 import { useState } from 'react'
 import { api, type QuestionSummary, type QuestionType, unwrap } from '../../api/client'
+import { Link, useNavigate, useSearch } from '../../nav'
 import { TYPE_LABELS, TYPES } from '../../quiz/words'
 import { formCss as css, FormError } from '../../ui/forms'
 import { Notice, Skeleton } from '../../ui/parts'
@@ -36,7 +36,7 @@ export function QuestionsPage() {
   const can = useAdmin()
   const client = useQueryClient()
   const navigate = useNavigate()
-  const search = useSearch({ from: '/admin/questoes' })
+  const search = useSearch('/admin/questoes')
   const tab: QuestionTab = search.aba ?? 'CONFERIR'
   const [chosen, setChosen] = useState<Set<string>>(new Set())
   const [type, setType] = useState<QuestionType>('ESCOLHA_UNICA')
@@ -49,7 +49,7 @@ export function QuestionsPage() {
   const create = useMutation({
     mutationFn: async () => unwrap(await api.POST('/api/v1/admin/questions', { body: { type } })),
     onSuccess: (question) =>
-      navigate({ to: '/admin/questoes/$questionId', params: { questionId: question.id } }),
+      navigate({ to: '/admin/questoes/:questionId', params: { questionId: question.id } }),
   })
   const generate = useMutation({
     mutationFn: async () => unwrap(await api.POST('/api/v1/admin/questions/generate')),
@@ -207,7 +207,7 @@ export function QuestionsPage() {
             )}
             <div>
               <p className={ad.cardTitle}>
-                <Link to="/admin/questoes/$questionId" params={{ questionId: question.id }}>
+                <Link to="/admin/questoes/:questionId" params={{ questionId: question.id }}>
                   {question.stem || 'Questão sem enunciado'}
                 </Link>
               </p>

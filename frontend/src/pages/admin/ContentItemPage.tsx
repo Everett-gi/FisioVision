@@ -1,8 +1,8 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useParams } from '@tanstack/react-router'
 import { Plus, Trash2 } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { api, type ItemView, type Reference, sourcesQuery, unwrap, type VersionView } from '../../api/client'
+import { Link, useParams } from '../../nav'
 import { formCss as css, FormError } from '../../ui/forms'
 import { Citation, Notice, Skeleton } from '../../ui/parts'
 import ui from '../../ui/parts.module.css'
@@ -14,7 +14,7 @@ const message = (error: unknown) => (error instanceof Error ? error.message : un
 const itemKey = (id: string) => ['content', 'item', id]
 
 export function ContentItemPage() {
-  const { itemId } = useParams({ from: '/admin/conteudo/$itemId' })
+  const { itemId } = useParams('/admin/conteudo/:itemId')
   const can = useAdmin()
   const item = useQuery({
     queryKey: itemKey(itemId),

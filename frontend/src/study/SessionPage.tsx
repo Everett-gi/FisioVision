@@ -1,5 +1,4 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useSearch } from '@tanstack/react-router'
 import { Box, Eye } from 'lucide-react'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import {
@@ -13,7 +12,9 @@ import {
   type StudySearch,
   unwrap,
 } from '../api/client'
+import { Link, useSearch } from '../nav'
 import { FormError } from '../ui/forms'
+import { LinkedText } from '../ui/LinkedText'
 import { Notice, Place, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
 import css from './Study.module.css'
@@ -32,7 +33,7 @@ export function SessionPage() {
 }
 
 function Session() {
-  const search = useSearch({ from: '/estudar/sessao' })
+  const search = useSearch('/estudar/sessao')
   const next = useQuery({ ...nextCardQuery(search), refetchOnWindowFocus: false })
   const [sessionId] = useState(() => crypto.randomUUID())
   const [tally, setTally] = useState<Tally>(EMPTY)
@@ -193,7 +194,9 @@ function CardView(props: {
             <h2 id="verso" ref={back} tabIndex={-1} className="sr-only">
               Resposta
             </h2>
-            <p className={css.answer}>{card.answer}</p>
+            <p className={css.answer}>
+              <LinkedText text={card.answer} except={card.conceptId} />
+            </p>
             <ul className={css.sources} aria-label="Fonte">
               {card.sources.map((s) => (
                 <li key={`${s.sourceId}-${s.pageStart}`}>

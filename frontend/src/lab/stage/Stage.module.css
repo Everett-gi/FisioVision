@@ -1,0 +1,108 @@
+.stage {
+  position: absolute;
+  inset: 0;
+}
+
+.stage canvas {
+  touch-action: none;
+  outline: none;
+}
+
+.marks {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.mark {
+  position: absolute;
+  inset: 0 auto auto 0;
+  inline-size: 0;
+  block-size: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.mark::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  inline-size: 12px;
+  block-size: 12px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: var(--mark, #2f5d8c);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 40%);
+}
+
+.mark[data-kind="origem"] {
+  --mark: #2f7a4c;
+}
+
+.mark[data-kind="insercao"] {
+  --mark: #7546ad;
+}
+
+.mark[data-kind="fixacao"] {
+  --mark: #6b6459;
+}
+
+.mark[data-chosen="true"] {
+  z-index: 1;
+  --mark: var(--atlas-accent);
+}
+
+.mark span {
+  position: absolute;
+  inset-block-start: -11px;
+  inset-inline-start: 12px;
+  max-inline-size: 170px;
+  padding: 0 0.45rem;
+  overflow: hidden;
+  border-radius: 0.2rem;
+  background: rgb(251 247 238 / 94%);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 25%);
+  color: #2b2622;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 22px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mark[data-left="true"] span {
+  inset-inline: auto 12px;
+}
+
+.mark[data-named="false"] span,
+.marks[data-names="false"] .mark:not([data-chosen="true"]) span {
+  display: none;
+}
+
+.mark[data-chosen="true"] span {
+  background: var(--atlas-accent);
+  color: #fff;
+}
+
+.tip {
+  position: absolute;
+  inset: 0 auto auto 0;
+  z-index: 2;
+  max-inline-size: 18rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: 0.4rem;
+  background: #2b2622;
+  color: #fbf7ee;
+  font-size: 0.85rem;
+  line-height: 1.3;
+  pointer-events: none;
+}
+
+.tip small {
+  display: block;
+  opacity: 0.75;
+}

@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test'
-import { login } from './helpers'
+import { findStructure, login } from './helpers'
 
 /** PDF mínimo com uma página de texto. Gerado aqui: nenhum material de terceiro no repositório. */
 function demoPdf(text: string): Buffer {
@@ -57,17 +57,17 @@ test('o dono escreve, confere e publica, e a ficha aparece no laboratório', asy
   await expect(owner.getByRole('heading', { name: 'No ar: versão 1' })).toBeVisible()
 
   const student = await browser.newPage()
+  // Endereço de antes do laboratório novo: quem guardou o link continua chegando.
   await student.goto('/laboratorio?camadas=skeleton,muscles')
-  await student.getByRole('searchbox', { name: 'Buscar estrutura' }).fill(name)
-  await student.getByRole('button', { name, exact: true }).click()
+  await findStructure(student, name)
   const ficha = student.getByRole('region', { name: 'Ficha' })
   await expect(ficha).toContainText(marker)
-  await expect(ficha).toContainText('Versão 1, publicada em')
+  await expect(ficha).toContainText('item 3')
 
   await owner.getByRole('button', { name: 'Tirar do ar' }).click()
   await expect(owner.getByRole('button', { name: 'Tirar do ar' })).toHaveCount(0)
   await student.reload()
-  await expect(student.getByText('Ainda não há ficha revisada para esta estrutura.')).toBeVisible()
+  await expect(student.getByText('Ainda não há ficha publicada desta estrutura.')).toBeVisible()
 })
 
 test('envio de PDF guarda o arquivo e recusa o que não é PDF', async ({ page }) => {

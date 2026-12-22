@@ -36,24 +36,25 @@ ul {
 h1,
 h2,
 h3 {
-  line-height: 1.2;
-  font-weight: 700;
+  font-family: var(--font-title);
+  line-height: 1.15;
+  font-weight: 650;
   text-wrap: balance;
   /* Nome anatômico de uma palavra só ("Esternocleidomastoideo") quebra em vez de estourar a tela. */
   overflow-wrap: anywhere;
 }
 
+/* A Garamond é miúda: no mesmo número parece dois pontos menor que a letra do texto. */
 h1 {
-  font-size: var(--text-2xl);
-  letter-spacing: -0.015em;
+  font-size: calc(var(--text-2xl) * 1.15);
 }
 
 h2 {
-  font-size: var(--text-xl);
+  font-size: calc(var(--text-xl) * 1.1);
 }
 
 h3 {
-  font-size: var(--text-lg);
+  font-size: calc(var(--text-lg) * 1.1);
 }
 
 a {

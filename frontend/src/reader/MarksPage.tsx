@@ -1,7 +1,7 @@
 import { useQuery } from '@tanstack/react-query'
-import { Link, useNavigate, useSearch } from '@tanstack/react-router'
 import { useEffect, useState } from 'react'
 import { api, type MarkColor, unwrap } from '../api/client'
+import { Link, useNavigate, useSearch } from '../nav'
 import { NeedsAccount } from '../study/StudyPage'
 import { formCss } from '../ui/forms'
 import { Notice, Skeleton } from '../ui/parts'
@@ -18,7 +18,7 @@ export function MarksPage() {
 
 /** Todas as marcações da pessoa, de todos os PDFs, com busca no trecho e na nota e filtro por cor. */
 function Marks() {
-  const search = useSearch({ from: '/acervo/marcacoes' })
+  const search = useSearch('/acervo/marcacoes')
   const navigate = useNavigate()
   const [query, setQuery] = useState(search.q ?? '')
   useEffect(() => {
@@ -101,7 +101,7 @@ function Marks() {
             {mark.quote && <blockquote>{mark.quote}</blockquote>}
             {mark.note && <p>{mark.note}</p>}
             <Link
-              to="/acervo/ler/$sourceId"
+              to="/acervo/ler/:sourceId"
               params={{ sourceId: mark.sourceId }}
               search={{ pagina: mark.page }}
             >

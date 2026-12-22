@@ -1,6 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useNavigate, useSearch } from '@tanstack/react-router'
-import { ChartColumn, Play } from 'lucide-react'
+import { BookOpenText, ChartColumn, Play } from 'lucide-react'
 import { type FormEvent, useState } from 'react'
 import {
   api,
@@ -12,6 +11,7 @@ import {
   type StudySearch,
   unwrap,
 } from '../api/client'
+import { Link, useNavigate, useSearch } from '../nav'
 import { FormError, formCss } from '../ui/forms'
 import { Notice, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
@@ -38,15 +38,27 @@ export function NeedsAccount(props: { children: React.ReactNode; why?: string })
 }
 
 export function StudyPage() {
+  const { regiao } = useSearch('/estudar')
   return (
-    <NeedsAccount>
-      <Overview />
-    </NeedsAccount>
+    <div className={css.page}>
+      <NeedsAccount>
+        <Overview />
+      </NeedsAccount>
+      <section className={css.today} aria-labelledby="leitura">
+        <h2 id="leitura">Só quer ler?</h2>
+        <p>
+          Os cartões de leitura trazem origem, inserção, ação e inervação de uma vez, sem pergunta e sem nota.
+        </p>
+        <Link to="/estudar/leitura" search={{ regiao }} className={formCss.secondary}>
+          <BookOpenText size={18} aria-hidden="true" /> Abrir cartões de leitura
+        </Link>
+      </section>
+    </div>
   )
 }
 
 function Overview() {
-  const search = useSearch({ from: '/estudar' })
+  const search = useSearch('/estudar')
   const overview = useQuery(overviewQuery(search))
 
   return (

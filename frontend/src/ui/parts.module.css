@@ -82,3 +82,24 @@
 .citation {
   font-size: var(--text-sm);
 }
+
+/* Nome de estrutura no meio de uma frase: link, mas sem gritar a cada linha. */
+.term {
+  text-decoration-style: dotted;
+  text-underline-offset: 0.18em;
+}
+
+.term:hover {
+  text-decoration-style: solid;
+}
+
+/* Botão que se lê como parte da frase. */
+.inline {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--link);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}

@@ -8,6 +8,8 @@ export type Source = Schemas['SourceView']
 export type Catalog = Schemas['AnatomyCatalogView']
 export type Concept = Schemas['AnatomyConceptView']
 export type Model = Schemas['AnatomyModelView']
+export type Landmark = Schemas['LandmarkView']
+export type Attachment = Schemas['AttachmentView']
 export type CitedName = Schemas['CitedName']
 export type Me = Schemas['MeView']
 export type Notice = Schemas['NoticeView']
@@ -152,7 +154,8 @@ const session: Middleware = {
     if (response.status !== 401 || request.url.includes('/api/v1/auth/')) return response
     if (!(await renew())) {
       sessionEvents.dispatchEvent(new Event('ended'))
-      return response
+      // A sessão acabou, mas o que se lê sem conta continua valendo: pede de novo, agora como visitante.
+      return request.method === 'GET' ? fetch(new Request(request)) : response
     }
     const retry = new Request(request)
     const token = cookie(CSRF_COOKIE)
@@ -235,6 +238,12 @@ export const meQuery = queryOptions({
 })
 
 /** Ficha publicada de uma estrutura; `null` quando ainda não há. */
+export const fichasQuery = queryOptions({
+  queryKey: ['ficha'],
+  staleTime,
+  queryFn: async ({ signal }) => unwrap(await api.GET('/api/v1/content/fichas', { signal })),
+})
+
 export const fichaQuery = (conceptId: string) =>
   queryOptions({
     queryKey: ['ficha', conceptId],
@@ -286,6 +295,8 @@ export const statsQuery = queryOptions({
 
 /** Filtros dos questionários, com os nomes que vão na URL. */
 export interface QuizSearch {
+  /** Só as questões de uma estrutura: é o "praticar" do laboratório. */
+  estrutura?: string
   regiao?: string
   tema?: string
   tipo?: QuestionType
@@ -304,6 +315,7 @@ export const quizOverviewQuery = (search: QuizSearch) =>
               tema: search.tema,
               tipo: search.tipo,
               dificuldade: search.dificuldade,
+              estrutura: search.estrutura,
             },
           },
           signal,
@@ -393,4 +405,5 @@ export const protocolQuery = (id: string) =>
       unwrap(await api.GET('/api/v1/protocols/{id}', { params: { path: { id } }, signal })),
   })
 
-export const modelUrl = (model: Model) => `/api/v1/anatomy/models/${model.id}/${model.version}.glb`
+export const modelUrl = (model: Model, light = false) =>
+  `/api/v1/anatomy/models/${model.id}/${(light && model.light?.version) || model.version}.glb`

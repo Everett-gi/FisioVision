@@ -1,17 +1,19 @@
 import { useMutation, useQuery } from '@tanstack/react-query'
-import { Link, useNavigate, useSearch } from '@tanstack/react-router'
 import { ChartColumn, Clock, Play } from 'lucide-react'
 import { type FormEvent, useState } from 'react'
 import {
   type AttemptMode,
   type AttemptSummary,
   api,
+  catalogQuery,
   type QuizOverview,
   type QuizSearch,
   quizOverviewQuery,
   regionsQuery,
   unwrap,
 } from '../api/client'
+import { displayName } from '../lab/anatomy'
+import { Link, useNavigate, useSearch } from '../nav'
 import css from '../study/Study.module.css'
 import { Choice, NeedsAccount } from '../study/StudyPage'
 import { FormError, formCss } from '../ui/forms'
@@ -38,7 +40,7 @@ export function QuizPage() {
 }
 
 function Hub() {
-  const search = useSearch({ from: '/questoes' })
+  const search = useSearch('/questoes')
   const overview = useQuery(quizOverviewQuery(search))
   return (
     <div className={css.page}>
@@ -94,7 +96,7 @@ function Open({ attempts }: { attempts: AttemptSummary[] }) {
               <strong>{a.title}</strong> · {MODE_LABELS[a.mode]} · {a.answered} de {a.total} respondidas
               {a.deadlineAt && ` · termina às ${when(a.deadlineAt).split(' ')[1]}`}
             </span>
-            <Link to="/questoes/tentativa/$attemptId" params={{ attemptId: a.id }} className={ui.button}>
+            <Link to="/questoes/tentativa/:attemptId" params={{ attemptId: a.id }} className={ui.button}>
               Continuar
             </Link>
           </li>
@@ -122,6 +124,7 @@ function Practice({ overview, search }: { overview: QuizOverview; search: QuizSe
             topicId: search.tema,
             type: search.tipo,
             difficulty: search.dificuldade,
+            conceptId: search.estrutura,
             count,
             timeLimitMin: timed ? minutes : undefined,
             onlyMissed,
@@ -129,7 +132,7 @@ function Practice({ overview, search }: { overview: QuizOverview; search: QuizSe
         }),
       ),
     onSuccess: (attempt) =>
-      navigate({ to: '/questoes/tentativa/$attemptId', params: { attemptId: attempt.id } }),
+      navigate({ to: '/questoes/tentativa/:attemptId', params: { attemptId: attempt.id } }),
   })
   const submit = (e: FormEvent) => {
     e.preventDefault()
@@ -212,8 +215,18 @@ function Filters({ search }: { search: QuizSearch }) {
   const set = (change: Partial<QuizSearch>) =>
     void navigate({ to: '/questoes', search: { ...search, ...change }, replace: true })
   const topics = (regions.data ?? []).filter((r) => r.id === search.regiao).flatMap((r) => r.children)
+  const catalog = useQuery({ ...catalogQuery, enabled: Boolean(search.estrutura) })
+  const concept = catalog.data?.concepts.find((c) => c.id === search.estrutura)
   return (
     <div className={css.filters}>
+      {search.estrutura && (
+        <p>
+          Só questões sobre <strong>{concept ? displayName(concept).text : 'uma estrutura'}</strong>.{' '}
+          <button type="button" className={ui.inline} onClick={() => set({ estrutura: undefined })}>
+            Ver todas
+          </button>
+        </p>
+      )}
       <fieldset className={css.choices}>
         <legend>Região</legend>
         <Choice pressed={!search.regiao} onClick={() => set({ regiao: undefined, tema: undefined })}>
@@ -294,7 +307,7 @@ function Quizzes({ overview }: { overview: QuizOverview }) {
     mutationFn: async (quizId: string) =>
       unwrap(await api.POST('/api/v1/quiz/attempts', { body: { id: crypto.randomUUID(), quizId } })),
     onSuccess: (attempt) =>
-      navigate({ to: '/questoes/tentativa/$attemptId', params: { attemptId: attempt.id } }),
+      navigate({ to: '/questoes/tentativa/:attemptId', params: { attemptId: attempt.id } }),
   })
   return (
     <section className={css.block} aria-labelledby="simulados">
@@ -342,7 +355,7 @@ function Recent({ attempts }: { attempts: AttemptSummary[] }) {
               {score(a.correct ?? 0, a.total)}
               {a.finishReason === 'TEMPO' && ' · tempo esgotado'}
             </span>
-            <Link to="/questoes/tentativa/$attemptId" params={{ attemptId: a.id }}>
+            <Link to="/questoes/tentativa/:attemptId" params={{ attemptId: a.id }}>
               Ver correção
             </Link>
           </li>

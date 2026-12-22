@@ -54,3 +54,16 @@ it('sessão que não renova devolve o 401, sem reenviar', async () => {
   expect((await answerQuestion()).response.status).toBe(401)
   expect(seen.map((r) => r.path)).toEqual(['/api/v1/quiz/attempts/a/questions/3', '/api/v1/auth/refresh'])
 })
+
+it('sessão que acabou não esconde o que se lê sem conta: pede de novo como visitante', async () => {
+  let cookie = true
+  const seen = server((path) => {
+    if (path === '/api/v1/auth/refresh') {
+      cookie = false
+      return { status: 401, body: {} }
+    }
+    return cookie ? { status: 401, body: {} } : { status: 200, body: [] }
+  })
+  expect(unwrap(await api.GET('/api/v1/regions'))).toEqual([])
+  expect(seen.map((r) => r.path)).toEqual(['/api/v1/regions', '/api/v1/auth/refresh', '/api/v1/regions'])
+})

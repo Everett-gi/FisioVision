@@ -1,7 +1,7 @@
 import { useQuery } from '@tanstack/react-query'
-import { Link } from '@tanstack/react-router'
 import type { ReactNode } from 'react'
 import { regionsQuery, type StudyStats, statsQuery } from '../api/client'
+import { Link } from '../nav'
 import { Notice, Skeleton } from '../ui/parts'
 import css from './Study.module.css'
 import { NeedsAccount } from './StudyPage'

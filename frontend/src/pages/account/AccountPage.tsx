@@ -1,7 +1,7 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { Link, useNavigate, useSearch } from '@tanstack/react-router'
 import { type FormEvent, type ReactNode, useState } from 'react'
 import { api, forgetAccount, type Me, meQuery, unwrap } from '../../api/client'
+import { Link, useNavigate, useSearch } from '../../nav'
 import { formCss as css, Done, Field, FormError } from '../../ui/forms'
 import { Skeleton } from '../../ui/parts'
 import ui from '../../ui/parts.module.css'
@@ -15,7 +15,7 @@ const LINK_RESULT: Record<string, string> = {
 
 export function AccountPage() {
   const me = useQuery(meQuery)
-  const { vinculado, erro } = useSearch({ from: '/conta' })
+  const { vinculado, erro } = useSearch('/conta')
   if (me.isPending) return <Skeleton lines={8} label="Carregando sua conta" />
   if (!me.data) {
     return (
