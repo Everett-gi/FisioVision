@@ -59,6 +59,7 @@ As três pessoas são inventadas, e os dados delas aparecem marcados como fictí
 | UTI, longo prazo | p. 6 e 7: a mobilização cedo ajuda a curto prazo, sem efeito claro depois | Dito nas questões |
 | Terapia ocupacional | O Decreto-Lei 938, art. 4º, fala só em "capacidade mental" | A questão avisa que o texto é antigo |
 | Lei 6.316 | Os §§ 8º e 10 do art. 17 foram revogados em 1995 | Não foram usados |
+| Licença das leis | Lei 9.610/1998, art. 8º, IV: texto de lei não é protegido | Aparece como "Domínio público (texto de lei)", que é o nome que o app aceita |
 | História antes de 1969 | O artigo olha São Paulo. Pode haver marcos de outros estados | A linha do tempo avisa |
 
 ## As fontes
@@ -100,8 +101,8 @@ As letras dos mapas estão na tabela acima.
 | --- | --- | --- | --- |
 | 3 | `avc-fases-do-avc` |  |  |
 | 4 | `avc-quando-nao-comecar` |  | **AVC no hospital** A pressão não cai mais de 30 mmHg ao sentar ou levantar.; **AVC no hospital** Coração abaixo de 40 ou acima de 110 batimentos por minuto… |
-| 5 | `avc-primeiras-24-horas`; `avc-cabeceira-da-cama` | **A** Primeiras 24 horas | **O segundo dia** Sim, e deveria ter sido na primeira hora, com bastante inte…; **O segundo dia** Dar água e esperar sentada; **AVC no hospital** Num estudo com 11.093 pessoas, deitar reto ou com a cabecei… |
-| 6 | `avc-exercicio-depois-do-avc` | **A** Exercício aeróbico; **A** Em casa |  |
+| 5 | `avc-fases-do-avc`; `avc-primeiras-24-horas`; `avc-cabeceira-da-cama` | **A** Primeiras 24 horas | **O segundo dia** Sim, e deveria ter sido na primeira hora, com bastante inte…; **O segundo dia** Dar água e esperar sentada; **AVC no hospital** Num estudo com 11.093 pessoas, deitar reto ou com a cabecei… |
+| 6 | `avc-ombro-doloroso`; `avc-exercicio-depois-do-avc` | **A** Exercício aeróbico; **A** Em casa |  |
 | 7 | `avc-ombro-doloroso` | **A** Proteger o ombro fraco | **O segundo dia** Polia para elevar o braço; **AVC no hospital** A diretriz brasileira de 2022 também é contra a polia. |
 | 11 |  | **A** Prevenir quedas; **A** Em casa; **A** Repetir a tarefa |  |
 
@@ -138,7 +139,7 @@ As letras dos mapas estão na tabela acima.
 | 2 | `dpoc-parte-principal`; `dpoc-dose-aerobica`; `dpoc-dose-de-forca` | **Longe da academia** O melhor é poupar o fôlego; **Longe da academia** 20 metros por minuto; **Longe da academia** 60 metros por minuto; **Longe da academia** Força todo dia e nada de caminhada; **Longe da academia** Só caminhada, de 3 a 5 vezes; **Longe da academia** Caminhada de 20 a 30 minutos, de 3 a 5 vezes, e força com e…; **Longe da academia** Manter igual até o fim; **DPOC** DPOC estável, ou depois de uma piora recente.; **DPOC** Ganhar força nos braços e nas pernas.; **DPOC** De 20 a 30 minutos, pelo menos.; **DPOC** De 3 a 5 vezes por semana.; **DPOC** De 2 a 3 vezes por semana.; **DPOC** As diretrizes pedem a carga que dá de 8 a 10 repetições. Os…; **DPOC** De 1 a 3. |
 | 4 | `dpoc-o-que-usar`; `dpoc-intensidade-da-caminhada`; `dpoc-como-aumentar` | **Longe da academia** Entre 45 e 48 metros por minuto; **Longe da academia** 20 metros por minuto; **Longe da academia** 60 metros por minuto; **Longe da academia** Parar, porque já melhorou; **Longe da academia** Manter igual até o fim; **Longe da academia** Andar mais rápido e trocar por um elástico mais grosso; **Longe da academia** A carga sai de um teste, e não do chute.; **DPOC** Contra o cuidado comum, melhorou a caminhada em 85 metros e…; **DPOC** De 75% a 80% da velocidade do teste de caminhada, ou falta…; **DPOC** Mais tempo, mais velocidade ou peso nas mãos.; **DPOC** É a certeza do ganho na caminhada, contra o cuidado comum.; **DPOC** As diretrizes pedem a carga que dá de 8 a 10 repetições. Os…; **DPOC** Mais repetições e séries, elástico mais grosso ou mais de u… |
 | 5 |  | **DPOC** Contra o cuidado comum, melhorou a caminhada em 85 metros e… |
-| 8 | `dpoc-sem-academia`; `dpoc-metros-a-mais`; `dpoc-falta-de-ar` | **Longe da academia** Sem esteira não adianta; **Longe da academia** Dá para treinar com caminhada e elástico, com ganho parecido; **Longe da academia** Falta de aparelho não é motivo para não treinar.; **Longe da academia** A carga sai de um teste, e não do chute.; **Longe da academia** A supervisão de quem tem experiência faz diferença.; **DPOC** Teste de caminhada no começo, para acertar a carga.; **DPOC** Contra o cuidado comum, melhorou a caminhada em 85 metros e…; **DPOC** Precisa de supervisão de profissional com experiência, para…; **DPOC** Não está claro se diminui a falta de ar.; **DPOC** Andar mais longe e viver melhor.; **DPOC** Ganhar força nos braços e nas pernas.; **DPOC** Na força do joelho, o ganho foi parecido com o da academia. |
+| 8 | `dpoc-sem-academia`; `dpoc-intensidade-da-caminhada`; `dpoc-metros-a-mais`; `dpoc-falta-de-ar` | **Longe da academia** Sem esteira não adianta; **Longe da academia** Dá para treinar com caminhada e elástico, com ganho parecido; **Longe da academia** Falta de aparelho não é motivo para não treinar.; **Longe da academia** A carga sai de um teste, e não do chute.; **Longe da academia** A supervisão de quem tem experiência faz diferença.; **DPOC** Teste de caminhada no começo, para acertar a carga.; **DPOC** Contra o cuidado comum, melhorou a caminhada em 85 metros e…; **DPOC** Precisa de supervisão de profissional com experiência, para…; **DPOC** Não está claro se diminui a falta de ar.; **DPOC** Andar mais longe e viver melhor.; **DPOC** Ganhar força nos braços e nas pernas.; **DPOC** Na força do joelho, o ganho foi parecido com o da academia. |
 | 9 |  | **Longe da academia** A supervisão de quem tem experiência faz diferença.; **DPOC** Precisa de supervisão de profissional com experiência, para… |
 
 ### Physiotherapy: a historical analysis of the transformation from an occupation to a profession in Brazil
@@ -168,7 +169,7 @@ As letras dos mapas estão na tabela acima.
 | --- | --- | --- |
 | 1 | `profissao-lei-dos-conselhos`; `profissao-para-que-serve-o-conselho`; `profissao-ordem-dos-fatos` | Criação dos conselhos |
 | 5 | `profissao-federal-e-regional` |  |
-| 7 | `profissao-federal-e-regional` |  |
+| 7 | `profissao-para-que-serve-o-conselho`; `profissao-federal-e-regional` |  |
 | 12 | `profissao-so-com-o-diploma` |  |
 | 16 | `profissao-infracoes` |  |
 | 17 | `profissao-penas` |  |
@@ -183,7 +184,7 @@ As letras dos mapas estão na tabela acima.
 
 | Página do PDF | Questões | Casos e protocolos |
 | --- | --- | --- |
-| 1 | `idoso-quantos-caem` | **O tapete da cozinha** É normal da idade; **O tapete da cozinha** Pergunte sempre sobre quedas. Quase um em cada três idosos…; **O tapete da cozinha** O medo de cair também se trata com exercício.; **Idoso com risco de queda** Diminuir as quedas e o medo de cair. |
+| 1 | `idoso-quantos-caem` | **O tapete da cozinha** É normal da idade; **O tapete da cozinha** Pergunte sempre sobre quedas. Quase um em cada três idosos…; **Idoso com risco de queda** Diminuir as quedas e o medo de cair. |
 | 2 | `idoso-quantos-caem`; `idoso-cai-de-novo`; `idoso-numeros-de-risco`; `idoso-perna-fraca` | **O tapete da cozinha** É quem cai de forma recorrente: precisa de avaliação e de u…; **O tapete da cozinha** É normal da idade; **O tapete da cozinha** Só seria problema se tivesse quebrado algo; **O tapete da cozinha** Está tudo normal para a idade; **O tapete da cozinha** Ficar mais tempo sentada; **O tapete da cozinha** Pergunte sempre sobre quedas. Quase um em cada três idosos… |
 | 11 | `idoso-exercicio-zera-quedas` | **Idoso com risco de queda** É a certeza de que o exercício diminui as quedas do idoso.…; **Idoso com risco de queda** O exercício melhora o equilíbrio parado e em movimento. |
 | 13 |  | **Idoso com risco de queda** É a certeza de que o exercício diminui as quedas do idoso.…; **Idoso com risco de queda** O exercício melhora o equilíbrio parado e em movimento. |
@@ -200,7 +201,7 @@ As letras dos mapas estão na tabela acima.
 
 | Página do PDF | Questões | Casos e protocolos |
 | --- | --- | --- |
-| 1 |  | **O tapete da cozinha** O medo de cair também se trata com exercício.; **Idoso com risco de queda** Melhorar a força das pernas e o equilíbrio.; **Idoso com risco de queda** Diminuir as quedas e o medo de cair. |
+| 1 |  | **O tapete da cozinha** O exercício também ajuda a vencer o medo de cair.; **Idoso com risco de queda** Melhorar a força das pernas e o equilíbrio.; **Idoso com risco de queda** Diminuir as quedas e o medo de cair. |
 | 2 |  | **Idoso com risco de queda** Pessoa de 60 anos ou mais com risco de queda.; **Idoso com risco de queda** Melhorar a força das pernas e o equilíbrio. |
 | 3 | `idoso-otago-por-semana`; `idoso-otago-tempo`; `idoso-otago-aumentar` | **O tapete da cozinha** Programa em casa, pelo menos 3 vezes por semana, com visita…; **O tapete da cozinha** Continuar e subir de nível; **O tapete da cozinha** Continuar igual para sempre; **Idoso com risco de queda** O fisioterapeuta acompanha por telefone e por visitas, e aj…; **Idoso com risco de queda** 5 minutos.; **Idoso com risco de queda** Mover a cabeça, o pescoço, as costas, o tronco e os tornoze…; **Idoso com risco de queda** ; **Idoso com risco de queda** Cinco exercícios: esticar o joelho sentado, abrir a perna e…; **Idoso com risco de queda** Cerca de 30 minutos, junto com o equilíbrio.; **Idoso com risco de queda** Pelo menos 3 vezes por semana.; **Idoso com risco de queda** Quatro níveis, de A a D.; **Idoso com risco de queda** Doze exercícios. Por exemplo: ficar num pé só, andar em oit…; **Idoso com risco de queda** Cerca de 30 minutos, junto com a força.; **Idoso com risco de queda** 10 minutos, no fim da sessão. |
 | 6 | `idoso-tai-chi` | **Idoso com risco de queda** Melhorou a força das pernas nos estudos. A revisão não clas… |

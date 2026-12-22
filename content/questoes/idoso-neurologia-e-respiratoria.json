@@ -437,12 +437,16 @@
     "right": "Mais de 6 meses"
    }
   ],
-  "explanation": "A fase ajuda a escolher o que fazer. O que mais muda o plano é o estado da pessoa.",
+  "explanation": "A fase muda a conduta. Nas primeiras 24 horas, por exemplo, não se mobiliza com muita intensidade.",
   "difficulty": "MEDIA",
   "refs": [
    {
     "source": "avc-diretriz-brasileira",
     "page": 3
+   },
+   {
+    "source": "avc-diretriz-brasileira",
+    "page": 5
    }
   ]
  },
@@ -769,13 +773,17 @@
     "explanation": "A polia não deve ser usada."
    }
   ],
-  "explanation": "A dor no ombro é comum e atrapalha a reabilitação.",
+  "explanation": "A dor no ombro é comum: aparece mais entre o segundo e o quarto mês.",
   "conceptId": "skeleton--humerus",
   "difficulty": "MEDIA",
   "refs": [
    {
     "source": "avc-primeiros-dias",
     "page": 14
+   },
+   {
+    "source": "avc-diretriz-brasileira",
+    "page": 6
    },
    {
     "source": "avc-diretriz-brasileira",
@@ -852,7 +860,7 @@
     "explanation": "Ao mesmo tempo, tenta mover o lado fraco."
    }
   ],
-  "explanation": "O estudo típico usou de 15 a 60 minutos, de 3 a 7 vezes por semana.",
+  "explanation": "Os estudos usaram de 15 a 60 minutos, de 3 a 7 vezes por semana.",
   "difficulty": "MEDIA",
   "refs": [
    {
@@ -1161,13 +1169,17 @@
     "explanation": "As duas formas foram usadas nos estudos."
    }
   ],
-  "explanation": "Meça de novo ao longo do programa e ajuste.",
+  "explanation": "O profissional acompanha e ajusta ao longo do programa.",
   "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
   "difficulty": "MEDIA",
   "refs": [
    {
     "source": "dpoc-pouco-equipamento",
     "page": 4
+   },
+   {
+    "source": "dpoc-pouco-equipamento",
+    "page": 8
    }
   ]
  },
@@ -1197,7 +1209,7 @@
     "explanation": "Não está nos estudos e não treina nada disso."
    }
   ],
-  "explanation": "Mude uma coisa de cada vez.",
+  "explanation": "Assim a intensidade continua certa ao longo do programa.",
   "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
   "difficulty": "MEDIA",
   "refs": [

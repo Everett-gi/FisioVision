@@ -101,7 +101,7 @@
     "right": "Capacidade mental"
    }
   ],
-  "explanation": "O texto é antigo. Hoje a terapia ocupacional é vista de forma bem mais ampla.",
+  "explanation": "O texto é de 1969 e usa as palavras da época.",
   "difficulty": "MEDIA",
   "refs": [
    {
@@ -214,12 +214,16 @@
     "explanation": "Isso é do empregador."
    }
   ],
-  "explanation": "Fiscalizar protege quem é atendido.",
+  "explanation": "Os Regionais também registram os profissionais.",
   "difficulty": "FACIL",
   "refs": [
    {
     "source": "lei-6316",
     "page": 1
+   },
+   {
+    "source": "lei-6316",
+    "page": 7
    }
   ]
  },
@@ -237,7 +241,7 @@
     "right": "Registra, entrega a carteira e fiscaliza na sua área"
    }
   ],
-  "explanation": "Dúvida sobre registro se resolve no regional.",
+  "explanation": "O Regional também julga as infrações. O recurso vai para o Federal.",
   "difficulty": "MEDIA",
   "refs": [
    {

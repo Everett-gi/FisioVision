@@ -312,15 +312,10 @@
     ]
    },
    {
-    "text": "O medo de cair também se trata com exercício.",
+    "text": "O exercício também ajuda a vencer o medo de cair.",
     "refs": [
      {
       "sourceId": "programa-otago",
-      "pageStart": 1,
-      "pageEnd": 1
-     },
-     {
-      "sourceId": "exercicio-e-quedas",
       "pageStart": 1,
       "pageEnd": 1
      }
