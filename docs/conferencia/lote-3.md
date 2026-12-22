@@ -2,7 +2,7 @@
 
 Quadril, coxa, joelho, perna, tornozelo e pé: 44 fichas (27 músculos e 17 ossos), 80 questões (40 de quadril e coxa, 40 de joelho, perna e pé), 3 mapas mentais e 3 simulados. Tudo entra como rascunho quando o app sobe. Nada aparece para quem estuda antes de o dono publicar.
 
-Onde publicar: Administração → Conteúdo (fichas), Administração → Questões, Administração → Mapas e Administração → Simulados. Com o PDF enviado em Administração → Fontes, "Ver página" abre a página ao lado do texto. A OpenStax é uma página da internet: a tela abre o endereço, e o número é o do capítulo.
+Onde publicar: Administração → Conteúdo (fichas), Administração → Questões, Administração → Mapas e Administração → Simulados. Com o PDF enviado em Administração → Fontes, "Ver página" abre a página ao lado do texto. A OpenStax não tem PDF para enviar: o número é o do capítulo, e os endereços para ler estão no fim desta lista.
 
 ## Os simulados
 
