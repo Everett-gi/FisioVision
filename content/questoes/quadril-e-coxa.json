@@ -1,0 +1,1438 @@
+[
+ {
+  "id": "quadril-nervos-dos-gluteos",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada músculo ao seu nervo.",
+  "pairs": [
+   {
+    "left": "Glúteo máximo",
+    "right": "Nervo glúteo inferior"
+   },
+   {
+    "left": "Glúteo médio",
+    "right": "Nervo glúteo superior"
+   },
+   {
+    "left": "Piriforme",
+    "right": "Ramos anteriores dos nervos sacrais"
+   },
+   {
+    "left": "Ilíaco",
+    "right": "Nervo femoral"
+   }
+  ],
+  "explanation": "O glúteo máximo tem um nervo só dele. O médio e o mínimo dividem o mesmo.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 142
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 143
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 147
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 148
+   }
+  ]
+ },
+ {
+  "id": "quadril-trendelenburg",
+  "type": "ESCOLHA_UNICA",
+  "stem": "No apoio sobre a perna direita, a pelve cai para o lado esquerdo. Que músculo está falhando?",
+  "choices": [
+   {
+    "text": "Glúteo médio esquerdo",
+    "correct": false,
+    "explanation": "Quem segura a pelve é o abdutor da perna que está no chão."
+   },
+   {
+    "text": "Glúteo médio direito",
+    "correct": true,
+    "explanation": "É o principal abdutor do quadril do lado do apoio."
+   },
+   {
+    "text": "Glúteo máximo direito",
+    "correct": false,
+    "explanation": "Ele estende e roda lateralmente o quadril."
+   },
+   {
+    "text": "Adutor longo direito",
+    "correct": false,
+    "explanation": "Ele aduz o quadril."
+   }
+  ],
+  "explanation": "O abdutor do lado do apoio segura a pelve. Quando ele falha, ela cai para o lado oposto.",
+  "conceptId": "muscles--gluteo-medio",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 143
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 157
+   }
+  ]
+ },
+ {
+  "id": "quadril-trendelenburg-compensada",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Na marcha de Trendelenburg compensada, a pessoa leva o peso para o lado da perna de apoio.",
+  "statementTrue": true,
+  "explanation": "Ao inclinar o corpo sobre a perna de apoio, ela diminui a queda da pelve.",
+  "conceptId": "muscles--gluteo-medio",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 157
+   }
+  ]
+ },
+ {
+  "id": "quadril-gluteo-medio-e-minimo",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que o glúteo médio e o glúteo mínimo fazem no quadril?",
+  "choices": [
+   {
+    "text": "Abdução e rotação medial",
+    "correct": true,
+    "explanation": "Os dois têm as mesmas ações e o mesmo nervo."
+   },
+   {
+    "text": "Extensão e rotação lateral",
+    "correct": false,
+    "explanation": "São as ações do glúteo máximo."
+   },
+   {
+    "text": "Flexão e adução",
+    "correct": false,
+    "explanation": "São ações do pectíneo."
+   },
+   {
+    "text": "Só flexão",
+    "correct": false,
+    "explanation": "É a ação do ilíaco e do psoas maior."
+   }
+  ],
+  "explanation": "Os dois saem da face externa do ílio e chegam ao trocanter maior.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 143
+   }
+  ]
+ },
+ {
+  "id": "quadril-gluteos-por-camada",
+  "type": "ORDENACAO",
+  "stem": "Ordene os glúteos, do mais superficial para o mais profundo.",
+  "choices": [
+   {
+    "text": "Glúteo máximo",
+    "correct": false
+   },
+   {
+    "text": "Glúteo médio",
+    "correct": false
+   },
+   {
+    "text": "Glúteo mínimo",
+    "correct": false
+   }
+  ],
+  "explanation": "O máximo cobre o médio, e o médio cobre o mínimo.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 142
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 143
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 158
+   }
+  ]
+ },
+ {
+  "id": "quadril-trocanter-maior",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Como confirmar que você está palpando o trocanter maior?",
+  "choices": [
+   {
+    "text": "Pedir que a pessoa estenda o joelho",
+    "correct": false,
+    "explanation": "Isso contrai o quadríceps e não move o trocanter."
+   },
+   {
+    "text": "Pedir rotação medial e lateral do quadril e sentir o osso rolar",
+    "correct": true,
+    "explanation": "O trocanter gira com o fêmur sob os dedos."
+   },
+   {
+    "text": "Sentir o pulso ao lado do osso",
+    "correct": false,
+    "explanation": "A artéria femoral fica na frente, medial ao sartório."
+   },
+   {
+    "text": "Pedir que a pessoa prenda a respiração",
+    "correct": false,
+    "explanation": "O trocanter não se move com a respiração."
+   }
+  ],
+  "explanation": "Ele é achado descendo do ponto médio da crista ilíaca pela lateral do quadril.",
+  "conceptId": "skeleton--femur",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 139
+   }
+  ]
+ },
+ {
+  "id": "quadril-trocanter-maior-musculos",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais músculos se prendem no trocanter maior?",
+  "choices": [
+   {
+    "text": "Glúteo médio",
+    "correct": true,
+    "explanation": "Prende-se na face lateral."
+   },
+   {
+    "text": "Piriforme",
+    "correct": true,
+    "explanation": "Prende-se na parte superior."
+   },
+   {
+    "text": "Psoas maior",
+    "correct": false,
+    "explanation": "Vai ao trocanter menor."
+   },
+   {
+    "text": "Glúteo mínimo",
+    "correct": true,
+    "explanation": "Prende-se na face anterior."
+   }
+  ],
+  "explanation": "O trocanter maior recebe abdutores e rotadores do quadril.",
+  "conceptId": "skeleton--femur",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 139
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 147
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 148
+   }
+  ]
+ },
+ {
+  "id": "quadril-piriforme-muda-de-acao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Com o quadril flexionado, qual é a ação do piriforme?",
+  "choices": [
+   {
+    "text": "Rotação lateral",
+    "correct": false,
+    "explanation": "É a ação dele com o quadril estendido."
+   },
+   {
+    "text": "Extensão",
+    "correct": false,
+    "explanation": "O livro não dá essa ação a ele."
+   },
+   {
+    "text": "Adução",
+    "correct": false,
+    "explanation": "É o contrário do que ele faz."
+   },
+   {
+    "text": "Abdução",
+    "correct": true,
+    "explanation": "Com o quadril estendido, ele roda lateralmente."
+   }
+  ],
+  "explanation": "A ação dele depende da posição do quadril.",
+  "conceptId": "muscles--piriforme",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 147
+   }
+  ]
+ },
+ {
+  "id": "quadril-espinhas-do-ilio",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada relevo do osso do quadril ao músculo que se prende nele.",
+  "pairs": [
+   {
+    "left": "Espinha ilíaca anterossuperior",
+    "right": "Sartório"
+   },
+   {
+    "left": "Espinha ilíaca anteroinferior",
+    "right": "Reto femoral"
+   },
+   {
+    "left": "Ramo superior do púbis",
+    "right": "Pectíneo"
+   },
+   {
+    "left": "Túber isquiático",
+    "right": "Semitendíneo"
+   }
+  ],
+  "explanation": "Três desses relevos ficam na frente. O túber fica embaixo, sob a prega glútea.",
+  "conceptId": "skeleton--hip-bone",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 137
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 138
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 139
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 141
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 144
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 149
+   }
+  ]
+ },
+ {
+  "id": "quadril-espinha-mais-saliente",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Qual é o relevo ósseo mais saliente na frente do quadril?",
+  "choices": [
+   {
+    "text": "Espinha ilíaca posterossuperior",
+    "correct": false,
+    "explanation": "Fica atrás, no fim da crista ilíaca."
+   },
+   {
+    "text": "Túber isquiático",
+    "correct": false,
+    "explanation": "Fica embaixo e atrás."
+   },
+   {
+    "text": "Espinha ilíaca anterossuperior",
+    "correct": true,
+    "explanation": "Dela saem o sartório e o ligamento inguinal."
+   },
+   {
+    "text": "Trocanter menor",
+    "correct": false,
+    "explanation": "Não é um relevo da frente do quadril."
+   }
+  ],
+  "explanation": "Siga a crista ilíaca para a frente até ele aparecer.",
+  "conceptId": "skeleton--hip-bone",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 137
+   }
+  ]
+ },
+ {
+  "id": "quadril-ligamento-inguinal",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Que ligamento vai da espinha ilíaca anterossuperior ao tubérculo púbico?",
+  "accepted": [
+   "Ligamento inguinal",
+   "Inguinal"
+  ],
+  "explanation": "É o ligamento inguinal, fino e palpável a partir da espinha.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 137
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 151
+   }
+  ]
+ },
+ {
+  "id": "quadril-flexores-do-quadril",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que músculo flexiona o quadril e sai das vértebras?",
+  "choices": [
+   {
+    "text": "Psoas maior",
+    "correct": true,
+    "explanation": "Sai de T12 a L5 e vai ao trocanter menor."
+   },
+   {
+    "text": "Ilíaco",
+    "correct": false,
+    "explanation": "Sai da crista e da fossa ilíacas."
+   },
+   {
+    "text": "Reto femoral",
+    "correct": false,
+    "explanation": "Sai da espinha ilíaca anteroinferior."
+   },
+   {
+    "text": "Sartório",
+    "correct": false,
+    "explanation": "Sai da espinha ilíaca anterossuperior."
+   }
+  ],
+  "explanation": "O ilíaco faz a mesma ação, mas sai do osso do quadril.",
+  "conceptId": "muscles--psoas-maior",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 148
+   }
+  ]
+ },
+ {
+  "id": "quadril-joelho-dobrado-na-flexao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Por que manter o joelho flexionado ao medir a flexão do quadril?",
+  "choices": [
+   {
+    "text": "Para relaxar o glúteo médio",
+    "correct": false,
+    "explanation": "Ele não cruza o joelho."
+   },
+   {
+    "text": "Para que isquiotibiais encurtados não limitem o movimento",
+    "correct": true,
+    "explanation": "Com o joelho flexionado, eles ficam frouxos."
+   },
+   {
+    "text": "Para contrair o quadríceps",
+    "correct": false,
+    "explanation": "A medida não pede contração do quadríceps."
+   },
+   {
+    "text": "Para girar o fêmur",
+    "correct": false,
+    "explanation": "A rotação do quadril é medida em outro teste."
+   }
+  ],
+  "explanation": "Os isquiotibiais cruzam o quadril e o joelho.",
+  "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 154
+   }
+  ]
+ },
+ {
+  "id": "quadril-posicao-para-abducao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Em que posição a abdução e a adução do quadril são mais fáceis de avaliar?",
+  "choices": [
+   {
+    "text": "Decúbito ventral",
+    "correct": false,
+    "explanation": "O livro indica outra posição para esses movimentos."
+   },
+   {
+    "text": "Sentado",
+    "correct": false,
+    "explanation": "Serve para as rotações do quadril."
+   },
+   {
+    "text": "Em pé",
+    "correct": false,
+    "explanation": "O livro indica outra posição para esses movimentos."
+   },
+   {
+    "text": "Decúbito lateral",
+    "correct": true,
+    "explanation": "É a posição que o livro indica para os dois."
+   }
+  ],
+  "explanation": "A posição escolhida deve deixar o movimento chegar ao fim.",
+  "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 155
+   }
+  ]
+ },
+ {
+  "id": "quadril-arteria-femoral",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Onde se palpa o pulso da artéria femoral?",
+  "choices": [
+   {
+    "text": "Na dobra de trás do joelho",
+    "correct": false,
+    "explanation": "A artéria femoral é palpada na coxa."
+   },
+   {
+    "text": "Lateral ao trocanter maior",
+    "correct": false,
+    "explanation": "Ali se palpa osso."
+   },
+   {
+    "text": "Medial à parte proximal do sartório",
+    "correct": true,
+    "explanation": "O sartório serve de guia."
+   },
+   {
+    "text": "Sobre a crista ilíaca",
+    "correct": false,
+    "explanation": "Ali se palpa osso."
+   }
+  ],
+  "explanation": "A veia e o nervo femorais ficam na mesma área.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 152
+   }
+  ]
+ },
+ {
+  "id": "quadril-partes-do-osso",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada parte do osso do quadril ao lugar que ela ocupa.",
+  "pairs": [
+   {
+    "left": "Ílio",
+    "right": "Em cima, em forma de leque"
+   },
+   {
+    "left": "Ísquio",
+    "right": "Atrás e embaixo"
+   },
+   {
+    "left": "Púbis",
+    "right": "Na frente"
+   }
+  ],
+  "explanation": "As três partes se fundem no fim da adolescência e se encontram no acetábulo.",
+  "conceptId": "skeleton--hip-bone",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "quadril-acetabulo",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Que cavidade do osso do quadril recebe a cabeça do fêmur?",
+  "accepted": [
+   "Acetábulo",
+   "O acetábulo",
+   "Cavidade do acetábulo"
+  ],
+  "explanation": "É o acetábulo, onde o ílio, o ísquio e o púbis se encontram.",
+  "conceptId": "skeleton--hip-bone",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "quadril-labio-do-acetabulo",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que estrutura aprofunda o acetábulo?",
+  "choices": [
+   {
+    "text": "Ligamento da cabeça do fêmur",
+    "correct": false,
+    "explanation": "Costuma ficar frouxo e quase não dá apoio."
+   },
+   {
+    "text": "Lábio do acetábulo",
+    "correct": true,
+    "explanation": "Deixa o encaixe mais fundo e mais estável."
+   },
+   {
+    "text": "Sínfise púbica",
+    "correct": false,
+    "explanation": "Une os dois púbis."
+   },
+   {
+    "text": "Menisco medial",
+    "correct": false,
+    "explanation": "Fica no joelho."
+   }
+  ],
+  "explanation": "É uma borda de fibrocartilagem presa na margem do acetábulo.",
+  "conceptId": "skeleton--hip-bone",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "quadril-quadril-e-ombro",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Quadril e ombro são articulações esferóideas, de bola e soquete. Por que o quadril se move menos?",
+  "choices": [
+   {
+    "text": "Porque não tem cápsula articular",
+    "correct": false,
+    "explanation": "Tem, e ela é forte."
+   },
+   {
+    "text": "Porque nenhum músculo o cruza",
+    "correct": false,
+    "explanation": "Muitos músculos grandes o cruzam."
+   },
+   {
+    "text": "Porque só permite flexão e extensão",
+    "correct": false,
+    "explanation": "Ele se move em todos os planos."
+   },
+   {
+    "text": "Porque o soquete é fundo e os ligamentos são fortes",
+    "correct": true,
+    "explanation": "Isso dá estabilidade para ficar em pé e andar."
+   }
+  ],
+  "explanation": "O quadril troca movimento por firmeza, porque sustenta o peso do corpo.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "quadril-ligamentos-da-capsula",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais ligamentos reforçam a cápsula do quadril?",
+  "choices": [
+   {
+    "text": "Iliofemoral",
+    "correct": true,
+    "explanation": "Vai do ílio ao fêmur."
+   },
+   {
+    "text": "Sacrotuberal",
+    "correct": false,
+    "explanation": "Vai do sacro ao túber isquiático e firma a pelve."
+   },
+   {
+    "text": "Pubofemoral",
+    "correct": true,
+    "explanation": "Vai do púbis ao fêmur."
+   },
+   {
+    "text": "Isquiofemoral",
+    "correct": true,
+    "explanation": "Vai do ísquio ao fêmur."
+   }
+  ],
+  "explanation": "Os três saem da margem do acetábulo e dão a volta no colo do fêmur.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "quadril-extensao-aperta",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Em que posição do quadril os ligamentos da cápsula ficam apertados?",
+  "choices": [
+   {
+    "text": "Flexão",
+    "correct": false,
+    "explanation": "O aperto acontece no movimento contrário."
+   },
+   {
+    "text": "Extensão",
+    "correct": true,
+    "explanation": "Eles puxam a cabeça do fêmur para dentro do acetábulo."
+   },
+   {
+    "text": "Em qualquer posição",
+    "correct": false,
+    "explanation": "A tensão deles depende da posição."
+   },
+   {
+    "text": "Em nenhuma",
+    "correct": false,
+    "explanation": "Eles são um apoio importante de quem está em pé."
+   }
+  ],
+  "explanation": "Por isso é possível ficar em pé com pouco esforço dos músculos.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "quadril-ligamento-da-cabeca",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "O ligamento da cabeça do fêmur é o principal apoio da articulação do quadril.",
+  "statementTrue": false,
+  "explanation": "Ele costuma ficar frouxo e apoia pouco. O que importa nele é a artéria que leva sangue à cabeça do fêmur.",
+  "conceptId": "skeleton--femur",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "quadril-fratura-do-colo",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Por que uma fratura do colo do fêmur dentro da cápsula pode levar à morte do osso da cabeça do fêmur?",
+  "choices": [
+   {
+    "text": "Porque o menisco se solta",
+    "correct": false,
+    "explanation": "O menisco fica no joelho."
+   },
+   {
+    "text": "Porque o acetábulo se fecha",
+    "correct": false,
+    "explanation": "A fratura é no fêmur."
+   },
+   {
+    "text": "Porque pode cortar o sangue que chega à cabeça",
+    "correct": true,
+    "explanation": "Sem sangue, o osso da cabeça morre."
+   },
+   {
+    "text": "Porque o trocanter maior perde os músculos",
+    "correct": false,
+    "explanation": "Os músculos continuam presos nele."
+   }
+  ],
+  "explanation": "O colo é lugar comum de fratura. A morte do osso por falta de sangue se chama necrose avascular.",
+  "conceptId": "skeleton--femur",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "quadril-extensor-do-quadril",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que glúteo estende o quadril?",
+  "choices": [
+   {
+    "text": "Glúteo máximo",
+    "correct": true,
+    "explanation": "Ele também roda o quadril lateralmente."
+   },
+   {
+    "text": "Glúteo médio",
+    "correct": false,
+    "explanation": "Ele abduz e roda medialmente."
+   },
+   {
+    "text": "Glúteo mínimo",
+    "correct": false,
+    "explanation": "Ele abduz e roda medialmente."
+   },
+   {
+    "text": "Os três",
+    "correct": false,
+    "explanation": "Dois deles são abdutores."
+   }
+  ],
+  "explanation": "É o maior dos três e o mais superficial.",
+  "conceptId": "muscles--gluteo-maximo",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 142
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 143
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "quadril-rotadores-profundos",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais músculos ficam por baixo do glúteo máximo e rodam o quadril lateralmente?",
+  "choices": [
+   {
+    "text": "Piriforme",
+    "correct": true,
+    "explanation": "Roda lateralmente o quadril estendido."
+   },
+   {
+    "text": "Quadrado femoral",
+    "correct": true,
+    "explanation": "Sai do túber isquiático."
+   },
+   {
+    "text": "Glúteo mínimo",
+    "correct": false,
+    "explanation": "Ele roda medialmente."
+   },
+   {
+    "text": "Gêmeo superior",
+    "correct": true,
+    "explanation": "Sai da espinha isquiática."
+   }
+  ],
+  "explanation": "São seis os rotadores laterais profundos. O piriforme é o mais conhecido.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 143
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 147
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 148
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "quadril-articulacoes-da-pelve",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada articulação aos ossos que ela une.",
+  "pairs": [
+   {
+    "left": "Sacroilíaca",
+    "right": "Sacro e ílio"
+   },
+   {
+    "left": "Sínfise púbica",
+    "right": "Os dois púbis"
+   },
+   {
+    "left": "Quadril",
+    "right": "Acetábulo e cabeça do fêmur"
+   }
+  ],
+  "explanation": "As duas primeiras quase não se movem. A do quadril se move em todos os planos.",
+  "taxonomyId": "membros-inferiores--quadril",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "quadril-percussao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "No teste de percussão para fratura de quadril, onde fica o estetoscópio?",
+  "choices": [
+   {
+    "text": "Na patela",
+    "correct": false,
+    "explanation": "A patela é onde se bate."
+   },
+   {
+    "text": "Sobre a sínfise púbica",
+    "correct": true,
+    "explanation": "O som chega até ela pelo osso."
+   },
+   {
+    "text": "Na crista ilíaca",
+    "correct": false,
+    "explanation": "O livro indica outro ponto."
+   },
+   {
+    "text": "No trocanter maior",
+    "correct": false,
+    "explanation": "O livro indica outro ponto."
+   }
+  ],
+  "explanation": "Bate-se em uma patela e depois na outra. Som mais fraco do lado afetado é motivo para encaminhar para radiografia.",
+  "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 156
+   }
+  ]
+ },
+ {
+  "id": "coxa-pata-de-ganso",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Que nome tem a inserção comum do sartório, do grácil e do semitendíneo?",
+  "accepted": [
+   "Pata de ganso",
+   "Pata de ganso superficial",
+   "Pes anserinus",
+   "Pes anserine"
+  ],
+  "explanation": "É a pata de ganso, na face medial da parte proximal da tíbia.",
+  "conceptId": "skeleton--tibia",
+  "taxonomyId": "membros-inferiores--coxa",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 144
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 145
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 149
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 165
+   }
+  ]
+ },
+ {
+  "id": "coxa-pata-de-ganso-musculos",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quais músculos se inserem na pata de ganso?",
+  "choices": [
+   {
+    "text": "Sartório",
+    "correct": true,
+    "explanation": "Vem da frente e recebe o nervo femoral."
+   },
+   {
+    "text": "Semimembranáceo",
+    "correct": false,
+    "explanation": "Vai à parte posterior do côndilo medial da tíbia."
+   },
+   {
+    "text": "Grácil",
+    "correct": true,
+    "explanation": "Vem do lado medial e recebe o nervo obturatório."
+   },
+   {
+    "text": "Semitendíneo",
+    "correct": true,
+    "explanation": "Vem de trás e recebe o nervo tibial."
+   }
+  ],
+  "explanation": "Cada um vem de um grupo diferente da coxa.",
+  "conceptId": "skeleton--tibia",
+  "taxonomyId": "membros-inferiores--coxa",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 144
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 145
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 149
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 150
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 165
+   }
+  ]
+ },
+ {
+  "id": "coxa-reto-femoral-dois",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que músculo do quadríceps também flexiona o quadril?",
+  "choices": [
+   {
+    "text": "Vasto lateral",
+    "correct": false,
+    "explanation": "Só estende o joelho."
+   },
+   {
+    "text": "Vasto medial",
+    "correct": false,
+    "explanation": "Só estende o joelho."
+   },
+   {
+    "text": "Reto femoral",
+    "correct": true,
+    "explanation": "Sai da espinha ilíaca anteroinferior e cruza as duas articulações."
+   },
+   {
+    "text": "Bíceps femoral",
+    "correct": false,
+    "explanation": "Não é do quadríceps. Ele estende o quadril."
+   }
+  ],
+  "explanation": "Só ele sai do osso do quadril. Os vastos saem do fêmur.",
+  "conceptId": "muscles--reto-femoral",
+  "taxonomyId": "membros-inferiores--coxa",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 141
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 142
+   }
+  ]
+ },
+ {
+  "id": "coxa-adutor-magno-porcoes",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada porção do adutor magno à sua ação e ao seu nervo.",
+  "pairs": [
+   {
+    "left": "Porção adutora",
+    "right": "Aduz e flexiona o quadril; nervo obturatório"
+   },
+   {
+    "left": "Porção isquiotibial",
+    "right": "Estende o quadril; nervo tibial"
+   }
+  ],
+  "explanation": "O músculo tem duas porções, com origem, ação e nervo diferentes.",
+  "conceptId": "muscles--adutor-magno",
+  "taxonomyId": "membros-inferiores--coxa",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 145
+   }
+  ]
+ },
+ {
+  "id": "coxa-biceps-femoral-nervo",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "As duas cabeças do bíceps femoral recebem o mesmo nervo.",
+  "statementTrue": false,
+  "explanation": "A cabeça longa recebe o nervo tibial, e a curta, o fibular comum.",
+  "conceptId": "muscles--biceps-femoral",
+  "taxonomyId": "membros-inferiores--coxa",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 149
+   }
+  ]
+ },
+ {
+  "id": "coxa-nervos-da-coxa",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada grupo da coxa ao nervo que o inerva.",
+  "pairs": [
+   {
+    "left": "Quadríceps",
+    "right": "Nervo femoral"
+   },
+   {
+    "left": "Adutor longo e grácil",
+    "right": "Nervo obturatório"
+   },
+   {
+    "left": "Semitendíneo e semimembranáceo",
+    "right": "Nervo tibial"
+   }
+  ],
+  "explanation": "Cada face da coxa tem o seu nervo principal.",
+  "taxonomyId": "membros-inferiores--coxa",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 141
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 142
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 144
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 145
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 149
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 150
+   }
+  ]
+ },
+ {
+  "id": "coxa-tendoes-atras-do-joelho",
+  "type": "ORDENACAO",
+  "stem": "Ordene os tendões atrás do joelho, do mais medial para o mais lateral.",
+  "choices": [
+   {
+    "text": "Grácil",
+    "correct": false
+   },
+   {
+    "text": "Semitendíneo",
+    "correct": false
+   },
+   {
+    "text": "Bíceps femoral",
+    "correct": false
+   }
+  ],
+  "explanation": "O tendão do bíceps femoral aponta para a cabeça da fíbula, do lado lateral.",
+  "taxonomyId": "membros-inferiores--coxa",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 149
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 150
+   }
+  ]
+ },
+ {
+  "id": "coxa-isquiotibiais-acao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que os isquiotibiais fazem?",
+  "choices": [
+   {
+    "text": "Estendem o joelho e flexionam o quadril",
+    "correct": false,
+    "explanation": "É a ação do reto femoral."
+   },
+   {
+    "text": "Flexionam o joelho e estendem o quadril",
+    "correct": true,
+    "explanation": "Vale para o bíceps femoral, o semitendíneo e o semimembranáceo."
+   },
+   {
+    "text": "Flexionam o joelho e o quadril",
+    "correct": false,
+    "explanation": "É a ação do sartório."
+   },
+   {
+    "text": "Só flexionam o joelho",
+    "correct": false,
+    "explanation": "Eles também estendem o quadril."
+   }
+  ],
+  "explanation": "Eles cruzam as duas articulações por trás.",
+  "taxonomyId": "membros-inferiores--coxa",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 149
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 150
+   }
+  ]
+ },
+ {
+  "id": "coxa-lesao-do-femoral",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Uma lesão do nervo femoral enfraquece mais qual movimento do joelho?",
+  "choices": [
+   {
+    "text": "Flexão",
+    "correct": false,
+    "explanation": "Os principais flexores recebem o nervo tibial."
+   },
+   {
+    "text": "Rotação medial",
+    "correct": false,
+    "explanation": "O poplíteo recebe o nervo tibial."
+   },
+   {
+    "text": "Extensão",
+    "correct": true,
+    "explanation": "O quadríceps é quem estende o joelho."
+   },
+   {
+    "text": "Nenhum",
+    "correct": false,
+    "explanation": "O quadríceps depende dele."
+   }
+  ],
+  "explanation": "O reto femoral e os vastos recebem esse nervo.",
+  "taxonomyId": "membros-inferiores--coxa",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 141
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 142
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 144
+   }
+  ]
+ },
+ {
+  "id": "coxa-vasto-lateral-e-trato",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "O vasto lateral passa por baixo do trato iliotibial.",
+  "statementTrue": true,
+  "explanation": "Por isso é preciso separar um do outro na palpação da lateral da coxa.",
+  "conceptId": "muscles--vasto-lateral",
+  "taxonomyId": "membros-inferiores--coxa",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 142
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 152
+   }
+  ]
+ },
+ {
+  "id": "coxa-compartimentos",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada compartimento da coxa ao que ele faz.",
+  "pairs": [
+   {
+    "left": "Anterior",
+    "right": "Estende o joelho"
+   },
+   {
+    "left": "Medial",
+    "right": "Aduz o quadril"
+   },
+   {
+    "left": "Posterior",
+    "right": "Flexiona o joelho"
+   }
+  ],
+  "explanation": "A fáscia profunda separa a coxa em três compartimentos.",
+  "taxonomyId": "membros-inferiores--coxa",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "coxa-vasto-intermedio",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que músculo do quadríceps fica por baixo do reto femoral?",
+  "choices": [
+   {
+    "text": "Vasto lateral",
+    "correct": false,
+    "explanation": "Fica do lado de fora da coxa."
+   },
+   {
+    "text": "Sartório",
+    "correct": false,
+    "explanation": "Não faz parte do quadríceps."
+   },
+   {
+    "text": "Vasto medial",
+    "correct": false,
+    "explanation": "Fica do lado de dentro da coxa."
+   },
+   {
+    "text": "Vasto intermédio",
+    "correct": true,
+    "explanation": "Fica entre os outros dois vastos."
+   }
+  ],
+  "explanation": "Os quatro terminam no mesmo tendão, que chega à patela.",
+  "conceptId": "muscles--vasto-intermedio",
+  "taxonomyId": "membros-inferiores--coxa",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 180
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 229
+   }
+  ]
+ },
+ {
+  "id": "coxa-ramo-anterior-do-obturatorio",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Entre que músculos passa o ramo anterior do nervo obturatório?",
+  "choices": [
+   {
+    "text": "Adutor curto e adutor magno",
+    "correct": false,
+    "explanation": "Entre eles passa o ramo posterior."
+   },
+   {
+    "text": "Adutor longo e adutor curto",
+    "correct": true,
+    "explanation": "Ele inerva os dois e também o grácil."
+   },
+   {
+    "text": "Reto femoral e vasto lateral",
+    "correct": false,
+    "explanation": "Eles recebem o nervo femoral."
+   },
+   {
+    "text": "Semitendíneo e semimembranáceo",
+    "correct": false,
+    "explanation": "Eles recebem o nervo tibial."
+   }
+  ],
+  "explanation": "O nervo obturatório se divide em dois ramos, um na frente e outro atrás do adutor curto.",
+  "conceptId": "muscles--adutor-curto",
+  "taxonomyId": "membros-inferiores--coxa",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "nervos-dos-adutores",
+    "page": 3,
+    "to": 5
+   }
+  ]
+ }
+]

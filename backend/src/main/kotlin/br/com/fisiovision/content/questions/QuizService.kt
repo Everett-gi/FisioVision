@@ -55,18 +55,37 @@ class QuizService(
         return view(id)!!
     }
 
+    /**
+     * Simulado que vem com o app: rascunho sem autor. A questão que o dono já descartou fica de fora. Devolve
+     * falso quando não sobra nenhuma.
+     */
+    fun importDraft(id: String, draft: QuizDraft): Boolean {
+        val found = existing(draft.questionIds)
+        val questionIds = draft.questionIds.filter { it in found }
+        if (questionIds.isEmpty()) return false
+        db.insertInto(QUIZ).set(QUIZ.ID, id).set(QUIZ.TITLE, cleanTitle(draft.title))
+            .set(QUIZ.STATE, QuestionState.RASCUNHO.name).set(QUIZ.CREATED_AT, now()).set(QUIZ.UPDATED_AT, now())
+            .execute()
+        write(id, draft.copy(questionIds = questionIds))
+        audit.record(AuditAction.SIMULADO_CRIADO, actorId = null, targetId = id, detail = "veio com o app")
+        return true
+    }
+
     fun edit(id: String, draft: QuizDraft, actorId: String): QuizAdminView {
         require(id)
+        write(id, draft)
+        audit.record(AuditAction.SIMULADO_EDITADO, actorId, id)
+        return view(id)!!
+    }
+
+    private fun write(id: String, draft: QuizDraft) {
         val ids = draft.questionIds.distinct()
-        if (ids.size >
-            MAX_QUESTIONS
-        ) {
+        if (ids.size > MAX_QUESTIONS) {
             throw RuleException("QUESTOES_DEMAIS", "O simulado aceita até $MAX_QUESTIONS questões.")
         }
-        val found = db.select(QUESTION.ID).from(QUESTION).where(QUESTION.ID.`in`(ids)).fetchSet(QUESTION.ID)
-        ids.firstOrNull {
-            it !in found
-        }?.let { throw NotFoundException("QUESTAO_NAO_ENCONTRADA", "Questão que não existe: $it") }
+        val found = existing(ids)
+        ids.firstOrNull { it !in found }
+            ?.let { throw NotFoundException("QUESTAO_NAO_ENCONTRADA", "Questão que não existe: $it") }
         if (draft.timeLimitMin != null && draft.timeLimitMin !in 1..MAX_MINUTES) {
             throw RuleException("TEMPO_INVALIDO", "O tempo vai de 1 a $MAX_MINUTES minutos.")
         }
@@ -78,9 +97,10 @@ class QuizService(
             db.insertInto(QUIZ_QUESTION).set(QUIZ_QUESTION.QUIZ_ID, id).set(QUIZ_QUESTION.POSITION, i + 1)
                 .set(QUIZ_QUESTION.QUESTION_ID, questionId).execute()
         }
-        audit.record(AuditAction.SIMULADO_EDITADO, actorId, id)
-        return view(id)!!
     }
+
+    private fun existing(ids: Collection<String>) =
+        db.select(QUESTION.ID).from(QUESTION).where(QUESTION.ID.`in`(ids)).fetchSet(QUESTION.ID)
 
     /** Vai ao ar só com questões publicadas e no ar. */
     fun publish(id: String, actorId: String): QuizAdminView {

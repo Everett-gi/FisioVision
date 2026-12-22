@@ -1,0 +1,1479 @@
+[
+ {
+  "id": "joelho-cruzados",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada ligamento ao lugar do fêmur em que ele se prende.",
+  "pairs": [
+   {
+    "left": "Cruzado anterior",
+    "right": "Côndilo lateral"
+   },
+   {
+    "left": "Cruzado posterior",
+    "right": "Côndilo medial"
+   },
+   {
+    "left": "Colateral medial",
+    "right": "Epicôndilo medial"
+   },
+   {
+    "left": "Colateral lateral",
+    "right": "Epicôndilo lateral"
+   }
+  ],
+  "explanation": "Os cruzados se prendem nos côndilos. Os colaterais, nos epicôndilos.",
+  "conceptId": "skeleton--femur",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 164
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 176
+   }
+  ]
+ },
+ {
+  "id": "joelho-colateral-lateral",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Onde termina o ligamento colateral lateral do joelho?",
+  "choices": [
+   {
+    "text": "Tuberosidade da tíbia",
+    "correct": false,
+    "explanation": "Ali se prende o ligamento da patela."
+   },
+   {
+    "text": "Cabeça da fíbula",
+    "correct": true,
+    "explanation": "Ele vem do epicôndilo lateral do fêmur."
+   },
+   {
+    "text": "Pata de ganso",
+    "correct": false,
+    "explanation": "Ali se prendem três músculos."
+   },
+   {
+    "text": "Base da patela",
+    "correct": false,
+    "explanation": "Ali chega o tendão do quadríceps."
+   }
+  ],
+  "explanation": "Com a perna cruzada em quatro, ele fica saliente e fácil de palpar.",
+  "conceptId": "skeleton--fibula",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 167
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 176
+   }
+  ]
+ },
+ {
+  "id": "joelho-triade",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Que estruturas são lesionadas na tríade infeliz do joelho?",
+  "choices": [
+   {
+    "text": "Ligamento cruzado anterior",
+    "correct": true,
+    "explanation": "Faz parte da tríade."
+   },
+   {
+    "text": "Ligamento colateral lateral",
+    "correct": false,
+    "explanation": "A tríade envolve o medial."
+   },
+   {
+    "text": "Ligamento colateral medial",
+    "correct": true,
+    "explanation": "Faz parte da tríade."
+   },
+   {
+    "text": "Menisco medial",
+    "correct": true,
+    "explanation": "Faz parte da tríade."
+   }
+  ],
+  "explanation": "Costuma vir de uma força que abduz e roda lateralmente o joelho, como uma pancada na lateral com o pé fixo no chão.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 178
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 179
+   }
+  ]
+ },
+ {
+  "id": "joelho-meniscos",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Onde ficam os meniscos?",
+  "choices": [
+   {
+    "text": "Sobre os platôs da tíbia",
+    "correct": true,
+    "explanation": "Um é medial, e o outro, lateral."
+   },
+   {
+    "text": "Sobre a patela",
+    "correct": false,
+    "explanation": "Ela fica na frente do joelho."
+   },
+   {
+    "text": "Na cabeça da fíbula",
+    "correct": false,
+    "explanation": "Ali se prendem o bíceps femoral e o colateral lateral."
+   },
+   {
+    "text": "Na tuberosidade da tíbia",
+    "correct": false,
+    "explanation": "Ali se prende o ligamento da patela."
+   }
+  ],
+  "explanation": "Palpar a linha da articulação faz parte do exame, mas é pouco específico.",
+  "conceptId": "skeleton--tibia",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 165
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 176
+   }
+  ]
+ },
+ {
+  "id": "joelho-popliteo",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que músculo destrava o joelho estendido?",
+  "choices": [
+   {
+    "text": "Plantar",
+    "correct": false,
+    "explanation": "Ajuda a flexionar o joelho, mas não é quem o destrava."
+   },
+   {
+    "text": "Gastrocnêmio",
+    "correct": false,
+    "explanation": "Ele flexiona o joelho, mas não é quem o destrava."
+   },
+   {
+    "text": "Sóleo",
+    "correct": false,
+    "explanation": "Ele não cruza o joelho."
+   },
+   {
+    "text": "Poplíteo",
+    "correct": true,
+    "explanation": "Vai do côndilo lateral do fêmur à face posterior da tíbia."
+   }
+  ],
+  "explanation": "Ele também roda medialmente e flexiona o joelho.",
+  "conceptId": "muscles--popliteo",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 169
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 170
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "joelho-ottawa-joelho",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Depois de um trauma no joelho, quais achados pedem radiografia pelas regras de Ottawa?",
+  "choices": [
+   {
+    "text": "Ter 55 anos ou mais",
+    "correct": true,
+    "explanation": "A idade é um dos critérios."
+   },
+   {
+    "text": "Dor à palpação da cabeça da fíbula",
+    "correct": true,
+    "explanation": "É um dos critérios."
+   },
+   {
+    "text": "Dor ao correr",
+    "correct": false,
+    "explanation": "Não está na regra."
+   },
+   {
+    "text": "Não conseguir flexionar o joelho até 90 graus",
+    "correct": true,
+    "explanation": "É um dos critérios."
+   }
+  ],
+  "explanation": "Basta um dos critérios. A regra serve para triar fratura e não fecha diagnóstico.",
+  "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 179
+   }
+  ]
+ },
+ {
+  "id": "joelho-trato-iliotibial",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Em que relevo da tíbia termina o trato iliotibial?",
+  "choices": [
+   {
+    "text": "Tuberosidade da tíbia",
+    "correct": false,
+    "explanation": "Fica na frente e recebe o ligamento da patela."
+   },
+   {
+    "text": "Maléolo medial",
+    "correct": false,
+    "explanation": "Fica no tornozelo."
+   },
+   {
+    "text": "Tubérculo de Gerdy",
+    "correct": true,
+    "explanation": "Fica no côndilo lateral, na parte proximal."
+   },
+   {
+    "text": "Linha para o músculo sóleo",
+    "correct": false,
+    "explanation": "Fica atrás."
+   }
+  ],
+  "explanation": "Ele desce pela lateral da coxa até o côndilo lateral da tíbia.",
+  "conceptId": "skeleton--tibia",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 152
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 165
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 166
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 177
+   }
+  ]
+ },
+ {
+  "id": "joelho-cruzado-anterior",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que o ligamento cruzado anterior impede?",
+  "choices": [
+   {
+    "text": "Que a tíbia deslize demais para trás",
+    "correct": false,
+    "explanation": "Isso é papel do cruzado posterior."
+   },
+   {
+    "text": "Que o joelho abra do lado medial",
+    "correct": false,
+    "explanation": "Isso é papel do colateral medial."
+   },
+   {
+    "text": "Que a tíbia deslize demais para a frente",
+    "correct": true,
+    "explanation": "O deslize é visto em relação ao fêmur."
+   },
+   {
+    "text": "Que a patela suba",
+    "correct": false,
+    "explanation": "Ele não se prende na patela."
+   }
+  ],
+  "explanation": "Ele fica tenso na extensão e também resiste à hiperextensão.",
+  "conceptId": "skeleton--tibia",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "joelho-batida-no-painel",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Numa batida de carro, o joelho flexionado bate no painel e a tíbia é empurrada para trás. Que ligamento corre mais risco?",
+  "choices": [
+   {
+    "text": "Cruzado posterior",
+    "correct": true,
+    "explanation": "Ele segura a tíbia quando ela vai para trás."
+   },
+   {
+    "text": "Cruzado anterior",
+    "correct": false,
+    "explanation": "Ele costuma se lesionar na torção e na hiperextensão."
+   },
+   {
+    "text": "Colateral medial",
+    "correct": false,
+    "explanation": "Ele sofre com a pancada do lado de fora do joelho."
+   },
+   {
+    "text": "Colateral lateral",
+    "correct": false,
+    "explanation": "Ele segura o lado lateral do joelho."
+   }
+  ],
+  "explanation": "Cair de joelho dobrado sobre a tuberosidade da tíbia tem o mesmo efeito.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "joelho-menisco-medial",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Por que o menisco medial se lesiona mais que o lateral?",
+  "choices": [
+   {
+    "text": "Porque só ele tem forma de C",
+    "correct": false,
+    "explanation": "Os dois têm essa forma."
+   },
+   {
+    "text": "Porque fica fora da articulação",
+    "correct": false,
+    "explanation": "Os dois ficam entre o fêmur e a tíbia."
+   },
+   {
+    "text": "Porque não se prende na tíbia",
+    "correct": false,
+    "explanation": "Os dois se prendem nela."
+   },
+   {
+    "text": "Porque está preso à cápsula e ao colateral medial",
+    "correct": true,
+    "explanation": "Por isso ele se move menos e escapa menos."
+   }
+  ],
+  "explanation": "Quando o colateral medial é forçado, ele puxa o menisco junto.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "joelho-sequencia-da-triade",
+  "type": "ORDENACAO",
+  "stem": "Uma pancada cada vez mais forte atinge a lateral do joelho estendido. Ordene as estruturas na sequência em que se lesionam.",
+  "choices": [
+   {
+    "text": "Ligamento colateral medial",
+    "correct": false
+   },
+   {
+    "text": "Menisco medial",
+    "correct": false
+   },
+   {
+    "text": "Ligamento cruzado anterior",
+    "correct": false
+   }
+  ],
+  "explanation": "A força abre o lado medial do joelho. A lesão das três é a tríade infeliz.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "joelho-trava-do-joelho",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Com o pé no chão, o que trava o joelho no fim da extensão?",
+  "choices": [
+   {
+    "text": "Uma pequena rotação lateral do fêmur",
+    "correct": false,
+    "explanation": "Esse movimento destrava o joelho."
+   },
+   {
+    "text": "Uma pequena rotação medial do fêmur",
+    "correct": true,
+    "explanation": "O côndilo lateral termina de rolar antes do medial."
+   },
+   {
+    "text": "A contração do poplíteo",
+    "correct": false,
+    "explanation": "Ele destrava o joelho."
+   },
+   {
+    "text": "O encaixe da patela na tíbia",
+    "correct": false,
+    "explanation": "A patela não se articula com a tíbia."
+   }
+  ],
+  "explanation": "Travado, o joelho fica na posição mais estável.",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "joelho-patela-e-tibia",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "A patela se articula com o fêmur e com a tíbia.",
+  "statementTrue": false,
+  "explanation": "Ela se articula só com o fêmur. O ligamento da patela é que chega à tíbia.",
+  "conceptId": "skeleton--patella",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "joelho-funcao-da-patela",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que vantagem a patela dá ao quadríceps?",
+  "choices": [
+   {
+    "text": "Afasta o tendão da articulação e aumenta a alavanca",
+    "correct": true,
+    "explanation": "Com a mesma força, o músculo estende melhor o joelho."
+   },
+   {
+    "text": "Dá origem ao vasto medial",
+    "correct": false,
+    "explanation": "Ele sai do fêmur."
+   },
+   {
+    "text": "Divide o peso do corpo com a tíbia",
+    "correct": false,
+    "explanation": "O peso passa do fêmur para a tíbia."
+   },
+   {
+    "text": "Prende o quadríceps no fêmur",
+    "correct": false,
+    "explanation": "Ela fica dentro do tendão e desliza sobre o fêmur."
+   }
+  ],
+  "explanation": "Ela também evita que o tendão roce no fêmur.",
+  "conceptId": "skeleton--patella",
+  "taxonomyId": "membros-inferiores--joelho",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "joelho-angulo-q",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que é certo sobre o ângulo Q?",
+  "choices": [
+   {
+    "text": "Mede quanto o fêmur se inclina em relação à vertical",
+    "correct": true,
+    "explanation": "O fêmur é inclinado porque o quadril é mais largo que o joelho."
+   },
+   {
+    "text": "Mede a flexão máxima do joelho",
+    "correct": false,
+    "explanation": "Isso é amplitude de movimento."
+   },
+   {
+    "text": "Costuma ficar entre 10 e 15 graus",
+    "correct": true,
+    "explanation": "É a faixa normal que a fonte dá."
+   },
+   {
+    "text": "Costuma ser maior nas mulheres",
+    "correct": true,
+    "explanation": "A pelve mais larga aumenta o ângulo."
+   }
+  ],
+  "explanation": "Quanto maior o ângulo, mais o quadríceps puxa a patela para o lado.",
+  "conceptId": "skeleton--femur",
+  "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "perna-nervos-da-perna",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada músculo da perna ao seu nervo.",
+  "pairs": [
+   {
+    "left": "Sóleo",
+    "right": "Nervo tibial"
+   },
+   {
+    "left": "Fibular longo",
+    "right": "Nervo fibular superficial"
+   },
+   {
+    "left": "Tibial anterior",
+    "right": "Nervo fibular profundo"
+   }
+  ],
+  "explanation": "Atrás, o tibial. Do lado, o fibular superficial. Na frente, o fibular profundo.",
+  "taxonomyId": "membros-inferiores--perna",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 169
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 170
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 171
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 172
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 173
+   }
+  ]
+ },
+ {
+  "id": "perna-soleo-joelho-flexionado",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Para exigir mais do sóleo que do gastrocnêmio na flexão plantar, como fica o joelho?",
+  "choices": [
+   {
+    "text": "Estendido",
+    "correct": false,
+    "explanation": "Assim o gastrocnêmio trabalha bem."
+   },
+   {
+    "text": "Flexionado",
+    "correct": true,
+    "explanation": "Nessa posição o sóleo é mais eficaz que o gastrocnêmio."
+   },
+   {
+    "text": "Rodado para dentro",
+    "correct": false,
+    "explanation": "A rotação não é o que separa os dois."
+   },
+   {
+    "text": "Tanto faz",
+    "correct": false,
+    "explanation": "A posição do joelho muda a força do gastrocnêmio."
+   }
+  ],
+  "explanation": "O gastrocnêmio cruza o joelho. O sóleo, não.",
+  "conceptId": "muscles--soleo",
+  "taxonomyId": "membros-inferiores--perna",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 168
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 169
+   }
+  ]
+ },
+ {
+  "id": "perna-gastrocnemio-duas",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que o gastrocnêmio faz e o sóleo não faz?",
+  "choices": [
+   {
+    "text": "Flexiona o joelho",
+    "correct": true,
+    "explanation": "Ele sai dos côndilos do fêmur e cruza o joelho."
+   },
+   {
+    "text": "Faz a dorsiflexão",
+    "correct": false,
+    "explanation": "Os dois fazem o contrário."
+   },
+   {
+    "text": "Estende os dedos",
+    "correct": false,
+    "explanation": "Nenhum dos dois chega aos dedos."
+   },
+   {
+    "text": "Faz a eversão",
+    "correct": false,
+    "explanation": "É a ação dos fibulares."
+   }
+  ],
+  "explanation": "Os dois se inserem no calcâneo e fazem a flexão plantar.",
+  "conceptId": "muscles--gastrocnemio",
+  "taxonomyId": "membros-inferiores--perna",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 168
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 169
+   }
+  ]
+ },
+ {
+  "id": "perna-quem-move-o-tornozelo",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada músculo ao que ele faz no pé.",
+  "pairs": [
+   {
+    "left": "Tibial anterior",
+    "right": "Dorsiflexão e inversão"
+   },
+   {
+    "left": "Tibial posterior",
+    "right": "Flexão plantar e inversão"
+   },
+   {
+    "left": "Fibular longo",
+    "right": "Flexão plantar e eversão"
+   },
+   {
+    "left": "Fibular terceiro",
+    "right": "Dorsiflexão e eversão"
+   }
+  ],
+  "explanation": "Um tibial fica na frente, e o outro, atrás. Os dois fazem a inversão.",
+  "taxonomyId": "membros-inferiores--perna",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 170
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 171
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 172
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 173
+   }
+  ]
+ },
+ {
+  "id": "perna-quinto-metatarso",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que músculo se insere na lateral da base do quinto metatarso?",
+  "choices": [
+   {
+    "text": "Fibular longo",
+    "correct": false,
+    "explanation": "Vai ao primeiro metatarso e ao cuneiforme medial."
+   },
+   {
+    "text": "Tibial anterior",
+    "correct": false,
+    "explanation": "Vai ao primeiro metatarso e ao cuneiforme medial."
+   },
+   {
+    "text": "Fibular curto",
+    "correct": true,
+    "explanation": "Faz a eversão e a flexão plantar."
+   },
+   {
+    "text": "Tibial posterior",
+    "correct": false,
+    "explanation": "Vai ao navicular e a outros ossos do pé."
+   }
+  ],
+  "explanation": "O tendão passa atrás do maléolo lateral antes de chegar lá.",
+  "conceptId": "muscles--fibular-curto",
+  "taxonomyId": "membros-inferiores--perna",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 170
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 171
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 191
+   }
+  ]
+ },
+ {
+  "id": "perna-fibular-longo-cruza",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "O fibular longo se insere no lado lateral do pé.",
+  "statementTrue": false,
+  "explanation": "O tendão contorna a planta e chega ao lado medial: primeiro metatarso e cuneiforme medial.",
+  "conceptId": "muscles--fibular-longo",
+  "taxonomyId": "membros-inferiores--perna",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 170
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 171
+   }
+  ]
+ },
+ {
+  "id": "perna-atras-do-maleolo-medial",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que tendão se palpa logo atrás do maléolo medial?",
+  "choices": [
+   {
+    "text": "Fibular longo",
+    "correct": false,
+    "explanation": "Passa atrás do maléolo lateral."
+   },
+   {
+    "text": "Tibial anterior",
+    "correct": false,
+    "explanation": "Passa na frente do tornozelo."
+   },
+   {
+    "text": "Fibular curto",
+    "correct": false,
+    "explanation": "Passa atrás do maléolo lateral."
+   },
+   {
+    "text": "Tibial posterior",
+    "correct": true,
+    "explanation": "Faz justamente esses dois movimentos."
+   }
+  ],
+  "explanation": "Peça flexão plantar com inversão para o tendão aparecer.",
+  "conceptId": "muscles--tibial-posterior",
+  "taxonomyId": "membros-inferiores--perna",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 170
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 172
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 173
+   }
+  ]
+ },
+ {
+  "id": "perna-panturrilha-por-camada",
+  "type": "ORDENACAO",
+  "stem": "Ordene os músculos de trás da perna, do mais superficial para o mais profundo.",
+  "choices": [
+   {
+    "text": "Gastrocnêmio",
+    "correct": false
+   },
+   {
+    "text": "Sóleo",
+    "correct": false
+   },
+   {
+    "text": "Tibial posterior",
+    "correct": false
+   }
+  ],
+  "explanation": "O gastrocnêmio dá o contorno da panturrilha.",
+  "taxonomyId": "membros-inferiores--perna",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 169
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 173
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 206
+   }
+  ]
+ },
+ {
+  "id": "perna-compartimentos",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada compartimento da perna ao movimento que ele faz no pé.",
+  "pairs": [
+   {
+    "left": "Anterior",
+    "right": "Dorsiflexão"
+   },
+   {
+    "left": "Lateral",
+    "right": "Eversão"
+   },
+   {
+    "left": "Posterior",
+    "right": "Flexão plantar"
+   }
+  ],
+  "explanation": "A fáscia profunda separa a perna em três compartimentos.",
+  "taxonomyId": "membros-inferiores--perna",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 168
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 170
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 171
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 172
+   }
+  ]
+ },
+ {
+  "id": "perna-osso-do-peso",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que osso da perna mais sustenta o peso do corpo?",
+  "choices": [
+   {
+    "text": "Fíbula",
+    "correct": false,
+    "explanation": "Serve sobretudo para prender músculos."
+   },
+   {
+    "text": "Tálus",
+    "correct": false,
+    "explanation": "Recebe o peso, mas é um osso do pé."
+   },
+   {
+    "text": "Tíbia",
+    "correct": true,
+    "explanation": "Recebe o peso do fêmur e o passa ao tálus."
+   },
+   {
+    "text": "Patela",
+    "correct": false,
+    "explanation": "Fica no tendão do quadríceps."
+   }
+  ],
+  "explanation": "Ele é o osso medial da perna e o segundo mais longo do corpo.",
+  "conceptId": "skeleton--tibia",
+  "taxonomyId": "membros-inferiores--perna",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "perna-membrana-interossea",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Que lâmina de tecido conjuntivo une a tíbia e a fíbula ao longo da perna?",
+  "accepted": [
+   "Membrana interóssea",
+   "Membrana interóssea da perna",
+   "A membrana interóssea"
+  ],
+  "explanation": "Ela se prende na margem interóssea de cada osso.",
+  "taxonomyId": "membros-inferiores--perna",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "pe-entorse-lateral",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que movimento forçado costuma causar a entorse lateral do tornozelo?",
+  "choices": [
+   {
+    "text": "Dorsiflexão com eversão",
+    "correct": false,
+    "explanation": "É o contrário."
+   },
+   {
+    "text": "Flexão plantar com inversão",
+    "correct": true,
+    "explanation": "As estruturas do lado lateral resistem e se lesionam."
+   },
+   {
+    "text": "Só dorsiflexão",
+    "correct": false,
+    "explanation": "O livro descreve outro movimento."
+   },
+   {
+    "text": "Extensão dos dedos",
+    "correct": false,
+    "explanation": "Não é o movimento do tornozelo."
+   }
+  ],
+  "explanation": "É a entorse mais comum do tornozelo.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 204
+   }
+  ]
+ },
+ {
+  "id": "pe-ligamento-da-entorse",
+  "type": "RESPOSTA_CURTA",
+  "stem": "Que ligamento é o mais atingido na entorse lateral do tornozelo?",
+  "accepted": [
+   "Ligamento talofibular anterior",
+   "Talofibular anterior",
+   "LTFA"
+  ],
+  "explanation": "Ele vai do maléolo lateral ao colo do tálus.",
+  "conceptId": "skeleton--talus",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 198
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 204
+   }
+  ]
+ },
+ {
+  "id": "pe-ottawa-tornozelo",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Depois de um trauma no tornozelo, quais achados pedem radiografia pelas regras de Ottawa?",
+  "choices": [
+   {
+    "text": "Dor óssea na base do quinto metatarso",
+    "correct": true,
+    "explanation": "É um dos critérios."
+   },
+   {
+    "text": "Inchaço no dorso do pé",
+    "correct": false,
+    "explanation": "Não está na regra."
+   },
+   {
+    "text": "Dor óssea no navicular",
+    "correct": true,
+    "explanation": "É um dos critérios."
+   },
+   {
+    "text": "Não conseguir dar quatro passos logo após a lesão e no pronto-socorro",
+    "correct": true,
+    "explanation": "É um dos critérios."
+   }
+  ],
+  "explanation": "Basta um dos critérios. A regra serve para triar fratura e não fecha diagnóstico.",
+  "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 204
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 205
+   }
+  ]
+ },
+ {
+  "id": "pe-onde-e-a-inversao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Em que articulação ocorrem, principalmente, a inversão e a eversão do pé?",
+  "choices": [
+   {
+    "text": "Talocrural",
+    "correct": false,
+    "explanation": "Fica entre a tíbia e o tálus."
+   },
+   {
+    "text": "Metatarsofalângica",
+    "correct": false,
+    "explanation": "Move os dedos."
+   },
+   {
+    "text": "Subtalar",
+    "correct": true,
+    "explanation": "O calcanhar se move no plano frontal."
+   },
+   {
+    "text": "Interfalângica",
+    "correct": false,
+    "explanation": "Move os dedos."
+   }
+  ],
+  "explanation": "Por isso o examinador segura o calcanhar.",
+  "conceptId": "skeleton--talus",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 201
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 202
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "pe-pulsos-do-pe",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada artéria ao lugar em que se palpa o pulso.",
+  "pairs": [
+   {
+    "left": "Dorsal do pé",
+    "right": "Junto ao tendão do extensor longo do hálux"
+   },
+   {
+    "left": "Tibial posterior",
+    "right": "Entre o maléolo medial e o calcâneo"
+   }
+  ],
+  "explanation": "Uma fica no dorso do pé, e a outra, do lado medial do tornozelo.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 200
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 201
+   }
+  ]
+ },
+ {
+  "id": "pe-maleolos",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada maléolo ao osso de que ele faz parte.",
+  "pairs": [
+   {
+    "left": "Maléolo medial",
+    "right": "Tíbia"
+   },
+   {
+    "left": "Maléolo lateral",
+    "right": "Fíbula"
+   }
+  ],
+  "explanation": "A tíbia é medial, e a fíbula, lateral.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 187
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 205
+   }
+  ]
+ },
+ {
+  "id": "pe-tendao-calcaneo",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Onde se insere o tendão calcâneo?",
+  "choices": [
+   {
+    "text": "No navicular",
+    "correct": false,
+    "explanation": "Ali se insere o tibial posterior."
+   },
+   {
+    "text": "No tálus",
+    "correct": false,
+    "explanation": "Nenhum dos músculos da panturrilha se insere nele."
+   },
+   {
+    "text": "No cuboide",
+    "correct": false,
+    "explanation": "Fica do lado lateral do pé."
+   },
+   {
+    "text": "Na tuberosidade do calcâneo",
+    "correct": true,
+    "explanation": "Fica na parte de trás do osso."
+   }
+  ],
+  "explanation": "Ele reúne o gastrocnêmio e o sóleo.",
+  "conceptId": "skeleton--calcaneus",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 188
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 196
+   }
+  ]
+ },
+ {
+  "id": "pe-tibial-posterior-osso",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que músculo se prende na tuberosidade do navicular?",
+  "choices": [
+   {
+    "text": "Tibial posterior",
+    "correct": true,
+    "explanation": "Chega também aos cuneiformes, ao cuboide e aos metatarsos."
+   },
+   {
+    "text": "Fibular curto",
+    "correct": false,
+    "explanation": "Vai ao quinto metatarso."
+   },
+   {
+    "text": "Sóleo",
+    "correct": false,
+    "explanation": "Vai ao calcâneo."
+   },
+   {
+    "text": "Tibial anterior",
+    "correct": false,
+    "explanation": "Vai ao cuneiforme medial e ao primeiro metatarso."
+   }
+  ],
+  "explanation": "O navicular fica do lado medial do pé.",
+  "conceptId": "skeleton--navicular-bone",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "hands-on-anatomy",
+    "page": 173
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 189
+   }
+  ]
+ },
+ {
+  "id": "pe-peso-no-pe",
+  "type": "ORDENACAO",
+  "stem": "Ordene os ossos no caminho do peso, da perna até o chão, pelo calcanhar.",
+  "choices": [
+   {
+    "text": "Tíbia",
+    "correct": false
+   },
+   {
+    "text": "Tálus",
+    "correct": false
+   },
+   {
+    "text": "Calcâneo",
+    "correct": false
+   }
+  ],
+  "explanation": "O tálus recebe o peso no alto dos arcos do pé.",
+  "conceptId": "skeleton--talus",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "pe-arco-mais-alto",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Qual é o mais alto dos arcos longitudinais do pé?",
+  "choices": [
+   {
+    "text": "O lateral",
+    "correct": false,
+    "explanation": "Ele é quase plano."
+   },
+   {
+    "text": "O medial",
+    "correct": true,
+    "explanation": "Fica do lado de dentro do pé."
+   },
+   {
+    "text": "Os dois têm a mesma altura",
+    "correct": false,
+    "explanation": "Um deles é quase plano."
+   }
+  ],
+  "explanation": "É o que mais desce no pé plano.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "pe-para-que-servem-os-arcos",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Para que servem os arcos do pé?",
+  "choices": [
+   {
+    "text": "Absorver o choque da pisada",
+    "correct": true,
+    "explanation": "Ao ceder, eles gastam parte da força."
+   },
+   {
+    "text": "Distribuir o peso no pé",
+    "correct": true,
+    "explanation": "O peso se divide entre a frente, atrás e os lados."
+   },
+   {
+    "text": "Fazer a flexão plantar",
+    "correct": false,
+    "explanation": "Quem faz isso são os músculos de trás da perna."
+   },
+   {
+    "text": "Devolver energia no passo",
+    "correct": true,
+    "explanation": "Os ligamentos esticados voltam e ajudam a andar."
+   }
+  ],
+  "explanation": "Eles cedem um pouco com o peso e voltam quando o peso sai.",
+  "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "pe-aponeurose-plantar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Qual é o principal apoio do arco longitudinal do pé?",
+  "choices": [
+   {
+    "text": "Tendão calcâneo",
+    "correct": false,
+    "explanation": "Ele prende a panturrilha no calcâneo."
+   },
+   {
+    "text": "Ligamento deltoide",
+    "correct": false,
+    "explanation": "Ele apoia o lado medial do tornozelo."
+   },
+   {
+    "text": "Retináculo dos extensores",
+    "correct": false,
+    "explanation": "Ele segura os tendões na frente do tornozelo."
+   },
+   {
+    "text": "Aponeurose plantar",
+    "correct": true,
+    "explanation": "Vai do calcâneo aos dedos."
+   }
+  ],
+  "explanation": "A inflamação dela é a fasciite plantar.",
+  "conceptId": "skeleton--calcaneus",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   },
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "pe-entorse-em-eversao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que ligamento é forçado numa entorse em eversão?",
+  "choices": [
+   {
+    "text": "Deltoide",
+    "correct": true,
+    "explanation": "Fica do lado medial e resiste à eversão."
+   },
+   {
+    "text": "Talofibular anterior",
+    "correct": false,
+    "explanation": "Fica do lado lateral e resiste à inversão."
+   },
+   {
+    "text": "Calcaneofibular",
+    "correct": false,
+    "explanation": "Fica do lado lateral e resiste à inversão."
+   },
+   {
+    "text": "Talofibular posterior",
+    "correct": false,
+    "explanation": "Fica do lado lateral e resiste à inversão."
+   }
+  ],
+  "explanation": "Essa entorse é menos comum que a lateral.",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   },
+   {
+    "source": "hands-on-anatomy",
+    "page": 196
+   }
+  ]
+ },
+ {
+  "id": "pe-talocrural",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que movimentos a articulação talocrural permite?",
+  "choices": [
+   {
+    "text": "Inversão e eversão",
+    "correct": false,
+    "explanation": "Elas ocorrem entre os ossos do tarso."
+   },
+   {
+    "text": "Rotação medial e lateral",
+    "correct": false,
+    "explanation": "Os maléolos impedem esse movimento."
+   },
+   {
+    "text": "Dorsiflexão e flexão plantar",
+    "correct": true,
+    "explanation": "São os únicos movimentos dela."
+   },
+   {
+    "text": "Todos os movimentos do pé",
+    "correct": false,
+    "explanation": "Ela só se move em um eixo."
+   }
+  ],
+  "explanation": "O tálus fica encaixado entre os dois maléolos, como uma dobradiça.",
+  "conceptId": "skeleton--talus",
+  "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "openstax-anatomia-2e",
+    "page": 9
+   }
+  ]
+ }
+]

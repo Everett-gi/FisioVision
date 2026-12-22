@@ -11,6 +11,10 @@ import br.com.fisiovision.content.editorial.EditorialStore
 import br.com.fisiovision.content.editorial.FichaImporter
 import br.com.fisiovision.content.questions.QuestionImporter
 import br.com.fisiovision.content.questions.QuestionService
+import br.com.fisiovision.content.questions.QuestionState
+import br.com.fisiovision.content.questions.QuizDraft
+import br.com.fisiovision.content.questions.QuizImporter
+import br.com.fisiovision.content.questions.QuizService
 import br.com.fisiovision.content.shipped.ShippedDrafts
 import br.com.fisiovision.platform.FisioVisionProperties
 import br.com.fisiovision.platform.persistence.schema.tables.references.ANATOMY_CONCEPT
@@ -25,12 +29,13 @@ import tools.jackson.databind.json.JsonMapper
 import java.nio.file.Files
 import java.nio.file.Path
 
-/** Fichas, questões e mapas que vêm com o app: entram uma vez, como rascunho, e o que o dono faz prevalece. */
+/** Fichas, questões, mapas e simulados que vêm com o app: entram uma vez, como rascunho, e o que o dono faz prevalece. */
 class ShippedDraftsTest(
     private val editorial: EditorialService,
     private val fichas: EditorialStore,
     private val questions: QuestionService,
     private val diagrams: DiagramService,
+    private val quizzes: QuizService,
     private val json: JsonMapper,
     private val properties: FisioVisionProperties,
     private val db: DSLContext,
@@ -41,6 +46,7 @@ class ShippedDraftsTest(
         FichaImporter(editorial, shipped, json).run(DefaultApplicationArguments())
         QuestionImporter(questions, shipped, json).run(DefaultApplicationArguments())
         DiagramImporter(diagrams, shipped, json).run(DefaultApplicationArguments())
+        QuizImporter(quizzes, shipped, json).run(DefaultApplicationArguments())
     }
 
     private fun write(dir: Path, folder: String, items: List<String>) {
@@ -61,6 +67,11 @@ class ShippedDraftsTest(
          "nodes": [{"id": "a", "label": "conceito A", "group": "CONCEITO"},
                    {"id": "b", "label": "conceito B", "group": "NERVO", "note": "nota", "refs": [${ref(page)}]}],
          "edges": [{"from": "a", "to": "b", "label": "inclui", "refs": [${ref(page)}]}]}
+    """.trimIndent()
+
+    private fun quiz(id: String, vararg questionIds: String) = """
+        {"id": "$id", "title": "DEMO $id", "timeLimitMin": 20,
+         "questionIds": [${questionIds.joinToString { "\"$it\"" }}]}
     """.trimIndent()
 
     private fun ref(page: Int) = """{"source": "demo-superior", "page": $page}"""
@@ -133,6 +144,43 @@ class ShippedDraftsTest(
     }
 
     @Test
+    fun `simulado entra uma vez, na ordem do arquivo, e o que o dono fez fica`(@TempDir dir: Path) {
+        val (one, two) = listOf("demo-simulado-q1", "demo-simulado-q2")
+        val (edited, archived) = listOf("demo-simulado-um", "demo-simulado-dois")
+        write(dir, "questoes", listOf(one, two).map(::question))
+        write(dir, "simulados", listOf(quiz(edited, two, one), quiz(archived, one)))
+        import(dir)
+
+        val shipped = quizzes.view(edited)!!
+        assertThat(shipped.state).isEqualTo(QuestionState.RASCUNHO)
+        assertThat(shipped.timeLimitMin).isEqualTo(20)
+        assertThat(shipped.questions.map { it.id }).containsExactly(two, one)
+
+        quizzes.edit(edited, QuizDraft("título do dono", null, null, listOf(one)), "dono")
+        quizzes.archive(archived, "dono")
+        import(dir)
+        assertThat(quizzes.view(edited)!!.title).isEqualTo("título do dono")
+        assertThat(quizzes.view(edited)!!.questions.map { it.id }).containsExactly(one)
+        assertThat(quizzes.view(archived)!!.state).isEqualTo(QuestionState.ARQUIVADO)
+    }
+
+    @Test
+    fun `questão descartada sai do simulado, antes ou depois de ele entrar`(@TempDir dir: Path) {
+        val (kept, before, after) = listOf("demo-fica", "demo-sai-antes", "demo-sai-depois")
+        val (partial, empty) = listOf("demo-simulado-parcial", "demo-simulado-vazio")
+        write(dir, "questoes", listOf(kept, before, after).map(::question))
+        import(dir)
+        questions.discard(before, "dono")
+        write(dir, "simulados", listOf(quiz(partial, before, kept, after), quiz(empty, before)))
+        import(dir)
+        assertThat(quizzes.view(partial)!!.questions.map { it.id }).containsExactly(kept, after)
+        assertThat(quizzes.view(empty)).`as`("sem nenhuma questão, espera").isNull()
+
+        questions.discard(after, "dono")
+        assertThat(quizzes.view(partial)!!.questions.map { it.id }).containsExactly(kept)
+    }
+
+    @Test
     fun `questão sem região aparece no filtro do corpo todo, e só nele`(@TempDir dir: Path) {
         val id = "demo-corpo-todo"
         write(dir, "questoes", listOf(question(id)))
@@ -187,6 +235,14 @@ class ShippedDraftsTest(
                 assertThat(view.body.nodes.mapNotNull { it.conceptId }).`as`(id).isSubsetOf(known)
                 val refs = view.body.nodes.flatMap { it.refs } + view.body.edges.flatMap { it.refs }
                 assertThat(refs.map { it.sourceId }).`as`(id).isSubsetOf(sources)
+            }
+            val quizFiles = items("simulados")
+            assertThat(quizFiles.map { it["id"].asString() }).isNotEmpty().doesNotHaveDuplicates()
+            assertThat(quizFiles).allSatisfy { file ->
+                val id = file["id"].asString()
+                val listed = file["questionIds"].toList().map { it.asString() }
+                assertThat(listed).`as`(id).doesNotHaveDuplicates().isSubsetOf(ids)
+                assertThat(quizzes.view(id)!!.questions.map { it.id }).`as`(id).isEqualTo(listed)
             }
             // Texto acima do limite seria cortado em silêncio.
             val texts = items("questoes").flatMap { q -> q["choices"].orEmpty().toList() + q }
