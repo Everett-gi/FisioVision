@@ -1,0 +1,1972 @@
+[
+ {
+  "conceptId": "muscles--reto-femoral",
+  "fields": {
+   "origem": {
+    "text": "Espinha ilíaca anteroinferior e ílio, acima do acetábulo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 137
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 141
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base da patela, pelo tendão do quadríceps, e tuberosidade da tíbia, pelo ligamento da patela.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 141
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 166
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estende o joelho e flexiona o quadril.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 141
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo femoral.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 141
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É o músculo do quadríceps que cruza o quadril e o joelho.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 141
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--vasto-lateral",
+  "fields": {
+   "origem": {
+    "text": "Trocanter maior, linha intertrocantérica e linha áspera do fêmur.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 139
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base da patela, pelo tendão do quadríceps, e tuberosidade da tíbia, pelo ligamento da patela.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 166
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estende o joelho.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo femoral.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Passa por baixo do trato iliotibial, na face lateral da coxa.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--vasto-medial",
+  "fields": {
+   "origem": {
+    "text": "Linha intertrocantérica e linha áspera do fêmur.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base da patela, pelo tendão do quadríceps, e tuberosidade da tíbia, pelo ligamento da patela.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 166
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estende o joelho.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo femoral.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--vasto-intermedio",
+  "fields": {
+   "origem": {
+    "text": "Parte proximal da diáfise do fêmur.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base da patela, pelo tendão do quadríceps, e tuberosidade da tíbia, pelo ligamento da patela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 166
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estende o joelho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Fica entre o vasto lateral e o vasto medial, por baixo do reto femoral.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 180
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 229
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--gluteo-maximo",
+  "fields": {
+   "origem": {
+    "text": "Ílio, atrás da linha glútea posterior, sacro, cóccix e ligamento sacrotuberal.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 136
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Trato iliotibial e tuberosidade glútea do fêmur.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 139
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estende e roda lateralmente o quadril.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo glúteo inferior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--gluteo-medio",
+  "fields": {
+   "origem": {
+    "text": "Face externa do ílio, entre as linhas glúteas anterior e posterior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 143
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Face lateral do trocanter maior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 139
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 143
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Abduz e roda medialmente o quadril.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 143
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo glúteo superior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 143
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Quando os abdutores falham no apoio de uma perna, a pelve cai para o lado oposto: é a marcha de Trendelenburg.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 157
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--gluteo-minimo",
+  "fields": {
+   "origem": {
+    "text": "Face externa do ílio, entre as linhas glúteas anterior e inferior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 143
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Face anterior do trocanter maior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 139
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 143
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Abduz e roda medialmente o quadril.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 143
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo glúteo superior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 143
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Fica por baixo do glúteo médio.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 143
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--sartorio",
+  "fields": {
+   "origem": {
+    "text": "Espinha ilíaca anterossuperior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 137
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Pata de ganso, na face medial da parte proximal da tíbia.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 165
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona, abduz e roda lateralmente o quadril e flexiona o joelho.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo femoral.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     }
+    ]
+   },
+   "observacao": {
+    "text": "A artéria femoral é palpada medialmente à parte proximal dele.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 152
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--adutor-longo",
+  "fields": {
+   "origem": {
+    "text": "Corpo do púbis, abaixo da crista púbica.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Terço médio da linha áspera do fêmur.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aduz o quadril e ajuda a flexioná-lo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo obturatório.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--adutor-curto",
+  "fields": {
+   "origem": {
+    "text": "Corpo e ramo inferior do púbis.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Linha áspera do fêmur, acima do adutor longo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aduz o quadril e ajuda a flexioná-lo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo obturatório, pelo ramo anterior.",
+    "refs": [
+     {
+      "source": "nervos-dos-adutores",
+      "page": 4
+     }
+    ]
+   },
+   "observacao": {
+    "text": "O ramo anterior do nervo obturatório passa entre ele e o adutor longo. O posterior passa entre ele e o adutor magno.",
+    "refs": [
+     {
+      "source": "nervos-dos-adutores",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--adutor-magno",
+  "fields": {
+   "origem": {
+    "text": "Porção adutora: ramo inferior do púbis e ramo do ísquio. Porção isquiotibial: túber isquiático.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 145
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Porção adutora: tuberosidade glútea, linha áspera e linha supracondilar medial. Porção isquiotibial: tubérculo adutor do fêmur.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 145
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Porção adutora: aduz e flexiona o quadril. Porção isquiotibial: estende o quadril.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 145
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Porção adutora: nervo obturatório. Porção isquiotibial: nervo tibial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 145
+     },
+     {
+      "source": "nervos-dos-adutores",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--gracil",
+  "fields": {
+   "origem": {
+    "text": "Corpo e ramo inferior do púbis.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 145
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Pata de ganso, na face medial da tíbia.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 145
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 165
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aduz e roda medialmente o quadril e flexiona o joelho.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 145
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo obturatório.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 145
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Dos tendões de trás do joelho, o dele é o mais medial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 150
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--pectineo",
+  "fields": {
+   "origem": {
+    "text": "Ramo superior do púbis, na linha pectínea.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 139
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 146
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Linha pectínea do fêmur, do trocanter menor à linha áspera.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 146
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aduz, flexiona e roda medialmente o quadril.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 146
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo femoral. Pode receber também o nervo obturatório.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 146
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--piriforme",
+  "fields": {
+   "origem": {
+    "text": "Face anterior do sacro, margem superior da incisura isquiática maior e ligamento sacrotuberal.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Parte superior do trocanter maior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 139
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Roda lateralmente o quadril estendido e abduz o quadril flexionado.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos anteriores dos nervos sacrais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Fica por baixo do glúteo máximo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 148
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--iliaco",
+  "fields": {
+   "origem": {
+    "text": "Crista e fossa ilíacas, asa do sacro e ligamentos sacroilíacos anteriores.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 136
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 137
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 148
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Tendão do psoas maior e trocanter menor do fêmur.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 148
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona o quadril.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 148
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo femoral.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 148
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Com o psoas maior, forma o iliopsoas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--psoas-maior",
+  "fields": {
+   "origem": {
+    "text": "Corpos, processos transversos e discos das vértebras T12 a L5.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 148
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Trocanter menor do fêmur.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 148
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona o quadril.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 148
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos anteriores dos nervos lombares.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 148
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Com o ilíaco, forma o iliopsoas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--biceps-femoral",
+  "fields": {
+   "origem": {
+    "text": "Cabeça longa: túber isquiático. Cabeça curta: linha áspera do fêmur.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 138
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Cabeça da fíbula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 166
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona o joelho e estende o quadril.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Cabeça longa: nervo tibial. Cabeça curta: nervo fibular comum.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Dos tendões de trás do joelho, o dele é o mais lateral.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--semitendineo",
+  "fields": {
+   "origem": {
+    "text": "Túber isquiático.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 138
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Pata de ganso, na parte proximal da tíbia.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 165
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona o joelho e estende o quadril.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo tibial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--semimembranaceo",
+  "fields": {
+   "origem": {
+    "text": "Túber isquiático.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 138
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 150
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Parte posterior do côndilo medial da tíbia.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 150
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Flexiona o joelho e estende o quadril.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 150
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo tibial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 150
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--gastrocnemio",
+  "fields": {
+   "origem": {
+    "text": "Cabeça lateral: côndilo lateral do fêmur. Cabeça medial: côndilo medial do fêmur.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 164
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 168
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Calcâneo, pelo tendão calcâneo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 168
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Faz a flexão plantar do tornozelo e flexiona o joelho.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 168
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo tibial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 168
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--soleo",
+  "fields": {
+   "origem": {
+    "text": "Parte posterior da cabeça e parte superior da fíbula, linha para o músculo sóleo e terço médio da tíbia.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 166
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 169
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Calcâneo, pelo tendão calcâneo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 169
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Faz a flexão plantar do tornozelo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 169
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo tibial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 169
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Com o joelho flexionado, trabalha melhor que o gastrocnêmio na flexão plantar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 169
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--plantar",
+  "fields": {
+   "origem": {
+    "text": "Parte posterior do fêmur, acima do côndilo lateral.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Calcâneo ou tendão calcâneo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 169
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Faz a flexão plantar do tornozelo e ajuda a flexionar o joelho.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 169
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo tibial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 169
+     }
+    ]
+   },
+   "observacao": {
+    "text": "O tamanho do ventre varia, e é difícil de palpar. O livro Hands-on Anatomy põe a origem no próprio côndilo lateral.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 169
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 170
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--popliteo",
+  "fields": {
+   "origem": {
+    "text": "Face lateral do côndilo lateral do fêmur.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 164
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 170
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Face posterior da tíbia, acima da linha para o músculo sóleo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 170
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Roda medialmente e flexiona o joelho. Destrava o joelho estendido.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 170
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo tibial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 170
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--fibular-longo",
+  "fields": {
+   "origem": {
+    "text": "Cabeça e dois terços superiores da fíbula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 166
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 170
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base do primeiro metatarso e cuneiforme medial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 170
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Faz a eversão do pé e a flexão plantar do tornozelo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 170
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo fibular superficial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 170
+     }
+    ]
+   },
+   "observacao": {
+    "text": "O tendão passa atrás do maléolo lateral e contorna a planta do pé.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 170,
+      "to": 171
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--fibular-curto",
+  "fields": {
+   "origem": {
+    "text": "Dois terços inferiores da fíbula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 171
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Lateral da base do quinto metatarso.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 171
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Faz a eversão do pé e a flexão plantar do tornozelo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 171
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo fibular superficial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 171
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tibial-anterior",
+  "fields": {
+   "origem": {
+    "text": "Côndilo lateral e metade superior da tíbia e membrana interóssea.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Cuneiforme medial e base do primeiro metatarso.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Faz a dorsiflexão do tornozelo e a inversão do pé.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo fibular profundo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tibial-posterior",
+  "fields": {
+   "origem": {
+    "text": "Membrana interóssea, tíbia e fíbula.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Tuberosidade do navicular, cuneiformes, cuboide, sustentáculo do tálus e base do segundo ao quarto metatarsos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Faz a flexão plantar do tornozelo e a inversão do pé.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo tibial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     }
+    ]
+   },
+   "observacao": {
+    "text": "O tendão passa atrás do maléolo medial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--hip-bone",
+  "fields": {
+   "observacao": {
+    "text": "Tem três partes, que se fundem no fim da adolescência: o ílio, em cima; o ísquio, atrás e embaixo; o púbis, na frente. As três se encontram no acetábulo, que recebe a cabeça do fêmur. No ísquio fica o túber isquiático, que apoia o corpo sentado e prende os músculos isquiotibiais. Atrás, o ílio se une ao sacro; na frente, os dois púbis se unem na sínfise púbica.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 138
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--femur",
+  "fields": {
+   "observacao": {
+    "text": "É o osso mais longo do corpo. A cabeça encaixa no acetábulo, e o colo, logo abaixo dela, é lugar comum de fratura. No trocanter maior se prendem o glúteo médio, o glúteo mínimo e o piriforme; no menor, o iliopsoas. A linha áspera corre pela face posterior. Embaixo, os côndilos medial e lateral se articulam com a tíbia.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 139
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--patella",
+  "fields": {
+   "observacao": {
+    "text": "É o maior osso sesamoide do corpo. Fica dentro do tendão do quadríceps e se articula com o fêmur, não com a tíbia. Afasta o tendão da articulação e, com isso, aumenta a alavanca do quadríceps.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--tibia",
+  "fields": {
+   "observacao": {
+    "text": "É o osso medial da perna e o que mais sustenta o peso. Em cima, os côndilos medial e lateral se articulam com o fêmur. Na frente fica a tuberosidade da tíbia, onde termina o quadríceps. A margem anterior e a face medial estão logo abaixo da pele e podem ser palpadas em toda a perna. Embaixo, forma o maléolo medial.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 166
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 187
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--fibula",
+  "fields": {
+   "observacao": {
+    "text": "É o osso fino e lateral da perna e serve sobretudo para prender músculos. A cabeça se articula com o côndilo lateral da tíbia e recebe o bíceps femoral. Embaixo, forma o maléolo lateral. Só as duas pontas podem ser palpadas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 166
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 187
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--talus",
+  "fields": {
+   "observacao": {
+    "text": "Em cima, articula-se com a tíbia e com os dois maléolos e forma o tornozelo. Embaixo, articula-se com o calcâneo; na frente, com o navicular. Passa o peso da tíbia para o calcâneo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--calcaneus",
+  "fields": {
+   "observacao": {
+    "text": "É o maior osso do pé e forma o calcanhar. Atrás, recebe o gastrocnêmio e o sóleo. Na face medial fica o sustentáculo do tálus, e por baixo dele passa o tendão do flexor longo do hálux. Na frente, articula-se com o cuboide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 188,
+      "to": 189
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--navicular-bone",
+  "fields": {
+   "observacao": {
+    "text": "Fica na face medial do pé, entre o tálus, atrás, e os três cuneiformes, na frente. Na tuberosidade dele se prendem o tibial posterior e parte do ligamento deltoide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 189
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--cuboid-bone",
+  "fields": {
+   "observacao": {
+    "text": "Fica na face lateral do pé, na frente do calcâneo. Embaixo tem um sulco por onde passa um tendão. Para palpar, parta da base do quinto metatarso em direção ao maléolo lateral.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--medial-cuneiform-bone",
+  "fields": {
+   "observacao": {
+    "text": "Fica entre o navicular e o primeiro metatarso. Nele se prendem o tibial anterior, o tibial posterior e o fibular longo. Os três cuneiformes são largos em cima e estreitos embaixo, e essa forma de cunha ajuda a montar o arco transverso do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--intermediate-cuneiform-bone",
+  "fields": {
+   "observacao": {
+    "text": "Fica na frente do navicular, entre o cuneiforme medial e o lateral. Como os outros dois, é largo em cima e estreito embaixo, e ajuda a montar o arco transverso do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--lateral-cuneiform-bone",
+  "fields": {
+   "observacao": {
+    "text": "Fica na frente do navicular, ao lado do cuneiforme intermédio, e se articula também com o cuboide. Como os outros dois, é largo em cima e estreito embaixo, e ajuda a montar o arco transverso do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--first-metatarsal-bone",
+  "fields": {
+   "observacao": {
+    "text": "É o mais curto e o mais grosso dos cinco metatarsos. Nele se prendem o tibial anterior e o fibular longo. A cabeça se articula com a falange proximal do hálux e apoia no chão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 191
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--second-metatarsal-bone",
+  "fields": {
+   "observacao": {
+    "text": "É o mais longo dos cinco metatarsos. Na base dele se prende parte do tibial posterior. A cabeça se articula com a falange proximal do segundo dedo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 191
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--third-metatarsal-bone",
+  "fields": {
+   "observacao": {
+    "text": "Na base dele se prende parte do tibial posterior. A cabeça se articula com a falange proximal do terceiro dedo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 191
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--fourth-metatarsal-bone",
+  "fields": {
+   "observacao": {
+    "text": "Na base dele se prende parte do tibial posterior. A cabeça se articula com a falange proximal do quarto dedo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 191
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--fifth-metatarsal-bone",
+  "fields": {
+   "observacao": {
+    "text": "A base tem uma saliência lateral, que se palpa no meio da borda lateral do pé. Ali se prende o fibular curto. A cabeça se articula com a falange proximal do quinto dedo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 191
+     }
+    ]
+   }
+  }
+ }
+]
