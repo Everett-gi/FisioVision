@@ -13,7 +13,7 @@ As quantidades são metas. Onde a fonte não sustentar uma afirmação, o campo 
 | 3. Membro inferior | Quadril e coxa; joelho e perna; tornozelo e pé | Fichas de 27 músculos e dos ossos; 80 questões, 3 mapas, 1 simulado | Hands-on Anatomy, cap. 6 a 8; OpenStax, cap. 8, 9 e 11 |
 | 4. Tronco, cabeça e pescoço | Coluna; caixa torácica e respiração; parede abdominal; mastigação, face e pescoço | Fichas de 17 músculos e dos ossos; 70 questões, 3 mapas, 1 simulado | Hands-on Anatomy, cap. 5 e 9; OpenStax, cap. 7, 9, 11, 13 e 22; manual de Iowa; os artigos da face, do platisma e da parede do abdome |
 | 5. Avaliação | Sinais de alerta; goniometria; teste de força; equilíbrio e função; marcha; questionários | 60 questões, 2 mapas, 1 simulado | CDC (amplitude e STEADI) e os artigos de avaliação |
-| 6. Exercício e dor | Dose de exercício; força; alongamento; educação em dor | 50 questões, 2 mapas, 1 linha do tempo (fases da reabilitação) | Diretriz de atividade física dos EUA e os artigos de exercício |
+| 6. Exercício e dor | Dose de exercício; força; alongamento; educação em dor | 50 questões, 2 mapas, 1 linha do tempo (cicatrização do músculo) | Diretriz de atividade física dos EUA e os artigos de exercício |
 | 7. Ombro, cotovelo e mão na clínica | Dor subacromial; ombro congelado; epicondilite lateral; túnel do carpo | 40 questões, 2 casos, 2 protocolos, 1 linha do tempo | Diretriz holandesa de 2026 e os artigos da região |
 | 8. Membro inferior na clínica | Entorse e instabilidade do tornozelo; dor no calcanhar; LCA; menisco; artrose; dor lateral do quadril; dor na virilha | 60 questões, 4 casos, 4 protocolos, 3 linhas do tempo | Diretriz VA/DoD de artrose de 2026, consenso de menisco e os artigos da região |
 | 9. Coluna na clínica | Lombalgia; dor cervical | 40 questões, 2 casos, 2 protocolos, 1 linha do tempo | Diretriz VA/DoD de lombalgia e os artigos da coluna |
@@ -150,6 +150,7 @@ O bloco de licença de cada artigo foi lido no registro do PMC, e nenhum consta 
 | [International Exercise Recommendations in Older Adults (ICFSR): Expert Consensus Guidelines](https://pmc.ncbi.nlm.nih.gov/articles/PMC12369211/) | J Nutr Health Aging, 2021 | CC BY 4.0 | p. 24 | 30 |
 | [Effectiveness of Pain Neuroscience Education in Patients with Chronic Musculoskeletal Pain and Central Sensitization: A Systematic Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10001851/) | Int J Environ Res Public Health, 2023 | CC BY 4.0 | p. 1 | 48 |
 | [The Effects of Physical Exercise on Balance and Prevention of Falls in Older People: A Systematic Review and Meta-Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC7466089/) | J Clin Med, 2020 | CC BY 4.0 | p. 19 | 19 |
+| [Treatment of Skeletal Muscle Injury: A Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC4063193/) (**liberada em 22/12/2026**) | ISRN Orthop, 2012 | CC BY 3.0 | p. 1 | 7 |
 | [The impact of Otago exercise programme on the prevention of falls in older adult: A systematic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9631473/) | Front Public Health, 2022 | CC BY 4.0 | p. 1 | 14 |
 
 **Neurologia, respiratória e profissão**

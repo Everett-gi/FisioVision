@@ -47,7 +47,7 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Pendências
 
-- **Lotes 5 a 9 do conteúdo** (fase 10), na ordem do [mapa aprovado](MAPA_DO_CONTEUDO.md). Os lotes [1](conferencia/lote-1.md), [2](conferencia/lote-2.md) e [3](conferencia/lote-3.md) estão no ar, por ordem do dono. O lote [4](conferencia/lote-4.md) espera a conferência e a ordem dele para publicar.
+- **Lotes 6 a 9 do conteúdo** (fase 10), na ordem do [mapa aprovado](MAPA_DO_CONTEUDO.md). Os lotes [1](conferencia/lote-1.md), [2](conferencia/lote-2.md) e [3](conferencia/lote-3.md) estão no ar, por ordem do dono. Os lotes [4](conferencia/lote-4.md) e [5](conferencia/lote-5.md) esperam a conferência e a ordem dele para publicar.
 - **Importadores** (fase 10) de protocolos e vídeos, com `ShippedDrafts`, como os de fichas, questões, mapas, linhas do tempo e simulados.
 - **Limpar o banco no ar** (fase 10): o dono atualiza e apaga as fontes fechadas pela tela ([passos](COMPUTADOR.md)).
 - **Trocar o nome visível** de FisioVision para fisionation (fase 11).
@@ -55,6 +55,18 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 22/12/2026, fase 10, lote 5: avaliação, exercício e dor
+
+Entrou: 110 questões (60 de avaliação e 50 de exercício e dor), 4 mapas mentais, a primeira linha do tempo (cicatrização do músculo) e 2 simulados: o de avaliação e o geral da primeira metade do curso. Tudo é rascunho até o dono publicar. O que conferir, página por página, está em [conferencia/lote-5.md](conferencia/lote-5.md).
+
+São 22 fontes novas no app. Todas já estavam no [mapa aprovado](MAPA_DO_CONTEUDO.md), menos a revisão da lesão muscular (CC BY 3.0), que o dono liberou para a linha do tempo.
+
+Ficou de fora, de propósito: as conclusões sobre cinesiologia aplicada da revisão do teste de força, os remédios da revisão da lesão muscular e as perguntas dos questionários, que têm dono.
+
+Verificado: o teste que importa todo o `content/` passou, com página em cada item. Cada número escrito foi procurado, por programa, na página citada; sobraram só os números inventados de exemplo e as contas. Num banco temporário, tudo foi publicado sem erro, os 4 mapas não têm nome cortado nem em cima de outro, a linha do tempo abriu em computador e em tamanho de celular, e os 2 simulados começaram.
+
+Não verificado: aparelho de verdade, Safari e Firefox. A conferência do dono ainda falta.
 
 ### 22/12/2026, fase 10, lote 5: importador de linhas do tempo
 
