@@ -31,7 +31,7 @@ import tools.jackson.databind.json.JsonMapper
 import java.nio.file.Files
 import java.nio.file.Path
 
-/** Fichas, questões, mapas, linhas do tempo e simulados que vêm com o app: entram uma vez, como rascunho, e o que o dono faz prevalece. */
+/** O que vem com o app em `content/`: entra uma vez, como rascunho, e o que o dono faz prevalece. */
 class ShippedDraftsTest(
     private val editorial: EditorialService,
     private val fichas: EditorialStore,
@@ -236,7 +236,7 @@ class ShippedDraftsTest(
     @Test
     fun `tudo que vem em content entra completo, com página em cada campo`() {
         val content = repoRoot.resolve("content")
-        fun items(folder: String): List<JsonNode> = content.resolve(folder).toFile().listFiles()!!.sorted()
+        fun items(folder: String): List<JsonNode> = content.resolve(folder).toFile().listFiles().orEmpty().sorted()
             .flatMap { json.readTree(it).toList() }
 
         val sources = json.readTree(content.resolve("fontes.json").toFile()).toList().map { it["id"].asString() }
@@ -274,6 +274,15 @@ class ShippedDraftsTest(
                 val refs = view.body.nodes.flatMap { it.refs } + view.body.edges.flatMap { it.refs }
                 assertThat(refs.map { it.sourceId }).`as`(id).isSubsetOf(sources)
             }
+            val timelines = items("linhas-do-tempo").map { it["id"].asString() }
+            assertThat(maps + timelines).`as`("mapa e linha do tempo dividem a mesma tabela").doesNotHaveDuplicates()
+            assertThat(timelines).allSatisfy { id ->
+                val view = diagrams.view(id)
+                assertThat(view).`as`("$id não entrou").isNotNull()
+                assertThat(view!!.kind).`as`(id).isEqualTo(DiagramKind.LINHA_DO_TEMPO)
+                assertThat(view.open!!.problems).`as`(id).isEmpty()
+                assertThat(view.open.body.events.flatMap { it.refs }.map { it.sourceId }).`as`(id).isSubsetOf(sources)
+            }
             val quizFiles = items("simulados")
             assertThat(quizFiles.map { it["id"].asString() }).isNotEmpty().doesNotHaveDuplicates()
             assertThat(quizFiles).allSatisfy { file ->
@@ -292,8 +301,8 @@ class ShippedDraftsTest(
     /** O rodapé do Lab 6 diz CC BY-NC-SA, e o resto do livro é CC BY. Laboratório novo só entra com o rodapé conferido. */
     @Test
     fun `do manual de Iowa só entram os laboratórios com licença conferida`() {
-        val labs = listOf("fichas", "questoes", "mapas")
-            .flatMap { repoRoot.resolve("content/$it").toFile().listFiles()!!.toList() }
+        val labs = listOf("fichas", "questoes", "mapas", "linhas-do-tempo")
+            .flatMap { repoRoot.resolve("content/$it").toFile().listFiles().orEmpty().toList() }
             .flatMap { json.readTree(it).findParents("source") }
             .filter { it["source"].asString() == "iowa-lab-manual" }
             .flatMap { it["page"].asInt()..(it["to"] ?: it["page"]).asInt() }

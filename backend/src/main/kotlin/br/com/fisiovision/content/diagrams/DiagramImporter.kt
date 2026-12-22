@@ -11,7 +11,7 @@ import org.springframework.stereotype.Component
 import tools.jackson.databind.json.JsonMapper
 import tools.jackson.module.kotlin.readValue
 
-/** Traz os mapas mentais de `content/mapas` como rascunho, com a página em cada ligação e em cada nota. */
+/** Traz como rascunho os mapas mentais de `content/mapas` e as linhas do tempo de `content/linhas-do-tempo`. */
 @Component
 @Order(6)
 class DiagramImporter(
@@ -22,12 +22,19 @@ class DiagramImporter(
     private val log = LoggerFactory.getLogger(javaClass)
 
     override fun run(args: ApplicationArguments) {
-        val files = shipped.files("mapas").flatMap { json.readValue<List<MapFile>>(it) }
-        val created = shipped.importOnce("MAPA", files, MapFile::id) {
+        val maps = shipped.files("mapas").flatMap { json.readValue<List<MapFile>>(it) }
+        val newMaps = shipped.importOnce("MAPA", maps, MapFile::id) {
             diagrams.importDraft(it.id, DiagramKind.MAPA, it.draft())
             true
         }
-        if (created > 0) log.info("Mapas novos à espera da sua conferência: {}", created)
+        if (newMaps > 0) log.info("Mapas novos à espera da sua conferência: {}", newMaps)
+
+        val timelines = shipped.files("linhas-do-tempo").flatMap { json.readValue<List<TimelineFile>>(it) }
+        val newTimelines = shipped.importOnce("LINHA_DO_TEMPO", timelines, TimelineFile::id) {
+            diagrams.importDraft(it.id, DiagramKind.LINHA_DO_TEMPO, it.draft())
+            true
+        }
+        if (newTimelines > 0) log.info("Linhas do tempo novas à espera da sua conferência: {}", newTimelines)
     }
 
     /** O primeiro nó é o central. */
@@ -66,6 +73,45 @@ class DiagramImporter(
         val refs: List<ShippedRef> = emptyList(),
     ) {
         fun edge() = MapEdge(from = from, to = to, label = label, tree = tree, refs = refs.map(::reference))
+    }
+
+    private data class TimelineFile(
+        val id: String,
+        val title: String,
+        val description: String?,
+        val taxonomyId: String?,
+        val unit: TimelineUnit,
+        val since: String?,
+        val events: List<EventFile>,
+    ) {
+        fun draft() = DiagramDraft(
+            title,
+            description,
+            taxonomyId,
+            DiagramBody(events = events.map(EventFile::event), unit = unit, since = since),
+        )
+    }
+
+    private data class EventFile(
+        val start: Int,
+        val end: Int?,
+        val label: String?,
+        val title: String,
+        val description: String?,
+        val group: String?,
+        val milestone: Boolean = false,
+        val refs: List<ShippedRef> = emptyList(),
+    ) {
+        fun event() = TimelineEvent(
+            start = start,
+            end = end,
+            label = label,
+            title = title,
+            description = description,
+            group = group,
+            milestone = milestone,
+            refs = refs.map(::reference),
+        )
     }
 
     private companion object {
