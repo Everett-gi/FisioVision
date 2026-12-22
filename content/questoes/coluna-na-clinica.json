@@ -397,6 +397,10 @@
     "page": 23
    },
    {
+    "source": "lombalgia-diretriz",
+    "page": 39
+   },
+   {
     "source": "lombalgia-comparacao",
     "page": 6
    }
@@ -519,6 +523,14 @@
    {
     "source": "lombalgia-diretriz",
     "page": 23
+   },
+   {
+    "source": "lombalgia-diretriz",
+    "page": 30
+   },
+   {
+    "source": "lombalgia-diretriz",
+    "page": 31
    }
   ]
  },
@@ -633,7 +645,7 @@
     "correct": false
    }
   ],
-  "explanation": "Pular a primeira etapa é o erro mais perigoso.",
+  "explanation": "A primeira etapa vem antes porque deixar passar uma doença grave causa muito dano.",
   "taxonomyId": "tronco--coluna-vertebral",
   "difficulty": "MEDIA",
   "refs": [
@@ -652,6 +664,10 @@
    {
     "source": "lombalgia-diretriz",
     "page": 23
+   },
+   {
+    "source": "lombalgia-diretriz",
+    "page": 28
    }
   ]
  },
@@ -928,7 +944,7 @@
  {
   "id": "cervical-tipos-de-exercicio-cervical",
   "type": "ASSOCIACAO",
-  "stem": "Ligue cada tipo de exercício do pescoço ao que ele treina.",
+  "stem": "Ligue cada tipo de exercício do pescoço a um exemplo.",
   "pairs": [
    {
     "left": "Controle motor",
