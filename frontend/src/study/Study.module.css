@@ -389,6 +389,7 @@
 
 .factSource {
   display: block;
+  min-block-size: 1.5rem;
   line-height: 1.4;
 }
 

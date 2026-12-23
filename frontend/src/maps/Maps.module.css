@@ -145,6 +145,10 @@
 }
 
 /* Cores dos grupos: claras no fundo, borda escura, texto sempre escuro; o nome do grupo vai junto. */
+[data-group] {
+  --g-ink: #111827;
+}
+
 [data-group="CONCEITO"] {
   --g-fill: #e0e7ff;
   --g-line: #3730a3;
@@ -288,7 +292,7 @@
   border: 1px solid var(--g-line, var(--line-strong));
   border-radius: 4px;
   background: var(--g-fill, var(--panel-2));
-  color: #111827;
+  color: var(--g-ink, var(--ink));
   font-size: var(--text-sm);
 }
 

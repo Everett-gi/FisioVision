@@ -348,8 +348,10 @@
   white-space: pre-line;
 }
 
+/* Uma fonte embaixo da outra: cada link com os 24 px que o dedo precisa. */
 .cite {
   display: block;
+  min-block-size: 1.5rem;
   font-size: 0.875rem;
   line-height: 1.35;
 }

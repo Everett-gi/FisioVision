@@ -47,7 +47,8 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Pendências
 
-- **Conferir e publicar os lotes 4 a 9** (fase 10). O conteúdo do [mapa aprovado](MAPA_DO_CONTEUDO.md) está todo escrito. Os lotes [1](conferencia/lote-1.md), [2](conferencia/lote-2.md) e [3](conferencia/lote-3.md) estão no ar, por ordem do dono. Os lotes [4](conferencia/lote-4.md), [5](conferencia/lote-5.md), [6](conferencia/lote-6.md), [7](conferencia/lote-7.md), [8](conferencia/lote-8.md) e [9](conferencia/lote-9.md) esperam a conferência e a ordem dele para publicar.
+- **Casos e protocolos** (fase 10): os 11 casos e os 12 protocolos dos lotes 6 a 9 estão no app como rascunho. Cada um só vai ao ar com a revisão registrada, e quem estuda lê que o responsável pelo app abriu e conferiu as páginas. Por isso eles não foram publicados junto com o resto: falta o dono conferir, ou decidir por outra frase.
+- **Conferir o que está no ar** (fase 10): as fichas, os cartões, as questões, os mapas, as linhas do tempo e os simulados dos nove lotes foram publicados por ordem do dono, sem ele ter conferido página por página. As listas: [1](conferencia/lote-1.md), [2](conferencia/lote-2.md), [3](conferencia/lote-3.md), [4](conferencia/lote-4.md), [5](conferencia/lote-5.md), [6](conferencia/lote-6.md), [7](conferencia/lote-7.md), [8](conferencia/lote-8.md) e [9](conferencia/lote-9.md).
 - **Importador** (fase 10) de vídeos, com `ShippedDrafts`, como os outros. Só faz sentido quando houver um vídeo com licença confirmada.
 - **Limpar o banco no ar** (fase 10): o dono atualiza e apaga as fontes fechadas pela tela ([passos](COMPUTADOR.md)).
 - **Trocar o nome visível** de FisioVision para fisionation (fase 11).
@@ -55,6 +56,23 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 23/12/2026, lotes 4 a 9 no ar
+
+O dono mandou publicar os lotes 4 a 9. Foram ao ar 53 fichas, 68 cartões, 385 questões, 9 mapas mentais, 7 linhas do tempo e 4 simulados. Com os lotes 1 a 3, são 157 fichas, 360 cartões, 587 questões, 17 mapas, 7 linhas e 7 simulados.
+
+Como foi feito: cópia do banco conferida por resumo criptográfico, ensaio num banco temporário com os lotes 1 a 3 já publicados, versão nova do app (o site ficou 32 segundos fora do ar) e publicação pela conta do dono, com a lista de itens igual à do repositório.
+
+Ficaram de fora, de propósito, os 11 casos e os 12 protocolos: publicar por roteiro gravaria uma conferência que ninguém fez.
+
+Achado ao conferir no site, e corrigido:
+
+- no tema escuro, as etiquetas dos eventos nas linhas do tempo ("Marco" e o assunto) saíam com texto quase preto em fundo escuro. O teste só olhava o tema claro; agora olha os dois
+- no laboratório e na leitura da ficha, os links de fontes seguidas tinham menos que 24 px entre um e outro
+
+Verificado no site: 587 questões disponíveis, os 7 simulados na lista, os 24 mapas e linhas respondendo, e nenhum erro nos registros do app. Num banco temporário com o mesmo conteúdo, os 24 mapas e linhas e mais 10 telas passaram pelo axe nos dois temas; os dois defeitos acima foram os únicos.
+
+Não verificado: aparelho de verdade; o começo ao fim de cada simulado novo no site, porque isso gravaria tentativas na conta do dono.
 
 ### 23/12/2026, testes em outros navegadores e com leitor de tela
 
