@@ -97,6 +97,8 @@ function Lab({ catalog }: { catalog: Catalog }) {
   const compass = useRef<HTMLDivElement>(null)
   const page = useRef<HTMLDivElement>(null)
   const [supported] = useState(hasWebGL)
+  // Há navegador que diz ter WebGL e falha na hora de desenhar. Às vezes a segunda tentativa abre.
+  const [broken, setBroken] = useState(false)
   const [searching, setSearching] = useState(false)
   const [sheet, setSheet] = useState<'ferramentas' | 'indice'>()
 
@@ -133,6 +135,7 @@ function Lab({ catalog }: { catalog: Catalog }) {
   const light = prefs.quality === 'leve' || (prefs.quality === 'automatica' && auto)
   const { loaded, loading, failed, retry } = useModels(wanted, light, owners, supported && ready)
   const missing = wanted.some((model) => !model.available)
+  const live = supported && !broken && loaded.length > 0
 
   const attached = useMemo(
     () => catalog.attachments.filter((a) => a.muscleId === selected?.id || a.boneId === selected?.id),
@@ -184,7 +187,9 @@ function Lab({ catalog }: { catalog: Catalog }) {
       ? 'O arquivo de um modelo 3D não está no servidor. O índice de estruturas continua funcionando.'
       : failed
         ? 'Um modelo 3D não baixou. O índice de estruturas continua funcionando.'
-        : undefined
+        : broken
+          ? 'O 3D não abriu. O índice de estruturas continua funcionando.'
+          : undefined
   const bothOpen = prefs.leftOpen || prefs.rightOpen
 
   return (
@@ -214,13 +219,13 @@ function Lab({ catalog }: { catalog: Catalog }) {
         <Index
           key={sheet === 'indice' ? 'aberto' : 'fechado'}
           concepts={catalog.concepts}
-          open={sheet === 'indice' || !supported}
+          open={sheet === 'indice' || !supported || broken}
         />
       </aside>
 
       <section className={css.stage} aria-label="Modelo 3D">
-        {loaded.length > 0 ? (
-          <StageBoundary fallback={<StaticStage />}>
+        {live ? (
+          <StageBoundary onFail={() => setBroken(true)}>
             <Stage
               ref={stage}
               loaded={loaded}
@@ -238,7 +243,7 @@ function Lab({ catalog }: { catalog: Catalog }) {
           <StaticStage />
         )}
 
-        <div ref={compass} className={css.compass} aria-hidden="true" hidden={loaded.length === 0}>
+        <div ref={compass} className={css.compass} aria-hidden="true" hidden={!live}>
           <div className={css.ring}>
             {['Sup', 'Inf', 'D', 'E', 'Ant', 'Post'].map((axis) => (
               <span key={axis} data-axis={axis}>
@@ -282,7 +287,7 @@ function Lab({ catalog }: { catalog: Catalog }) {
           </IconButton>
         </div>
 
-        {loaded.length > 0 && (
+        {live && (
           <div className={css.camera} role="toolbar" aria-label="Câmera">
             <IconButton label="Girar para a esquerda" hint="←" onClick={() => stage.current?.turn(-45)}>
               <RotateCcw size={18} aria-hidden="true" />
@@ -305,8 +310,8 @@ function Lab({ catalog }: { catalog: Catalog }) {
         {(loading.length > 0 || problem) && (
           <div className={css.message} role="status">
             {problem ?? `Carregando: ${loading.join(', ')}…`}
-            {failed && supported && !missing && (
-              <button type="button" onClick={retry}>
+            {(failed || broken) && supported && !missing && (
+              <button type="button" onClick={failed ? retry : () => setBroken(false)}>
                 Tentar de novo
               </button>
             )}
@@ -519,14 +524,17 @@ const StaticStage = () => (
   </div>
 )
 
-/** Se a placa de vídeo cair no meio, some o 3D e fica a figura. O resto da página não percebe. */
-class StageBoundary extends Component<{ fallback: ReactNode; children: ReactNode }, { failed: boolean }> {
+/** Se a placa de vídeo cair no meio, some o 3D e fica a figura, com o aviso. O resto da página continua. */
+class StageBoundary extends Component<{ onFail: () => void; children: ReactNode }, { failed: boolean }> {
   override state = { failed: false }
   static getDerivedStateFromError() {
     return { failed: true }
   }
+  override componentDidCatch() {
+    this.props.onFail()
+  }
   override render() {
-    return this.state.failed ? this.props.fallback : this.props.children
+    return this.state.failed ? null : this.props.children
   }
 }
 
