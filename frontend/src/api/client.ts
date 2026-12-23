@@ -145,12 +145,13 @@ export function forgetAccount(client: QueryClient) {
 /** Avisado quando a sessão acaba de vez, para a tela voltar ao estado de visitante. */
 export const sessionEvents = new EventTarget()
 
+function stamp(request: Request) {
+  const token = cookie(CSRF_COOKIE)
+  if (token && request.method !== 'GET') request.headers.set('X-XSRF-TOKEN', decodeURIComponent(token))
+  return request
+}
+
 const session: Middleware = {
-  onRequest({ request }) {
-    const token = cookie(CSRF_COOKIE)
-    if (token && request.method !== 'GET') request.headers.set('X-XSRF-TOKEN', decodeURIComponent(token))
-    return request
-  },
   async onResponse({ request, response }) {
     if (response.status !== 401 || request.url.includes('/api/v1/auth/')) return response
     if (!(await renew())) {
@@ -161,19 +162,14 @@ const session: Middleware = {
       return fetch(new Request(request))
     }
     void response.body?.cancel()
-    const retry = new Request(request)
-    const token = cookie(CSRF_COOKIE)
-    if (token && retry.method !== 'GET') retry.headers.set('X-XSRF-TOKEN', decodeURIComponent(token))
-    return fetch(retry)
+    return fetch(stamp(new Request(request)))
   },
 }
 
 // Sem o cookie de CSRF, cada resposta traz um código diferente. Com vários pedidos juntos na primeira visita, o Firefox
 // guardava um e mostrava outro à página, e a entrada era recusada. Um pedido busca o cookie; os outros esperam por ele.
 let fetchingCookie: Promise<unknown> | undefined
-async function send(request: Request): Promise<Response> {
-  while (!cookie(CSRF_COOKIE) && fetchingCookie) await fetchingCookie
-  if (cookie(CSRF_COOKIE)) return globalThis.fetch(request)
+function fetchWithCookie(request: Request): Promise<Response> {
   const response = globalThis.fetch(request)
   const settled = response.then(
     () => undefined,
@@ -184,6 +180,17 @@ async function send(request: Request): Promise<Response> {
     if (fetchingCookie === settled) fetchingCookie = undefined
   })
   return response
+}
+
+async function send(request: Request): Promise<Response> {
+  while (!cookie(CSRF_COOKIE) && fetchingCookie) await fetchingCookie
+  if (!cookie(CSRF_COOKIE)) {
+    if (request.method === 'GET') return fetchWithCookie(request)
+    // Envio sem o código é recusado: busca o cookie antes.
+    void (await fetchWithCookie(new Request('/api/v1/auth/options'))).body?.cancel()
+  }
+  // O código entra por último: quem esperou o cookie só agora pode lê-lo.
+  return globalThis.fetch(stamp(request))
 }
 
 // Vai uma cópia: o corpo de um pedido só pode ser lido uma vez, e o reenvio depois de renovar a sessão usa o original.
