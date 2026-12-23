@@ -56,6 +56,26 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Registro
 
+### 23/12/2026, testes em outros navegadores e com leitor de tela
+
+O dono pediu os testes que os lotes 5 a 9 deixaram de fora.
+
+Achado e corrigido:
+
+- entrar no Firefox às vezes falhava na primeira visita. Três pedidos saíam juntos, cada resposta trazia um código de segurança (CSRF), e o Firefox mostrava à página um código que não era o guardado. Agora um pedido busca o código, e os outros esperam por ele
+- a resposta trocada por outra ficava sem ler, e a conexão ficava presa no Chrome
+- protocolo, caso, mapa, vídeo, PDF e prova não mudavam o título da aba, e a prova não tinha título principal
+- no celular, a câmera do laboratório ficava embaixo dos botões do canto, e a barra de baixo tapava o que recebia o foco pelo teclado
+- links de fonte tinham menos que 24 px, e o mesmo exercício em duas fases tinha o mesmo nome para o leitor de tela
+
+O CI passou a rodar os testes de navegador também no Firefox e no WebKit, o motor do Safari, em tela grande e de celular.
+
+Verificado nas máquinas do GitHub: os testes de navegador no Chrome, no Firefox e no WebKit; os 11 casos feitos até o fim, os 12 protocolos, os mapas e as linhas do tempo em 7 telas (Chrome, Android, Firefox grande e estreito, Safari, iPhone e iPad, imitados); a árvore de acessibilidade, o axe e o caminho do teclado em 15 telas e em todo o conteúdo clínico; e o leitor de tela NVDA, de verdade, lendo um protocolo, andando pelos títulos e respondendo um caso só com o teclado.
+
+No Safari de verdade, em Macs do GitHub: entrar e sair, 7 telas, 3 protocolos, um caso até o fim, um mapa, uma linha do tempo, um simulado e a ficha do laboratório. No Mac com WebGL, os modelos 3D carregaram e os nomes caíram no lugar, mas a ferramenta de foto não mostra o desenho: falta alguém ver o 3D num Mac ou num iPhone. No Mac sem WebGL apareceu a figura parada, sem aviso e com botões que não faziam nada; agora o app avisa e esconde os botões.
+
+Não verificado: celular de verdade e leitor de tela com uma pessoa usando. O envio e a leitura de vídeo não foram testados no motor do Safari, porque o dos testes não grava o vídeo de mentira.
+
 ### 22/12/2026, fase 10, lote 9: idoso, neurologia, respiratória e profissão
 
 Entrou: 65 questões, 3 casos fictícios (queda no idoso, AVC no hospital e DPOC), 3 protocolos (Otago, AVC nos primeiros dias e DPOC com pouco equipamento), 2 mapas (AVC e depois da UTI), a linha do tempo da profissão no Brasil e o segundo simulado geral, com 50 questões dos lotes 6 a 9. São 9 fontes novas, todas do [mapa aprovado](MAPA_DO_CONTEUDO.md); os endereços oficiais de duas leis foram achados agora. Tudo é rascunho até o dono publicar. O que conferir está em [conferencia/lote-9.md](conferencia/lote-9.md).
