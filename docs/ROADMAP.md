@@ -63,6 +63,8 @@ O dono pediu os testes que os lotes 5 a 9 deixaram de fora.
 Achado e corrigido:
 
 - entrar no Firefox às vezes falhava na primeira visita. Três pedidos saíam juntos, cada resposta trazia um código de segurança (CSRF), e o Firefox mostrava à página um código que não era o guardado. Agora um pedido busca o código, e os outros esperam por ele
+- quem tocava em Entrar antes de a primeira resposta chegar era recusado, com "A página ficou desatualizada": o pedido esperava o código, mas saía sem ele. Apareceu no Safari do iPhone simulado, e vale para qualquer navegador com internet lenta
+- quando o 3D falhava na hora de desenhar, ficava a figura parada, sem aviso e com botões que não faziam nada. Agora o app avisa, esconde os botões e deixa tentar de novo
 - a resposta trocada por outra ficava sem ler, e a conexão ficava presa no Chrome
 - protocolo, caso, mapa, vídeo, PDF e prova não mudavam o título da aba, e a prova não tinha título principal
 - no celular, a câmera do laboratório ficava embaixo dos botões do canto, e a barra de baixo tapava o que recebia o foco pelo teclado
@@ -72,7 +74,9 @@ O CI passou a rodar os testes de navegador também no Firefox e no WebKit, o mot
 
 Verificado nas máquinas do GitHub: os testes de navegador no Chrome, no Firefox e no WebKit; os 11 casos feitos até o fim, os 12 protocolos, os mapas e as linhas do tempo em 7 telas (Chrome, Android, Firefox grande e estreito, Safari, iPhone e iPad, imitados); a árvore de acessibilidade, o axe e o caminho do teclado em 15 telas e em todo o conteúdo clínico; e o leitor de tela NVDA, de verdade, lendo um protocolo, andando pelos títulos e respondendo um caso só com o teclado.
 
-No Safari de verdade, em Macs do GitHub: entrar e sair, 7 telas, 3 protocolos, um caso até o fim, um mapa, uma linha do tempo, um simulado e a ficha do laboratório. No Mac com WebGL, os modelos 3D carregaram e os nomes caíram no lugar, mas a ferramenta de foto não mostra o desenho: falta alguém ver o 3D num Mac ou num iPhone. No Mac sem WebGL apareceu a figura parada, sem aviso e com botões que não faziam nada; agora o app avisa e esconde os botões.
+No Safari de verdade, em Macs do GitHub, e no Safari do iPhone simulado: entrar e sair, 7 telas, 3 protocolos, um caso até o fim, um mapa, uma linha do tempo, um simulado e o laboratório. No iPhone simulado, 8 entradas seguidas passaram com a correção, e o 3D apareceu com os nomes no lugar. O robô da Apple não digita nem toca no iPhone simulado, nem numa página vazia: lá os campos e os toques foram feitos por dentro da página, então teclado e dedo não foram testados.
+
+O 3D falhou uma vez num iPhone simulado e abriu na página seguinte. Em mais de 40 aberturas depois disso não falhou de novo, e a causa não foi achada. No Mac sem placa de vídeo ele não abre. No Mac com WebGL os modelos carregaram, mas a ferramenta de foto não mostra o desenho.
 
 Não verificado: celular de verdade e leitor de tela com uma pessoa usando. O envio e a leitura de vídeo não foram testados no motor do Safari, porque o dos testes não grava o vídeo de mentira.
 
