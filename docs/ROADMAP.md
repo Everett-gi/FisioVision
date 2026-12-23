@@ -68,9 +68,9 @@ Ficaram de fora, de propósito, os 11 casos e os 12 protocolos: publicar por rot
 Achado ao conferir no site, e corrigido:
 
 - no tema escuro, as etiquetas dos eventos nas linhas do tempo ("Marco" e o assunto) saíam com texto quase preto em fundo escuro. O teste só olhava o tema claro; agora olha os dois
-- no laboratório e na leitura da ficha, os links de fontes seguidas tinham menos que 24 px entre um e outro
+- no laboratório e na leitura da ficha, o link da fonte tinha 20 px de altura e encostava na fonte de baixo ou no nome com link de cima. Agora tem 24 px
 
-Verificado no site: 587 questões disponíveis, os 7 simulados na lista, os 24 mapas e linhas respondendo, e nenhum erro nos registros do app. Num banco temporário com o mesmo conteúdo, os 24 mapas e linhas e mais 10 telas passaram pelo axe nos dois temas; os dois defeitos acima foram os únicos.
+Verificado no site: 587 questões disponíveis, os 7 simulados na lista, os 24 mapas e linhas respondendo, e nenhum erro nos registros do app. Num banco temporário com o mesmo conteúdo, os 24 mapas e linhas e mais 10 telas passaram pelo axe nos dois temas; os dois defeitos acima foram os únicos. Depois da correção, nada nas 7 linhas do tempo, nos dois temas, nem nas 24 fichas com mais fontes, na leitura e no laboratório, em computador e celular.
 
 Não verificado: aparelho de verdade; o começo ao fim de cada simulado novo no site, porque isso gravaria tentativas na conta do dono.
 
