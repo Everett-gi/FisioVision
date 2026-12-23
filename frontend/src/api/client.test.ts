@@ -122,3 +122,48 @@ it('primeira visita sem rede: a falha de um pedido não prende os outros', async
   expect(results.map((r) => r.status)).toEqual(['rejected', 'rejected'])
   expect(calls).toBe(2)
 })
+
+/** Página sem cookie: cada resposta fica presa até o teste soltar, e a primeira solta traz o cookie. */
+function firstVisit() {
+  const page = { cookie: '' }
+  const sent: { path: string; csrf: string | null }[] = []
+  const answers: (() => void)[] = []
+  vi.stubGlobal('document', page)
+  vi.stubGlobal('fetch', (request: Request) => {
+    sent.push({ path: new URL(request.url).pathname, csrf: request.headers.get('X-XSRF-TOKEN') })
+    return new Promise<Response>((resolve) =>
+      answers.push(() => {
+        page.cookie = '__Host-XSRF-TOKEN=unico'
+        resolve(new Response('{}'))
+      }),
+    )
+  })
+  return { sent, answers }
+}
+
+const enter = () => api.POST('/api/v1/auth/login', { body: { email: 'a@b.test', password: 'x' } })
+
+it('entrar antes de a primeira resposta chegar: espera, e leva o código que ela trouxe', async () => {
+  const { sent, answers } = firstVisit()
+  const all = Promise.all([api.GET('/api/v1/regions'), enter()])
+  await vi.waitFor(() => expect(sent).toHaveLength(1))
+  answers[0]?.()
+  await vi.waitFor(() => expect(sent).toHaveLength(2))
+  answers[1]?.()
+  await all
+  expect(sent[1]).toEqual({ path: '/api/v1/auth/login', csrf: 'unico' })
+})
+
+it('envio sem cookie nenhum: busca o código antes, em vez de ir sem ele e ser recusado', async () => {
+  const { sent, answers } = firstVisit()
+  const entering = enter()
+  await vi.waitFor(() => expect(sent).toHaveLength(1))
+  answers[0]?.()
+  await vi.waitFor(() => expect(sent).toHaveLength(2))
+  answers[1]?.()
+  await entering
+  expect(sent).toEqual([
+    { path: '/api/v1/auth/options', csrf: null },
+    { path: '/api/v1/auth/login', csrf: 'unico' },
+  ])
+})

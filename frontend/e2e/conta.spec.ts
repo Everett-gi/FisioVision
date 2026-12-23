@@ -53,6 +53,25 @@ test('primeira visita: um só código de segurança, e a página lê o que o nav
   expect(await page.evaluate(() => document.cookie)).toContain(`${COOKIE}=${kept}`)
 })
 
+test('entrar antes de a primeira resposta chegar não é recusado', async ({ page }) => {
+  // Internet lenta e senha preenchida pelo celular: a pessoa toca em Entrar sem o código de segurança ter vindo.
+  let release = () => {}
+  const held = new Promise<void>((resolve) => {
+    release = resolve
+  })
+  await page.route('**/api/v1/**', async (route) => {
+    if (route.request().method() === 'GET') await held
+    await route.continue()
+  })
+  await page.goto('/entrar')
+  await page.getByLabel('E-mail').fill('aluno@exemplo.test')
+  await page.getByLabel('Senha', { exact: true }).fill('estudar-anatomia-2026')
+  await page.getByRole('button', { name: 'Entrar', exact: true }).click()
+  await page.waitForTimeout(500)
+  release()
+  await expect(page.getByRole('link', { name: 'Aluno' })).toBeVisible()
+})
+
 test('cadastro, confirmação por e-mail, conta e saída', async ({ page }) => {
   const email = newEmail()
   const password = 'frase longa só minha'
