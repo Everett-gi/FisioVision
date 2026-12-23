@@ -17,7 +17,7 @@ import css from '../study/Study.module.css'
 import { NeedsAccount } from '../study/StudyPage'
 import { FormError, formCss } from '../ui/forms'
 import { LinkedText } from '../ui/LinkedText'
-import { Notice, Place, Skeleton } from '../ui/parts'
+import { Notice, PageTitle, Place, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
 import q from './Quiz.module.css'
 import {
@@ -107,6 +107,7 @@ function Runner({ attempt }: { attempt: Attempt }) {
 
   return (
     <div className={q.runner}>
+      <PageTitle className="sr-only">{attempt.title}</PageTitle>
       <div className={css.progress}>
         <Link to="/questoes">Sair (fica guardado)</Link>
         <p aria-live="polite">

@@ -7,7 +7,7 @@ import { ApiError, api, type Mark, type MarkColor, marksQuery, type ShelfSearch,
 import { Link, useNavigate, useParams, useSearch } from '../nav'
 import { NeedsAccount } from '../study/StudyPage'
 import { FormError, formCss } from '../ui/forms'
-import { Notice, Skeleton } from '../ui/parts'
+import { Notice, PageTitle, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
 import { capture, locate } from './anchor'
 import css from './Reader.module.css'
@@ -149,7 +149,7 @@ function Reader() {
         <p>
           <Link to="/acervo">Acervo</Link>
         </p>
-        <h1>{doc.title}</h1>
+        <PageTitle>{doc.title}</PageTitle>
         <p className={css.meta}>
           {doc.authors && `${doc.authors} · `}
           {doc.license ?? (doc.rights === 'RESERVADO' ? 'Direitos reservados' : 'Direitos não informados')}

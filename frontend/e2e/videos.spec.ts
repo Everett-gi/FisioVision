@@ -46,8 +46,13 @@ async function recordWebm(page: Page): Promise<Buffer> {
 
 test('o dono publica o vídeo com legenda e capítulo; o aluno vê a transcrição e anota', async ({
   browser,
+  browserName,
   page: student,
 }, info) => {
+  test.skip(
+    browserName === 'webkit',
+    'O WebKit dos testes não tem MediaRecorder, que grava o vídeo de mentira.',
+  )
   test.setTimeout(120_000)
   const title = `DEMO vídeo ${info.project.name} ${Date.now()}`
   const owner = await (await browser.newContext()).newPage()

@@ -117,6 +117,7 @@ test('o dono escreve, revisa e publica o caso; o aluno decide etapa por etapa e 
   await student.getByRole('link', { name: title }).click()
   await expect(student.getByRole('note', { name: 'Aviso educacional' })).toContainText('simulação')
   await expect(student.getByText('Conferido com as fontes em')).toBeVisible()
+  await expect(student).toHaveTitle(`${title} · FisioVision`)
   await axe(student)
 
   await student.getByRole('button', { name: 'Começar o caso' }).click()
@@ -204,6 +205,7 @@ test('protocolo publicado mostra a dose com página, o que falta e a evidência 
   await axe(student)
   await card.getByRole('link', { name: title }).click()
   await expect(student.getByRole('note', { name: 'Aviso educacional' })).toContainText('Não é prescrição')
+  await expect(student).toHaveTitle(`${title} · FisioVision`)
   await expect(student.getByText('Falta evidência, segundo a fonte')).toBeVisible()
   await expect(student.getByText('faltam estudos na demonstração')).toBeVisible()
   await expect(student.getByText('Isso não quer dizer que elas não existam.')).toBeVisible()

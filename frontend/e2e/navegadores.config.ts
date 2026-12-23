@@ -29,16 +29,22 @@ if (!existsSync(`${folder}/certificado.pem`)) {
 const [api, site] = base.webServer as NonNullable<Extract<typeof base.webServer, unknown[]>>
 if (!api || !site) throw new Error('playwright.config.ts mudou: faltam os dois servidores')
 
+// A máquina do CI não tem placa de vídeo, e sem isto o Firefox recusa o WebGL desenhado pelo processador.
+const firefox = {
+  ...devices['Desktop Firefox'],
+  launchOptions: { firefoxUserPrefs: { 'webgl.force-enabled': true } },
+}
+
 export default defineConfig({
   ...base,
   testDir: '.',
   use: { ...base.use, baseURL: SITE, ignoreHTTPSErrors: true },
   projects: [
-    { name: 'firefox', use: { ...devices['Desktop Firefox'] } },
+    { name: 'firefox', use: firefox },
     // O Firefox não imita celular: vai a tela estreita, com toque.
     {
       name: 'firefox-estreito',
-      use: { ...devices['Desktop Firefox'], viewport: { width: 412, height: 839 }, hasTouch: true },
+      use: { ...firefox, viewport: { width: 412, height: 839 }, hasTouch: true },
     },
     { name: 'safari', use: { ...devices['Desktop Safari'] } },
     { name: 'iphone', use: { ...devices['iPhone 15'] } },

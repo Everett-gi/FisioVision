@@ -299,6 +299,31 @@
   }
 }
 
+/* Com a ficha aberta, o palco do celular é baixo: em coluna, a câmera ficava embaixo dos botões do canto. */
+@media (max-width: 59.99rem) {
+  .lab[data-chosen="true"] .camera {
+    grid-template-columns: repeat(2, auto);
+    gap: 1px;
+    overflow: hidden;
+    border: 1px solid var(--atlas-line);
+    background: var(--atlas-line);
+  }
+
+  .lab[data-chosen="true"] .camera .icon {
+    border: 0;
+    border-radius: 0;
+  }
+
+  .lab[data-chosen="true"] .camera .icon:last-child {
+    grid-column: 1 / -1;
+    inline-size: auto;
+  }
+
+  .lab[data-chosen="true"] .credits {
+    inset-inline-end: 7rem;
+  }
+}
+
 @media (min-width: 60rem) {
   .lab,
   .lab[data-chosen="true"] {

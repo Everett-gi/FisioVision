@@ -1,11 +1,19 @@
 import { useQuery } from '@tanstack/react-query'
 import { CircleDashed, RotateCw } from 'lucide-react'
-import type { ReactNode } from 'react'
+import { type ReactNode, useEffect } from 'react'
 import { type CitedName, type Concept, sourcesQuery } from '../api/client'
 import { displayName } from '../lab/anatomy'
 import { Link } from '../nav'
 import { items, pages } from '../study/words'
 import css from './parts.module.css'
+
+/** Título da página que mostra um item: vai também para a aba, que é o que o leitor de tela anuncia primeiro. */
+export function PageTitle({ children, className }: { children: string; className?: string }) {
+  useEffect(() => {
+    document.title = `${children} · FisioVision`
+  }, [children])
+  return <h1 className={className}>{children}</h1>
+}
 
 export function Notice({
   title,

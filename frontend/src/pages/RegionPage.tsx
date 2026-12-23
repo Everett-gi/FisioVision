@@ -1,9 +1,8 @@
 import { useQuery } from '@tanstack/react-query'
 import { BookOpenText, Box, Layers } from 'lucide-react'
-import { useEffect } from 'react'
 import { type Concept, catalogQuery, regionsQuery } from '../api/client'
 import { Link, useParams } from '../nav'
-import { ConceptName, Notice, Skeleton } from '../ui/parts'
+import { ConceptName, Notice, PageTitle, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
 import { BodyFigure } from './BodyFigure'
 import css from './RegionPage.module.css'
@@ -14,10 +13,6 @@ export function RegionPage() {
   const regions = useQuery(regionsQuery)
   const catalog = useQuery(catalogQuery)
   const region = regions.data?.find((r) => r.id === regionId)
-
-  useEffect(() => {
-    if (region) document.title = `${region.name} · FisioVision`
-  }, [region])
 
   if (regions.isPending || catalog.isPending) return <Skeleton lines={8} label="Carregando a região" />
   if (regions.isError || catalog.isError) {
@@ -47,7 +42,7 @@ export function RegionPage() {
       </div>
       <div className={css.content}>
         <header className={css.header}>
-          <h1>{region.name}</h1>
+          <PageTitle>{region.name}</PageTitle>
           <Link
             to="/laboratorio"
             search={{ regiao: regionId, camadas: 'esqueletico,muscular' }}

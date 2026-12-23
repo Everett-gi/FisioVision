@@ -9,6 +9,13 @@ html {
   scrollbar-color: var(--line-strong) transparent;
 }
 
+/* No celular a barra de baixo é fixa: sem esta folga, ela tapa o que recebe o foco pelo teclado. */
+@media (max-width: 59.99rem) {
+  html {
+    scroll-padding-block-end: calc(5rem + env(safe-area-inset-bottom));
+  }
+}
+
 body {
   margin: 0;
   background: var(--ground);
