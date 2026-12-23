@@ -156,8 +156,11 @@ const session: Middleware = {
     if (!(await renew())) {
       sessionEvents.dispatchEvent(new Event('ended'))
       // A sessão acabou, mas o que se lê sem conta continua valendo: pede de novo, agora como visitante.
-      return request.method === 'GET' ? fetch(new Request(request)) : response
+      if (request.method !== 'GET') return response
+      void response.body?.cancel()
+      return fetch(new Request(request))
     }
+    void response.body?.cancel()
     const retry = new Request(request)
     const token = cookie(CSRF_COOKIE)
     if (token && retry.method !== 'GET') retry.headers.set('X-XSRF-TOKEN', decodeURIComponent(token))
@@ -165,10 +168,28 @@ const session: Middleware = {
   },
 }
 
+// Sem o cookie de CSRF, cada resposta traz um código diferente. Com vários pedidos juntos na primeira visita, o Firefox
+// guardava um e mostrava outro à página, e a entrada era recusada. Um pedido busca o cookie; os outros esperam por ele.
+let fetchingCookie: Promise<unknown> | undefined
+async function send(request: Request): Promise<Response> {
+  while (!cookie(CSRF_COOKIE) && fetchingCookie) await fetchingCookie
+  if (cookie(CSRF_COOKIE)) return globalThis.fetch(request)
+  const response = globalThis.fetch(request)
+  const settled = response.then(
+    () => undefined,
+    () => undefined,
+  )
+  fetchingCookie = settled
+  void settled.then(() => {
+    if (fetchingCookie === settled) fetchingCookie = undefined
+  })
+  return response
+}
+
 // Vai uma cópia: o corpo de um pedido só pode ser lido uma vez, e o reenvio depois de renovar a sessão usa o original.
 export const api = createClient<paths>({
   baseUrl: '/',
-  fetch: (request) => globalThis.fetch(request.clone()),
+  fetch: (request) => send(request.clone()),
 })
 api.use(session)
 

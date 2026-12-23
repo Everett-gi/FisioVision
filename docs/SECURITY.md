@@ -12,7 +12,7 @@ Referência: OWASP ASVS 5.0, nível 2. O resultado item por item, com as lacunas
 | Excesso de pedidos | 1.200 por minuto por conta, 6.000 por endereço sem login | `AuthHardeningTest` |
 | Conta de teste | Bloqueada ao iniciar fora do perfil `dev`, porque a senha é pública | `AuthHardeningTest`, `tools/ensaio` |
 | Sessão | JWT de 10 min, refresh rotativo, reuso derruba tudo | `AccountFlowTest` |
-| CSRF | Cookie `__Host-` + cabeçalho, `SameSite=Strict` | Teste: POST sem cabeçalho dá 403 |
+| CSRF | Cookie `__Host-` + cabeçalho, `SameSite=Strict`. Na primeira visita, só um pedido busca o cookie | Testes: POST sem cabeçalho dá 403; primeira visita recebe um código só |
 | XSS | React escapa texto; CSP sem `unsafe-inline` em script | Os testes de navegador rodam sob a CSP de produção |
 | Cabeçalhos | HSTS, `nosniff`, `frame-ancestors 'none'`, sem `Server` | Caddyfile e `SecurityConfig` |
 | TLS | Só 1.3 | Job `docker` do CI recusa conexão TLS 1.2 |

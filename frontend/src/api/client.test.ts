@@ -67,3 +67,58 @@ it('sessão que acabou não esconde o que se lê sem conta: pede de novo como vi
   expect(unwrap(await api.GET('/api/v1/regions'))).toEqual([])
   expect(seen.map((r) => r.path)).toEqual(['/api/v1/regions', '/api/v1/auth/refresh', '/api/v1/regions'])
 })
+
+it('resposta trocada por outra é descartada, para não prender a conexão', async () => {
+  const dropped: string[] = []
+  const unread = (name: string, status: number) =>
+    new Response(new ReadableStream({ cancel: () => void dropped.push(name) }), { status })
+  let first = true
+  vi.stubGlobal('document', { cookie: '__Host-XSRF-TOKEN=x' })
+  vi.stubGlobal('fetch', async (input: Request | string) => {
+    if (typeof input === 'string') return unread('refresh', 401)
+    if (!first) return new Response('[]')
+    first = false
+    return unread('regions', 401)
+  })
+  expect(unwrap(await api.GET('/api/v1/regions'))).toEqual([])
+  expect(dropped).toEqual(['refresh', 'regions'])
+})
+
+it('primeira visita: um pedido busca o cookie sozinho, e os outros esperam por ele', async () => {
+  const page = { cookie: '' }
+  const sent: string[] = []
+  const answers: (() => void)[] = []
+  vi.stubGlobal('document', page)
+  vi.stubGlobal('fetch', (request: Request) => {
+    sent.push(new URL(request.url).pathname)
+    return new Promise<Response>((resolve) => answers.push(() => resolve(new Response('[]'))))
+  })
+
+  const all = Promise.all([
+    api.GET('/api/v1/regions'),
+    api.GET('/api/v1/sources'),
+    api.GET('/api/v1/auth/options'),
+  ])
+  await vi.waitFor(() => expect(sent).toHaveLength(1))
+  await new Promise((resolve) => setTimeout(resolve, 20))
+  expect(sent).toEqual(['/api/v1/regions'])
+
+  // A resposta traz o cookie, e o resto sai junto, sem fila.
+  page.cookie = '__Host-XSRF-TOKEN=unico'
+  answers[0]?.()
+  await vi.waitFor(() => expect(sent).toHaveLength(3))
+  for (const answer of answers.slice(1)) answer()
+  expect((await all).every(({ response }) => response.ok)).toBe(true)
+})
+
+it('primeira visita sem rede: a falha de um pedido não prende os outros', async () => {
+  vi.stubGlobal('document', { cookie: '' })
+  let calls = 0
+  vi.stubGlobal('fetch', async () => {
+    calls++
+    throw new TypeError('sem rede')
+  })
+  const results = await Promise.allSettled([api.GET('/api/v1/regions'), api.GET('/api/v1/sources')])
+  expect(results.map((r) => r.status)).toEqual(['rejected', 'rejected'])
+  expect(calls).toBe(2)
+})

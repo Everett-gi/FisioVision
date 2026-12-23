@@ -19,7 +19,7 @@ import q from '../quiz/Quiz.module.css'
 import { letter, when } from '../quiz/words'
 import { NeedsAccount } from '../study/StudyPage'
 import { FormError, formCss } from '../ui/forms'
-import { Notice, Skeleton } from '../ui/parts'
+import { Notice, PageTitle, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
 import css from './Clinical.module.css'
 import { CitedList, EducationalNotice, Refs, Related, ReviewSealView, Structures } from './parts'
@@ -125,7 +125,7 @@ function Intro({ intro }: { intro: CaseIntro }) {
         <p>
           <Link to="/casos">Casos clínicos</Link>
         </p>
-        <h1>{intro.title}</h1>
+        <PageTitle>{intro.title}</PageTitle>
         {intro.summary && <p className={css.lead}>{intro.summary}</p>}
       </header>
       <EducationalNotice text={intro.notice} />
@@ -265,7 +265,7 @@ function Run({ run }: { run: RunView }) {
             {done ? 'Voltar ao caso' : 'Sair (fica guardado)'}
           </Link>
         </p>
-        <h1>{run.title}</h1>
+        <PageTitle>{run.title}</PageTitle>
         <p className={css.lead} aria-live="polite">
           {done ? 'Caso terminado' : `Etapa ${run.steps.length} de ${run.totalSteps}`} ·{' '}
           {ORIGIN_LABELS[run.origin]} <Refs refs={run.originRefs} />

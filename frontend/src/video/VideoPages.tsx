@@ -15,7 +15,7 @@ import { normalize } from '../lab/anatomy'
 import { Link, useParams } from '../nav'
 import { Choice, NeedsAccount } from '../study/StudyPage'
 import { FormError, formCss } from '../ui/forms'
-import { Notice, Place, Skeleton } from '../ui/parts'
+import { Notice, PageTitle, Place, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
 import css from './Video.module.css'
 import { type Cue, clockOf, parseVtt } from './vtt'
@@ -185,7 +185,7 @@ function Watch({ video }: { video: VideoView }) {
         <p>
           <Link to="/videos">Vídeos</Link>
         </p>
-        <h1>{video.title}</h1>
+        <PageTitle>{video.title}</PageTitle>
         {!video.published && <p className={css.warning}>Rascunho: só você vê, para conferir.</p>}
       </header>
       <div className={css.layout}>

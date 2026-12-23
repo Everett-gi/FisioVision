@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { ApiError, diagramQuery, diagramsQuery, regionsQuery } from '../api/client'
 import { Link, useParams } from '../nav'
 import { Choice } from '../study/StudyPage'
-import { Notice, Skeleton } from '../ui/parts'
+import { Notice, PageTitle, Skeleton } from '../ui/parts'
 import { MapView, TimelineView } from './DiagramViews'
 import css from './Maps.module.css'
 
@@ -89,7 +89,7 @@ export function DiagramPage() {
         <p>
           <Link to="/mapas">Mapas e linhas do tempo</Link>
         </p>
-        <h1>{d.title}</h1>
+        <PageTitle>{d.title}</PageTitle>
         {d.description && <p className={css.lead}>{d.description}</p>}
       </header>
       {d.kind === 'MAPA' ? <MapView body={d.body} /> : <TimelineView body={d.body} />}

@@ -21,7 +21,7 @@ import { Link, useParams } from '../nav'
 import { when } from '../quiz/words'
 import { Choice, NeedsAccount } from '../study/StudyPage'
 import { FormError, formCss } from '../ui/forms'
-import { Notice, Skeleton } from '../ui/parts'
+import { Notice, PageTitle, Skeleton } from '../ui/parts'
 import css from './Clinical.module.css'
 import {
   CitedList,
@@ -127,7 +127,7 @@ function ProtocolLoader() {
         <p>
           <Link to="/protocolos">Protocolos de exercícios</Link>
         </p>
-        <h1>{p.title}</h1>
+        <PageTitle>{p.title}</PageTitle>
         {p.summary && <p className={css.lead}>{p.summary}</p>}
       </header>
       <EducationalNotice text={p.notice} />
@@ -262,7 +262,7 @@ function Phase(props: {
         </div>
       )}
       {phase.exercises.map((exercise) => (
-        <Exercise key={exercise.id} exercise={exercise} extras={extras} />
+        <Exercise key={exercise.id} exercise={exercise} phase={phase.name} extras={extras} />
       ))}
       {(phase.advance.length > 0 || phase.advanceMissing || !last) && (
         <div className={css.exercise}>
@@ -279,11 +279,13 @@ function Phase(props: {
   )
 }
 
-function Exercise({ exercise, extras }: { exercise: ProtocolExercise; extras?: ClinicalExtras }) {
+function Exercise(props: { exercise: ProtocolExercise; phase: string; extras?: ClinicalExtras }) {
+  const { exercise, phase, extras } = props
   const gaps = missingDose(exercise)
   const video = extras?.videos.find((v) => v.id === exercise.videoId)
   return (
-    <section className={css.exercise} aria-label={exercise.name}>
+    // O mesmo exercício volta em outra fase: sem a fase, o leitor de tela lista dois lugares com o mesmo nome.
+    <section className={css.exercise} aria-label={`${exercise.name}, ${phase}`}>
       <h4>{exercise.name}</h4>
       <dl className={css.facts}>
         {byKind(exercise).map((p, i) => (
