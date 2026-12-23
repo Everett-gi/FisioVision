@@ -1,0 +1,595 @@
+{
+ "id": "lombalgia-cuidado-pelo-tempo",
+ "title": "Dor lombar: cuidado conforme o tempo de dor",
+ "summary": "O que fazer nas primeiras 4 semanas, da 4ª à 12ª e depois disso.",
+ "objective": "Saber o que cabe em cada tempo de dor lombar e quais sinais mudam o caminho.",
+ "taxonomyId": "tronco--coluna-vertebral",
+ "protocol": {
+  "guidelineId": "lombalgia-diretriz",
+  "condition": {
+   "text": "Dor lombar, com ou sem sintoma na perna, depois de afastar doença grave.",
+   "refs": [
+    {
+     "sourceId": "lombalgia-diretriz",
+     "pageStart": 5,
+     "pageEnd": 5
+    },
+    {
+     "sourceId": "lombalgia-diretriz",
+     "pageStart": 6,
+     "pageEnd": 6
+    }
+   ]
+  },
+  "criteria": [
+   {
+    "text": "Sem sinal de alerta e sem déficit neurológico sério ou que piora.",
+    "refs": [
+     {
+      "sourceId": "lombalgia-diretriz",
+      "pageStart": 6,
+      "pageEnd": 6
+     },
+     {
+      "sourceId": "lombalgia-diretriz",
+      "pageStart": 23,
+      "pageEnd": 23
+     }
+    ]
+   }
+  ],
+  "evidence": {
+   "level": "BAIXA",
+   "grade": "recomendações fracas a favor",
+   "note": "A diretriz sugere, mas não obriga: a confiança na prova do exercício é muito baixa. Por isso a escolha é feita com a pessoa.",
+   "refs": [
+    {
+     "sourceId": "lombalgia-diretriz",
+     "pageStart": 23,
+     "pageEnd": 23
+    },
+    {
+     "sourceId": "lombalgia-diretriz",
+     "pageStart": 40,
+     "pageEnd": 40
+    }
+   ]
+  },
+  "contraindicationsMissing": true,
+  "precautions": [
+   {
+    "text": "Falta prova a favor ou contra a tração, o TENS, o laser e o ultrassom.",
+    "refs": [
+     {
+      "sourceId": "lombalgia-diretriz",
+      "pageStart": 24,
+      "pageEnd": 24
+     }
+    ]
+   },
+   {
+    "text": "O exercício pode dar dor leve e passageira, nas costas ou em outra parte.",
+    "refs": [
+     {
+      "sourceId": "lombalgia-diretriz",
+      "pageStart": 39,
+      "pageEnd": 39
+     }
+    ]
+   }
+  ],
+  "stop": [
+   {
+    "text": "Emergência: não consegue urinar, perde urina ou fezes, ou perdeu a sensibilidade na região da sela.",
+    "refs": [
+     {
+      "sourceId": "lombalgia-diretriz",
+      "pageStart": 6,
+      "pageEnd": 6
+     },
+     {
+      "sourceId": "lombalgia-diretriz",
+      "pageStart": 19,
+      "pageEnd": 19
+     }
+    ]
+   },
+   {
+    "text": "Fraqueza nas pernas que é grave ou está piorando.",
+    "refs": [
+     {
+      "sourceId": "lombalgia-diretriz",
+      "pageStart": 6,
+      "pageEnd": 6
+     },
+     {
+      "sourceId": "lombalgia-diretriz",
+      "pageStart": 19,
+      "pageEnd": 19
+     }
+    ]
+   },
+   {
+    "text": "Febre, perda de peso sem motivo, câncer no passado ou trauma recente: investigar.",
+    "refs": [
+     {
+      "sourceId": "lombalgia-diretriz",
+      "pageStart": 6,
+      "pageEnd": 6
+     },
+     {
+      "sourceId": "lombalgia-diretriz",
+      "pageStart": 19,
+      "pageEnd": 19
+     }
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "name": "Primeiras 4 semanas (dor aguda)",
+    "goals": [
+     {
+      "text": "Afastar doença grave antes de tratar.",
+      "refs": [
+       {
+        "sourceId": "lombalgia-diretriz",
+        "pageStart": 6,
+        "pageEnd": 6
+       },
+       {
+        "sourceId": "lombalgia-diretriz",
+        "pageStart": 23,
+        "pageEnd": 23
+       }
+      ]
+     },
+     {
+      "text": "Manter a pessoa ativa.",
+      "refs": [
+       {
+        "sourceId": "lombalgia-diretriz",
+        "pageStart": 22,
+        "pageEnd": 22
+       },
+       {
+        "sourceId": "lombalgia-comparacao",
+        "pageStart": 8,
+        "pageEnd": 8
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Orientação para continuar ativo",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Seguir com as atividades que der e evitar o repouso na cama.",
+        "refs": [
+         {
+          "sourceId": "lombalgia-diretriz",
+          "pageStart": 22,
+          "pageEnd": 22
+         },
+         {
+          "sourceId": "lombalgia-comparacao",
+          "pageStart": 8,
+          "pageEnd": 8
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "note": "Na dor aguda, 9 de 13 diretrizes o recomendam.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-comparacao",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      }
+     },
+     {
+      "name": "Exercício",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "No quadro da diretriz dos EUA, o programa orientado começa na 4ª semana. Em outra revisão, 9 de 13 diretrizes já o recomendam na dor aguda.",
+        "refs": [
+         {
+          "sourceId": "lombalgia-diretriz",
+          "pageStart": 22,
+          "pageEnd": 22
+         },
+         {
+          "sourceId": "lombalgia-comparacao",
+          "pageStart": 5,
+          "pageEnd": 5
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "CONFLITANTE",
+       "note": "As diretrizes não concordam sobre o exercício nessa fase.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 22,
+         "pageEnd": 22
+        },
+        {
+         "sourceId": "lombalgia-comparacao",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--multifidus-lumborum-muscle"
+      ]
+     }
+    ],
+    "advance": [
+     {
+      "text": "Passou de 4 semanas e ainda dói: some o tratamento da próxima fase.",
+      "refs": [
+       {
+        "sourceId": "lombalgia-diretriz",
+        "pageStart": 22,
+        "pageEnd": 22
+       }
+      ]
+     },
+     {
+      "text": "Não melhorou nada em 1 mês: procure de novo sinais de alerta.",
+      "refs": [
+       {
+        "sourceId": "lombalgia-diretriz",
+        "pageStart": 6,
+        "pageEnd": 6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Da 4ª à 12ª semana (dor subaguda)",
+    "goals": [
+     {
+      "text": "Diminuir a dor e voltar a fazer as coisas do dia.",
+      "refs": [
+       {
+        "sourceId": "lombalgia-diretriz",
+        "pageStart": 38,
+        "pageEnd": 38
+       },
+       {
+        "sourceId": "lombalgia-diretriz",
+        "pageStart": 39,
+        "pageEnd": 39
+       }
+      ]
+     },
+     {
+      "text": "Achar medo e preocupação que atrapalham a melhora.",
+      "refs": [
+       {
+        "sourceId": "lombalgia-diretriz",
+        "pageStart": 30,
+        "pageEnd": 30
+       },
+       {
+        "sourceId": "lombalgia-diretriz",
+        "pageStart": 31,
+        "pageEnd": 31
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Programa de exercício orientado",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Pode ser aeróbico, na água, de mobilidade, controle motor, Pilates, força, caminhada ou tai chi. Nenhum se mostrou melhor que os outros.",
+        "refs": [
+         {
+          "sourceId": "lombalgia-diretriz",
+          "pageStart": 38,
+          "pageEnd": 38
+         },
+         {
+          "sourceId": "lombalgia-diretriz",
+          "pageStart": 39,
+          "pageEnd": 39
+         }
+        ]
+       },
+       {
+        "kind": "PROGRESSAO",
+        "text": "Organizado e aumentando aos poucos. A diretriz não diz séries, repetições nem quantas vezes por semana.",
+        "refs": [
+         {
+          "sourceId": "lombalgia-diretriz",
+          "pageStart": 38,
+          "pageEnd": 38
+         },
+         {
+          "sourceId": "lombalgia-diretriz",
+          "pageStart": 39,
+          "pageEnd": 39
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "BAIXA",
+       "grade": "recomendação fraca a favor",
+       "note": "O efeito vai de pequeno a moderado.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 38,
+         "pageEnd": 38
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 39,
+         "pageEnd": 39
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 40,
+         "pageEnd": 40
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--multifidus-lumborum-muscle",
+       "muscles--gluteo-maximo"
+      ]
+     },
+     {
+      "name": "Triagem de fatores psicológicos e sociais",
+      "parameters": [
+       {
+        "kind": "EQUIPAMENTO",
+        "text": "Questionário como o STarT Back ou o de Örebro.",
+        "refs": [
+         {
+          "sourceId": "lombalgia-diretriz",
+          "pageStart": 30,
+          "pageEnd": 30
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "BAIXA",
+       "grade": "recomendação fraca a favor",
+       "note": "Ajuda a planejar. Prevê melhor a falta ao trabalho do que a dor.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 30,
+         "pageEnd": 30
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 31,
+         "pageEnd": 31
+        }
+       ]
+      }
+     }
+    ],
+    "advance": [
+     {
+      "text": "Passou de 12 semanas: some os recursos da dor crônica.",
+      "refs": [
+       {
+        "sourceId": "lombalgia-diretriz",
+        "pageStart": 5,
+        "pageEnd": 5
+       },
+       {
+        "sourceId": "lombalgia-diretriz",
+        "pageStart": 23,
+        "pageEnd": 23
+       },
+       {
+        "sourceId": "lombalgia-diretriz",
+        "pageStart": 24,
+        "pageEnd": 24
+       },
+       {
+        "sourceId": "lombalgia-diretriz",
+        "pageStart": 25,
+        "pageEnd": 25
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Mais de 12 semanas (dor crônica)",
+    "goals": [
+     {
+      "text": "Melhorar a função e a qualidade de vida, mesmo com alguma dor.",
+      "refs": [
+       {
+        "sourceId": "lombalgia-diretriz",
+        "pageStart": 38,
+        "pageEnd": 38
+       },
+       {
+        "sourceId": "lombalgia-diretriz",
+        "pageStart": 39,
+        "pageEnd": 39
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Seguir o programa de exercício",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "O exercício que a pessoa gosta e consegue manter.",
+        "refs": [
+         {
+          "sourceId": "lombalgia-diretriz",
+          "pageStart": 39,
+          "pageEnd": 39
+         },
+         {
+          "sourceId": "lombalgia-diretriz",
+          "pageStart": 40,
+          "pageEnd": 40
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "BAIXA",
+       "grade": "recomendação fraca a favor",
+       "note": "13 de 14 diretrizes o recomendam na dor crônica.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 23,
+         "pageEnd": 23
+        },
+        {
+         "sourceId": "lombalgia-comparacao",
+         "pageStart": 6,
+         "pageEnd": 6
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--multifidus-lumborum-muscle",
+       "muscles--gluteo-maximo"
+      ]
+     },
+     {
+      "name": "Mobilização ou manipulação da coluna",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Junto com o plano, se a pessoa quiser. A melhora é modesta.",
+        "refs": [
+         {
+          "sourceId": "lombalgia-diretriz",
+          "pageStart": 40,
+          "pageEnd": 40
+         },
+         {
+          "sourceId": "lombalgia-diretriz",
+          "pageStart": 41,
+          "pageEnd": 41
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "BAIXA",
+       "grade": "recomendação fraca a favor",
+       "note": "Só na dor crônica. Na aguda, falta prova a favor ou contra.",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 40,
+         "pageEnd": 40
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 41,
+         "pageEnd": 41
+        }
+       ]
+      }
+     },
+     {
+      "name": "Terapia cognitivo-comportamental",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Com profissional treinado. Pode vir junto com o exercício.",
+        "refs": [
+         {
+          "sourceId": "lombalgia-diretriz",
+          "pageStart": 38,
+          "pageEnd": 38
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "BAIXA",
+       "grade": "recomendação fraca a favor",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 23,
+         "pageEnd": 23
+        },
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 38,
+         "pageEnd": 38
+        }
+       ]
+      }
+     },
+     {
+      "name": "Programa com vários profissionais",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Uma parte física e pelo menos outra: psicológica, social ou do trabalho.",
+        "refs": [
+         {
+          "sourceId": "lombalgia-diretriz",
+          "pageStart": 25,
+          "pageEnd": 25
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "grade": "recomendação fraca a favor",
+       "refs": [
+        {
+         "sourceId": "lombalgia-diretriz",
+         "pageStart": 25,
+         "pageEnd": 25
+        }
+       ]
+      }
+     }
+    ],
+    "advanceMissing": true
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "lombar-primeiro-passo",
+   "lombar-ficar-na-cama",
+   "lombar-melhor-exercicio",
+   "lombar-tratamento-da-cronica"
+  ],
+  "diagramIds": [
+   "lombalgia-linha"
+  ]
+ }
+}

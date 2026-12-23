@@ -1,0 +1,1290 @@
+[
+ {
+  "id": "lombar-onde-fica",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que se chama de dor lombar?",
+  "choices": [
+   {
+    "text": "Dor entre as escápulas",
+    "correct": false,
+    "explanation": "Essa é a região torácica."
+   },
+   {
+    "text": "Dor entre as últimas costelas e as nádegas",
+    "correct": true,
+    "explanation": "Conta também a tensão e a rigidez nessa faixa."
+   },
+   {
+    "text": "Qualquer dor nas costas",
+    "correct": false,
+    "explanation": "A lombar é só a parte de baixo."
+   },
+   {
+    "text": "Só a dor que desce pela perna",
+    "correct": false,
+    "explanation": "A dor na perna pode ou não vir junto."
+   }
+  ],
+  "explanation": "Pode vir com ou sem dor na perna.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "lombar-tempo-da-dor",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada tipo de dor lombar ao tempo, pela diretriz dos EUA.",
+  "pairs": [
+   {
+    "left": "Aguda",
+    "right": "Menos de 4 semanas"
+   },
+   {
+    "left": "Subaguda",
+    "right": "De 4 a 12 semanas"
+   },
+   {
+    "left": "Crônica",
+    "right": "Mais de 12 semanas"
+   }
+  ],
+  "explanation": "As diretrizes não concordam em tudo: muitas chamam de aguda a dor de até 6 semanas. Todas chamam de crônica a que passa de 12.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 5
+   },
+   {
+    "source": "lombalgia-comparacao",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "lombar-inespecifica",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Na maioria das dores lombares, dá para apontar exatamente a estrutura que dói.",
+  "statementTrue": false,
+  "explanation": "Em até 85% dos casos ela é inespecífica: não se consegue dizer com certeza de onde vem. Isso não quer dizer que a dor não exista.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "lombar-primeiro-passo",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na avaliação da dor lombar, o que vem primeiro?",
+  "choices": [
+   {
+    "text": "Pedir ressonância",
+    "correct": false,
+    "explanation": "Imagem só com sinal de alerta ou déficit neurológico sério."
+   },
+   {
+    "text": "Escolher o exercício",
+    "correct": false,
+    "explanation": "Isso vem depois de afastar doença grave."
+   },
+   {
+    "text": "Medir a flexão da coluna",
+    "correct": false,
+    "explanation": "Ajuda, mas não é o primeiro passo."
+   },
+   {
+    "text": "Procurar sinais de alerta e déficit neurológico na história e no exame",
+    "correct": true,
+    "explanation": "É o que separa quem precisa de encaminhamento."
+   }
+  ],
+  "explanation": "É uma recomendação forte da diretriz.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 6
+   },
+   {
+    "source": "lombalgia-diretriz",
+    "page": 23
+   }
+  ]
+ },
+ {
+  "id": "lombar-imagem-na-dor-aguda",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Dor lombar há uma semana, sem sinal de alerta nem déficit neurológico. Pedir imagem?",
+  "choices": [
+   {
+    "text": "Não",
+    "correct": true,
+    "explanation": "O exame não muda o cuidado nesse caso."
+   },
+   {
+    "text": "Sim, radiografia",
+    "correct": false,
+    "explanation": "Não se pede de rotina."
+   },
+   {
+    "text": "Sim, ressonância",
+    "correct": false,
+    "explanation": "Não se pede de rotina."
+   },
+   {
+    "text": "Sim, se a dor for forte",
+    "correct": false,
+    "explanation": "A força da dor, sozinha, não é sinal de alerta."
+   }
+  ],
+  "explanation": "É uma recomendação forte contra o exame de rotina.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 23
+   }
+  ]
+ },
+ {
+  "id": "lombar-quando-pedir-imagem",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Na dor lombar, o que justifica pedir imagem ou exame de laboratório?",
+  "choices": [
+   {
+    "text": "Fraqueza na perna que está piorando",
+    "correct": true,
+    "explanation": "É déficit neurológico que progride."
+   },
+   {
+    "text": "Suspeita de fratura",
+    "correct": true,
+    "explanation": "Por exemplo, trauma recente com osteoporose."
+   },
+   {
+    "text": "Febre em quem usa droga na veia",
+    "correct": true,
+    "explanation": "Faz pensar em infecção."
+   },
+   {
+    "text": "Dor ao ficar muito tempo sentado",
+    "correct": false,
+    "explanation": "É comum na dor lombar sem doença grave."
+   }
+  ],
+  "explanation": "O exame certo depende da suspeita.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 6
+   },
+   {
+    "source": "lombalgia-diretriz",
+    "page": 23
+   }
+  ]
+ },
+ {
+  "id": "lombar-causas-graves-sao-raras",
+  "type": "ESCOLHA_UNICA",
+  "stem": "De cada 100 pessoas com dor lombar, quantas têm câncer como causa?",
+  "choices": [
+   {
+    "text": "Cerca de 10",
+    "correct": false,
+    "explanation": "É muito mais raro que isso."
+   },
+   {
+    "text": "Cerca de 25",
+    "correct": false,
+    "explanation": "É muito mais raro que isso."
+   },
+   {
+    "text": "Menos de 1",
+    "correct": true,
+    "explanation": "São 0,7%. Por isso os sinais servem para achar os poucos casos."
+   },
+   {
+    "text": "Cerca de 50",
+    "correct": false,
+    "explanation": "É muito mais raro que isso."
+   }
+  ],
+  "explanation": "A infecção é ainda mais rara: 0,01%. A fratura por compressão chega a 4%.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 26
+   }
+  ]
+ },
+ {
+  "id": "lombar-dor-inflamatoria",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Dor lombar em pessoa jovem, pior de manhã, que melhora com exercício e acorda no fim da noite. O que pensar?",
+  "choices": [
+   {
+    "text": "Hérnia de disco",
+    "correct": false,
+    "explanation": "Ela costuma dar dor que desce pela perna."
+   },
+   {
+    "text": "Dor lombar inflamatória",
+    "correct": true,
+    "explanation": "O exame indicado é a radiografia da pelve e das sacroilíacas."
+   },
+   {
+    "text": "Estenose do canal",
+    "correct": false,
+    "explanation": "Ela aparece mais no idoso e piora ao andar."
+   },
+   {
+    "text": "Fratura por osteoporose",
+    "correct": false,
+    "explanation": "Ela pede idade avançada, trauma ou corticoide."
+   }
+  ],
+  "explanation": "A dor também pode alternar de uma nádega para a outra.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 20
+   }
+  ]
+ },
+ {
+  "id": "lombar-estenose",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Pessoa idosa com dor lombar, dor e formigamento nas pernas ao andar. O que pensar?",
+  "choices": [
+   {
+    "text": "Estenose do canal vertebral",
+    "correct": true,
+    "explanation": "O canal fica estreito e aperta os nervos."
+   },
+   {
+    "text": "Infecção",
+    "correct": false,
+    "explanation": "Ela traz febre ou defesa baixa."
+   },
+   {
+    "text": "Dor lombar inflamatória",
+    "correct": false,
+    "explanation": "Ela é de gente mais nova e melhora com exercício."
+   },
+   {
+    "text": "Escoliose",
+    "correct": false,
+    "explanation": "Não é esse o quadro."
+   }
+  ],
+  "explanation": "A dor nas pernas ao andar, quando vem dos nervos, chama-se claudicação neurogênica.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 20
+   }
+  ]
+ },
+ {
+  "id": "lombar-hernia-quando-ressonancia",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na suspeita de hérnia de disco, quando a ressonância entra?",
+  "choices": [
+   {
+    "text": "No primeiro dia",
+    "correct": false,
+    "explanation": "Sem déficit que piora, dá para esperar."
+   },
+   {
+    "text": "Nunca",
+    "correct": false,
+    "explanation": "Ela tem indicação em alguns casos."
+   },
+   {
+    "text": "Só se a pessoa pedir",
+    "correct": false,
+    "explanation": "A indicação vem do quadro."
+   },
+   {
+    "text": "Com déficit neurológico sério ou que piora, ou sintomas por mais de um mês",
+    "correct": true,
+    "explanation": "São os dois critérios do quadro da diretriz."
+   }
+  ],
+  "explanation": "Antes disso, a maioria dos quadros não precisa de imagem.",
+  "conceptId": "joints--intervertebral-disc-l4-l5",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 20
+   }
+  ]
+ },
+ {
+  "id": "lombar-ficar-na-cama",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Na dor lombar aguda, o melhor é ficar de cama até passar.",
+  "statementTrue": false,
+  "explanation": "As diretrizes do mundo todo pedem para se manter ativo e evitar o repouso na cama.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 22
+   },
+   {
+    "source": "lombalgia-comparacao",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "lombar-melhor-exercicio",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Que exercício é melhor para a dor lombar crônica?",
+  "choices": [
+   {
+    "text": "Pilates",
+    "correct": false,
+    "explanation": "É uma opção entre várias."
+   },
+   {
+    "text": "Musculação",
+    "correct": false,
+    "explanation": "É uma opção entre várias."
+   },
+   {
+    "text": "Nenhum provou ser o melhor",
+    "correct": true,
+    "explanation": "A diretriz sugere um programa estruturado, com orientação de profissional."
+   },
+   {
+    "text": "Só alongamento",
+    "correct": false,
+    "explanation": "A lista da diretriz é bem maior."
+   }
+  ],
+  "explanation": "Pode ser caminhada, água, Pilates, força, controle motor ou tai chi.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 23
+   },
+   {
+    "source": "lombalgia-diretriz",
+    "page": 39
+   },
+   {
+    "source": "lombalgia-comparacao",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "lombar-tratamento-da-cronica",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que a diretriz dos EUA sugere para a dor lombar crônica?",
+  "choices": [
+   {
+    "text": "Exercício estruturado",
+    "correct": true,
+    "explanation": "Com orientação de profissional."
+   },
+   {
+    "text": "Terapia cognitivo-comportamental",
+    "correct": true,
+    "explanation": "Trabalha pensamentos e hábitos ligados à dor."
+   },
+   {
+    "text": "Mobilização ou manipulação da coluna",
+    "correct": true,
+    "explanation": "Só na dor crônica. Na aguda, falta prova."
+   },
+   {
+    "text": "Opioide",
+    "correct": false,
+    "explanation": "A diretriz sugere não usar."
+   }
+  ],
+  "explanation": "São recomendações fracas a favor: converse com a pessoa e escolham juntos.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 22
+   },
+   {
+    "source": "lombalgia-diretriz",
+    "page": 23
+   },
+   {
+    "source": "lombalgia-diretriz",
+    "page": 24
+   },
+   {
+    "source": "lombalgia-diretriz",
+    "page": 25
+   }
+  ]
+ },
+ {
+  "id": "lombar-equipe",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na dor lombar crônica, como deve ser um programa com vários profissionais?",
+  "choices": [
+   {
+    "text": "Só com cirurgião e radiologista",
+    "correct": false,
+    "explanation": "O programa não é cirúrgico."
+   },
+   {
+    "text": "Com pelo menos uma parte física e outra psicológica, social ou do trabalho",
+    "correct": true,
+    "explanation": "É a ideia do cuidado biopsicossocial."
+   },
+   {
+    "text": "Só com exercício em grupo",
+    "correct": false,
+    "explanation": "Falta a outra parte."
+   },
+   {
+    "text": "Só com remédio",
+    "correct": false,
+    "explanation": "O remédio não substitui as outras partes."
+   }
+  ],
+  "explanation": "Os profissionais precisam trabalhar juntos, e não cada um por si.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 25
+   }
+  ]
+ },
+ {
+  "id": "lombar-fatores-psicossociais",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Por que a diretriz sugere usar questionários como o STarT Back na dor lombar?",
+  "choices": [
+   {
+    "text": "Para achar fatores psicológicos e sociais que atrapalham",
+    "correct": true,
+    "explanation": "Medo e preocupação contam."
+   },
+   {
+    "text": "Para escolher melhor o plano",
+    "correct": true,
+    "explanation": "Quem tem mais risco precisa de mais apoio."
+   },
+   {
+    "text": "Para descobrir hérnia",
+    "correct": false,
+    "explanation": "Eles não mostram lesão."
+   },
+   {
+    "text": "Para medir a amplitude",
+    "correct": false,
+    "explanation": "Isso se mede com aparelho."
+   }
+  ],
+  "explanation": "Eles não dão diagnóstico. Eles ajudam a planejar.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 23
+   },
+   {
+    "source": "lombalgia-diretriz",
+    "page": 30
+   },
+   {
+    "source": "lombalgia-diretriz",
+    "page": 31
+   }
+  ]
+ },
+ {
+  "id": "lombar-testes-de-faceta",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Há testes de exame físico bem provados para dizer que a dor vem da faceta ou da sacroilíaca.",
+  "statementTrue": false,
+  "explanation": "A diretriz diz que falta prova a favor ou contra. Use os testes com cuidado ao dar um nome à dor.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 23
+   }
+  ]
+ },
+ {
+  "id": "lombar-tens-e-ultrassom",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "A diretriz dos EUA recomenda TENS, laser e ultrassom para a dor lombar.",
+  "statementTrue": false,
+  "explanation": "Ela diz que falta prova a favor ou contra. A tração da lombar está na mesma situação.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 24
+   }
+  ]
+ },
+ {
+  "id": "lombar-educacao-em-dor-na-lombar",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "A diretriz dos EUA de 2022 recomenda a educação em neurociência da dor na dor lombar.",
+  "statementTrue": false,
+  "explanation": "Ela diz que falta prova a favor ou contra. Uma revisão de 2023 viu benefício quando junta com exercício. As duas coisas podem ser verdade: ainda faltam estudos.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 23
+   },
+   {
+    "source": "educacao-em-dor",
+    "page": 43
+   }
+  ]
+ },
+ {
+  "id": "lombar-o-que-as-diretrizes-tem-em-comum",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Uma revisão comparou 22 diretrizes de dor lombar. O que quase todas pedem na dor crônica?",
+  "choices": [
+   {
+    "text": "Exercício",
+    "correct": true,
+    "explanation": "É o ponto em que quase todas concordam."
+   },
+   {
+    "text": "Cinta",
+    "correct": false,
+    "explanation": "Poucas falam nela."
+   },
+   {
+    "text": "Repouso",
+    "correct": false,
+    "explanation": "Elas pedem para evitar o repouso."
+   },
+   {
+    "text": "Cirurgia",
+    "correct": false,
+    "explanation": "Ela não é a base do tratamento."
+   }
+  ],
+  "explanation": "Das 14 que tratam da dor crônica, 13 recomendam exercício.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "lombalgia-comparacao",
+    "page": 6
+   },
+   {
+    "source": "lombalgia-comparacao",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "id": "lombar-ordem-do-cuidado",
+  "type": "ORDENACAO",
+  "stem": "Ordene o raciocínio diante de uma dor lombar.",
+  "choices": [
+   {
+    "text": "Procurar sinal de alerta e déficit neurológico",
+    "correct": false
+   },
+   {
+    "text": "Pensar em causas como hérnia, estenose e dor inflamatória",
+    "correct": false
+   },
+   {
+    "text": "Ver há quanto tempo dói",
+    "correct": false
+   },
+   {
+    "text": "Orientar a se manter ativo e escolher o exercício",
+    "correct": false
+   }
+  ],
+  "explanation": "A primeira etapa vem antes porque deixar passar uma doença grave causa muito dano.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 19
+   },
+   {
+    "source": "lombalgia-diretriz",
+    "page": 20
+   },
+   {
+    "source": "lombalgia-diretriz",
+    "page": 22
+   },
+   {
+    "source": "lombalgia-diretriz",
+    "page": 23
+   },
+   {
+    "source": "lombalgia-diretriz",
+    "page": 28
+   }
+  ]
+ },
+ {
+  "id": "lombar-dor-lombar-na-gravidez",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "A dor lombar é comum na gravidez e costuma passar depois do parto.",
+  "statementTrue": true,
+  "explanation": "Mais de dois terços das grávidas têm. Se durar demais depois do parto ou houver sinal de alerta, precisa de avaliação.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "lombar-um-mes-sem-melhora",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A dor lombar não melhorou nada depois de um mês. O que fazer?",
+  "choices": [
+   {
+    "text": "Repetir o mesmo plano por mais um ano",
+    "correct": false,
+    "explanation": "É preciso rever antes."
+   },
+   {
+    "text": "Dizer que é psicológico",
+    "correct": false,
+    "explanation": "Isso não ajuda e pode atrasar um diagnóstico."
+   },
+   {
+    "text": "Rever a história e o exame à procura de sinais de alerta",
+    "correct": true,
+    "explanation": "E encaminhar se houver algum."
+   },
+   {
+    "text": "Trocar de colchão",
+    "correct": false,
+    "explanation": "A diretriz não fala disso."
+   }
+  ],
+  "explanation": "Falta de melhora em um mês é um dos sinais que fazem pensar em câncer. Sozinha, ela pede rever o caso, e não pânico.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 6
+   },
+   {
+    "source": "lombalgia-diretriz",
+    "page": 23
+   }
+  ]
+ },
+ {
+  "id": "lombar-laudo-com-desgaste",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Se a imagem da lombar mostra desgaste, ele explica a dor.",
+  "statementTrue": false,
+  "explanation": "O desgaste na imagem tem pouca relação com o sintoma. Achar uma alteração não prova que ela é a causa.",
+  "taxonomyId": "tronco--coluna-vertebral",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "lombalgia-diretriz",
+    "page": 105
+   }
+  ]
+ },
+ {
+  "id": "cervical-dor-cervical-cronica",
+  "type": "ESCOLHA_UNICA",
+  "stem": "A partir de quando a dor cervical é chamada de crônica?",
+  "choices": [
+   {
+    "text": "Uma semana",
+    "correct": false,
+    "explanation": "É dor recente."
+   },
+   {
+    "text": "Um mês",
+    "correct": false,
+    "explanation": "Algumas diretrizes ainda chamam de aguda."
+   },
+   {
+    "text": "Três meses",
+    "correct": true,
+    "explanation": "É o corte de todas elas."
+   },
+   {
+    "text": "Um ano",
+    "correct": false,
+    "explanation": "O corte vem bem antes."
+   }
+  ],
+  "explanation": "Nesse ponto todas as diretrizes que falam de tempo concordam. Para a dor aguda, cada uma usa um corte.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "cervicalgia-diretrizes",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "cervical-quem-demora-a-melhorar",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que faz a dor cervical ter mais chance de demorar a passar?",
+  "choices": [
+   {
+    "text": "Já ter tido dor no pescoço",
+    "correct": true,
+    "explanation": "É um dos fatores mais citados."
+   },
+   {
+    "text": "Medo de se mover",
+    "correct": true,
+    "explanation": "É um dos fatores psicológicos citados."
+   },
+   {
+    "text": "Esperar que os outros resolvam a dor",
+    "correct": true,
+    "explanation": "É a chamada postura passiva diante da dor."
+   },
+   {
+    "text": "Usar óculos",
+    "correct": false,
+    "explanation": "Não aparece entre os fatores."
+   }
+  ],
+  "explanation": "Saber disso ajuda a dar mais apoio a quem precisa.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "cervicalgia-diretrizes",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "cervical-base-do-tratamento-cervical",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que quase todas as diretrizes indicam para a dor cervical?",
+  "choices": [
+   {
+    "text": "Colar cervical",
+    "correct": false,
+    "explanation": "A maioria é contra o colar macio."
+   },
+   {
+    "text": "Repouso por uma semana",
+    "correct": false,
+    "explanation": "Elas pedem para não passar de 3 dias."
+   },
+   {
+    "text": "Cirurgia",
+    "correct": false,
+    "explanation": "Ela fica para poucos casos."
+   },
+   {
+    "text": "Exercício ativo",
+    "correct": true,
+    "explanation": "Só uma diretriz não o citou."
+   }
+  ],
+  "explanation": "Muitas pedem para juntar exercício, terapia manual e orientação.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "cervicalgia-diretrizes",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "cervical-colar-cervical",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "A maioria das diretrizes é a favor do colar cervical macio na dor cervical.",
+  "statementTrue": false,
+  "explanation": "A maioria é contra. A orientação é se manter ativo. No chicote também não se recomenda.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "cervicalgia-diretrizes",
+    "page": 5
+   },
+   {
+    "source": "cervicalgia-diretrizes",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "cervical-tratamento-do-chicote",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na lesão em chicote, qual tratamento todas as diretrizes da revisão apoiam?",
+  "choices": [
+   {
+    "text": "Exercício ativo",
+    "correct": true,
+    "explanation": "É o ponto em que todas concordam."
+   },
+   {
+    "text": "Colar por seis semanas",
+    "correct": false,
+    "explanation": "O colar não é recomendado."
+   },
+   {
+    "text": "Cirurgia",
+    "correct": false,
+    "explanation": "Ela não é recomendada."
+   },
+   {
+    "text": "Repouso total",
+    "correct": false,
+    "explanation": "O tratamento é ativo."
+   }
+  ],
+  "explanation": "Vale para qualquer tempo de dor. Imagem de rotina não é indicada.",
+  "conceptId": "joints--anterior-longitudinal-ligament",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "cervicalgia-diretrizes",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "cervical-chicote-que-demora",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Depois de um chicote, o que sugere recuperação mais lenta?",
+  "choices": [
+   {
+    "text": "Dor muito forte logo no começo",
+    "correct": true,
+    "explanation": "É o fator mais citado."
+   },
+   {
+    "text": "Muita incapacidade relatada",
+    "correct": true,
+    "explanation": "Um questionário ajuda a medir."
+   },
+   {
+    "text": "Pensamento exagerado sobre a dor",
+    "correct": true,
+    "explanation": "É a catastrofização."
+   },
+   {
+    "text": "Ter feito exercício antes",
+    "correct": false,
+    "explanation": "Não aparece entre os fatores."
+   }
+  ],
+  "explanation": "Quase todas as diretrizes citam a dor forte no começo.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "cervicalgia-diretrizes",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "cervical-tipos-de-exercicio-cervical",
+  "type": "ASSOCIACAO",
+  "stem": "Ligue cada tipo de exercício do pescoço a um exemplo.",
+  "pairs": [
+   {
+    "left": "Controle motor",
+    "right": "Flexão craniocervical deitado, com pouco esforço"
+   },
+   {
+    "left": "Isométrico",
+    "right": "Segurar o pescoço reto contra uma faixa elástica"
+   },
+   {
+    "left": "Segmentar",
+    "right": "Flexão e extensão do pescoço contra carga"
+   },
+   {
+    "left": "Membro superior",
+    "right": "Remada e desenvolvimento com halteres"
+   }
+  ],
+  "explanation": "A revisão agrupou os exercícios pelo efeito que se quer.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-cervical-dose",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "id": "cervical-melhor-combinacao",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Na dor cervical crônica, que combinação de exercícios deu o melhor resultado a curto prazo?",
+  "choices": [
+   {
+    "text": "Só alongamento",
+    "correct": false,
+    "explanation": "Não foi a melhor."
+   },
+   {
+    "text": "Só exercício de braço",
+    "correct": false,
+    "explanation": "O resultado dele não foi constante."
+   },
+   {
+    "text": "Controle motor com exercício segmentar",
+    "correct": true,
+    "explanation": "A prova vai de baixa a moderada."
+   },
+   {
+    "text": "Corrida",
+    "correct": false,
+    "explanation": "Não foi a combinação testada."
+   }
+  ],
+  "explanation": "Um treina os músculos profundos, e o outro, os superficiais. Falta saber a melhor dose e o efeito a longo prazo.",
+  "conceptId": "muscles--esternocleidomastoideo",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-cervical-dose",
+    "page": 2
+   },
+   {
+    "source": "exercicio-cervical-dose",
+    "page": 23
+   }
+  ]
+ },
+ {
+  "id": "cervical-como-e-a-flexao-craniocervical",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Num estudo, a flexão craniocervical foi feita com 10 repetições. Quanto tempo se segurava cada uma?",
+  "choices": [
+   {
+    "text": "1 segundo",
+    "correct": false,
+    "explanation": "É rápido demais: o treino é de controle."
+   },
+   {
+    "text": "10 segundos",
+    "correct": true,
+    "explanation": "Com pouco esforço."
+   },
+   {
+    "text": "60 segundos",
+    "correct": false,
+    "explanation": "É longo demais para esse exercício."
+   },
+   {
+    "text": "Até falhar",
+    "correct": false,
+    "explanation": "O esforço é submáximo."
+   }
+  ],
+  "explanation": "Com 10 segundos de descanso entre elas, 3 vezes por semana com o fisioterapeuta e 3 vezes por dia em casa, por 10 semanas.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "exercicio-cervical-dose",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "cervical-carga-que-sobe",
+  "type": "ESCOLHA_UNICA",
+  "stem": "No exercício isométrico do pescoço, o que aliviou mais a dor em 6 semanas?",
+  "choices": [
+   {
+    "text": "Carga fixa e alta desde o começo",
+    "correct": false,
+    "explanation": "Aliviou menos."
+   },
+   {
+    "text": "Sem carga",
+    "correct": false,
+    "explanation": "O estudo usou carga."
+   },
+   {
+    "text": "Carga que diminui",
+    "correct": false,
+    "explanation": "Foi o contrário."
+   },
+   {
+    "text": "Carga que começa baixa e aumenta",
+    "correct": true,
+    "explanation": "A dor caiu mais que com a carga fixa."
+   }
+  ],
+  "explanation": "Começou com 30% da força máxima, foi a 50% e terminou em 70%. A incapacidade melhorou igual. É o resultado de um estudo só.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-cervical-dose",
+    "page": 22
+   }
+  ]
+ },
+ {
+  "id": "cervical-como-montar-o-treino",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "O que os especialistas concordam ao montar exercício para a dor cervical crônica?",
+  "choices": [
+   {
+    "text": "Ajustar para cada pessoa",
+    "correct": true,
+    "explanation": "Foi o ponto com mais acordo."
+   },
+   {
+    "text": "Manter simples",
+    "correct": true,
+    "explanation": "Quase todos concordaram."
+   },
+   {
+    "text": "Combinar com a pessoa",
+    "correct": true,
+    "explanation": "A decisão é dos dois."
+   },
+   {
+    "text": "Dar o mesmo treino para todos",
+    "correct": false,
+    "explanation": "É o contrário do que pedem."
+   }
+  ],
+  "explanation": "O melhor exercício é o que a pessoa entende, aceita e consegue fazer.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "exercicio-cervical-consenso",
+    "page": 11
+   },
+   {
+    "source": "exercicio-cervical-consenso",
+    "page": 12
+   }
+  ]
+ },
+ {
+  "id": "cervical-quando-aumentar",
+  "type": "ESCOLHA_MULTIPLA",
+  "stem": "Quando deixar mais difícil o exercício para o pescoço?",
+  "choices": [
+   {
+    "text": "Quando a pessoa já acha fácil",
+    "correct": true,
+    "explanation": "Foi o sinal com mais acordo."
+   },
+   {
+    "text": "Quando a função melhora",
+    "correct": true,
+    "explanation": "Ela consegue fazer mais no dia a dia."
+   },
+   {
+    "text": "Quando o teste de desempenho melhora",
+    "correct": true,
+    "explanation": "É uma medida objetiva."
+   },
+   {
+    "text": "Quando a dor aumenta muito",
+    "correct": false,
+    "explanation": "Aí é hora de rever, e não de aumentar."
+   }
+  ],
+  "explanation": "Os especialistas concordam com vários sinais. Não é preciso esperar todos.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-cervical-consenso",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "cervical-o-que-observar",
+  "type": "ESCOLHA_UNICA",
+  "stem": "O que observar enquanto a pessoa faz o exercício do pescoço?",
+  "choices": [
+   {
+    "text": "Só o número de repetições",
+    "correct": false,
+    "explanation": "O número sozinho não mostra a qualidade."
+   },
+   {
+    "text": "A técnica, o esforço, a dor e o cansaço",
+    "correct": true,
+    "explanation": "Eles dizem se a dose está boa."
+   },
+   {
+    "text": "Só a hora",
+    "correct": false,
+    "explanation": "O tempo não basta."
+   },
+   {
+    "text": "A cor da faixa",
+    "correct": false,
+    "explanation": "O que importa é a carga e o jeito de fazer."
+   }
+  ],
+  "explanation": "Observe também a dor e o cansaço depois.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "exercicio-cervical-consenso",
+    "page": 11
+   }
+  ]
+ },
+ {
+  "id": "cervical-efeito-longo-no-pescoco",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Já está provado que o exercício resolve a dor cervical crônica por muitos anos.",
+  "statementTrue": false,
+  "explanation": "O efeito foi visto a curto prazo. Nenhum estudo bom olhou o longo prazo.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "exercicio-cervical-dose",
+    "page": 2
+   },
+   {
+    "source": "exercicio-cervical-dose",
+    "page": 23
+   }
+  ]
+ },
+ {
+  "id": "cervical-manipulacao-e-risco",
+  "type": "ESCOLHA_UNICA",
+  "stem": "Antes de manipular o pescoço, o que é preciso procurar?",
+  "choices": [
+   {
+    "text": "Sinais de problema nas artérias do pescoço",
+    "correct": true,
+    "explanation": "É o que as diretrizes sobre isso pedem."
+   },
+   {
+    "text": "O peso da pessoa",
+    "correct": false,
+    "explanation": "Não é esse o cuidado principal."
+   },
+   {
+    "text": "A força da mão",
+    "correct": false,
+    "explanation": "Ajuda no exame, mas não é o ponto aqui."
+   },
+   {
+    "text": "Pé plano",
+    "correct": false,
+    "explanation": "Não tem relação."
+   }
+  ],
+  "explanation": "Dor de cabeça diferente de todas as que a pessoa já teve é um sinal forte.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "MEDIA",
+  "refs": [
+   {
+    "source": "cervicalgia-diretrizes",
+    "page": 8
+   },
+   {
+    "source": "cervicalgia-diretrizes",
+    "page": 9
+   }
+  ]
+ },
+ {
+  "id": "cervical-imagem-no-pescoco",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Na dor cervical recente, sem sinal de alerta, a radiografia de rotina não é indicada.",
+  "statementTrue": true,
+  "explanation": "Depois de um trauma, a Regra Canadense da Coluna Cervical ajuda a decidir.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "FACIL",
+  "refs": [
+   {
+    "source": "cervicalgia-diretrizes",
+    "page": 5
+   }
+  ]
+ },
+ {
+  "id": "cervical-cefaleia-cervicogenica",
+  "type": "VERDADEIRO_FALSO",
+  "stem": "Para a dor de cabeça que vem do pescoço, uma das diretrizes indica exercício dos flexores profundos.",
+  "statementTrue": true,
+  "explanation": "Ela indica também mobilização e manipulação. Sobre manipular, as diretrizes discordam entre si.",
+  "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+  "difficulty": "DIFICIL",
+  "refs": [
+   {
+    "source": "cervicalgia-diretrizes",
+    "page": 8
+   }
+  ]
+ }
+]
