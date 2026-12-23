@@ -1,6 +1,8 @@
 package br.com.fisiovision.content
 
 import br.com.fisiovision.IntegrationTest
+import br.com.fisiovision.content.clinical.ClinicalImporter
+import br.com.fisiovision.content.clinical.ClinicalService
 import br.com.fisiovision.content.diagrams.DiagramDraft
 import br.com.fisiovision.content.diagrams.DiagramImporter
 import br.com.fisiovision.content.diagrams.DiagramKind
@@ -38,6 +40,7 @@ class ShippedDraftsTest(
     private val questions: QuestionService,
     private val diagrams: DiagramService,
     private val quizzes: QuizService,
+    private val clinical: ClinicalService,
     private val json: JsonMapper,
     private val properties: FisioVisionProperties,
     private val db: DSLContext,
@@ -49,6 +52,7 @@ class ShippedDraftsTest(
         QuestionImporter(questions, shipped, json).run(DefaultApplicationArguments())
         DiagramImporter(diagrams, shipped, json).run(DefaultApplicationArguments())
         QuizImporter(quizzes, shipped, json).run(DefaultApplicationArguments())
+        ClinicalImporter(clinical, json, shipped).run(DefaultApplicationArguments())
     }
 
     private fun write(dir: Path, folder: String, items: List<String>) {
@@ -291,6 +295,20 @@ class ShippedDraftsTest(
                 assertThat(listed).`as`(id).doesNotHaveDuplicates().isSubsetOf(ids)
                 assertThat(quizzes.view(id)!!.questions.map { it.id }).`as`(id).isEqualTo(listed)
             }
+            val clinicalFiles = listOf(ClinicalKind.PROTOCOLO to "protocolos", ClinicalKind.CASO to "casos")
+                .flatMap { (kind, folder) -> files(content, folder).map { kind to it } }
+            assertThat(clinicalFiles.map { (_, file) -> file["id"].asString() }).doesNotHaveDuplicates()
+            assertThat(clinicalFiles).allSatisfy { (kind, file) ->
+                val id = file["id"].asString()
+                val view = clinical.view(id)
+                assertThat(view).`as`("$id não entrou").isNotNull()
+                assertThat(view!!.kind).`as`(id).isEqualTo(kind)
+                assertThat(view.open!!.problems).`as`(id).isEmpty()
+                assertThat(view.open.citations.map { it.ref.sourceId }).`as`(id).isNotEmpty().isSubsetOf(sources)
+                val written = texts(if (kind == ClinicalKind.CASO) file["case"] else file["protocol"])
+                val saved = texts(json.readTree(json.writeValueAsString(view.open.body)))
+                assertThat(saved).`as`("$id: nada foi cortado ao salvar").containsAll(written)
+            }
             // Texto acima do limite seria cortado em silêncio.
             val texts = items("questoes").flatMap { q -> q["choices"].orEmpty().toList() + q }
                 .mapNotNull { it["explanation"]?.asString() }
@@ -308,6 +326,13 @@ class ShippedDraftsTest(
             .flatMap { it["page"].asInt()..(it["to"] ?: it["page"]).asInt() }
         assertThat(labs.toSet()).isNotEmpty().isSubsetOf(1, 4, 5, 7)
     }
+
+    private fun files(content: Path, folder: String) =
+        content.resolve(folder).toFile().listFiles().orEmpty().sorted().map { json.readTree(it) }
+
+    private fun texts(node: JsonNode): List<String> =
+        listOf("text", "name", "question", "feedback", "consequence", "title", "note", "grade")
+            .flatMap { node.findValues(it) }.filter { it.isString }.map { it.asString() }
 
     private fun JsonNode?.orEmpty(): Iterable<JsonNode> = this ?: emptyList()
 

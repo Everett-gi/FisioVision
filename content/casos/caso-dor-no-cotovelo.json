@@ -1,0 +1,394 @@
+{
+ "id": "caso-dor-no-cotovelo",
+ "title": "A dor no cotovelo de quem torce pano o dia todo",
+ "summary": "Dor no lado de fora do cotovelo há dois meses, em quem trabalha com limpeza.",
+ "objective": "Confirmar a epicondilite lateral pelo exame e montar um tratamento sem prometer dose que ninguém definiu.",
+ "taxonomyId": "membros-superiores--cotovelo",
+ "case": {
+  "origin": "FICTICIO",
+  "steps": [
+   {
+    "stage": "ANAMNESE",
+    "title": "A queixa",
+    "facts": [
+     {
+      "text": "Pessoa de 45 anos, trabalha com limpeza e é destra.",
+      "invented": true
+     },
+     {
+      "text": "Dor no lado de fora do cotovelo direito há dois meses.",
+      "invented": true
+     },
+     {
+      "text": "A dor aparece ao torcer pano e ao pegar o balde.",
+      "invented": true
+     },
+     {
+      "text": "Não houve queda. Não há formigamento na mão.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que ajuda a confirmar a suspeita no exame?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Pedir radiografia para ver o tendão",
+       "rating": "INADEQUADA",
+       "feedback": "A radiografia costuma ser normal. Imagem fica para quando a história e o exame deixam dúvida.",
+       "refs": [
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 3,
+         "pageEnd": 3
+        }
+       ]
+      },
+      {
+       "text": "Palpar o epicôndilo lateral e resistir à extensão do punho com o cotovelo esticado",
+       "rating": "ADEQUADA",
+       "feedback": "A dor na origem do extensor radial curto do carpo, que piora com a extensão resistida, é o achado típico.",
+       "consequence": "Dói exatamente no ponto e desce um pouco pelo antebraço.",
+       "refs": [
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      },
+      {
+       "text": "Medir só quanto o cotovelo se move",
+       "rating": "PARCIAL",
+       "feedback": "Vale medir, mas o movimento do cotovelo costuma ser normal, mesmo em casos fortes.",
+       "consequence": "O cotovelo dobra e estica até o fim. Ainda falta testar o tendão.",
+       "refs": [
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      }
+     ]
+    },
+    "conceptIds": [
+     "muscles--extensor-radial-curto-do-carpo"
+    ]
+   },
+   {
+    "stage": "HIPOTESE",
+    "title": "O que mais poderia ser",
+    "facts": [
+     {
+      "text": "Dói ao erguer uma cadeira com a palma para baixo e ao estender o dedo médio contra a sua mão.",
+      "invented": true
+     },
+     {
+      "text": "O pescoço se move sem dor e não muda a dor do cotovelo.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "Qual é a hipótese, e o que você afastou?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Artrite do cotovelo",
+       "rating": "INADEQUADA",
+       "feedback": "Nada aqui aponta para doença da articulação: o movimento é livre, e a dor vem do tendão.",
+       "refs": [
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 2,
+         "pageEnd": 2
+        },
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 3,
+         "pageEnd": 3
+        }
+       ]
+      },
+      {
+       "text": "Epicondilite lateral. O pescoço nem precisava de exame",
+       "rating": "PARCIAL",
+       "feedback": "A hipótese está certa. Mas a dor que vem da coluna cervical pode parecer igual e precisa ser procurada.",
+       "refs": [
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 3,
+         "pageEnd": 3
+        }
+       ]
+      },
+      {
+       "text": "Epicondilite lateral. O pescoço foi afastado como causa",
+       "rating": "ADEQUADA",
+       "feedback": "Os testes puxam o tendão e reproduzem a dor. A dor vinda do pescoço é uma das causas que imitam o quadro, e por isso se examina.",
+       "refs": [
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 2,
+         "pageEnd": 2
+        },
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 3,
+         "pageEnd": 3
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "OBJETIVOS",
+    "title": "O que combinar com ela",
+    "facts": [
+     {
+      "text": "Ela não pode parar de trabalhar e quer saber quanto tempo leva.",
+      "invented": true
+     },
+     {
+      "text": "Até 80% dos casos melhoram em um ano, mesmo sem tratamento.",
+      "refs": [
+       {
+        "sourceId": "epicondilite-lateral",
+        "pageStart": 1,
+        "pageEnd": 1
+       }
+      ]
+     }
+    ],
+    "decision": {
+     "question": "Que metas fazem sentido?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Zerar a dor antes de qualquer exercício",
+       "rating": "INADEQUADA",
+       "feedback": "O exercício é parte do tratamento da dor. Esperar a dor sumir deixa o tendão mais fraco.",
+       "refs": [
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 2,
+         "pageEnd": 2
+        },
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "Controlar a dor, manter o movimento e recuperar a força da mão",
+       "rating": "ADEQUADA",
+       "feedback": "São as metas do tratamento, junto com voltar à função e evitar que piore.",
+       "refs": [
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 3,
+         "pageEnd": 3
+        }
+       ]
+      },
+      {
+       "text": "Só esperar, porque passa sozinho",
+       "rating": "PARCIAL",
+       "feedback": "Muita gente melhora assim. Mas ela precisa trabalhar, e há cuidados que aliviam desde já.",
+       "refs": [
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 1,
+         "pageEnd": 1
+        },
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "CONDUTA",
+    "title": "O tratamento",
+    "facts": [
+     {
+      "text": "Ela mostra como pega o balde: com a palma para baixo e o cotovelo esticado.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que entra no plano? Marque tudo o que couber.",
+     "multiple": true,
+     "options": [
+      {
+       "text": "Órtese de antebraço durante o trabalho",
+       "rating": "ADEQUADA",
+       "feedback": "Num estudo, a dor diminuiu de 2 a 12 semanas, e a função melhorou em 26 semanas.",
+       "refs": [
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "Exercício excêntrico dos extensores do punho, com carga que ela tolere",
+       "rating": "ADEQUADA",
+       "feedback": "Ele virou a primeira escolha. A melhor dose ainda não está definida, então ajuste pela resposta dela e registre.",
+       "refs": [
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "Pedir infiltração de corticoide logo, para resolver de vez",
+       "rating": "INADEQUADA",
+       "feedback": "Ela alivia por algumas semanas. Depois de um ano, o resultado foi pior que o da fisioterapia e o de esperar.",
+       "refs": [
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "Ensinar a pegar peso com a palma para cima",
+       "rating": "ADEQUADA",
+       "feedback": "Isso tira carga do lado de fora do cotovelo.",
+       "consequence": "Ela testa na hora e sente menos dor.",
+       "refs": [
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      }
+     ]
+    },
+    "conceptIds": [
+     "muscles--extensor-radial-curto-do-carpo"
+    ]
+   },
+   {
+    "stage": "REAVALIACAO",
+    "title": "Seis semanas depois",
+    "facts": [
+     {
+      "text": "A dor caiu de 6 para 3, numa escala de 0 a 10. Ela ainda sente ao torcer pano muito pesado.",
+      "invented": true
+     },
+     {
+      "text": "Um colega disse que ela deveria operar.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que responder?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Continuar o plano e aumentar a carga aos poucos",
+       "rating": "ADEQUADA",
+       "feedback": "Ela está melhorando. O tratamento sem cirurgia resolve a grande maioria dos casos.",
+       "refs": [
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 3,
+         "pageEnd": 3
+        },
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "Parar os exercícios até a dor zerar",
+       "rating": "INADEQUADA",
+       "feedback": "Usar pouco o tendão o deixa mais fraco e mais fácil de machucar.",
+       "refs": [
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      },
+      {
+       "text": "Operar agora",
+       "rating": "INADEQUADA",
+       "feedback": "A cirurgia é para quem segue com dor e limitação depois de um bom tratamento. É de 4% a 11% dos casos.",
+       "refs": [
+        {
+         "sourceId": "epicondilite-lateral",
+         "pageStart": 5,
+         "pageEnd": 5
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "closing": [
+   {
+    "text": "A epicondilite lateral crônica é mais desgaste do tendão do que inflamação.",
+    "refs": [
+     {
+      "sourceId": "epicondilite-lateral",
+      "pageStart": 1,
+      "pageEnd": 1
+     }
+    ]
+   },
+   {
+    "text": "O diagnóstico é pela história e pelo exame. Imagem é para dúvida.",
+    "refs": [
+     {
+      "sourceId": "epicondilite-lateral",
+      "pageStart": 2,
+      "pageEnd": 2
+     },
+     {
+      "sourceId": "epicondilite-lateral",
+      "pageStart": 3,
+      "pageEnd": 3
+     }
+    ]
+   },
+   {
+    "text": "O exercício excêntrico é a primeira escolha, mas ninguém definiu a melhor dose. Quem trata ajusta e registra.",
+    "refs": [
+     {
+      "sourceId": "epicondilite-lateral",
+      "pageStart": 4,
+      "pageEnd": 4
+     }
+    ]
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "epicondilite-tendao-mais-atingido",
+   "epicondilite-testes-do-cotovelo",
+   "epicondilite-exercicio-de-primeira-linha",
+   "epicondilite-como-pegar-peso",
+   "epicondilite-corticoide-no-cotovelo"
+  ]
+ }
+}

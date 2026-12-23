@@ -72,8 +72,8 @@ class ClinicalService(
     }
 
     /**
-     * Rascunho que vem com o app, em `content/casos`. Entra uma vez: depois pertence ao dono, que edita, publica
-     * ou joga fora. Item sem autor é o que veio daqui.
+     * Rascunho que vem com o app, em `content/casos` ou `content/protocolos`. Entra uma vez: depois pertence ao
+     * dono, que edita, publica ou joga fora. Item sem autor é o que veio daqui.
      */
     fun importDraft(id: String, kind: ClinicalKind, draft: ClinicalDraft): Boolean {
         if (db.fetchExists(i, i.ID.eq(id))) return false
