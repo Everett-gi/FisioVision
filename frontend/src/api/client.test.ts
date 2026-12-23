@@ -68,6 +68,22 @@ it('sessão que acabou não esconde o que se lê sem conta: pede de novo como vi
   expect(seen.map((r) => r.path)).toEqual(['/api/v1/regions', '/api/v1/auth/refresh', '/api/v1/regions'])
 })
 
+it('resposta trocada por outra é descartada, para não prender a conexão', async () => {
+  const dropped: string[] = []
+  const unread = (name: string, status: number) =>
+    new Response(new ReadableStream({ cancel: () => void dropped.push(name) }), { status })
+  let first = true
+  vi.stubGlobal('document', { cookie: '__Host-XSRF-TOKEN=x' })
+  vi.stubGlobal('fetch', async (input: Request | string) => {
+    if (typeof input === 'string') return unread('refresh', 401)
+    if (!first) return new Response('[]')
+    first = false
+    return unread('regions', 401)
+  })
+  expect(unwrap(await api.GET('/api/v1/regions'))).toEqual([])
+  expect(dropped).toEqual(['refresh', 'regions'])
+})
+
 it('primeira visita: um pedido busca o cookie sozinho, e os outros esperam por ele', async () => {
   const page = { cookie: '' }
   const sent: string[] = []

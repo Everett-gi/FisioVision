@@ -156,8 +156,11 @@ const session: Middleware = {
     if (!(await renew())) {
       sessionEvents.dispatchEvent(new Event('ended'))
       // A sessão acabou, mas o que se lê sem conta continua valendo: pede de novo, agora como visitante.
-      return request.method === 'GET' ? fetch(new Request(request)) : response
+      if (request.method !== 'GET') return response
+      void response.body?.cancel()
+      return fetch(new Request(request))
     }
+    void response.body?.cancel()
     const retry = new Request(request)
     const token = cookie(CSRF_COOKIE)
     if (token && retry.method !== 'GET') retry.headers.set('X-XSRF-TOKEN', decodeURIComponent(token))
