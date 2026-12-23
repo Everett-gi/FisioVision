@@ -106,6 +106,22 @@ test('sem WebGL, o índice e as fontes continuam', async ({ page }) => {
   ).toBeVisible()
 })
 
+test('3D que falha na hora de desenhar vira a figura, com aviso e sem botão morto', async ({ page }) => {
+  // O navegador diz que tem WebGL, mas recusa o do palco: visto no Safari de um Mac sem placa de vídeo.
+  await page.addInitScript(() => {
+    const real = HTMLCanvasElement.prototype.getContext as (...args: unknown[]) => RenderingContext | null
+    HTMLCanvasElement.prototype.getContext = function (this: HTMLCanvasElement, ...args: unknown[]) {
+      return String(args[0]).startsWith('webgl') && this.isConnected ? null : real.apply(this, args)
+    } as typeof HTMLCanvasElement.prototype.getContext
+  })
+  await page.goto('/laboratorio')
+  await expect(page.getByText('Este navegador não abre 3D.', { exact: false })).toBeVisible({
+    timeout: 30_000,
+  })
+  await expect(page.getByRole('toolbar', { name: 'Câmera' })).toHaveCount(0)
+  await expect(stage(page).getByText('Vista')).toBeHidden()
+})
+
 test('modelo que falha avisa e deixa tentar de novo', async ({ page }) => {
   let broken = true
   await page.route('**/*.glb', (route) => (broken ? route.abort() : route.continue()))
