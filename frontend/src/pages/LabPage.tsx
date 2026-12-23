@@ -96,8 +96,9 @@ function Lab({ catalog }: { catalog: Catalog }) {
   const stage = useRef<StageHandle>(null)
   const compass = useRef<HTMLDivElement>(null)
   const page = useRef<HTMLDivElement>(null)
-  // Há navegador que diz ter WebGL e falha na hora de desenhar: aí vale o mesmo que não ter.
-  const [supported, setSupported] = useState(hasWebGL)
+  const [supported] = useState(hasWebGL)
+  // Há navegador que diz ter WebGL e falha na hora de desenhar. Às vezes a segunda tentativa abre.
+  const [broken, setBroken] = useState(false)
   const [searching, setSearching] = useState(false)
   const [sheet, setSheet] = useState<'ferramentas' | 'indice'>()
 
@@ -134,7 +135,7 @@ function Lab({ catalog }: { catalog: Catalog }) {
   const light = prefs.quality === 'leve' || (prefs.quality === 'automatica' && auto)
   const { loaded, loading, failed, retry } = useModels(wanted, light, owners, supported && ready)
   const missing = wanted.some((model) => !model.available)
-  const live = supported && loaded.length > 0
+  const live = supported && !broken && loaded.length > 0
 
   const attached = useMemo(
     () => catalog.attachments.filter((a) => a.muscleId === selected?.id || a.boneId === selected?.id),
@@ -186,7 +187,9 @@ function Lab({ catalog }: { catalog: Catalog }) {
       ? 'O arquivo de um modelo 3D não está no servidor. O índice de estruturas continua funcionando.'
       : failed
         ? 'Um modelo 3D não baixou. O índice de estruturas continua funcionando.'
-        : undefined
+        : broken
+          ? 'O 3D não abriu. O índice de estruturas continua funcionando.'
+          : undefined
   const bothOpen = prefs.leftOpen || prefs.rightOpen
 
   return (
@@ -216,13 +219,13 @@ function Lab({ catalog }: { catalog: Catalog }) {
         <Index
           key={sheet === 'indice' ? 'aberto' : 'fechado'}
           concepts={catalog.concepts}
-          open={sheet === 'indice' || !supported}
+          open={sheet === 'indice' || !supported || broken}
         />
       </aside>
 
       <section className={css.stage} aria-label="Modelo 3D">
         {live ? (
-          <StageBoundary onFail={() => setSupported(false)}>
+          <StageBoundary onFail={() => setBroken(true)}>
             <Stage
               ref={stage}
               loaded={loaded}
@@ -307,8 +310,8 @@ function Lab({ catalog }: { catalog: Catalog }) {
         {(loading.length > 0 || problem) && (
           <div className={css.message} role="status">
             {problem ?? `Carregando: ${loading.join(', ')}…`}
-            {failed && supported && !missing && (
-              <button type="button" onClick={retry}>
+            {(failed || broken) && supported && !missing && (
+              <button type="button" onClick={failed ? retry : () => setBroken(false)}>
                 Tentar de novo
               </button>
             )}
