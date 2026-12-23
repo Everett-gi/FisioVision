@@ -1045,6 +1045,155 @@
   }
  },
  {
+  "id": "avc-diretriz",
+  "type": "DOCUMENTO",
+  "title": "VA/DoD Clinical Practice Guideline for Management of Stroke Rehabilitation",
+  "publisher": "U.S. Department of Veterans Affairs; U.S. Department of Defense",
+  "edition": "Versão 5.0",
+  "year": 2024,
+  "url": "https://www.healthquality.va.gov/guidelines/Rehab/stroke/",
+  "rights": "LICENCA_ABERTA",
+  "license": "Domínio público (governo dos EUA)",
+  "note": "Sem direito autoral pela política do VA (department.va.gov/copyright-policy); o PDF não traz a licença. A página citada é a do PDF, igual à impressa. É a diretriz dos EUA para militares e veteranos.",
+  "file": {
+   "name": "stroke2024.pdf",
+   "sha256": "ba71d99a838f2a87723bd5209b97d088340ebb1c9efa96f7334f4c80be8d9c1d",
+   "pages": 242,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "avc-diretriz-brasileira",
+  "type": "ARTIGO",
+  "title": "Brazilian Academy of Neurology practice guidelines for stroke rehabilitation: part I",
+  "authors": "Cesar Minelli; Rodrigo Bazan; Marco Túlio Araújo Pedatella; Luciana de Oliveira Neves; Roberta de Oliveira Cacho; Sheila Cristina Sayuri Abe Magalhães; Gustavo José Luvizutto; Carla Heloísa Cabral Moro; Marcos Christiano Lange; Gabriel Pinheiro Modolo; Bruna Correia Lopes; Elisandra Leites Pinheiro; Juli Thomaz de Souza; Guilherme Riccioppo Rodrigues; Soraia Ramos Cabette Fabio; Gilmar Fernandes do Prado; Karla Carlos; Juliana Junqueira Marques Teixeira; Clara Monteiro Antunes Barreira; Rodrigo de Souza Castro; Thalita Dayrell Leite Quinan; Eduardo Damasceno; Kelson James Almeida; Octávio Marques Pontes-Neto; Marina Teixeira Ramalho Pereira Dalio; Millene Rodrigues Camilo; Michelle Hyczy de Siqueira Tosin; Bianca Campos Oliveira; Beatriz Guitton Renaud Baptista de Oliveira; João José Freitas de Carvalho; Sheila Cristina Ouriques Martins",
+  "publisher": "Arquivos de Neuro-Psiquiatria, 80(6):634–652",
+  "year": 2022,
+  "doi": "10.1590/0004-282X-ANP-2021-0354",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9387194/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "A licença não está no PDF: está no registro do artigo no PMC, e a versão 4.0 está no registro do DOI, no Crossref. A página citada é a do PDF; a impressa é a do PDF mais 633. É a parte 1, sobre a fase aguda e as complicações. As doses de remédio da fonte não foram usadas.",
+  "file": {
+   "name": "PMC9387194.pdf",
+   "sha256": "152f564b1cacadc23c72dbc7cf1302f835b99d4c746205f49625f313d0413c79",
+   "pages": 19,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "avc-primeiros-dias",
+  "type": "ARTIGO",
+  "title": "A physiotherapy protocol for stroke patients in acute hospital settings: expert consensus from the Brazilian early stroke rehabilitation task force",
+  "authors": "Iara Maso; Gustavo José Luvizutto; Jéssica Mariana de Aquino Miranda; Carla Ferreira do Nascimento; Luana Aparecida Miranda Bonome; Elen Beatriz Pinto; Fabiane Maria Klitzke; Ricardo Machado Souza; Carla Heloisa Cabral Moro; Rodrigo Bazan; Pedro Antonio Pereira de Jesus; Eduardo de Melo Carvalho Rocha; Cesar Minelli; Sheila Ouriques Martins; Jussara Almeida de Oliveira Baggio",
+  "publisher": "Arquivos de Neuro-Psiquiatria, 83(4):1–18",
+  "year": 2025,
+  "doi": "10.1055/s-0045-1806924",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12020504/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa. É consenso de especialistas brasileiros. Os quadros de segurança (p. 7 a 10 e 14) são imagens: foram lidos na própria página.",
+  "file": {
+   "name": "PMC12020504.pdf",
+   "sha256": "d4d28fffec49559e9f11008f1437b62479830f2efb12fb61e22a31ccc2667aba",
+   "pages": 18,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "apos-a-uti",
+  "type": "ARTIGO",
+  "title": "Guideline on multimodal rehabilitation for patients with post-intensive care syndrome",
+  "authors": "Caroline Renner; Marie-Madlen Jeitziner; Monika Albert; Sabine Brinkmann; Karin Diserens; Imanuel Dzialowski; Maria-Dorothea Heidler; Martina Lück; Ricki Nusser-Müller-Busch; Peter S. Sandor; Andreas Schäfer; Bettina Scheffler; Claus Wallesch; Gudrun Zimmermann; Peter Nydahl",
+  "publisher": "Critical Care, 27:301",
+  "year": 2023,
+  "doi": "10.1186/s13054-023-04569-5",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10392009/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa. É a diretriz alemã e suíça de 2023.",
+  "file": {
+   "name": "PMC10392009.pdf",
+   "sha256": "b111befbc0d5b97c0ab85b58a1b08a68cd4b4015685beabc4838e411ed95d479",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "dpoc-pouco-equipamento",
+  "type": "ARTIGO",
+  "title": "Pulmonary Rehabilitation Using Minimal Equipment for People With Chronic Obstructive Pulmonary Disease: A Systematic Review and Meta-Analysis",
+  "authors": "Sonia Wing Mei Cheng; Zoe J McKeough; Renae J McNamara; Jennifer A Alison",
+  "publisher": "Physical Therapy, 103(5):pzad013",
+  "year": 2023,
+  "doi": "10.1093/ptj/pzad013",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10158642/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa. São 19 estudos, com certeza de baixa a moderada.",
+  "file": {
+   "name": "PMC10158642.pdf",
+   "sha256": "88f21a04ca0c64529bfc3e32a81c70cfb9caa4c2c63940137bf1997256b4e1e2",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "historia-da-fisioterapia",
+  "type": "ARTIGO",
+  "title": "Physiotherapy: a historical analysis of the transformation from an occupation to a profession in Brazil",
+  "authors": "Ana L. O. Oliveira; Everardo D. Nunes",
+  "publisher": "Brazilian Journal of Physical Therapy, 19(4):286–293",
+  "year": 2015,
+  "doi": "10.1590/bjpt-rbf.2014.0103",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4620977/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "A licença não está no PDF: está no registro do artigo no PMC. A página citada é a do PDF; a impressa é a do PDF mais 285. O estudo olha principalmente o estado de São Paulo.",
+  "file": {
+   "name": "PMC4620977.pdf",
+   "sha256": "23d2330e4648d1ac6ec04d40d7d3a9d21f043a1ec74329e6ac6a491ad11b5158",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "decreto-lei-938",
+  "type": "SITE",
+  "title": "Decreto-Lei nº 938, de 13 de outubro de 1969",
+  "publisher": "Presidência da República, Casa Civil",
+  "edition": "Profissões de fisioterapeuta e terapeuta ocupacional",
+  "year": 1969,
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del0938.htm",
+  "rights": "LICENCA_ABERTA",
+  "license": "Domínio público (texto de lei)",
+  "note": "Texto oficial no site do Planalto, lido em 22/12/2026. Lei não tem direito autoral: Lei 9.610/1998, art. 8º, IV. O número citado é o do artigo: item 3 é o art. 3º."
+ },
+ {
+  "id": "lei-6316",
+  "type": "SITE",
+  "title": "Lei nº 6.316, de 17 de dezembro de 1975",
+  "publisher": "Presidência da República, Casa Civil",
+  "edition": "Conselho Federal e Conselhos Regionais",
+  "year": 1975,
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/1970-1979/l6316.htm",
+  "rights": "LICENCA_ABERTA",
+  "license": "Domínio público (texto de lei)",
+  "note": "Texto oficial no site do Planalto, lido em 22/12/2026. Lei não tem direito autoral: Lei 9.610/1998, art. 8º, IV. O número citado é o do artigo: item 3 é o art. 3º. Os §§ 8º e 10 do art. 17 foram revogados pela Lei 9.098/1995 e não foram usados."
+ },
+ {
+  "id": "lei-8856",
+  "type": "SITE",
+  "title": "Lei nº 8.856, de 1º de março de 1994",
+  "publisher": "Presidência da República, Casa Civil",
+  "edition": "Jornada de trabalho",
+  "year": 1994,
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8856.htm",
+  "rights": "LICENCA_ABERTA",
+  "license": "Domínio público (texto de lei)",
+  "note": "Texto oficial no site do Planalto, lido em 22/12/2026. Lei não tem direito autoral: Lei 9.610/1998, art. 8º, IV. O número citado é o do artigo: item 3 é o art. 3º."
+ },
+ {
   "id": "atlas-anatomico-modelos",
   "type": "MODELO_3D",
   "title": "Atlas Anatômico Humano: modelos 3D",

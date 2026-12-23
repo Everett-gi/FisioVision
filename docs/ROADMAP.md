@@ -47,7 +47,7 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Pendências
 
-- **Lote 9 do conteúdo** (fase 10), na ordem do [mapa aprovado](MAPA_DO_CONTEUDO.md). Os lotes [1](conferencia/lote-1.md), [2](conferencia/lote-2.md) e [3](conferencia/lote-3.md) estão no ar, por ordem do dono. Os lotes [4](conferencia/lote-4.md), [5](conferencia/lote-5.md), [6](conferencia/lote-6.md), [7](conferencia/lote-7.md) e [8](conferencia/lote-8.md) esperam a conferência e a ordem dele para publicar.
+- **Conferir e publicar os lotes 4 a 9** (fase 10). O conteúdo do [mapa aprovado](MAPA_DO_CONTEUDO.md) está todo escrito. Os lotes [1](conferencia/lote-1.md), [2](conferencia/lote-2.md) e [3](conferencia/lote-3.md) estão no ar, por ordem do dono. Os lotes [4](conferencia/lote-4.md), [5](conferencia/lote-5.md), [6](conferencia/lote-6.md), [7](conferencia/lote-7.md), [8](conferencia/lote-8.md) e [9](conferencia/lote-9.md) esperam a conferência e a ordem dele para publicar.
 - **Importador** (fase 10) de vídeos, com `ShippedDrafts`, como os outros. Só faz sentido quando houver um vídeo com licença confirmada.
 - **Limpar o banco no ar** (fase 10): o dono atualiza e apaga as fontes fechadas pela tela ([passos](COMPUTADOR.md)).
 - **Trocar o nome visível** de FisioVision para fisionation (fase 11).
@@ -55,6 +55,18 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 22/12/2026, fase 10, lote 9: idoso, neurologia, respiratória e profissão
+
+Entrou: 65 questões, 3 casos fictícios (queda no idoso, AVC no hospital e DPOC), 3 protocolos (Otago, AVC nos primeiros dias e DPOC com pouco equipamento), 2 mapas (AVC e depois da UTI), a linha do tempo da profissão no Brasil e o segundo simulado geral, com 50 questões dos lotes 6 a 9. São 9 fontes novas, todas do [mapa aprovado](MAPA_DO_CONTEUDO.md); os endereços oficiais de duas leis foram achados agora. Tudo é rascunho até o dono publicar. O que conferir está em [conferencia/lote-9.md](conferencia/lote-9.md).
+
+Com ele, os nove lotes do mapa estão escritos. Falta o dono conferir e publicar.
+
+O protocolo do AVC tem limites de pressão e batimento tirados de quadros em imagem: é o que mais pede conferência. A síndrome pós-UTI ficou sem protocolo, porque a diretriz não dá dose.
+
+Verificado: o teste que importa todo o `content/`; cada número procurado na página citada, e os dos quadros em imagem lidos na página; e, num banco temporário, a revisão e a publicação de tudo, os 2 mapas sem rótulo cortado nem sobreposto, os 3 protocolos, a linha do tempo, o simulado e os 3 casos feitos do começo ao fim em tamanho de celular.
+
+Não verificado: aparelho de verdade, Safari e Firefox. A conferência do dono ainda falta.
 
 ### 22/12/2026, fase 10, lote 8: coluna na clínica
 

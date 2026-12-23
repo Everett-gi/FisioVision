@@ -1,0 +1,327 @@
+{
+ "id": "quedas-otago",
+ "title": "Idoso com risco de queda: programa Otago",
+ "summary": "Força, equilíbrio e caminhada em casa, três vezes por semana.",
+ "objective": "Conhecer as partes, o tempo e a frequência do programa Otago e saber como acompanhar.",
+ "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+ "protocol": {
+  "guidelineId": "programa-otago",
+  "condition": {
+   "text": "Pessoa de 60 anos ou mais com risco de queda.",
+   "refs": [
+    {
+     "sourceId": "programa-otago",
+     "pageStart": 2,
+     "pageEnd": 2
+    }
+   ]
+  },
+  "criteria": [],
+  "evidence": {
+   "level": "ALTA",
+   "note": "É a certeza de que o exercício diminui as quedas do idoso. O Otago foi um dos programas estudados. A revisão só dele não classifica a certeza.",
+   "refs": [
+    {
+     "sourceId": "exercicio-e-quedas",
+     "pageStart": 11,
+     "pageEnd": 11
+    },
+    {
+     "sourceId": "exercicio-e-quedas",
+     "pageStart": 13,
+     "pageEnd": 13
+    },
+    {
+     "sourceId": "exercicio-e-quedas",
+     "pageStart": 15,
+     "pageEnd": 15
+    }
+   ]
+  },
+  "contraindicationsMissing": true,
+  "precautions": [
+   {
+    "text": "Quem não sustenta o próprio peso em pé começa por força e equilíbrio, e só depois caminha.",
+    "refs": [
+     {
+      "sourceId": "exercicio-no-idoso",
+      "pageStart": 7,
+      "pageEnd": 7
+     }
+    ]
+   },
+   {
+    "text": "O fisioterapeuta acompanha por telefone e por visitas, e ajusta o programa.",
+    "refs": [
+     {
+      "sourceId": "programa-otago",
+      "pageStart": 3,
+      "pageEnd": 3
+     }
+    ]
+   },
+   {
+    "text": "O exercício diminui o risco, mas não o tira de vez.",
+    "refs": [
+     {
+      "sourceId": "exercicio-e-quedas",
+      "pageStart": 14,
+      "pageEnd": 14
+     }
+    ]
+   }
+  ],
+  "stop": [],
+  "phases": [
+   {
+    "name": "Sessão em casa",
+    "goals": [
+     {
+      "text": "Melhorar a força das pernas e o equilíbrio.",
+      "refs": [
+       {
+        "sourceId": "programa-otago",
+        "pageStart": 1,
+        "pageEnd": 1
+       },
+       {
+        "sourceId": "programa-otago",
+        "pageStart": 2,
+        "pageEnd": 2
+       }
+      ]
+     },
+     {
+      "text": "Diminuir as quedas e o medo de cair.",
+      "refs": [
+       {
+        "sourceId": "programa-otago",
+        "pageStart": 1,
+        "pageEnd": 1
+       },
+       {
+        "sourceId": "exercicio-e-quedas",
+        "pageStart": 1,
+        "pageEnd": 1
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Aquecimento",
+      "parameters": [
+       {
+        "kind": "DURACAO",
+        "text": "5 minutos.",
+        "refs": [
+         {
+          "sourceId": "programa-otago",
+          "pageStart": 3,
+          "pageEnd": 3
+         }
+        ]
+       },
+       {
+        "kind": "EXECUCAO",
+        "text": "Mover a cabeça, o pescoço, as costas, o tronco e os tornozelos.",
+        "refs": [
+         {
+          "sourceId": "programa-otago",
+          "pageStart": 3,
+          "pageEnd": 3
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "refs": [
+        {
+         "sourceId": "programa-otago",
+         "pageStart": 3,
+         "pageEnd": 3
+        }
+       ]
+      }
+     },
+     {
+      "name": "Força das pernas",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Cinco exercícios: esticar o joelho sentado, abrir a perna em pé, dobrar o joelho em pé, ficar na ponta dos pés e ficar nos calcanhares.",
+        "refs": [
+         {
+          "sourceId": "programa-otago",
+          "pageStart": 3,
+          "pageEnd": 3
+         }
+        ]
+       },
+       {
+        "kind": "DURACAO",
+        "text": "Cerca de 30 minutos, junto com o equilíbrio.",
+        "refs": [
+         {
+          "sourceId": "programa-otago",
+          "pageStart": 3,
+          "pageEnd": 3
+         }
+        ]
+       },
+       {
+        "kind": "FREQUENCIA",
+        "text": "Pelo menos 3 vezes por semana.",
+        "refs": [
+         {
+          "sourceId": "programa-otago",
+          "pageStart": 3,
+          "pageEnd": 3
+         }
+        ]
+       },
+       {
+        "kind": "PROGRESSAO",
+        "text": "Quatro níveis, de A a D.",
+        "refs": [
+         {
+          "sourceId": "programa-otago",
+          "pageStart": 3,
+          "pageEnd": 3
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "note": "Melhorou a força das pernas nos estudos. A revisão não classifica a certeza.",
+       "refs": [
+        {
+         "sourceId": "programa-otago",
+         "pageStart": 6,
+         "pageEnd": 6
+        },
+        {
+         "sourceId": "programa-otago",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--reto-femoral",
+       "muscles--vasto-lateral",
+       "muscles--vasto-medial",
+       "muscles--gluteo-medio",
+       "muscles--soleo"
+      ]
+     },
+     {
+      "name": "Equilíbrio",
+      "parameters": [
+       {
+        "kind": "EXECUCAO",
+        "text": "Doze exercícios. Por exemplo: ficar num pé só, andar em oito, de lado e de costas, andar com um pé na frente do outro, sentar e levantar, e subir escada.",
+        "refs": [
+         {
+          "sourceId": "programa-otago",
+          "pageStart": 3,
+          "pageEnd": 3
+         }
+        ]
+       },
+       {
+        "kind": "DURACAO",
+        "text": "Cerca de 30 minutos, junto com a força.",
+        "refs": [
+         {
+          "sourceId": "programa-otago",
+          "pageStart": 3,
+          "pageEnd": 3
+         }
+        ]
+       },
+       {
+        "kind": "FREQUENCIA",
+        "text": "Pelo menos 3 vezes por semana.",
+        "refs": [
+         {
+          "sourceId": "programa-otago",
+          "pageStart": 3,
+          "pageEnd": 3
+         }
+        ]
+       },
+       {
+        "kind": "PROGRESSAO",
+        "text": "Quatro níveis, de A a D.",
+        "refs": [
+         {
+          "sourceId": "programa-otago",
+          "pageStart": 3,
+          "pageEnd": 3
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "MODERADA",
+       "note": "O exercício melhora o equilíbrio parado e em movimento.",
+       "refs": [
+        {
+         "sourceId": "exercicio-e-quedas",
+         "pageStart": 11,
+         "pageEnd": 11
+        },
+        {
+         "sourceId": "exercicio-e-quedas",
+         "pageStart": 13,
+         "pageEnd": 13
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--gluteo-medio"
+      ]
+     },
+     {
+      "name": "Caminhada",
+      "parameters": [
+       {
+        "kind": "DURACAO",
+        "text": "10 minutos, no fim da sessão.",
+        "refs": [
+         {
+          "sourceId": "programa-otago",
+          "pageStart": 3,
+          "pageEnd": 3
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "refs": [
+        {
+         "sourceId": "programa-otago",
+         "pageStart": 3,
+         "pageEnd": 3
+        }
+       ]
+      }
+     }
+    ],
+    "advanceMissing": true
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "idoso-otago-por-semana",
+   "idoso-otago-tempo",
+   "idoso-otago-aumentar",
+   "idoso-exercicio-zera-quedas"
+  ]
+ }
+}

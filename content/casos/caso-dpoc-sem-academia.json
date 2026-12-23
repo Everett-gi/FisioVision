@@ -1,0 +1,322 @@
+{
+ "id": "caso-dpoc-sem-academia",
+ "title": "Longe da academia",
+ "summary": "DPOC em pessoa de 69 anos que mora no sítio, a 60 quilômetros da clínica.",
+ "objective": "Montar um treino para DPOC sem aparelho, com carga certa e aumento aos poucos.",
+ "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+ "case": {
+  "origin": "FICTICIO",
+  "steps": [
+   {
+    "stage": "ANAMNESE",
+    "title": "A queixa",
+    "facts": [
+     {
+      "text": "Pessoa de 69 anos, com DPOC estável.",
+      "invented": true
+     },
+     {
+      "text": "Cansa ao subir a ladeira de casa. Usa os remédios certos.",
+      "invented": true
+     },
+     {
+      "text": "Ouviu que reabilitação só funciona com esteira e desistiu.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que explicar?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Sem esteira não adianta",
+       "rating": "INADEQUADA",
+       "feedback": "Os estudos mostram o contrário.",
+       "refs": [
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 1,
+         "pageEnd": 1
+        },
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 8,
+         "pageEnd": 8
+        }
+       ]
+      },
+      {
+       "text": "O melhor é poupar o fôlego",
+       "rating": "INADEQUADA",
+       "feedback": "O exercício é a parte principal da reabilitação pulmonar.",
+       "refs": [
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      },
+      {
+       "text": "Dá para treinar com caminhada e elástico, com ganho parecido",
+       "rating": "ADEQUADA",
+       "feedback": "Contra a academia, o ganho no teste de caminhada e na força foi parecido.",
+       "refs": [
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 1,
+         "pageEnd": 1
+        },
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 8,
+         "pageEnd": 8
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "EXAME",
+    "title": "Achar a carga",
+    "facts": [
+     {
+      "text": "No teste de caminhada de 6 minutos, andou 360 metros. Dá uma velocidade de 60 metros por minuto.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "Em que velocidade começar a caminhada?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Entre 45 e 48 metros por minuto",
+       "rating": "ADEQUADA",
+       "feedback": "É de 75% a 80% da velocidade do teste, a faixa usada nos estudos. A falta de ar deve ficar em 3 ou 4, numa escala de 0 a 10.",
+       "refs": [
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "20 metros por minuto",
+       "rating": "INADEQUADA",
+       "feedback": "É um terço da velocidade do teste. Fica abaixo da faixa que treina.",
+       "refs": [
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 2,
+         "pageEnd": 2
+        },
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "60 metros por minuto",
+       "rating": "INADEQUADA",
+       "feedback": "É a velocidade inteira do teste. É forte demais para manter por 20 minutos.",
+       "refs": [
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 2,
+         "pageEnd": 2
+        },
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "CONDUTA",
+    "title": "A semana",
+    "facts": [
+     {
+      "text": "A pessoa tem um caminho plano no sítio e topa treinar em casa.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "Qual semana está de acordo com as diretrizes?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Força todo dia e nada de caminhada",
+       "rating": "INADEQUADA",
+       "feedback": "A força é de 2 a 3 vezes, e o aeróbico não pode faltar.",
+       "refs": [
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      },
+      {
+       "text": "Só caminhada, de 3 a 5 vezes",
+       "rating": "PARCIAL",
+       "feedback": "A caminhada está certa. Falta a força.",
+       "refs": [
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      },
+      {
+       "text": "Caminhada de 20 a 30 minutos, de 3 a 5 vezes, e força com elástico, de 2 a 3 vezes",
+       "rating": "ADEQUADA",
+       "feedback": "É a dose que as diretrizes pedem para os dois tipos de treino.",
+       "refs": [
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 2,
+         "pageEnd": 2
+        }
+       ]
+      }
+     ]
+    },
+    "conceptIds": [
+     "muscles--reto-femoral",
+     "muscles--vasto-lateral",
+     "muscles--vasto-medial"
+    ]
+   },
+   {
+    "stage": "REAVALIACAO",
+    "title": "Um mês depois",
+    "facts": [
+     {
+      "text": "Caminha 25 minutos com falta de ar 2, numa escala de 0 a 10. Faz 15 repetições com facilidade no elástico.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "Como ajustar?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Parar, porque já melhorou",
+       "rating": "INADEQUADA",
+       "feedback": "Os programas duraram, em geral, 8 ou 12 semanas.",
+       "refs": [
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "Manter igual até o fim",
+       "rating": "INADEQUADA",
+       "feedback": "O treino precisa aumentar aos poucos.",
+       "refs": [
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 2,
+         "pageEnd": 2
+        },
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      },
+      {
+       "text": "Andar mais rápido e trocar por um elástico mais grosso",
+       "rating": "ADEQUADA",
+       "feedback": "A falta de ar está abaixo da faixa de 3 a 4, e o elástico ficou leve. São os jeitos de aumentar usados nos estudos.",
+       "consequence": "Com 10 semanas, andou 430 metros no teste. Sobe a ladeira sem parar.",
+       "refs": [
+        {
+         "sourceId": "dpoc-pouco-equipamento",
+         "pageStart": 4,
+         "pageEnd": 4
+        }
+       ]
+      }
+     ]
+    },
+    "conceptIds": [
+     "muscles--reto-femoral",
+     "muscles--vasto-lateral",
+     "muscles--vasto-medial"
+    ]
+   }
+  ],
+  "closing": [
+   {
+    "text": "Falta de aparelho não é motivo para não treinar.",
+    "refs": [
+     {
+      "sourceId": "dpoc-pouco-equipamento",
+      "pageStart": 1,
+      "pageEnd": 1
+     },
+     {
+      "sourceId": "dpoc-pouco-equipamento",
+      "pageStart": 8,
+      "pageEnd": 8
+     }
+    ]
+   },
+   {
+    "text": "A carga sai de um teste, e não do chute.",
+    "refs": [
+     {
+      "sourceId": "dpoc-pouco-equipamento",
+      "pageStart": 4,
+      "pageEnd": 4
+     },
+     {
+      "sourceId": "dpoc-pouco-equipamento",
+      "pageStart": 8,
+      "pageEnd": 8
+     }
+    ]
+   },
+   {
+    "text": "A supervisão de quem tem experiência faz diferença.",
+    "refs": [
+     {
+      "sourceId": "dpoc-pouco-equipamento",
+      "pageStart": 8,
+      "pageEnd": 8
+     },
+     {
+      "sourceId": "dpoc-pouco-equipamento",
+      "pageStart": 9,
+      "pageEnd": 9
+     }
+    ]
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "dpoc-sem-academia",
+   "dpoc-intensidade-da-caminhada",
+   "dpoc-dose-aerobica",
+   "dpoc-como-aumentar"
+  ],
+  "itemIds": [
+   "dpoc-em-qualquer-lugar"
+  ]
+ }
+}
