@@ -29,7 +29,7 @@ if (!existsSync(`${folder}/certificado.pem`)) {
 const [api, site] = base.webServer as NonNullable<Extract<typeof base.webServer, unknown[]>>
 if (!api || !site) throw new Error('playwright.config.ts mudou: faltam os dois servidores')
 
-// A máquina do CI não tem placa de vídeo, e sem isto o Firefox recusa o WebGL desenhado pelo processador.
+// Sem placa de vídeo, como no CI, o Firefox só aceita o WebGL desenhado pelo processador com isto e com janela.
 const firefox = {
   ...devices['Desktop Firefox'],
   launchOptions: { firefoxUserPrefs: { 'webgl.force-enabled': true } },
