@@ -1,0 +1,353 @@
+{
+ "id": "caso-artrose-do-joelho",
+ "title": "O joelho que assusta quem quer caminhar",
+ "summary": "Artrose do joelho em uma pessoa que parou de se mexer com medo de gastar a articulação.",
+ "objective": "Tirar o medo do movimento e montar um plano de exercício que a pessoa consiga manter.",
+ "taxonomyId": "membros-inferiores--joelho",
+ "case": {
+  "origin": "FICTICIO",
+  "steps": [
+   {
+    "stage": "ANAMNESE",
+    "title": "A queixa",
+    "facts": [
+     {
+      "text": "Pessoa de 66 anos, com excesso de peso, dor no joelho direito há dois anos.",
+      "invented": true
+     },
+     {
+      "text": "A radiografia mostrou artrose moderada.",
+      "invented": true
+     },
+     {
+      "text": "Parou de caminhar há seis meses, “para não gastar o joelho”.",
+      "invented": true
+     },
+     {
+      "text": "Trouxe um pedido de ressonância feito por um vizinho que é da área.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que fazer com o pedido de ressonância?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Pedir, para saber o tamanho do desgaste",
+       "rating": "INADEQUADA",
+       "feedback": "Ela não mostrou vantagem clara sobre a radiografia para esse fim.",
+       "refs": [
+        {
+         "sourceId": "artrose-diretriz",
+         "pageStart": 27,
+         "pageEnd": 27
+        }
+       ]
+      },
+      {
+       "text": "Esperar a ressonância para começar o exercício",
+       "rating": "INADEQUADA",
+       "feedback": "O exercício é a base do tratamento e não depende dela.",
+       "refs": [
+        {
+         "sourceId": "artrose-diretriz",
+         "pageStart": 23,
+         "pageEnd": 23
+        },
+        {
+         "sourceId": "exercicio-na-artrose",
+         "pageStart": 1,
+         "pageEnd": 1
+        }
+       ]
+      },
+      {
+       "text": "Explicar que ela não é indicada para confirmar a artrose",
+       "rating": "ADEQUADA",
+       "feedback": "A diretriz sugere não usar ressonância, tomografia nem ultrassom para esse diagnóstico.",
+       "refs": [
+        {
+         "sourceId": "artrose-diretriz",
+         "pageStart": 23,
+         "pageEnd": 23
+        },
+        {
+         "sourceId": "artrose-diretriz",
+         "pageStart": 27,
+         "pageEnd": 27
+        }
+       ]
+      }
+     ]
+    },
+    "conceptIds": [
+     "joints--medial-meniscus"
+    ]
+   },
+   {
+    "stage": "EXAME",
+    "title": "O que procurar",
+    "facts": [
+     {
+      "text": "O joelho está um pouco inchado, sem calor nem vermelhidão. A força do quadríceps está menor.",
+      "invented": true
+     },
+     {
+      "text": "Ela faz o TUG em 11 segundos.",
+      "invented": true
+     },
+     {
+      "text": "Joelho inchado, quente e vermelho é sinal de alerta: pode ser infecção.",
+      "refs": [
+       {
+        "sourceId": "sinais-de-alerta",
+        "pageStart": 10,
+        "pageEnd": 10
+       }
+      ]
+     }
+    ],
+    "decision": {
+     "question": "O que esses achados dizem?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Não há sinal de alerta, e a força é uma boa meta",
+       "rating": "ADEQUADA",
+       "feedback": "Sem calor nem vermelhidão, esse sinal de alerta não está presente. A fraqueza se trabalha com exercício, que é a base do tratamento.",
+       "refs": [
+        {
+         "sourceId": "sinais-de-alerta",
+         "pageStart": 10,
+         "pageEnd": 10
+        },
+        {
+         "sourceId": "artrose-diretriz",
+         "pageStart": 23,
+         "pageEnd": 23
+        },
+        {
+         "sourceId": "artrose-diretriz",
+         "pageStart": 35,
+         "pageEnd": 35
+        }
+       ]
+      },
+      {
+       "text": "Todo joelho inchado precisa de pronto-socorro",
+       "rating": "INADEQUADA",
+       "feedback": "O alerta é o joelho inchado, quente e vermelho.",
+       "refs": [
+        {
+         "sourceId": "sinais-de-alerta",
+         "pageStart": 10,
+         "pageEnd": 10
+        }
+       ]
+      },
+      {
+       "text": "O TUG mostra risco alto de queda",
+       "rating": "INADEQUADA",
+       "feedback": "O corte do CDC é de 12 segundos ou mais.",
+       "refs": [
+        {
+         "sourceId": "steadi-tug",
+         "pageStart": 1,
+         "pageEnd": 1
+        }
+       ]
+      }
+     ]
+    },
+    "conceptIds": [
+     "muscles--reto-femoral"
+    ]
+   },
+   {
+    "stage": "CONDUTA",
+    "title": "O plano",
+    "facts": [
+     {
+      "text": "Ela diz: “se eu andar, o osso vai raspar no osso”.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que responder e propor? Marque tudo o que couber.",
+     "multiple": true,
+     "options": [
+      {
+       "text": "Explicar que o exercício não piora a artrose e alivia a dor",
+       "rating": "ADEQUADA",
+       "feedback": "Até 10 mil passos por dia não parecem piorar a artrose. O exercício melhora a dor e a função.",
+       "refs": [
+        {
+         "sourceId": "diretriz-de-atividade-fisica",
+         "pageStart": 38,
+         "pageEnd": 38
+        }
+       ]
+      },
+      {
+       "text": "Falar de perda de peso, com apoio",
+       "rating": "ADEQUADA",
+       "feedback": "No joelho com artrose e excesso de peso, é uma recomendação forte.",
+       "refs": [
+        {
+         "sourceId": "artrose-diretriz",
+         "pageStart": 23,
+         "pageEnd": 23
+        }
+       ]
+      },
+      {
+       "text": "Escolher com ela um exercício de que goste",
+       "rating": "ADEQUADA",
+       "feedback": "Nenhum tipo se mostrou melhor que os outros. O melhor é o que ela vai manter.",
+       "refs": [
+        {
+         "sourceId": "artrose-diretriz",
+         "pageStart": 35,
+         "pageEnd": 35
+        },
+        {
+         "sourceId": "artrose-diretriz",
+         "pageStart": 36,
+         "pageEnd": 36
+        }
+       ]
+      },
+      {
+       "text": "Mandar poupar o joelho",
+       "rating": "INADEQUADA",
+       "feedback": "A orientação é se mexer.",
+       "refs": [
+        {
+         "sourceId": "diretriz-de-atividade-fisica",
+         "pageStart": 9,
+         "pageEnd": 9
+        },
+        {
+         "sourceId": "diretriz-de-atividade-fisica",
+         "pageStart": 38,
+         "pageEnd": 38
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "stage": "REAVALIACAO",
+    "title": "Três meses depois",
+    "facts": [
+     {
+      "text": "A dor caiu de 6 para 3, e ela caminha com uma amiga quatro vezes por semana.",
+      "invented": true
+     },
+     {
+      "text": "Ela pergunta se já pode parar os exercícios.",
+      "invented": true
+     }
+    ],
+    "decision": {
+     "question": "O que dizer?",
+     "multiple": false,
+     "options": [
+      {
+       "text": "Que agora é hora de operar",
+       "rating": "INADEQUADA",
+       "feedback": "Ela está melhorando com o tratamento sem cirurgia.",
+       "refs": [
+        {
+         "sourceId": "exercicio-na-artrose",
+         "pageStart": 1,
+         "pageEnd": 1
+        }
+       ]
+      },
+      {
+       "text": "Que o ganho diminui quando se para, e combinar como continuar",
+       "rating": "ADEQUADA",
+       "feedback": "O efeito é maior perto dos dois meses e depois cai. Uma das razões é parar de fazer.",
+       "refs": [
+        {
+         "sourceId": "exercicio-na-artrose",
+         "pageStart": 6,
+         "pageEnd": 6
+        },
+        {
+         "sourceId": "exercicio-na-artrose",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      },
+      {
+       "text": "Que pode parar, porque o joelho sarou",
+       "rating": "INADEQUADA",
+       "feedback": "A artrose continua ali. O ganho depende de manter.",
+       "refs": [
+        {
+         "sourceId": "exercicio-na-artrose",
+         "pageStart": 6,
+         "pageEnd": 6
+        },
+        {
+         "sourceId": "exercicio-na-artrose",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "closing": [
+   {
+    "text": "O exercício é a base do tratamento da artrose, e nenhum tipo provou ser melhor que os outros.",
+    "refs": [
+     {
+      "sourceId": "artrose-diretriz",
+      "pageStart": 35,
+      "pageEnd": 35
+     },
+     {
+      "sourceId": "artrose-diretriz",
+      "pageStart": 36,
+      "pageEnd": 36
+     }
+    ]
+   },
+   {
+    "text": "Medo de gastar o joelho afasta a pessoa do que mais ajuda.",
+    "refs": [
+     {
+      "sourceId": "diretriz-de-atividade-fisica",
+      "pageStart": 38,
+      "pageEnd": 38
+     }
+    ]
+   },
+   {
+    "text": "O plano só funciona se couber na vida dela.",
+    "refs": [
+     {
+      "sourceId": "exercicio-na-artrose",
+      "pageStart": 7,
+      "pageEnd": 7
+     }
+    ]
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "artrose-tratamento-central",
+   "artrose-melhor-exercicio",
+   "artrose-efeito-que-passa",
+   "artrose-exercicio-gasta"
+  ]
+ }
+}

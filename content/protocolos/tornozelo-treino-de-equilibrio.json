@@ -1,0 +1,298 @@
+{
+ "id": "tornozelo-treino-de-equilibrio",
+ "title": "Instabilidade crônica do tornozelo: treino de equilíbrio",
+ "summary": "A dose que os estudos usaram e como saber se já dá para voltar ao esporte.",
+ "objective": "Conhecer a dose de treino de equilíbrio que tem estudo e os testes que ajudam na volta ao esporte.",
+ "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+ "protocol": {
+  "guidelineId": "instabilidade-do-tornozelo",
+  "condition": {
+   "text": "Instabilidade crônica do tornozelo: entorses repetidas, falseio e sensação de insegurança.",
+   "refs": [
+    {
+     "sourceId": "exercicio-apos-entorse",
+     "pageStart": 2,
+     "pageEnd": 2
+    }
+   ]
+  },
+  "criteria": [],
+  "evidence": {
+   "level": "NAO_INFORMADA",
+   "note": "São 9 estudos, com 341 pessoas, de qualidade variada. O equilíbrio e a confiança no tornozelo melhoraram, e os próprios autores pedem mais estudos.",
+   "refs": [
+    {
+     "sourceId": "instabilidade-do-tornozelo",
+     "pageStart": 1,
+     "pageEnd": 1
+    },
+    {
+     "sourceId": "instabilidade-do-tornozelo",
+     "pageStart": 5,
+     "pageEnd": 5
+    },
+    {
+     "sourceId": "instabilidade-do-tornozelo",
+     "pageStart": 7,
+     "pageEnd": 7
+    }
+   ]
+  },
+  "contraindicationsMissing": true,
+  "precautions": [
+   {
+    "text": "Os cortes dos testes são propostas de especialistas. Não decida por um teste só.",
+    "refs": [
+     {
+      "sourceId": "volta-ao-esporte-no-tornozelo",
+      "pageStart": 1,
+      "pageEnd": 1
+     },
+     {
+      "sourceId": "volta-ao-esporte-no-tornozelo",
+      "pageStart": 10,
+      "pageEnd": 10
+     }
+    ]
+   }
+  ],
+  "stop": [],
+  "phases": [
+   {
+    "name": "Treino de equilíbrio",
+    "goals": [
+     {
+      "text": "Melhorar o equilíbrio em movimento.",
+      "refs": [
+       {
+        "sourceId": "instabilidade-do-tornozelo",
+        "pageStart": 1,
+        "pageEnd": 1
+       },
+       {
+        "sourceId": "instabilidade-do-tornozelo",
+        "pageStart": 7,
+        "pageEnd": 7
+       }
+      ]
+     },
+     {
+      "text": "Melhorar a confiança no tornozelo e a função no esporte.",
+      "refs": [
+       {
+        "sourceId": "instabilidade-do-tornozelo",
+        "pageStart": 1,
+        "pageEnd": 1
+       },
+       {
+        "sourceId": "instabilidade-do-tornozelo",
+        "pageStart": 7,
+        "pageEnd": 7
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Treino de equilíbrio",
+      "parameters": [
+       {
+        "kind": "FREQUENCIA",
+        "text": "3 vezes por semana na maioria dos estudos. Um usou 2 vezes e outro usou 5.",
+        "refs": [
+         {
+          "sourceId": "instabilidade-do-tornozelo",
+          "pageStart": 5,
+          "pageEnd": 5
+         }
+        ]
+       },
+       {
+        "kind": "DURACAO",
+        "text": "20 minutos por sessão na maioria. Variou de 5 a 20 minutos, por 4 a 6 semanas.",
+        "refs": [
+         {
+          "sourceId": "instabilidade-do-tornozelo",
+          "pageStart": 5,
+          "pageEnd": 5
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "note": "Contra não treinar, melhorou o equilíbrio e a função no esporte. Contra o treino de força, melhorou mais as notas dos questionários e empatou na estabilidade.",
+       "refs": [
+        {
+         "sourceId": "instabilidade-do-tornozelo",
+         "pageStart": 1,
+         "pageEnd": 1
+        },
+        {
+         "sourceId": "instabilidade-do-tornozelo",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      },
+      "conceptIds": [
+       "joints--anterior-talofibular-ligament"
+      ]
+     },
+     {
+      "name": "Treino de força do tornozelo",
+      "parameters": [
+       {
+        "kind": "FREQUENCIA",
+        "text": "3 vezes por semana, por 4 semanas, nos estudos que compararam.",
+        "refs": [
+         {
+          "sourceId": "instabilidade-do-tornozelo",
+          "pageStart": 5,
+          "pageEnd": 5
+         }
+        ]
+       },
+       {
+        "kind": "EXECUCAO",
+        "text": "Inclua os eversores, com atenção à descida controlada (excêntrica).",
+        "refs": [
+         {
+          "sourceId": "volta-ao-esporte-no-tornozelo",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "note": "Deu a mesma estabilidade em movimento que o treino de equilíbrio.",
+       "refs": [
+        {
+         "sourceId": "instabilidade-do-tornozelo",
+         "pageStart": 1,
+         "pageEnd": 1
+        },
+        {
+         "sourceId": "instabilidade-do-tornozelo",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      },
+      "conceptIds": [
+       "muscles--fibular-longo",
+       "muscles--fibular-curto"
+      ]
+     }
+    ],
+    "advance": [
+     {
+      "text": "Apoio num pé só, de olhos fechados, por 20 segundos, com menos de 3 erros.",
+      "refs": [
+       {
+        "sourceId": "volta-ao-esporte-no-tornozelo",
+        "pageStart": 3,
+        "pageEnd": 3
+       },
+       {
+        "sourceId": "volta-ao-esporte-no-tornozelo",
+        "pageStart": 4,
+        "pageEnd": 4
+       }
+      ]
+     },
+     {
+      "text": "Teste da estrela: alcance total acima de 90% do tamanho da perna.",
+      "refs": [
+       {
+        "sourceId": "volta-ao-esporte-no-tornozelo",
+        "pageStart": 4,
+        "pageEnd": 4
+       }
+      ]
+     },
+     {
+      "text": "Salto lateral em menos de 10 segundos e salto em oito em menos de 12.",
+      "refs": [
+       {
+        "sourceId": "volta-ao-esporte-no-tornozelo",
+        "pageStart": 4,
+        "pageEnd": 4
+       }
+      ]
+     },
+     {
+      "text": "Questionário FAAM com 95% ou mais, no dia a dia e no esporte.",
+      "refs": [
+       {
+        "sourceId": "volta-ao-esporte-no-tornozelo",
+        "pageStart": 4,
+        "pageEnd": 4
+       },
+       {
+        "sourceId": "volta-ao-esporte-no-tornozelo",
+        "pageStart": 9,
+        "pageEnd": 9
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Volta ao esporte em três etapas",
+    "goals": [
+     {
+      "text": "Voltar aos poucos, pelo que a pessoa consegue fazer.",
+      "refs": [
+       {
+        "sourceId": "entorse-de-tornozelo",
+        "pageStart": 10,
+        "pageEnd": 10
+       }
+      ]
+     }
+    ],
+    "exercises": [
+     {
+      "name": "Gestos do esporte",
+      "parameters": [
+       {
+        "kind": "PROGRESSAO",
+        "text": "Primeiro treina sem competir. Depois compete abaixo do nível de antes. Por último, volta ao desempenho.",
+        "refs": [
+         {
+          "sourceId": "entorse-de-tornozelo",
+          "pageStart": 10,
+          "pageEnd": 10
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "NAO_INFORMADA",
+       "note": "É opinião de especialistas. Falta um modelo provado para decidir a volta.",
+       "refs": [
+        {
+         "sourceId": "entorse-de-tornozelo",
+         "pageStart": 10,
+         "pageEnd": 10
+        }
+       ]
+      }
+     }
+    ],
+    "advanceMissing": true
+   }
+  ]
+ },
+ "links": {
+  "questionIds": [
+   "entorse-instabilidade-cronica",
+   "entorse-treino-de-equilibrio",
+   "entorse-testes-para-voltar",
+   "entorse-etapas-da-volta"
+  ]
+ }
+}

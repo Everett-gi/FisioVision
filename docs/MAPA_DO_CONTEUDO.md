@@ -67,7 +67,7 @@ O Hands-on Anatomy também só serve para citar. O texto é CC BY, mas 42 legend
 
 ## Artigos e consensos
 
-O bloco de licença de cada artigo foi lido no registro do PMC, e nenhum consta como retratado na base aberta do PMC. A página indicada é a do PDF. O tratamento do LCA (Panther, 2020) teve uma errata em 2022, que será lida antes do uso.
+O bloco de licença de cada artigo foi lido no registro do PMC, e nenhum consta como retratado na base aberta do PMC. A página indicada é a do PDF. O tratamento do LCA (Panther, 2020) tem uma correção, lida em 22/12/2026: ela só troca a licença do artigo para CC BY 4.0.
 
 **Tornozelo e pé**
 
