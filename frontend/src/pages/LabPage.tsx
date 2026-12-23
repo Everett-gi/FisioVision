@@ -96,7 +96,8 @@ function Lab({ catalog }: { catalog: Catalog }) {
   const stage = useRef<StageHandle>(null)
   const compass = useRef<HTMLDivElement>(null)
   const page = useRef<HTMLDivElement>(null)
-  const [supported] = useState(hasWebGL)
+  // Há navegador que diz ter WebGL e falha na hora de desenhar: aí vale o mesmo que não ter.
+  const [supported, setSupported] = useState(hasWebGL)
   const [searching, setSearching] = useState(false)
   const [sheet, setSheet] = useState<'ferramentas' | 'indice'>()
 
@@ -133,6 +134,7 @@ function Lab({ catalog }: { catalog: Catalog }) {
   const light = prefs.quality === 'leve' || (prefs.quality === 'automatica' && auto)
   const { loaded, loading, failed, retry } = useModels(wanted, light, owners, supported && ready)
   const missing = wanted.some((model) => !model.available)
+  const live = supported && loaded.length > 0
 
   const attached = useMemo(
     () => catalog.attachments.filter((a) => a.muscleId === selected?.id || a.boneId === selected?.id),
@@ -219,8 +221,8 @@ function Lab({ catalog }: { catalog: Catalog }) {
       </aside>
 
       <section className={css.stage} aria-label="Modelo 3D">
-        {loaded.length > 0 ? (
-          <StageBoundary fallback={<StaticStage />}>
+        {live ? (
+          <StageBoundary onFail={() => setSupported(false)}>
             <Stage
               ref={stage}
               loaded={loaded}
@@ -238,7 +240,7 @@ function Lab({ catalog }: { catalog: Catalog }) {
           <StaticStage />
         )}
 
-        <div ref={compass} className={css.compass} aria-hidden="true" hidden={loaded.length === 0}>
+        <div ref={compass} className={css.compass} aria-hidden="true" hidden={!live}>
           <div className={css.ring}>
             {['Sup', 'Inf', 'D', 'E', 'Ant', 'Post'].map((axis) => (
               <span key={axis} data-axis={axis}>
@@ -282,7 +284,7 @@ function Lab({ catalog }: { catalog: Catalog }) {
           </IconButton>
         </div>
 
-        {loaded.length > 0 && (
+        {live && (
           <div className={css.camera} role="toolbar" aria-label="Câmera">
             <IconButton label="Girar para a esquerda" hint="←" onClick={() => stage.current?.turn(-45)}>
               <RotateCcw size={18} aria-hidden="true" />
@@ -519,14 +521,17 @@ const StaticStage = () => (
   </div>
 )
 
-/** Se a placa de vídeo cair no meio, some o 3D e fica a figura. O resto da página não percebe. */
-class StageBoundary extends Component<{ fallback: ReactNode; children: ReactNode }, { failed: boolean }> {
+/** Se a placa de vídeo cair no meio, some o 3D e fica a figura, com o aviso. O resto da página continua. */
+class StageBoundary extends Component<{ onFail: () => void; children: ReactNode }, { failed: boolean }> {
   override state = { failed: false }
   static getDerivedStateFromError() {
     return { failed: true }
   }
+  override componentDidCatch() {
+    this.props.onFail()
+  }
   override render() {
-    return this.state.failed ? this.props.fallback : this.props.children
+    return this.state.failed ? null : this.props.children
   }
 }
 
