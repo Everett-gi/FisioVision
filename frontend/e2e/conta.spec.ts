@@ -38,6 +38,21 @@ async function createAccount(page: Page, email: string, password: string, name =
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Que parte do corpo você vai estudar?')
 }
 
+test('primeira visita: um só código de segurança, e a página lê o que o navegador guarda', async ({
+  page,
+  context,
+}) => {
+  const COOKIE = '__Host-XSRF-TOKEN'
+  const codes: Promise<string | null>[] = []
+  page.on('response', (response) => codes.push(response.headerValue('set-cookie').catch(() => null)))
+  await page.goto('/entrar', { waitUntil: 'networkidle' })
+  await expect(page.getByLabel('E-mail')).toBeVisible()
+
+  expect((await Promise.all(codes)).filter((value) => value?.includes(COOKIE))).toHaveLength(1)
+  const kept = (await context.cookies()).find(({ name }) => name === COOKIE)?.value
+  expect(await page.evaluate(() => document.cookie)).toContain(`${COOKIE}=${kept}`)
+})
+
 test('cadastro, confirmação por e-mail, conta e saída', async ({ page }) => {
   const email = newEmail()
   const password = 'frase longa só minha'
@@ -59,7 +74,7 @@ test('cadastro, confirmação por e-mail, conta e saída', async ({ page }) => {
 
   await page.getByRole('link', { name: 'Bruna' }).click()
   await expect(page.getByRole('heading', { name: 'Minha conta' })).toBeVisible()
-  await expect(page.getByText(/Chrome no .* este aparelho/)).toBeVisible()
+  await expect(page.getByText(/(Chrome|Firefox|Safari) no .* este aparelho/)).toBeVisible()
 
   await page.getByLabel('Sua senha atual').last().fill(password)
   const download = page.waitForEvent('download')
