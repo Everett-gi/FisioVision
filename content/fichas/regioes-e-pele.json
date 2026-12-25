@@ -1,0 +1,4205 @@
+[
+ {
+  "conceptId": "regions--frontal-region",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Testa, da sobrancelha à linha do cabelo.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 180
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Osso frontal e músculo frontal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--parietal-region",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Alto e lados da cabeça.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 182
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Osso parietal e aponeurose epicraniana.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--occipital-region",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Parte de trás da cabeça.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 183
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Osso occipital e músculo occipital.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--temporal-region",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "fields": {
+   "pratica": {
+    "text": "Peça para morder: o temporal endurece embaixo dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "limites": {
+    "text": "Lado da cabeça, acima da orelha.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 312872
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 184
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Músculo temporal e osso temporal.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 3
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--auricular-region",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Orelha e pele em volta dela.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 52781
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Cartilagem da orelha e entrada do ouvido.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 52781
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--mastoid-region",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "fields": {
+   "pratica": {
+    "text": "É fácil de palpar logo atrás do lóbulo da orelha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "limites": {
+    "text": "Atrás da orelha.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61709
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Processo mastoide, onde prende o esternocleidomastóideo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--orbital-region",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Em volta do olho.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 203
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Olho, pálpebras e músculo orbicular do olho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--infraorbital-region",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Embaixo do olho.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 212
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 11
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Maxila e levantador do lábio superior.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--zygomatic-region",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Maçã do rosto.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 60966
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Osso zigomático e músculos zigomáticos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 12,
+      "to": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--buccal-region",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Bochecha.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46476
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Músculo bucinador.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 15
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--parotidomassetereic-region",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "fields": {
+   "pratica": {
+    "text": "Na dor da mandíbula, palpe o masseter com os dentes apertados e soltos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 14
+     }
+    ]
+   },
+   "limites": {
+    "text": "Lado do rosto, da orelha ao ângulo da mandíbula.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 214
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 14
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Músculo masseter e glândula parótida. O nervo facial passa por dentro da parótida.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 14
+     },
+     {
+      "source": "parotida-e-nervo-facial",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--nasal-region",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Nariz, por fora.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46489
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Ossos nasais e cartilagens do nariz.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--oral-region",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Boca e lábios.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49184
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Músculo orbicular da boca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 15
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--mental-region",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Queixo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46495
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Mandíbula e músculo mentual.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 17
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--angle-of-mouth",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "fields": {
+   "pratica": {
+    "text": "Na paralisia facial este canto cai do lado doente. Treino com espelho ajuda a igualar os dois lados.",
+    "refs": [
+     {
+      "source": "cirurgia-na-paralisia-facial",
+      "page": 2
+     },
+     {
+      "source": "paralisia-facial-e-exercicio",
+      "page": 12
+     },
+     {
+      "source": "paralisia-facial-e-exercicio",
+      "page": 14
+     }
+    ]
+   },
+   "limites": {
+    "text": "Canto da boca, onde os dois lábios se encontram.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77269
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 225
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Encontro de vários músculos do rosto, chamado modíolo.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 12,
+      "to": 13
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--labial-commissure",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Linha onde os lábios se unem, no canto da boca.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 277716
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 224
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--philtrum",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Sulco no meio do lábio de cima, do nariz à boca.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 59819
+     },
+     {
+      "source": "gray-1910",
+      "page": 373
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--tubercle-of-upper-lip",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Saliência no meio do lábio de cima, onde termina o filtro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 59829
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--nasolabial-sulcus",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Na paralisia facial o sulco some do lado doente.",
+    "refs": [
+     {
+      "source": "cirurgia-na-paralisia-facial",
+      "page": 2
+     }
+    ]
+   },
+   "limites": {
+    "text": "Sulco do lado do nariz ao canto da boca.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75018
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 220
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--mentolabial-sulcus",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Sulco entre o lábio de baixo e o queixo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75019
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 226
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--eyebrow",
+  "type": "REGIAO",
+  "group": "Regiões da cabeça e do rosto",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Acima do olho, na borda da órbita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 54237
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Músculos corrugador, prócero e orbicular do olho.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 5,
+      "to": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--helix",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Borda de fora da orelha, enrolada.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 60992
+     },
+     {
+      "source": "pavilhao-da-orelha",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 1121
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--antihelix",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Dobra da orelha, por dentro da hélice.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 60995
+     },
+     {
+      "source": "pavilhao-da-orelha",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 1121
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--crura-of-antihelix",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Os dois ramos de cima da antélice.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77675
+     },
+     {
+      "source": "pavilhao-da-orelha",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--triangular-fossa",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Cova entre os dois ramos da antélice.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61091
+     },
+     {
+      "source": "pavilhao-da-orelha",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--scapha",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Canaleta entre a hélice e a antélice.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61104
+     },
+     {
+      "source": "pavilhao-da-orelha",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 1122
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--concha-of-auricle",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Parte funda da orelha, em volta da entrada do ouvido.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61006
+     },
+     {
+      "source": "pavilhao-da-orelha",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 1122
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--cymba-conchae",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Parte de cima da concha da orelha.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61082
+     },
+     {
+      "source": "pavilhao-da-orelha",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--cavity-of-concha",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Parte de baixo da concha, junto à entrada do ouvido.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61088
+     },
+     {
+      "source": "pavilhao-da-orelha",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--tragus",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Saliência na frente da entrada do ouvido.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 60998
+     },
+     {
+      "source": "pavilhao-da-orelha",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 1122
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--antitragus",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Saliência na frente do lóbulo, do lado oposto ao trago.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61001
+     },
+     {
+      "source": "pavilhao-da-orelha",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 1122
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--intertragic-incisure",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Espaço entre o trago e o antítrago.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61175
+     },
+     {
+      "source": "pavilhao-da-orelha",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 1122
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--anterior-notch-of-auricle",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Espaço entre a hélice e o trago.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61172
+     },
+     {
+      "source": "gray-1910",
+      "page": 1121
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--lobule-of-auricle",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Parte mole de baixo da orelha.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 60984
+     },
+     {
+      "source": "pavilhao-da-orelha",
+      "page": 3
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Não tem cartilagem.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 60984
+     },
+     {
+      "source": "gray-1910",
+      "page": 1122
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--auricular-tubercle",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Pontinha na hélice, em cima e atrás. Nem todos têm.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61151
+     },
+     {
+      "source": "pavilhao-da-orelha",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 1121
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--apex-of-auricle",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Ponto mais alto da orelha.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61178
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 195
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--fossa-antihelica",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Atrás da orelha, no lugar da antélice.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61165
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 198
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--eminencia-conchae",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Saliência atrás da orelha, no lugar da concha.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 199
+     },
+     {
+      "source": "gray-1910",
+      "page": 1122
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--eminencia-fossae-triangularis",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Saliência atrás da orelha, no lugar da fossa triangular.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 201
+     },
+     {
+      "source": "gray-1910",
+      "page": 1122
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--eminencia-scaphae",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Saliência atrás da orelha, no lugar da escafa.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 200
+     },
+     {
+      "source": "gray-1910",
+      "page": 1122
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--posterior-auricular-groove",
+  "type": "REGIAO",
+  "group": "Partes da orelha",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Sulco entre a parte de trás da orelha e a cabeça.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61187
+     },
+     {
+      "source": "gray-1910",
+      "page": 1121
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--submandibular-triangle",
+  "type": "REGIAO",
+  "group": "Regiões do pescoço",
+  "fields": {
+   "pratica": {
+    "text": "Aqui ficam os linfonodos que recebem a linfa dos dentes e da boca.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 3,
+      "to": 4
+     }
+    ]
+   },
+   "limites": {
+    "text": "Entre os dois ventres do digástrico e a mandíbula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 57779
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Glândula submandibular, nervo hipoglosso e partes das artérias lingual e facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 57779
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--submental-triangle",
+  "type": "REGIAO",
+  "group": "Regiões do pescoço",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Entre os ventres anteriores do digástrico, até o osso hioide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61604
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Músculo milo-hióideo e linfonodos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61604
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--carotid-triangle",
+  "type": "REGIAO",
+  "group": "Regiões do pescoço",
+  "fields": {
+   "pratica": {
+    "text": "Aqui se sente o pulso da carótida. Aperte de leve.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 61598
+     }
+    ]
+   },
+   "limites": {
+    "text": "Entre o ventre posterior do digástrico, o omo-hióideo e o esternocleidomastóideo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61598
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Artéria carótida comum, veia jugular interna e nervo vago.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61598
+     },
+     {
+      "source": "bifurcacao-da-carotida",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--muscular-triangle",
+  "type": "REGIAO",
+  "group": "Regiões do pescoço",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Entre o omo-hióideo, o esternocleidomastóideo e a linha do meio do pescoço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61601
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Músculos infra-hióideos, tireoide, laringe e parte da traqueia.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61601
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--sternocleidomastoid-region",
+  "type": "REGIAO",
+  "group": "Regiões do pescoço",
+  "fields": {
+   "pratica": {
+    "text": "Peça para virar a cabeça para o outro lado: o músculo salta.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "limites": {
+    "text": "Lado do pescoço, sobre o esternocleidomastóideo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75020
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Esternocleidomastóideo, do esterno e da clavícula ao mastoide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--lateral-region-of-neck",
+  "type": "REGIAO",
+  "group": "Regiões do pescoço",
+  "fields": {
+   "pratica": {
+    "text": "É onde se palpam os escalenos e onde o anestesista bloqueia o plexo braquial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "trigono-posterior-do-pescoco",
+      "page": 1
+     }
+    ]
+   },
+   "limites": {
+    "text": "Entre o trapézio, o esternocleidomastóideo e a clavícula.",
+    "refs": [
+     {
+      "source": "trigono-posterior-do-pescoco",
+      "page": 1
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Escalenos, raízes e troncos do plexo braquial.",
+    "refs": [
+     {
+      "source": "trigono-posterior-do-pescoco",
+      "page": 1
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--greater-subclavian-fossa",
+  "type": "REGIAO",
+  "group": "Regiões do pescoço",
+  "fields": {
+   "pratica": {
+    "text": "Linfonodo duro aqui merece avaliação do médico.",
+    "refs": [
+     {
+      "source": "linfonodo-aumentado",
+      "page": 5
+     }
+    ]
+   },
+   "limites": {
+    "text": "Cova acima do meio da clavícula.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 240
+     },
+     {
+      "source": "trigono-posterior-do-pescoco",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Plexo braquial e artéria subclávia.",
+    "refs": [
+     {
+      "source": "trigono-posterior-do-pescoco",
+      "page": 1
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--lesser-supraclavicular-fossa",
+  "type": "REGIAO",
+  "group": "Regiões do pescoço",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Cova entre as duas cabeças do esternocleidomastóideo, acima da clavícula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 84981
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 238
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--posterior-cervical-region",
+  "type": "REGIAO",
+  "group": "Regiões do pescoço",
+  "fields": {
+   "pratica": {
+    "text": "Na dor crônica do pescoço, os músculos fundos daqui têm um pouco mais de gordura. Treinar os flexores fundos melhora o controle do movimento.",
+    "refs": [
+     {
+      "source": "dor-cervical-e-gordura-no-musculo",
+      "page": 11
+     },
+     {
+      "source": "flexores-profundos-do-pescoco",
+      "page": 1
+     }
+    ]
+   },
+   "limites": {
+    "text": "Nuca, do crânio à base do pescoço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24189
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Trapézio, esplênio, semiespinal e músculos suboccipitais.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 3
+     },
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 12
+     },
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 21
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--presternal-region",
+  "type": "REGIAO",
+  "group": "Regiões do tórax",
+  "fields": {
+   "pratica": {
+    "text": "O ângulo do esterno marca a segunda costela. Use para contar as outras.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "limites": {
+    "text": "Meio do tórax, sobre o esterno.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75025
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 114
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Esterno.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 114
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--pectoral-region",
+  "type": "REGIAO",
+  "group": "Regiões do tórax",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Frente do tórax, da clavícula à mama.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 251
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Peitoral maior e peitoral menor.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--mammary-region",
+  "type": "REGIAO",
+  "group": "Regiões do tórax",
+  "fields": {
+   "pratica": {
+    "text": "Depois da cirurgia da mama, exercício do ombro e do braço faz parte do cuidado.",
+    "refs": [
+     {
+      "source": "linfedema-e-forca",
+      "page": 1
+     },
+     {
+      "source": "ombro-apos-cancer-de-mama",
+      "page": 1
+     }
+    ]
+   },
+   "limites": {
+    "text": "Mama.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 9601
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Glândula mamária e gordura, sobre o peitoral maior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--inframammary-region",
+  "type": "REGIAO",
+  "group": "Regiões do tórax",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Abaixo da mama.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24858
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--infraclavicular-fossa",
+  "type": "REGIAO",
+  "group": "Regiões do tórax",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Embaixo da clavícula, entre o deltoide e o peitoral maior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61541
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Veia cefálica. Mais fundo, o plexo braquial e os vasos que vão para a axila.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61541
+     },
+     {
+      "source": "clavicula-e-plexo",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--deltopectoral-triangle",
+  "type": "REGIAO",
+  "group": "Regiões do tórax",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Entre a clavícula, o deltoide e o peitoral maior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61541
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Veia cefálica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61541
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--lateral-region-of-thorax",
+  "type": "REGIAO",
+  "group": "Regiões do tórax",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Lado do tórax, abaixo da axila.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 254
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 114
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Serrátil anterior e costelas.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     },
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 24
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--vertebral-region",
+  "type": "REGIAO",
+  "group": "Regiões das costas",
+  "fields": {
+   "pratica": {
+    "text": "Ache C7 na base do pescoço, T7 na ponta de baixo da escápula e L4 na altura da crista ilíaca.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 112,
+      "to": 113
+     }
+    ]
+   },
+   "limites": {
+    "text": "Meio das costas, sobre a coluna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76616
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 112
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Processos espinhosos, com os eretores da espinha dos lados.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 112
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--scapular-region",
+  "type": "REGIAO",
+  "group": "Regiões das costas",
+  "fields": {
+   "limites": {
+    "text": "Sobre a escápula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 25200
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Trapézio, supraespinal, infraespinal e redondos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 46,
+      "to": 47
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--interscapular-region",
+  "type": "REGIAO",
+  "group": "Regiões das costas",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Entre as duas escápulas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22992
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Trapézio e romboides.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--infrascapular-region",
+  "type": "REGIAO",
+  "group": "Regiões das costas",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Abaixo da escápula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22995
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Latíssimo do dorso.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--triangle-of-auscultation",
+  "type": "REGIAO",
+  "group": "Regiões das costas",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Entre o trapézio, o latíssimo do dorso e a borda da escápula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75022
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--lumbar-region",
+  "type": "REGIAO",
+  "group": "Regiões das costas",
+  "fields": {
+   "pratica": {
+    "text": "A curva para a frente é normal. Aumenta na gravidez e com peso alto.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "limites": {
+    "text": "Parte de baixo das costas, entre as costelas e a pelve.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61681
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Eretores da espinha, multífido e quadrado do lombo, cobertos pela fáscia toracolombar.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 20
+     },
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 25
+     },
+     {
+      "source": "fascia-toracolombar-e-dor",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--sacral-region",
+  "type": "REGIAO",
+  "group": "Regiões das costas",
+  "fields": {
+   "pratica": {
+    "text": "Quem fica muito parado pode ter ferida por pressão onde o osso está perto da pele. Mude a posição a cada poucas horas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     },
+     {
+      "source": "posicao-e-ferida-por-pressao",
+      "page": 4
+     }
+    ]
+   },
+   "limites": {
+    "text": "Sobre o sacro, entre as nádegas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24228
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Sacro e ligamentos da sacroilíaca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--hypochondriac-region",
+  "type": "REGIAO",
+  "group": "Regiões do abdome",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Em cima, dos dois lados, sobre as costelas de baixo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20390
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "À direita, o fígado. À esquerda, estômago e baço.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--epigastric-region",
+  "type": "REGIAO",
+  "group": "Regiões do abdome",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Em cima, no meio, abaixo do esterno.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20389
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Parte do fígado e do estômago.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--lateral-region-of-abdomen",
+  "type": "REGIAO",
+  "group": "Regiões do abdome",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "No meio, dos dois lados do umbigo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14603
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "À direita, o colo ascendente. À esquerda, o colo descendente e parte do delgado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--umbilical-region",
+  "type": "REGIAO",
+  "group": "Regiões do abdome",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "No meio do abdome, em volta do umbigo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 260
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Intestino delgado e colo transverso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--umbilicus",
+  "type": "REGIAO",
+  "group": "Regiões do abdome",
+  "fields": {
+   "pratica": {
+    "text": "Serve de ponto para medir a diástase dos retos, acima e abaixo dele.",
+    "refs": [
+     {
+      "source": "largura-da-linha-alba",
+      "page": 1
+     }
+    ]
+   },
+   "limites": {
+    "text": "Cicatriz no centro do abdome, sobre a linha alba.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61584
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Marca o cruzamento das linhas que dividem o abdome em quatro partes.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--hypogastric-region",
+  "type": "REGIAO",
+  "group": "Regiões do abdome",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Embaixo, no meio, acima do púbis.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14602
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Bexiga e intestino.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--inguinal-region",
+  "type": "REGIAO",
+  "group": "Regiões do abdome",
+  "fields": {
+   "pratica": {
+    "text": "No atleta, dor aqui pode vir do ligamento inguinal, dos adutores ou do reto do abdome.",
+    "refs": [
+     {
+      "source": "ligamento-inguinal-no-esporte",
+      "page": 1
+     }
+    ]
+   },
+   "limites": {
+    "text": "Virilha, dos dois lados, entre o abdome e a coxa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 321947
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Ligamento e canal inguinal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 321947
+     },
+     {
+      "source": "ligamento-inguinal-no-esporte",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--pubic-hair",
+  "type": "REGIAO",
+  "group": "Regiões do abdome",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Sobre o púbis.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 54319
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--urogenital-region",
+  "type": "REGIAO",
+  "group": "Regiões da pelve",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Triângulo da frente do períneo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20348
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Órgãos genitais externos e uretra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--anal-region",
+  "type": "REGIAO",
+  "group": "Regiões da pelve",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Triângulo de trás do períneo, até o cóccix.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20347
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Ânus e esfíncter externo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--gluteal-region",
+  "type": "REGIAO",
+  "group": "Regiões da pelve",
+  "fields": {
+   "pratica": {
+    "text": "Nem toda dor na nádega com dor na perna vem da coluna. O nervo isquiático pode estar preso aqui.",
+    "refs": [
+     {
+      "source": "sindrome-glutea-profunda",
+      "page": 1
+     }
+    ]
+   },
+   "limites": {
+    "text": "Nádega, da crista ilíaca ao sulco glúteo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 25245
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Glúteos máximo, médio e mínimo. No fundo, piriforme e nervo isquiático.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "sindrome-glutea-profunda",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--gluteal-fold",
+  "type": "REGIAO",
+  "group": "Regiões da pelve",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Dobra entre a nádega e a coxa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20233
+     },
+     {
+      "source": "gray-1910",
+      "page": 545
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--hip-region",
+  "type": "REGIAO",
+  "group": "Regiões da pelve",
+  "fields": {
+   "pratica": {
+    "text": "Dor bem do lado, sobre o trocanter, quase sempre é do tendão do glúteo.",
+    "refs": [
+     {
+      "source": "bolsas-do-quadril",
+      "page": 10,
+      "to": 11
+     }
+    ]
+   },
+   "limites": {
+    "text": "Do lado da pelve ao alto da coxa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24964
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Trocanter maior, glúteo médio e tensor da fáscia lata.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "bolsas-do-quadril",
+      "page": 9
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 146
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--deltoid-region",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "fields": {
+   "limites": {
+    "text": "Ombro, por cima e por fora.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 73004
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Deltoide. Embaixo dele, a bolsa subdeltoide e o úmero.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "anatomia-do-ombro-na-imagem",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--anterior-region-of-arm",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Frente do braço, do ombro ao cotovelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24891
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Bíceps, coracobraquial e braquial.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 49,
+      "to": 50
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--posterior-region-of-arm",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Atrás do braço, do ombro ao cotovelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24892
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Tríceps.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 51
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--medial-bicipital-groove",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Sulco do lado de dentro do bíceps.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 74569
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Nervo mediano e artéria braquial.",
+    "refs": [
+     {
+      "source": "septos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "gray-1910",
+      "page": 642
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--lateral-bicipital-groove",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Sulco do lado de fora do bíceps.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 74568
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--anterior-region-of-elbow",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Frente do cotovelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24904
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Tendão do bíceps, artéria braquial, nervo mediano e nervo radial.",
+    "refs": [
+     {
+      "source": "nervos-na-fossa-cubital",
+      "page": 3
+     },
+     {
+      "source": "nervos-na-fossa-cubital",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--cubital-fossa",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "fields": {
+   "pratica": {
+    "text": "O nervo mediano pode ser apertado aqui, embaixo da aponeurose do bíceps.",
+    "refs": [
+     {
+      "source": "septos-do-braco",
+      "page": 5
+     }
+    ]
+   },
+   "limites": {
+    "text": "Cova na dobra do cotovelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 39848
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "De fora para dentro: tendão do bíceps, artéria braquial e nervo mediano. O nervo radial passa mais para fora.",
+    "refs": [
+     {
+      "source": "nervos-na-fossa-cubital",
+      "page": 3
+     },
+     {
+      "source": "nervos-na-fossa-cubital",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--posterior-region-of-elbow",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "fields": {
+   "pratica": {
+    "text": "Apoiar muito o cotovelo pode inflamar esta bolsa. É o cotovelo de estudante.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "limites": {
+    "text": "Atrás do cotovelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24907
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Olécrano, tendão do tríceps e a bolsa do olécrano.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--anterior-region-of-forearm",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Frente do antebraço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24910
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Flexores do punho e dos dedos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--posterior-region-of-forearm",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Atrás do antebraço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24911
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Extensores do punho e dos dedos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--lateral-border-of-forearm",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Borda do lado do polegar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75381
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Rádio e braquiorradial.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--medial-border-of-forearm",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Borda do lado do dedo mínimo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75382
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Ulna e flexor ulnar do carpo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--anterior-region-of-wrist",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "fields": {
+   "limites": {
+    "text": "Frente do punho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24923
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Retináculo dos flexores e túnel do carpo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--posterior-region-of-wrist",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Dorso do punho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24924
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Retináculo dos extensores e tendões dos extensores.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--radial-foveola",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "fields": {
+   "pratica": {
+    "text": "Dor ao apertar aqui depois de queda sobre a mão faz pensar em fratura do escafoide. O primeiro raio X pode não mostrar.",
+    "refs": [
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 4
+     }
+    ]
+   },
+   "limites": {
+    "text": "Cova na base do polegar, entre os tendões do extensor longo e do extensor curto do polegar.",
+    "refs": [
+     {
+      "source": "tabaqueira-anatomica",
+      "page": 2
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 99
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Escafoide, trapézio e artéria radial.",
+    "refs": [
+     {
+      "source": "tabaqueira-anatomica",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--palm",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "A pele daqui é grossa. É dela que vêm muitas das informações do tato.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   },
+   "limites": {
+    "text": "Palma da mão.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24920
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Aponeurose palmar, músculos do polegar e do mínimo e tendões dos flexores.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 24920
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--dorsum-of-hand",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Dorso da mão.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24921
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Tendões dos extensores e metacarpos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "capuz-extensor-e-placa-palmar",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--palmar-surface-of-digits-of-hand",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Frente dos dedos da mão.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 25314
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Tendões dos flexores dentro das bainhas.",
+    "refs": [
+     {
+      "source": "infeccao-nas-bainhas-da-mao",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--dorsal-surfaces-of-digits-of-hand",
+  "type": "REGIAO",
+  "group": "Regiões do braço e da mão",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Dorso dos dedos da mão.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 25313
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Tendões dos extensores e falanges.",
+    "refs": [
+     {
+      "source": "capuz-extensor-e-placa-palmar",
+      "page": 4
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--femoral-triangle",
+  "type": "REGIAO",
+  "group": "Regiões da coxa e da perna",
+  "fields": {
+   "pratica": {
+    "text": "O pulso ajuda a achar a artéria femoral. Os outros guias são o tubérculo púbico e a espinha ilíaca da frente.",
+    "refs": [
+     {
+      "source": "trigono-femoral",
+      "page": 2,
+      "to": 3
+     }
+    ]
+   },
+   "limites": {
+    "text": "Entre o ligamento inguinal, o sartório e o adutor longo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 58780
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Nervo, artéria e veia femorais, e linfonodos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--anterior-region-of-thigh",
+  "type": "REGIAO",
+  "group": "Regiões da coxa e da perna",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Frente da coxa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24972
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Quadríceps e sartório.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 141
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--posterior-region-of-thigh",
+  "type": "REGIAO",
+  "group": "Regiões da coxa e da perna",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Atrás da coxa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24973
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Isquiotibiais: bíceps femoral, semitendíneo e semimembranáceo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 149,
+      "to": 150
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--anterior-region-of-knee",
+  "type": "REGIAO",
+  "group": "Regiões da coxa e da perna",
+  "fields": {
+   "pratica": {
+    "text": "Comece a palpação pela ponta da patela e desça pelo tendão até a tuberosidade da tíbia.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 175
+     }
+    ]
+   },
+   "limites": {
+    "text": "Frente do joelho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24975
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Patela, tendão patelar e bolsas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 175
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--posterior-region-of-knee",
+  "type": "REGIAO",
+  "group": "Regiões da coxa e da perna",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Atrás do joelho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24976
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Fossa poplítea, com vasos e nervos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--popliteal-fossa",
+  "type": "REGIAO",
+  "group": "Regiões da coxa e da perna",
+  "fields": {
+   "pratica": {
+    "text": "Inchaço aqui pode ser cisto de Baker. Se ele rompe, o quadro parece trombose e pede avaliação do médico.",
+    "refs": [
+     {
+      "source": "cisto-de-baker",
+      "page": 2
+     }
+    ]
+   },
+   "limites": {
+    "text": "Cova atrás do joelho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22525
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Artéria e veia poplíteas, nervo tibial e nervo fibular comum. O poplíteo faz o fundo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 6
+     },
+     {
+      "source": "canto-posterolateral-do-joelho",
+      "page": 12
+     },
+     {
+      "source": "aprisionamento-da-poplitea",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--anterior-region-of-leg",
+  "type": "REGIAO",
+  "group": "Regiões da coxa e da perna",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Frente da perna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24985
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Tíbia, tibial anterior e extensores longos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--posterior-region-of-leg",
+  "type": "REGIAO",
+  "group": "Regiões da coxa e da perna",
+  "fields": {
+   "limites": {
+    "text": "Panturrilha.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24984
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Gastrocnêmio e sóleo. No fundo, flexores longos e tibial posterior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 168,
+      "to": 169
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--anterior-region-of-ankle",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Frente do tornozelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24991
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Tendões do tibial anterior e dos extensores, nervo fibular profundo e artéria dorsal do pé.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 15
+     },
+     {
+      "source": "tunel-anterior-do-tarso",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--lateral-malleola",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Pele sobre o maléolo lateral.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 1442
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Ponta da fíbula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--medial-malleola",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Pele sobre o maléolo medial.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 1421
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Ponta da tíbia.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--lateral-retromalleolar-region",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Atrás do maléolo lateral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76618
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Tendões do fibular longo e do fibular curto.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 15,
+      "to": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--medial-retromalleolar-region",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "fields": {
+   "pratica": {
+    "text": "O nervo tibial pode ser apertado aqui e dar dor ou formigamento na planta.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 4
+     }
+    ]
+   },
+   "limites": {
+    "text": "Atrás do maléolo medial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76619
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Túnel do tarso: tibial posterior, flexores longos, vasos e nervo tibial.",
+    "refs": [
+     {
+      "source": "tunel-do-tarso",
+      "page": 1
+     },
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--heel-region",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "fields": {
+   "pratica": {
+    "text": "Dor embaixo faz pensar em fascite plantar. Dor atrás, em tendão ou bolsa do calcâneo. Em quem fica deitado, deixe o calcanhar sem apoio.",
+    "refs": [
+     {
+      "source": "fascite-plantar",
+      "page": 1
+     },
+     {
+      "source": "bolsa-do-calcaneo",
+      "page": 1
+     },
+     {
+      "source": "tendinopatia-do-calcaneo",
+      "page": 1
+     },
+     {
+      "source": "posicao-e-ferida-por-pressao",
+      "page": 4
+     }
+    ]
+   },
+   "limites": {
+    "text": "Calcanhar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24994
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Calcâneo, com o tendão calcâneo atrás e a aponeurose plantar embaixo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 196
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--metatarsal-region",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Entre o meio do pé e os dedos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24997
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Ossos metatarsais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--hallucial-eminence",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Almofada na base do hálux, na planta.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 346
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Cabeça do primeiro metatarso e os dois sesamoides.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "ultrassom-do-antepe",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--dorsum-of-foot",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Dorso do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 25045
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Tendões dos extensores, extensor curto dos dedos e artéria dorsal do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "tunel-anterior-do-tarso",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--sole",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "fields": {
+   "pratica": {
+    "text": "No diabetes com perda de sensação, a pressão alta em um ponto da planta pode abrir ferida.",
+    "refs": [
+     {
+      "source": "pressao-no-pe-diabetico",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "limites": {
+    "text": "Planta do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 25000
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Aponeurose plantar e quatro camadas de músculos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-do-pe-em-camadas",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--medial-border-of-foot",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Borda do lado do hálux.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75029
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Arco longitudinal medial.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--lateral-border-of-foot",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Borda do lado do quinto dedo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75028
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Base do quinto metatarso, fácil de palpar no meio da borda.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 191
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--medial-part-of-longitudinal-arch-of-foot",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "fields": {
+   "pratica": {
+    "text": "No pé chato este arco cai. O exercício do pé curto levanta um pouco o navicular.",
+    "refs": [
+     {
+      "source": "pe-chato-e-pe-curto",
+      "page": 1
+     }
+    ]
+   },
+   "limites": {
+    "text": "Arco do lado de dentro do pé, do calcanhar à cabeça dos metatarsos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75032
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "É o arco mais alto. O tálus fica no topo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--lateral-part-of-longitudinal-arch-of-foot",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Arco do lado de fora do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75031
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "É quase plano.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--proximal-transverse-arch-of-foot",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Arco que cruza o meio do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75033
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Reparte o peso de lado a lado e ajuda em chão irregular.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--distal-transverse-arch-of-foot",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Arco que cruza a frente do pé, na altura da cabeça dos metatarsos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75034
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 342
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--dorsal-surfaces-of-digits-of-foot",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Dorso dos dedos do pé.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 349
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Tendões dos extensores e falanges.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--plantar-surfaces-of-digits-of-foot",
+  "type": "REGIAO",
+  "group": "Regiões do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Planta dos dedos do pé.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 348
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 1
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Tendões dos flexores e falanges.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--pele-feminina",
+  "type": "REGIAO",
+  "group": "Pele, pelos e unhas",
+  "fields": {
+   "pratica": {
+    "text": "Protege, sente e regula a temperatura. Depois de queimadura, exercício com fisioterapeuta melhora força e fôlego.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     },
+     {
+      "source": "queimadura-e-exercicio",
+      "page": 1
+     }
+    ]
+   },
+   "limites": {
+    "text": "Cobre o corpo todo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 7163
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Derme e, abaixo dela, a gordura da hipoderme.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--hair",
+  "type": "REGIAO",
+  "group": "Pele, pelos e unhas",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Pelo da cabeça.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 53667
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Cada fio nasce de um folículo, na derme.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--hairs-of-head",
+  "type": "REGIAO",
+  "group": "Pele, pelos e unhas",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Couro cabeludo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 54241
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Protege a cabeça do sol.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--eyebrow-hair",
+  "type": "REGIAO",
+  "group": "Pele, pelos e unhas",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Sobrancelha.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 54237
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Impede o suor de cair nos olhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--eyelashes",
+  "type": "REGIAO",
+  "group": "Pele, pelos e unhas",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Borda das pálpebras.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 70742
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Seguram poeira antes que chegue ao olho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--nail-plate",
+  "type": "REGIAO",
+  "group": "Pele, pelos e unhas",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "A unha protege a ponta do dedo e dá apoio para pegar coisas pequenas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   },
+   "limites": {
+    "text": "Ponta dos dedos da mão, por cima.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 54326
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Leito da unha, cheio de vasos. Por isso ela parece rosada.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--nail-plate-foot",
+  "type": "REGIAO",
+  "group": "Pele, pelos e unhas",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Ponta dos dedos do pé, por cima.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 54326
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Leito da unha, cheio de vasos. Por isso ela parece rosada.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--peryonix",
+  "type": "REGIAO",
+  "group": "Pele, pelos e unhas",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Pele em volta da unha da mão.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7071
+     },
+     {
+      "source": "unha-no-ultrassom",
+      "page": 2
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Dobras de pele que seguram a unha dos lados e na base.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "regions--peryonix-foot",
+  "type": "REGIAO",
+  "group": "Pele, pelos e unhas",
+  "cards": false,
+  "fields": {
+   "limites": {
+    "text": "Pele em volta da unha do pé.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7071
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   },
+   "embaixo": {
+    "text": "Dobras de pele que seguram a unha dos lados e na base.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 5
+     }
+    ]
+   }
+  }
+ }
+]
