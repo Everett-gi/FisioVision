@@ -1,5 +1,5 @@
 import { expect, type Page, test } from '@playwright/test'
-import { login } from './helpers'
+import { login, showAllPoints } from './helpers'
 
 // Roda em todos os tamanhos: computador, celular em pé e deitado, tablet em pé e deitado (playwright.config.ts).
 test.beforeEach(({ page }) => page.emulateMedia({ reducedMotion: 'reduce' }))
@@ -115,6 +115,7 @@ test('laboratório: nenhum nome embaixo de botão, nenhum botão em cima de outr
       const stage = page.getByRole('region', { name: 'Modelo 3D' })
       await expect(stage.getByRole('toolbar', { name: 'Câmera' })).toBeVisible({ timeout: 30_000 })
       await expect(stage.getByRole('status')).toHaveCount(0, { timeout: 30_000 })
+      await showAllPoints(page)
       // Nome aparece quando a câmera para: espera o primeiro antes de medir.
       await expect.poll(async () => (await clashes(page)).names, { timeout: 15_000 }).toBeGreaterThan(0)
       expect(await clashes(page), `${bone}${region}`).toMatchObject({ covered: [], pairs: [] })

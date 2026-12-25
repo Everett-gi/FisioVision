@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, type Page, test } from '@playwright/test'
-import { findStructure, openFold } from './helpers'
+import { findStructure, openFold, showAllPoints } from './helpers'
 
 const detail = (page: Page) => page.getByRole('region', { name: 'Estrutura escolhida' })
 const stage = (page: Page) => page.getByRole('region', { name: 'Modelo 3D' })
@@ -164,6 +164,7 @@ test('modelo que falha avisa e deixa tentar de novo', async ({ page }) => {
 test('busca aberta, corte e nomes no palco passam no axe', async ({ page }) => {
   await page.goto('/laboratorio?estrutura=skeleton--scapula&lado=direito')
   await modelsReady(page)
+  await showAllPoints(page)
   await openSheet(page, 'Camadas e ferramentas')
   await page.getByRole('button', { name: 'Plano de corte' }).click()
   await page.getByRole('checkbox', { name: 'Ativar corte' }).check()
