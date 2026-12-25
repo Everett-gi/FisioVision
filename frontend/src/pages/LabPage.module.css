@@ -378,7 +378,8 @@
   /* No canto que a bússola deixou livre, só com o nome e o X: no meio, a região cobria a estrutura escolhida. */
   .lab[data-chosen="true"] .region.region {
     inset: var(--space-3) auto auto var(--space-3);
-    max-inline-size: calc(100% - 3 * var(--tap) - 2 * var(--space-2) - 3 * var(--space-3));
+    /* O que sobra dos quatro botões do canto. */
+    max-inline-size: calc(100% - 4 * var(--tap) - 3 * var(--space-2) - 3 * var(--space-3));
     flex-wrap: nowrap;
     padding-inline: var(--space-3) 0;
     line-height: 1.2;
