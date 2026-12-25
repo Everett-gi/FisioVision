@@ -1,0 +1,472 @@
+[
+  {
+    "id": "partes-moles-dor-lateral-do-quadril",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Dor bem do lado do quadril, sobre o trocanter. De onde ela quase sempre vem?",
+    "choices": [
+      {
+        "text": "Da bolsa trocantérica inchada",
+        "correct": false,
+        "explanation": "Aparece em cerca de 20% dos casos."
+      },
+      {
+        "text": "Do tendão do glúteo médio ou mínimo",
+        "correct": true,
+        "explanation": "É o achado mais comum."
+      },
+      {
+        "text": "Do trato iliotibial no joelho",
+        "correct": false,
+        "explanation": "Dá dor do lado de fora do joelho."
+      }
+    ],
+    "explanation": "Por isso o nome \"bursite\" engana.",
+    "conceptId": "muscles--trochanteric-bursa-of-gluteus-medius-muscle",
+    "taxonomyId": "membros-inferiores--quadril",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "bolsas-do-quadril",
+        "page": 10,
+        "to": 11
+      },
+      {
+        "source": "sindrome-do-trato-iliotibial",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "partes-moles-de-quervain",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Na tenossinovite de De Quervain, o que mais aliviou nos estudos?",
+    "choices": [
+      {
+        "text": "Só esperar",
+        "correct": false,
+        "explanation": "Os estudos mostram ganho com tratamento."
+      },
+      {
+        "text": "Infiltração junto com tala do polegar",
+        "correct": true,
+        "explanation": "As duas juntas foram melhores."
+      },
+      {
+        "text": "Tala para o punho sem o polegar",
+        "correct": false,
+        "explanation": "A tala dos estudos inclui o polegar."
+      }
+    ],
+    "explanation": "A bainha inflamada é a do abdutor longo e do extensor curto do polegar.",
+    "conceptId": "muscles--tendon-sheath-abd-pollicis-longus-ext-pollicis-brevis",
+    "taxonomyId": "membros-superiores--punho-e-mao",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "tenossinovite-de-de-quervain",
+        "page": 1
+      },
+      {
+        "source": "tenossinovite-de-de-quervain",
+        "page": 33
+      }
+    ]
+  },
+  {
+    "id": "partes-moles-dedo-que-pede-medico",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Dedo inchado, quente e que dói muito ao esticar. O que pode ser?",
+    "choices": [
+      {
+        "text": "Infecção na bainha dos flexores",
+        "correct": true,
+        "explanation": "Corre da mão ao punho. Pede médico logo."
+      },
+      {
+        "text": "Doença de Dupuytren",
+        "correct": false,
+        "explanation": "A aponeurose engrossa e puxa o dedo aos poucos."
+      },
+      {
+        "text": "Dedo em martelo",
+        "correct": false,
+        "explanation": "A ponta cai e não estica sozinha."
+      }
+    ],
+    "explanation": "A bainha costuma seguir pelo dedo mínimo.",
+    "conceptId": "muscles--common-flexor-tendon-sheath",
+    "taxonomyId": "membros-superiores--punho-e-mao",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "infeccao-nas-bainhas-da-mao",
+        "page": 7
+      },
+      {
+        "source": "doenca-de-dupuytren",
+        "page": 1
+      },
+      {
+        "source": "fratura-das-falanges",
+        "page": 1
+      },
+      {
+        "source": "dedo-em-martelo",
+        "page": 1,
+        "to": 2
+      }
+    ]
+  },
+  {
+    "id": "partes-moles-perna-dura",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Dor muito forte com a perna dura depois de uma pancada. O que pode ser?",
+    "choices": [
+      {
+        "text": "Cisto de Baker",
+        "correct": false,
+        "explanation": "Fica atrás do joelho. O líquido costuma vir de dentro dele."
+      },
+      {
+        "text": "Aumento da pressão dentro de um compartimento",
+        "correct": true,
+        "explanation": "A fáscia não estica. O músculo e o nervo sofrem."
+      },
+      {
+        "text": "Meralgia parestésica",
+        "correct": false,
+        "explanation": "Dá queimação e dormência na coxa."
+      }
+    ],
+    "explanation": "É urgência.",
+    "conceptId": "muscles--crural-fascia",
+    "taxonomyId": "membros-inferiores--perna",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "fascia-da-perna",
+        "page": 1,
+        "to": 2
+      },
+      {
+        "source": "cisto-de-baker",
+        "page": 2
+      },
+      {
+        "source": "cisto-de-baker",
+        "page": 8
+      },
+      {
+        "source": "nervos-da-pele-dos-membros",
+        "page": 4
+      },
+      {
+        "source": "nervos-da-pele-dos-membros",
+        "page": 18
+      },
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "partes-moles-cisto-de-baker",
+    "type": "ESCOLHA_UNICA",
+    "stem": "De onde costuma vir o líquido do cisto de Baker?",
+    "choices": [
+      {
+        "text": "De uma veia entupida",
+        "correct": false,
+        "explanation": "Isso é trombose."
+      },
+      {
+        "text": "De uma infecção na pele",
+        "correct": false,
+        "explanation": "Em geral o líquido vem da articulação."
+      },
+      {
+        "text": "De um problema dentro do joelho",
+        "correct": true,
+        "explanation": "O líquido passa da articulação para a bolsa."
+      }
+    ],
+    "explanation": "O cisto é a bolsa do semimembranoso cheia de líquido.",
+    "conceptId": "muscles--semimembranosus-bursa",
+    "taxonomyId": "membros-inferiores--joelho",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "cisto-de-baker",
+        "page": 2
+      },
+      {
+        "source": "cisto-de-baker",
+        "page": 8
+      },
+      {
+        "source": "trombose-e-andar",
+        "page": 2
+      },
+      {
+        "source": "trombose-e-andar",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "partes-moles-diastase",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "Já há boa prova de qual exercício fecha melhor a diástase depois do parto.",
+    "statementTrue": false,
+    "explanation": "Ainda não há boa prova.",
+    "conceptId": "muscles--linea-alba",
+    "taxonomyId": "tronco--abdome-e-parede-abdominal",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "diastase-e-exercicio",
+        "page": 1
+      },
+      {
+        "source": "largura-da-linha-alba",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "partes-moles-tendao-calcaneo",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Na tendinopatia do tendão calcâneo, por onde começar?",
+    "choices": [
+      {
+        "text": "Repouso total",
+        "correct": false,
+        "explanation": "O começo é exercício."
+      },
+      {
+        "text": "Exercício excêntrico",
+        "correct": true,
+        "explanation": "Laser junto ou onda de choque são opções."
+      },
+      {
+        "text": "Cirurgia",
+        "correct": false,
+        "explanation": "O começo é exercício."
+      }
+    ],
+    "explanation": "O tendão une o gastrocnêmio, o sóleo e o plantar ao calcanhar.",
+    "conceptId": "muscles--calcaneal-tendon",
+    "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "tendinopatia-do-calcaneo",
+        "page": 1
+      },
+      {
+        "source": "ultrassom-do-tornozelo-e-do-pe",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "partes-moles-bolsa-e-gesto",
+    "type": "ASSOCIACAO",
+    "stem": "Ligue cada bolsa ao que costuma irritar.",
+    "pairs": [
+      {
+        "left": "Pré-patelar",
+        "right": "Trabalhar ajoelhado"
+      },
+      {
+        "left": "Isquiática",
+        "right": "Ficar sentado"
+      },
+      {
+        "left": "Atrás do calcâneo",
+        "right": "Correr na subida"
+      },
+      {
+        "left": "Sobre o maléolo",
+        "right": "Bota ou calçado apertado"
+      }
+    ],
+    "explanation": "Joelheira ajuda a proteger a pré-patelar.",
+    "conceptId": "muscles--subcutaneous-prepatellar-bursa",
+    "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 9
+      },
+      {
+        "source": "bolsa-do-calcaneo",
+        "page": 2
+      },
+      {
+        "source": "bolsa-do-maleolo",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "musculo-flexores-do-pescoco",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Na dor crônica do pescoço, que treino melhora o controle do longo do pescoço?",
+    "choices": [
+      {
+        "text": "Pesado, levantando a cabeça inteira",
+        "correct": false,
+        "explanation": "O treino estudado é leve."
+      },
+      {
+        "text": "Leve, deitado, com o gesto de dizer sim",
+        "correct": true,
+        "explanation": "É a flexão da cabeça sobre o pescoço."
+      },
+      {
+        "text": "Girar a cabeça com força",
+        "correct": false,
+        "explanation": "O gesto é dizer sim, não dizer não."
+      }
+    ],
+    "explanation": "Este músculo costuma ficar menos ativo na dor crônica.",
+    "conceptId": "muscles--longus-cervicis-muscle",
+    "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "flexores-profundos-do-pescoco",
+        "page": 1,
+        "to": 2
+      }
+    ]
+  },
+  {
+    "id": "musculo-que-move-o-olho",
+    "type": "ASSOCIACAO",
+    "stem": "Ligue cada músculo do olho ao nervo dele.",
+    "pairs": [
+      {
+        "left": "Reto lateral",
+        "right": "Abducente"
+      },
+      {
+        "left": "Oblíquo superior",
+        "right": "Troclear"
+      },
+      {
+        "left": "Reto medial",
+        "right": "Oculomotor"
+      }
+    ],
+    "explanation": "O oculomotor move também os retos de cima e de baixo e o oblíquo inferior.",
+    "conceptId": "muscles--lateral-rectus-muscle",
+    "taxonomyId": "cabeca-e-pescoco--nervos-e-plexos",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "musculos-do-olho",
+        "page": 3
+      },
+      {
+        "source": "fma",
+        "page": 49035,
+        "to": 49037
+      },
+      {
+        "source": "fma",
+        "page": 49039,
+        "to": 49040
+      }
+    ]
+  },
+  {
+    "id": "musculo-multifido",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Na dor lombar crônica, o que costuma acontecer com o multífido?",
+    "choices": [
+      {
+        "text": "Fica mais grosso e mais forte",
+        "correct": false,
+        "explanation": "É o contrário."
+      },
+      {
+        "text": "Pode ficar inibido e perder volume",
+        "correct": true,
+        "explanation": "Ele dá quase dois terços da firmeza da lombar."
+      },
+      {
+        "text": "Não muda",
+        "correct": false,
+        "explanation": "Pode perder volume."
+      }
+    ],
+    "explanation": "Exercício de controle motor com orientação diminui a dor no curto prazo.",
+    "conceptId": "muscles--multifidus-lumborum-muscle",
+    "taxonomyId": "tronco--coluna-vertebral",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "multifido-e-lombalgia",
+        "page": 1,
+        "to": 2
+      },
+      {
+        "source": "multifido-e-lombalgia",
+        "page": 6
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 11
+      },
+      {
+        "source": "musculos-da-coluna-na-imagem",
+        "page": 21
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 119
+      }
+    ]
+  },
+  {
+    "id": "musculo-pe-curto",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Para que serve o exercício do pé curto?",
+    "choices": [
+      {
+        "text": "Treinar os músculos pequenos do pé",
+        "correct": true,
+        "explanation": "Melhora o arco e o equilíbrio em movimento."
+      },
+      {
+        "text": "Alongar a panturrilha",
+        "correct": false,
+        "explanation": "O alvo são os músculos da planta."
+      },
+      {
+        "text": "Fortalecer o tibial anterior",
+        "correct": false,
+        "explanation": "O alvo são os músculos da planta."
+      }
+    ],
+    "explanation": "No pé chato, ele levanta um pouco o navicular.",
+    "conceptId": "muscles--abductor-hallucis",
+    "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "musculos-pequenos-do-pe",
+        "page": 1,
+        "to": 2
+      },
+      {
+        "source": "pe-chato-e-pe-curto",
+        "page": 1
+      }
+    ]
+  }
+]

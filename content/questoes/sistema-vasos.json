@@ -1,0 +1,465 @@
+[
+  {
+    "id": "vaso-caminho-do-sangue",
+    "type": "ORDENACAO",
+    "stem": "Ordene o caminho do sangue, da volta do corpo até a saída para o corpo.",
+    "choices": [
+      {
+        "text": "Átrio direito",
+        "correct": false
+      },
+      {
+        "text": "Ventrículo direito",
+        "correct": false
+      },
+      {
+        "text": "Pulmões",
+        "correct": false
+      },
+      {
+        "text": "Átrio esquerdo",
+        "correct": false
+      },
+      {
+        "text": "Ventrículo esquerdo",
+        "correct": false
+      }
+    ],
+    "explanation": "O lado direito manda para os pulmões. O esquerdo, para o corpo todo.",
+    "conceptId": "vessels--right-atrium",
+    "taxonomyId": "tronco--caixa-toracica",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 19
+      }
+    ]
+  },
+  {
+    "id": "vaso-claudicacao",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "Quem sente dor ao andar por artéria entupida na perna deve evitar caminhar.",
+    "statementTrue": false,
+    "explanation": "O programa de caminhada é seguro, mesmo feito em casa.",
+    "conceptId": "vessels--femoral-artery",
+    "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "claudicacao-e-exercicio",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "vaso-trombose-e-andar",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Trombose de veia funda na perna, com o remédio certo já em uso. O que se sabe sobre andar cedo?",
+    "choices": [
+      {
+        "text": "Não aumenta o risco de embolia",
+        "correct": true,
+        "explanation": "Foi o que mostrou a soma dos estudos."
+      },
+      {
+        "text": "Aumenta o risco de embolia",
+        "correct": false,
+        "explanation": "Os estudos não mostraram isso."
+      },
+      {
+        "text": "Só pode depois que a veia abrir",
+        "correct": false,
+        "explanation": "Os estudos compararam andar cedo com ficar na cama e não viram mais embolia."
+      }
+    ],
+    "explanation": "Vale para quem já está com o anticoagulante.",
+    "conceptId": "vessels--femoral-vein",
+    "taxonomyId": "membros-inferiores--perna",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "trombose-e-andar",
+        "page": 2
+      },
+      {
+        "source": "trombose-e-andar",
+        "page": 12
+      }
+    ]
+  },
+  {
+    "id": "vaso-braco-inchado",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Depois de muito esforço, o braço fica inchado, roxo e pesado. Em que pensar?",
+    "choices": [
+      {
+        "text": "Trombose da veia subclávia",
+        "correct": true,
+        "explanation": "O sangue do braço não volta bem."
+      },
+      {
+        "text": "Aperto da artéria subclávia",
+        "correct": false,
+        "explanation": "O braço dói e fica pálido, e o pulso enfraquece."
+      },
+      {
+        "text": "Nervo ulnar preso",
+        "correct": false,
+        "explanation": "Dá formigamento no mínimo e no anelar."
+      },
+      {
+        "text": "Bolsa subacromial inflamada",
+        "correct": false,
+        "explanation": "Dói ao abrir o braço."
+      }
+    ],
+    "explanation": "Aparece depois de muito esforço com o braço.",
+    "conceptId": "vessels--right-subclavian-vein",
+    "taxonomyId": "membros-superiores--ombro",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "desfiladeiro-toracico",
+        "page": 1,
+        "to": 2
+      },
+      {
+        "source": "desfiladeiro-toracico",
+        "page": 4
+      },
+      {
+        "source": "compressao-de-nervos-do-braco",
+        "page": 9
+      },
+      {
+        "source": "nervo-ulnar-no-cotovelo",
+        "page": 2
+      },
+      {
+        "source": "anatomia-do-ombro-na-imagem",
+        "page": 16
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "vaso-dor-com-pulsacao",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Dor nas costas com pulsação na barriga. Em que pensar primeiro?",
+    "choices": [
+      {
+        "text": "Hérnia de disco lombar",
+        "correct": false,
+        "explanation": "Pode dar ciática, sem pulsação na barriga."
+      },
+      {
+        "text": "Pedra no rim",
+        "correct": false,
+        "explanation": "Dá cólica no lado das costas."
+      },
+      {
+        "text": "Aneurisma da aorta abdominal",
+        "correct": true,
+        "explanation": "Dor forte é sinal de risco de romper."
+      },
+      {
+        "text": "Dor da sacroilíaca",
+        "correct": false,
+        "explanation": "Pode dar dor lombar, sem pulsação na barriga."
+      }
+    ],
+    "explanation": "Dor forte é urgência: a artéria pode romper.",
+    "conceptId": "vessels--abdominal-aorta",
+    "taxonomyId": "tronco--abdome-e-parede-abdominal",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "aneurisma-da-aorta",
+        "page": 8
+      },
+      {
+        "source": "aneurisma-da-aorta",
+        "page": 11
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 7
+      },
+      {
+        "source": "exercicio-na-hernia-lombar",
+        "page": 1
+      },
+      {
+        "source": "reabsorcao-da-hernia-lombar",
+        "page": 1
+      },
+      {
+        "source": "colica-renal",
+        "page": 1
+      },
+      {
+        "source": "articulacao-sacroiliaca",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "vaso-disseccao",
+    "type": "ESCOLHA_MULTIPLA",
+    "stem": "Dor nova no pescoço ou na cabeça pode ser um rasgo na parede de uma artéria, que leva a um AVC. Em que artérias?",
+    "choices": [
+      {
+        "text": "Carótida comum",
+        "correct": true,
+        "explanation": "Leva sangue para a cabeça e o pescoço."
+      },
+      {
+        "text": "Vertebral",
+        "correct": true,
+        "explanation": "Leva sangue para a medula, o tronco encefálico e o cerebelo."
+      },
+      {
+        "text": "Torácica interna",
+        "correct": false,
+        "explanation": "Leva sangue para a frente do tórax."
+      },
+      {
+        "text": "Toracodorsal",
+        "correct": false,
+        "explanation": "Leva sangue para o latíssimo do dorso."
+      }
+    ],
+    "explanation": "A dor pode vir antes dos outros sinais.",
+    "conceptId": "vessels--vertebral-artery",
+    "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "disseccao-no-pescoco",
+        "page": 1,
+        "to": 2
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 20
+      },
+      {
+        "source": "retalho-toracodorsal",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "vaso-teste-de-allen",
+    "type": "ESCOLHA_UNICA",
+    "stem": "O que o teste de Allen mostra?",
+    "choices": [
+      {
+        "text": "Se as duas artérias do punho enchem a mão",
+        "correct": true,
+        "explanation": "São a radial e a ulnar, ligadas pelos arcos da palma."
+      },
+      {
+        "text": "Se o nervo mediano está apertado",
+        "correct": false,
+        "explanation": "Isso é a síndrome do túnel do carpo."
+      },
+      {
+        "text": "Se a artéria subclávia está apertada",
+        "correct": false,
+        "explanation": "Para isso se vê o pulso com o movimento do braço."
+      }
+    ],
+    "explanation": "O arco da palma pode ser incompleto desde sempre, sem ser doença.",
+    "conceptId": "vessels--superficial-palmar-arch",
+    "taxonomyId": "membros-superiores--punho-e-mao",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "teste-de-allen",
+        "page": 1
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 103
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 8
+      },
+      {
+        "source": "desfiladeiro-toracico",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "vaso-espaco-quadrangular",
+    "type": "ESCOLHA_MULTIPLA",
+    "stem": "O que passa pelo espaço quadrangular, atrás da axila?",
+    "choices": [
+      {
+        "text": "Nervo axilar",
+        "correct": true,
+        "explanation": "Move o deltoide e o redondo menor."
+      },
+      {
+        "text": "Artéria circunflexa posterior do úmero",
+        "correct": true,
+        "explanation": "Leva sangue ao deltoide."
+      },
+      {
+        "text": "Nervo radial",
+        "correct": false,
+        "explanation": "Desce por trás do úmero, entre as cabeças do tríceps."
+      },
+      {
+        "text": "Nervo ulnar",
+        "correct": false,
+        "explanation": "Desce pelo braço e passa atrás do cotovelo."
+      }
+    ],
+    "explanation": "Quem repete o braço acima da cabeça pode apertar a artéria ali.",
+    "conceptId": "vessels--posterior-circumflex-humeral-artery",
+    "taxonomyId": "membros-superiores--ombro",
+    "difficulty": "DIFICIL",
+    "refs": [
+      {
+        "source": "espaco-quadrangular",
+        "page": 1
+      },
+      {
+        "source": "ombro-no-volei",
+        "page": 2
+      },
+      {
+        "source": "fma",
+        "page": 22684
+      },
+      {
+        "source": "compressao-de-nervos-do-braco",
+        "page": 3,
+        "to": 6
+      },
+      {
+        "source": "compressao-de-nervos-do-braco",
+        "page": 9
+      },
+      {
+        "source": "plexo-braquial-no-esporte",
+        "page": 5
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 44
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 46
+      },
+      {
+        "source": "lesao-do-nervo-radial",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "vaso-ritmo-do-coracao",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Que artéria leva sangue ao sistema que dá o ritmo do coração?",
+    "choices": [
+      {
+        "text": "Coronária esquerda",
+        "correct": false,
+        "explanation": "Leva sangue ao lado esquerdo e ao septo."
+      },
+      {
+        "text": "Coronária direita",
+        "correct": true,
+        "explanation": "Leva sangue também ao átrio direito."
+      },
+      {
+        "text": "Torácica interna",
+        "correct": false,
+        "explanation": "Leva sangue à frente da parede do tórax."
+      }
+    ],
+    "explanation": "Depois do infarto, a reabilitação com exercício diminui as mortes por problema no coração.",
+    "conceptId": "vessels--right-coronary-artery",
+    "taxonomyId": "tronco--caixa-toracica",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 19,
+        "to": 20
+      },
+      {
+        "source": "reabilitacao-cardiaca",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "vaso-cabeca-do-femur",
+    "type": "RESPOSTA_CURTA",
+    "stem": "Que artéria leva sangue à cabeça do fêmur e pode ser lesada na cirurgia do quadril?",
+    "accepted": [
+      "Circunflexa femoral medial",
+      "Artéria circunflexa femoral medial",
+      "Artéria circunflexa medial do fêmur",
+      "Circunflexa medial da coxa"
+    ],
+    "explanation": "Sem ela, a cabeça do osso fica em risco.",
+    "conceptId": "vessels--medial-circumflex-femoral-artery",
+    "taxonomyId": "membros-inferiores--quadril",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "circunflexa-femoral-medial",
+        "page": 1,
+        "to": 2
+      }
+    ]
+  },
+  {
+    "id": "vaso-insuficiencia-cardiaca",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Na insuficiência cardíaca, o que o exercício com supervisão faz?",
+    "choices": [
+      {
+        "text": "Melhora a qualidade de vida e diminui as internações",
+        "correct": true,
+        "explanation": "É o que mostram os estudos."
+      },
+      {
+        "text": "Piora o coração, por isso se evita",
+        "correct": false,
+        "explanation": "Os estudos mostram melhora."
+      },
+      {
+        "text": "Só serve para perder peso",
+        "correct": false,
+        "explanation": "O ganho é na qualidade de vida e nas internações."
+      }
+    ],
+    "explanation": "O ventrículo esquerdo manda o sangue para os músculos no esforço.",
+    "conceptId": "vessels--left-ventricle",
+    "taxonomyId": "tronco--caixa-toracica",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 19
+      },
+      {
+        "source": "exercicio-na-insuficiencia-cardiaca",
+        "page": 1
+      }
+    ]
+  }
+]

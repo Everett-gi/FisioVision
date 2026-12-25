@@ -1,0 +1,349 @@
+[
+  {
+    "id": "osso-soco",
+    "type": "ESCOLHA_UNICA",
+    "stem": "A pessoa deu um soco na parede e quebrou um osso da mão. Qual costuma ser?",
+    "choices": [
+      {
+        "text": "A base do primeiro metacarpal",
+        "correct": false,
+        "explanation": "É a fratura de Bennett, que costuma sair do lugar."
+      },
+      {
+        "text": "A falange distal",
+        "correct": false,
+        "explanation": "É a que mais quebra na mão, mas não é a do soco."
+      },
+      {
+        "text": "O quinto metacarpal, perto da cabeça",
+        "correct": true,
+        "explanation": "Sem desvio, prender o mínimo ao anular dá menos dor que o gesso."
+      }
+    ],
+    "explanation": "Quem prende o dedo ao vizinho volta antes ao trabalho.",
+    "conceptId": "skeleton--5th-metacarpal-bone",
+    "taxonomyId": "membros-superiores--punho-e-mao",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "fratura-do-colo-do-quinto-metacarpal",
+        "page": 5
+      },
+      {
+        "source": "enfaixar-o-dedo-ao-vizinho",
+        "page": 6
+      },
+      {
+        "source": "enfaixar-o-dedo-ao-vizinho",
+        "page": 8
+      },
+      {
+        "source": "base-do-primeiro-metacarpal",
+        "page": 1,
+        "to": 2
+      },
+      {
+        "source": "fratura-das-falanges",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "osso-dedo-em-martelo",
+    "type": "ESCOLHA_UNICA",
+    "stem": "A ponta do dedo cai e não estica sozinha. Qual é o tratamento que costuma resolver?",
+    "choices": [
+      {
+        "text": "Tala com o punho reto",
+        "correct": false,
+        "explanation": "A articulação que precisa ficar reta é a última do dedo."
+      },
+      {
+        "text": "Tala com a última articulação reta, o tempo todo",
+        "correct": true,
+        "explanation": "É o dedo em martelo."
+      },
+      {
+        "text": "Mexer a ponta desde o primeiro dia",
+        "correct": false,
+        "explanation": "A tala fica o tempo todo."
+      }
+    ],
+    "explanation": "A falange distal é a que mais quebra na mão.",
+    "conceptId": "skeleton--distal-phalanx-of-2d-finger",
+    "taxonomyId": "membros-superiores--punho-e-mao",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "fratura-das-falanges",
+        "page": 1
+      },
+      {
+        "source": "dedo-em-martelo",
+        "page": 1,
+        "to": 2
+      }
+    ]
+  },
+  {
+    "id": "osso-costela-quebrada",
+    "type": "ESCOLHA_MULTIPLA",
+    "stem": "Costela quebrada. O que faz parte do cuidado?",
+    "choices": [
+      {
+        "text": "Controlar a dor",
+        "correct": true,
+        "explanation": "Costela quebrada dói ao respirar."
+      },
+      {
+        "text": "Exercício respiratório",
+        "correct": true,
+        "explanation": "Faz parte do cuidado."
+      },
+      {
+        "text": "Andar cedo",
+        "correct": true,
+        "explanation": "Faz parte do cuidado."
+      },
+      {
+        "text": "Ficar na cama até a dor sumir",
+        "correct": false,
+        "explanation": "Andar cedo é que faz parte do cuidado."
+      }
+    ],
+    "explanation": "O risco é a pneumonia, maior quanto mais costelas e mais idade.",
+    "conceptId": "skeleton--third-rib",
+    "taxonomyId": "tronco--caixa-toracica",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "fratura-de-costelas",
+        "page": 1,
+        "to": 2
+      },
+      {
+        "source": "fratura-de-costelas",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "osso-costela-que-escorrega",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Dor em pontada embaixo das costelas, às vezes com estalo. Que costela costuma estar solta?",
+    "choices": [
+      {
+        "text": "A primeira",
+        "correct": false,
+        "explanation": "Dor nela pode ir para o braço."
+      },
+      {
+        "text": "A décima",
+        "correct": true,
+        "explanation": "As costelas 8 a 10 podem ficar soltas. A 10ª é a mais atingida."
+      },
+      {
+        "text": "A terceira",
+        "correct": false,
+        "explanation": "A mais atingida é a 10ª."
+      }
+    ],
+    "explanation": "A dor piora ao mexer.",
+    "conceptId": "skeleton--tenth-rib",
+    "taxonomyId": "tronco--caixa-toracica",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "costela-que-escorrega",
+        "page": 1
+      },
+      {
+        "source": "ligamentos-costovertebrais",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "osso-conta-as-costelas",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Que ponto do esterno marca a segunda costela?",
+    "choices": [
+      {
+        "text": "O processo xifoide",
+        "correct": false,
+        "explanation": "Fica na ponta de baixo."
+      },
+      {
+        "text": "A incisura jugular",
+        "correct": false,
+        "explanation": "Fica no alto, entre as clavículas."
+      },
+      {
+        "text": "O ângulo do esterno",
+        "correct": true,
+        "explanation": "Dali se contam as outras para baixo."
+      }
+    ],
+    "explanation": "O ângulo é a dobra entre o manúbrio e o corpo do esterno.",
+    "conceptId": "skeleton--costal-cartilage-of-2nd-rib",
+    "taxonomyId": "tronco--caixa-toracica",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "osso-vertebra-que-mais-quebra",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Na osteoporose, que vértebra quebra mais?",
+    "choices": [
+      {
+        "text": "C7",
+        "correct": false,
+        "explanation": "Não está na faixa em que a fratura é mais comum."
+      },
+      {
+        "text": "L1",
+        "correct": true,
+        "explanation": "A fratura é mais comum entre T11 e L3."
+      },
+      {
+        "text": "T3",
+        "correct": false,
+        "explanation": "A frente dela pode ceder e dar cifose, mas a L1 quebra mais."
+      },
+      {
+        "text": "L5",
+        "correct": false,
+        "explanation": "Fica abaixo da faixa mais comum."
+      }
+    ],
+    "explanation": "Exercício junto com manejo da dor ajudou idosos a andar mais.",
+    "conceptId": "skeleton--vertebra-l1",
+    "taxonomyId": "tronco--coluna-vertebral",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "fratura-da-vertebra-por-osteoporose",
+        "page": 3
+      },
+      {
+        "source": "reabilitacao-na-fratura-da-vertebra",
+        "page": 1
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "osso-dedo-do-pe",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "Dedo do pé quebrado quase sempre precisa de cirurgia.",
+    "statementTrue": false,
+    "explanation": "Quase sempre basta prender ao dedo vizinho e usar calçado de sola dura.",
+    "conceptId": "skeleton--proximal-phalanx-of-first-finger-of-foot",
+    "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "fratura-do-dedo-do-pe",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "osso-embaixo-do-halux",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Atleta com dor embaixo do hálux. Que ossos pequenos podem estar doendo?",
+    "choices": [
+      {
+        "text": "Os cuneiformes",
+        "correct": false,
+        "explanation": "Ficam no meio do pé."
+      },
+      {
+        "text": "Os sesamoides",
+        "correct": true,
+        "explanation": "Ficam embaixo da cabeça do primeiro metatarsal."
+      },
+      {
+        "text": "As falanges distais",
+        "correct": false,
+        "explanation": "Ficam na ponta dos dedos."
+      }
+    ],
+    "explanation": "Palmilha e menos carga ajudam parte das pessoas, mas a dor volta com frequência.",
+    "conceptId": "skeleton--sesamoid-bones-of-foot",
+    "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "sesamoidite",
+        "page": 1,
+        "to": 2
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 8
+      },
+      {
+        "source": "ultrassom-do-antepe",
+        "page": 9
+      }
+    ]
+  },
+  {
+    "id": "osso-falange-da-mao",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "A maioria das fraturas de falange da mão se trata sem cirurgia.",
+    "statementTrue": true,
+    "explanation": "São cerca de três em cada quatro. O desvio e o giro do dedo é que decidem.",
+    "conceptId": "skeleton--proximal-phalanx-of-1st-finger",
+    "taxonomyId": "membros-superiores--punho-e-mao",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "fratura-das-falanges",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "osso-crianca-e-pelve",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Fratura da pelve na criança lesa a cartilagem do acetábulo. O que pode acontecer?",
+    "choices": [
+      {
+        "text": "Nada, porque a criança cola sozinha",
+        "correct": false,
+        "explanation": "A lesão da cartilagem muda o crescimento."
+      },
+      {
+        "text": "O acetábulo cresce raso e o quadril sai do lugar",
+        "correct": true,
+        "explanation": "É a cartilagem trirradiada."
+      },
+      {
+        "text": "A sínfise púbica se fecha",
+        "correct": false,
+        "explanation": "A lesão é no acetábulo."
+      }
+    ],
+    "explanation": "É a cartilagem que deixa o acetábulo crescer.",
+    "conceptId": "joints--triradiate-cartilage",
+    "taxonomyId": "membros-inferiores--quadril",
+    "difficulty": "DIFICIL",
+    "refs": [
+      {
+        "source": "cartilagem-trirradiada",
+        "page": 1,
+        "to": 2
+      }
+    ]
+  }
+]

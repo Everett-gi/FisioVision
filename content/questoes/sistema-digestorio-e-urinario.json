@@ -1,0 +1,363 @@
+[
+  {
+    "id": "visceras-caminho-da-comida",
+    "type": "ORDENACAO",
+    "stem": "Ordene o caminho da comida depois da boca.",
+    "choices": [
+      {
+        "text": "Faringe",
+        "correct": false
+      },
+      {
+        "text": "Esôfago",
+        "correct": false
+      },
+      {
+        "text": "Estômago",
+        "correct": false
+      },
+      {
+        "text": "Duodeno",
+        "correct": false
+      },
+      {
+        "text": "Jejuno",
+        "correct": false
+      },
+      {
+        "text": "Colo ascendente",
+        "correct": false
+      },
+      {
+        "text": "Colo transverso",
+        "correct": false
+      },
+      {
+        "text": "Colo descendente",
+        "correct": false
+      }
+    ],
+    "explanation": "No duodeno chegam a bile e o suco do pâncreas.",
+    "conceptId": "organs--oesophagus",
+    "taxonomyId": "tronco--abdome-e-parede-abdominal",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 22,
+        "to": 23
+      }
+    ]
+  },
+  {
+    "id": "visceras-caminho-da-urina",
+    "type": "ORDENACAO",
+    "stem": "Ordene o caminho da urina.",
+    "choices": [
+      {
+        "text": "Rim",
+        "correct": false
+      },
+      {
+        "text": "Ureter",
+        "correct": false
+      },
+      {
+        "text": "Bexiga",
+        "correct": false
+      },
+      {
+        "text": "Uretra",
+        "correct": false
+      }
+    ],
+    "explanation": "A vontade de urinar começa com uns 150 mL na bexiga.",
+    "conceptId": "organs--kidney",
+    "taxonomyId": "tronco--pelve",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "visceras-onde-fica",
+    "type": "ASSOCIACAO",
+    "stem": "Ligue cada órgão ao lugar dele.",
+    "pairs": [
+      {
+        "left": "Fígado",
+        "right": "Alto do abdome, à direita"
+      },
+      {
+        "left": "Baço",
+        "right": "Alto do abdome, à esquerda"
+      },
+      {
+        "left": "Rins",
+        "right": "Atrás, dos lados da coluna"
+      },
+      {
+        "left": "Bexiga",
+        "right": "Pelve, atrás do púbis"
+      }
+    ],
+    "explanation": "Saber o lugar ajuda a suspeitar de dor que não vem do músculo.",
+    "conceptId": "organs--liver",
+    "taxonomyId": "tronco--abdome-e-parede-abdominal",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 15
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 21
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 23
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "visceras-dor-no-ombro",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Depois de uma pancada na barriga, a pessoa tem dor no ombro esquerdo, e o ombro se mexe bem. Em que pensar?",
+    "choices": [
+      {
+        "text": "Pedra no rim",
+        "correct": false,
+        "explanation": "Dá cólica no lado das costas."
+      },
+      {
+        "text": "Bolsa subacromial inflamada",
+        "correct": false,
+        "explanation": "Dói ao abrir o braço."
+      },
+      {
+        "text": "Hérnia de disco C5-C6",
+        "correct": false,
+        "explanation": "Dá dor no pescoço, no ombro e no braço."
+      },
+      {
+        "text": "Baço rompido",
+        "correct": true,
+        "explanation": "É o sinal de Kehr. O baço fica logo abaixo do diafragma."
+      }
+    ],
+    "explanation": "É urgência, não caso de ombro.",
+    "conceptId": "organs--spleen",
+    "taxonomyId": "tronco--abdome-e-parede-abdominal",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 7
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 9
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 15
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 21
+      },
+      {
+        "source": "colica-renal",
+        "page": 1
+      },
+      {
+        "source": "anatomia-do-ombro-na-imagem",
+        "page": 16
+      },
+      {
+        "source": "terapia-manual-na-radiculopatia-cervical",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "visceras-pedra-no-ureter",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Por que dói tanto quando uma pedra para no ureter?",
+    "choices": [
+      {
+        "text": "A pedra aperta o nervo isquiático",
+        "correct": false,
+        "explanation": "O ureter desce do rim até a bexiga, longe desse nervo."
+      },
+      {
+        "text": "O músculo da parede do ureter contrai",
+        "correct": true,
+        "explanation": "A dor é forte, no lado das costas e na virilha."
+      },
+      {
+        "text": "A bexiga enche demais",
+        "correct": false,
+        "explanation": "A bexiga só pede para esvaziar com uns 150 mL."
+      }
+    ],
+    "explanation": "Dor em cólica no lado das costas pode vir do rim.",
+    "conceptId": "organs--ureter",
+    "taxonomyId": "tronco--abdome-e-parede-abdominal",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "colica-renal",
+        "page": 1
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 25
+      }
+    ]
+  },
+  {
+    "id": "visceras-esfincter-que-se-treina",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Por que dá para treinar o esfíncter externo da uretra?",
+    "choices": [
+      {
+        "text": "É movido pelo nervo vago",
+        "correct": false,
+        "explanation": "O vago move a faringe e a laringe."
+      },
+      {
+        "text": "Contrai sozinho quando a bexiga enche",
+        "correct": false,
+        "explanation": "O externo é voluntário."
+      },
+      {
+        "text": "É voluntário e depende do nervo pudendo",
+        "correct": true,
+        "explanation": "A pessoa contrai quando quer."
+      }
+    ],
+    "explanation": "O treino do assoalho pélvico diminui a perda de urina na mulher.",
+    "conceptId": "organs--urethra",
+    "taxonomyId": "tronco--pelve",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 13
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 16
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 25
+      },
+      {
+        "source": "assoalho-pelvico-e-incontinencia",
+        "page": 1
+      },
+      {
+        "source": "plexo-lombossacral",
+        "page": 4
+      },
+      {
+        "source": "nervo-pudendo",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "visceras-antes-da-prostata",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "Treinar o assoalho pélvico antes da cirurgia da próstata ajuda nos três primeiros meses.",
+    "statementTrue": true,
+    "explanation": "Depois dessa cirurgia pode haver perda de urina.",
+    "conceptId": "organs--prostate",
+    "taxonomyId": "tronco--pelve",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "assoalho-pelvico-e-prostata",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "visceras-refluxo",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "Já se sabe com certeza que respirar com o diafragma trata o refluxo.",
+    "statementTrue": false,
+    "explanation": "Os sintomas melhoraram em estudos pequenos. A certeza ainda é baixa.",
+    "conceptId": "organs--stomach",
+    "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "respiracao-e-refluxo",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "visceras-lingua-fraca",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "Língua fraca aumenta o risco de engasgo, e dá para treinar a força dela.",
+    "statementTrue": true,
+    "explanation": "O treino melhora a força, sobretudo no idoso.",
+    "conceptId": "organs--tongue",
+    "taxonomyId": "cabeca-e-pescoco--biomecanica-e-funcoes",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "forca-da-lingua",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "visceras-rim-direito",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Que rim costuma ficar mais baixo?",
+    "choices": [
+      {
+        "text": "O esquerdo",
+        "correct": false,
+        "explanation": "Fica um pouco mais alto."
+      },
+      {
+        "text": "Os dois ficam na mesma altura",
+        "correct": false,
+        "explanation": "Há uma diferença pequena entre eles."
+      },
+      {
+        "text": "O direito",
+        "correct": true,
+        "explanation": "O fígado fica logo acima, do mesmo lado."
+      }
+    ],
+    "explanation": "Os dois ficam na altura de T12 a L3, atrás do peritônio.",
+    "conceptId": "organs--kidney",
+    "taxonomyId": "tronco--abdome-e-parede-abdominal",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 23
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 25
+      }
+    ]
+  }
+]

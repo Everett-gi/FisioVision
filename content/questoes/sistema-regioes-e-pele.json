@@ -1,0 +1,497 @@
+[
+  {
+    "id": "regiao-fossa-cubital",
+    "type": "ORDENACAO",
+    "stem": "Ordene o que há na dobra do cotovelo, de fora para dentro.",
+    "choices": [
+      {
+        "text": "Nervo radial",
+        "correct": false
+      },
+      {
+        "text": "Tendão do bíceps",
+        "correct": false
+      },
+      {
+        "text": "Artéria braquial",
+        "correct": false
+      },
+      {
+        "text": "Nervo mediano",
+        "correct": false
+      }
+    ],
+    "explanation": "O nervo mediano pode ser apertado ali, embaixo da aponeurose do bíceps.",
+    "conceptId": "regions--cubital-fossa",
+    "taxonomyId": "membros-superiores--cotovelo",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "nervos-na-fossa-cubital",
+        "page": 3
+      },
+      {
+        "source": "nervos-na-fossa-cubital",
+        "page": 5
+      },
+      {
+        "source": "septos-do-braco",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "regiao-tabaqueira",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Queda sobre a mão e dor na cova da base do polegar. O primeiro raio X está normal. O que fazer?",
+    "choices": [
+      {
+        "text": "Liberar, porque o raio X está normal",
+        "correct": false,
+        "explanation": "Muitas dessas fraturas não aparecem no primeiro raio X."
+      },
+      {
+        "text": "Tratar como De Quervain",
+        "correct": false,
+        "explanation": "De Quervain é a inflamação da bainha dos tendões do polegar."
+      },
+      {
+        "text": "Tratar como possível fratura do escafoide até provar o contrário",
+        "correct": true,
+        "explanation": "O primeiro raio X pode não mostrar a fratura."
+      }
+    ],
+    "explanation": "O escafoide faz o fundo da tabaqueira anatômica.",
+    "conceptId": "regions--radial-foveola",
+    "taxonomyId": "membros-superiores--punho-e-mao",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "trauma-e-instabilidade-do-carpo",
+        "page": 4
+      },
+      {
+        "source": "tabaqueira-anatomica",
+        "page": 2
+      },
+      {
+        "source": "tenossinovite-de-de-quervain",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "regiao-trigono-femoral",
+    "type": "ESCOLHA_MULTIPLA",
+    "stem": "O que passa no trígono femoral, na virilha?",
+    "choices": [
+      {
+        "text": "Nervo femoral",
+        "correct": true,
+        "explanation": "Move o quadríceps."
+      },
+      {
+        "text": "Artéria femoral",
+        "correct": true,
+        "explanation": "O pulso ajuda a achá-la."
+      },
+      {
+        "text": "Veia femoral",
+        "correct": true,
+        "explanation": "Leva o sangue de volta da perna."
+      },
+      {
+        "text": "Nervo isquiático",
+        "correct": false,
+        "explanation": "Passa atrás, na nádega."
+      }
+    ],
+    "explanation": "Os limites são o ligamento inguinal, o sartório e o adutor longo.",
+    "conceptId": "regions--femoral-triangle",
+    "taxonomyId": "membros-inferiores--coxa",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "fma",
+        "page": 58780
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 11
+      },
+      {
+        "source": "trigono-femoral",
+        "page": 2,
+        "to": 3
+      },
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 3
+      },
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 13
+      },
+      {
+        "source": "plexo-lombossacral",
+        "page": 3
+      },
+      {
+        "source": "plexo-lombossacral",
+        "page": 5
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 141,
+        "to": 142
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 144
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 146
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 148
+      }
+    ]
+  },
+  {
+    "id": "regiao-dor-no-calcanhar",
+    "type": "ESCOLHA_MULTIPLA",
+    "stem": "Dor no calcanhar. Que hipótese combina com o lugar?",
+    "choices": [
+      {
+        "text": "Embaixo: fascite plantar",
+        "correct": true,
+        "explanation": "A aponeurose plantar se prende embaixo."
+      },
+      {
+        "text": "Atrás: tendão ou bolsa do calcâneo",
+        "correct": true,
+        "explanation": "O tendão chega por trás."
+      },
+      {
+        "text": "Atrás: fascite plantar",
+        "correct": false,
+        "explanation": "A fascite dói embaixo."
+      }
+    ],
+    "explanation": "O lugar da dor já separa as causas mais comuns.",
+    "conceptId": "regions--heel-region",
+    "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "fascite-plantar",
+        "page": 1
+      },
+      {
+        "source": "bolsa-do-calcaneo",
+        "page": 1
+      },
+      {
+        "source": "tendinopatia-do-calcaneo",
+        "page": 1
+      },
+      {
+        "source": "posicao-e-ferida-por-pressao",
+        "page": 4
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 8
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 11
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 196
+      }
+    ]
+  },
+  {
+    "id": "regiao-ferida-por-pressao",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Quem fica muito tempo parado pode ter ferida por pressão. Onde?",
+    "choices": [
+      {
+        "text": "Só onde a pele é grossa",
+        "correct": false,
+        "explanation": "A pele grossa é a da palma e da planta. O que conta é o osso por baixo."
+      },
+      {
+        "text": "Só nas pernas",
+        "correct": false,
+        "explanation": "Pode ser em qualquer ponto de osso perto da pele."
+      },
+      {
+        "text": "Onde o osso está perto da pele",
+        "correct": true,
+        "explanation": "O sacro e o calcanhar são exemplos."
+      }
+    ],
+    "explanation": "Mude a posição a cada poucas horas. Deixe o calcanhar sem apoio.",
+    "conceptId": "regions--sacral-region",
+    "taxonomyId": "tronco--pelve",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 5
+      },
+      {
+        "source": "posicao-e-ferida-por-pressao",
+        "page": 4
+      },
+      {
+        "source": "fascite-plantar",
+        "page": 1
+      },
+      {
+        "source": "bolsa-do-calcaneo",
+        "page": 1
+      },
+      {
+        "source": "tendinopatia-do-calcaneo",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "regiao-diabetes-na-planta",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Por que quem tem diabetes e perdeu a sensação do pé pode ter ferida na planta?",
+    "choices": [
+      {
+        "text": "A pele da planta é fina",
+        "correct": false,
+        "explanation": "A da planta é a mais grossa."
+      },
+      {
+        "text": "O arco do pé some em todos",
+        "correct": false,
+        "explanation": "O problema é a pressão num ponto sem sensação."
+      },
+      {
+        "text": "A pressão fica alta em um ponto e a pessoa não sente",
+        "correct": true,
+        "explanation": "Sem o aviso da dor, a pressão se repete."
+      }
+    ],
+    "explanation": "Baixar a pressão nesse ponto é o que se busca.",
+    "conceptId": "regions--sole",
+    "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "pressao-no-pe-diabetico",
+        "page": 1,
+        "to": 2
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "regiao-rosto-caido",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Na paralisia facial, o que ajuda a igualar os dois lados da boca?",
+    "choices": [
+      {
+        "text": "Treino com espelho",
+        "correct": true,
+        "explanation": "Ajuda a pessoa a ver e corrigir o movimento."
+      },
+      {
+        "text": "Só repouso do rosto",
+        "correct": false,
+        "explanation": "O exercício do rosto ajuda."
+      },
+      {
+        "text": "Morder com força",
+        "correct": false,
+        "explanation": "Morder é do nervo trigêmeo, não do facial."
+      }
+    ],
+    "explanation": "O canto da boca cai e o sulco do nariz à boca some do lado doente.",
+    "conceptId": "regions--angle-of-mouth",
+    "taxonomyId": "cabeca-e-pescoco--musculos-da-face-e-da-mastigacao",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "cirurgia-na-paralisia-facial",
+        "page": 2
+      },
+      {
+        "source": "paralisia-facial-e-exercicio",
+        "page": 2
+      },
+      {
+        "source": "paralisia-facial-e-exercicio",
+        "page": 12
+      },
+      {
+        "source": "paralisia-facial-e-exercicio",
+        "page": 14
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 13
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 16
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 215
+      }
+    ]
+  },
+  {
+    "id": "regiao-mapa-do-abdome",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Que ponto marca o cruzamento das linhas que dividem o abdome em quatro partes?",
+    "choices": [
+      {
+        "text": "O umbigo",
+        "correct": true,
+        "explanation": "Serve também para medir a diástase dos retos."
+      },
+      {
+        "text": "O processo xifoide",
+        "correct": false,
+        "explanation": "Fica na ponta de baixo do esterno."
+      },
+      {
+        "text": "A crista ilíaca",
+        "correct": false,
+        "explanation": "O alto dela marca L4."
+      }
+    ],
+    "explanation": "O fígado fica na parte de cima, à direita. O baço, à esquerda.",
+    "conceptId": "regions--umbilicus",
+    "taxonomyId": "tronco--abdome-e-parede-abdominal",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 1
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 15
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 23
+      },
+      {
+        "source": "largura-da-linha-alba",
+        "page": 1
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 112,
+        "to": 113
+      }
+    ]
+  },
+  {
+    "id": "regiao-queimadura",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Depois de uma queimadura, o que o exercício com fisioterapeuta melhora, segundo os estudos?",
+    "choices": [
+      {
+        "text": "Só a cor da cicatriz",
+        "correct": false,
+        "explanation": "Os ganhos medidos são de força e fôlego."
+      },
+      {
+        "text": "Nada, o melhor é repouso",
+        "correct": false,
+        "explanation": "Há ganho com exercício."
+      },
+      {
+        "text": "Força e fôlego",
+        "correct": true,
+        "explanation": "É o que a soma dos estudos mostra."
+      }
+    ],
+    "explanation": "A pele protege, sente e regula a temperatura.",
+    "conceptId": "atlas--pele-feminina",
+    "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 5
+      },
+      {
+        "source": "queimadura-e-exercicio",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "regiao-nervo-atras-do-osso",
+    "type": "ASSOCIACAO",
+    "stem": "Ligue cada lugar ao nervo que pode ser apertado ali.",
+    "pairs": [
+      {
+        "left": "Atrás do maléolo medial",
+        "right": "Tibial"
+      },
+      {
+        "left": "Colo da fíbula",
+        "right": "Fibular comum"
+      },
+      {
+        "left": "Atrás do epicôndilo medial",
+        "right": "Ulnar"
+      },
+      {
+        "left": "Dobra do cotovelo",
+        "right": "Mediano"
+      }
+    ],
+    "explanation": "Atrás do maléolo medial, bater de leve pode dar o choque. É o sinal de Tinel.",
+    "conceptId": "regions--medial-retromalleolar-region",
+    "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 4
+      },
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 8
+      },
+      {
+        "source": "compressao-de-nervos-do-braco",
+        "page": 6
+      },
+      {
+        "source": "compressao-de-nervos-do-braco",
+        "page": 9
+      },
+      {
+        "source": "nervo-ulnar-no-cotovelo",
+        "page": 2
+      },
+      {
+        "source": "septos-do-braco",
+        "page": 5
+      }
+    ]
+  }
+]

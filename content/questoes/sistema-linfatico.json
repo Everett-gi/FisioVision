@@ -1,0 +1,309 @@
+[
+  {
+    "id": "linfa-sinal-de-alerta",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Que linfonodo pede avaliação do médico?",
+    "choices": [
+      {
+        "text": "Duro, fixo, com mais de 1 cm, acima da clavícula",
+        "correct": true,
+        "explanation": "Tamanho, dureza e lugar aumentam a suspeita."
+      },
+      {
+        "text": "Mole e móvel, com menos de 1 cm",
+        "correct": false,
+        "explanation": "Sem esses sinais, a suspeita é menor."
+      },
+      {
+        "text": "Qualquer um que se palpe",
+        "correct": false,
+        "explanation": "Tamanho, dureza e lugar é que mudam a suspeita."
+      }
+    ],
+    "explanation": "O lugar que mais preocupa é acima da clavícula.",
+    "conceptId": "lymphoid--supraclavicular-nodes",
+    "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "linfonodo-aumentado",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "linfa-de-onde-vem",
+    "type": "ASSOCIACAO",
+    "stem": "Ligue cada grupo de linfonodos à área que ele recebe.",
+    "pairs": [
+      {
+        "left": "Submandibulares",
+        "right": "Dentes, gengiva e bochecha"
+      },
+      {
+        "left": "Submentuais",
+        "right": "Ponta da língua e queixo"
+      },
+      {
+        "left": "Occipitais",
+        "right": "Couro cabeludo de trás"
+      },
+      {
+        "left": "Jugulodigástrico",
+        "right": "Tonsila palatina"
+      }
+    ],
+    "explanation": "Os submandibulares e os submentuais mandam a linfa para os jugulares superiores.",
+    "conceptId": "lymphoid--submandibular-nodes",
+    "taxonomyId": "cabeca-e-pescoco--vasos-e-outras-estruturas",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "linfonodos-da-cabeca-e-do-pescoco",
+        "page": 7
+      },
+      {
+        "source": "fma",
+        "page": 223860
+      },
+      {
+        "source": "fma",
+        "page": 223872
+      }
+    ]
+  },
+  {
+    "id": "linfa-forca-e-linfedema",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "Quem tem linfedema no braço depois da cirurgia da mama não deve fazer exercício de força.",
+    "statementTrue": false,
+    "explanation": "O exercício de força não piora o linfedema e pode até diminuir.",
+    "conceptId": "lymphoid--central-axillary-nodes",
+    "taxonomyId": "membros-superiores--braco",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "linfedema-e-forca",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "linfa-terapia-da-perna",
+    "type": "ESCOLHA_MULTIPLA",
+    "stem": "O que faz parte da terapia descongestiva do linfedema da perna?",
+    "choices": [
+      {
+        "text": "Drenagem",
+        "correct": true,
+        "explanation": "Faz parte."
+      },
+      {
+        "text": "Compressão",
+        "correct": true,
+        "explanation": "Faz parte."
+      },
+      {
+        "text": "Exercício",
+        "correct": true,
+        "explanation": "Faz parte."
+      },
+      {
+        "text": "Cuidado da pele",
+        "correct": true,
+        "explanation": "Faz parte."
+      },
+      {
+        "text": "Repouso total na cama",
+        "correct": false,
+        "explanation": "O exercício é que faz parte."
+      }
+    ],
+    "explanation": "O conjunto diminui o volume da perna.",
+    "conceptId": "lymphoid--inferior-superficial-inguinal-nodes",
+    "taxonomyId": "membros-inferiores--perna",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "linfedema-da-perna",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "linfa-axila-do-braco",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Que grupo da axila recebe a maior parte da linfa do braço?",
+    "choices": [
+      {
+        "text": "O anterior",
+        "correct": false,
+        "explanation": "Recebe da mama e da frente do tórax."
+      },
+      {
+        "text": "O posterior",
+        "correct": false,
+        "explanation": "Recebe da escápula e das costas."
+      },
+      {
+        "text": "O lateral",
+        "correct": true,
+        "explanation": "Fica do lado de fora da axila, junto ao braço."
+      },
+      {
+        "text": "O apical",
+        "correct": false,
+        "explanation": "Recebe da mama e dos outros grupos da axila."
+      }
+    ],
+    "explanation": "Todos terminam no grupo do ápice da axila.",
+    "conceptId": "lymphoid--lateral-axillary-nodes",
+    "taxonomyId": "membros-superiores--ombro",
+    "difficulty": "DIFICIL",
+    "refs": [
+      {
+        "source": "fma",
+        "page": 71744
+      },
+      {
+        "source": "fma",
+        "page": 73251
+      },
+      {
+        "source": "fma",
+        "page": 73254
+      },
+      {
+        "source": "fma",
+        "page": 73257
+      },
+      {
+        "source": "fma",
+        "page": 73261
+      },
+      {
+        "source": "fma",
+        "page": 229144
+      }
+    ]
+  },
+  {
+    "id": "linfa-ducto-toracico",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Que parte do corpo manda a linfa para o ducto torácico?",
+    "choices": [
+      {
+        "text": "Só o lado direito da cabeça e o braço direito",
+        "correct": false,
+        "explanation": "Essa parte não vai para ele."
+      },
+      {
+        "text": "Só as pernas",
+        "correct": false,
+        "explanation": "Recebe também do abdome e do lado esquerdo."
+      },
+      {
+        "text": "Pernas, abdome e lado esquerdo do corpo",
+        "correct": true,
+        "explanation": "Ele leva essa linfa para as veias do lado esquerdo do pescoço."
+      }
+    ],
+    "explanation": "Começa sob o diafragma e sobe pelo tórax.",
+    "conceptId": "atlas--ducto-toracico",
+    "taxonomyId": "tronco--caixa-toracica",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "linfa-pele-do-pe",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Para onde vai primeiro a linfa da pele da perna e do pé?",
+    "choices": [
+      {
+        "text": "Para os da axila",
+        "correct": false,
+        "explanation": "Recebem do braço, da mama e do tórax."
+      },
+      {
+        "text": "Para os da nuca",
+        "correct": false,
+        "explanation": "Recebem do couro cabeludo de trás."
+      },
+      {
+        "text": "Para os linfonodos superficiais da virilha, embaixo",
+        "correct": true,
+        "explanation": "São o grupo inferior."
+      }
+    ],
+    "explanation": "Ficam perto da pele.",
+    "conceptId": "lymphoid--inferior-superficial-inguinal-nodes",
+    "taxonomyId": "membros-inferiores--coxa",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "fma",
+        "page": 73254
+      },
+      {
+        "source": "fma",
+        "page": 233739
+      },
+      {
+        "source": "fma",
+        "page": 236271
+      },
+      {
+        "source": "linfonodos-da-cabeca-e-do-pescoco",
+        "page": 7
+      }
+    ]
+  },
+  {
+    "id": "linfa-orgao-que-filtra-o-sangue",
+    "type": "RESPOSTA_CURTA",
+    "stem": "Que órgão filtra o sangue e retira os glóbulos vermelhos velhos?",
+    "accepted": [
+      "Baço",
+      "O baço"
+    ],
+    "explanation": "Fica no alto do abdome, à esquerda, ao lado do estômago.",
+    "conceptId": "organs--spleen",
+    "taxonomyId": "tronco--abdome-e-parede-abdominal",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 15
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "linfa-tonsila",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "A tonsila palatina prende micróbios que entram pela boca.",
+    "statementTrue": true,
+    "explanation": "Fica dos lados da garganta, entre dois arcos do palato mole.",
+    "conceptId": "lymphoid--palatine-tonsil",
+    "taxonomyId": "cabeca-e-pescoco--vasos-e-outras-estruturas",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 21
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 23
+      }
+    ]
+  }
+]
