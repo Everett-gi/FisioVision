@@ -3973,8 +3973,8 @@
         ]
       },
       {
-        "id": "escafossemilunar",
-        "label": "Escafossemilunar",
+        "id": "escafolunar",
+        "label": "Escafolunar",
         "group": "ESTRUTURA",
         "note": "Teste negativo não descarta: ele só acha metade das lesões.",
         "conceptId": "joints--scapholunate-interosseus-ligament",
@@ -4326,7 +4326,7 @@
       },
       {
         "from": "cotovelo",
-        "to": "escafossemilunar",
+        "to": "escafolunar",
         "label": "inclui o",
         "refs": [
           {

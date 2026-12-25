@@ -151,7 +151,7 @@
   {
     "id": "lig-teste-do-escafoide",
     "type": "VERDADEIRO_FALSO",
-    "stem": "Teste do escafoide negativo descarta lesão do ligamento escafossemilunar.",
+    "stem": "Teste do escafoide negativo descarta lesão do ligamento escafolunar.",
     "statementTrue": false,
     "explanation": "O teste só acha metade das lesões.",
     "conceptId": "joints--scapholunate-interosseus-ligament",
