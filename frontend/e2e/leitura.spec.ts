@@ -67,7 +67,8 @@ async function dragPast(page: Page, word: string) {
   await page.mouse.move(at.x, at.y)
   await page.mouse.down()
   await page.mouse.move(at.end, at.y, { steps: 15 })
-  const text = await page.evaluate(() => window.getSelection()?.toString() ?? '')
+  // O Firefox põe a quebra de linha junto; no app o trecho sai do texto da página, sem ela.
+  const text = await page.evaluate(() => window.getSelection()?.toString().trim() ?? '')
   await page.mouse.up()
   return text
 }
