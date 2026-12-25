@@ -4878,5 +4878,651 @@
    "pages": 7,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "capsula-do-quadril",
+  "type": "ARTIGO",
+  "title": "Hip Joint Capsular Anatomy, Mechanics, and Surgical Management",
+  "authors": "K.C. Geoffrey Ng; Jonathan R.T. Jeffers; Paul E. Beaulé",
+  "publisher": "Journal of Bone and Joint Surgery, 101(23):2141-2151",
+  "year": 2019,
+  "doi": "10.2106/JBJS.19.00346",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7406151/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 6. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7406151.pdf",
+   "sha256": "3b47895af3da9b8b67a87ae6b891c21759ee98517112c148811fc17457407c96",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ligamento-da-cabeca-do-femur",
+  "type": "ARTIGO",
+  "title": "The ligamentum teres—its increasing importance",
+  "authors": "J. M. O'Donnell; M. Pritchard; A. P. Salas; P. J. Singh",
+  "publisher": "Journal of Hip Preservation Surgery, 1(1):3-11",
+  "year": 2014,
+  "doi": "10.1093/jhps/hnu003",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4765261/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4765261.pdf",
+   "sha256": "d24617e450a4fa4f3cbdc6206228869f70f6260a55a48d090a4fde6f4f0c0d25",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "articulacao-sacroiliaca",
+  "type": "ARTIGO",
+  "title": "Sex Disparities of the Sacroiliac Joint: Focus on Joint Anatomy and Imaging Appearance",
+  "authors": "Sevtap Tugce Ulas; Torsten Diekhoff; Katharina Ziegeler",
+  "publisher": "Diagnostics, 13(4):642",
+  "year": 2023,
+  "doi": "10.3390/diagnostics13040642",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9955570/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9955570.pdf",
+   "sha256": "bc5b7b7d57f3e2806bcee0a3d137c4be0dd28fc991833aec25f4f8b2b481af44",
+   "pages": 13,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "sinfise-pubica-no-parto",
+  "type": "ARTIGO",
+  "title": "Peripartum Pubic Symphysis Diastasis—Practical Guidelines",
+  "authors": "Artur Stolarczyk; Piotr Stępiński; Łukasz Sasinowski; Tomasz Czarnocki; Michał Dębiński; Bartosz Maciąg",
+  "publisher": "Journal of Clinical Medicine, 10(11):2443",
+  "year": 2021,
+  "doi": "10.3390/jcm10112443",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8198205/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8198205.pdf",
+   "sha256": "df0f29cfe40d7e8480e466d051c8b99036c58c0c4c0c0d5e85040f1237525153",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "canto-posterolateral-do-joelho",
+  "type": "ARTIGO",
+  "title": "Anatomy of the ligaments of the posterolateral corner of the knee: A narrative literature review",
+  "authors": "Xavier Angelats; Anna Carrera; R. Shane Tubbs; Joe Iwanaga; Marc Franco; Keishiro Kikuchi; Francisco Reina",
+  "publisher": "Journal of Experimental Orthopaedics, 12(4):e70562",
+  "year": 2025,
+  "doi": "10.1002/jeo2.70562",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12661223/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12661223.pdf",
+   "sha256": "36708b29a6bf8d22688d996003835c86c3d3d9d362713a20a299d3d328f48f55",
+   "pages": 20,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "reabilitacao-do-menisco",
+  "type": "ARTIGO",
+  "title": "The formal EU‐US Meniscus Rehabilitation 2024 Consensus: An ESSKA‐AOSSM‐AASPT initiative. Part I—Rehabilitation management after meniscus surgery (meniscectomy, repair and reconstruction)",
+  "authors": "Nicolas Pujol; Airelle O. Giordano; Stephanie E. Wong; Philippe Beaufils; Juan Carlos Monllau; Elanna K. Arhos; Roland Becker; Francesco Della Villa; J. Brett Goodloe; James J. Irrgang; Jitka Klugarova; Emma L. Klosterman; Aleksandra Królikowska; Aaron J. Krych; Robert F. LaPrade; Robert Manske; Nicky van Melick; Jill K. Monson; Marko Ostojic; Mark V. Paterno; Tomasz Piontek; Simone Perelli; Alexandre Rambaud; James Robinson; Laura C. Schmitt; Eric Hamrin Senorski; Thorkell Snaebjornsson; Adam J. Tagliero; C. Benjamin Ma; Robert Prill",
+  "publisher": "Knee Surgery, Sports Traumatology, Arthroscopy, 33(8):3002-3013",
+  "year": 2025,
+  "doi": "10.1002/ksa.12674",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310086/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12310086.pdf",
+   "sha256": "1183d0527428634da01cb6e4c8b99ad5a1b931aa1b64cb270147e072fa5947b6",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ligamentos-do-tornozelo",
+  "type": "ARTIGO",
+  "title": "Function of ankle ligaments for subtalar and talocrural joint stability during an inversion movement – an in vitro study",
+  "authors": "Lu Li; Albert Gollhofer; Heinz Lohrer; Nadja Dorn‐Lange; Guiseppe Bonsignore; Dominic Gehring",
+  "publisher": "Journal of Foot and Ankle Research, 12(1):16",
+  "year": 2019,
+  "doi": "10.1186/s13047-019-0330-5",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6421682/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6421682.pdf",
+   "sha256": "be3429f502c2bedc1922ffb72393a73ab66913e7954a3e5b91bbc21c79391d6c",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "sindesmose-tibiofibular",
+  "type": "ARTIGO",
+  "title": "Distal Tibiofibular Syndesmosis: Anatomy, Biomechanics, Injury and Management",
+  "authors": "Chi Pan Yuen; Tun Hing Lui",
+  "publisher": "The Open Orthopaedics Journal, 11(1):670-677",
+  "year": 2017,
+  "doi": "10.2174/1874325001711010670",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5633698/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 8. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5633698.pdf",
+   "sha256": "8058e8e4c43f9a795e011969e0872759974df5f1fa9b27594b77a3f363e9dc03",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ligamento-deltoideo",
+  "type": "ARTIGO",
+  "title": "Deltoid ligament injuries: A review of the anatomy, diagnosis and treatments",
+  "authors": "Jacob Koris; James D. F. Calder; Miki Dalmau‐Pastor; Miguel A. Fernandez; Arul Ramasamy",
+  "publisher": "Knee Surgery, Sports Traumatology, Arthroscopy, 32(12):3052-3064",
+  "year": 2024,
+  "doi": "10.1002/ksa.12274",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11605033/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11605033.pdf",
+   "sha256": "ced610aa39dd764ff08aa856cd0ae140e78d093bbeae90422c3fc178dcce2d63",
+   "pages": 13,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ligamento-de-lisfranc",
+  "type": "ARTIGO",
+  "title": "Magnetic resonance imaging of the Lisfranc ligament",
+  "authors": "A. Ablimit; Hui-Yong Ding; Li-Guo Liu",
+  "publisher": "Journal of Orthopaedic Surgery and Research, 13(1):282",
+  "year": 2018,
+  "doi": "10.1186/s13018-018-0968-x",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6233577/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6233577.pdf",
+   "sha256": "9ca5aa37fc61097e70596345063f52a740a5621dfce657063ee9c554db3616ef",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ligamento-bifurcado",
+  "type": "ARTIGO",
+  "title": "Anatomico-radiological Study of the Bifurcate Ligament of the Foot with Clinical Significance",
+  "authors": "Rene M Kafka; Ian L Aveytua; Paul J Choi; Anthony  C DiLandro; R. Shane Tubbs; Marios Loukas; Douglas N Mintz; Ritwik Baidya; Sushil Kumar; Santosh K Sangari; Estomih P Mtui; Anthony V D'Antoni",
+  "publisher": "Cureus",
+  "year": 2019,
+  "doi": "10.7759/cureus.3847",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6411328/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6411328.pdf",
+   "sha256": "a641839631a77c47d71433c16ce174b1452286ff69143251c435d7295a788e4f",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "placa-plantar",
+  "type": "ARTIGO",
+  "title": "Metatarsophalangeal joint stability: a systematic review on the plantar plate of the lesser toes",
+  "authors": "Nico M. G. Maas; Margot van der Grinten; Wichor M. Bramer; Gert‐Jan Kleinrensink",
+  "publisher": "Journal of Foot and Ankle Research, 9(1):32",
+  "year": 2016,
+  "doi": "10.1186/s13047-016-0165-2",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4992309/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4992309.pdf",
+   "sha256": "2b16d950bef3ddd024169e96f6914386ec5eb054672b7fece276e8a17d2994ab",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "luxacao-de-chopart",
+  "type": "ARTIGO",
+  "title": "Chopart dislocations: a review of diagnosis, treatment and outcomes",
+  "authors": "Tobias S. N. Metcalfe; Junaid Aamir; Lyndon W. Mason",
+  "publisher": "Archives of Orthopaedic and Trauma Surgery, 144(1):131-147",
+  "year": 2023,
+  "doi": "10.1007/s00402-023-05040-4",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10774188/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 16. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10774188.pdf",
+   "sha256": "11645db6eb2eae6f2e1c90025918f83e7f84cf73d0484cb21ef6085a33b5648f",
+   "pages": 17,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "entorse-lateral-do-tornozelo",
+  "type": "ARTIGO",
+  "title": "Conservative Management of Acute Lateral Ligaments of the Ankle Injuries: An Analytical Literature Review",
+  "authors": "Godsfavour C Maduka; Ruta Jakusonoka; Divinegrace C Maduka; Naeem Yusuf",
+  "publisher": "Cureus",
+  "year": 2023,
+  "doi": "10.7759/cureus.47709",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10641652/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10641652.pdf",
+   "sha256": "abb3fc5002109aef7e883122fae21126d38dc25e0d60c44e8dd4e7dbf04941ec",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ligamento-iliolombar",
+  "type": "ARTIGO",
+  "title": "Anatomy and morphology of iliolumbar ligament",
+  "authors": "K. Dąbrowski; B. Ciszek",
+  "publisher": "Surgical and Radiologic Anatomy, 45(2):169-173",
+  "year": 2023,
+  "doi": "10.1007/s00276-022-03070-y",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9899183/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 5. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9899183.pdf",
+   "sha256": "4d0fc8f78823bb4e73f8c49391a63c52544f4935d2e98ff945e844818bd58943",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "carga-no-cruzado-posterior",
+  "type": "ARTIGO",
+  "title": "Loading Patterns of the Posterior Cruciate Ligament in the Healthy Knee: A Systematic Review",
+  "authors": "S. H. Hosseini Nasab; Renate List; Katja Oberhofer; Sandro F. Fucentese; Jess G. Snedeker; William R. Taylor",
+  "publisher": "PLOS ONE, 11(11):e0167106",
+  "year": 2016,
+  "doi": "10.1371/journal.pone.0167106",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5120848/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5120848.pdf",
+   "sha256": "d17202e53f4c74cb5628ceb8f6f575bb095c1a13b561f28badd7a31db94fb5b5",
+   "pages": 28,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "reabilitacao-do-colateral-tibial",
+  "type": "ARTIGO",
+  "title": "Shedding light on the non-operative treatment of the forgotten side of the knee: rehabilitation of medial collateral ligament injuries—a systematic review",
+  "authors": "Jasmine Svantesson; Ramana Piussi; Elin Weissglas; Eleonor Svantesson; Alexandra Horvath; Erik Börjesson; Andy Williams; Robert Prill; Kristian Samuelsson; Eric Hamrin Senorski",
+  "publisher": "BMJ Open Sport & Exercise Medicine, 10(2):e001750",
+  "year": 2024,
+  "doi": "10.1136/bmjsem-2023-001750",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11202733/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 9. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11202733.pdf",
+   "sha256": "03840b1ad4817eeb402341bb4368bed8398f0e621f1215be334f8c996f5fa6b6",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "nervos-do-labio-do-acetabulo",
+  "type": "ARTIGO",
+  "title": "The innervation of the human acetabular labrum and hip joint: an anatomic study",
+  "authors": "Abdullah Alzaharani; Kamal Bali; Ravi Gudena; Pamela Railton; Dragana Ponjevic; John R Matyas; James N Powell",
+  "publisher": "BMC Musculoskeletal Disorders, 15(1):41",
+  "year": 2014,
+  "doi": "10.1186/1471-2474-15-41",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3927620/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 2.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC3927620.pdf",
+   "sha256": "ec7265a0b558714084359e05770df5e5344c57548e3bbb6a4613aa74a9190a65",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "coxim-infrapatelar",
+  "type": "ARTIGO",
+  "title": "Infrapatellar Fat Pad in Knee Osteoarthritis: A Comprehensive Review of Pathophysiology and Targeted Therapeutic Strategies",
+  "authors": "Ilenia Mallia; Antonella Fioravanti; Serena Guiducci",
+  "publisher": "International Journal of Molecular Sciences, 26(21):10408",
+  "year": 2025,
+  "doi": "10.3390/ijms262110408",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12609914/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12609914.pdf",
+   "sha256": "d2169e6452763533d56358c3e4dd2aceed30a2d6dddfb208863e5181a84b9231",
+   "pages": 27,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ligamento-transverso-do-joelho",
+  "type": "ARTIGO",
+  "title": "The Anterior Intermeniscal Ligament: A Comparative Study of Morphology in Male and Female Cadavers",
+  "authors": "Nicholas A Tchekryguin; M. Cord Neal; Ethan Blythe; Blake Archer; Chakravarthy Sadacharan; Samantha P Tippen",
+  "publisher": "Cureus",
+  "year": 2025,
+  "doi": "10.7759/cureus.84021",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12162425/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 1, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12162425.pdf",
+   "sha256": "068dc852b13c49baa71db85d81520df7caf1d01067e4a821f4ba8873f869555c",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "cartilagem-trirradiada",
+  "type": "ARTIGO",
+  "title": "Retrospective analysis of traumatic triradiate cartilage injury in children",
+  "authors": "Yao Dong; Jinkui Wang; Jiaqiang Qin; Guoxin Nan; Yuxi Su; Bo He; Wenquan Cai; Kai Chen; Kai Gu; Xun Liang; Ge Yan; Zhongliang Wang",
+  "publisher": "BMC Musculoskeletal Disorders, 22(1):674",
+  "year": 2021,
+  "doi": "10.1186/s12891-021-04565-2",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8356404/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8356404.pdf",
+   "sha256": "627dd33cd238488632f2c07d64c820c551a299f29dbcb8f05ee9e2faddf5a073",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "articulacao-de-lisfranc",
+  "type": "ARTIGO",
+  "title": "Anatomy of the Lisfranc joint complex: An illustrated review with surgical approach",
+  "authors": "Xiuqi Liu; Choon Chiet Hong; Josep Torrent; Javier Del Vecchio; Enric Alcolea‐Madera; Miki Dalmau‐Pastor",
+  "publisher": "Knee Surgery, Sports Traumatology, Arthroscopy, 34(9):3178-3185",
+  "year": 2026,
+  "doi": "10.1002/ksa.70260",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13502444/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13502444.pdf",
+   "sha256": "9e59efdeb506b6eef9b190914d1d980ac1233316e27ab9dfc41d732be1a0c076",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ultrassom-do-tornozelo-e-do-pe",
+  "type": "ARTIGO",
+  "title": "Advanced Ankle and Foot Sonoanatomy: Imaging Beyond the Basics",
+  "authors": "Chen-Yu Hung; Ke-Vin Chang; Kamal Mezian; Ondřej Naňka; Wei-Ting Wu; Po-Cheng Hsu; Levent Özçakar",
+  "publisher": "Diagnostics, 10(3):160",
+  "year": 2020,
+  "doi": "10.3390/diagnostics10030160",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7151198/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 30. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7151198.pdf",
+   "sha256": "683afafb4c7e0816f7f3d29fd37508f7982d5b8bd2133553ba0a708c1240bba0",
+   "pages": 30,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "neuroma-de-morton-e-ligamento",
+  "type": "ARTIGO",
+  "title": "Study of the Anatomical Association between Morton’s Neuroma and the Space Inferior to the Deep Transverse Metatarsal Ligament Using Ultrasound",
+  "authors": "María del Mar Ruiz-Herrera; Juan José Criado-Álvarez; Mario Suarez-Ortiz; Marko Konschake; Simone Moroni; Félix Marcos-Tejedor",
+  "publisher": "Diagnostics, 12(6):1367",
+  "year": 2022,
+  "doi": "10.3390/diagnostics12061367",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9222077/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9222077.pdf",
+   "sha256": "3df24308f5320f6dbc0c13105594be32b5ef43e551e47781a0528b27033bee03",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "navicular-e-quinto-metatarsal",
+  "type": "ARTIGO",
+  "title": "Navicular and fifth metatarsal base stress fractures: An illustrated anatomical review",
+  "authors": "Xiuqi Liu; Choon Chiet Hong; Francisco Reina; Anna Carrera; Enric Alcolea‐Madera; Jorge Javier Del Vecchio; Miki Dalmau‐Pastor",
+  "publisher": "Knee Surgery, Sports Traumatology, Arthroscopy, 34(9):3135-3149",
+  "year": 2026,
+  "doi": "10.1002/ksa.70413",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13502435/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13502435.pdf",
+   "sha256": "b026bf67eb70623d39f80c85fa60da1eb6e178db0addc4de3c3d57aba5604cd3",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "articulacao-subtalar",
+  "type": "ARTIGO",
+  "title": "Relationship between Joint and Ligament Structures of the Subtalar Joint and Degeneration of the Subtalar Articular Facet",
+  "authors": "Ryoya Togashi; Mutsuaki Edama; Mayuu Shagawa; Haruki Osanami; Hirotake Yokota; Ryo Hirabayashi; Chie Sekine; Tomonobu Ishigaki; Hiroshi Akuzawa; Yuki Yamada; Taku Toriumi; Ikuo Kageyama",
+  "publisher": "International Journal of Environmental Research and Public Health, 20(4):3075",
+  "year": 2023,
+  "doi": "10.3390/ijerph20043075",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9966608/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9966608.pdf",
+   "sha256": "4092a4b5be1e54a3d3793ecc2d4a7a13beb5cebdb89e8f972cddd0f748ed03a5",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "articulacao-tibiofibular-proximal",
+  "type": "ARTIGO",
+  "title": "An isolated proximal tibiofibular joint dislocation in a young male playing soccer: a case report",
+  "authors": "Neil G Burke; Elaine Robinson; Neville W Thompson",
+  "publisher": "Cases Journal, 2(1):7261",
+  "year": 2009,
+  "doi": "10.4076/1757-1626-2-7261",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2740118/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC2740118.pdf",
+   "sha256": "5920d607359fb98d0c5ecab3dd621b9ed89c5754aca8838570f539540b567d5c",
+   "pages": 3,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "raiz-do-menisco",
+  "type": "ARTIGO",
+  "title": "Meniscus root tears: state of the art",
+  "authors": "Ashraf T. Hantouly; Ghislain Aminake; Anfal Sher Khan; Muhammad Ayyan; Bruno Olory; Bashir Zikria; Khalid Al-Khelaifi",
+  "publisher": "International Orthopaedics, 48(4):955-964",
+  "year": 2024,
+  "doi": "10.1007/s00264-024-06092-w",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10933189/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 8. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10933189.pdf",
+   "sha256": "d2815caf996e2ed4fb37d6ebfdb113da5ac1680c8442186f915dc679a25db59f",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "placa-plantar-do-halux",
+  "type": "ARTIGO",
+  "title": "High-resolution 3T magnetic resonance imaging and histological analysis of capsuloligamentous complex of the first metatarsophalangeal joint",
+  "authors": "Jin-e Wang; Rong-jie Bai; Hui-li Zhan; Wen-ting Li; Zhan-hua Qian; Nai-li Wang; Yuming Yin",
+  "publisher": "Journal of Orthopaedic Surgery and Research, 16(1):638",
+  "year": 2021,
+  "doi": "10.1186/s13018-021-02795-7",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8543817/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8543817.pdf",
+   "sha256": "7b1a1d89e9c4277bf5e319457a6c946c914b1dfb3eaaf1c561232a56ad03a89d",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ligamentos-calcaneocuboides-plantares",
+  "type": "ARTIGO",
+  "title": "Morphological characteristics of the plantar calcaneocuboid ligaments",
+  "authors": "Mutsuaki Edama; Tomoya Takabayashi; Hirotake Yokota; Ryo Hrabayashi; Chie Sekine; Ikuo Kageyama",
+  "publisher": "Journal of Foot and Ankle Research, 14(1):3",
+  "year": 2021,
+  "doi": "10.1186/s13047-020-00443-7",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7792160/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7792160.pdf",
+   "sha256": "1029e32edefd5d6e47f5cb330a55c6276333e9930c43bced680f550d4eed21aa",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ultrassom-do-antepe",
+  "type": "ARTIGO",
+  "title": "High-Resolution Ultrasound of the Forefoot and Common Pathologies",
+  "authors": "Xiangmei Chen; Guangjin Zhou; Heng Xue; Run Wang; Stephen Bird; Desheng Sun; Ligang Cui",
+  "publisher": "Diagnostics, 12(7):1541",
+  "year": 2022,
+  "doi": "10.3390/diagnostics12071541",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9322853/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9322853.pdf",
+   "sha256": "f205b6f7bdb729fda74cfd6c28211e6b6952965f2775f9d152d35d0315fe9565",
+   "pages": 19,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "vasos-da-cabeca-do-femur",
+  "type": "ARTIGO",
+  "title": "A modified surgical method for the treatment of ONFH: quadratus femoris muscle pedicle bone grafting with preservation of the posterior superior retinacular artery",
+  "authors": "Changmeng San; Yongqing Xu; Mingjun Lee; Luqiao Pu; Teng Wang; Xiangwen Shi; Siyu Lu; Qi Cheng",
+  "publisher": "BMC Surgery, 22(1):437",
+  "year": 2022,
+  "doi": "10.1186/s12893-022-01834-2",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9773483/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9773483.pdf",
+   "sha256": "2f0a781917fb38d11e15c43b24d9a16c2e40954504c5615792db5c91b4760251",
+   "pages": 13,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "reabilitacao-antes-do-cruzado",
+  "type": "ARTIGO",
+  "title": "The effectiveness of preoperative rehabilitation programmes on postoperative outcomes following anterior cruciate ligament (ACL) reconstruction: a systematic review",
+  "authors": "Hayley M. Carter; Chris Littlewood; Kate E. Webster; Benjamin E. Smith",
+  "publisher": "BMC Musculoskeletal Disorders, 21(1):647",
+  "year": 2020,
+  "doi": "10.1186/s12891-020-03676-6",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7533034/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7533034.pdf",
+   "sha256": "5ad053aa3635e4cd428a960b274667ba37cba62103b5fae1d1d9cd96ec31302f",
+   "pages": 13,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "membrana-obturatoria",
+  "type": "ARTIGO",
+  "title": "Determination of a Central Avascular Triangle within the Obturator Foramen: A Radioanatomic Study",
+  "authors": "Krystel Nyangoh Timoh; Georges Bader; Arnaud Fauconnier; Vincent Barrau; Vincent Delmas; Cyril Touboul",
+  "publisher": "PLOS ONE, 10(12):e0143642",
+  "year": 2015,
+  "doi": "10.1371/journal.pone.0143642",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666647/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4666647.pdf",
+   "sha256": "dfc0a149f8781707c5a9f401bdb270d1f54b60dc52d61efc774c5376859a3e71",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
  }
 ]
