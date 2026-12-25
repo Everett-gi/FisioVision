@@ -1,0 +1,3287 @@
+[
+ {
+  "conceptId": "vessels--abdominal-aorta",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Aneurisma aqui pode dar dor nas costas ou na virilha e pulsação na barriga. Dor forte é sinal de risco de romper.",
+    "refs": [
+     {
+      "source": "aneurisma-da-aorta",
+      "page": 8
+     },
+     {
+      "source": "aneurisma-da-aorta",
+      "page": 11
+     }
+    ]
+   },
+   "vem": {
+    "text": "Parte torácica da aorta, abaixo do diafragma.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3789
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce na frente da coluna e se divide na altura de L4.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Tronco celíaco, mesentéricas superior e inferior, renais, testiculares ou ovarianas e lombares.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Órgãos e parede do abdome e, pelas ilíacas, pelve e pernas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--coeliac-trunk",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Parte abdominal da aorta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14812
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Gástrica esquerda, esplênica e hepática comum.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14812
+     },
+     {
+      "source": "tronco-celiaco",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Estômago, fígado, baço e parte do esôfago.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14812
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-gastric-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Tronco celíaco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14768
+     },
+     {
+      "source": "tronco-celiaco",
+      "page": 2
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sobe até a curvatura menor do estômago.",
+    "refs": [
+     {
+      "source": "tronco-celiaco",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Estômago e esôfago.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14768
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--splenic-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Tronco celíaco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14773
+     },
+     {
+      "source": "tronco-celiaco",
+      "page": 2
+     }
+    ]
+   },
+   "passa": {
+    "text": "Faz curvas até chegar ao baço.",
+    "refs": [
+     {
+      "source": "tronco-celiaco",
+      "page": 2
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Ramos para o pâncreas e gastromental esquerda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14773
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Baço, pâncreas e estômago.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14773
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--common-hepatic-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Tronco celíaco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14771
+     },
+     {
+      "source": "tronco-celiaco",
+      "page": 2
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Hepática própria, gastroduodenal e gástrica direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14771
+     },
+     {
+      "source": "tronco-celiaco",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Fígado, vesícula, estômago e duodeno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14775
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--proper-hepatic-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria hepática comum.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14772
+     },
+     {
+      "source": "tronco-celiaco",
+      "page": 2
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Hepáticas direita e esquerda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14772
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Fígado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14772
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--gastroduodenal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria hepática comum.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14775
+     },
+     {
+      "source": "tronco-celiaco",
+      "page": 2
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Pancreaticoduodenais superiores e gastromental direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14775
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Estômago, duodeno e pâncreas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14775
+     },
+     {
+      "source": "pancreaticoduodenal",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-mesenteric-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Parte abdominal da aorta, logo abaixo do tronco celíaco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arterias-do-colo",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Jejunais, ileais, ileocólica, cólicas direita e média e pancreaticoduodenal inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14749
+     },
+     {
+      "source": "arterias-do-colo",
+      "page": 1
+     },
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Intestino delgado, pâncreas e a maior parte do intestino grosso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arterias-do-colo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-pancreaticoduodenal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria mesentérica superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14805
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Um ramo na frente e um atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14805
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Pâncreas e duodeno.",
+    "refs": [
+     {
+      "source": "pancreaticoduodenal",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 14805
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-inferior-pancreaticoduodenal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria pancreaticoduodenal inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 70479
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--middle-colic-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria mesentérica superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14810
+     },
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     },
+     {
+      "source": "mesenterica-superior",
+      "page": 4
+     }
+    ]
+   },
+   "passa": {
+    "text": "Vai para o colo transverso e se divide em dois ramos.",
+    "refs": [
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Colo transverso.",
+    "refs": [
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 14810
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-colic-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria mesentérica superior, na maioria das pessoas. Pode faltar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14811
+     },
+     {
+      "source": "mesenterica-superior",
+      "page": 4
+     },
+     {
+      "source": "mesenterica-superior",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Um que sobe e um que desce.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14811
+     },
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Colo ascendente.",
+    "refs": [
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 14811
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--ileocolic-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria mesentérica superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14815
+     },
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     },
+     {
+      "source": "mesenterica-superior",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Cólico, ileal, cecais e apendicular.",
+    "refs": [
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 14819
+     },
+     {
+      "source": "fma",
+      "page": 14820
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Fim do íleo, ceco, apêndice e começo do colo ascendente.",
+    "refs": [
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--colic-branch-of-ileocolic-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria ileocólica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14820
+     },
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Parte de baixo do colo ascendente.",
+    "refs": [
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--ileal-branch-of-ileocolic-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria ileocólica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14819
+     },
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Fim do íleo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14819
+     },
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--appendicular-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria ileocólica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14818
+     },
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Apêndice.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14818
+     },
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-mesenteric-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Parte abdominal da aorta, uns 5 cm acima da divisão dela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "mesenterica-inferior",
+      "page": 1
+     }
+    ]
+   },
+   "passa": {
+    "text": "Cruza a ilíaca comum esquerda e vira retal superior.",
+    "refs": [
+     {
+      "source": "mesenterica-inferior",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Cólica esquerda, sigmoides e retal superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14750
+     },
+     {
+      "source": "mesenterica-inferior",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Fim do intestino grosso, com o reto.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "mesenterica-inferior",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-colic-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria mesentérica inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14826
+     },
+     {
+      "source": "mesenterica-inferior",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Ascendente e descendente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14826
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Colo descendente.",
+    "refs": [
+     {
+      "source": "mesenterica-inferior",
+      "page": 6
+     },
+     {
+      "source": "mesenterica-inferior",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--ascending-branch-of-left-colic-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cólica esquerda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14828
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--descending-branch-of-left-colic-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cólica esquerda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14829
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--sigmoid-arteries",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria mesentérica inferior.",
+    "refs": [
+     {
+      "source": "mesenterica-inferior",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 14750
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Colo sigmoide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 70811
+     },
+     {
+      "source": "mesenterica-inferior",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-anorectal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Continuação da artéria mesentérica inferior.",
+    "refs": [
+     {
+      "source": "mesenterica-inferior",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 14832
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Reto.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14832
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--marginal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Rede formada pelos ramos das artérias cólicas.",
+    "refs": [
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     },
+     {
+      "source": "mesenterica-inferior",
+      "page": 7
+     }
+    ]
+   },
+   "passa": {
+    "text": "Acompanha o intestino grosso e liga as duas mesentéricas.",
+    "refs": [
+     {
+      "source": "arterias-do-colo",
+      "page": 2
+     },
+     {
+      "source": "mesenterica-inferior",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 14831
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Intestino grosso.",
+    "refs": [
+     {
+      "source": "mesenterica-inferior",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 14831
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-renal-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Parte abdominal da aorta, abaixo da mesentérica superior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "É a mais comprida das duas, porque a aorta fica à esquerda da coluna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Divide-se perto do hilo do rim. Dá a suprarrenal inferior.",
+    "refs": [
+     {
+      "source": "arterias-renais",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 14752
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Rim direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14752
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--intrarenal-arteries-of-right-kidney",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria renal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Segmentares, interlobares, arqueadas e radiadas do córtex, nesta ordem.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     },
+     {
+      "source": "fma",
+      "page": 70496
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Rim direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--intrarenal-veins-of-right-kidney",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Dentro do rim. Terminam na veia renal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   },
+   "drena": {
+    "text": "Rim direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-renal-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Parte abdominal da aorta, abaixo da mesentérica superior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "É a mais curta das duas, porque a aorta fica à esquerda da coluna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Divide-se perto do hilo do rim. Dá a suprarrenal inferior.",
+    "refs": [
+     {
+      "source": "arterias-renais",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 14753
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Rim esquerdo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14753
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--intrarenal-arteries-of-left-kidney",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria renal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Segmentares, interlobares, arqueadas e radiadas do córtex, nesta ordem.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     },
+     {
+      "source": "fma",
+      "page": 70496
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Rim esquerdo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--intrarenal-veins-of-left-kidney",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Dentro do rim. Terminam na veia renal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   },
+   "drena": {
+    "text": "Rim esquerdo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-branch-of-renal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria renal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 70485
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Quatro artérias segmentares.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 70485
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Rim.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 70485
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-branch-of-renal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria renal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 70488
+     },
+     {
+      "source": "arterias-renais",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Rim.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 70488
+     },
+     {
+      "source": "arterias-renais",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-suprarenal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria renal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 69264
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Glândula suprarrenal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 69264
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-phrenic-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Parte abdominal da aorta, na altura de T12.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14734
+     },
+     {
+      "source": "frenica-inferior",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Suprarrenal superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14734
+     },
+     {
+      "source": "frenica-inferior",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Face de baixo do diafragma e suprarrenal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "frenica-inferior",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-testicular-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Parte abdominal da aorta, abaixo das renais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce até a bolsa testicular, dentro do funículo espermático.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Testículo direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14759
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-testicular-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Parte abdominal da aorta, abaixo das renais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce até a bolsa testicular, dentro do funículo espermático.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Testículo esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14760
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lumbar-arteries",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Parte abdominal da aorta. São quatro pares.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arterias-lombares",
+      "page": 1
+     }
+    ]
+   },
+   "passa": {
+    "text": "Contornam as vértebras lombares e passam sob o psoas.",
+    "refs": [
+     {
+      "source": "arterias-lombares",
+      "page": 1
+     },
+     {
+      "source": "arterias-lombares",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Músculos das costas e do abdome e parte da medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arterias-lombares",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--subcostal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Aorta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4613
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Um para as costas e um para a pele do lado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4613
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Parede do tronco, abaixo da última costela.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4613
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--median-sacral-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Fim da aorta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce no meio do sacro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14757
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Região do sacro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-epigastric-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria torácica interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10646
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Frente da parede do abdome.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10646
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-epigastric-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria ilíaca externa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20686
+     },
+     {
+      "source": "corona-mortis",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Cremastérica e púbico. Em cerca de uma em cada quatro pelves ela se liga à obturatória.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20686
+     },
+     {
+      "source": "corona-mortis",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Frente da parede do abdome.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20686
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superficial-epigastric-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria femoral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20734
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Pele da parte de baixo do abdome.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20734
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--common-iliac-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Divisão da aorta, na altura de L4.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Divide-se entre L5 e S1.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "iliaca-interna",
+      "page": 2
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Ilíacas interna e externa.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14764
+     },
+     {
+      "source": "iliaca-interna",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Pelve e perna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--external-iliac-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "No ciclista, o quadril dobrado por muitos anos pode engrossar a parede dela. A coxa dói no esforço e melhora em minutos, com pulso normal em repouso.",
+    "refs": [
+     {
+      "source": "endofibrose-da-iliaca",
+      "page": 1
+     },
+     {
+      "source": "endofibrose-da-iliaca",
+      "page": 3
+     }
+    ]
+   },
+   "vem": {
+    "text": "Artéria ilíaca comum.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 18805
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai da pelve e vira artéria femoral.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Epigástrica inferior e circunflexa ilíaca profunda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18805
+     },
+     {
+      "source": "fma",
+      "page": 20686
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Perna toda.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--internal-iliac-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria ilíaca comum.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 18808
+     },
+     {
+      "source": "iliaca-interna",
+      "page": 2
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce na pelve e se divide em duas partes, anterior e posterior.",
+    "refs": [
+     {
+      "source": "iliaca-interna",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 18808
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Glúteas, obturatória, pudenda interna e ramos da bexiga, do reto e do útero.",
+    "refs": [
+     {
+      "source": "iliaca-interna",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 69797
+     },
+     {
+      "source": "fma",
+      "page": 69798
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Bexiga, órgãos genitais, parede da pelve e glúteos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "iliaca-interna",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 18868
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-division-of-internal-iliac-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria ilíaca interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 69797
+     },
+     {
+      "source": "iliaca-interna",
+      "page": 3
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Obturatória, glútea inferior, pudenda interna e ramos para bexiga, reto e útero.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 69797
+     },
+     {
+      "source": "iliaca-interna",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-division-of-internal-iliac-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria ilíaca interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 69798
+     },
+     {
+      "source": "iliaca-interna",
+      "page": 3
+     },
+     {
+      "source": "divisao-posterior-da-iliaca",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Glútea superior, iliolombar e sacral lateral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 69798
+     },
+     {
+      "source": "iliaca-interna",
+      "page": 3
+     },
+     {
+      "source": "divisao-posterior-da-iliaca",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-gluteal-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Divisão posterior da ilíaca interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18868
+     },
+     {
+      "source": "iliaca-interna",
+      "page": 3
+     },
+     {
+      "source": "divisao-posterior-da-iliaca",
+      "page": 1
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai da pelve pelo forame isquiático maior, acima do piriforme.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18868
+     },
+     {
+      "source": "glutea-superior",
+      "page": 4
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Glúteos médio e mínimo e parte de cima do máximo.",
+    "refs": [
+     {
+      "source": "glutea-superior",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-gluteal-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Divisão anterior da ilíaca interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18871
+     },
+     {
+      "source": "iliaca-interna",
+      "page": 3
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai da pelve pelo forame isquiático maior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18871
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Um ramo segue com o nervo isquiático.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18871
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Glúteo máximo, rotadores fundos do quadril e bíceps femoral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18871
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--obturator-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Divisão anterior da ilíaca interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18865
+     },
+     {
+      "source": "iliaca-interna",
+      "page": 3
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Ramo para o acetábulo e ramos para os adutores.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18865
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Adutores, grácil e acetábulo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18865
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--iliolumbar-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Divisão posterior da ilíaca interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18845
+     },
+     {
+      "source": "iliaca-interna",
+      "page": 3
+     },
+     {
+      "source": "divisao-posterior-da-iliaca",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Uma parte ilíaca e uma parte lombar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18845
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Ilíaco, psoas maior e quadrado lombar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22362
+     },
+     {
+      "source": "fma",
+      "page": 18849
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--iliacus-branch-of-iliolumbar-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria iliolombar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22362
+     },
+     {
+      "source": "fma",
+      "page": 18850
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Ilíaco.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22362
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lumbar-branch-of-iliolumbar-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria iliolombar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18849
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Psoas maior e quadrado lombar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18849
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--spinal-branch-of-iliolumbar-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Ramo lombar da artéria iliolombar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22311
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--internal-pudendal-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Divisão anterior da ilíaca interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18835
+     },
+     {
+      "source": "iliaca-interna",
+      "page": 3
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai da pelve pelo forame isquiático maior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18835
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Retal inferior, perineal e artérias do pênis ou do clitóris.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18835
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Períneo e órgãos genitais externos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18835
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--deep-artery-of-penis",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria pudenda interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 19794
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Corpo do pênis. Quando enche mais do que esvazia, há ereção.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 19794
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--dorsal-artery-of-penis",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria pudenda interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 19795
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Glande e pele da ponta do pênis.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 19795
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superficial-external-pudendal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria femoral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20738
+     },
+     {
+      "source": "pudenda-externa",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Pele da virilha e dos órgãos genitais externos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20738
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--deep-external-pudendal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria femoral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20739
+     },
+     {
+      "source": "pudenda-externa",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--veia-cava-inferior",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Nasce da união das veias ilíacas comuns, em L5, sobe à direita da aorta e termina no átrio direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 10951
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Ilíacas comuns, lombares, renais e hepáticas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 10951
+     }
+    ]
+   },
+   "drena": {
+    "text": "Pernas, pelve e abdome.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--azygos-vein",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Sobe à direita da coluna, atravessa o diafragma e termina na veia cava superior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4838
+     },
+     {
+      "source": "veia-azigo",
+      "page": 1
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Hemiázigo, intercostais posteriores direitas e lombar ascendente direita.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4838
+     },
+     {
+      "source": "veia-azigo",
+      "page": 1
+     }
+    ]
+   },
+   "drena": {
+    "text": "Parede do tórax, esôfago e brônquios.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--hemi-azygos-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Sobe à esquerda da coluna e passa para a ázigo em T8 ou T9.",
+    "refs": [
+     {
+      "source": "veia-azigo",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 4944
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Lombar ascendente esquerda, subcostal e intercostais de baixo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4944
+     }
+    ]
+   },
+   "drena": {
+    "text": "Parede do tórax, do lado esquerdo, e esôfago.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4944
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-ascending-lumbar-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Sobe pela região lombar e, com a subcostal, forma a veia ázigo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4843
+     },
+     {
+      "source": "veia-azigo",
+      "page": 1
+     }
+    ]
+   },
+   "drena": {
+    "text": "Parede do abdome, na região lombar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-ascending-lumbar-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Sobe pela região lombar e termina na veia hemiázigo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4950
+     }
+    ]
+   },
+   "drena": {
+    "text": "Parede do abdome, na região lombar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lumbar-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Quase todas terminam na veia cava inferior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 15370
+     }
+    ]
+   },
+   "drena": {
+    "text": "Parede do abdome e medula, na região lombar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--hepatic-portal-vein",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Nasce atrás do pâncreas, em L2, da união das veias mesentérica superior e esplênica. Entra no fígado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "veia-porta",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 50735
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Mesentérica superior, esplênica e gástricas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "veia-porta",
+      "page": 1
+     },
+     {
+      "source": "veia-porta",
+      "page": 2
+     }
+    ]
+   },
+   "drena": {
+    "text": "Intestino, estômago, baço e pâncreas. O sangue passa pelo fígado antes de voltar ao coração.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 50735
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-mesenteric-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Une-se à esplênica e forma a veia porta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "veia-porta",
+      "page": 1
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Jejunais, ileais, ileocólica, cólicas direita e média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14332
+     },
+     {
+      "source": "mesenterica-superior",
+      "page": 4
+     }
+    ]
+   },
+   "drena": {
+    "text": "Intestino delgado e parte do intestino grosso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14332
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--splenic-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Une-se à mesentérica superior para formar a porta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "veia-porta",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 14331
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Gastromental esquerda, gástricas curtas e ramos do pâncreas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14331
+     }
+    ]
+   },
+   "drena": {
+    "text": "Baço, pâncreas e parte do estômago.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14331
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-mesenteric-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na esplênica, na mesentérica superior ou no encontro das duas.",
+    "refs": [
+     {
+      "source": "veia-porta",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 15391
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Cólica esquerda, sigmoides e retal superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15391
+     }
+    ]
+   },
+   "drena": {
+    "text": "Fim do intestino grosso, com o reto.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15391
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--middle-colic-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia mesentérica superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15406
+     },
+     {
+      "source": "mesenterica-superior",
+      "page": 4
+     }
+    ]
+   },
+   "drena": {
+    "text": "Intestino grosso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15406
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-colic-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia mesentérica superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15407
+     }
+    ]
+   },
+   "drena": {
+    "text": "Intestino grosso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15407
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--sigmoid-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Terminam na veia mesentérica inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15395
+     }
+    ]
+   },
+   "drena": {
+    "text": "Colo sigmoide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15395
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-gastro-omental-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia esplênica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15390
+     }
+    ]
+   },
+   "drena": {
+    "text": "Estômago.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15390
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-gastro-omental-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia mesentérica superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15397
+     }
+    ]
+   },
+   "drena": {
+    "text": "Estômago.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15397
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-renal-vein",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Termina direto na veia cava inferior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14335
+     }
+    ]
+   },
+   "drena": {
+    "text": "Rim direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14335
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-renal-vein",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "É mais comprida que a direita. Termina na veia cava inferior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14336
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Suprarrenal, testicular ou ovariana e frênica do lado esquerdo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14336
+     }
+    ]
+   },
+   "drena": {
+    "text": "Rim esquerdo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14336
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-testicular-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Sobe pelo funículo espermático e termina na veia cava inferior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14341
+     }
+    ]
+   },
+   "drena": {
+    "text": "Testículo direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14341
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-testicular-vein",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Sobe pelo funículo espermático e termina na veia renal esquerda.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14345
+     }
+    ]
+   },
+   "drena": {
+    "text": "Testículo esquerdo. As veias em volta dele podem dilatar (varicocele).",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14345
+     },
+     {
+      "source": "varicocele",
+      "page": 1
+     },
+     {
+      "source": "varicocele",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--common-iliac-vein",
+  "type": "VEIA",
+  "fields": {
+   "pratica": {
+    "text": "A esquerda pode ser apertada pela artéria ilíaca comum direita. Perna esquerda inchada e dolorida pode ser trombose.",
+    "refs": [
+     {
+      "source": "compressao-da-veia-iliaca",
+      "page": 1
+     }
+    ]
+   },
+   "passa": {
+    "text": "Nasce da união das ilíacas interna e externa, perto da articulação sacroilíaca. As duas formam a cava inferior, em L5.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14333
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Sacral mediana.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 14333
+     }
+    ]
+   },
+   "drena": {
+    "text": "Perna e pelve.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--external-iliac-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Continua a veia femoral e termina na ilíaca comum.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 18883
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Epigástrica inferior e circunflexa ilíaca profunda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18883
+     }
+    ]
+   },
+   "drena": {
+    "text": "Perna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--internal-iliac-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Pelve. Termina na ilíaca comum.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 18884
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Glúteas, obturatória, pudenda interna e sacrais laterais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18884
+     }
+    ]
+   },
+   "drena": {
+    "text": "Órgãos e parede da pelve.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-gluteal-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Passam pelo forame isquiático maior e terminam na ilíaca interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18908
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-gluteal-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Passam pelo forame isquiático maior e terminam na ilíaca interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18911
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--internal-pudendal-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Passa pelo forame isquiático maior e termina na ilíaca interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18917
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Retal inferior, perineal e dorsal profunda do pênis.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18917
+     }
+    ]
+   },
+   "drena": {
+    "text": "Períneo e órgãos genitais externos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18917
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--iliolumbar-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia ilíaca interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18902
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lateral-sacral-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Terminam na veia ilíaca interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18905
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Veias do sacro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18905
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-epigastric-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia ilíaca externa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21162
+     }
+    ]
+   },
+   "drena": {
+    "text": "Frente da parede do abdome.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21162
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-epigastric-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Terminam nas veias torácicas internas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4731
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superficial-epigastric-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia safena magna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44318
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--external-pudendal-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Terminam na safena magna ou na veia femoral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 329308
+     },
+     {
+      "source": "fma",
+      "page": 21377
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Veias dorsais superficiais do pênis e veias da bolsa testicular ou dos lábios.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21377
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--deep-dorsal-vein-of-penis",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia pudenda interna e no plexo da próstata.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21354
+     }
+    ]
+   },
+   "drena": {
+    "text": "Pênis.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21354
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superficial-dorsal-veins-of-penis",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Terminam nas veias pudendas externas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21384
+     }
+    ]
+   }
+  }
+ }
+]

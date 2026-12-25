@@ -3073,5 +3073,347 @@
    "pages": 39,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "aneurisma-da-aorta",
+  "type": "ARTIGO",
+  "title": "Brazilian Society for Angiology and Vascular Surgery guidelines on abdominal aortic aneurysm",
+  "authors": "Grace Carvajal Mulatti; Edwaldo Edner Joviliano; Adamastor Humberto Pereira; Alexandre Fioranelli; Alexandre Araújo Pereira; André Brito-Queiroz; Arno Von Ristow; Lucas Marcelo Dias Freire; Marcelo Martins da Volta Ferreira; Marco Lourenço; Nelson De Luccia; Pierre Galvagni Silveira; Ricardo de Alvarenga Yoshida; Ronald José Ribeiro Fidelis; Sharbel Mahfuz Boustany; Walter Junior Boim de Araujo; Julio Cesar Peclat de Oliveira",
+  "publisher": "Jornal Vascular Brasileiro, 22:e20230040",
+  "year": 2023,
+  "doi": "10.1590/1677-5449.202300402",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10648059/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10648059.pdf",
+   "sha256": "69267e5c21b6fdeee5885b26aa1a8ae6aefe5083e11d76457634c5fe13373229",
+   "pages": 72,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "endofibrose-da-iliaca",
+  "type": "ARTIGO",
+  "title": "Pedaling Through Pain: A Case Report of Iliac Artery Endofibrosis in a Competitive Cyclist",
+  "authors": "Adarsh Mallepally; Christopher W Bailey",
+  "publisher": "Cureus",
+  "year": 2024,
+  "doi": "10.7759/cureus.69477",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11479865/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 1, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11479865.pdf",
+   "sha256": "df676d832eb5130d5ee1c93be09b3f129b1cee2e83dd5e33731e3ee4c08ea349",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "compressao-da-veia-iliaca",
+  "type": "ARTIGO",
+  "title": "May–Thurner syndrome, a diagnosis to consider in young males with no risk factors: a case report and review of the literature",
+  "authors": "Joel Hng; Shu Su; Noel Atkinson",
+  "publisher": "Journal of Medical Case Reports, 15(1):141",
+  "year": 2021,
+  "doi": "10.1186/s13256-021-02730-8",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7977182/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7977182.pdf",
+   "sha256": "8587db5d28d2058b31e1755b358ca2b182e7c44ff36e7b4668819f0e43aa26b6",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arterias-lombares",
+  "type": "ARTIGO",
+  "title": "Anatomical Variations of Lumbar Arteries and Their Clinical Implications: A Cadaveric Study",
+  "authors": "Aranjan Lionel Karunanayake; Arunasalam Pathmeswaran",
+  "publisher": "ISRN Anatomy, 2013:1-5",
+  "year": 2013,
+  "doi": "10.5402/2013/154625",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4392946/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1; a versão 3.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4392946.pdf",
+   "sha256": "8eddd0362139fc931208f2fc5fb6e6a778c637a9ef8dea8feb911a29f50cb345",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "divisao-posterior-da-iliaca",
+  "type": "ARTIGO",
+  "title": "Exploring the Branching Pattern of the Posterior Division of the Internal Iliac Artery: An Analysis Based on 75 Computed Tomography Angiographies",
+  "authors": "Paweł Hajdyła; Patryk Ostrowski; Michał Bonczar; Jakub Gliwa; Ameen Nasser; Kyrylo Shafarenko; Wadim Wojciechowski; Jerzy Walocha; Mateusz Koziej",
+  "publisher": "International Urogynecology Journal, 35(11):2171-2180",
+  "year": 2024,
+  "doi": "10.1007/s00192-024-05944-8",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11638384/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 9. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11638384.pdf",
+   "sha256": "8ad39f920cfba6c8e0d0242ba17acebc01d32fd17813098a192a4c2949574fed",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "iliaca-interna",
+  "type": "ARTIGO",
+  "title": "Internal Iliac Artery Ligation in Obstetrics and Gynecology: Surgical Anatomy and Surgical Considerations",
+  "authors": "Stoyan Kostov; Yavor Kornovski; Rafał Watrowski; Stanislav Slavchev; Yonka Ivanova; Angel Yordanov",
+  "publisher": "Clinics and Practice, 14(1):32-51",
+  "year": 2023,
+  "doi": "10.3390/clinpract14010005",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10801552/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10801552.pdf",
+   "sha256": "f5734d779a71eb978848e0b08f8bf91237c36dbd00c6022e1c7e8e3e1a0308cc",
+   "pages": 20,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "mesenterica-superior",
+  "type": "ARTIGO",
+  "title": "Surgical Anatomy of the Superior Mesenteric Vessels Related to Colon and Pancreatic Surgery: A Systematic Review and Meta-Analysis",
+  "authors": "Ionut Negoi; Mircea Beuran; Sorin Hostiuc; Ruxandra Irina Negoi; Yosuke Inoue",
+  "publisher": "Scientific Reports, 8(1):4184",
+  "year": 2018,
+  "doi": "10.1038/s41598-018-22641-x",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5843657/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 15. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5843657.pdf",
+   "sha256": "af1485deca6263a5e783be0740b856c275f2d5f8b062203b0e22f14dffdb1a18",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arterias-do-colo",
+  "type": "ARTIGO",
+  "title": "Analysis of the Variations in the Colic Branching Pattern of the Superior Mesenteric Artery: A Cadaveric Study With Proposal to Modify Its Current Anatomical Classification",
+  "authors": "Sobal Nigah; Apurba Patra; Shekhar Chumber",
+  "publisher": "Cureus",
+  "year": 2022,
+  "doi": "10.7759/cureus.25025",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9199573/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9199573.pdf",
+   "sha256": "6b0ea0f504fe94f68ffb6cd5d1d8858f2d0d553b71aa5922447c7b0453afa53b",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "mesenterica-inferior",
+  "type": "ARTIGO",
+  "title": "The anatomy of the inferior mesenteric artery: a systematic review with meta-analysis",
+  "authors": "George Triantafyllou; Nektarios Belimezakis; Orestis Lyros; Nikolaos Arkadopoulos; Fotis Demetriou; George Tsakotos; Maria Piagkou",
+  "publisher": "Surgical and Radiologic Anatomy, 47(1):144",
+  "year": 2025,
+  "doi": "10.1007/s00276-025-03657-1",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12103349/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 8. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12103349.pdf",
+   "sha256": "95facb831b4071614f384be0693b19c4804c70a7cf11b822e0187cefde5a2d87",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "veia-porta",
+  "type": "ARTIGO",
+  "title": "All about portal vein: a pictorial display to anatomy, variants and physiopathology",
+  "authors": "Carolina Carneiro; Jorge Brito; Carlos Bilreiro; Marta Barros; Carla Bahia; Inês Santiago; Filipe Caseiro-Alves",
+  "publisher": "Insights into Imaging, 10(1):38",
+  "year": 2019,
+  "doi": "10.1186/s13244-019-0716-8",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6428891/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6428891.pdf",
+   "sha256": "faa6c4714a73138d885f8876798c51a85870aa2327efd5bef122ffbb7c21270d",
+   "pages": 18,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arterias-renais",
+  "type": "ARTIGO",
+  "title": "Multidetector computed tomography angiography of the renal arteries: normal anatomy and its variations",
+  "authors": "Carlos Fernando de Mello Júnior; Severino Aires Araujo Neto; Arlindo Monteiro de Carvalho Junior; Rafael Batista Rebouças; Gustavo Ramalho Pessoa Negromonte; Carollyne Dantas de Oliveira",
+  "publisher": "Radiologia Brasileira, 49(3):190-195",
+  "year": 2016,
+  "doi": "10.1590/0100-3984.2014.0048",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4938450/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença no registro do artigo no PMC (Creative Commons Attribution), sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4938450.pdf",
+   "sha256": "7707ef9022a2218f044ab6ced55785ce3a220a5ca5f89dad425ba253ded7b1da",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "tronco-celiaco",
+  "type": "ARTIGO",
+  "title": "Multidetector computed tomography angiography of the celiac trunk and hepatic arterial system: normal anatomy and main variants",
+  "authors": "Severino Aires Araujo Neto; Carlos Fernando de Mello Júnior; Henrique Almeida Franca; Cláudia Martina Araújo Duarte; Rafael Farias Borges; Ana Guardiana Ximenes de Magalhães",
+  "publisher": "Radiologia Brasileira, 49(1):49-52",
+  "year": 2016,
+  "doi": "10.1590/0100-3984.2014.0041",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4770397/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença no registro do artigo no PMC (Creative Commons Attribution), sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4770397.pdf",
+   "sha256": "658ea21470031aed66c17ed80f8719eafd795f8b303dc9b22595d7092109d318",
+   "pages": 4,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "glutea-superior",
+  "type": "ARTIGO",
+  "title": "Anatomical relation between S1 sacroiliac screws’ entrance points and superior gluteal artery",
+  "authors": "Yong Zhao; Libo You; Wei Lian; Dexin Zou; Shengjie Dong; Tao Sun; Shudong Zhang; Dan Wang; Jingning Li; Wenliang Li; Yuchi Zhao",
+  "publisher": "Journal of Orthopaedic Surgery and Research, 13(1):15",
+  "year": 2018,
+  "doi": "10.1186/s13018-018-0713-5",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5774034/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5774034.pdf",
+   "sha256": "544336aeedb1450e15590306db6b5b5cc6b42553db3998e85884555a332d036e",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "pancreaticoduodenal",
+  "type": "ARTIGO",
+  "title": "Understanding Vascular Anatomy is Key to Successful Endovascular Treatment of Pancreaticoduodenal Artery Aneurysms",
+  "authors": "Koji Hirano; Toshiya Tokui; Bun Nakamura; Ryosai Inoue; Reina Hirano; Yasumi Maze; Shuji Chino; Hisato Ito; Yu Shomura; Motoshi Takao",
+  "publisher": "Annals of Vascular Diseases, 13(3):330-334",
+  "year": 2020,
+  "doi": "10.3400/avd.cr.20-00011",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7751088/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença no registro do artigo no PMC (Creative Commons Attribution), sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7751088.pdf",
+   "sha256": "1e8cf3b73b4efd2c6c5e21b2fd434de1097328ca02b24403f435dd94fd1ac0c5",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "frenica-inferior",
+  "type": "ARTIGO",
+  "title": "Inferior Phrenic Artery Variations and a Novel Classification of Aortic and Non-aortic Origins: An Observational CT Angiographic Study",
+  "authors": "Garima Sehgal; Anit Parihar; Nikhil Aggarwal; Mariam Moonis",
+  "publisher": "Cureus",
+  "year": 2025,
+  "doi": "10.7759/cureus.84960",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12204053/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12204053.pdf",
+   "sha256": "a0e7676cc25681d3fc4f59741ffdfd6ed38b87a4504011fb7f4160de43c97df3",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "corona-mortis",
+  "type": "ARTIGO",
+  "title": "The Corona mortis is similar in size to the regular obturator artery, but is highly variable at the level of origin: an anatomical study",
+  "authors": "René Heichinger; Michael L. Pretterklieber; Niels Hammer; Bettina Pretterklieber",
+  "publisher": "Anatomical Science International, 98(1):43-53",
+  "year": 2022,
+  "doi": "10.1007/s12565-022-00671-w",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9845159/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 10. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9845159.pdf",
+   "sha256": "735ed3eb712c1097d57967bd6296567fec4f432a3179d89767b5541a07ee78c4",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "varicocele",
+  "type": "ARTIGO",
+  "title": "The Evolving Landscape of Male Varicocele Pathophysiology in the Era of Multi-Omics: A Narrative Review of the Current Literature",
+  "authors": "Carlos Munoz-Lopez; Anne Wong; Kieran Lewis; Raevti Bole; Sarah C. Vij; Scott D. Lundy",
+  "publisher": "Biology, 13(2):80",
+  "year": 2024,
+  "doi": "10.3390/biology13020080",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10886418/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10886418.pdf",
+   "sha256": "c2529751540494428ad22656a227c8823cff63219f61cb5731f8dc0cc5c9b4d8",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "pudenda-externa",
+  "type": "ARTIGO",
+  "title": "Beyond the Common Femoral Artery: The Overlooked Risk of External Pudendal Artery Injury",
+  "authors": "Ayham Al-Shatanawi; Uzma Aftab; Patrick Tran; Sohail Q. Khan",
+  "publisher": "Case Reports in Cardiology, 2026(1):9570668",
+  "year": 2026,
+  "doi": "10.1155/cric/9570668",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13173750/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13173750.pdf",
+   "sha256": "5009fafce24ef1a72878eeccf3205b49a0fdc0c869c31f4172270d4c4f7a15a4",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
  }
 ]
