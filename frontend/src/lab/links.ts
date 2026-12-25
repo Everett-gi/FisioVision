@@ -23,11 +23,11 @@ const plain = (text: string) =>
 const isLetter = (char: string | undefined) => char !== undefined && /[\p{L}\p{N}]/u.test(char)
 
 /**
- * Osso ou músculo com nome que o português usa como adjetivo: "nervo plantar", "linha temporal", "seio frontal".
- * Só valem com a palavra "osso" ou "músculo" antes.
+ * Osso ou músculo com nome que o português usa como adjetivo ou com outro sentido: "nervo plantar", "linha temporal",
+ * "martelo de reflexos". Só valem com a palavra "osso" ou "músculo" antes.
  */
 const ADJECTIVES = new Set(
-  'frontal lacrimal mentual nasal occipital palatino parietal piramidal plantar semilunar temporal trapezoide zigomatico'.split(
+  'bigorna estribo frontal lacrimal martelo mentual nasal occipital palatino parietal piramidal plantar semilunar temporal trapezoide zigomatico'.split(
     ' ',
   ),
 )
@@ -62,16 +62,42 @@ function namesOf(concept: Concept): string[] {
   })
 }
 
-/** Nomes em português que levam ao laboratório. Nome que serve a duas estruturas fica de fora. */
+// Ossos que se repetem têm os mesmos acidentes. Quando o texto não diz de qual, vale o típico do grupo, nesta ordem.
+const TYPICAL = [
+  'vertebra-l3',
+  'vertebra-t8',
+  'vertebra-c4',
+  'sixth-rib',
+  '3d-metacarpal-bone',
+  'third-metatarsal-bone',
+  'proximal-phalanx-of-3rd-finger',
+  'proximal-phalanx-of-third-finger-of-foot',
+  'distal-phalanx-of-3d-finger',
+  'distal-phalanx-of-third-finger-of-foot',
+].map((bone) => `skeleton--${bone}`)
+
+const LEVEL = /^skeleton--(?:vertebra|atlas|axis)-([ctl]\d+)$/
+/** O mesmo nome, numa vértebra só: "processo espinhoso" da C7. */
+const atLevel = (name: string, level: string) => `${name}|${level}`
+
+/**
+ * Nomes em português que levam ao laboratório. Nome que serve a duas estruturas fica de fora, a não ser que sejam
+ * ossos do mesmo grupo.
+ */
 export function buildGlossary(catalog: Pick<Catalog, 'concepts'>): Glossary {
   const collect = (entries: [string, Target][]) => {
-    const found = new Map<string, Target | null>()
+    const byName = new Map<string, Map<string, Target>>()
     for (const [name, target] of entries) {
       const key = plain(name)
-      const other = found.get(key)
-      found.set(key, other === undefined || other?.estrutura === target.estrutura ? target : null)
+      byName.set(key, (byName.get(key) ?? new Map()).set(target.estrutura, target))
     }
-    return found
+    return new Map(
+      Array.from(byName, ([name, targets]): [string, Target | null] => {
+        const [first] = targets.values()
+        const typical = TYPICAL.find((id) => targets.has(id)) ?? ''
+        return [name, targets.get(typical) ?? (targets.size === 1 && first ? first : null)]
+      }),
+    )
   }
   const concepts = collect(
     catalog.concepts.flatMap((c) => namesOf(c).map((name): [string, Target] => [name, { estrutura: c.id }])),
@@ -81,7 +107,16 @@ export function buildGlossary(catalog: Pick<Catalog, 'concepts'>): Glossary {
       c.landmarks.map((l): [string, Target] => [l.name, { estrutura: c.id, acidente: l.id }]),
     ),
   )
-  const all = new Map([...landmarks, ...concepts])
+  const byLevel = catalog.concepts.flatMap((c) => {
+    const level = LEVEL.exec(c.id)?.[1]
+    return level
+      ? c.landmarks.map((l): [string, Target] => [
+          atLevel(plain(l.name), level),
+          { estrutura: c.id, acidente: l.id },
+        ])
+      : []
+  })
+  const all = new Map([...landmarks, ...concepts, ...byLevel])
   return new Map([...all].filter((entry): entry is [string, Target] => entry[1] !== null))
 }
 
@@ -96,12 +131,20 @@ const elsewhere = (name: string, target: Target, text: string) => {
 const isAdjective = (name: string, before: string) =>
   !name.includes(' ') && /(^|[^\p{L}])(plexo|arteria|veia|nervo|ligamento)s? $/u.test(before)
 
-// "Processo espinhoso" só tem ponto na L3, que serve de exemplo. Se o texto fala de outra vértebra, levaria ao lugar errado.
-const EXAMPLE_VERTEBRA = 'skeleton--vertebra-l3'
-const OTHER_VERTEBRA =
-  /(^|[^\p{L}\p{N}])(c[1-7]|t([1-9]|1[0-2])|l[1245]|atlas|axis|cervica(l|is)|toracicas?|sacro)(?![\p{L}\p{N}])/u
-const otherVertebra = (target: Target, text: string) =>
-  target.estrutura === EXAMPLE_VERTEBRA && target.acidente !== undefined && OTHER_VERTEBRA.test(text)
+const LEVELS = /(?:^|[^\p{L}\p{N}])(c[1-7]|t(?:1[0-2]|[1-9])|l[1-5]|atlas|axis)(?![\p{L}\p{N}])/gu
+const REGIONS = /(^|\P{L})(cervica(l|is)|toracicas?|sacro)(?!\p{L})/u
+const NAMED_LEVELS: Record<string, string> = { atlas: 'c1', axis: 'c2' }
+
+/** Acidente de vértebra: vai para a que o texto cita. Se ele cita várias, ou só a região, não dá para saber qual é. */
+function atVertebra(name: string, target: Target, text: string, glossary: Glossary): Target | undefined {
+  if (!target.acidente || !LEVEL.test(target.estrutura)) return target
+  const levels = new Set(Array.from(text.matchAll(LEVELS), ([, word = '']) => NAMED_LEVELS[word] ?? word))
+  const [only] = levels
+  if (only && levels.size === 1) return glossary.get(atLevel(name, only))
+  // Nome que só existe numa região, como o forame transversário, continua valendo quando o texto fala dela.
+  const everywhere = target.estrutura === TYPICAL[0]
+  return everywhere && (levels.size > 1 || REGIONS.test(text)) ? undefined : target
+}
 
 /** Parte o texto onde há nome conhecido. Só a primeira vez de cada um vira link: o resto seria ruído. */
 export function linkify(text: string, glossary: Glossary): Piece[] {
@@ -122,11 +165,8 @@ export function linkify(text: string, glossary: Glossary): Piece[] {
       if (isLetter(flat[i + length])) continue
       const name = flat.slice(i, i + length)
       target = glossary.get(name)
-      if (
-        target &&
-        (elsewhere(name, target, flat) || otherVertebra(target, flat) || isAdjective(name, flat.slice(0, i)))
-      )
-        target = undefined
+      if (target && (elsewhere(name, target, flat) || isAdjective(name, flat.slice(0, i)))) target = undefined
+      target &&= atVertebra(name, target, flat, glossary)
       if (target) break
     }
     const key = target && `${target.estrutura}|${target.acidente ?? ''}`

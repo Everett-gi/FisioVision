@@ -1,0 +1,1824 @@
+# id do conceito	nome conferido	número do termo na TA2	como foi conferido
+# Conferência feita pelo Claude em 25/12/2026, a pedido do dono: cada nome comparado com a linha do mesmo número na TA2.csv do Z-Anatomy (fonte `z-anatomy-ta2`).
+# lista: igual ao português da lista. grafia: as mesmas palavras, em outra ordem ou grafia ("supra-espinhal", "superfície" por "face", "nódulo" por "linfonodo").
+# wikidata: a lista traz outro português, e o nome é o do Wikidata (CC0) para o mesmo termo em latim. latim: tradução do latim da lista, lida uma a uma.
+# O gerador só marca como conferido o nome que está aqui com o mesmo número. Mudou o nome ou o número: confira de novo e troque a linha.
+atlas--areola-mamaria	Aréola da mama	7106	latim
+atlas--bronquiolos	Bronquíolos	3282	grafia
+atlas--bulbos-do-vestibulo	Bulbo do vestíbulo	3560	lista
+atlas--ceco	Ceco	2970	lista
+atlas--clitoris	Clitóris	3565	lista
+atlas--corpo-adiposo-da-mama	Corpo da mama	7098	grafia
+atlas--ducto-toracico	Ducto torácico	5137	wikidata
+atlas--ductos-lactiferos	Ductos lactíferos	7103	wikidata
+atlas--glandula-mamaria	Glândula mamária	7099	lista
+atlas--glandulas-vestibulares-maiores	Glândula vestibular maior	3563	lista
+atlas--himen	Hímen	3530	lista
+atlas--labios-maiores	Lábio maior do pudendo	3549	latim
+atlas--labios-menores	Lábio menor do pudendo	3553	latim
+atlas--ligamento-largo-do-utero	Ligamento largo do útero	3800	lista
+atlas--ligamento-redondo-do-utero	Ligamento redondo do útero	3835	lista
+atlas--ligamento-suspensor-do-ovario	Ligamento suspensor do ovário	3805	lista
+atlas--ligamento-utero-ovarico	Ligamento útero-ovárico	3834	latim
+atlas--ligamentos-suspensores-da-mama	Ligamentos suspensores da mama	7109	lista
+atlas--monte-do-pubis	Monte do púbis	3548	latim
+atlas--nervo-frenico	Nervo frênico	6380	lista
+atlas--nervo-gluteo-inferior	Nervo glúteo inferior	6544	lista
+atlas--nervos-esplancnicos	Nervos esplâncnicos torácicos	6631	latim
+atlas--ovario	Ovário	3470	lista
+atlas--papila-mamaria	Papila mamária	7105	latim
+atlas--pele-feminina	Pele do corpo feminino	7041	latim
+atlas--piramides-renais	Pirâmides renais	3379	latim
+atlas--pregas-vocais	Pregas vocais	3198	wikidata
+atlas--reto	Reto	2998	lista
+atlas--segmento-anterior-direito	Segmento anterior do pulmão direito (SIII)	3287	lista
+atlas--segmento-anterior-esquerdo	Segmento anterior do pulmão esquerdo (SIII)	3302	lista
+atlas--segmento-apical-direito	Segmento apical do pulmão direito (SI)	3285	lista
+atlas--segmento-apicoposterior-esquerdo	Segmento apicoposterior do pulmão esquerdo (SI+SII)	3301	lista
+atlas--segmento-basal-anterior-direito	Segmento basal anterior do pulmão direito (SVIII)	3296	lista
+atlas--segmento-basal-anteromedial-esquerdo	Segmento basal anteromedial do pulmão esquerdo	3311	latim
+atlas--segmento-basal-lateral-direito	Segmento basal lateral do pulmão direito (SIX)	3297	lista
+atlas--segmento-basal-lateral-esquerdo	Segmento basal lateral do pulmão esquerdo (SIX)	3313	lista
+atlas--segmento-basal-medial-direito	Segmento basal medial do pulmão direito (SVII)	3295	grafia
+atlas--segmento-basal-posterior-direito	Segmento basal posterior do pulmão direito (SX)	3298	lista
+atlas--segmento-basal-posterior-esquerdo	Segmento basal posterior do pulmão esquerdo (SX)	3314	lista
+atlas--segmento-lateral-medio	Segmento lateral do pulmão direito (SIV)	3290	lista
+atlas--segmento-lingular-inferior	Segmento lingular inferior do pulmão esquerdo (SV)	3306	lista
+atlas--segmento-lingular-superior	Segmento lingular superior do pulmão esquerdo (SIV)	3305	lista
+atlas--segmento-medial-medio	Segmento medial do pulmão direito (SV)	3291	lista
+atlas--segmento-posterior-direito	Segmento posterior do pulmão direito (SII)	3286	lista
+atlas--segmento-superior-direito	Segmento superior do pulmão direito (SVI)	3294	lista
+atlas--segmento-superior-esquerdo	Segmento superior do pulmão esquerdo (SVI)	3309	lista
+atlas--trigono-da-bexiga	Trígono da bexiga	3421	lista
+atlas--tuba-uterina	Tuba uterina	3486	wikidata
+atlas--uretra-feminina	Uretra feminina	3426	lista
+atlas--utero	Útero	3500	lista
+atlas--vagina	Vagina	3523	lista
+atlas--vestibulo-da-vagina	Vestíbulo da vagina	3558	latim
+joints--acetabular-labrum	Lábio do acetábulo	1880	latim
+joints--acromioclavicular-joint-s-capsule	Cápsula articular da articulação acromioclavicular	1744	latim
+joints--acromioclavicular-ligament	Ligamento acromioclavicular	1745	lista
+joints--annular-ligament-of-radius	Ligamento anular do rádio	1778	lista
+joints--anterior-cruciate-ligament	Ligamento cruzado anterior	1890	lista
+joints--anterior-ligament-of-fibular-head	Ligamento anterior da cabeça da fíbula	1910	lista
+joints--anterior-longitudinal-ligament	Ligamento longitudinal anterior	1679	lista
+joints--anterior-meniscotibial-ligament-lateral-meniscus	Ligamento meniscotibial anterior do menisco lateral	7146	grafia
+joints--anterior-meniscotibial-ligament-medial-meniscus	Ligamento meniscotibial anterior do menisco medial	7147	latim
+joints--anterior-sacro-iliac-ligament	Ligamento sacroilíaco anterior	1862	latim
+joints--anterior-sternoclavicular-ligament	Ligamento esternoclavicular anterior	1754	lista
+joints--anterior-talocalcaneal-ligament	Ligamento talocalcâneo anterior	1929	lista
+joints--anterior-talofibular-ligament	Ligamento talofibular anterior	1919	lista
+joints--anterior-tibiofibular-ligament	Ligamento tibiofibular anterior	1869	lista
+joints--arcuate-ligament	Ligamento poplíteo arqueado	1900	lista
+joints--articular-capsule-of-elbow-joint	Cápsula articular do cotovelo	1772	latim
+joints--articular-capsule-of-glenohumeral-joint	Cápsula articular da articulação glenoumeral	7138	latim
+joints--articular-capsule-of-hip-joint	Cápsula articular da articulação do quadril	7142	lista
+joints--articular-capsule-of-interphalangeal-joint-of-great-toe	Cápsula articular da articulação interfalângica do hálux	7143	lista
+joints--articular-capsule-of-knee-joint	Cápsula articular do joelho	1883	latim
+joints--articular-capsule-of-radiocarpal-joint	Cápsula articular da articulação radiocarpal	1786	latim
+joints--articular-capsule-of-sternoclavicular-joint	Cápsula articular da articulação esternoclavicular	7153	lista
+joints--articular-capsule-of-superior-tibiofibular-head	Cápsula articular da articulação tibiofibular superior	1909	latim
+joints--articular-capsule-of-temporomandibular-joint	Cápsula articular da articulação temporomandibular	7151	lista
+joints--articular-capsules-of-distal-interphalangeal-joints	Cápsulas articulares das articulações interfalângicas distais da mão	7141	latim
+joints--articular-capsules-of-distal-interphalangeal-joints-of-foot	Cápsulas articulares das articulações interfalângicas distais do pé	7144	latim
+joints--articular-capsules-of-metacarpophalangeal-joints	Cápsulas articulares das articulações metacarpofalângicas	1835	latim
+joints--articular-capsules-of-metatarsophalangeal-joints	Cápsulas articulares das articulações metatarsofalângicas	7139	grafia
+joints--articular-capsules-of-proximal-interphalangeal-joints	Cápsulas articulares das articulações interfalângicas proximais da mão	7140	latim
+joints--articular-capsules-of-proximal-interphalangeal-joints-of-foot	Cápsulas articulares das articulações interfalângicas proximais do pé	7145	latim
+joints--articular-disc-of-acromioclavicular-joint	Disco articular da articulação acromioclavicular	1746	lista
+joints--articular-disc-of-distal-radio-ulnar-joint	Disco articular da articulação radioulnar distal	1782	latim
+joints--articular-disc-of-sternoclavicular-joint	Disco articular da articulação esternoclavicular	1751	lista
+joints--articular-disc-of-temporomandibular-joint	Disco articular da articulação temporomandibular	1623	lista
+joints--calcaneocuboid-ligament	Ligamento calcaneocuboide	1933	lista
+joints--calcaneofibular-ligament	Ligamento calcaneofibular	1921	lista
+joints--calcaneonavicular-ligament	Ligamento calcaneonavicular	1932	lista
+joints--capitohamate-interosseus-ligament	Ligamento capitato-hamato interósseo	1821	latim
+joints--collateral-interphalangeal-ligaments-of-foot	Ligamentos colaterais interfalângicos do pé	1972	grafia
+joints--collateral-interphalangeal-ligaments-of-hand	Ligamentos colaterais interfalângicos da mão	1843	grafia
+joints--collateral-metacarpophalangeal-ligaments	Ligamentos colaterais metacarpofalângicos	1836	grafia
+joints--collateral-metatarsophalangeal-ligaments	Ligamentos colaterais metatarsofalângicos	1965	grafia
+joints--conoid-ligament	Ligamento conoide	1749	lista
+joints--coraco-acromial-ligament	Ligamento coracoacromial	1740	latim
+joints--coracohumeral-ligament	Ligamento coracoumeral	1770	lista
+joints--costoclavicular-ligament	Ligamento costoclavicular	1756	lista
+joints--costotransverse-ligament	Ligamento costotransverso	1725	lista
+joints--cricopharyngeal-ligament	Ligamento cricofaríngeo	1669	lista
+joints--cuneocuboid-interosseus-ligament	Ligamento cuneocuboide interósseo	1945	lista
+joints--cuneometatarsal-interosseus-ligaments	Ligamentos cuneometatarsais interósseos	1958	lista
+joints--deep-transverse-metacarpal-ligament	Ligamento metacarpal transverso profundo	1838	lista
+joints--deep-transverse-metatarsal-ligament	Ligamento metatarsal transverso profundo	1967	lista
+joints--dorsal-calcaneocuboid-ligament	Ligamento calcaneocuboide dorsal	1939	lista
+joints--dorsal-carpometacarpal-ligaments	Ligamentos carpometacarpais dorsais	1828	lista
+joints--dorsal-cuboidonavicular-ligament	Ligamento cuboideonavicular dorsal	1949	lista
+joints--dorsal-cuneocuboid-ligament	Ligamento cuneocuboide dorsal	1946	lista
+joints--dorsal-cuneonavicular-ligaments	Ligamentos cuneonaviculares dorsais	1942	lista
+joints--dorsal-intercarpal-ligaments	Ligamentos intercarpais dorsais	1806	lista
+joints--dorsal-intercuneiform-ligaments	Ligamentos intercuneiformes dorsais	1953	lista
+joints--dorsal-metacarpal-ligaments	Ligamentos metacarpais dorsais	1832	lista
+joints--dorsal-metatarsal-ligaments	Ligamentos metatarsais dorsais	1961	lista
+joints--dorsal-radio-ulnar-ligament	Ligamento radioulnar dorsal	1784	latim
+joints--dorsal-radiocarpal-ligament	Ligamento radiocarpal dorsal	1787	lista
+joints--dorsal-scaphotriquetral-ligament	Ligamento escafotriquetral dorsal	1807	lista
+joints--dorsal-tarsometatarsal-ligaments	Ligamentos tarsometatarsais dorsais	1956	lista
+joints--dorsal-ulnocarpal-ligament	Ligamento ulnocarpal dorsal	1794	lista
+joints--external-intercostal-membrane	Membrana intercostal externa	1710	lista
+joints--fibular-collateral-ligament	Ligamento colateral fibular	1895	lista
+joints--glenoid-labrum	Lábio glenoidal	1765	grafia
+joints--iliolumbar-ligament	Ligamento iliolombar	1853	lista
+joints--inferior-glenohumeral-ligament	Ligamento glenoumeral inferior	1769	lista
+joints--inferior-pubic-ligament	Ligamento púbico inferior	1858	lista
+joints--inferior-transverse-scapular-ligament	Ligamento transverso inferior da escápula	1742	grafia
+joints--infrapatellar-fat-pad	Corpo adiposo infrapatelar	1908	latim
+joints--interclavicular-ligament	Ligamento interclavicular	1757	lista
+joints--intercornual-ligament	Ligamento intercornual	1681	lista
+joints--intercuneiform-interosseus-ligaments	Ligamentos intercuneiformes interósseos	1952	lista
+joints--internal-intercostal-membrane	Membrana intercostal interna	1711	lista
+joints--interosseous-membrane-of-leg	Membrana interóssea da perna	1867	lista
+joints--interosseous-sacro-iliac-ligament	Ligamento sacroilíaco interósseo	1863	latim
+joints--interosseus-metacarpal-ligaments	Ligamentos metacarpais interósseos	1834	lista
+joints--interpubic-disc	Disco interpúbico	1856	lista
+joints--intersesamoid-ligament	Ligamento intersesamoide	1963	latim
+joints--interspinous-ligaments	Ligamentos interespinais	1674	grafia
+joints--intertransverse-ligaments	Ligamentos intertransversos	1676	lista
+joints--intervertebral-disc-c2-c3	Disco intervertebral C2-C3	7154	lista
+joints--intervertebral-disc-c3-c4	Disco intervertebral C3-C4	7155	lista
+joints--intervertebral-disc-c4-c5	Disco intervertebral C4-C5	7156	lista
+joints--intervertebral-disc-c5-c6	Disco intervertebral C5-C6	7157	lista
+joints--intervertebral-disc-c6-c7	Disco intervertebral C6-C7	7158	lista
+joints--intervertebral-disc-c7-t1	Disco intervertebral C7-T1	7159	lista
+joints--intervertebral-disc-l1-l2	Disco intervertebral L1-L2	7160	lista
+joints--intervertebral-disc-l2-l3	Disco intervertebral L2-L3	7161	lista
+joints--intervertebral-disc-l3-l4	Disco intervertebral L3-L4	7162	lista
+joints--intervertebral-disc-l4-l5	Disco intervertebral L4-L5	7163	lista
+joints--intervertebral-disc-l5-s1	Disco intervertebral L5-S1	7164	lista
+joints--intervertebral-disc-t1-t2	Disco intervertebral T1-T2	7165	lista
+joints--intervertebral-disc-t10-t11	Disco intervertebral T10-T11	7174	lista
+joints--intervertebral-disc-t11-t12	Disco intervertebral T11-T12	7175	lista
+joints--intervertebral-disc-t12-l1	Disco intervertebral T12-L1	7176	lista
+joints--intervertebral-disc-t2-t3	Disco intervertebral T2-T3	7166	lista
+joints--intervertebral-disc-t3-t4	Disco intervertebral T3-T4	7167	lista
+joints--intervertebral-disc-t4-t5	Disco intervertebral T4-T5	7168	lista
+joints--intervertebral-disc-t5-t6	Disco intervertebral T5-T6	7169	lista
+joints--intervertebral-disc-t6-t7	Disco intervertebral T6-T7	7170	lista
+joints--intervertebral-disc-t7-t8	Disco intervertebral T7-T8	7171	lista
+joints--intervertebral-disc-t8-t9	Disco intervertebral T8-T9	7172	lista
+joints--intervertebral-disc-t9-t10	Disco intervertebral T9-T10	7173	lista
+joints--intervertebral-symphysis-sacrum-coccyx	Sínfise intervertebral entre sacro e cóccix	1688	latim
+joints--intra-articular-ligament-of-head-of-rib	Ligamento intra-articular da cabeça da costela	1723	lista
+joints--ischiofemoral-ligament	Ligamento isquiofemoral	1878	lista
+joints--lateral-meniscus	Menisco lateral	1885	lista
+joints--lateral-talocalcaneal-ligament	Ligamento talocalcâneo lateral	1925	lista
+joints--lateral-temporomandibular-ligament	Ligamento temporomandibular lateral	1624	lista
+joints--lateral-thyrohyoid-ligament	Ligamento tíreo-hióideo lateral	1653	latim
+joints--ligament-of-head-of-femur	Ligamento da cabeça do fêmur	1882	lista
+joints--ligamenta-flava	Ligamentos amarelos	1675	grafia
+joints--ligamento-colateral-medial-do-tornozelo	Ligamento colateral medial do tornozelo	1913	lista
+joints--ligamento-colateral-tibial	Ligamento colateral tibial	1896	lista
+joints--ligamento-iliofemoral	Ligamento iliofemoral	1875	lista
+joints--long-plantar-ligament	Ligamento plantar longo	1934	lista
+joints--lunotriquetral-interosseus-ligament	Ligamento lunotriquetral interósseo	1823	lista
+joints--medial-meniscus	Menisco medial	1888	lista
+joints--medial-talocalcaneal-ligament	Ligamento talocalcâneo medial	1926	lista
+joints--median-cricothyroid-ligament	Ligamento cricotireóideo mediano	1662	lista
+joints--median-thyrohyoid-ligament	Ligamento tíreo-hióideo mediano	1652	latim
+joints--membrana-interossea-do-antebraco	Membrana interóssea do antebraço	1761	lista
+joints--meniscopatellar-ligament	Ligamento meniscopatelar	1904	lista
+joints--metatarsal-interosseus-ligaments	Ligamentos metatarsais interósseos	1960	lista
+joints--middle-glenohumeral-ligament	Ligamento glenoumeral médio	1768	lista
+joints--nuchal-ligament	Ligamento nucal	1678	lista
+joints--nucleus-pulposus-c2-c3	Núcleo pulposo C2-C3	7178	lista
+joints--nucleus-pulposus-c3-c4	Núcleo pulposo C3-C4	7179	lista
+joints--nucleus-pulposus-c4-c5	Núcleo pulposo C4-C5	7180	lista
+joints--nucleus-pulposus-c5-c6	Núcleo pulposo C5-C6	7181	lista
+joints--nucleus-pulposus-c6-c7	Núcleo pulposo C6-C7	7182	lista
+joints--nucleus-pulposus-c7-t1	Núcleo pulposo C7-T1	7183	lista
+joints--nucleus-pulposus-l1-l2	Núcleo pulposo L1-L2	7184	lista
+joints--nucleus-pulposus-l2-l3	Núcleo pulposo L2-L3	7185	lista
+joints--nucleus-pulposus-l3-l4	Núcleo pulposo L3-L4	7186	lista
+joints--nucleus-pulposus-l4-l5	Núcleo pulposo L4-L5	7187	lista
+joints--nucleus-pulposus-l5-s1	Núcleo pulposo L5-S1	7188	lista
+joints--nucleus-pulposus-t1-t2	Núcleo pulposo T1-T2	7189	lista
+joints--nucleus-pulposus-t10-t11	Núcleo pulposo T10-T11	7198	lista
+joints--nucleus-pulposus-t11-t12	Núcleo pulposo T11-T12	7199	lista
+joints--nucleus-pulposus-t12-l1	Núcleo pulposo T12-L1	7200	lista
+joints--nucleus-pulposus-t2-t3	Núcleo pulposo T2-T3	7190	lista
+joints--nucleus-pulposus-t3-t4	Núcleo pulposo T3-T4	7191	lista
+joints--nucleus-pulposus-t4-t5	Núcleo pulposo T4-T5	7192	lista
+joints--nucleus-pulposus-t5-t6	Núcleo pulposo T5-T6	7193	lista
+joints--nucleus-pulposus-t6-t7	Núcleo pulposo T6-T7	7194	lista
+joints--nucleus-pulposus-t7-t8	Núcleo pulposo T7-T8	7195	lista
+joints--nucleus-pulposus-t8-t9	Núcleo pulposo T8-T9	7196	lista
+joints--nucleus-pulposus-t9-t10	Núcleo pulposo T9-T10	7197	lista
+joints--oblique-cord	Corda oblíqua	1762	latim
+joints--oblique-popliteal-ligament	Ligamento poplíteo oblíquo	1899	lista
+joints--obturator-membrane	Membrana obturatória	1848	grafia
+joints--palmar-capitohamate-ligament	Ligamento capitato-hamato palmar	1815	latim
+joints--palmar-carpometacarpal-ligaments	Ligamentos carpometacarpais palmares	1829	lista
+joints--palmar-interphalangeal-ligaments	Ligamentos interfalângicos palmares	1844	grafia
+joints--palmar-lunotriquetral-ligament	Ligamento lunotriquetral palmar	1817	lista
+joints--palmar-metacarpal-ligaments	Ligamentos metacarpais palmares	1833	lista
+joints--palmar-radio-ulnar-ligament	Ligamento radioulnar palmar	1785	latim
+joints--palmar-scaphotriquetral-ligament	Ligamento escafotriquetral palmar	1811	latim
+joints--palmar-trapezoideocapitate-ligament	Ligamento trapezoideocapitato palmar	1816	latim
+joints--pisohamate-ligament	Ligamento piso-hamato	1825	latim
+joints--pisometacarpal-ligament	Ligamento pisometacarpal	1826	lista
+joints--pisotriquetral-ligament	Ligamento pisotriquetral	1814	lista
+joints--plantar-calcaneocuboid-ligament	Ligamento calcaneocuboide plantar	1940	lista
+joints--plantar-calcaneonavivular-ligament	Ligamento calcaneonavicular plantar	1937	lista
+joints--plantar-cuboidonavicular-ligament	Ligamento cuboideonavicular plantar	1950	lista
+joints--plantar-cuneocuboid-ligament	Ligamento cuneocuboide plantar	1947	lista
+joints--plantar-cuneonavicular-ligaments	Ligamentos cuneonaviculares plantares	1943	lista
+joints--plantar-intercuneiform-ligaments	Ligamentos intercuneiformes plantares	1954	lista
+joints--plantar-interphalangeal-ligaments	Ligamentos interfalângicos plantares	1973	grafia
+joints--plantar-metatarsal-ligaments	Ligamentos metatarsais plantares	1962	lista
+joints--plantar-metatarsophalangeal-ligaments	Ligamentos metatarsofalângicos plantares	1966	grafia
+joints--plantar-tarsometatarsal-ligaments	Ligamentos tarsometatarsais plantares	1957	lista
+joints--popliteofibular-ligament	Ligamento popliteofibular	1906	lista
+joints--posterior-cruciate-ligament	Ligamento cruzado posterior	1891	lista
+joints--posterior-ligament-of-fibular-head	Ligamento posterior da cabeça da fíbula	1911	lista
+joints--posterior-longitudinal-ligament	Ligamento longitudinal posterior	1680	lista
+joints--posterior-meniscotibial-ligament-lateral-meniscus	Ligamento meniscotibial posterior do menisco lateral	7148	grafia
+joints--posterior-meniscotibial-ligament-medial-meniscus	Ligamento meniscotibial posterior do menisco medial	7149	grafia
+joints--posterior-sacro-iliac-ligament	Ligamento sacroilíaco posterior	1864	latim
+joints--posterior-sternoclavicular-ligament	Ligamento esternoclavicular posterior	1755	lista
+joints--posterior-talocalcaneal-ligament	Ligamento talocalcâneo posterior	1927	lista
+joints--posterior-talofibular-ligament	Ligamento talofibular posterior	1920	lista
+joints--posterior-tibiofibular-ligament	Ligamento tibiofibular posterior	1870	lista
+joints--pterygospinous-ligament	Ligamento pterigoespinhoso	1566	lista
+joints--pubic-symphysis	Sínfise púbica	1855	lista
+joints--pubofemoral-ligament	Ligamento pubofemoral	1879	lista
+joints--quadrangular-membrane	Membrana quadrangular	1658	lista
+joints--quadrate-ligament	Ligamento quadrado	1779	latim
+joints--radial-collateral-ligament	Ligamento colateral radial do cotovelo	1777	latim
+joints--radial-collateral-ligament-of-wrist-joint	Ligamento colateral radial do carpo	1801	lista
+joints--radiate-carpal-ligament	Ligamento radiado do carpo	1805	lista
+joints--radiate-ligament-of-head-of-rib	Ligamento radiado da cabeça da costela	1722	lista
+joints--radiocapitate-ligament	Ligamento radiocapitato	1790	lista
+joints--radioscaphocapitate-ligament	Ligamento radioescafocapitato	1789	latim
+joints--sacrospinous-ligament	Ligamento sacroespinal	1852	latim
+joints--sacrotuberous-ligament	Ligamento sacrotuberal	1850	grafia
+joints--scaphocapitate-ligament	Ligamento escafocapitato	1810	grafia
+joints--scapholunate-interosseus-ligament	Ligamento escafolunar interósseo	1819	lista
+joints--scaphotrapeziotrapezoidal-ligament	Ligamento escafotrapeziotrapezoidal	1809	lista
+joints--sphenomandibular-ligament	Ligamento esfenomandibular	1568	lista
+joints--stylohyoid-ligament	Ligamento estilo-hióideo	1567	lista
+joints--stylomandibular-ligament	Ligamento estilomandibular	1569	lista
+joints--superior-glenohumeral-ligament	Ligamento glenoumeral superior	1767	lista
+joints--superior-pubic-ligament	Ligamento púbico superior	1857	lista
+joints--superior-transverse-scapular-ligament	Ligamento transverso superior da escápula	1741	grafia
+joints--supraspinous-ligament	Ligamento supraespinal	1677	latim
+joints--talocalcaneal-interosseus-ligament	Ligamento talocalcâneo interósseo	1928	lista
+joints--talonavicular-ligament	Ligamento talonavicular	1936	lista
+joints--transverse-acetabular-ligament	Ligamento transverso do acetábulo	1881	grafia
+joints--transverse-humeral-ligament	Ligamento transverso do úmero	1771	lista
+joints--transverse-ligament-of-knee	Ligamento transverso do joelho	1889	lista
+joints--transverse-tibiofibular-ligament	Ligamento tibiofibular transverso	1871	lista
+joints--trapeziotrapezoidal-interosseus-ligament	Ligamento trapeziotrapezoidal interósseo	1820	lista
+joints--trapezoid-ligament	Ligamento trapezoide	1748	lista
+joints--trapezoideocapitate-interosseus-ligament	Ligamento trapezoideocapitato interósseo	1822	grafia
+joints--triquetrocapitate-ligament	Ligamento triquetrocapitato	1812	grafia
+joints--triquetrohamate-ligament	Ligamento triquetro-hamato	1813	latim
+joints--triradiate-cartilage	Cartilagem trirradiada	1859	lista
+joints--ulnar-collateral-ligament	Ligamento colateral ulnar do cotovelo	1776	latim
+joints--ulnar-collateral-ligament-of-wrist-joint	Ligamento colateral ulnar do carpo	1800	lista
+joints--ulnocapitate-ligament	Ligamento ulnocapitato	1796	lista
+joints--ulnolunate-ligament	Ligamento ulnolunar	1797	grafia
+joints--ulnopisiform-ligament	Ligamento ulnopisiforme	1799	lista
+joints--ulnotriquetral-ligament	Ligamento ulnotriquetral	1798	lista
+joints--zona-orbicularis	Zona orbicular	1874	lista
+lymphoid--anterior-axillary-nodes	Linfonodos axilares anteriores	5241	grafia
+lymphoid--anterior-inferior-jugular-nodes	Linfonodos jugulares anteriores inferiores	5232	latim
+lymphoid--anterior-tibial-node	Linfonodo tibial anterior	5360	grafia
+lymphoid--apical-axillary-nodes	Linfonodos axilares apicais	5237	grafia
+lymphoid--appendicular-nodes	Linfonodos apendiculares	5308	grafia
+lymphoid--brachial-nodes	Linfonodos braquiais	5244	grafia
+lymphoid--brachiocephalic-nodes	Linfonodos braquiocefálicos	5255	grafia
+lymphoid--bucinator-node	Linfonodo bucinatório	5207	grafia
+lymphoid--central-axillary-nodes	Linfonodos axilares centrais	5238	grafia
+lymphoid--central-superior-mesenteric-nodes	Linfonodos mesentéricos superiores centrais	5304	grafia
+lymphoid--coeliac-nodes	Linfonodos celíacos	5282	grafia
+lymphoid--cubital-nodes	Linfonodos cubitais	5245	grafia
+lymphoid--cystic-node	Linfonodo cístico	5300	grafia
+lymphoid--deep-popliteal-nodes	Linfonodos poplíteos profundos	5359	grafia
+lymphoid--fibular-node	Linfonodo fibular	5362	grafia
+lymphoid--ileocolic-nodes	Linfonodos ileocólicos	5305	grafia
+lymphoid--inferior-deep-lateral-cervical-nodes	Linfonodos cervicais laterais profundos inferiores	5229	grafia
+lymphoid--inferior-diaphragmatic-nodes	Linfonodos diafragmáticos inferiores	5279	grafia
+lymphoid--inferior-epigastric-nodes	Linfonodos epigástricos inferiores	5280	grafia
+lymphoid--inferior-gluteal-nodes	Linfonodos glúteos inferiores	5337	latim
+lymphoid--inferior-pancreatic-nodes	Linfonodos pancreáticos inferiores	5294	grafia
+lymphoid--inferior-superficial-inguinal-nodes	Linfonodos inguinais superficiais inferiores	5352	grafia
+lymphoid--inferior-tracheobronchial-nodes	Linfonodos traqueobronquiais inferiores	5263	grafia
+lymphoid--infra-auricular-nodes	Linfonodos infra-auriculares	5204	grafia
+lymphoid--infraclavicular-nodes	Linfonodos infraclaviculares	5243	grafia
+lymphoid--intercostal-nodes	Linfonodos intercostais	5251	grafia
+lymphoid--intermediate-common-iliac-nodes	Linfonodos ilíacos comuns intermediários	5321	grafia
+lymphoid--intermediate-deep-inguinal-node	Linfonodo inguinal profundo intermediário	5355	grafia
+lymphoid--intermediate-external-iliac-nodes	Linfonodos ilíacos externos intermediários	5327	grafia
+lymphoid--intermediate-lacunar-node	Linfonodo lacunar intermediário	5330	grafia
+lymphoid--intermediate-lumbar-nodes	Linfonodos lombares intermediários	5274	grafia
+lymphoid--interpectoral-nodes	Linfonodos interpeitorais	5242	grafia
+lymphoid--intraglandular-parotid-nodes	Linfonodos parotídeos intraglandulares	5205	grafia
+lymphoid--intrapulmonary-nodes	Linfonodos intrapulmonares	5267	grafia
+lymphoid--jugulodigastric-node	Linfonodo jugulodigástrico	5226	grafia
+lymphoid--juxta-intestinal-mesenteric-nodes	Linfonodos mesentéricos justaintestinais	5303	latim
+lymphoid--juxta-oesophageal-nodes	Linfonodos justaesofágicos	5264	latim
+lymphoid--lateral-aortic-nodes	Linfonodos aórticos laterais	5271	grafia
+lymphoid--lateral-axillary-nodes	Linfonodos axilares laterais	5239	grafia
+lymphoid--lateral-caval-nodes	Linfonodos cavais laterais	5276	grafia
+lymphoid--lateral-common-iliac-nodes	Linfonodos ilíacos comuns laterais	5322	grafia
+lymphoid--lateral-lacunar-node	Linfonodo lacunar lateral	5331	grafia
+lymphoid--lateral-pericardial-nodes	Linfonodos pericárdicos laterais	5259	grafia
+lymphoid--lateral-sacral-nodes	Linfonodos sacrais laterais	5338	grafia
+lymphoid--lateral-superior-jugular-node	Linfonodo jugular superior lateral	5227	grafia
+lymphoid--lateral-vesical-nodes	Linfonodos vesicais laterais	5343	grafia
+lymphoid--left-colic-nodes	Linfonodos cólicos esquerdos	5314	grafia
+lymphoid--mandibular-node	Linfonodo mandibular	5210	grafia
+lymphoid--mastoid-nodes	Linfonodos mastóideos	5200	grafia
+lymphoid--medial-common-iliac-nodes	Linfonodos ilíacos comuns mediais	5320	grafia
+lymphoid--medial-external-iliac-nodes	Linfonodos ilíacos externos mediais	5326	grafia
+lymphoid--medial-lacunar-node	Linfonodo lacunar medial	5329	grafia
+lymphoid--median-sacral-nodes	Linfonodos sacrais medianos	5324	latim
+lymphoid--middle-colic-nodes	Linfonodos cólicos médios	5311	grafia
+lymphoid--nasolabial-node	Linfonodo nasolabial	5208	grafia
+lymphoid--node-of-arch-of-azygos-vein	Linfonodo do arco da veia ázigo	5257	grafia
+lymphoid--node-of-ligamentum-arteriosum	Linfonodo do ligamento arterial	5256	grafia
+lymphoid--obturator-nodes	Linfonodos obturatórios	5333	grafia
+lymphoid--occipital-nodes	Linfonodos occipitais	5199	grafia
+lymphoid--palatine-tonsil	Tonsila palatina	2853	wikidata
+lymphoid--paracolic-superior-mesenteric-nodes	Linfonodos mesentéricos superiores paracólicos	5309	grafia
+lymphoid--pararectal-nodes	Linfonodos pararretais	5346	latim
+lymphoid--parasternal-nodes	Linfonodos paraesternais	5250	grafia
+lymphoid--paratracheal-cervical-nodes	Linfonodos cervicais paratraqueais	5222	grafia
+lymphoid--paratracheal-thoracic-nodes	Linfonodos torácicos paratraqueais	5260	grafia
+lymphoid--posterior-axillary-nodes	Linfonodos axilares posteriores	5240	grafia
+lymphoid--posterior-tibial-node	Linfonodo tibial posterior	5361	grafia
+lymphoid--postvesical-nodes	Linfonodos retrovesicais	5342	latim
+lymphoid--pre-aortic-nodes	Linfonodos pré-aórticos	5272	latim
+lymphoid--pre-auricular-nodes	Linfonodos pré-auriculares	5203	grafia
+lymphoid--precaecal-nodes	Linfonodos pré-cecais	5306	latim
+lymphoid--precaval-nodes	Linfonodos pré-cavais	5277	latim
+lymphoid--prepericardial-nodes	Linfonodos pré-pericárdicos	5258	latim
+lymphoid--pretracheal-nodes	Linfonodos pré-traqueais	5221	grafia
+lymphoid--prevertebral-nodes	Linfonodos pré-vertebrais	5252	grafia
+lymphoid--prevesical-nodes	Linfonodos pré-vesicais	5341	latim
+lymphoid--proximal-deep-inguinal-node	Linfonodo inguinal profundo proximal	5354	grafia
+lymphoid--retro-aortic-nodes	Linfonodos retroaórticos	5273	latim
+lymphoid--retrocaecal-nodes	Linfonodos retrocecais	5307	grafia
+lymphoid--retrocaval-nodes	Linfonodos retrocavais	5278	latim
+lymphoid--retropharyngeal-nodes	Linfonodos retrofaríngeos	5234	grafia
+lymphoid--retropyloric-nodes	Linfonodos retropilóricos	5291	grafia
+lymphoid--right-colic-nodes	Linfonodos cólicos direitos	5310	grafia
+lymphoid--right-gastric-nodes	Linfonodos gástricos direitos	5283	grafia
+lymphoid--right-gastro-omental-nodes	Linfonodos gastromentais direitos	5286	latim
+lymphoid--sigmoid-nodes	Linfonodos sigmoides	5315	grafia
+lymphoid--splenic-nodes	Linfonodos esplênicos	5295	latim
+lymphoid--subaortic-nodes	Linfonodos subaórticos	5323	grafia
+lymphoid--submandibular-nodes	Linfonodos submandibulares	5214	grafia
+lymphoid--submental-nodes	Linfonodos submentuais	5213	grafia
+lymphoid--subpyloric-nodes	Linfonodos subpilóricos	5290	grafia
+lymphoid--superficial-anterior-cervical-nodes	Linfonodos cervicais anteriores superficiais	5216	grafia
+lymphoid--superficial-lateral-cervical-nodes	Linfonodos cervicais laterais superficiais	5224	grafia
+lymphoid--superficial-parotid-nodes	Linfonodos parotídeos superficiais	5201	grafia
+lymphoid--superficial-popliteal-nodes	Linfonodos poplíteos superficiais	5358	grafia
+lymphoid--superior-diaphragmatic-nodes	Linfonodos diafragmáticos superiores	5253	grafia
+lymphoid--superior-gluteal-nodes	Linfonodos glúteos superiores	5336	grafia
+lymphoid--superior-pancreatic-nodes	Linfonodos pancreáticos superiores	5293	grafia
+lymphoid--superior-pancreaticoduodenal-nodes	Linfonodos pancreaticoduodenais superiores	5297	grafia
+lymphoid--superior-tracheobronchial-nodes	Linfonodos traqueobronquiais superiores	5262	grafia
+lymphoid--superolateral-superficial-inguinal-nodes	Linfonodos inguinais superficiais superolaterais	5351	latim
+lymphoid--superomedial-superficial-inguinal-nodes	Linfonodos inguinais superficiais superomediais	5350	grafia
+lymphoid--supraclavicular-nodes	Linfonodos supraclaviculares	5233	grafia
+lymphoid--suprapyloric-node	Linfonodo suprapilórico	5289	grafia
+lymphoid--supratrochlear-nodes	Linfonodos supratrocleares	5246	grafia
+lymphoid--thyroid-nodes	Linfonodos tireóideos	5220	grafia
+muscles--abductor-digiti-minimi-of-foot	Abdutor do dedo mínimo do pé	2679	grafia
+muscles--abductor-digiti-minimi-of-hand	Abdutor do dedo mínimo da mão	2529	lista
+muscles--abductor-hallucis	Abdutor do hálux	2672	lista
+muscles--abductor-pollicis-brevis	Abdutor curto do polegar	2521	lista
+muscles--abductor-pollicis-longus	Abdutor longo do polegar	2517	lista
+muscles--adductor-minimus	Adutor mínimo	2632	lista
+muscles--adutor-curto	Adutor curto	2629	latim
+muscles--adutor-longo	Adutor longo	2628	latim
+muscles--adutor-magno	Adutor magno	2630	wikidata
+muscles--anconeus-muscle	Ancôneo	2510	wikidata
+muscles--anserine-bursa	Bolsa anserina	2743	grafia
+muscles--antebrachial-fascia	Fáscia do antebraço	2544	grafia
+muscles--anterior-belly-of-digastric-muscle	Ventre anterior do digástrico	2161	grafia
+muscles--anterior-intermuscular-septum-of-leg	Septo intermuscular anterior da perna	2709	lista
+muscles--anterior-layer-of-thoracolumbar-fascia	Lâmina anterior da fáscia toracolombar	2246	grafia
+muscles--ary-epiglottic-part-of-oblique-arytenoid-muscle	Parte ariepiglótica do aritenóideo oblíquo	2204	latim
+muscles--biceps-braquial	Bíceps braquial	2464	lista
+muscles--biceps-femoral	Bíceps femoral	2638	lista
+muscles--bicipitoradial-bursa	Bolsa bicipitoradial	2567	lista
+muscles--brachial-fascia	Fáscia do braço	2541	latim
+muscles--brachioradialis-muscle	Braquiorradial	2496	lista
+muscles--braquial	Braquial	2469	lista
+muscles--bucinador	Bucinador	2086	lista
+muscles--bursa-of-piriformis-muscle	Bolsa do piriforme	2727	grafia
+muscles--calcaneal-tendon	Tendão calcâneo	2662	lista
+muscles--clavipectoral-fascia	Fáscia clavipeitoral	2318	lista
+muscles--coccygeus-muscle	Coccígeo	2412	lista
+muscles--common-flexor-tendon-sheath	Bainha comum dos tendões dos flexores	2575	latim
+muscles--common-tendinous-ring	Anel tendíneo comum	2047	lista
+muscles--common-tendon-sheath-of-fibularis-muscles	Bainha comum dos tendões dos fibulares	2764	latim
+muscles--coracobrachial-bursa	Bolsa do coracobraquial	2559	grafia
+muscles--coracobrachialis-muscle	Coracobraquial	2468	lista
+muscles--corrugator-supercilii	Corrugador do supercílio	2071	lista
+muscles--cruciform-part-of-fibrous-sheath-of-digit-of-hand	Parte cruciforme da bainha fibrosa dos dedos da mão	2586	latim
+muscles--crural-fascia	Fáscia crural	2708	lista
+muscles--deep-head-of-flexor-pollicis-brevis	Cabeça profunda do flexor curto do polegar	2524	lista
+muscles--deep-infrapatellar-bursa	Bolsa infrapatelar profunda	2740	grafia
+muscles--deltoid-fascia	Fáscia do deltoide	2540	grafia
+muscles--deltoide	Deltoide	2452	lista
+muscles--depressor-anguli-oris	Abaixador do ângulo da boca	2076	latim
+muscles--depressor-labii-inferioris	Abaixador do lábio inferior	2083	latim
+muscles--depressor-septi-nasi	Abaixador do septo nasal	2065	latim
+muscles--diafragma	Diafragma	2327	lista
+muscles--diaphragmatic-fascia	Fáscia diafragmática	2394	lista
+muscles--dorsal-fascia-of-hand	Fáscia dorsal da mão	2547	lista
+muscles--dorsal-interossei-muscles-of-foot	Interósseos dorsais do pé	2686	lista
+muscles--dorsal-interossei-muscles-of-hand	Interósseos dorsais da mão	2533	lista
+muscles--dorsal-parts-of-lateral-intertransversarii-lumborum-muscles	Partes dorsais dos intertransversários laterais do lombo	2240	latim
+muscles--epicranial-aponeurosis	Aponeurose epicraniana	2059	lista
+muscles--esternocleidomastoideo	Esternocleidomastóideo	2156	lista
+muscles--extensor-digiti-minimi	Extensor do dedo mínimo	2506	latim
+muscles--extensor-digitorum-brevis	Extensor curto dos dedos	2671	latim
+muscles--extensor-digitorum-longus	Extensor longo dos dedos	2645	latim
+muscles--extensor-digitorum-longus-tendon	Tendão do extensor longo dos dedos	2645	latim
+muscles--extensor-dos-dedos	Extensor dos dedos	2500	latim
+muscles--extensor-hallucis-brevis	Extensor curto do hálux	2670	latim
+muscles--extensor-hallucis-longus	Extensor longo do hálux	2650	latim
+muscles--extensor-indicis	Extensor do indicador	2515	latim
+muscles--extensor-pollicis-brevis	Extensor curto do polegar	2518	latim
+muscles--extensor-pollicis-longus	Extensor longo do polegar	2516	latim
+muscles--extensor-radial-curto-do-carpo	Extensor radial curto do carpo	2499	wikidata
+muscles--extensor-radial-longo-do-carpo	Extensor radial longo do carpo	2497	latim
+muscles--extensor-retinaculum-of-wrist	Retináculo dos extensores do punho	2546	grafia
+muscles--extensor-ulnar-do-carpo	Extensor ulnar do carpo	2507	latim
+muscles--external-anal-sphincter	Esfíncter externo do ânus	2426	wikidata
+muscles--external-part-of-thyro-arytenoid-muscle	Parte externa do tireoaritenóideo	2200	latim
+muscles--fascia-lata	Fáscia lata	2689	lista
+muscles--fibular-curto	Fibular curto	2653	wikidata
+muscles--fibular-longo	Fibular longo	2652	lista
+muscles--fibularis-tertius-muscle	Fibular terceiro	2649	wikidata
+muscles--flexor-digiti-minimi-of-foot	Flexor curto do dedo mínimo do pé	2682	latim
+muscles--flexor-digiti-minimi-of-hand	Flexor curto do dedo mínimo da mão	2530	latim
+muscles--flexor-digitorum-brevis	Flexor curto dos dedos	2683	latim
+muscles--flexor-digitorum-longus	Flexor longo dos dedos	2667	latim
+muscles--flexor-digitorum-profundus	Flexor profundo dos dedos	2491	lista
+muscles--flexor-hallucis-longus	Flexor longo do hálux	2668	latim
+muscles--flexor-longo-do-polegar	Flexor longo do polegar	2492	latim
+muscles--flexor-radial-do-carpo	Flexor radial do carpo	2481	latim
+muscles--flexor-retinaculum-of-ankle	Retináculo dos flexores do tornozelo	2714	grafia
+muscles--flexor-retinaculum-of-wrist	Retináculo dos flexores do punho	2550	lista
+muscles--flexor-superficial-dos-dedos	Flexor superficial dos dedos	2486	lista
+muscles--flexor-ulnar-do-carpo	Flexor ulnar do carpo	2483	lista
+muscles--frontalis-muscle	Músculo frontal	2056	lista
+muscles--gastrocnemio	Gastrocnêmio	2657	lista
+muscles--genioglossus-muscle	Genioglosso	2117	lista
+muscles--geniohyoid-muscle	Gênio-hióideo	2166	wikidata
+muscles--gluteo-maximo	Glúteo máximo	2598	lista
+muscles--gluteo-medio	Glúteo médio	2599	lista
+muscles--gluteo-minimo	Glúteo mínimo	2600	lista
+muscles--gracil	Grácil	2635	wikidata
+muscles--hyoglossus-muscle	Hioglosso	2118	lista
+muscles--iliaco	Ilíaco	2594	lista
+muscles--iliococcygeus-muscle	Iliococcígeo	2404	lista
+muscles--iliocostalis-colli-muscle	Iliocostal do pescoço	2261	grafia
+muscles--iliocostalis-lumborum-muscle	Iliocostal do lombo	2258	latim
+muscles--iliocostalis-thoracis-muscle	Iliocostal do tórax	2260	lista
+muscles--iliopectineal-arch	Arco iliopectíneo	2695	lista
+muscles--iliopectineal-bursa	Bolsa iliopectínea	2732	lista
+muscles--iliopsoas-fascia	Fáscia do iliopsoas	2386	grafia
+muscles--iliotibial-tract	Trato iliotibial	2690	lista
+muscles--inferior-extensor-retinaculum-of-ankle	Retináculo inferior dos extensores do tornozelo	2713	grafia
+muscles--inferior-fibular-retinaculum	Retináculo inferior dos fibulares	2716	grafia
+muscles--inferior-gemellus-muscle	Gêmeo inferior	2607	wikidata
+muscles--inferior-oblique-muscle	Oblíquo inferior do olho	2051	latim
+muscles--inferior-pharyngeal-constrictor	Constritor inferior da faringe	2187	lista
+muscles--inferior-rectus-muscle	Reto inferior do olho	2043	latim
+muscles--inferior-subtendinous-bursa-of-biceps-femoris-muscle	Bolsa subtendínea inferior do bíceps femoral	2744	grafia
+muscles--inferior-tarsus	Tarso inferior da pálpebra	6829	latim
+muscles--infraespinal	Infraespinal	2458	latim
+muscles--inguinal-ligament	Ligamento inguinal	2365	lista
+muscles--innermost-intercostal-muscles	Intercostais íntimos	2313	lista
+muscles--intercostais-externos	Intercostais externos	2311	lista
+muscles--intercostais-internos	Intercostais internos	2312	lista
+muscles--intermediate-tendon-of-digastric-muscle	Tendão intermédio do digástrico	2162	grafia
+muscles--intermuscular-gluteal-bursae	Bolsas glúteas intermusculares	2730	grafia
+muscles--interspinales-colli-muscles	Interespinais do pescoço	2293	latim
+muscles--interspinales-lumborum-muscles	Interespinais do lombo	2291	latim
+muscles--interspinales-thoracis-muscles	Interespinais do tórax	2292	latim
+muscles--intertubercular-tendon-sheath	Bainha do tendão intertubercular	2570	grafia
+muscles--investing-abdominal-fascia	Fáscia de revestimento do abdome	2384	latim
+muscles--lateral-crico-arytenoid-muscle	Cricoaritenóideo lateral	2198	latim
+muscles--lateral-femoral-intermuscular-septum	Septo intermuscular femoral lateral	2691	lista
+muscles--lateral-head-of-flexor-hallucis-brevis	Cabeça lateral do flexor curto do hálux	2675	lista
+muscles--lateral-intermuscular-septum-of-arm	Septo intermuscular lateral do braço	2543	lista
+muscles--lateral-patellar-retinaculum	Retináculo patelar lateral	2624	lista
+muscles--lateral-rectus-muscle	Reto lateral do olho	2045	latim
+muscles--lateral-subtendinous-bursa-of-gastrocnemius-muscle	Bolsa subtendínea lateral do gastrocnêmio	2746	grafia
+muscles--latissimo-do-dorso	Latíssimo do dorso	2231	wikidata
+muscles--levantador-da-escapula	Levantador da escápula	2234	lista
+muscles--levator-anguli-oris	Levantador do ângulo da boca	2084	lista
+muscles--levator-labii-superioris	Levantador do lábio superior	2081	lista
+muscles--levator-nasolabialis	Levantador do lábio superior e da asa do nariz	2082	latim
+muscles--levator-palpebrae-superioris	Levantador da pálpebra superior	2052	lista
+muscles--levatores-breves-costarum	Levantadores curtos das costelas	2310	lista
+muscles--levatores-longi-costarum	Levantadores longos das costelas	2309	lista
+muscles--linea-alba	Linha alba	2377	latim
+muscles--longissimus-capitis-muscle	Longuíssimo da cabeça	2266	lista
+muscles--longissimus-colli-muscle	Longuíssimo do pescoço	2265	lista
+muscles--longissimus-thoracis-muscle	Longuíssimo do tórax	2263	lista
+muscles--longus-capitis-muscle	Longo da cabeça	2149	lista
+muscles--longus-cervicis-muscle	Longo do pescoço	2148	lista
+muscles--lumbrical-muscles-of-foot	Lumbricais do pé	2685	lista
+muscles--lumbrical-muscles-of-hand	Lumbricais da mão	2532	lista
+muscles--masseter	Masseter	2105	lista
+muscles--masseteric-fascia	Fáscia massetérica	2136	lista
+muscles--medial-femoral-intermuscular-septum	Septo intermuscular femoral medial	2692	grafia
+muscles--medial-head-of-flexor-hallucis-brevis	Cabeça medial do flexor curto do hálux	2674	lista
+muscles--medial-intermuscular-septum-of-arm	Septo intermuscular medial do braço	2542	lista
+muscles--medial-patellar-retinaculum	Retináculo patelar medial	2623	lista
+muscles--medial-rectus-muscle	Reto medial do olho	2044	latim
+muscles--medial-subtendinous-bursa-of-gastrocnemius-muscle	Bolsa subtendínea medial do gastrocnêmio	2747	grafia
+muscles--mentalis-muscle	Mentual	2087	lista
+muscles--middle-layer-of-thoracolumbar-fascia	Lâmina média da fáscia toracolombar	2245	grafia
+muscles--middle-pharyngeal-constrictor	Constritor médio da faringe	2184	lista
+muscles--multifidus-colli-muscle	Multífido do pescoço	2279	lista
+muscles--multifidus-lumborum-muscle	Multífido do lombo	2277	latim
+muscles--multifidus-thoracis-muscle	Multífido do tórax	2278	lista
+muscles--mylohyoid-muscle	Milo-hióideo	2165	wikidata
+muscles--nasalis-muscle	Músculo nasal	2062	lista
+muscles--oblique-head-of-adductor-hallucis	Cabeça oblíqua do adutor do hálux	2677	lista
+muscles--oblique-head-of-adductor-pollicis	Cabeça oblíqua do adutor do polegar	2527	lista
+muscles--oblique-part-of-cricothyroid-muscle	Parte oblíqua do cricotireóideo	2195	grafia
+muscles--obliquo-externo-do-abdome	Oblíquo externo do abdome	2364	wikidata
+muscles--obliquo-interno-do-abdome	Oblíquo interno do abdome	2373	latim
+muscles--obliquus-inferior-capitis-muscle	Oblíquo inferior da cabeça	2252	grafia
+muscles--obliquus-superior-capitis-muscle	Oblíquo superior da cabeça	2251	grafia
+muscles--obturator-externus	Obturador externo	2636	lista
+muscles--obturator-internus	Obturador interno	2605	lista
+muscles--occipitalis-muscle	Músculo occipital	2057	lista
+muscles--omohyoid-muscle	Omo-hióideo	2169	wikidata
+muscles--opponens-digiti-minimi-muscle-of-foot	Oponente do dedo mínimo do pé	2681	latim
+muscles--opponens-digiti-minimi-muscle-of-hand	Oponente do dedo mínimo da mão	2531	lista
+muscles--opponens-pollicis-muscle	Oponente do polegar	2525	lista
+muscles--orbicular-da-boca	Orbicular da boca	2073	lista
+muscles--orbicular-do-olho	Orbicular do olho	2066	wikidata
+muscles--palatopharyngeus-muscle	Palatofaríngeo	2132	lista
+muscles--palmar-aponeurosis	Aponeurose palmar	2549	lista
+muscles--palmar-interossei-muscles	Interósseos palmares	2534	lista
+muscles--palmaris-longus-muscle	Palmar longo	2482	lista
+muscles--pectineo	Pectíneo	2627	lista
+muscles--pectoral-fascia	Fáscia peitoral	2317	lista
+muscles--peitoral-maior	Peitoral maior	2301	lista
+muscles--peitoral-menor	Peitoral menor	2305	lista
+muscles--piriforme	Piriforme	2604	lista
+muscles--piriformis-fascia	Fáscia do piriforme	2437	grafia
+muscles--plantar	Plantar	2663	lista
+muscles--plantar-aponeurosis	Aponeurose plantar	2718	lista
+muscles--plantar-interossei-muscles	Interósseos plantares	2687	grafia
+muscles--plantar-tendon-sheath-of-fibularis-longus-muscle	Bainha plantar do tendão do fibular longo	2765	grafia
+muscles--platisma	Platisma	2147	lista
+muscles--popliteal-fascia	Fáscia poplítea	2707	lista
+muscles--popliteo	Poplíteo	2665	lista
+muscles--posterior-belly-of-digastric-muscle	Ventre posterior do digástrico	2163	grafia
+muscles--posterior-crico-arytenoid-muscle	Cricoaritenóideo posterior	2196	latim
+muscles--posterior-intermuscular-septum-of-leg	Septo intermuscular posterior da perna	2710	lista
+muscles--posterior-layer-of-thoracolumbar-fascia	Lâmina posterior da fáscia toracolombar	2243	grafia
+muscles--procerus-muscle	Prócero	2061	lista
+muscles--pronador-redondo	Pronador redondo	2478	lista
+muscles--pronator-quadratus	Pronador quadrado	2493	lista
+muscles--psoas-maior	Psoas maior	2595	latim
+muscles--pterigoideo-lateral	Pterigóideo lateral	2109	lista
+muscles--pterigoideo-medial	Pterigóideo medial	2113	lista
+muscles--pubo-analis-muscle	Puboanal	2406	latim
+muscles--pubococcygeus-muscle	Pubococcígeo	2405	lista
+muscles--pyramidalis-muscle	Piramidal do abdome	2363	latim
+muscles--quadratus-femoris-muscle	Quadrado femoral	2608	lista
+muscles--quadratus-lumborum-muscle	Quadrado do lombo	2382	wikidata
+muscles--quadratus-plantae-muscle	Quadrado plantar	2684	latim
+muscles--rectus-anterior-capitis-muscle	Reto anterior da cabeça	2150	lista
+muscles--rectus-lateralis-capitis-muscle	Reto lateral da cabeça	2151	lista
+muscles--rectus-posterior-major-capitis-muscle	Reto posterior maior da cabeça	2249	lista
+muscles--rectus-posterior-minor-capitis-muscle	Reto posterior menor da cabeça	2250	lista
+muscles--redondo-menor	Redondo menor	2459	lista
+muscles--reto-do-abdome	Reto do abdome	2357	wikidata
+muscles--reto-femoral	Reto femoral	2614	lista
+muscles--risorius-muscle	Risório	2078	lista
+muscles--romboide-maior	Romboide maior	2232	wikidata
+muscles--romboide-menor	Romboide menor	2233	lista
+muscles--rotatores	Rotadores	2284	latim
+muscles--sartorio	Sartório	2610	lista
+muscles--scalenus-anterior-muscle	Escaleno anterior	2152	lista
+muscles--scalenus-medius-muscle	Escaleno médio	2153	lista
+muscles--scalenus-posterior-muscle	Escaleno posterior	2154	lista
+muscles--sciatic-bursa-of-gluteus-maximus-muscle	Bolsa isquiática do glúteo máximo	2731	grafia
+muscles--sciatic-bursa-of-obturator-internus	Bolsa isquiática do obturador interno	2728	grafia
+muscles--semimembranaceo	Semimembranáceo	2642	wikidata
+muscles--semimembranosus-bursa	Bolsa do semimembranáceo	2748	grafia
+muscles--semispinalis-colli-muscle	Semiespinal do pescoço	2282	latim
+muscles--semispinalis-thoracis-muscle	Semiespinal do tórax	2281	latim
+muscles--semitendineo	Semitendíneo	2641	lista
+muscles--serratil-anterior	Serrátil anterior	2307	lista
+muscles--serratus-posterior-inferior-muscle	Serrátil posterior inferior	2235	latim
+muscles--serratus-posterior-superior-muscle	Serrátil posterior superior	2236	wikidata
+muscles--soleo	Sóleo	2660	lista
+muscles--spinalis-capitis-muscle	Espinal da cabeça	2270	grafia
+muscles--spinalis-colli-muscle	Espinal do pescoço	2269	grafia
+muscles--spinalis-thoracis-muscle	Espinal do tórax	2268	grafia
+muscles--splenius-capitis-muscle	Esplênio da cabeça	2273	lista
+muscles--splenius-colli-muscle	Esplênio do pescoço	2274	lista
+muscles--sternohyoid-muscle	Esterno-hióideo	2168	wikidata
+muscles--sternothyroid-muscle	Esternotireóideo	2173	lista
+muscles--straight-part-of-cricothyroid-muscle	Parte reta do cricotireóideo	2194	grafia
+muscles--stylohyoid-muscle	Estilo-hióideo	2164	wikidata
+muscles--stylopharyngeus-muscle	Estilofaríngeo	2190	lista
+muscles--subacromial-bursa	Bolsa subacromial	2557	lista
+muscles--subclavio	Subclávio	2306	lista
+muscles--subcutaneous-acromial-bursa	Bolsa subcutânea do acrômio	2556	latim
+muscles--subcutaneous-bursa-of-lateral-malleolus	Bolsa subcutânea do maléolo lateral	2749	grafia
+muscles--subcutaneous-bursa-of-medial-malleolus	Bolsa subcutânea do maléolo medial	2750	grafia
+muscles--subcutaneous-bursa-of-tuberosity-of-tibia	Bolsa subcutânea da tuberosidade da tíbia	2741	grafia
+muscles--subcutaneous-calcaneal-bursa	Bolsa subcutânea calcânea	2752	grafia
+muscles--subcutaneous-infrapatellar-bursa	Bolsa subcutânea infrapatelar	2739	grafia
+muscles--subcutaneous-prepatellar-bursa	Bolsa subcutânea pré-patelar	2735	latim
+muscles--subcutaneous-trochanteric-bursa	Bolsa trocantérica subcutânea	2723	lista
+muscles--subdeltoid-bursa	Bolsa subdeltoide	2558	lista
+muscles--subescapular	Subescapular	2460	lista
+muscles--subfacial-prepatellar-bursa	Bolsa subfascial pré-patelar	2736	latim
+muscles--subtendinous-bursa-of-iliacus-muscle	Bolsa subtendínea do ilíaco	2733	grafia
+muscles--subtendinous-bursa-of-infraspinatus-muscle	Bolsa subtendínea do infraespinal	2560	grafia
+muscles--subtendinous-bursa-of-obturator-internus	Bolsa subtendínea do obturador interno	2729	lista
+muscles--subtendinous-bursa-of-sartorius-muscle	Bolsa subtendínea do sartório	2742	grafia
+muscles--subtendinous-bursa-of-teres-major-muscle	Bolsa subtendínea do redondo maior	2562	grafia
+muscles--subtendinous-bursa-of-tibialis-anterior	Bolsa subtendínea do tibial anterior	2751	grafia
+muscles--subtendinous-bursa-of-trapezius-muscle	Bolsa subtendínea do trapézio	2555	grafia
+muscles--subtendinous-bursa-of-triceps-brachii-muscle	Bolsa subtendínea do tríceps braquial	2566	grafia
+muscles--subtendinous-calcaneal-bursa	Bolsa subtendínea calcânea	2753	grafia
+muscles--subtendinous-prepatellar-bursa	Bolsa subtendínea pré-patelar	2737	grafia
+muscles--superficial-head-of-flexor-pollicis-brevis	Cabeça superficial do flexor curto do polegar	2523	lista
+muscles--superficial-investing-cervical-fascia	Lâmina superficial da fáscia cervical	2207	latim
+muscles--superficial-layer-of-temporal-fascia	Lâmina superficial da fáscia temporal	2139	grafia
+muscles--superficial-transverse-metacarpal-ligament	Ligamento metacarpal transverso superficial	2548	lista
+muscles--superficial-transverse-metatarsal-ligament	Ligamento metatarsal transverso superficial	2721	lista
+muscles--superior-bursa-of-biceps-femoris-muscle	Bolsa superior do bíceps femoral	2734	grafia
+muscles--superior-extensor-retinaculum-of-ankle	Retináculo superior dos extensores do tornozelo	2712	grafia
+muscles--superior-fibular-retinaculum	Retináculo superior dos fibulares	2715	grafia
+muscles--superior-gemellus-muscle	Gêmeo superior	2606	wikidata
+muscles--superior-oblique-muscle	Oblíquo superior do olho	2048	latim
+muscles--superior-pharyngeal-constrictor	Constritor superior da faringe	2179	lista
+muscles--superior-rectus-muscle	Reto superior do olho	2042	latim
+muscles--superior-tarsus	Tarso superior da pálpebra	6827	latim
+muscles--supinador	Supinador	2512	latim
+muscles--supraespinal	Supraespinal	2457	latim
+muscles--suprapatellar-bursa	Bolsa suprapatelar	2738	lista
+muscles--synovial-sheaths-of-digits-of-hand	Bainhas sinoviais dos dedos da mão	2587	lista
+muscles--temporal	Temporal	2108	lista
+muscles--temporoparietalis-muscle	Temporoparietal	2058	lista
+muscles--tendinous-arch-of-levator-ani	Arco tendíneo do levantador do ânus	2434	latim
+muscles--tendon-sheath-abd-pollicis-longus-ext-pollicis-brevis	Bainha dos tendões do abdutor longo e do extensor curto do polegar	2577	latim
+muscles--tendon-sheath-of-extensor-carpi-ulnaris	Bainha do tendão do extensor ulnar do carpo	2582	lista
+muscles--tendon-sheath-of-extensor-digiti-minimi-manus	Bainha do tendão do extensor do dedo mínimo	2579	latim
+muscles--tendon-sheath-of-extensor-digitorum-and-extensor-indicis	Bainha dos tendões do extensor dos dedos e do extensor do indicador	2581	latim
+muscles--tendon-sheath-of-extensor-digitorum-longus	Bainha do tendão do extensor longo dos dedos	2758	lista
+muscles--tendon-sheath-of-extensor-hallucis-longus	Bainha do tendão do extensor longo do hálux	2757	lista
+muscles--tendon-sheath-of-extensor-pollicis-longus	Bainha do tendão do extensor longo do polegar	2580	lista
+muscles--tendon-sheath-of-extensors-carpi-radialis	Bainha dos tendões dos extensores radiais do carpo	2578	latim
+muscles--tendon-sheath-of-flexor-carpi-radialis	Bainha do tendão do flexor radial do carpo	2574	lista
+muscles--tendon-sheath-of-flexor-digitorum-longus	Bainha do tendão do flexor longo dos dedos	2760	lista
+muscles--tendon-sheath-of-flexor-hallucis-longus	Bainha do tendão do flexor longo do hálux	2762	lista
+muscles--tendon-sheath-of-flexor-pollicis-longus	Bainha do tendão do flexor longo do polegar	2573	lista
+muscles--tendon-sheath-of-tibialis-anterior	Bainha do tendão do tibial anterior	2756	grafia
+muscles--tendon-sheath-of-tibialis-posterior-muscle	Bainha do tendão do tibial posterior	2761	grafia
+muscles--tensor-fasciae-latae	Tensor da fáscia lata	2602	lista
+muscles--teres-major-muscle	Redondo maior	2462	lista
+muscles--thyro-epiglottic-part-of-thyro-arytenoid-muscle	Parte tireoepiglótica do tireoaritenóideo	2201	latim
+muscles--thyrohyoid-muscle	Tíreo-hióideo	2174	wikidata
+muscles--tibial-anterior	Tibial anterior	2644	lista
+muscles--tibial-posterior	Tibial posterior	2666	lista
+muscles--transversalis-fascia	Fáscia transversal	2389	lista
+muscles--transverse-arytenoid-muscle	Aritenóideo transverso	2205	lista
+muscles--transverse-head-of-adductor-hallucis	Cabeça transversa do adutor do hálux	2678	grafia
+muscles--transverse-head-of-adductor-pollicis	Cabeça transversa do adutor do polegar	2528	grafia
+muscles--transverse-intermuscular-septum-of-leg	Septo intermuscular transverso da perna	2711	lista
+muscles--transverso-do-abdome	Transverso do abdome	2375	wikidata
+muscles--transversus-thoracis-muscle	Transverso do tórax	2315	lista
+muscles--trapezio	Trapézio	2226	lista
+muscles--triceps-braquial	Tríceps braquial	2471	lista
+muscles--trochanteric-bursa-of-gluteus-maximus-muscle	Bolsa trocantérica do glúteo máximo	2724	grafia
+muscles--trochanteric-bursa-of-gluteus-medius-muscle	Bolsas trocantéricas do glúteo médio	2725	grafia
+muscles--trochanteric-bursa-of-gluteus-minimus-muscle	Bolsa trocantérica do glúteo mínimo	2726	grafia
+muscles--trochlea-of-superior-oblique-muscle	Tróclea do oblíquo superior do olho	2049	latim
+muscles--vasto-intermedio	Vasto intermédio	2619	wikidata
+muscles--vasto-lateral	Vasto lateral	2618	lista
+muscles--vasto-medial	Vasto medial	2620	lista
+muscles--ventral-parts-of-lateral-intertransversarii-lumborum-muscles	Partes ventrais dos intertransversários laterais do lombo	2241	latim
+muscles--zigomatico-maior	Zigomático maior	2079	lista
+muscles--zigomatico-menor	Zigomático menor	2080	lista
+nerves--abducens-nerve-vi	Nervo abducente (VI)	6283	lista
+nerves--accessory-nerve-xi	Nervo acessório (XI)	6352	lista
+nerves--accessory-nucleus-of-oculomotor-nerve	Núcleo acessório do nervo oculomotor	5893	lista
+nerves--ampulla-of-lacrimal-canaliculus	Ampola do canalículo lacrimal	6856	latim
+nerves--amygdaloid-body	Corpo amigdaloide	5549	lista
+nerves--angular-gyrus	Giro angular	5472	lista
+nerves--anterior-branch-of-medial-antebrachial-cutaneous-nerve	Ramo anterior do nervo cutâneo medial do antebraço	6447	grafia
+nerves--anterior-branch-of-obturator-nerve	Ramo anterior do nervo obturatório	6533	grafia
+nerves--anterior-chamber-of-eyeball	Câmara anterior do bulbo do olho	6792	latim
+nerves--anterior-cochlear-nucleus	Núcleo coclear anterior	6006	lista
+nerves--anterior-commissure	Comissura anterior	5613	lista
+nerves--anterior-corticospinal-tract	Trato corticospinal anterior	6112	grafia
+nerves--anterior-cutaneous-branches-of-femoral-nerve	Ramos cutâneos anteriores do nervo femoral	6524	lista
+nerves--anterior-division-of-inferior-trunk-of-brachial-plexus	Divisão anterior do tronco inferior do plexo braquial	6405	lista
+nerves--anterior-division-of-mandibular-nerve	Divisão anterior do nervo mandibular	6249	lista
+nerves--anterior-division-of-middle-trunk-of-brachial-plexus	Divisão anterior do tronco médio do plexo braquial	6402	lista
+nerves--anterior-division-of-superior-trunk-of-brachial-plexus	Divisão anterior do tronco superior do plexo braquial	6399	lista
+nerves--anterior-fasciculus-proprius	Fascículo próprio anterior	6111	lista
+nerves--anterior-horn-of-spinal-cord	Corno anterior da medula espinal	6079	latim
+nerves--anterior-interosseous-nerve-of-forearm	Nervo interósseo anterior do antebraço	6460	lista
+nerves--anterior-quadrangular-lobule	Lóbulo quadrangular anterior	5808	lista
+nerves--anterior-root-of-posterior-femoral-cutaneous-nerve	Raiz anterior do nervo cutâneo femoral posterior	6564	lista
+nerves--anterior-root-of-spinal-nerve	Raiz anterior do nervo espinal	6145	grafia
+nerves--anterior-segment-of-eyeball	Segmento anterior do bulbo do olho	6790	latim
+nerves--anterior-spinocerebellar-tract	Trato espinocerebelar anterior	6100	lista
+nerves--anterior-spinothalamic-tract	Trato espinotalâmico anterior	6103	lista
+nerves--aqueduct-of-midbrain	Aqueduto do mesencéfalo	5910	lista
+nerves--auditory-tube	Tuba auditiva	6926	wikidata
+nerves--axillary-nerve	Nervo axilar	6440	lista
+nerves--base-of-peduncle	Base do pedúnculo	5879	lista
+nerves--biventral-lobule	Lóbulo biventral	5816	lista
+nerves--buccal-nerve	Nervo bucal	6258	lista
+nerves--calcarine-sulcus	Sulco calcarino	5486	lista
+nerves--canal-central	Canal central	6127	lista
+nerves--cauda-equina	Cauda equina	6163	lista
+nerves--caudate-nucleus	Núcleo caudado	5561	lista
+nerves--central-lobule	Lóbulo central	5821	lista
+nerves--central-sulcus	Sulco central	5435	lista
+nerves--chorda-tympani	Corda do tímpano	6292	latim
+nerves--choroid-plexus	Plexo corióideo	5409	latim
+nerves--cingulate-sulcus-marginal-part	Ramo marginal do sulco do cíngulo	5478	latim
+nerves--circular-sulcus-of-insula	Sulco circular da ínsula	5444	lista
+nerves--cochlea	Cóclea	6964	lista
+nerves--cochlear-nerve	Nervo coclear	6318	lista
+nerves--collateral-sulcus	Sulco colateral	5442	lista
+nerves--common-fibular-nerve	Nervo fibular comum	6571	lista
+nerves--common-palmar-digital-branches-of-median-nerve	Ramos digitais palmares comuns do nervo mediano	6465	lista
+nerves--common-palmar-digital-branches-of-ulnar-nerve	Ramos digitais palmares comuns do nervo ulnar	6455	lista
+nerves--common-plantar-digital-branches-of-lateral-plantar-nerve	Ramos digitais plantares comuns do nervo plantar lateral	6595	lista
+nerves--common-plantar-digital-branches-of-medial-plantar-nerve	Ramos digitais plantares comuns do nervo plantar medial	6591	grafia
+nerves--communicating-branch-of-median-nerve-with-ulnar-nerve	Ramo comunicante do nervo mediano com o nervo ulnar	6463	lista
+nerves--cornea	Córnea	6744	lista
+nerves--corpus-callosum	Corpo caloso	5604	lista
+nerves--culmen	Cúlmen	5824	lista
+nerves--cuneate-fasciculus	Fascículo cuneado	6089	lista
+nerves--cuneus	Cúneo	5485	wikidata
+nerves--declive	Declive	5827	lista
+nerves--deep-branch-of-radial-nerve	Ramo profundo do nervo radial	6436	lista
+nerves--deep-branch-of-ulnar-nerve	Ramo profundo do nervo ulnar	6457	lista
+nerves--deep-fibular-nerve	Nervo fibular profundo	6579	lista
+nerves--dorsal-branch-of-ulnar-nerve	Ramo dorsal do nervo ulnar	6451	lista
+nerves--dorsal-digital-branches-of-deep-fibular-nerve	Ramos digitais dorsais do nervo fibular profundo	6581	lista
+nerves--dorsal-digital-branches-of-radial-nerve	Ramos digitais dorsais do nervo radial	6439	lista
+nerves--dorsal-digital-branches-of-superficial-fibular-nerve	Ramos digitais dorsais do nervo fibular superficial	6578	lista
+nerves--dorsal-digital-branches-of-ulnar-nerve	Ramos digitais dorsais do nervo ulnar	6452	lista
+nerves--dorsal-scapular-nerve	Nervo dorsal da escápula	6409	grafia
+nerves--facial-nerve-vii	Nervo facial (VII)	6284	lista
+nerves--falx-cerebri	Foice do cérebro	5374	latim
+nerves--femoral-branch-of-genitofemoral-nerve	Ramo femoral do nervo genitofemoral	6531	lista
+nerves--femoral-nerve	Nervo femoral	6522	lista
+nerves--flocculus	Flóculo	5818	latim
+nerves--folium-of-vermis	Fólio do verme	5828	latim
+nerves--fornix	Fórnice	5633	latim
+nerves--fourth-ventricle	Quarto ventrículo	5966	lista
+nerves--ganglia-of-sympathetic-trunk	Gânglios do tronco simpático	6606	lista
+nerves--genital-branch-of-genitofemoral-nerve	Ramo genital do nervo genitofemoral	6530	lista
+nerves--genitofemoral-nerve	Nervo genitofemoral	6529	lista
+nerves--giro-do-cingulo	Giro do cíngulo	5513	wikidata
+nerves--giros-orbitais	Giros orbitais	5464	latim
+nerves--globus-pallidus	Globo pálido	5569	wikidata
+nerves--glossopharyngeal-nerve-ix	Nervo glossofaríngeo (IX)	6320	lista
+nerves--gracile-fasciculus	Fascículo grácil	6088	lista
+nerves--gracile-lobule	Lóbulo grácil	5815	lista
+nerves--habenula	Habênula	5662	lista
+nerves--hippocampal-commissure	Comissura hipocampal	5616	lista
+nerves--hippocampus	Hipocampo	5518	lista
+nerves--hypoglossal-nerve-xii	Nervo hipoglosso (XII)	6357	lista
+nerves--hypothalamus	Hipotálamo	5714	lista
+nerves--ilio-inguinal-nerve	Nervo ilioinguinal	6499	wikidata
+nerves--iliohypogastric-nerve	Nervo ílio-hipogástrico	6496	latim
+nerves--inferior-alveolar-nerve	Nervo alveolar inferior	6274	lista
+nerves--inferior-colliculus	Colículo inferior	5916	lista
+nerves--inferior-frontal-sulcus	Sulco frontal inferior	5453	lista
+nerves--inferior-lateral-brachial-cutaneous-nerve	Nervo cutâneo lateral inferior do braço	6433	latim
+nerves--inferior-salivatory-nucleus	Núcleo salivatório inferior	6014	lista
+nerves--inferior-semilunar-lobule	Lóbulo semilunar inferior	5814	lista
+nerves--inferior-subscapular-nerve	Nervo subescapular inferior	6429	lista
+nerves--inferior-temporal-gyrus	Giro temporal inferior	5497	lista
+nerves--inferior-temporal-sulcus	Sulco temporal inferior	5496	lista
+nerves--inferior-trunk-of-brachial-plexus	Tronco inferior do plexo braquial	6404	lista
+nerves--infrapatellar-branch-of-saphenous-nerve	Ramo infrapatelar do nervo safeno	6526	lista
+nerves--intercostal-nerves	Nervos intercostais	6471	lista
+nerves--intermediate-dorsal-cutaneous-nerve-of-foot	Nervo cutâneo dorsal intermediário do pé	6577	lista
+nerves--intermediolateral-nucleus	Núcleo intermediolateral	6078	lista
+nerves--intermediomedial-nucleus	Núcleo intermediomedial	7221	lista
+nerves--interpeduncular-fossa	Fossa interpeduncular	5875	lista
+nerves--intraparietal-sulcus	Sulco intraparietal	5475	lista
+nerves--iris	Íris	6753	lista
+nerves--lacrimal-canaliculus	Canalículo lacrimal	6855	lista
+nerves--lacrimal-gland	Glândula lacrimal	6846	lista
+nerves--lacrimal-sac	Saco lacrimal	6857	lista
+nerves--lateral-antebrachial-cutaneous-nerve	Nervo cutâneo lateral do antebraço	6423	grafia
+nerves--lateral-corticospinal-tract	Trato corticospinal lateral	6095	grafia
+nerves--lateral-fasciculus-proprius	Fascículo próprio lateral	6094	lista
+nerves--lateral-femoral-cutaneous-nerve	Nervo cutâneo femoral lateral	6521	lista
+nerves--lateral-geniculate-body	Corpo geniculado lateral	5666	lista
+nerves--lateral-intermediate-substance	Substância intermediária lateral	6075	lista
+nerves--lateral-occipital-gyrus-middle-occipital-gyrus	Giro occipital lateral	5482	latim
+nerves--lateral-occipitotemporal-gyrus	Giro occipitotemporal lateral	5500	lista
+nerves--lateral-pectoral-nerve	Nervo peitoral lateral	6419	lista
+nerves--lateral-plantar-nerve	Nervo plantar lateral	6593	lista
+nerves--lateral-reticulospinal-tract	Trato reticulospinal lateral	6096	lista
+nerves--lateral-spinothalamic-tract	Trato espinotalâmico lateral	6104	lista
+nerves--lateral-ventricle	Ventrículo lateral	5639	lista
+nerves--lateral-vestibulospinal-tract	Trato vestibulospinal lateral	6113	lista
+nerves--lens	Lente (cristalino)	6798	latim
+nerves--lentiform-nucleus	Núcleo lentiforme	5567	lista
+nerves--lingual-gyrus	Giro lingual	5487	lista
+nerves--lingual-nerve	Nervo lingual	6267	lista
+nerves--lingula-of-cerebellum	Língula do cerebelo	5820	wikidata
+nerves--long-thoracic-nerve	Nervo torácico longo	6410	lista
+nerves--lunate-sulcus	Sulco semilunar	5483	lista
+nerves--mamillary-body	Corpo mamilar	5674	lista
+nerves--maxillary-nerve	Nervo maxilar	6216	lista
+nerves--medial-antebrachial-cutaneous-nerve	Nervo cutâneo medial do antebraço	6446	wikidata
+nerves--medial-brachial-cutaneous-nerve	Nervo cutâneo medial do braço	6445	latim
+nerves--medial-crural-cutaneous-branches-of-saphenous-nerve	Ramos cutâneos mediais da perna do nervo safeno	6527	latim
+nerves--medial-dorsal-cutaneous-nerve-of-foot	Nervo cutâneo dorsal medial do pé	6576	lista
+nerves--medial-geniculate-body	Corpo geniculado medial	5667	lista
+nerves--medial-occipitotemporal-gyrus-parahippocampal	Giro para-hipocampal	5515	wikidata
+nerves--medial-pectoral-nerve	Nervo peitoral medial	6444	lista
+nerves--medial-plantar-nerve	Nervo plantar medial	6590	lista
+nerves--medial-reticulospinal-tract	Trato reticulospinal medial	6118	lista
+nerves--medial-sural-cutaneous-nerve	Nervo cutâneo sural medial	6585	lista
+nerves--medial-vestibulospinal-tract	Trato vestibulospinal medial	6114	lista
+nerves--median-nerve	Nervo mediano	6459	lista
+nerves--medulla-oblongata	Bulbo	5983	latim
+nerves--meningeal-branch-of-maxillary-nerve	Ramo meníngeo do nervo maxilar	6217	lista
+nerves--mental-nerve	Nervo mentual	6279	latim
+nerves--midbrain	Mesencéfalo	5874	lista
+nerves--middle-frontal-gyrus	Giro frontal médio	5454	lista
+nerves--middle-temporal-gyrus	Giro temporal médio	5495	lista
+nerves--middle-trunk-of-brachial-plexus	Tronco médio do plexo braquial	6401	lista
+nerves--motor-nucleus-of-facial-nerve	Núcleo motor do nervo facial	5939	lista
+nerves--motor-root-of-trigeminal-nerve	Raiz motora do nervo trigêmeo	6195	lista
+nerves--muscular-branches-of-axillary-nerve	Ramos musculares do nervo axilar	6441	lista
+nerves--muscular-branches-of-deep-fibular-nerve	Ramos musculares do nervo fibular profundo	6580	lista
+nerves--muscular-branches-of-median-nerve	Ramos musculares do nervo mediano	6461	lista
+nerves--muscular-branches-of-radial-nerve	Ramos musculares do nervo radial	6435	lista
+nerves--muscular-branches-of-ulnar-nerve	Ramos musculares do nervo ulnar	6450	lista
+nerves--musculocutaneous-nerve	Nervo musculocutâneo	6421	lista
+nerves--nasolacrimal-duct	Ducto lacrimonasal	6859	latim
+nerves--nerve-to-mylohyoid-muscle	Nervo para o músculo milo-hióideo	6275	latim
+nerves--nerve-to-piriformis-muscle	Nervo para o músculo piriforme	6545	grafia
+nerves--nerve-to-quadratus-femoris-muscle	Nervo para o músculo quadrado femoral	6551	grafia
+nerves--nodule-of-vermis	Nódulo do verme	5832	latim
+nerves--nucleus-ambiguus	Núcleo ambíguo	6011	lista
+nerves--nucleus-of-abducens-nerve	Núcleo do nervo abducente	5941	lista
+nerves--nucleus-of-accessory-nerve	Núcleo do nervo acessório	6082	lista
+nerves--nucleus-of-hypoglossal-nerve	Núcleo do nervo hipoglosso	6010	lista
+nerves--nucleus-of-oculomotor-nerve	Núcleo do nervo oculomotor	5892	lista
+nerves--nucleus-of-solitary-tract	Núcleo do trato solitário	6008	lista
+nerves--nucleus-of-trochlear-nerve	Núcleo do nervo troclear	5890	lista
+nerves--nucleus-proprius	Núcleo próprio	6068	latim
+nerves--obturator-nerve	Nervo obturatório	6532	grafia
+nerves--occipital-pole	Polo occipital	5421	lista
+nerves--occipitotemporal-sulcus-lateral-part	Sulco occipitotemporal	5498	lista
+nerves--oculomotor-nerve-iii	Nervo oculomotor (III)	6187	lista
+nerves--olfactory-nerve-i	Nervo olfatório (I)	6181	lista
+nerves--olfactory-sulcus	Sulco olfatório	5463	lista
+nerves--olive	Oliva	5988	lista
+nerves--opercular-part-of-inferior-frontal-gyrus	Parte opercular do giro frontal inferior	5452	lista
+nerves--ophthalmic-nerve	Nervo oftálmico	6196	lista
+nerves--optic-chiasm	Quiasma óptico	5668	lista
+nerves--optic-nerve-ii	Nervo óptico (II)	6183	lista
+nerves--optic-tract	Trato óptico	5669	lista
+nerves--orbital-part-of-inferior-frontal-gyrus	Parte orbital do giro frontal inferior	5448	lista
+nerves--palmar-branch-of-median-nerve	Ramo palmar do nervo mediano	6462	lista
+nerves--palmar-branch-of-ulnar-nerve	Ramo palmar do nervo ulnar	6453	lista
+nerves--paracentral-gyrus-and-sulcus	Lóbulo paracentral	5466	lista
+nerves--paracentral-sulcus	Sulco paracentral	5460	lista
+nerves--parieto-occipital-sulcus	Sulco parieto-occipital	5437	lista
+nerves--peduncle-of-flocculus	Pedúnculo do flóculo	5844	grafia
+nerves--pons	Ponte	5921	wikidata
+nerves--postcentral-gyrus	Giro pós-central	5469	lista
+nerves--postcentral-sulcus	Sulco pós-central	5470	lista
+nerves--posterior-antebrachial-cutaneous-nerve	Nervo cutâneo posterior do antebraço	6434	grafia
+nerves--posterior-branch-of-medial-antebrachial-cutaneous-nerve	Ramo posterior do nervo cutâneo medial do antebraço	6448	grafia
+nerves--posterior-branch-of-obturator-nerve	Ramo posterior do nervo obturatório	6536	grafia
+nerves--posterior-cochlear-nucleus	Núcleo coclear posterior	6007	lista
+nerves--posterior-commissure	Comissura posterior	5749	lista
+nerves--posterior-cord-of-brachial-plexus	Fascículo posterior do plexo braquial	6416	latim
+nerves--posterior-division-of-inferior-trunk-of-brachial-plexus	Divisão posterior do tronco inferior do plexo braquial	6406	lista
+nerves--posterior-division-of-mandibular-nerve	Divisão posterior do nervo mandibular	6260	lista
+nerves--posterior-division-of-middle-trunk-of-brachial-plexus	Divisão posterior do tronco médio do plexo braquial	6403	lista
+nerves--posterior-division-of-superior-trunk-of-brachial-plexus	Divisão posterior do tronco superior do plexo braquial	6400	lista
+nerves--posterior-fasciculus-proprius	Fascículo próprio posterior	6087	lista
+nerves--posterior-femoral-cutaneous-nerve	Nervo cutâneo femoral posterior	6566	lista
+nerves--posterior-horn-of-spinal-cord	Corno posterior da medula espinal	6064	latim
+nerves--posterior-interosseous-nerve-of-forearm	Nervo interósseo posterior do antebraço	6437	lista
+nerves--posterior-nucleus-of-vagus-nerve	Núcleo posterior do nervo vago	6013	lista
+nerves--posterior-quadrangular-lobule	Lóbulo quadrangular posterior	5811	lista
+nerves--posterior-root-of-posterior-femoral-cutaneous-nerve	Raiz posterior do nervo cutâneo femoral posterior	6547	lista
+nerves--posterior-root-of-spinal-nerve	Raiz posterior do nervo espinal	6146	grafia
+nerves--posterior-segment-of-eyeball	Segmento posterior do bulbo do olho	6806	latim
+nerves--posterior-spinocerebellar-tract	Trato espinocerebelar posterior	6099	lista
+nerves--posterolateral-tract	Trato posterolateral	6092	lista
+nerves--precentral-gyrus	Giro pré-central	5458	latim
+nerves--precuneus	Pré-cúneo	5479	latim
+nerves--proper-palmar-digital-branches-of-median-nerve	Ramos digitais palmares próprios do nervo mediano	6466	latim
+nerves--proper-palmar-digital-branches-of-ulnar-nerve	Ramos digitais palmares próprios do nervo ulnar	6456	latim
+nerves--proper-plantar-digital-branches-of-lateral-plantar-nerve	Ramos digitais plantares próprios do nervo plantar lateral	6596	latim
+nerves--proper-plantar-digital-branches-of-medial-plantar-nerve	Ramos digitais plantares próprios do nervo plantar medial	6592	latim
+nerves--pudendal-nerve	Nervo pudendo	6554	lista
+nerves--putamen	Putamen	5566	lista
+nerves--pyramid-of-medulla-oblongata	Pirâmide do bulbo	5985	latim
+nerves--pyramis-of-vermis	Pirâmide do verme	5830	latim
+nerves--radial-nerve	Nervo radial	6431	lista
+nerves--red-nucleus	Núcleo rubro	5898	wikidata
+nerves--retina	Retina	6776	lista
+nerves--roots-of-brachial-plexus	Raízes do plexo braquial	6397	lista
+nerves--rubrospinal-tract	Trato rubrospinal	6097	lista
+nerves--saphenous-nerve	Nervo safeno	6525	lista
+nerves--sciatic-nerve	Nervo isquiático	6569	grafia
+nerves--sclera	Esclera	6750	lista
+nerves--sensory-root-of-trigeminal-nerve	Raiz sensitiva do nervo trigêmeo	6193	latim
+nerves--septal-nuclei	Núcleos septais	5548	lista
+nerves--septum-pellucidum	Septo pelúcido	5647	lista
+nerves--spinal-dura	Parte espinal da dura-máter	5382	latim
+nerves--spinal-ganglion	Gânglio espinal	6167	grafia
+nerves--spinal-reticular-process	Processo reticular espinal	6071	latim
+nerves--spinotectal-tract	Trato espinotetal	6107	lista
+nerves--straight-gyrus-gyrus-rectus	Giro reto	5462	lista
+nerves--stria-medullaris-thalami	Estria medular do tálamo	5747	latim
+nerves--stria-terminalis	Estria terminal	5592	wikidata
+nerves--subclavian-nerve	Nervo subclávio	6412	lista
+nerves--subparietal-sulcus	Sulco subparietal	5441	lista
+nerves--sulco-lateral	Sulco lateral	5436	lista
+nerves--sulco-pre-central	Sulco pré-central	5457	latim
+nerves--sulcos-orbitais	Sulcos orbitais	5465	lista
+nerves--superficial-branch-of-radial-nerve	Ramo superficial do nervo radial	6438	lista
+nerves--superficial-branch-of-ulnar-nerve	Ramo superficial do nervo ulnar	6454	lista
+nerves--superficial-fibular-nerve	Nervo fibular superficial	6574	lista
+nerves--superior-cerebellar-peduncle	Pedúnculo cerebelar superior	5846	lista
+nerves--superior-colliculus	Colículo superior	5912	lista
+nerves--superior-frontal-gyrus	Giro frontal superior	5456	lista
+nerves--superior-frontal-sulcus	Sulco frontal superior	5455	lista
+nerves--superior-gluteal-nerve	Nervo glúteo superior	6543	lista
+nerves--superior-lateral-brachial-cutaneous-nerve	Nervo cutâneo lateral superior do braço	6442	lista
+nerves--superior-occipital-gyri	Giros occipitais superiores	5481	grafia
+nerves--superior-parietal-lobule	Lóbulo parietal superior	5476	lista
+nerves--superior-salivatory-nucleus	Núcleo salivatório superior	5942	lista
+nerves--superior-semilunar-lobule	Lóbulo semilunar superior	5813	lista
+nerves--superior-subscapular-nerve	Nervo subescapular superior	6428	lista
+nerves--superior-temporal-gyrus-lateral-part	Giro temporal superior	5489	lista
+nerves--superior-temporal-sulcus	Sulco temporal superior	5494	lista
+nerves--superior-trunk-of-brachial-plexus	Tronco superior do plexo braquial	6398	lista
+nerves--supramarginal-gyrus	Giro supramarginal	5473	lista
+nerves--suprascapular-nerve	Nervo supraescapular	6411	lista
+nerves--sural-communicating-branch-of-common-fibular-nerve	Ramo comunicante sural do nervo fibular comum	6573	grafia
+nerves--sural-nerve	Nervo sural	6586	lista
+nerves--suspensory-ligament-of-eyeball	Ligamento suspensor do bulbo do olho	6818	latim
+nerves--sympathetic-nerves	Nervos simpáticos	6617	lista
+nerves--sympathetic-trunk	Tronco simpático	6602	lista
+nerves--tectospinal-tract	Trato tetospinal	6119	latim
+nerves--temporal-plane	Plano temporal	5493	lista
+nerves--temporal-pole	Polo temporal	5420	lista
+nerves--tentorium-cerebelli	Tentório do cerebelo	5375	grafia
+nerves--thalamus	Tálamo	5678	wikidata
+nerves--third-ventricle	Terceiro ventrículo	5769	lista
+nerves--thoracodorsal-nerve	Nervo toracodorsal	6430	lista
+nerves--tibial-nerve	Nervo tibial	6582	lista
+nerves--tonsil-of-cerebellum	Tonsila do cerebelo	5817	latim
+nerves--transverse-frontopolar-gyrus-and-sulcus	Giro e sulco frontopolares transversos	7210	latim
+nerves--transverse-occipital-sulcus	Sulco occipital transverso	5484	lista
+nerves--transverse-temporal-gyri	Giros temporais transversos	5491	grafia
+nerves--triangular-part-of-inferior-frontal-gyrus	Parte triangular do giro frontal inferior	5450	lista
+nerves--trigeminal-nerve-v	Nervo trigêmeo (V)	6192	lista
+nerves--trochlear-nerve-iv	Nervo troclear (IV)	6191	lista
+nerves--tuber-of-vermis	Túber do verme	5829	latim
+nerves--tympanic-membrane	Membrana timpânica	6870	wikidata
+nerves--ulnar-nerve	Nervo ulnar	6449	lista
+nerves--uvula-of-vermis	Úvula do verme	5831	latim
+nerves--vagus-nerve-x	Nervo vago (X)	6332	lista
+nerves--vestibular-nerve	Nervo vestibular	6308	lista
+nerves--vestibular-nuclei	Núcleos vestibulares	5933	lista
+nerves--vestibule	Vestíbulo	6942	lista
+nerves--vestibulocochlear-nerve-viii	Nervo vestibulococlear (VIII)	6307	lista
+nerves--vitreous-body	Corpo vítreo	6809	lista
+nerves--white-matter-of-spinal-cord	Substância branca da medula espinal	6085	grafia
+nerves--white-matter-of-telencephalon	Substância branca do telencéfalo	5573	lista
+nerves--wing-of-central-lobule	Asa do lóbulo central	5805	lista
+nerves--zonular-fibres	Fibras zonulares	6796	lista
+organs--accessory-pancreatic-duct	Ducto pancreático acessório	3131	lista
+organs--accessory-parotid-gland	Glândula parótida acessória	2806	lista
+organs--adenohypophysis	Adeno-hipófise	3855	wikidata
+organs--anterior-basal-segmental-bronchus-of-left-lung	Brônquio segmentar basal anterior do pulmão esquerdo (BVIII)	3262	lista
+organs--anterior-lateral-segment-of-liver-vi	Segmento anterolateral do fígado (VI)	3079	lista
+organs--anterior-medial-segment-of-liver-v	Segmento anteromedial do fígado (V)	3076	lista
+organs--anterior-segmental-bronchus-of-left-lung-biii	Brônquio segmentar anterior do pulmão esquerdo (BIII)	3255	lista
+organs--anterior-segmental-bronchus-of-right-lung	Brônquio segmentar anterior do pulmão direito (BIII)	3241	lista
+organs--anteromedial-basal-segmental-bronchus-of-left-lung	Brônquio segmentar basal anteromedial do pulmão esquerdo	3261	latim
+organs--apical-segmental-bronchus-of-right-lung-bi	Brônquio segmentar apical do pulmão direito (BI)	3239	lista
+organs--apicoposterior-segmental-bronchus-of-left-lung-bi-bii	Brônquio segmentar apicoposterior do pulmão esquerdo (BI+BII)	3254	grafia
+organs--ascending-colon	Colo ascendente	2982	latim
+organs--bile-duct	Ducto colédoco	3103	wikidata
+organs--corpus-cavernosum-of-penis	Corpo cavernoso do pênis	3678	lista
+organs--corpus-spongiosum-of-penis	Corpo esponjoso do pênis	3681	lista
+organs--descending-colon	Colo descendente	2986	latim
+organs--ductus-deferens	Ducto deferente	3621	wikidata
+organs--duodenum	Duodeno	2944	lista
+organs--ejaculatory-duct	Ducto ejaculatório	3636	wikidata
+organs--epididymis	Epidídimo	3603	lista
+organs--epiglottis	Epiglote	3190	lista
+organs--free-taenia	Tênia livre	2996	lista
+organs--gallbladder	Vesícula biliar	3081	lista
+organs--gingiva	Gengiva	2790	lista
+organs--glans-penis	Glande do pênis	3668	latim
+organs--greater-omentum	Omento maior	3757	wikidata
+organs--inferior-lingular-segmental-bronchus-of-left-lung-bv	Brônquio segmentar lingular inferior do pulmão esquerdo (BV)	3257	lista
+organs--inferior-lobe-of-left-lung	Lobo inferior do pulmão esquerdo	3308	lista
+organs--inferior-lobe-of-right-lung	Lobo inferior do pulmão direito	3293	lista
+organs--inferior-parathyroid-gland	Glândula paratireoide inferior	3872	lista
+organs--intermediate-bronchus	Brônquio intermediário	3242	lista
+organs--jejunum	Jejuno	2958	lista
+organs--kidney	Rim	3358	lista
+organs--laryngopharynx	Laringofaringe	2879	lista
+organs--lateral-basal-segmental-bronchus-of-left-lung	Brônquio segmentar basal lateral do pulmão esquerdo (BIX)	3263	lista
+organs--lateral-basal-segmental-bronchus-of-right-lung	Brônquio segmentar basal lateral do pulmão direito (BIX)	3250	lista
+organs--lateral-segmental-bronchus-of-right-lung	Brônquio segmentar lateral do pulmão direito (BIV)	3244	lista
+organs--left-anterior-lateral-segment-of-liver-iii	Segmento anterolateral esquerdo do fígado (III)	3069	lista
+organs--left-inferior-lobar-bronchus	Brônquio lobar inferior esquerdo	3258	lista
+organs--left-lobe-of-thymus	Lobo esquerdo do timo	7224	lista
+organs--left-main-bronchus	Brônquio principal esquerdo	3252	lista
+organs--left-medial-segment-of-liver	Segmento medial esquerdo do fígado (IV)	3071	lista
+organs--left-posterior-lateral-segment-of-liver-ii	Segmento posterolateral esquerdo do fígado (II)	3068	lista
+organs--left-superior-lobar-bronchus	Brônquio lobar superior esquerdo	3253	lista
+organs--lesser-omentum	Omento menor	3750	wikidata
+organs--liver	Fígado	3023	lista
+organs--medial-basal-segmental-bronchus-of-left-lung	Brônquio segmentar basal medial do pulmão esquerdo (BVII)	3260	grafia
+organs--medial-basal-segmental-bronchus-of-right-lung	Brônquio segmentar basal medial do pulmão direito (BVII)	3248	grafia
+organs--medial-segmental-bronchus-of-right-lung	Brônquio segmentar medial do pulmão direito (BV)	3245	lista
+organs--meso-appendix	Mesoapêndice	3749	latim
+organs--mesocolic-taenia	Tênia mesocólica	2994	lista
+organs--mesocolon	Mesocólon	3744	lista
+organs--middle-lobar-bronchus	Brônquio lobar médio	3243	lista
+organs--middle-lobe-of-right-lung	Lobo médio do pulmão direito	3289	lista
+organs--mucosa-of-nasal-cavity	Mucosa da cavidade nasal	3158	lista
+organs--mucosa-of-stomach	Mucosa do estômago	2914	lista
+organs--nasopharynx	Nasofaringe	2862	lista
+organs--neurohypophysis	Neuro-hipófise	3859	wikidata
+organs--oesophagus	Esôfago	2887	lista
+organs--omental-taenia	Tênia omental	2995	lista
+organs--oropharynx	Orofaringe	2875	lista
+organs--pancreas	Pâncreas	3114	lista
+organs--pancreatic-duct	Ducto pancreático	3129	wikidata
+organs--parotid-duct	Ducto parotídeo	2805	lista
+organs--parotid-gland	Glândula parótida	2800	lista
+organs--pineal-gland	Glândula pineal	3862	lista
+organs--pleura	Pleura	3322	lista
+organs--posterior-basal-segmental-bronchus-of-left-lung	Brônquio segmentar basal posterior do pulmão esquerdo (BX)	3264	lista
+organs--posterior-basal-segmental-bronchus-of-right-lung	Brônquio segmentar basal posterior do pulmão direito (BX)	3251	lista
+organs--posterior-lateral-segment-of-liver-vii	Segmento posterolateral do fígado (VII)	3080	lista
+organs--posterior-medial-segment-of-liver-viii	Segmento posteromedial do fígado (VIII)	3077	lista
+organs--posterior-segment-of-liver-i	Segmento posterior do fígado (I)	3073	lista
+organs--posterior-segmental-bronchus-of-right-lung	Brônquio segmentar posterior do pulmão direito (BII)	3240	lista
+organs--prostate	Próstata	3637	lista
+organs--renal-pelvis	Pelve renal	3384	lista
+organs--right-inferior-lobar-bronchus	Brônquio lobar inferior direito	3246	lista
+organs--right-lobe-of-thymus	Lobo direito do timo	7223	lista
+organs--right-main-bronchus	Brônquio principal direito	3237	lista
+organs--right-superior-lobar-bronchus	Brônquio lobar superior direito	3238	lista
+organs--seminal-gland	Glândula seminal	3631	lista
+organs--sigmoid-colon	Colo sigmoide	2987	latim
+organs--soft-palate	Palato mole	2780	lista
+organs--spleen	Baço	5159	lista
+organs--stomach	Estômago	2901	lista
+organs--sublingual-gland	Glândula sublingual	2807	lista
+organs--submandibular-duct	Ducto submandibular	2811	lista
+organs--submandibular-gland	Glândula submandibular	2810	lista
+organs--superior-lingular-segmental-broncus-of-left-lung-biv	Brônquio segmentar lingular superior do pulmão esquerdo (BIV)	3256	grafia
+organs--superior-lobe-of-left-lung	Lobo superior do pulmão esquerdo	3300	lista
+organs--superior-lobe-of-right-lung	Lobo superior do pulmão direito	3284	lista
+organs--superior-parathyroid-gland	Glândula paratireoide superior	3871	lista
+organs--superior-segmental-bronchus-of-left-lung	Brônquio segmentar superior do pulmão esquerdo (BVI)	3259	lista
+organs--superior-segmental-bronchus-of-right-lung	Brônquio segmentar superior do pulmão direito (BVI)	3247	lista
+organs--suprarenal-gland	Glândula suprarrenal	3874	lista
+organs--testis	Testículo	3576	wikidata
+organs--thyroid-gland	Glândula tireoide	3863	lista
+organs--tongue	Língua	2820	lista
+organs--trachea	Traqueia	3213	lista
+organs--transverse-colon	Colo transverso	2984	latim
+organs--ureter	Ureter	3394	lista
+organs--urethra	Uretra	3425	lista
+organs--urinary-bladder	Bexiga urinária	3401	lista
+organs--uvula-of-palate	Úvula do palato	2781	lista
+organs--vermiform-appendix	Apêndice vermiforme	2976	lista
+regions--anal-region	Região anal	277	lista
+regions--angle-of-mouth	Ângulo da boca	225	lista
+regions--anterior-notch-of-auricle	Incisura anterior da orelha	192	lista
+regions--anterior-region-of-ankle	Região anterior do tornozelo	330	lista
+regions--anterior-region-of-arm	Região anterior do braço	285	lista
+regions--anterior-region-of-elbow	Região anterior do cotovelo	290	lista
+regions--anterior-region-of-forearm	Região anterior do antebraço	294	lista
+regions--anterior-region-of-knee	Região anterior do joelho	322	lista
+regions--anterior-region-of-leg	Região anterior da perna	326	lista
+regions--anterior-region-of-thigh	Região anterior da coxa	318	lista
+regions--anterior-region-of-wrist	Região anterior do punho	299	lista
+regions--antihelix	Antélice	108	lista
+regions--antitragus	Antítrago	110	grafia
+regions--apex-of-auricle	Ápice da orelha	195	lista
+regions--auricular-region	Região auricular	186	lista
+regions--auricular-tubercle	Tubérculo auricular	194	lista
+regions--buccal-region	Região bucal	213	lista
+regions--carotid-triangle	Trígono carótico	235	latim
+regions--cavity-of-concha	Cavidade da concha	191	lista
+regions--concha-of-auricle	Concha da orelha	189	grafia
+regions--crura-of-antihelix	Ramos da antélice	109	latim
+regions--cubital-fossa	Fossa cubital	291	lista
+regions--cymba-conchae	Cimba da concha	190	latim
+regions--deltoid-region	Região deltóidea	283	grafia
+regions--deltopectoral-triangle	Trígono deltopeitoral	249	latim
+regions--distal-transverse-arch-of-foot	Arco transverso distal do pé	342	grafia
+regions--dorsal-surfaces-of-digits-of-foot	Faces dorsais dos dedos do pé	349	grafia
+regions--dorsal-surfaces-of-digits-of-hand	Faces dorsais dos dedos da mão	310	grafia
+regions--dorsum-of-foot	Dorso do pé	336	lista
+regions--dorsum-of-hand	Dorso da mão	304	lista
+regions--eminencia-conchae	Eminência da concha	199	lista
+regions--eminencia-fossae-triangularis	Eminência da fossa triangular	201	latim
+regions--eminencia-scaphae	Eminência da escafa	200	lista
+regions--epigastric-region	Epigástrio	257	wikidata
+regions--eyebrow	Sobrancelha	181	lista
+regions--eyebrow-hair	Pelos da sobrancelha	181	latim
+regions--eyelashes	Cílios	7057	lista
+regions--femoral-triangle	Trígono femoral	319	latim
+regions--fossa-antihelica	Fossa da antélice	198	latim
+regions--frontal-region	Região frontal	180	lista
+regions--gluteal-fold	Sulco glúteo	315	latim
+regions--gluteal-region	Região glútea	313	lista
+regions--greater-subclavian-fossa	Fossa supraclavicular maior	240	grafia
+regions--hair	Cabelo	7055	lista
+regions--hairs-of-head	Cabelos	7055	grafia
+regions--hallucial-eminence	Eminência do hálux	346	lista
+regions--heel-region	Região calcânea	335	latim
+regions--helix	Hélice	106	lista
+regions--hip-region	Região do quadril	316	lista
+regions--hypochondriac-region	Hipocôndrio	256	latim
+regions--hypogastric-region	Hipogástrio	263	latim
+regions--infraclavicular-fossa	Fossa infraclavicular	248	lista
+regions--inframammary-region	Região inframamária	253	lista
+regions--infraorbital-region	Região infraorbital	212	latim
+regions--infrascapular-region	Região infraescapular	268	lista
+regions--inguinal-region	Região inguinal	262	lista
+regions--interscapular-region	Região interescapular	7209	lista
+regions--intertragic-incisure	Incisura intertrágica	193	lista
+regions--labial-commissure	Comissura labial	224	lista
+regions--lateral-bicipital-groove	Sulco bicipital lateral	286	lista
+regions--lateral-border-of-foot	Borda lateral do pé	343	lista
+regions--lateral-border-of-forearm	Borda lateral do antebraço	296	lista
+regions--lateral-malleola	Maléolo lateral (pele)	1442	latim
+regions--lateral-part-of-longitudinal-arch-of-foot	Parte lateral do arco longitudinal do pé	339	lista
+regions--lateral-region-of-abdomen	Flanco (região lateral do abdome)	259	latim
+regions--lateral-region-of-neck	Região lateral do pescoço	239	lista
+regions--lateral-region-of-thorax	Região lateral do tórax	254	lista
+regions--lateral-retromalleolar-region	Região retromaleolar lateral	332	lista
+regions--lesser-supraclavicular-fossa	Fossa supraclavicular menor	238	lista
+regions--lobule-of-auricle	Lóbulo da orelha	105	lista
+regions--lumbar-region	Região lombar	269	lista
+regions--mammary-region	Região mamária	252	lista
+regions--mastoid-region	Região mastóidea	185	grafia
+regions--medial-bicipital-groove	Sulco bicipital medial	287	lista
+regions--medial-border-of-foot	Borda medial do pé	344	lista
+regions--medial-border-of-forearm	Borda medial do antebraço	297	lista
+regions--medial-malleola	Maléolo medial (pele)	1421	latim
+regions--medial-part-of-longitudinal-arch-of-foot	Parte medial do arco longitudinal do pé	340	latim
+regions--medial-retromalleolar-region	Região retromaleolar medial	333	lista
+regions--mental-region	Região mentual	227	latim
+regions--mentolabial-sulcus	Sulco mentolabial	226	lista
+regions--metatarsal-region	Região metatarsal	345	grafia
+regions--muscular-triangle	Trígono muscular	236	latim
+regions--nail-plate	Lâmina da unha da mão	7066	latim
+regions--nail-plate-foot	Lâmina da unha do pé	7208	latim
+regions--nasal-region	Região nasal	216	lista
+regions--nasolabial-sulcus	Sulco nasolabial	220	lista
+regions--occipital-region	Região occipital	183	lista
+regions--oral-region	Região oral	221	lista
+regions--orbital-region	Região orbital	203	lista
+regions--palm	Palma da mão	305	wikidata
+regions--palmar-surface-of-digits-of-hand	Faces palmares dos dedos da mão	309	grafia
+regions--parietal-region	Região parietal	182	lista
+regions--parotidomassetereic-region	Região parotideomassetérica	214	lista
+regions--pectoral-region	Região peitoral	251	lista
+regions--peryonix	Perioníquio da mão	7071	latim
+regions--peryonix-foot	Perioníquio do pé	7071	latim
+regions--philtrum	Filtro	222	lista
+regions--plantar-surfaces-of-digits-of-foot	Faces plantares dos dedos do pé	348	grafia
+regions--popliteal-fossa	Fossa poplítea	324	lista
+regions--posterior-auricular-groove	Sulco auricular posterior	196	lista
+regions--posterior-cervical-region	Região posterior do pescoço	243	lista
+regions--posterior-region-of-arm	Região posterior do braço	288	lista
+regions--posterior-region-of-elbow	Região posterior do cotovelo	292	lista
+regions--posterior-region-of-forearm	Região posterior do antebraço	295	lista
+regions--posterior-region-of-knee	Região posterior do joelho	323	lista
+regions--posterior-region-of-leg	Região posterior da perna	327	lista
+regions--posterior-region-of-thigh	Região posterior da coxa	320	lista
+regions--posterior-region-of-wrist	Região posterior do punho	300	lista
+regions--presternal-region	Região pré-esternal	247	lista
+regions--proximal-transverse-arch-of-foot	Arco transverso proximal do pé	341	grafia
+regions--pubic-hair	Pelos pubianos	7062	lista
+regions--radial-foveola	Tabaqueira anatômica (fovéola radial)	301	latim
+regions--sacral-region	Região sacral	272	lista
+regions--scapha	Escafa	188	lista
+regions--scapular-region	Região escapular	266	lista
+regions--sole	Planta do pé	337	wikidata
+regions--sternocleidomastoid-region	Região esternocleidomastóidea	237	grafia
+regions--submandibular-triangle	Trígono submandibular	232	latim
+regions--submental-triangle	Trígono submentual	233	latim
+regions--temporal-region	Região temporal	184	lista
+regions--tragus	Trago	111	wikidata
+regions--triangle-of-auscultation	Trígono da ausculta	267	latim
+regions--triangular-fossa	Fossa triangular	187	lista
+regions--tubercle-of-upper-lip	Tubérculo do lábio superior	223	lista
+regions--umbilical-region	Região umbilical	260	lista
+regions--umbilicus	Umbigo	261	lista
+regions--urogenital-region	Região urogenital	279	lista
+regions--vertebral-region	Região vertebral	265	lista
+regions--zygomatic-region	Região zigomática	215	lista
+skeleton--1st-metacarpal-bone	Metacarpo I	1265	latim
+skeleton--2d-metacarpal-bone	Metacarpo II	1265	latim
+skeleton--3d-metacarpal-bone	Metacarpo III	1269	latim
+skeleton--4th-metacarpal-bone	Metacarpo IV	1265	latim
+skeleton--5th-metacarpal-bone	Metacarpo V	1265	latim
+skeleton--anterior-cells-of-ethmoid-bone	Células etmoidais anteriores	3181	lista
+skeleton--arytenoid-cartilage	Cartilagem aritenóidea	983	grafia
+skeleton--atlas-c1	Atlas	1038	latim
+skeleton--axis-c2	Áxis	1050	latim
+skeleton--body-of-sternum	Corpo do esterno	1134	lista
+skeleton--calcaneus	Calcâneo	1468	lista
+skeleton--capitate-bone	Capitato	1258	lista
+skeleton--clavicle	Clavícula	1168	lista
+skeleton--coccyx	Cóccix	1092	lista
+skeleton--corniculate-cartilage	Cartilagem corniculada	997	lista
+skeleton--costal-cartilage-of-10th-rib	Cartilagem costal da 10ª costela	1139	latim
+skeleton--costal-cartilage-of-1st-rib	Cartilagem costal da 1ª costela	1140	latim
+skeleton--costal-cartilage-of-2nd-rib	Cartilagem costal da 2ª costela	1139	latim
+skeleton--costal-cartilage-of-3rd-rib	Cartilagem costal da 3ª costela	1139	latim
+skeleton--costal-cartilage-of-4th-rib	Cartilagem costal da 4ª costela	1139	latim
+skeleton--costal-cartilage-of-5th-rib	Cartilagem costal da 5ª costela	1139	latim
+skeleton--costal-cartilage-of-6th-rib	Cartilagem costal da 6ª costela	1139	latim
+skeleton--costal-cartilage-of-7th-rib	Cartilagem costal da 7ª costela	1139	latim
+skeleton--costal-cartilage-of-8th-rib	Cartilagem costal da 8ª costela	1139	latim
+skeleton--costal-cartilage-of-9th-rib	Cartilagem costal da 9ª costela	1139	latim
+skeleton--cricoid-cartilage	Cartilagem cricóidea	978	grafia
+skeleton--cuboid-bone	Cuboide	1489	lista
+skeleton--distal-phalanx-of-1st-finger	Falange distal do polegar	1279	latim
+skeleton--distal-phalanx-of-2d-finger	Falange distal do 2º dedo da mão	1279	latim
+skeleton--distal-phalanx-of-3d-finger	Falange distal do 3º dedo da mão	1279	latim
+skeleton--distal-phalanx-of-4th-finger	Falange distal do 4º dedo da mão	1279	latim
+skeleton--distal-phalanx-of-5th-finger	Falange distal do 5º dedo da mão	1279	latim
+skeleton--distal-phalanx-of-fifth-finger-of-foot	Falange distal do 5º dedo do pé	1512	latim
+skeleton--distal-phalanx-of-first-finger-of-foot	Falange distal do hálux	1512	latim
+skeleton--distal-phalanx-of-fourth-finger-of-foot	Falange distal do 4º dedo do pé	1512	latim
+skeleton--distal-phalanx-of-second-finger-of-foot	Falange distal do 2º dedo do pé	1512	latim
+skeleton--distal-phalanx-of-third-finger-of-foot	Falange distal do 3º dedo do pé	1512	latim
+skeleton--eleventh-rib	11ª costela	1114	latim
+skeleton--ethmoid-bone	Etmoide	721	lista
+skeleton--femur	Fêmur	1360	lista
+skeleton--fibula	Fíbula	1427	lista
+skeleton--fifth-metatarsal-bone	Metatarso V	1502	latim
+skeleton--fifth-rib	5ª costela	1105	latim
+skeleton--first-metatarsal-bone	Metatarso I	1500	latim
+skeleton--first-rib	1ª costela	1107	latim
+skeleton--fourth-metatarsal-bone	Metatarso IV	1496	latim
+skeleton--fourth-rib	4ª costela	1105	latim
+skeleton--frontal-bone	Frontal	520	lista
+skeleton--hamate-bone	Hamato	1259	lista
+skeleton--heighth-rib	8ª costela	1113	latim
+skeleton--hip-bone	Osso do quadril	1307	lista
+skeleton--humerus	Úmero	1180	lista
+skeleton--hyoid-bone	Hioide	876	lista
+skeleton--incus	Bigorna	888	wikidata
+skeleton--inferior-nasal-concha-bone	Concha nasal inferior	740	wikidata
+skeleton--intermediate-cuneiform-bone	Cuneiforme intermédio	1487	lista
+skeleton--lacrimal-bone	Lacrimal	744	lista
+skeleton--lateral-cuneiform-bone	Cuneiforme lateral	1488	lista
+skeleton--lateral-process-of-nasal-septal-cartilage	Processo lateral da cartilagem do septo nasal	947	latim
+skeleton--lower-canine	Canino inferior	907	latim
+skeleton--lower-first-molar-tooth	Primeiro molar inferior	910	latim
+skeleton--lower-first-premolar	Primeiro pré-molar inferior	909	latim
+skeleton--lower-lateral-incisor	Incisivo lateral inferior	906	latim
+skeleton--lower-medial-incisor	Incisivo central inferior	906	latim
+skeleton--lower-second-molar-tooth	Segundo molar inferior	910	latim
+skeleton--lower-second-premolar	Segundo pré-molar inferior	909	latim
+skeleton--lunate-bone	Semilunar	1252	lista
+skeleton--major-alar-cartilage	Cartilagem alar maior	940	lista
+skeleton--malleus	Martelo	881	lista
+skeleton--mandible	Mandíbula	835	lista
+skeleton--manubrium-of-sternum	Manúbrio do esterno	1130	lista
+skeleton--maxilla	Maxila	756	wikidata
+skeleton--medial-cuneiform-bone	Cuneiforme medial	1486	lista
+skeleton--middle-cells-of-ethmoid-bone	Células etmoidais médias	3182	lista
+skeleton--middle-phalanx-of-2d-finger	Falange média do 2º dedo da mão	1278	latim
+skeleton--middle-phalanx-of-3rd-finger	Falange média do 3º dedo da mão	1278	latim
+skeleton--middle-phalanx-of-4th-finger	Falange média do 4º dedo da mão	1278	latim
+skeleton--middle-phalanx-of-5th-finger	Falange média do 5º dedo da mão	1278	latim
+skeleton--middle-phalanx-of-fifth-finger-of-foot	Falange média do 5º dedo do pé	1511	latim
+skeleton--middle-phalanx-of-fourth-finger-of-foot	Falange média do 4º dedo do pé	1511	latim
+skeleton--middle-phalanx-of-second-finger-of-foot	Falange média do 2º dedo do pé	1511	latim
+skeleton--middle-phalanx-of-third-finger-of-foot	Falange média do 3º dedo do pé	1511	latim
+skeleton--nasal-bone	Nasal	748	lista
+skeleton--nasal-septal-cartilage	Cartilagem do septo nasal	946	lista
+skeleton--navicular-bone	Navicular	1484	lista
+skeleton--ninth-rib	9ª costela	1105	latim
+skeleton--occipital-bone	Occipital	552	lista
+skeleton--palatine-bone	Palatino	798	lista
+skeleton--parietal-bone	Parietal	504	lista
+skeleton--patella	Patela	1390	lista
+skeleton--pisiform-bone	Pisiforme	1254	lista
+skeleton--posterior-cells-of-ethmoid-bone	Células etmoidais posteriores	3183	lista
+skeleton--proximal-phalanx-of-1st-finger	Falange proximal do polegar	1277	latim
+skeleton--proximal-phalanx-of-2d-finger	Falange proximal do 2º dedo da mão	1277	latim
+skeleton--proximal-phalanx-of-3rd-finger	Falange proximal do 3º dedo da mão	1277	latim
+skeleton--proximal-phalanx-of-4th-finger	Falange proximal do 4º dedo da mão	1277	latim
+skeleton--proximal-phalanx-of-5th-finger	Falange proximal do 5º dedo da mão	1277	latim
+skeleton--proximal-phalanx-of-fifth-finger-of-foot	Falange proximal do 5º dedo do pé	1510	latim
+skeleton--proximal-phalanx-of-first-finger-of-foot	Falange proximal do hálux	1510	latim
+skeleton--proximal-phalanx-of-fourth-finger-of-foot	Falange proximal do 4º dedo do pé	1510	latim
+skeleton--proximal-phalanx-of-second-finger-of-foot	Falange proximal do 2º dedo do pé	1510	latim
+skeleton--proximal-phalanx-of-third-finger-of-foot	Falange proximal do 3º dedo do pé	1510	latim
+skeleton--radius	Rádio	1210	lista
+skeleton--sacrum	Sacro	1071	lista
+skeleton--scaphoid-bone	Escafoide	1250	lista
+skeleton--scapula	Escápula	1143	lista
+skeleton--second-metatarsal-bone	Metatarso II	1496	latim
+skeleton--second-rib	2ª costela	1111	latim
+skeleton--sesamoid-bones-of-foot	Ossos sesamoides do pé	1514	lista
+skeleton--seventh-rib	7ª costela	1105	latim
+skeleton--sinus-of-frontal-bone	Seio frontal	3179	lista
+skeleton--sinus-of-sphenoid-bone	Seio esfenoidal	3178	lista
+skeleton--sixth-rib	6ª costela	1105	latim
+skeleton--sphenoid-bone	Esfenoide	584	lista
+skeleton--stapes	Estribo	895	lista
+skeleton--talus	Tálus	1448	lista
+skeleton--temporal-bone	Temporal	641	lista
+skeleton--tenth-rib	10ª costela	1105	latim
+skeleton--third-metatarsal-bone	Metatarso III	1496	latim
+skeleton--third-rib	3ª costela	1105	latim
+skeleton--thyroid-cartilage	Cartilagem tireóidea	967	wikidata
+skeleton--tibia	Tíbia	1397	lista
+skeleton--trapezium-bone	Trapézio	1255	lista
+skeleton--trapezoid-bone	Trapezoide	1257	lista
+skeleton--triquetrum-bone	Piramidal	1253	lista
+skeleton--twelfth-rib	12ª costela	1105	latim
+skeleton--ulna	Ulna	1230	lista
+skeleton--upper-canine	Canino superior	907	latim
+skeleton--upper-first-molar-tooth	Primeiro molar superior	910	latim
+skeleton--upper-first-premolar	Primeiro pré-molar superior	909	latim
+skeleton--upper-lateral-incisor	Incisivo lateral superior	906	latim
+skeleton--upper-medial-incisor	Incisivo central superior	906	latim
+skeleton--upper-second-molar-tooth	Segundo molar superior	910	latim
+skeleton--upper-second-premolar	Segundo pré-molar superior	909	latim
+skeleton--vertebra-c3	Vértebra C3	1032	latim
+skeleton--vertebra-c4	Vértebra C4	1032	latim
+skeleton--vertebra-c5	Vértebra C5	1032	latim
+skeleton--vertebra-c6	Vértebra C6	1055	lista
+skeleton--vertebra-c7	Vértebra C7	1057	latim
+skeleton--vertebra-l1	Vértebra L1	1068	lista
+skeleton--vertebra-l2	Vértebra L2	1067	latim
+skeleton--vertebra-l3	Vértebra L3	1067	latim
+skeleton--vertebra-l4	Vértebra L4	1067	latim
+skeleton--vertebra-l5	Vértebra L5	1067	latim
+skeleton--vertebra-t1	Vértebra T1	1063	lista
+skeleton--vertebra-t10	Vértebra T10	1058	latim
+skeleton--vertebra-t11	Vértebra T11	1058	latim
+skeleton--vertebra-t12	Vértebra T12	1058	latim
+skeleton--vertebra-t2	Vértebra T2	1059	lista
+skeleton--vertebra-t3	Vértebra T3	1058	latim
+skeleton--vertebra-t4	Vértebra T4	1058	latim
+skeleton--vertebra-t5	Vértebra T5	1058	latim
+skeleton--vertebra-t6	Vértebra T6	1058	latim
+skeleton--vertebra-t7	Vértebra T7	1065	lista
+skeleton--vertebra-t8	Vértebra T8	1058	latim
+skeleton--vertebra-t9	Vértebra T9	1058	latim
+skeleton--vomer	Vômer	751	lista
+skeleton--xiphoid-process	Processo xifoide	1135	lista
+skeleton--zygomatic-bone	Zigomático	818	lista
+vessels--abdominal-aorta	Parte abdominal da aorta	4205	latim
+vessels--accessory-branch-of-middle-meningeal-artery	Ramo acessório da artéria meníngea média	4432	lista
+vessels--accessory-hemi-azygos-vein	Veia hemiázigo acessória	4758	latim
+vessels--angular-artery	Artéria angular	4397	lista
+vessels--angular-vein	Veia angular	4818	lista
+vessels--anterior-basal-segmental-artery-of-left-lung	Artéria segmentar basal anterior do pulmão esquerdo	4103	lista
+vessels--anterior-basal-segmental-artery-of-right-lung	Artéria segmentar basal anterior do pulmão direito	4087	lista
+vessels--anterior-branch-of-renal-artery	Ramo anterior da artéria renal	4272	lista
+vessels--anterior-cerebral-artery	Artéria cerebral anterior	4502	lista
+vessels--anterior-circumflex-humeral-artery	Artéria circunflexa anterior do úmero	4630	latim
+vessels--anterior-circumflex-humeral-vein	Veia circunflexa anterior do úmero	4976	latim
+vessels--anterior-communicating-artery	Artéria comunicante anterior	4517	lista
+vessels--anterior-deep-temporal-artery	Artéria temporal profunda anterior	4440	lista
+vessels--anterior-division-of-internal-iliac-artery	Divisão anterior da artéria ilíaca interna	4315	latim
+vessels--anterior-division-of-retromandibular-vein	Divisão anterior da veia retromandibular	4830	lista
+vessels--anterior-ethmoidal-artery	Artéria etmoidal anterior	4487	lista
+vessels--anterior-inferior-cerebellar-artery	Artéria cerebelar inferior anterior	4550	wikidata
+vessels--anterior-inferior-pancreaticoduodenal-artery	Artéria pancreaticoduodenal inferior anterior	4254	grafia
+vessels--anterior-intercavernous-sinus	Seio intercavernoso anterior	4863	lista
+vessels--anterior-interventricular-artery	Artéria interventricular anterior	4143	lista
+vessels--anterior-jugular-vein	Veia jugular anterior	4959	lista
+vessels--anterior-papillary-muscle-of-right-ventricle	Músculo papilar anterior do ventrículo direito	4044	latim
+vessels--anterior-segmental-artery-of-left-lung	Artéria segmentar anterior do pulmão esquerdo	4096	lista
+vessels--anterior-segmental-artery-of-right-lung	Artéria segmentar anterior do pulmão direito	4080	lista
+vessels--anterior-semilunar-leaflet-of-pulmonary-valve	Válvula semilunar anterior da valva do tronco pulmonar	4012	latim
+vessels--anterior-septal-branches-of-anterior-ethmoidal-artery	Ramos septais anteriores da artéria etmoidal anterior	4489	lista
+vessels--anterior-spinal-artery	Artéria espinal anterior	4525	wikidata
+vessels--anterior-temporal-branch	Ramo temporal anterior da artéria cerebral média	4513	latim
+vessels--anterior-tibial-artery	Artéria tibial anterior	4708	lista
+vessels--anterior-tibial-veins	Veias tibiais anteriores	5075	lista
+vessels--anterior-vein-of-left-lung	Veia anterior do pulmão esquerdo	4121	lista
+vessels--anterior-vein-of-right-lung	Veia anterior do pulmão direito	4110	lista
+vessels--aortic-arch	Arco da aorta	4177	wikidata
+vessels--apical-segmental-artery-of-left-lung	Artéria segmentar apical do pulmão esquerdo	4095	lista
+vessels--apical-segmental-artery-of-right-lung	Artéria segmentar apical do pulmão direito	4079	lista
+vessels--apical-vein-of-right-lung	Veia apical do pulmão direito	4109	lista
+vessels--apicoposterior-vein-of-left-lung	Veia apicoposterior do pulmão esquerdo	4120	lista
+vessels--appendicular-artery	Artéria apendicular	4261	lista
+vessels--arcuate-artery	Artéria arqueada	4717	lista
+vessels--arteria-cerebral-media	Artéria cerebral média	4509	latim
+vessels--arterias-insulares	Artérias insulares	4512	latim
+vessels--artery-of-pterygoid-canal	Artéria do canal pterigóideo	4454	wikidata
+vessels--ascending-aorta	Parte ascendente da aorta	4176	latim
+vessels--ascending-branch-of-left-colic-artery	Ramo ascendente da artéria cólica esquerda	4293	lista
+vessels--ascending-pharyngeal-artery	Artéria faríngea ascendente	4378	lista
+vessels--axillary-artery	Artéria axilar	4616	lista
+vessels--axillary-vein	Veia axilar	4963	lista
+vessels--azygos-vein	Veia ázigo	4747	grafia
+vessels--basilar-artery	Artéria basilar	4548	lista
+vessels--basilar-venous-plexus	Plexo venoso basilar	4866	lista
+vessels--basilic-vein	Veia basílica	4979	lista
+vessels--bifurcation-of-pulmonary-trunk	Bifurcação do tronco pulmonar	4076	lista
+vessels--brachial-artery	Artéria braquial	4632	lista
+vessels--brachial-veins	Veias braquiais	4982	lista
+vessels--brachiocephalic-trunk	Tronco braquiocefálico	4179	lista
+vessels--buccal-artery	Artéria bucal	4443	lista
+vessels--calcaneal-branches-of-fibular-artery	Ramos calcâneos da artéria fibular	4731	lista
+vessels--calcaneal-branches-of-posterior-tibial-artery	Ramos calcâneos da artéria tibial posterior	4726	lista
+vessels--callosomarginal-artery	Artéria calosomarginal	4505	lista
+vessels--cavernous-sinus	Seio cavernoso	4860	lista
+vessels--central-retinal-artery	Artéria central da retina	4470	lista
+vessels--cephalic-vein	Veia cefálica	4964	lista
+vessels--circumflex-artery-of-heart	Artéria circunflexa do coração	4148	lista
+vessels--circumflex-scapular-artery	Artéria circunflexa da escápula	4629	grafia
+vessels--circumflex-scapular-vein	Veia circunflexa da escápula	4973	grafia
+vessels--coeliac-trunk	Tronco celíaco	4211	lista
+vessels--colic-branch-of-ileocolic-artery	Ramo cólico da artéria ileocólica	4263	lista
+vessels--common-facial-vein	Veia facial comum	4816	lista
+vessels--common-hepatic-artery	Artéria hepática comum	4214	lista
+vessels--common-iliac-artery	Artéria ilíaca comum	4301	lista
+vessels--common-iliac-vein	Veia ilíaca comum	5021	lista
+vessels--common-interosseous-artery	Artéria interóssea comum	4661	lista
+vessels--common-palmar-digital-arteries	Artérias digitais palmares comuns	4672	latim
+vessels--common-plantar-digital-arteries	Artérias digitais plantares comuns	4741	grafia
+vessels--coronary-sinus	Seio coronário	4158	lista
+vessels--costocervical-trunk	Tronco costocervical	4607	lista
+vessels--deep-artery-of-penis	Artéria profunda do pênis	4350	lista
+vessels--deep-brachial-artery	Artéria profunda do braço	4634	latim
+vessels--deep-branch-of-transverse-cervical-artery	Ramo profundo da artéria cervical transversa	4605	lista
+vessels--deep-cervical-artery	Artéria cervical profunda	4608	lista
+vessels--deep-dorsal-vein-of-penis	Veia dorsal profunda do pênis	5044	lista
+vessels--deep-external-pudendal-artery	Artéria pudenda externa profunda	4678	lista
+vessels--deep-femoral-artery	Artéria profunda da coxa	4685	latim
+vessels--deep-femoral-vein	Veia profunda da coxa	5070	latim
+vessels--deep-palmar-arch	Arco palmar profundo	4652	lista
+vessels--deep-plantar-artery	Artéria plantar profunda	4720	lista
+vessels--deep-venous-palmar-arch	Arco venoso palmar profundo	4989	wikidata
+vessels--descending-branch-of-lateral-circumflex-femoral-artery	Ramo descendente da artéria circunflexa femoral lateral	4695	grafia
+vessels--descending-branch-of-left-colic-artery	Ramo descendente da artéria cólica esquerda	4294	lista
+vessels--descending-palatine-artery	Artéria palatina descendente	4456	lista
+vessels--distal-lateral-striate-branches	Ramos estriados laterais distais	4510	latim
+vessels--dorsal-artery-of-penis	Artéria dorsal do pênis	4354	lista
+vessels--dorsal-carpal-anastomosis	Anastomose dorsal do carpo	4647	lista
+vessels--dorsal-carpal-branch-of-ulnar-artery	Ramo dorsal do carpo da artéria ulnar	4668	lista
+vessels--dorsal-digital-arteries-of-foot	Artérias digitais dorsais do pé	4719	lista
+vessels--dorsal-digital-arteries-of-hand	Artérias digitais dorsais da mão	4649	lista
+vessels--dorsal-digital-veins-of-foot	Veias digitais dorsais do pé	5090	lista
+vessels--dorsal-digital-veins-of-hand	Veias digitais dorsais da mão	4970	lista
+vessels--dorsal-metacarpal-arteries	Artérias metacarpais dorsais	4648	lista
+vessels--dorsal-metatarsal-arteries	Artérias metatarsais dorsais	4718	lista
+vessels--dorsal-metatarsal-veins	Veias metatarsais dorsais	5089	lista
+vessels--dorsal-venous-arch-of-foot	Arco venoso dorsal do pé	5088	lista
+vessels--dorsal-venous-network-of-hand	Rede venosa dorsal da mão	4967	lista
+vessels--dorsalis-pedis-artery	Artéria dorsal do pé	4714	latim
+vessels--external-carotid-artery	Artéria carótida externa	4369	lista
+vessels--external-iliac-artery	Artéria ilíaca externa	4357	wikidata
+vessels--external-iliac-vein	Veia ilíaca externa	5050	lista
+vessels--external-jugular-vein	Veia jugular externa	4956	lista
+vessels--external-pudendal-veins	Veias pudendas externas	5059	lista
+vessels--facial-artery	Artéria facial	4388	lista
+vessels--facial-vein	Veia facial	4817	lista
+vessels--femoral-artery	Artéria femoral	4674	lista
+vessels--femoral-vein	Veia femoral	5055	lista
+vessels--fibular-artery	Artéria fibular	4727	lista
+vessels--fibular-veins	Veias fibulares	5078	lista
+vessels--first-posterior-intercostal-artery	Primeira artéria intercostal posterior	4610	lista
+vessels--frontal-branch-of-superficial-temporal-artery	Ramo frontal da artéria temporal superficial	4420	lista
+vessels--frontal-branches-of-callosomarginal-artery	Ramos frontais da artéria calosomarginal	4506	lista
+vessels--gastroduodenal-artery	Artéria gastroduodenal	4215	lista
+vessels--genicular-veins	Veias do joelho	5074	latim
+vessels--great-cardiac-vein	Veia cardíaca magna	4159	wikidata
+vessels--great-saphenous-vein	Veia safena magna	5058	lista
+vessels--greater-palatine-artery	Artéria palatina maior	4457	lista
+vessels--hemi-azygos-vein	Veia hemiázigo	4764	latim
+vessels--hepatic-portal-vein	Veia porta hepática	5092	lista
+vessels--hepatic-veins	Veias hepáticas	4994	lista
+vessels--ileal-branch-of-ileocolic-artery	Ramo ileal da artéria ileocólica	4262	lista
+vessels--ileocolic-artery	Artéria ileocólica	4258	wikidata
+vessels--iliacus-branch-of-iliolumbar-artery	Ramo ilíaco da artéria iliolombar	4307	lista
+vessels--iliolumbar-artery	Artéria iliolombar	4304	lista
+vessels--iliolumbar-vein	Veia iliolombar	5023	lista
+vessels--inferior-alveolar-artery	Artéria alveolar inferior	4426	lista
+vessels--inferior-basal-vein-of-left-lung	Veia basal inferior do pulmão esquerdo	4128	lista
+vessels--inferior-basal-vein-of-right-lung	Veia basal inferior do pulmão direito	4118	lista
+vessels--inferior-epigastric-artery	Artéria epigástrica inferior	4358	lista
+vessels--inferior-epigastric-vein	Veia epigástrica inferior	5051	lista
+vessels--inferior-gluteal-artery	Artéria glútea inferior	4355	lista
+vessels--inferior-gluteal-veins	Veias glúteas inferiores	5026	lista
+vessels--inferior-labial-artery	Artéria labial inferior	4393	lista
+vessels--inferior-labial-veins	Veias labiais inferiores	4825	lista
+vessels--inferior-lateral-genicular-artery	Artéria inferior lateral do joelho	4704	latim
+vessels--inferior-leaflet-of-right-atrioventricular-valve	Válvula inferior da valva atrioventricular direita	3985	latim
+vessels--inferior-lingular-artery-of-left-lung	Artéria lingular inferior do pulmão esquerdo	4099	lista
+vessels--inferior-lingular-vein-of-left-lung	Veia lingular inferior do pulmão esquerdo	4124	lista
+vessels--inferior-lobar-artery-of-right-lung	Artéria lobar inferior do pulmão direito	4085	lista
+vessels--inferior-medial-genicular-artery	Artéria inferior medial do joelho	4705	latim
+vessels--inferior-mesenteric-artery	Artéria mesentérica inferior	4291	lista
+vessels--inferior-mesenteric-vein	Veia mesentérica inferior	5127	lista
+vessels--inferior-ophthalmic-vein	Veia oftálmica inferior	4900	lista
+vessels--inferior-pancreaticoduodenal-artery	Artéria pancreaticoduodenal inferior	4253	lista
+vessels--inferior-papillary-muscle-of-left-ventricle	Músculo papilar inferior do ventrículo esquerdo	4068	lista
+vessels--inferior-papillary-muscle-of-right-ventricle	Músculo papilar inferior do ventrículo direito	4045	latim
+vessels--inferior-petrosal-sinus	Seio petroso inferior	4858	lista
+vessels--inferior-phrenic-artery	Artéria frênica inferior	4206	lista
+vessels--inferior-sagittal-sinus	Seio sagital inferior	4854	lista
+vessels--inferior-suprarenal-artery	Artéria suprarrenal inferior	4271	lista
+vessels--inferior-thyroid-artery	Artéria tireóidea inferior	4591	wikidata
+vessels--inferior-ulnar-collateral-artery	Artéria colateral ulnar inferior	4640	lista
+vessels--infra-orbital-artery	Artéria infraorbital	4447	wikidata
+vessels--intercapitular-veins-of-foot	Veias intercapitulares do pé	5091	lista
+vessels--internal-carotid-artery	Artéria carótida interna	4463	lista
+vessels--internal-iliac-artery	Artéria ilíaca interna	4302	lista
+vessels--internal-iliac-vein	Veia ilíaca interna	5024	lista
+vessels--internal-jugular-vein	Veia jugular interna	4800	lista
+vessels--internal-pudendal-artery	Artéria pudenda interna	4341	lista
+vessels--internal-pudendal-vein	Veia pudenda interna	5032	lista
+vessels--internal-thoracic-artery	Artéria torácica interna	4576	lista
+vessels--internal-thoracic-veins	Veias torácicas internas	4786	lista
+vessels--intrarenal-arteries-of-left-kidney	Artérias intrarrenais do rim esquerdo	7204	latim
+vessels--intrarenal-arteries-of-right-kidney	Artérias intrarrenais do rim direito	7205	latim
+vessels--intrarenal-veins-of-left-kidney	Veias intrarrenais do rim esquerdo	5008	latim
+vessels--intrarenal-veins-of-right-kidney	Veias intrarrenais do rim direito	5002	latim
+vessels--lacrimal-artery	Artéria lacrimal	4476	lista
+vessels--lateral-basal-segmental-artery-of-left-lung	Artéria segmentar basal lateral do pulmão esquerdo	4104	lista
+vessels--lateral-basal-segmental-artery-of-right-lung	Artéria segmentar basal lateral do pulmão direito	4088	lista
+vessels--lateral-circumflex-femoral-artery	Artéria circunflexa femoral lateral	4692	grafia
+vessels--lateral-circumflex-femoral-veins	Veias circunflexas femorais laterais	5057	grafia
+vessels--lateral-frontobasal-artery	Artéria frontobasal lateral	4511	latim
+vessels--lateral-occipital-artery	Artéria occipital lateral	4572	lista
+vessels--lateral-plantar-artery	Artéria plantar lateral	4737	lista
+vessels--lateral-plantar-veins	Veias plantares laterais	5081	lista
+vessels--lateral-pontine-branches-of-basilar-artery	Ramos pontinos laterais da artéria basilar	4561	lista
+vessels--lateral-sacral-veins	Veias sacrais laterais	5028	lista
+vessels--lateral-segmental-artery-of-right-lung	Artéria segmentar lateral do pulmão direito	4084	lista
+vessels--lateral-tarsal-artery	Artéria tarsal lateral	4715	latim
+vessels--lateral-thoracic-artery	Artéria torácica lateral	4625	lista
+vessels--lateral-thoracic-vein	Veia torácica lateral	4971	lista
+vessels--lateral-vein-of-right-lung	Veia lateral do pulmão direito	4113	lista
+vessels--left-ascending-lumbar-vein	Veia lombar ascendente esquerda	4771	lista
+vessels--left-atrium	Átrio esquerdo	4054	wikidata
+vessels--left-brachiocephalic-vein	Veia braquiocefálica esquerda	4794	lista
+vessels--left-colic-artery	Artéria cólica esquerda	4292	lista
+vessels--left-common-carotid-artery	Artéria carótida comum esquerda	4183	lista
+vessels--left-coronary-artery	Artéria coronária esquerda	4142	lista
+vessels--left-coronary-leaflet	Válvula coronária esquerda da valva da aorta	3996	latim
+vessels--left-gastric-artery	Artéria gástrica esquerda	4212	lista
+vessels--left-gastro-omental-vein	Veia gastromental esquerda	5126	latim
+vessels--left-inferior-pulmonary-vein	Veia pulmonar inferior esquerda	4125	lista
+vessels--left-pulmonary-artery	Artéria pulmonar esquerda	4091	lista
+vessels--left-renal-artery	Artéria renal esquerda	7202	lista
+vessels--left-renal-vein	Veia renal esquerda	5006	lista
+vessels--left-semilunar-leaflet-of-pulmonary-valve	Válvula semilunar esquerda da valva do tronco pulmonar	4011	latim
+vessels--left-subclavian-artery	Artéria subclávia esquerda	4184	lista
+vessels--left-subclavian-vein	Veia subclávia esquerda	7211	lista
+vessels--left-subcostal-vein	Veia subcostal esquerda	4770	lista
+vessels--left-superior-intercostal-vein	Veia intercostal superior esquerda	4798	lista
+vessels--left-superior-pulmonary-vein	Veia pulmonar superior esquerda	4119	lista
+vessels--left-testicular-artery	Artéria testicular esquerda	7206	lista
+vessels--left-testicular-vein	Veia testicular esquerda	5015	lista
+vessels--left-ventricle	Ventrículo esquerdo	4062	lista
+vessels--lingual-vein	Veia lingual	4807	lista
+vessels--lingular-vein-of-left-lung	Veia lingular do pulmão esquerdo	4122	lista
+vessels--long-posterior-ciliary-arteries	Artérias ciliares posteriores longas	4481	lista
+vessels--lumbar-arteries	Artérias lombares	4208	lista
+vessels--lumbar-branch-of-iliolumbar-artery	Ramo lombar da artéria iliolombar	4305	lista
+vessels--lumbar-veins	Veias lombares	4993	lista
+vessels--marginal-artery	Artéria marginal do colo	4266	latim
+vessels--maxillary-artery	Artéria maxilar	4422	lista
+vessels--maxillary-veins	Veias maxilares	4835	lista
+vessels--medial-basal-segmental-artery-of-left-lung	Artéria segmentar basal medial do pulmão esquerdo	4105	grafia
+vessels--medial-basal-segmental-artery-of-right-lung	Artéria segmentar basal medial do pulmão direito	4089	grafia
+vessels--medial-circumflex-femoral-artery	Artéria circunflexa femoral medial	4686	grafia
+vessels--medial-circumflex-femoral-veins	Veias circunflexas femorais mediais	5056	grafia
+vessels--medial-occipital-artery	Artéria occipital medial	4574	lista
+vessels--medial-plantar-artery	Artéria plantar medial	4734	lista
+vessels--medial-plantar-veins	Veias plantares mediais	5079	lista
+vessels--medial-pontine-branches-of-basilar-artery	Ramos pontinos mediais da artéria basilar	4560	lista
+vessels--medial-segmental-artery-of-right-lung	Artéria segmentar medial do pulmão direito	4083	lista
+vessels--medial-vein-of-right-lung	Veia medial do pulmão direito	4114	lista
+vessels--median-antebrachial-vein	Veia intermédia do antebraço	4981	latim
+vessels--median-cubital-vein	Veia intermédia do cotovelo	4980	latim
+vessels--median-sacral-artery	Artéria sacral mediana	4298	lista
+vessels--mental-branch-of-inferior-alveolar-artery	Ramo mentual da artéria alveolar inferior	4430	latim
+vessels--middle-cardiac-vein	Veia cardíaca média	4165	lista
+vessels--middle-colic-artery	Artéria cólica média	4265	lista
+vessels--middle-colic-vein	Veia cólica média	5122	lista
+vessels--middle-collateral-artery	Artéria colateral média	4637	lista
+vessels--middle-genicular-artery	Artéria média do joelho	4702	latim
+vessels--middle-lobar-artery-of-right-lung	Artéria lobar média do pulmão direito	4082	lista
+vessels--middle-meningeal-artery	Artéria meníngea média	4431	lista
+vessels--musculophrenic-artery	Artéria musculofrênica	4587	lista
+vessels--musculophrenic-veins	Veias musculofrênicas	4789	lista
+vessels--mylohyoid-branch-of-inferior-alveolar-artery	Ramo milo-hióideo da artéria alveolar inferior	4427	latim
+vessels--non-coronary-leaflet	Válvula não coronária da valva da aorta	3997	latim
+vessels--obturator-artery	Artéria obturatória	4323	wikidata
+vessels--occipital-artery	Artéria occipital	4398	lista
+vessels--occipital-sinus	Seio occipital	4855	lista
+vessels--occipital-vein	Veia occipital	4781	lista
+vessels--ophthalmic-artery	Artéria oftálmica	4469	lista
+vessels--orbitofrontal-branches-of-anterior-cerebral-artery	Ramos orbitofrontais da artéria cerebral anterior	4504	lista
+vessels--palmar-carpal-branch-of-radial-artery	Ramo carpal palmar da artéria radial	4644	lista
+vessels--palmar-digital-veins	Veias digitais palmares	4987	wikidata
+vessels--palmar-metacarpal-arteries	Artérias metacarpais palmares	4653	lista
+vessels--parietal-branches-of-middle-cerebral-artery	Ramos parietais da artéria cerebral média	4515	lista
+vessels--parieto-occipital-artery	Artéria parieto-occipital	4571	lista
+vessels--patellar-anastomosis	Anastomose patelar	4707	lista
+vessels--pectoral-branches-of-thoraco-acromial-artery	Ramos peitorais da artéria toracoacromial	4624	latim
+vessels--perforating-branches-of-plantar-metatarsal-arteries	Ramos perfurantes das artérias metatarsais plantares	4740	latim
+vessels--perforating-femoral-arteries	Artérias perfurantes da coxa	4696	latim
+vessels--perforating-veins	Veias perfurantes	5071	lista
+vessels--pericallosal-artery	Artéria pericalosa	4507	lista
+vessels--plantar-arch	Arco plantar	4738	lista
+vessels--plantar-digital-veins	Veias digitais plantares	5084	grafia
+vessels--plantar-metatarsal-arteries	Artérias metatarsais plantares	4739	grafia
+vessels--plantar-metatarsal-veins	Veias metatarsais plantares	5083	grafia
+vessels--plantar-venous-arch	Arco venoso plantar	5082	lista
+vessels--popliteal-artery	Artéria poplítea	4699	lista
+vessels--popliteal-vein	Veia poplítea	5072	lista
+vessels--postcentral-arterial-branch	Ramo arterial pós-central	4530	lista
+vessels--posterior-auricular-vein	Veia auricular posterior	4958	lista
+vessels--posterior-basal-segmental-artery-of-left-lung	Artéria segmentar basal posterior do pulmão esquerdo	4106	lista
+vessels--posterior-basal-segmental-artery-of-right-lung	Artéria segmentar basal posterior do pulmão direito	4090	lista
+vessels--posterior-branch-of-renal-artery	Ramo posterior da artéria renal	4277	lista
+vessels--posterior-cerebral-artery	Artéria cerebral posterior	4565	lista
+vessels--posterior-circumflex-humeral-artery	Artéria circunflexa posterior do úmero	4631	latim
+vessels--posterior-circumflex-humeral-vein	Veia circunflexa posterior do úmero	4975	latim
+vessels--posterior-communicating-artery	Artéria comunicante posterior	4521	lista
+vessels--posterior-deep-temporal-artery	Artéria temporal profunda posterior	4441	grafia
+vessels--posterior-division-of-internal-iliac-artery	Divisão posterior da artéria ilíaca interna	4303	lista
+vessels--posterior-division-of-retromandibular-vein	Divisão posterior da veia retromandibular	4957	lista
+vessels--posterior-ethmoidal-artery	Artéria etmoidal posterior	4492	lista
+vessels--posterior-inferior-cerebellar-artery	Artéria cerebelar inferior posterior	4542	lista
+vessels--posterior-intercavernous-sinus	Seio intercavernoso posterior	4864	lista
+vessels--posterior-intercostal-arteries	Artérias intercostais posteriores	4191	lista
+vessels--posterior-interosseous-artery	Artéria interóssea posterior	4665	lista
+vessels--posterior-lateral-nasal-branches-of-sphenopalatine-artery	Ramos nasais posteriores laterais da artéria esfenopalatina	4461	latim
+vessels--posterior-leaflet-of-left-atrioventricular-valve	Válvula posterior da valva atrioventricular esquerda	3990	latim
+vessels--posterior-parietal-artery	Artéria parietal posterior	4515	latim
+vessels--posterior-segmental-artery-of-left-lung	Artéria segmentar posterior do pulmão esquerdo	4097	lista
+vessels--posterior-segmental-artery-of-right-lung	Artéria segmentar posterior do pulmão direito	4081	lista
+vessels--posterior-septal-branches-of-sphenopalatine-artery	Ramos septais posteriores da artéria esfenopalatina	4462	lista
+vessels--posterior-superior-alveolar-artery	Artéria alveolar superior posterior	4444	latim
+vessels--posterior-temporal-branch	Ramo temporal posterior da artéria cerebral média	4513	latim
+vessels--posterior-tibial-artery	Artéria tibial posterior	4721	lista
+vessels--posterior-tibial-veins	Veias tibiais posteriores	5077	lista
+vessels--posterior-vein-of-right-lung	Veia posterior do pulmão direito	4111	lista
+vessels--proper-hepatic-artery	Artéria hepática própria	4227	lista
+vessels--proper-palmar-digital-arteries	Artérias digitais palmares próprias	4673	latim
+vessels--proper-plantar-digital-arteries	Artérias digitais plantares próprias	4742	latim
+vessels--proximal-lateral-striate-branches	Ramos estriados laterais proximais	4510	latim
+vessels--pulmonary-trunk	Tronco pulmonar	4075	lista
+vessels--radial-artery	Artéria radial	4641	lista
+vessels--radial-collateral-artery	Artéria colateral radial	4638	lista
+vessels--radial-veins	Veias radiais	4988	lista
+vessels--recurrent-interosseous-artery	Artéria interóssea recorrente	4666	lista
+vessels--retromandibular-vein	Veia retromandibular	4831	lista
+vessels--right-ascending-lumbar-vein	Veia lombar ascendente direita	4757	lista
+vessels--right-atrium	Átrio direito	4022	lista
+vessels--right-brachiocephalic-vein	Veia braquiocefálica direita	4792	lista
+vessels--right-colic-artery	Artéria cólica direita	4264	lista
+vessels--right-colic-vein	Veia cólica direita	5121	lista
+vessels--right-common-carotid-artery	Artéria carótida comum direita	4181	lista
+vessels--right-coronary-artery	Artéria coronária direita	4131	lista
+vessels--right-coronary-leaflet	Válvula coronária direita da valva da aorta	3995	latim
+vessels--right-gastro-omental-vein	Veia gastromental direita	5116	wikidata
+vessels--right-inferior-pulmonary-vein	Veia pulmonar inferior direita	4115	lista
+vessels--right-inferolateral-branch-of-right-coronary-artery	Ramo inferolateral direito da artéria coronária direita	4141	lista
+vessels--right-pulmonary-artery	Artéria pulmonar direita	4077	lista
+vessels--right-renal-artery	Artéria renal direita	7203	lista
+vessels--right-renal-vein	Veia renal direita	5000	lista
+vessels--right-semilunar-leaflet-of-pulmonary-valve	Válvula semilunar direita da valva do tronco pulmonar	4010	latim
+vessels--right-subclavian-artery	Artéria subclávia direita	4182	lista
+vessels--right-subclavian-vein	Veia subclávia direita	7212	lista
+vessels--right-subcostal-vein	Veia subcostal direita	4756	lista
+vessels--right-superior-intercostal-vein	Veia intercostal superior direita	4749	lista
+vessels--right-superior-phrenic-vein	Veia frênica superior direita	4755	lista
+vessels--right-superior-pulmonary-vein	Veia pulmonar superior direita	4108	latim
+vessels--right-testicular-artery	Artéria testicular direita	7207	lista
+vessels--right-testicular-vein	Veia testicular direita	5018	lista
+vessels--right-ventricle	Ventrículo direito	4038	lista
+vessels--second-posterior-intercostal-artery	Segunda artéria intercostal posterior	4613	lista
+vessels--septal-branches-of-anterior-interventricular-artery	Ramos septais da artéria interventricular anterior	4147	lista
+vessels--septal-branches-of-posterior-ethmoidal-artery	Ramos septais da artéria etmoidal posterior	4494	lista
+vessels--septal-leaflet-of-right-atrioventricular-valve	Válvula septal da valva atrioventricular direita	3986	latim
+vessels--septal-papillary-muscle-of-right-ventricle	Músculo papilar septal do ventrículo direito	4046	lista
+vessels--short-posterior-ciliary-arteries	Artérias ciliares posteriores curtas	4479	lista
+vessels--sigmoid-arteries	Artérias sigmoides	4295	lista
+vessels--sigmoid-sinus	Seio sigmoide	4847	lista
+vessels--sigmoid-veins	Veias sigmoides	5129	lista
+vessels--small-saphenous-vein	Veia safena parva	5085	lista
+vessels--spinal-branch-of-iliolumbar-artery	Ramo espinal da artéria iliolombar	4306	grafia
+vessels--splenic-artery	Artéria esplênica	4239	wikidata
+vessels--splenic-vein	Veia esplênica	5123	lista
+vessels--straight-sinus	Seio reto	4853	lista
+vessels--subcostal-artery	Artéria subcostal	4202	lista
+vessels--submental-artery	Artéria submentual	4391	grafia
+vessels--submental-vein	Veia submentual	4829	grafia
+vessels--subscapular-artery	Artéria subescapular	4627	lista
+vessels--subscapular-vein	Veia subescapular	4972	lista
+vessels--superficial-branch-of-medial-plantar-artery	Ramo superficial da artéria plantar medial	4736	lista
+vessels--superficial-branch-of-transverse-cervical-artery	Ramo superficial da artéria cervical transversa	4602	lista
+vessels--superficial-dorsal-veins-of-penis	Veias dorsais superficiais do pênis	5063	lista
+vessels--superficial-epigastric-artery	Artéria epigástrica superficial	4675	lista
+vessels--superficial-epigastric-vein	Veia epigástrica superficial	5067	lista
+vessels--superficial-external-pudendal-artery	Artéria pudenda externa superficial	4677	lista
+vessels--superficial-palmar-arch	Arco palmar superficial	4671	lista
+vessels--superficial-temporal-artery	Artéria temporal superficial	4413	lista
+vessels--superficial-temporal-veins	Veias temporais superficiais	4832	lista
+vessels--superficial-venous-palmar-arch	Arco venoso palmar superficial	4986	lista
+vessels--superior-anorectal-artery	Artéria retal superior	4296	latim
+vessels--superior-basal-vein-of-left-lung	Veia basal superior do pulmão esquerdo	4127	lista
+vessels--superior-basal-vein-of-right-lung	Veia basal superior do pulmão direito	4117	latim
+vessels--superior-cerebellar-artery	Artéria cerebelar superior	4563	lista
+vessels--superior-epigastric-artery	Artéria epigástrica superior	4588	lista
+vessels--superior-epigastric-veins	Veias epigástricas superiores	4787	lista
+vessels--superior-gluteal-artery	Artéria glútea superior	4310	lista
+vessels--superior-gluteal-veins	Veias glúteas superiores	5025	lista
+vessels--superior-labial-artery	Artéria labial superior	4394	lista
+vessels--superior-labial-vein	Veia labial superior	4824	lista
+vessels--superior-lateral-genicular-artery	Artéria superior lateral do joelho	4700	latim
+vessels--superior-lingular-artery-of-left-lung	Artéria lingular superior do pulmão esquerdo	4100	lista
+vessels--superior-lingular-vein-of-left-lung	Veia lingular superior do pulmão esquerdo	4123	lista
+vessels--superior-lobar-artery-of-right-lung	Artéria lobar superior do pulmão direito	4078	lista
+vessels--superior-medial-genicular-artery	Artéria superior medial do joelho	4701	latim
+vessels--superior-mesenteric-artery	Artéria mesentérica superior	4252	lista
+vessels--superior-mesenteric-vein	Veia mesentérica superior	5113	lista
+vessels--superior-ophthalmic-vein	Veia oftálmica superior	4887	latim
+vessels--superior-petrosal-sinus	Seio petroso superior	4850	lista
+vessels--superior-phrenic-arteries	Artérias frênicas superiores	4201	lista
+vessels--superior-sagittal-sinus	Seio sagital superior	4856	lista
+vessels--superior-segmental-artery-of-left-lung	Artéria segmentar superior do pulmão esquerdo	4102	lista
+vessels--superior-segmental-artery-of-right-lung	Artéria segmentar superior do pulmão direito	4086	lista
+vessels--superior-thyroid-vein	Veia tireóidea superior	4812	grafia
+vessels--superior-ulnar-collateral-artery	Artéria colateral ulnar superior	4639	wikidata
+vessels--superior-vein-of-left-lung	Veia superior do pulmão esquerdo	4126	lista
+vessels--superior-vein-of-right-lung	Veia superior do pulmão direito	4116	lista
+vessels--superior-vena-cava	Veia cava superior	4745	lista
+vessels--supra-orbital-artery	Artéria supraorbital	4486	wikidata
+vessels--suprascapular-artery	Artéria supraescapular	4599	lista
+vessels--suprascapular-vein	Veia supraescapular	4961	lista
+vessels--supratrochlear-artery	Artéria supratroclear	4499	lista
+vessels--supreme-intercostal-artery	Artéria intercostal suprema	4609	lista
+vessels--temporal-branches-of-middle-cerebral-artery	Ramos temporais da artéria cerebral média	4513	lista
+vessels--thoracic-aorta	Parte torácica da aorta	4186	latim
+vessels--thoraco-acromial-artery	Artéria toracoacromial	4619	wikidata
+vessels--thoracodorsal-artery	Artéria toracodorsal	4628	lista
+vessels--thoracodorsal-vein	Veia toracodorsal	4974	lista
+vessels--thyrocervical-trunk	Tronco tireocervical	4590	lista
+vessels--transverse-cervical-artery	Artéria cervical transversa	4601	lista
+vessels--transverse-facial-artery	Artéria transversa da face	4416	lista
+vessels--transverse-sinus	Seio transverso	4849	lista
+vessels--ulnar-artery	Artéria ulnar	4655	lista
+vessels--ulnar-recurrent-artery	Artéria recorrente ulnar	4656	lista
+vessels--ulnar-veins	Veias ulnares	4985	lista
+vessels--veia-cava-inferior	Veia cava inferior	4991	lista
+vessels--veia-inferior-do-ventriculo-esquerdo	Veia inferior do ventrículo esquerdo	4162	lista
+vessels--vertebral-artery	Artéria vertebral	4538	lista
+vessels--vertebral-vein	Veia vertebral	4780	lista

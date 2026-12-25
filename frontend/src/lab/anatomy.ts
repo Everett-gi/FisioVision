@@ -72,24 +72,6 @@ export function search(concepts: readonly Concept[], text: string, limit = 40): 
     .map(({ concept, landmark }) => (landmark ? { concept, landmark } : { concept }))
 }
 
-/** Costela, vértebra e falange se repetem, e o modelo só marca os acidentes em um osso de cada grupo. */
-const MODEL_BONES: [RegExp, string[]][] = [
-  [/^\w+-rib$/, ['sixth-rib']],
-  [/^vertebra-c/, ['vertebra-c4', 'vertebra-l3']],
-  [/^vertebra-t/, ['vertebra-t8', 'vertebra-l3']],
-  [/^vertebra-l/, ['vertebra-l3']],
-  [/-metacarpal-bone$/, ['3d-metacarpal-bone']],
-  [/-metatarsal-bone$/, ['third-metatarsal-bone']],
-  [/^(proximal|middle)-phalanx-.*-foot$/, ['proximal-phalanx-of-third-finger-of-foot']],
-  [/^distal-phalanx-.*-foot$/, ['distal-phalanx-of-third-finger-of-foot']],
-  [/^(proximal|middle)-phalanx-/, ['proximal-phalanx-of-3rd-finger']],
-  [/^distal-phalanx-/, ['distal-phalanx-of-3d-finger']],
-]
-
-/** Os ossos do mesmo grupo em que os acidentes comuns a todos estão marcados. */
-export function modelBones(concept: Concept): string[] {
-  const [layer, bone = ''] = concept.id.split('--')
-  if (layer !== 'skeleton') return []
-  const found = MODEL_BONES.find(([rule]) => rule.test(bone))?.[1] ?? []
-  return found.map((id) => `skeleton--${id}`).filter((id) => id !== concept.id)
-}
+/** Osso, e não a cartilagem que o modelo guarda junto do esqueleto. */
+export const isBone = (concept: Concept) =>
+  systemOfConcept(concept) === 'esqueletico' && !/cartilage/i.test(concept.englishName)

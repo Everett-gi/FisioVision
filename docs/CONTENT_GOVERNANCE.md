@@ -24,9 +24,11 @@ Estados: rascunho, em revisão, aprovado, publicado, arquivado.
 
 As listas `tools/anatomia/*-pt.tsv` trazem a tradução do projeto para cada estrutura e cada acidente ósseo, e o número do termo na Terminologia Anatomica (TA2). O número foi conferido na lista aberta do Z-Anatomy, que traz o termo em latim, inglês e português. No app, a citação aparece como "item 2464", não como página.
 
-Resultado: 1.740 conceitos com citação e 90 sem, que mostram o nome em latim. Dos 594 acidentes ósseos, 498 têm ponto no modelo; os outros aparecem só como nome.
+Resultado: 1.819 conceitos com citação e 11 sem, que mostram o nome em latim ou inglês. Os 1.166 acidentes ósseos têm ponto no modelo: 482 vêm dos rótulos do Z-Anatomy, e 684 foram marcados pelo projeto (`tools/anatomia/pontos.tsv`).
 
-A citação garante qual é a estrutura. A grafia é do projeto e às vezes difere da lista, que deixa parte dos nomes em latim ("Adutor brevis") ou usa outra forma ("Músculo grande dorsal" para o latíssimo do dorso). Costela, vértebra, metacarpo e metatarso sem termo próprio na TA2 citam o termo do grupo. Todos aguardam a sua conferência.
+A citação garante qual é a estrutura. A grafia é do projeto e às vezes difere da lista, que deixa parte dos nomes em latim ("Adutor brevis") ou usa outra forma ("Músculo grande dorsal" para o latíssimo do dorso). Costela, vértebra, metacarpo, metatarso, falange, dente e cartilagem costal sem termo próprio na TA2 citam o termo do grupo.
+
+Em 25/12/2026, a pedido do dono, o Claude comparou os nomes com a lista, um por um, e viu cada ponto no desenho do osso. O que mudou, e onde o lugar é aproximado, está em [conferencia/laboratorio.md](conferencia/laboratorio.md). "Conferido", no laboratório, quer dizer isso: o nome bate com o termo citado. Só aparece no nome que está em `tools/anatomia/conferidos.tsv` com o mesmo número; nome novo ou mudado mostra "Aguarda revisão".
 
 A região de cada músculo é agrupamento do projeto, para estudo. Por isso o trapézio está em tronco, e não em cabeça e pescoço. Quem revisar pode discordar.
 

@@ -56,6 +56,18 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Registro
 
+### 25/12/2026, laboratório: nomes conferidos e acidentes em todos os ossos
+
+O dono pediu a conferência de tudo o que dizia "Aguarda revisão" no laboratório, e os acidentes ósseos que faltavam, como os da maxila.
+
+- os 1.819 nomes em português foram comparados com a lista da terminologia, um por um, e agora mostram "Conferido", em verde. Mudaram 21 nomes e 16 números, e 80 estruturas ganharam nome
+- são 1.166 acidentes, todos com ponto no 3D; eram 594, e 96 não tinham ponto. Cada vértebra, costela, metacarpo, metatarso e falange tem os seus, em vez de mandar para o osso de exemplo
+- 15 pontos do arquivo de origem estavam no lugar errado, como as linhas supracondilares do fêmur, trocadas entre si, e o hiato do sacro, marcado em cima
+- a peça que o arquivo de origem chama de ínsula é o giro subcentral
+- num texto, "processo espinhoso da C7" leva à C7, e não mais à L3
+
+O que foi comparado, como cada ponto foi achado e onde o lugar é aproximado: [conferencia/laboratorio.md](conferencia/laboratorio.md). Quem conferiu foi o Claude; nenhum anatomista revisou.
+
 ### 25/12/2026, fase 11: o toque e as cores do laboratório no app todo
 
 O dono deixou o plano pago para depois e pediu duas coisas: consertar o que faltava no toque e levar as cores do laboratório para o resto do app, sem mexer no visual do laboratório.

@@ -12,11 +12,11 @@ Origem, em ordem:
 O que mudou aqui:
 
 - os arquivos foram refeitos: malhas separadas por sistema, simplificadas, com as faces viradas para fora, e comprimidas; cada modelo ganhou uma versão leve;
-- traços e textos de rótulo saíram; os pontos deles viraram a posição dos acidentes ósseos;
+- traços e textos de rótulo saíram; os pontos deles viraram a posição de 482 acidentes ósseos, e os outros 684 foram marcados pelo projeto na superfície do osso (15 deles corrigem o rótulo de origem);
 - as peças do Atlas Anatômico foram escaladas e movidas para caber no corpo do Z-Anatomy;
 - cada vaso e nervo ganhou a distância até o coração ou a medula, calculada aqui, para a animação;
 - partes de um mesmo músculo viraram um conceito só, e cada estrutura recebeu a região;
-- 1.740 conceitos e os acidentes ósseos ganharam nome em português, tradução do projeto, com o número do termo na lista do Z-Anatomy (`TA2.csv`, versão de 13/05/2026, CC BY-SA 4.0; tradução para o português de Ana Teresa Bigio).
+- 1.819 conceitos e os acidentes ósseos ganharam nome em português, tradução do projeto, com o número do termo na lista do Z-Anatomy (`TA2.csv`, versão de 13/05/2026, CC BY-SA 4.0; tradução para o português de Ana Teresa Bigio).
 
 As imagens são renderizações dos modelos de ossos, cartilagens e músculos, feitas por `frontend/scripts/render-corpo.mjs`. Nenhuma peça do Atlas Anatômico aparece nelas. Quem gera o resto é `tools/anatomia/gerar-catalogo.mjs`.
 
