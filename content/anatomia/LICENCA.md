@@ -1,6 +1,6 @@
 # Licença e crédito do catálogo 3D
 
-`catalogo.json`, os modelos em `modelos/` e as imagens do esqueleto em `frontend/public/corpo/` são licenciados sob [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br).
+`catalogo.json`, os modelos em `modelos/` e as imagens do corpo em `frontend/public/corpo/` são licenciados sob [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br).
 
 Origem, em ordem:
 
@@ -18,7 +18,7 @@ O que mudou aqui:
 - partes de um mesmo músculo viraram um conceito só, e cada estrutura recebeu a região;
 - 1.740 conceitos e os acidentes ósseos ganharam nome em português, tradução do projeto, com o número do termo na lista do Z-Anatomy (`TA2.csv`, versão de 13/05/2026, CC BY-SA 4.0; tradução para o português de Ana Teresa Bigio).
 
-As imagens são renderizações do modelo de ossos. Quem gera tudo é `tools/anatomia/gerar-catalogo.mjs`.
+As imagens são renderizações dos modelos de ossos, cartilagens e músculos, feitas por `frontend/scripts/render-corpo.mjs`. Nenhuma peça do Atlas Anatômico aparece nelas. Quem gera o resto é `tools/anatomia/gerar-catalogo.mjs`.
 
 A CC BY-SA 2.1 Japão deixa licenciar a adaptação por uma versão posterior com os mesmos termos, e é por isso que o conjunto fica em CC BY-SA 4.0.
 

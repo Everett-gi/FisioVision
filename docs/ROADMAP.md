@@ -15,7 +15,7 @@ Cada fase entrega algo que funciona de ponta a ponta. Uma fase só começa quand
 | 8 | Casos clínicos e protocolos | pronta, sem conteúdo real ainda |
 | 9 | Auditoria final e lançamento | em andamento |
 | 10 | Conteúdo completo, só de fontes abertas | em andamento |
-| 11 | App para celular e tablet, em APK fora da Play Store | pendente |
+| 11 | App para celular e tablet, em APK fora da Play Store | em andamento |
 
 Mudei uma coisa em relação ao plano: o laboratório 3D saiu da fase 7 para a 1. Era o maior risco técnico, e o conceito anatômico que ele trouxe é a base dos cartões e questões.
 
@@ -56,6 +56,24 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 25/12/2026, fase 11: o toque e as cores do laboratório no app todo
+
+O dono deixou o plano pago para depois e pediu duas coisas: consertar o que faltava no toque e levar as cores do laboratório para o resto do app, sem mexer no visual do laboratório.
+
+Feito no toque:
+
+- nome de acidente ósseo não fica mais embaixo de botão, de outro nome ou em cima de outro ponto
+- celular deitado: o palco do laboratório tinha 107 px numa tela de 412, com um grupo de botões em cima do outro. O menu subiu para o cabeçalho, a ficha foi para o lado, e o palco ficou com 70% da altura
+- entre baixar os modelos e desenhar, o palco ficava vazio sem aviso. Agora diz "Abrindo o 3D…"
+- PDF: se o toque na cor desfazia a seleção, nada era destacado; arrastar pelo branco do fim da linha selecionava quase a página toda, também com o mouse. As cores ficam à vista enquanto há um trecho escolhido
+- instrução de mouse e de teclado só aparece para quem usa os dois
+
+Feito no visual ([ADR-0016](adr/0016-cores-do-laboratorio.md), [guia](DESIGN.md)): papel, tinta e vinho em todas as telas, nos dois temas; o menu no alto, como no laboratório; a entrada virou uma prancha de atlas, com o corpo metade osso, metade músculo, e um sumário no lugar do parágrafo de links; Estudar e Questões em duas colunas; casos, mapas e protocolos em índice.
+
+Verificado: os testes novos rodam em computador, celular em pé e deitado, tablet em pé e deitado; o axe passou em 31 telas, nos dois temas, em computador e celular, com todo o conteúdo publicado num banco de ensaio; o laboratório foi comparado ponto a ponto antes e depois, e só mudaram a marca no canto e a frase de ajuda; o detector do impeccable só acusa o fundo creme, que é escolha do dono.
+
+Não verificado: aparelho de verdade. O navegador dos testes não imita segurar o dedo para selecionar texto: o teste escolhe o trecho por dentro da página e toca na cor.
 
 ### 24/12/2026, teste do toque no laboratório
 

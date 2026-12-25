@@ -47,6 +47,31 @@ test('toda tela de estudo cabe na largura, e o menu não cobre o último botão'
   }
 })
 
+test('entrada: os nomes das regiões não se cobrem e cabem na prancha', async ({ page, viewport }) => {
+  const sizes = [viewport, { width: 360, height: 640 }, { width: 640, height: 360 }].filter((s) => s !== null)
+  for (const size of sizes) {
+    await page.setViewportSize(size)
+    await page.goto('/')
+    const plate = page.getByRole('region', { name: 'Regiões do corpo' })
+    await expect(plate.getByText('osso', { exact: false })).toHaveCount(4)
+    const wrong = await plate.evaluate((section) => {
+      const sheet = section.getBoundingClientRect()
+      const boxes = [...section.querySelectorAll('a')].map((a) => ({ a, box: a.getBoundingClientRect() }))
+      const out = boxes.filter(({ box }) => box.left < sheet.left - 1 || box.right > sheet.right + 1)
+      const over = boxes.filter(({ box: p }, i) =>
+        boxes.some(
+          ({ box: q }, j) =>
+            j > i &&
+            Math.min(p.right, q.right) - Math.max(p.left, q.left) > 1 &&
+            Math.min(p.bottom, q.bottom) - Math.max(p.top, q.top) > 1,
+        ),
+      )
+      return [...out, ...over].map(({ a }) => a.textContent)
+    })
+    expect(wrong, `${size.width}x${size.height}`).toEqual([])
+  }
+})
+
 /** Botões que se cobrem e nomes embaixo de botão, no palco do laboratório. */
 const clashes = (page: Page) =>
   page.getByRole('region', { name: 'Modelo 3D' }).evaluate((stage) => {

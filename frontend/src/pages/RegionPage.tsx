@@ -40,7 +40,6 @@ export function RegionPage() {
     <div className={css.page}>
       <div className={css.figure}>
         <BodyFigure highlighted={regionId} className={css.body} />
-        <ModelCredit />
       </div>
       <div className={css.content}>
         <header className={css.header}>
@@ -78,6 +77,7 @@ export function RegionPage() {
             ))}
           </ul>
         </section>
+        <ModelCredit />
       </div>
     </div>
   )

@@ -183,6 +183,13 @@
   color: var(--accent);
 }
 
+/* Celular pequeno: a contagem quebrava em duas linhas, e um nome cobria o outro. Ela está na página da região. */
+@media (max-width: 24.5rem) {
+  .region span {
+    display: none;
+  }
+}
+
 @media (min-width: 40rem) {
   .plate {
     padding: var(--space-5);
