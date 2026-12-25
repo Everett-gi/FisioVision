@@ -2351,5 +2351,309 @@
    "pages": 17,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "reabilitacao-cardiaca",
+  "type": "ARTIGO",
+  "title": "Exercise-based cardiac rehabilitation for coronary heart disease: a meta-analysis",
+  "authors": "Grace O Dibben; James Faulkner; Neil Oldridge; Karen Rees; David R Thompson; Ann-Dorthe Zwisler; Rod S Taylor",
+  "publisher": "European Heart Journal, 44(6):452-469",
+  "year": 2023,
+  "doi": "10.1093/eurheartj/ehac747",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9902155/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9902155.pdf",
+   "sha256": "08cc155ad4f4c7aaa791a64ca1ec5e9d9e056249bf1c90e5051e207f57aca341",
+   "pages": 18,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "cuidado-com-o-esterno",
+  "type": "ARTIGO",
+  "title": "The Sternal Management Accelerated Recovery Trial (S.M.A.R.T) – standard restrictive versus an intervention of modified sternal precautions following cardiac surgery via median sternotomy: study protocol for a randomised controlled trial",
+  "authors": "Md Ali Katijjahbe; Linda Denehy; Catherine L. Granger; Alistair Royse; Colin Royse; Rebecca Bates; Sarah Logie; Sandy Clarke; Doa El-Ansary",
+  "publisher": "Trials, 18(1):290",
+  "year": 2017,
+  "doi": "10.1186/s13063-017-1974-8",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5481951/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5481951.pdf",
+   "sha256": "c858f0f7ebf88bf551386ce227634c9aa35d71574e412dd51aa35ad3a00a2de5",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "desfiladeiro-toracico",
+  "type": "ARTIGO",
+  "title": "Thoracic Outlet Syndrome: A Narrative Review",
+  "authors": "Nathan Li; Gregor Dierks; Hayley E. Vervaeke; Allison Jumonville; Alan D. Kaye; Dariusz Myrcik; Antonella Paladini; Giustino Varrassi; Omar Viswanath; Ivan Urits",
+  "publisher": "Journal of Clinical Medicine, 10(5):962",
+  "year": 2021,
+  "doi": "10.3390/jcm10050962",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7957681/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7957681.pdf",
+   "sha256": "e5554174580c89ccab8fb6ad2540241441c2f74e2e35df2d0cfcd58339845e4d",
+   "pages": 13,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "disseccao-no-pescoco",
+  "type": "ARTIGO",
+  "title": "Association between spinal manipulative therapy and cervical artery dissection in patients with neck pain or headache: a retrospective cohort study",
+  "authors": "Robert J. Trager; Anthony N. Baumann; Collin M. Labak; Kelsey L. Lewis; Jaime Abraham Perez; Christine M. Goertz; Andres Schuster",
+  "publisher": "Chiropractic & Manual Therapies, 34(1):53",
+  "year": 2026,
+  "doi": "10.1186/s12998-026-00678-4",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13576314/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13576314.pdf",
+   "sha256": "5581ec1955d5e47409c70555eca8eb02f62aebc043f87b2f589140b673077d22",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "tronco-tireocervical",
+  "type": "ARTIGO",
+  "title": "The thyrocervical trunk: an analysis of its morphology and variations",
+  "authors": "Patryk Ostrowski; Michał Bonczar; Kyrylo Shafarenko; Daniel Rams; Martyna Dziedzic; Kamil Gabryszuk; Michał Zarzecki; Wadim Wojciechowski; Jerzy Walocha; Mateusz Koziej",
+  "publisher": "Anatomical Science International, 98(2):240-248",
+  "year": 2022,
+  "doi": "10.1007/s12565-022-00692-5",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9902411/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 9. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9902411.pdf",
+   "sha256": "da5f10c58943290ea0a467e20ee710f59cfaf8f3ac9c46624678e82392d9cdcb",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "veia-azigo",
+  "type": "ARTIGO",
+  "title": "The azygos vein pathway: an overview from anatomical variations to pathological changes",
+  "authors": "Sara Piciucchi; Domenico Barone; Stefano Sanna; Alessandra Dubini; Lawrence R. Goodman; Devil Oboldi; Mauro Bertocco; Cesario Ciccotosto; Giampaolo Gavelli; Angelo Carloni; Venerino Poletti",
+  "publisher": "Insights into Imaging, 5(5):619-628",
+  "year": 2014,
+  "doi": "10.1007/s13244-014-0351-3",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4195836/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença no registro do artigo no PMC (Creative Commons Attribution); a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4195836.pdf",
+   "sha256": "cb072b63b608ee7b7f136e9239660443ac5c47eb53f0d1d8bc20ca685b4d127c",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "musculos-papilares",
+  "type": "ARTIGO",
+  "title": "Magnetic resonance imaging of the papillary muscles of the left ventricle: normal anatomy, variants, and abnormalities",
+  "authors": "Prabhakar Rajiah; Nicholas Lim Fulton; Michael Bolen",
+  "publisher": "Insights into Imaging, 10(1):83",
+  "year": 2019,
+  "doi": "10.1186/s13244-019-0761-3",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6702502/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6702502.pdf",
+   "sha256": "b14a5dbefd5f986e7ba7cd712d8294f2abb1d12e66aadfd6e2315c3da7079e53",
+   "pages": 17,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "valvas-mitral-e-tricuspide",
+  "type": "ARTIGO",
+  "title": "Comparative Anatomy of Mitral and Tricuspid Valve: What Can the Interventionlist Learn From the Surgeon",
+  "authors": "Alberto Pozzoli; Michel Zuber; Mark Reisman; Francesco Maisano; Maurizio Taramasso",
+  "publisher": "Frontiers in Cardiovascular Medicine, 5:80",
+  "year": 2018,
+  "doi": "10.3389/fcvm.2018.00080",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6033960/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 9; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6033960.pdf",
+   "sha256": "344d05d8eedb6e0948e9aa5e2b7f4463fbc87de732a607ecd6d4af276e60a720",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "veias-do-coracao",
+  "type": "ARTIGO",
+  "title": "Visualization of coronary venous anatomy by cardiovascular magnetic resonance",
+  "authors": "John F Younger; Sven Plein; Andrew Crean; Stephen G Ball; John P Greenwood",
+  "publisher": "Journal of Cardiovascular Magnetic Resonance, 11(1):26",
+  "year": 2009,
+  "doi": "10.1186/1532-429X-11-26",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2731087/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 2.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC2731087.pdf",
+   "sha256": "82f092ff7e96094a440da0ceca8dc964335187e00e001686ed070099c6f7e2cd",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "exercicio-na-insuficiencia-cardiaca",
+  "type": "ARTIGO",
+  "title": "Exercise-based rehabilitation for heart failure: systematic review and meta-analysis",
+  "authors": "Viral A Sagar; Edward J Davies; Simon Briscoe; Andrew J S Coats; Hasnain M Dalal; Fiona Lough; Karen Rees; Sally Singh; Rod S Taylor",
+  "publisher": "Open Heart, 2(1):e000163",
+  "year": 2015,
+  "doi": "10.1136/openhrt-2014-000163",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4316592/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 11. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4316592.pdf",
+   "sha256": "d554143c3151d810853c1f90db5180f1c1d129946b228be99ef4393005a6febf",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-intercostal",
+  "type": "ARTIGO",
+  "title": "Intercostal Artery Screening with Color Doppler Thoracic Ultrasound in Pleural Procedures: A Potential Yet Underexplored Imaging Modality for Minimizing Iatrogenic Bleeding Risk in Interventional Pulmonology",
+  "authors": "Guido Marchi; Sara Cinquini; Francesco Tannura; Giacomo Guglielmi; Riccardo Gelli; Luca Pantano; Giovanni Cenerini; Valerie Wandael; Beatrice Vivaldi; Natascia Coltelli; Giulia Martinelli; Alessandra Celi; Salvatore Claudio Fanni; Massimiliano Serradori; Marco Gherardi; Luciano Gabbrielli; Francesco Pistelli; Laura Carrozzi",
+  "publisher": "Journal of Clinical Medicine, 14(17):6326",
+  "year": 2025,
+  "doi": "10.3390/jcm14176326",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12429508/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12429508.pdf",
+   "sha256": "4fc9aee58e793854d0e9ae90a4e34b21728ee35f88fbf1434670e4ded2f66a22",
+   "pages": 24,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "retalho-toracodorsal",
+  "type": "ARTIGO",
+  "title": "Individualized design of thoracodorsal artery perforator chimeric flap for customized reconstruction of complex three-dimensional defects in the extremities",
+  "authors": "Liming Qing; Gaojie Luo; Xiaoxiao Li; Panfeng Wu; Juyu Tang",
+  "publisher": "Journal of Orthopaedic Surgery and Research, 18(1):367",
+  "year": 2023,
+  "doi": "10.1186/s13018-023-03852-z",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10190003/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10190003.pdf",
+   "sha256": "42198246626ec9b985a23228d3089bd2bc6febbb4b59d8d6bd42543064a02dc7",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-toracica-interna",
+  "type": "ARTIGO",
+  "title": "Variety of transversus thoracis muscle in relation to the internal thoracic artery: an autopsy study of 120 subjects",
+  "authors": "Lazar Jelev; Stanislav Hristov; Wladimir Ovtscharoff",
+  "publisher": "Journal of Cardiothoracic Surgery, 6(1):11",
+  "year": 2011,
+  "doi": "10.1186/1749-8090-6-11",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3037302/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 2.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC3037302.pdf",
+   "sha256": "777c15ce1accb5a7d5dbe1147df19164d5ba6c95b00dd6f3e5ee3ce51ad80345",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "valva-tricuspide",
+  "type": "ARTIGO",
+  "title": "Transcatheter Tricuspid Valve Therapy: From Anatomy to Intervention",
+  "authors": "Valeria Cammalleri; Myriam Carpenito; Maria Caterina Bono; Simona Mega; Gian Paolo Ussia; Francesco Grigioni",
+  "publisher": "Frontiers in Cardiovascular Medicine, 8:778445",
+  "year": 2021,
+  "doi": "10.3389/fcvm.2021.778445",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8639182/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 15; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8639182.pdf",
+   "sha256": "f0588b4665490084fb5e59de63ebdf10819ab6f3b648930ea2ddf9c6d62071a4",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "veia-axilar",
+  "type": "ARTIGO",
+  "title": "The axillary vein and its tributaries are not in the mirror image of the axillary artery and its branches",
+  "authors": "HyeYeon Lee; JongHo Bang; SooJung Kim; HeeJun Yang",
+  "publisher": "PLOS ONE, 14(1):e0210464",
+  "year": 2019,
+  "doi": "10.1371/journal.pone.0210464",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6328140/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6328140.pdf",
+   "sha256": "6502a66e5e75901e2768ee729c5d12d8d313b14429f3e030b8a4f50d15e0a6c7",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "bifurcacao-da-carotida",
+  "type": "ARTIGO",
+  "title": "Anatomical Considerations on Surgical Anatomy of the Carotid Bifurcation",
+  "authors": "Adamantios Michalinos; Markos Chatzimarkos; Nikolaos Arkadopoulos; Michail Safioleas; Theodore Troupis",
+  "publisher": "Anatomy Research International, 2016:1-8",
+  "year": 2016,
+  "doi": "10.1155/2016/6907472",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800075/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4800075.pdf",
+   "sha256": "f443182792ddf5b85bb41217b9e6a2370ef09ea5fde7c0f86be8de588e586b6d",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
  }
 ]

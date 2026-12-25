@@ -1,0 +1,2471 @@
+[
+ {
+  "conceptId": "vessels--right-atrium",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Alto do coração, do lado direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 7096
+     }
+    ]
+   },
+   "partes": {
+    "text": "Recebe as veias cavas e o seio coronário. Abre no ventrículo direito pela valva tricúspide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 7096
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Recebe o sangue que volta do corpo e passa para o ventrículo direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Artéria coronária direita.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 7096
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-atrium",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Alto do coração, do lado esquerdo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 7097
+     }
+    ]
+   },
+   "partes": {
+    "text": "Recebe as quatro veias pulmonares. Abre no ventrículo esquerdo pela valva mitral.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 7097
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Recebe o sangue com oxigênio que vem dos pulmões.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Artéria circunflexa, ramo da coronária esquerda.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 7097
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-ventricle",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Parte de baixo do coração, à direita e na frente.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 7098
+     }
+    ]
+   },
+   "partes": {
+    "text": "Tem três músculos papilares. Sai dele o tronco pulmonar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 7098
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Bombeia o sangue para os pulmões. A parede é fina, porque a pressão nos pulmões é baixa.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Artérias coronárias direita e esquerda.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 7098
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-ventricle",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "É ele que manda o sangue para os músculos no esforço. Na insuficiência cardíaca, o exercício com supervisão melhora a qualidade de vida e diminui as internações.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "exercicio-na-insuficiencia-cardiaca",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Parte de baixo do coração, à esquerda.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 7101
+     }
+    ]
+   },
+   "partes": {
+    "text": "Tem dois músculos papilares. Sai dele a aorta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 7101
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Bombeia o sangue para o corpo todo. Tem a parede mais grossa.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Ramos da artéria coronária esquerda e da direita.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 7101
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-papillary-muscle-of-right-ventricle",
+  "type": "ORGAO",
+  "group": "Músculos papilares do ventrículo direito",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parede do ventrículo direito, na frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7260
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Contrai junto com o ventrículo e segura a valva, para o sangue não voltar ao átrio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-papillary-muscle-of-right-ventricle",
+  "type": "ORGAO",
+  "group": "Músculos papilares do ventrículo direito",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parede do ventrículo direito, embaixo. É também chamado de papilar posterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7261
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Contrai junto com o ventrículo e segura a valva, para o sangue não voltar ao átrio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--septal-papillary-muscle-of-right-ventricle",
+  "type": "ORGAO",
+  "group": "Músculos papilares do ventrículo direito",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Ventrículo direito, junto ao septo que separa os dois ventrículos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7262
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "valva-tricuspide",
+      "page": 2
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Contrai junto com o ventrículo e segura a valva, para o sangue não voltar ao átrio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-papillary-muscle-of-left-ventricle",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parede de baixo do ventrículo esquerdo. É também chamado de papilar posterior ou posteromedial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7266
+     },
+     {
+      "source": "musculos-papilares",
+      "page": 1
+     },
+     {
+      "source": "musculos-papilares",
+      "page": 2
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Contrai junto com o ventrículo e segura a valva mitral, para o sangue não voltar ao átrio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "musculos-papilares",
+      "page": 2
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Costuma receber sangue de uma artéria só.",
+    "refs": [
+     {
+      "source": "musculos-papilares",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-coronary-leaflet",
+  "type": "ORGAO",
+  "group": "Valva da aorta",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Saída do ventrículo esquerdo. Fica junto ao começo da artéria coronária esquerda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7254
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "funcao": {
+    "text": "A valva da aorta fecha quando o ventrículo relaxa e não deixa o sangue voltar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-coronary-leaflet",
+  "type": "ORGAO",
+  "group": "Valva da aorta",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Saída do ventrículo esquerdo. Fica junto ao começo da artéria coronária direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7253
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "funcao": {
+    "text": "A valva da aorta fecha quando o ventrículo relaxa e não deixa o sangue voltar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--non-coronary-leaflet",
+  "type": "ORGAO",
+  "group": "Valva da aorta",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Saída do ventrículo esquerdo, do lado que não dá origem a nenhuma coronária.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7252
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "funcao": {
+    "text": "A valva da aorta fecha quando o ventrículo relaxa e não deixa o sangue voltar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-semilunar-leaflet-of-pulmonary-valve",
+  "type": "ORGAO",
+  "group": "Valva do tronco pulmonar",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Saída do ventrículo direito. É uma das três válvulas desta valva.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 7246
+     }
+    ]
+   },
+   "funcao": {
+    "text": "A valva fecha quando o ventrículo relaxa e não deixa o sangue voltar do tronco pulmonar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-semilunar-leaflet-of-pulmonary-valve",
+  "type": "ORGAO",
+  "group": "Valva do tronco pulmonar",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Saída do ventrículo direito. É uma das três válvulas desta valva.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 7246
+     }
+    ]
+   },
+   "funcao": {
+    "text": "A valva fecha quando o ventrículo relaxa e não deixa o sangue voltar do tronco pulmonar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-semilunar-leaflet-of-pulmonary-valve",
+  "type": "ORGAO",
+  "group": "Valva do tronco pulmonar",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Saída do ventrículo direito. É uma das três válvulas desta valva.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 7246
+     }
+    ]
+   },
+   "funcao": {
+    "text": "A valva fecha quando o ventrículo relaxa e não deixa o sangue voltar do tronco pulmonar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-leaflet-of-right-atrioventricular-valve",
+  "type": "ORGAO",
+  "group": "Valva atrioventricular direita (tricúspide)",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre o átrio e o ventrículo direitos, presa à parede do ventrículo. É também chamada de válvula posterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7239
+     },
+     {
+      "source": "valvas-mitral-e-tricuspide",
+      "page": 4
+     },
+     {
+      "source": "valva-tricuspide",
+      "page": 2
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Fecha quando o ventrículo contrai e não deixa o sangue voltar ao átrio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--septal-leaflet-of-right-atrioventricular-valve",
+  "type": "ORGAO",
+  "group": "Valva atrioventricular direita (tricúspide)",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre o átrio e o ventrículo direitos, presa ao septo. É a menor das três.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7240
+     },
+     {
+      "source": "valvas-mitral-e-tricuspide",
+      "page": 4
+     },
+     {
+      "source": "valva-tricuspide",
+      "page": 2
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Fecha quando o ventrículo contrai e não deixa o sangue voltar ao átrio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-leaflet-of-left-atrioventricular-valve",
+  "type": "ORGAO",
+  "group": "Valva atrioventricular esquerda (mitral)",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre o átrio e o ventrículo esquerdos, presa à parede do ventrículo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7243
+     },
+     {
+      "source": "valvas-mitral-e-tricuspide",
+      "page": 4
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Fecha quando o ventrículo contrai e não deixa o sangue voltar ao átrio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-coronary-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Depois do infarto, a reabilitação com exercício diminui as mortes por problema no coração e as novas internações.",
+    "refs": [
+     {
+      "source": "reabilitacao-cardiaca",
+      "page": 1
+     }
+    ]
+   },
+   "vem": {
+    "text": "Parte ascendente da aorta, logo acima da valva.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 50040
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Interventricular anterior e circunflexa.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 50040
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lado esquerdo do coração e septo entre os ventrículos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 50040
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-coronary-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Depois do infarto, a reabilitação com exercício diminui as mortes por problema no coração e as novas internações.",
+    "refs": [
+     {
+      "source": "reabilitacao-cardiaca",
+      "page": 1
+     }
+    ]
+   },
+   "vem": {
+    "text": "Parte ascendente da aorta, logo acima da valva.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 50039
+     }
+    ]
+   },
+   "passa": {
+    "text": "No sulco entre o átrio e o ventrículo direitos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Marginal direita e interventricular posterior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Átrio direito, parte dos dois ventrículos e o sistema que dá o ritmo do coração.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 50039
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-interventricular-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria coronária esquerda.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 3862
+     }
+    ]
+   },
+   "passa": {
+    "text": "No sulco entre os dois ventrículos, na frente do coração.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 3862
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Ramos septais e diagonais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 3862
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Frente dos dois ventrículos e do septo entre eles.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 3862
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--circumflex-artery-of-heart",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria coronária esquerda.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 3895
+     }
+    ]
+   },
+   "passa": {
+    "text": "No sulco entre o átrio e o ventrículo esquerdos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Átrio e ventrículo esquerdos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 3895
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--septal-branches-of-anterior-interventricular-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria interventricular anterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 3862
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Frente do septo entre os dois ventrículos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 3862
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-inferolateral-branch-of-right-coronary-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria coronária direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76994
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Parede de baixo do ventrículo esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76994
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--coronary-sinus",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Atrás do coração, no sulco entre os átrios e os ventrículos. Abre no átrio direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 4706
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Veias cardíacas magna, média e parva.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 4706
+     }
+    ]
+   },
+   "drena": {
+    "text": "A maior parte do sangue do próprio coração.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 4706
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--great-cardiac-vein",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Sobe na frente do coração, junto da artéria interventricular anterior, e termina no seio coronário.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 4707
+     }
+    ]
+   },
+   "drena": {
+    "text": "Frente dos dois ventrículos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4707
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--middle-cardiac-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Atrás do coração, junto da artéria interventricular posterior. Termina no seio coronário.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 4713
+     }
+    ]
+   },
+   "drena": {
+    "text": "Face de baixo dos dois ventrículos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4713
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--veia-inferior-do-ventriculo-esquerdo",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina no seio coronário.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4712
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   },
+   "drena": {
+    "text": "Parede do ventrículo esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4712
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "veias-do-coracao",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--ascending-aorta",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Ventrículo esquerdo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3736
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sobe uns 5 cm, até o ângulo do esterno, e vira o arco da aorta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3736
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Artérias coronárias direita e esquerda.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3736
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Coração.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--aortic-arch",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Parte ascendente da aorta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3768
+     }
+    ]
+   },
+   "passa": {
+    "text": "Curva para a esquerda e termina entre a quarta e a quinta vértebras torácicas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Tronco braquiocefálico, carótida comum esquerda e subclávia esquerda.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Cabeça, pescoço e braços.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--thoracic-aorta",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Arco da aorta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce ao lado da coluna, à esquerda, de T5 até passar pelo diafragma, em T12.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3786
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Intercostais posteriores, frênicas superiores, bronquiais e esofágicas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 3786
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Parede do tórax, esôfago, brônquios e face de cima do diafragma.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-common-carotid-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Rasgo na parede da artéria (dissecção) pode começar com dor nova no pescoço ou na cabeça e levar a um AVC.",
+    "refs": [
+     {
+      "source": "disseccao-no-pescoco",
+      "page": 1
+     },
+     {
+      "source": "disseccao-no-pescoco",
+      "page": 2
+     }
+    ]
+   },
+   "vem": {
+    "text": "Arco da aorta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sobe pelo pescoço e se divide na altura de C4 e da cartilagem tireóidea.",
+    "refs": [
+     {
+      "source": "bifurcacao-da-carotida",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Carótidas interna e externa esquerdas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4058
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lado esquerdo da cabeça e do pescoço.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-common-carotid-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Rasgo na parede da artéria (dissecção) pode começar com dor nova no pescoço ou na cabeça e levar a um AVC.",
+    "refs": [
+     {
+      "source": "disseccao-no-pescoco",
+      "page": 1
+     },
+     {
+      "source": "disseccao-no-pescoco",
+      "page": 2
+     }
+    ]
+   },
+   "vem": {
+    "text": "Tronco braquiocefálico.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3941
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sobe pelo pescoço e se divide na altura de C4 e da cartilagem tireóidea.",
+    "refs": [
+     {
+      "source": "bifurcacao-da-carotida",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Carótidas interna e externa direitas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3941
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lado direito da cabeça e do pescoço.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-subclavian-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Pode ser apertada na saída do tórax, entre os escalenos ou entre a clavícula e a primeira costela. O braço dói e fica pálido, e o pulso enfraquece com o movimento amplo do braço.",
+    "refs": [
+     {
+      "source": "desfiladeiro-toracico",
+      "page": 1
+     },
+     {
+      "source": "desfiladeiro-toracico",
+      "page": 2
+     }
+    ]
+   },
+   "vem": {
+    "text": "Arco da aorta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Segue sob a clavícula e vira artéria axilar ao entrar na axila.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Vertebral, torácica interna, troncos tireocervical e costocervical.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3960
+     },
+     {
+      "source": "fma",
+      "page": 3990
+     },
+     {
+      "source": "fma",
+      "page": 10636
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Braço, ombro, parede do tórax, pescoço e parte do cérebro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-subclavian-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Pode ser apertada na saída do tórax, entre os escalenos ou entre a clavícula e a primeira costela. O braço dói e fica pálido, e o pulso enfraquece com o movimento amplo do braço.",
+    "refs": [
+     {
+      "source": "desfiladeiro-toracico",
+      "page": 1
+     },
+     {
+      "source": "desfiladeiro-toracico",
+      "page": 2
+     }
+    ]
+   },
+   "vem": {
+    "text": "Tronco braquiocefálico.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3953
+     }
+    ]
+   },
+   "passa": {
+    "text": "Segue sob a clavícula e vira artéria axilar ao entrar na axila.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Vertebral, torácica interna, troncos tireocervical e costocervical.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3960
+     },
+     {
+      "source": "fma",
+      "page": 3990
+     },
+     {
+      "source": "fma",
+      "page": 10636
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Braço, ombro, parede do tórax, pescoço e parte do cérebro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--thyrocervical-trunk",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria subclávia, ao lado do escaleno anterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 3990
+     },
+     {
+      "source": "tronco-tireocervical",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Tireóidea inferior, supraescapular, cervical ascendente e cervical transversa.",
+    "refs": [
+     {
+      "source": "tronco-tireocervical",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 3990
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Tireoide, pescoço e parte de cima das costas e do ombro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-thyroid-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Tronco tireocervical.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10662
+     },
+     {
+      "source": "tronco-tireocervical",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Laríngea inferior e ramos para a traqueia, o esôfago e a faringe.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10662
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Tireoide e paratireoides.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10662
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--transverse-cervical-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Tronco tireocervical.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10664
+     },
+     {
+      "source": "tronco-tireocervical",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Cervical superficial e dorsal da escápula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10664
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--costocervical-trunk",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Face de trás da artéria subclávia.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10636
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Cervical profunda e intercostal suprema.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10636
+     },
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Os dois primeiros espaços entre as costelas e o fundo da nuca.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10636
+     },
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--deep-cervical-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Tronco costocervical.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10659
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Ramos para os músculos e para a medula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10659
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--supreme-intercostal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Tronco costocervical.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76998
+     },
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Primeira e segunda artérias intercostais posteriores.",
+    "refs": [
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--internal-thoracic-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "É muito usada como enxerto na cirurgia de ponte no coração. Depois da cirurgia, exercício de braço, dentro do conforto, pode diminuir a dor no esterno.",
+    "refs": [
+     {
+      "source": "arteria-toracica-interna",
+      "page": 1
+     },
+     {
+      "source": "cuidado-com-o-esterno",
+      "page": 1
+     },
+     {
+      "source": "cuidado-com-o-esterno",
+      "page": 6
+     }
+    ]
+   },
+   "vem": {
+    "text": "Artéria subclávia.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3960
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce por dentro da parede da frente do tórax, atrás das cartilagens das costelas.",
+    "refs": [
+     {
+      "source": "arteria-toracica-interna",
+      "page": 1
+     },
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Intercostais anteriores e musculofrênica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 3960
+     },
+     {
+      "source": "fma",
+      "page": 10645
+     },
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Frente da parede do tórax, pericárdio e timo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--musculophrenic-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria torácica interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10645
+     },
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Sétima à nona intercostais anteriores.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10645
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-intercostal-arteries",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "As duas primeiras vêm da intercostal suprema. As outras vêm da parte torácica da aorta.",
+    "refs": [
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Na borda de baixo da costela, entre a veia e o nervo.",
+    "refs": [
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Músculos entre as costelas e das costas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--first-posterior-intercostal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria intercostal suprema.",
+    "refs": [
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     }
+    ]
+   },
+   "passa": {
+    "text": "Primeiro espaço entre as costelas.",
+    "refs": [
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 66241
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Músculos entre as costelas.",
+    "refs": [
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--second-posterior-intercostal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria intercostal suprema.",
+    "refs": [
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     }
+    ]
+   },
+   "passa": {
+    "text": "Segundo espaço entre as costelas.",
+    "refs": [
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 3994
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Músculos entre as costelas.",
+    "refs": [
+     {
+      "source": "arteria-intercostal",
+      "page": 3
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-phrenic-arteries",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Parte torácica da aorta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3786
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Face de cima do diafragma.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lateral-thoracic-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria axilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22674
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Ramos para o serrátil anterior, os peitorais, a mama e os linfonodos da axila.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22674
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--thoraco-acromial-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria axilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22671
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Acromial, clavicular, deltóideo e peitoral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22671
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--pectoral-branches-of-thoraco-acromial-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria toracoacromial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22671
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Região peitoral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71530
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--thoracodorsal-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Leva sangue ao latíssimo do dorso. Esse músculo pode ser retirado com ela para cobrir feridas grandes em outra parte do corpo.",
+    "refs": [
+     {
+      "source": "retalho-toracodorsal",
+      "page": 2
+     },
+     {
+      "source": "retalho-toracodorsal",
+      "page": 3
+     }
+    ]
+   },
+   "vem": {
+    "text": "Artéria subescapular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 66320
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Latíssimo do dorso e serrátil anterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 66320
+     },
+     {
+      "source": "retalho-toracodorsal",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-vena-cava",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Desce do encontro das duas veias braquiocefálicas até o átrio direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4720
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Veias braquiocefálicas e ázigo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4720
+     }
+    ]
+   },
+   "drena": {
+    "text": "Cabeça, pescoço, braços e tórax.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--accessory-hemi-azygos-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Lado esquerdo da coluna, no tórax. Termina na veia ázigo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 5011
+     },
+     {
+      "source": "veia-azigo",
+      "page": 2
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Quarta à sétima intercostais posteriores esquerdas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 5011
+     }
+    ]
+   },
+   "drena": {
+    "text": "Parede do tórax, do lado esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 5011
+     },
+     {
+      "source": "veia-azigo",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--internal-thoracic-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Acompanham a artéria torácica interna e terminam na veia braquiocefálica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4729
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Intercostais anteriores, musculofrênicas e epigástricas superiores.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4729
+     }
+    ]
+   },
+   "drena": {
+    "text": "Frente da parede do tórax e mama.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4729
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--musculophrenic-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Terminam na veia torácica interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4732
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Sétima à nona intercostais anteriores.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4732
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lateral-thoracic-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia axilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71210
+     },
+     {
+      "source": "veia-axilar",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--subscapular-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia axilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 23113
+     },
+     {
+      "source": "veia-axilar",
+      "page": 9
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Circunflexa da escápula e toracodorsal.",
+    "refs": [
+     {
+      "source": "veia-axilar",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-superior-intercostal-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia braquiocefálica esquerda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4797
+     },
+     {
+      "source": "veia-azigo",
+      "page": 3
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Segunda à quarta intercostais posteriores esquerdas.",
+    "refs": [
+     {
+      "source": "veia-azigo",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 4797
+     }
+    ]
+   },
+   "drena": {
+    "text": "Alto da parede do tórax, do lado esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4797
+     },
+     {
+      "source": "veia-azigo",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-superior-intercostal-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia ázigo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4877
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Segunda à quarta intercostais posteriores direitas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4877
+     }
+    ]
+   },
+   "drena": {
+    "text": "Alto da parede do tórax, do lado direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4877
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-subcostal-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Abaixo da última costela. Termina na veia hemiázigo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4951
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-subcostal-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Abaixo da última costela. Junta-se à lombar ascendente direita e forma a veia ázigo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4844
+     },
+     {
+      "source": "veia-azigo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-superior-phrenic-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia ázigo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 78121
+     }
+    ]
+   },
+   "drena": {
+    "text": "Diafragma.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 78121
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--hepatic-veins",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Terminam na veia cava inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14337
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "drena": {
+    "text": "Fígado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14337
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--vertebral-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Desce pelos forames transversários das vértebras do pescoço, junto da artéria vertebral. Termina na veia braquiocefálica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4727
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "drena": {
+    "text": "Vértebras do pescoço e parte de trás da cabeça.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ }
+]
