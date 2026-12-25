@@ -1242,7 +1242,7 @@
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9556688/",
   "rights": "LICENCA_ABERTA",
   "license": "CC BY 4.0",
-  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa.",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
   "file": {
    "name": "PMC9556688.pdf",
    "sha256": "147277886c57c918f5f6647046115bc5515678c82a863fcd632736945120c194",
@@ -1261,7 +1261,7 @@
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545616/",
   "rights": "LICENCA_ABERTA",
   "license": "CC BY 4.0",
-  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa.",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
   "file": {
    "name": "PMC10545616.pdf",
    "sha256": "93deb64d7e7c3818c55eb22a1bb17e1ca19297ba70b0966e26b0134e02b8b8ab",
@@ -1299,7 +1299,7 @@
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5902095/",
   "rights": "LICENCA_ABERTA",
   "license": "CC BY 3.0",
-  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa.",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
   "file": {
    "name": "PMC5902095.pdf",
    "sha256": "188af1090bd0f47635e8f2b090b4ce5a5e4d176635e9f7b14cd9f3b68f4fa1fb",
@@ -1337,7 +1337,7 @@
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7739249/",
   "rights": "LICENCA_ABERTA",
   "license": "CC BY 4.0",
-  "note": "Licença escrita na p. 19. A página citada é a do PDF, igual à impressa.",
+  "note": "Licença escrita na p. 19. A página citada é a do PDF.",
   "file": {
    "name": "PMC7739249.pdf",
    "sha256": "315dce23364d7318ba08c269da82a4bf8ca758c6c22e2974d64fa65fdeaf200d",
@@ -1356,7 +1356,7 @@
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5002459/",
   "rights": "LICENCA_ABERTA",
   "license": "CC BY 4.0",
-  "note": "Licença escrita na p. 1 (Creative Commons Attribution License); a versão está no registro do DOI. A página citada é a do PDF.",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
   "file": {
    "name": "PMC5002459.pdf",
    "sha256": "d4a94525f423abbf741883fbf44ad98da9249037f623ad1759a32cd2a33cdb20",
@@ -1375,7 +1375,7 @@
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10684459/",
   "rights": "LICENCA_ABERTA",
   "license": "CC BY 4.0",
-  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa.",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
   "file": {
    "name": "PMC10684459.pdf",
    "sha256": "8a66f91cf5a06ddf842cdfc8fc47cd9f89b2ae754436a35b6025503681c836b0",
@@ -1394,7 +1394,7 @@
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5322453/",
   "rights": "LICENCA_ABERTA",
   "license": "CC BY 4.0",
-  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
   "file": {
    "name": "PMC5322453.pdf",
    "sha256": "f30baa529b1954d87b79cf14a9405cdc6e0a167a2bc1f9beb5076708ed509af5",
@@ -1413,7 +1413,7 @@
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10378667/",
   "rights": "LICENCA_ABERTA",
   "license": "CC BY 4.0",
-  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
   "file": {
    "name": "PMC10378667.pdf",
    "sha256": "f944067628560e100f10dafc0a64907c47647484c75bbfcbcdae7f4101f454c5",
@@ -1451,7 +1451,7 @@
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5832061/",
   "rights": "LICENCA_ABERTA",
   "license": "CC BY 4.0",
-  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
   "file": {
    "name": "PMC5832061.pdf",
    "sha256": "27934d7d84004aedffc5d705cb01d51fcf76448de64669f5ae6c076c5041df69",
@@ -1470,7 +1470,7 @@
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3997858/",
   "rights": "LICENCA_ABERTA",
   "license": "CC BY 3.0",
-  "note": "Licença escrita na p. 1 (Creative Commons Attribution License); a versão 3.0 está no registro do DOI. A página citada é a do PDF.",
+  "note": "Licença escrita na p. 1; a versão 3.0 está no registro do DOI. A página citada é a do PDF.",
   "file": {
    "name": "PMC3997858.pdf",
    "sha256": "d51b69a784792e1470ac8cea3e3a93ad8a10b332414a6828b32c5f220035e366",
@@ -1494,6 +1494,177 @@
    "name": "PMC3497942.pdf",
    "sha256": "07346e0c5c013b55fd30ffe27459fb1af9e4838d5e80f80815aa772676d13191",
    "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "pares-cranianos",
+  "type": "ARTIGO",
+  "title": "Imaging of cranial nerves: a pictorial overview",
+  "authors": "Nicola Romano; Margherita Federici; Antonio Castaldi",
+  "publisher": "Insights into Imaging, 10(1):33",
+  "year": 2019,
+  "doi": "10.1186/s13244-019-0719-5",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6420596/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6420596.pdf",
+   "sha256": "43650eadd4ffd8eacc9a5baa7871458fc478c678bdcfbf13a06ea9a7c55ce7e8",
+   "pages": 21,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "nervo-trigemeo",
+  "type": "ARTIGO",
+  "title": "The fifth cranial nerve in headaches",
+  "authors": "J. C. A. Edvinsson; A. Viganò; A. Alekseeva; E. Alieva; R. Arruda; C. De Luca; N. D’Ettore; I. Frattale; M. Kurnukhina; N. Macerola; E. Malenkova; M. Maiorova; A. Novikova; P. Řehulka; V. Rapaccini; O. Roshchina; G. Vanderschueren; L. Zvaune; A. P. Andreou; K. A. Haanes; ",
+  "publisher": "The Journal of Headache and Pain, 21(1):65",
+  "year": 2020,
+  "doi": "10.1186/s10194-020-01134-1",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7275328/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7275328.pdf",
+   "sha256": "34e460068918e66ad32edbf2f10f4da34a16d3cf5992eeffc445d4aa2115a86b",
+   "pages": 17,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "mielina-da-medula",
+  "type": "ARTIGO",
+  "title": "Axon and Myelin Morphology in Animal and Human Spinal Cord",
+  "authors": "Ariane Saliani; Blanche Perraud; Tanguy Duval; Nikola Stikov; Serge Rossignol; Julien Cohen-Adad",
+  "publisher": "Frontiers in Neuroanatomy, 11:129",
+  "year": 2017,
+  "doi": "10.3389/fnana.2017.00129",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5743665/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 19, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5743665.pdf",
+   "sha256": "585d631a30698a6f6d965fca744ab8434bf0311e25c4514266ad38b7b92f3d9f",
+   "pages": 19,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "caminhos-da-dor",
+  "type": "ARTIGO",
+  "title": "Neuroanatomy and Neuropsychology of Pain",
+  "authors": "Shehzad Khalid; R. Shane Tubbs",
+  "publisher": "Cureus",
+  "year": 2017,
+  "doi": "10.7759/cureus.1754",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5718877/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5718877.pdf",
+   "sha256": "1da7a0bd0bf3a8406fd22406ac53d4a07a7d37421bd0b8f92a4140742d7e8517",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "espasticidade",
+  "type": "ARTIGO",
+  "title": "Pathophysiology of Spasticity: Implications for Neurorehabilitation",
+  "authors": "Carlo Trompetto; Lucio Marinelli; Laura Mori; Elisa Pelosin; Antonio Currà; Luigi Molfetta; Giovanni Abbruzzese",
+  "publisher": "BioMed Research International, 2014:1-8",
+  "year": 2014,
+  "doi": "10.1155/2014/354906",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4229996/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1; a versão 3.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4229996.pdf",
+   "sha256": "8128ba86a70215072887a3900eaa43a749e886af60bd1efa705b9a23eb7b8389",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "andar-apos-lesao-da-medula",
+  "type": "ARTIGO",
+  "title": "Who is going to walk? A review of the factors influencing walking recovery after spinal cord injury",
+  "authors": "Giorgio Scivoletto; Federica Tamburella; Letizia Laurenza; Monica Torre; Marco Molinari",
+  "publisher": "Frontiers in Human Neuroscience, 8",
+  "year": 2014,
+  "doi": "10.3389/fnhum.2014.00141",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3952432/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 11, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC3952432.pdf",
+   "sha256": "a064df8240b2c6b88daa5f603eda78e4b1d0d4fdbb6dd764fd9e3123277cf70b",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "cauda-equina",
+  "type": "ARTIGO",
+  "title": "Cauda equina syndrome—a practical guide to definition and classification",
+  "authors": "Chris Lavy; Paul Marks; Katerina Dangas; Nicholas Todd",
+  "publisher": "International Orthopaedics, 46(2):165-169",
+  "year": 2021,
+  "doi": "10.1007/s00264-021-05273-1",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8782783/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 5. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8782783.pdf",
+   "sha256": "259145f6a59682a7e636980e3704bcbd7502dfdae803bc50c975517b5b455695",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "medula-no-esporte",
+  "type": "ARTIGO",
+  "title": "Changes in White Matter of the Cervical Spinal Cord after a Single Season of Collegiate Football",
+  "authors": "Brian Johnson; Alexa E. Walter; James R. Wilkes; Linda Papa; Semyon M. Slobounov",
+  "publisher": "Neurotrauma Reports, 2(1):neur.2020.0035",
+  "year": 2021,
+  "doi": "10.1089/neur.2020.0035",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8240824/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8240824.pdf",
+   "sha256": "3a956a19b88dae3294237fbe073faaa77a9f4c9cd39fa3225b90730d0de1d47d",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "bloqueio-do-mandibular",
+  "type": "ARTIGO",
+  "title": "Ultrasound-Guided Mandibular Nerve Block in the Infratemporal Fossa for Awake Craniotomy: A Cadaveric Feasibility Study",
+  "authors": "Miguel Mayol Del Valle; Natasha Frontera; Adriana Vazquez-Medina; Eric J Perez-Perez; Giovanny E Perez; Esteban R Rivera; Alejandro E Cedeño-Morán; Francisco Del Valle; Diego Troche; Gloria Carrasquillo-Rosa; Ashlie Maldonado-Pérez; Nivia Perez; Elird Bojaxhi",
+  "publisher": "Cureus",
+  "year": 2026,
+  "doi": "10.7759/cureus.112047",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13432998/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13432998.pdf",
+   "sha256": "c4d7dc33179d56297668ed6efe1fb3cf5ed6278240ae5dd36b60bf6d76d12ba3",
+   "pages": 11,
    "pagesWithoutText": 0
   }
  }

@@ -1,4 +1,8 @@
 {
+ "medula-e-pares-cranianos.json": {
+  "date": "2026-12-25",
+  "sha256": "a0cf20aa4089fb76b06e492e85ccb61f33afc3874e2593a692dbc35908a85802"
+ },
  "nervos-do-braco.json": {
   "date": "2026-12-25",
   "sha256": "eb465e45d17af76c2dc2fcce62a4f49c5e918274e8ebe89d2ba1bb641e1dfe59"

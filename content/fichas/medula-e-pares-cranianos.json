@@ -1,0 +1,2855 @@
+[
+ {
+  "conceptId": "nerves--olfactory-nerve-i",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Células do olfato, no alto da cavidade nasal.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 46787
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "passa": {
+    "text": "Atravessa a lâmina cribriforme do osso etmoide e chega ao bulbo olfatório.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 46787
+     }
+    ]
+   },
+   "sente": {
+    "text": "O cheiro.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Pancada forte na cabeça pode romper o nervo e tirar o olfato.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 17
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--optic-nerve-ii",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Retina, atrás do olho.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 50863
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai da órbita pelo canal óptico e encontra o do outro lado no quiasma óptico.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 50863
+     }
+    ]
+   },
+   "sente": {
+    "text": "A visão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--optic-chiasm",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Um tumor da hipófise pode apertar o quiasma.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "sai": {
+    "text": "Encontro dos dois nervos ópticos.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 62045
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "passa": {
+    "text": "Ali cruzam só as fibras da metade da retina que fica do lado do nariz. As outras seguem do mesmo lado.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--optic-tract",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Quiasma óptico.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 62046
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "passa": {
+    "text": "Contorna o mesencéfalo e termina no corpo geniculado lateral, no tálamo.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 62046
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "sente": {
+    "text": "Leva a metade do campo de visão do lado oposto.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--oculomotor-nerve-iii",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Mesencéfalo.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 50864
+     }
+    ]
+   },
+   "passa": {
+    "text": "Entra na órbita pela fissura orbital superior.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     }
+    ]
+   },
+   "move": {
+    "text": "Quatro dos seis músculos que movem o olho, o levantador da pálpebra superior e o esfíncter da pupila.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--trochlear-nerve-iv",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Parte de trás do tronco encefálico. É o único par que sai por trás.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     }
+    ]
+   },
+   "passa": {
+    "text": "Contorna o tronco encefálico e entra na órbita pela fissura orbital superior.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     }
+    ]
+   },
+   "move": {
+    "text": "Oblíquo superior do olho.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 50865
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--abducens-nerve-vi",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Ponte, no limite com o bulbo.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 4
+     }
+    ]
+   },
+   "passa": {
+    "text": "Atravessa o seio cavernoso e entra na órbita pela fissura orbital superior.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 4
+     }
+    ]
+   },
+   "move": {
+    "text": "Reto lateral, que vira o olho para fora.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 4
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 50867
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--trigeminal-nerve-v",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Leva a sensibilidade da face e a força da mordida.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     }
+    ]
+   },
+   "sai": {
+    "text": "Lado da ponte, por uma raiz sensitiva e uma raiz motora.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "passa": {
+    "text": "Forma o gânglio trigeminal e se divide em três ramos: oftálmico, maxilar e mandibular.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 50866
+     }
+    ]
+   },
+   "move": {
+    "text": "Os músculos da mastigação.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 216
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 217
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele da face, a boca, os dentes, o nariz e a frente do couro cabeludo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     }
+    ]
+   },
+   "lesao": {
+    "text": "A neuralgia do trigêmeo dá choques curtos e fortes de um lado do rosto. Um estímulo leve basta para disparar.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--motor-root-of-trigeminal-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Lado da ponte.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     }
+    ]
+   },
+   "passa": {
+    "text": "Segue com o ramo mandibular.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     }
+    ]
+   },
+   "move": {
+    "text": "Masseter, temporal, pterigoideos, milo-hióideo e o ventre anterior do digástrico.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--sensory-root-of-trigeminal-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Gânglio trigeminal, onde chegam os três ramos.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "passa": {
+    "text": "Entra pelo lado da ponte.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "sente": {
+    "text": "A face, a boca e a frente do couro cabeludo.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--ophthalmic-nerve",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Nervo trigêmeo. É o primeiro ramo.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 52621
+     }
+    ]
+   },
+   "passa": {
+    "text": "Passa pelo seio cavernoso e entra na órbita pela fissura orbital superior.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 4
+     }
+    ]
+   },
+   "sente": {
+    "text": "A testa, a frente do couro cabeludo, a pálpebra de cima e o olho.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Some o reflexo de piscar quando algo toca a córnea.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--maxillary-nerve",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Nervo trigêmeo. É o segundo ramo.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 52724
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai do crânio pelo forame redondo e chega à face pelo forame infraorbital.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 4
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pálpebra de baixo, o lado do nariz, a bochecha, o lábio de cima, os dentes de cima e o palato.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--meningeal-branch-of-maxillary-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo maxilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 52728
+     },
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     }
+    ]
+   },
+   "sente": {
+    "text": "A dura-máter na parte do meio da base do crânio.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-division-of-mandibular-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo mandibular, depois do forame oval.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     },
+     {
+      "source": "bloqueio-do-mandibular",
+      "page": 7
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 4
+     }
+    ]
+   },
+   "move": {
+    "text": "Músculos da mastigação: masseter, temporal e pterigoideo lateral.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     },
+     {
+      "source": "bloqueio-do-mandibular",
+      "page": 7
+     }
+    ]
+   },
+   "sente": {
+    "text": "A bochecha, pelo nervo bucal.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-division-of-mandibular-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo mandibular, depois do forame oval.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     },
+     {
+      "source": "bloqueio-do-mandibular",
+      "page": 7
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 4
+     }
+    ]
+   },
+   "passa": {
+    "text": "Dá três nervos: auriculotemporal, lingual e alveolar inferior.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     }
+    ]
+   },
+   "sente": {
+    "text": "A língua, os dentes de baixo e a gengiva de baixo.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     },
+     {
+      "source": "bloqueio-do-mandibular",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--buccal-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Divisão anterior do nervo mandibular.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 53066
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele e o lado de dentro da bochecha.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 53066
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lingual-nerve",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Divisão posterior do nervo mandibular.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     },
+     {
+      "source": "bloqueio-do-mandibular",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 53218
+     }
+    ]
+   },
+   "sente": {
+    "text": "Os dois terços da frente da língua.",
+    "refs": [
+     {
+      "source": "bloqueio-do-mandibular",
+      "page": 7
+     },
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--inferior-alveolar-nerve",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Divisão posterior do nervo mandibular.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     },
+     {
+      "source": "bloqueio-do-mandibular",
+      "page": 7
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 4
+     }
+    ]
+   },
+   "move": {
+    "text": "Milo-hióideo e o ventre anterior do digástrico, por um ramo próprio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 53243
+     },
+     {
+      "source": "fma",
+      "page": 53247
+     },
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     }
+    ]
+   },
+   "sente": {
+    "text": "Os dentes de baixo, a gengiva e, pelo nervo mentual, o queixo e o lábio de baixo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 53243
+     },
+     {
+      "source": "fma",
+      "page": 53250
+     },
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--mental-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo alveolar inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 53250
+     }
+    ]
+   },
+   "sente": {
+    "text": "O queixo, o lábio de baixo e a gengiva da frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 53250
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--nerve-to-mylohyoid-muscle",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo alveolar inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 53247
+     }
+    ]
+   },
+   "move": {
+    "text": "Milo-hióideo e o ventre anterior do digástrico.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 53247
+     },
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--facial-nerve-vii",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "É o nervo da mímica. A paralisia de Bell é a paralisia de face mais comum e costuma ter boa recuperação.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 15
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "sai": {
+    "text": "Entre a ponte e o bulbo.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 4
+     }
+    ]
+   },
+   "passa": {
+    "text": "Entra no osso temporal, percorre o canal facial e sai pelo forame estilomastóideo. Depois se espalha pela face, através da parótida.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 4
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 5
+     }
+    ]
+   },
+   "move": {
+    "text": "Os músculos da face, o ventre posterior do digástrico e o estapédio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 50868
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 3
+     }
+    ]
+   },
+   "sente": {
+    "text": "O gosto nos dois terços da frente da língua.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 5
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Metade do rosto fica parada. Também podem mudar o gosto, a saliva e a lágrima.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 15
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--chorda-tympani",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo facial, dentro do osso temporal.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 53228
+     }
+    ]
+   },
+   "sente": {
+    "text": "O gosto nos dois terços da frente da língua.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 53228
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--vestibulocochlear-nerve-viii",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Cuida da audição e do equilíbrio. Tontura forte que começa de repente, sem perda de audição, pode ser neurite vestibular.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 15
+     }
+    ]
+   },
+   "sai": {
+    "text": "Orelha interna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 5
+     }
+    ]
+   },
+   "passa": {
+    "text": "Atravessa o meato acústico interno, junto com o nervo facial, e entra no tronco encefálico.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 5
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 7
+     }
+    ]
+   },
+   "sente": {
+    "text": "O som, pelo nervo coclear, e o equilíbrio, pelo nervo vestibular.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 5
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 50869
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--cochlear-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Cóclea.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 5
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 53431
+     }
+    ]
+   },
+   "passa": {
+    "text": "Segue com o nervo vestibular até o tronco encefálico.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 5
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 53431
+     }
+    ]
+   },
+   "sente": {
+    "text": "O som.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 5
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--vestibular-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "A inflamação dele causa tontura forte, com náusea e vômito, sem perder a audição.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 15
+     }
+    ]
+   },
+   "sai": {
+    "text": "Vestíbulo e canais semicirculares da orelha interna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 53401
+     }
+    ]
+   },
+   "passa": {
+    "text": "Segue com o nervo coclear até o tronco encefálico e o cerebelo.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 5
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "sente": {
+    "text": "A posição e o movimento da cabeça.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--glossopharyngeal-nerve-ix",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Lado do bulbo.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 7
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai do crânio pelo forame jugular e chega à garganta e à língua.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 7
+     }
+    ]
+   },
+   "move": {
+    "text": "Estilofaríngeo.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 50870
+     }
+    ]
+   },
+   "sente": {
+    "text": "O terço de trás da língua, com o gosto, a garganta e a orelha média.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--vagus-nerve-x",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Move a garganta e a laringe. Lesão dele atrapalha engolir e falar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 3
+     }
+    ]
+   },
+   "sai": {
+    "text": "Lado do bulbo.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 7
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai do crânio pelo forame jugular, desce junto da artéria carótida, atravessa o tórax e entra no abdome com o esôfago.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 7
+     }
+    ]
+   },
+   "move": {
+    "text": "Músculos da faringe e da laringe. Também regula o coração, os pulmões e a digestão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "sente": {
+    "text": "Órgãos do tórax e do abdome. Participa do reflexo do vômito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--accessory-nerve-xi",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Pode ser lesado em biópsia ou cirurgia no pescoço. A escápula fica alada, com o trapézio fraco.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 2
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 224
+     }
+    ]
+   },
+   "sai": {
+    "text": "Medula, nos primeiros segmentos do pescoço.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 8
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 2
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sobe pelo forame magno, sai do crânio pelo forame jugular e desce pelo lado do pescoço.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 8
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 2
+     }
+    ]
+   },
+   "move": {
+    "text": "Esternocleidomastóideo e trapézio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 6720
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 10
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 2
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 214
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Fraqueza do trapézio e escápula alada, que se afasta para o lado. Na lesão do torácico longo ela vai para o meio.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 2
+     },
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--hypoglossal-nerve-xii",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Peça para pôr a língua para fora: ela desvia para o lado da lesão. A fala e a deglutição podem piorar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "sai": {
+    "text": "Frente do bulbo.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 10
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai do crânio pelo canal do hipoglosso e passa por baixo do digástrico até a língua.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 10
+     }
+    ]
+   },
+   "move": {
+    "text": "Quase todos os músculos da língua. O palatoglosso é do vago.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "pares-cranianos",
+      "page": 10
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Com um lado fraco, a língua aponta para o lado lesado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-root-of-spinal-nerve",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Corno anterior da medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 5979
+     }
+    ]
+   },
+   "passa": {
+    "text": "Junta-se à raiz posterior e forma o nervo espinal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 5979
+     }
+    ]
+   },
+   "move": {
+    "text": "Leva o comando até o músculo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-root-of-spinal-nerve",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Gânglio espinal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 5888
+     }
+    ]
+   },
+   "passa": {
+    "text": "Entra na medula pelo corno posterior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "caminhos-da-dor",
+      "page": 3
+     }
+    ]
+   },
+   "sente": {
+    "text": "Traz a sensibilidade da pele, dos músculos e dos órgãos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--spinal-ganglion",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "É um engrossamento da raiz posterior, com o corpo dos neurônios da sensibilidade.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 5888
+     }
+    ]
+   },
+   "passa": {
+    "text": "Fica na raiz posterior, ao lado da medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 5888
+     }
+    ]
+   },
+   "sente": {
+    "text": "Tato, dor, temperatura e posição do corpo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "caminhos-da-dor",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--cauda-equina",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Sinal de alerta: dormência na região da sela, dificuldade para urinar ou evacuar e fraqueza nas pernas pedem atendimento urgente.",
+    "refs": [
+     {
+      "source": "cauda-equina",
+      "page": 1
+     },
+     {
+      "source": "cauda-equina",
+      "page": 2
+     }
+    ]
+   },
+   "sai": {
+    "text": "Raízes que saem do fim da medula, perto de L2.",
+    "refs": [
+     {
+      "source": "cauda-equina",
+      "page": 2
+     }
+    ]
+   },
+   "passa": {
+    "text": "Descem dentro do canal vertebral, abaixo do fim da medula.",
+    "refs": [
+     {
+      "source": "cauda-equina",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "move": {
+    "text": "Os músculos das pernas e os esfíncteres.",
+    "refs": [
+     {
+      "source": "cauda-equina",
+      "page": 2
+     }
+    ]
+   },
+   "sente": {
+    "text": "As pernas e a região da sela.",
+    "refs": [
+     {
+      "source": "cauda-equina",
+      "page": 2
+     }
+    ]
+   },
+   "lesao": {
+    "text": "A causa mais comum é uma hérnia de disco lombar grande. Se a cirurgia demora, podem ficar sequelas na bexiga, no intestino e na função sexual.",
+    "refs": [
+     {
+      "source": "cauda-equina",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--spinal-dura",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "É a camada de fora das meninges, em volta da medula e dentro do canal vertebral.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 71237
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Protege a medula e segura o líquido que a amortece.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--canal-central",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "No meio da substância cinzenta da medula, de cima a baixo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Continua o quarto ventrículo do encéfalo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-horn-of-spinal-cord",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "Lesão aqui é de neurônio motor inferior: o músculo perde força e tônus, fica mole.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "onde": {
+    "text": "Parte da frente da substância cinzenta da medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe o comando do trato corticospinal e manda axônios pela raiz anterior até o músculo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Manda o músculo contrair.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 12
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Paralisia flácida, com perda do tônus.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-horn-of-spinal-cord",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Parte de trás da substância cinzenta da medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe a raiz posterior. Dali saem as fibras de dor e temperatura para o tálamo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "caminhos-da-dor",
+      "page": 3
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Recebe a sensibilidade do corpo e regula a passagem da dor.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "caminhos-da-dor",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--nucleus-proprius",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dentro do corno posterior da medula, nas camadas III e IV.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 286864
+     },
+     {
+      "source": "caminhos-da-dor",
+      "page": 3
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Participa da sensibilidade que vem da pele.",
+    "refs": [
+     {
+      "source": "caminhos-da-dor",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--intermediolateral-nucleus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Corno lateral da medula, na parte torácica e no começo da lombar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe fibras do hipotálamo e do tronco encefálico e manda axônios para os gânglios simpáticos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 73915
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Comanda o sistema simpático.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--intermediomedial-nucleus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "É um núcleo da substância cinzenta da medula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 73918
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lateral-intermediate-substance",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Substância cinzenta entre o corno anterior e o posterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83928
+     },
+     {
+      "source": "caminhos-da-dor",
+      "page": 3
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Passa a informação dos músculos para o tronco encefálico e o cerebelo.",
+    "refs": [
+     {
+      "source": "caminhos-da-dor",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--spinal-reticular-process",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "É uma zona da substância cinzenta da medula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 74025
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--white-matter-of-spinal-cord",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Em volta da substância cinzenta da medula, em três colunas: anterior, lateral e posterior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 83945
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Tratos que sobem levam a sensibilidade. Tratos que descem levam o comando do movimento.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "mielina-da-medula",
+      "page": 2
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Liga a medula ao encéfalo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 83945
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lateral-corticospinal-tract",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "É a via do movimento dos braços e das pernas. Lesão dá fraqueza, reflexos fortes, espasticidade e sinal de Babinski.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "onde": {
+    "text": "Coluna lateral da medula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72635
+     },
+     {
+      "source": "espasticidade",
+      "page": 4
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Vem do córtex motor e cruza de lado no bulbo. Termina no corno anterior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 72635
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento voluntário dos braços e das pernas do lado oposto ao cérebro que manda.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Na medula, a fraqueza é do mesmo lado da lesão, porque o trato já cruzou.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "andar-apos-lesao-da-medula",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-corticospinal-tract",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "Ajuda na postura e no equilíbrio, porque comanda o tronco e a raiz dos membros.",
+    "refs": [
+     {
+      "source": "medula-no-esporte",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "onde": {
+    "text": "Coluna anterior da medula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 268255
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Vem do córtex motor e desce sem cruzar no bulbo. Chega aos dois lados do tronco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento dos músculos do tronco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "medula-no-esporte",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--gracile-fasciculus",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "Leva a propriocepção da perna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "onde": {
+    "text": "Coluna posterior da medula, perto do meio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "mielina-da-medula",
+      "page": 2
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Vem do gânglio espinal, sobe do mesmo lado e só cruza no bulbo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "caminhos-da-dor",
+      "page": 3
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tato fino e posição das pernas e da parte de baixo do corpo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--cuneate-fasciculus",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Coluna posterior da medula, do lado de fora do fascículo grácil.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "mielina-da-medula",
+      "page": 2
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Vem do gânglio espinal, sobe do mesmo lado e só cruza no bulbo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "caminhos-da-dor",
+      "page": 3
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tato fino e posição dos braços e da parte de cima do corpo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lateral-spinothalamic-tract",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "Na lesão da medula, sentir a picada perto do ânus é bom sinal: quem mantém essa sensibilidade tem mais chance de voltar a andar.",
+    "refs": [
+     {
+      "source": "andar-apos-lesao-da-medula",
+      "page": 3
+     }
+    ]
+   },
+   "onde": {
+    "text": "Coluna lateral da medula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 73965
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Vem do corno posterior, cruza na própria medula e sobe até o tálamo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 73965
+     },
+     {
+      "source": "caminhos-da-dor",
+      "page": 3
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Dor e temperatura do lado oposto do corpo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "caminhos-da-dor",
+      "page": 3
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Some a dor do lado oposto, abaixo da lesão. É o que acontece quando só metade da medula é lesada (Brown-Séquard).",
+    "refs": [
+     {
+      "source": "andar-apos-lesao-da-medula",
+      "page": 4
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-spinothalamic-tract",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Coluna anterior da medula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75684
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Vem do outro lado da medula e sobe até o tálamo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75684
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Faz parte da via da dor e da temperatura.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75684
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-spinocerebellar-tract",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Coluna lateral da medula, na parte de trás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72641
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Sobe da medula até o cerebelo pelo pedúnculo cerebelar inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72641
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Avisa o cerebelo sobre a posição e o movimento do corpo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "fma",
+      "page": 72641
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-spinocerebellar-tract",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Coluna lateral da medula, na parte da frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72642
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Sobe da medula até o cerebelo pelo pedúnculo cerebelar superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72642
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Avisa o cerebelo sobre a posição e o movimento do corpo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "mielina-da-medula",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--rubrospinal-tract",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Coluna lateral da medula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72640
+     },
+     {
+      "source": "mielina-da-medula",
+      "page": 2
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Vem do núcleo rubro, no mesencéfalo, e termina quase todo no pescoço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72640
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva as correções que o cerebelo faz no movimento.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--tectospinal-tract",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Desce do mesencéfalo até a medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 72620
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Vem do colículo superior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Ajusta a postura em resposta ao colículo superior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--spinotectal-tract",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Coluna lateral da medula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 73968
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Cruza na medula e sobe até os colículos do mesencéfalo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 73968
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva sensibilidade do corpo ao mesencéfalo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 73968
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--medial-reticulospinal-tract",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "Aumenta o reflexo de estiramento. Quando o freio do cérebro se perde, este trato mantém a espasticidade.",
+    "refs": [
+     {
+      "source": "espasticidade",
+      "page": 4
+     },
+     {
+      "source": "espasticidade",
+      "page": 5
+     }
+    ]
+   },
+   "onde": {
+    "text": "Coluna anterior da medula.",
+    "refs": [
+     {
+      "source": "espasticidade",
+      "page": 4
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Vem da formação reticular, no tronco encefálico.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "espasticidade",
+      "page": 4
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Ajuda a manter a postura e o equilíbrio, com os músculos extensores.",
+    "refs": [
+     {
+      "source": "medula-no-esporte",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lateral-reticulospinal-tract",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "É o freio do reflexo de estiramento. A lesão da medula que o atinge e poupa o reticulospinal medial causa espasticidade.",
+    "refs": [
+     {
+      "source": "espasticidade",
+      "page": 4
+     },
+     {
+      "source": "espasticidade",
+      "page": 5
+     }
+    ]
+   },
+   "onde": {
+    "text": "Coluna lateral da medula, bem perto do trato corticospinal lateral.",
+    "refs": [
+     {
+      "source": "espasticidade",
+      "page": 4
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Vem da formação reticular do bulbo, que recebe ordens do córtex.",
+    "refs": [
+     {
+      "source": "espasticidade",
+      "page": 4
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Inibe o reflexo de estiramento e regula o tônus.",
+    "refs": [
+     {
+      "source": "espasticidade",
+      "page": 4
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lateral-vestibulospinal-tract",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Coluna anterior da medula.",
+    "refs": [
+     {
+      "source": "espasticidade",
+      "page": 4
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Vem dos núcleos vestibulares, no tronco encefálico.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 73974
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Ajusta a postura e o equilíbrio conforme a cabeça se move, e facilita o reflexo de estiramento.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "espasticidade",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--medial-vestibulospinal-tract",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Coluna anterior da medula.",
+    "refs": [
+     {
+      "source": "espasticidade",
+      "page": 4
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Vem dos núcleos vestibulares, no tronco encefálico.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 75798
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Ajusta a postura e o equilíbrio conforme a cabeça se move.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterolateral-tract",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Encostado na ponta do corno posterior da medula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72616
+     },
+     {
+      "source": "gray-1910",
+      "page": 840
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Fibras de dor e temperatura entram na medula, andam alguns segmentos por ele e terminam no corno posterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72616
+     },
+     {
+      "source": "gray-1910",
+      "page": 840
+     },
+     {
+      "source": "gray-1910",
+      "page": 841
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Caminho curto da dor e da temperatura.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72616
+     },
+     {
+      "source": "caminhos-da-dor",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-fasciculus-proprius",
+  "type": "CENTRAL",
+  "group": "fascículos próprios da medula",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "É um feixe da coluna anterior da medula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77026
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Fibras que nascem e terminam na própria medula, ligando um segmento a outro.",
+    "refs": [
+     {
+      "source": "mielina-da-medula",
+      "page": 7
+     },
+     {
+      "source": "caminhos-da-dor",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 844
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lateral-fasciculus-proprius",
+  "type": "CENTRAL",
+  "group": "fascículos próprios da medula",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "É um feixe da coluna lateral da medula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77027
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Fibras que nascem e terminam na própria medula, ligando um segmento a outro.",
+    "refs": [
+     {
+      "source": "mielina-da-medula",
+      "page": 7
+     },
+     {
+      "source": "caminhos-da-dor",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 843
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-fasciculus-proprius",
+  "type": "CENTRAL",
+  "group": "fascículos próprios da medula",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "É um feixe da coluna posterior da medula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77029
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Fibras que nascem e terminam na própria medula, ligando um segmento a outro.",
+    "refs": [
+     {
+      "source": "mielina-da-medula",
+      "page": 7
+     },
+     {
+      "source": "caminhos-da-dor",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 841
+     }
+    ]
+   }
+  }
+ }
+]
