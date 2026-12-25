@@ -214,8 +214,12 @@ em {
   *::after {
     /* biome-ignore lint/complexity/noImportantStyles: preferência do sistema vence qualquer componente */
     animation-duration: 1ms !important;
+    /*
+     * Nenhuma, e não 1 ms: com 1 ms, todo elemento passava a ter transição, e no Safari o texto ficava um tempo com
+     * a cor do tema de antes.
+     */
     /* biome-ignore lint/complexity/noImportantStyles: preferência do sistema vence qualquer componente */
-    transition-duration: 1ms !important;
+    transition: none !important;
   }
 }
 
