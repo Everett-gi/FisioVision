@@ -376,6 +376,19 @@ class ShippedDraftsTest(
         }
     }
 
+    /** Livro de mais de cem anos ajuda no detalhe, mas a anatomia dele mudou de nome e às vezes de fato (ADR-0019). */
+    @Test
+    fun `o livro antigo nunca é a única fonte de um campo`() {
+        val alone = repoRoot.resolve("content/fichas").toFile().listFiles().orEmpty().flatMap { file ->
+            json.readTree(file).toList().flatMap { ficha ->
+                ficha["fields"].properties().filter { (_, field) ->
+                    field["refs"].toList().all { it["source"].asString() == "gray-1910" }
+                }.map { (name, _) -> "${ficha["conceptId"].asString()}: $name" }
+            }
+        }
+        assertThat(alone).isEmpty()
+    }
+
     /** O rodapé do Lab 6 diz CC BY-NC-SA, e o resto do livro é CC BY. Laboratório novo só entra com o rodapé conferido. */
     @Test
     fun `do manual de Iowa só entram os laboratórios com licença conferida`() {

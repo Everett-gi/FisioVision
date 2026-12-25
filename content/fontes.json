@@ -1205,5 +1205,182 @@
   "rights": "LICENCA_ABERTA",
   "license": "CC BY-SA 2.1 JP",
   "note": "A licença está escrita na página de créditos e no rodapé do site do atlas, e vale para os modelos 3D. O código, as fichas e as questões de lá não têm licença e não são usados aqui. Dele vêm só as peças que o Z-Anatomy não tem: o corpo feminino, os segmentos do pulmão, os bronquíolos, o ceco, o reto e três nervos. Parte delas é esquemática."
+ },
+ {
+  "id": "fma",
+  "type": "SITE",
+  "title": "Foundational Model of Anatomy (FMA)",
+  "authors": "Structural Informatics Group, University of Washington",
+  "publisher": "University of Washington",
+  "edition": "5.1.0",
+  "url": "https://si.washington.edu/projects/fma",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na página \"Accessing the FMA Ontology\" da universidade, lida em 25/12/2026. É uma base de anatomia feita por especialistas: diz de que nervo ou vaso cada ramo sai, o que ele supre, o que faz parte de quê e, em parte dos termos, uma definição. O número citado é o do termo (FMAID): item 14385 é o nervo mediano."
+ },
+ {
+  "id": "gray-1910",
+  "type": "LIVRO",
+  "title": "Anatomy, Descriptive and Applied (Gray's Anatomy, 18ª edição americana)",
+  "authors": "Henry Gray; edição de Edward Anthony Spitzka",
+  "publisher": "Lea & Febiger",
+  "edition": "18ª",
+  "year": 1910,
+  "url": "https://archive.org/details/anatomydescripti1910gray",
+  "rights": "LICENCA_ABERTA",
+  "license": "Domínio público (autores mortos há mais de 70 anos)",
+  "note": "Henry Gray morreu em 1861 e o editor, Edward A. Spitzka, em 1922; quem editou as americanas anteriores morreu até 1939: domínio público no Brasil pelo art. 41 da Lei 9.610/1998 (70 anos) e nos EUA pela data. A edição de 1918, mais conhecida, não serve: o editor dela morreu em 1964. Livro antigo, com nomes que mudaram: só entra num campo junto com uma fonte atual que diga o mesmo. A página citada é a impressa, que é a que o archive.org mostra."
+ },
+ {
+  "id": "compressao-de-nervos-do-braco",
+  "type": "ARTIGO",
+  "title": "Nerve entrapment syndromes of the upper limb: a pictorial review",
+  "authors": "Mohammad Danish Mangi; Steven Zadow; WanYin Lim",
+  "publisher": "Insights into Imaging, 13(1):166",
+  "year": 2022,
+  "doi": "10.1186/s13244-022-01305-5",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9556688/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa.",
+  "file": {
+   "name": "PMC9556688.pdf",
+   "sha256": "147277886c57c918f5f6647046115bc5515678c82a863fcd632736945120c194",
+   "pages": 13,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "compressao-de-nervos-da-perna",
+  "type": "ARTIGO",
+  "title": "Nerve entrapment syndromes of the lower limb: a pictorial review",
+  "authors": "Shanesh Kumar; Mohammad Danish Mangi; Steven Zadow; WanYin Lim",
+  "publisher": "Insights into Imaging, 14(1):166",
+  "year": 2023,
+  "doi": "10.1186/s13244-023-01514-6",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545616/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa.",
+  "file": {
+   "name": "PMC10545616.pdf",
+   "sha256": "93deb64d7e7c3818c55eb22a1bb17e1ca19297ba70b0966e26b0134e02b8b8ab",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "nervos-da-pele-dos-membros",
+  "type": "ARTIGO",
+  "title": "Ultrasound Imaging for the Cutaneous Nerves of the Extremities and Relevant Entrapment Syndromes: From Anatomy to Clinical Implications",
+  "authors": "Ke-Vin Chang; Kamal Mezian; Ondřej Naňka; Wei-Ting Wu; Yueh-Ming Lou; Jia-Chi Wang; Carlo Martinoli; Levent Özçakar",
+  "publisher": "Journal of Clinical Medicine, 7(11):457",
+  "year": 2018,
+  "doi": "10.3390/jcm7110457",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6262579/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 26. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6262579.pdf",
+   "sha256": "03a78597c9799fe5bf91ae43d5803ea29aab06cb9126f36e4153d92b9e5fabc7",
+   "pages": 26,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "lesao-do-nervo-radial",
+  "type": "ARTIGO",
+  "title": "Injury of the Radial Nerve in the Arm: A Review",
+  "authors": "Taroob J Latef; Muhammad Bilal; Marc Vetter; Joe Iwanaga; Rod J Oskouian; R. Shane Tubbs",
+  "publisher": "Cureus",
+  "year": 2018,
+  "doi": "10.7759/cureus.2199",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5902095/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa.",
+  "file": {
+   "name": "PMC5902095.pdf",
+   "sha256": "188af1090bd0f47635e8f2b090b4ce5a5e4d176635e9f7b14cd9f3b68f4fa1fb",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "nervo-ulnar-no-cotovelo",
+  "type": "ARTIGO",
+  "title": "Retrospective study on the impact of ulnar nerve dislocation on the pathophysiology of ulnar neuropathy at the elbow",
+  "authors": "Seok Kang; Joon Shik Yoon; Seung Nam Yang; Hyuk Sung Choi",
+  "publisher": "PeerJ, 7:e6972",
+  "year": 2019,
+  "doi": "10.7717/peerj.6972",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6532616/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6532616.pdf",
+   "sha256": "483144c61bebbbf7785e436eeee975885fbe1b905a1caf9f9e8928880971bf88",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "plexo-braquial-no-esporte",
+  "type": "ARTIGO",
+  "title": "Brachial Plexus Injuries in Sport Medicine: Clinical Evaluation, Diagnostic Approaches, Treatment Options, and Rehabilitative Interventions",
+  "authors": "Immacolata Belviso; Stefano Palermi; Anna Maria Sacco; Veronica Romano; Bruno Corrado; Marcello Zappia; Felice Sirico",
+  "publisher": "Journal of Functional Morphology and Kinesiology, 5(2):22",
+  "year": 2020,
+  "doi": "10.3390/jfmk5020022",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7739249/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 19. A página citada é a do PDF, igual à impressa.",
+  "file": {
+   "name": "PMC7739249.pdf",
+   "sha256": "315dce23364d7318ba08c269da82a4bf8ca758c6c22e2974d64fa65fdeaf200d",
+   "pages": 19,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "nervo-dorsal-da-escapula",
+  "type": "ARTIGO",
+  "title": "A Cadaveric Investigation of the Dorsal Scapular Nerve",
+  "authors": "Vuvi H. Nguyen; Hao (Howe) Liu; Armando Rosales; Rustin Reeves",
+  "publisher": "Anatomy Research International, 2016:1-5",
+  "year": 2016,
+  "doi": "10.1155/2016/4106981",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5002459/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1 (Creative Commons Attribution License); a versão está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5002459.pdf",
+   "sha256": "d4a94525f423abbf741883fbf44ad98da9249037f623ad1759a32cd2a33cdb20",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "nervo-ulnar-no-punho",
+  "type": "ARTIGO",
+  "title": "High-resolution ultrasound and magnetic resonance imaging of ulnar nerve neuropathy in the distal Guyon tunnel",
+  "authors": "Riccardo Picasso; Federico Zaottini; Federico Pistoia; Marta Macciò; Gabriele Rossi; Corrado Cabona; Luana Benedetti; Carlo Martinoli",
+  "publisher": "Insights into Imaging, 14(1):210",
+  "year": 2023,
+  "doi": "10.1186/s13244-023-01545-z",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10684459/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF, igual à impressa.",
+  "file": {
+   "name": "PMC10684459.pdf",
+   "sha256": "8a66f91cf5a06ddf842cdfc8fc47cd9f89b2ae754436a35b6025503681c836b0",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
  }
 ]

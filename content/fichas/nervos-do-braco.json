@@ -1,0 +1,3116 @@
+[
+ {
+  "conceptId": "nerves--anterior-division-of-superior-trunk-of-brachial-plexus",
+  "type": "NERVO",
+  "group": "divisões do plexo braquial",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Tronco superior do plexo, com fibras de C5 e C6.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65367
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   },
+   "passa": {
+    "text": "Junta-se à divisão anterior do tronco médio e forma o fascículo lateral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65216
+     },
+     {
+      "source": "fma",
+      "page": 65218
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-division-of-middle-trunk-of-brachial-plexus",
+  "type": "NERVO",
+  "group": "divisões do plexo braquial",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Tronco médio do plexo, com fibras de C7.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 305011
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   },
+   "passa": {
+    "text": "Junta-se à divisão anterior do tronco superior e forma o fascículo lateral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65218
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-division-of-inferior-trunk-of-brachial-plexus",
+  "type": "NERVO",
+  "group": "divisões do plexo braquial",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Tronco inferior do plexo, com fibras de C8 e T1.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65369
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   },
+   "passa": {
+    "text": "Segue sozinha e vira o fascículo medial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65217
+     },
+     {
+      "source": "fma",
+      "page": 65369
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-division-of-superior-trunk-of-brachial-plexus",
+  "type": "NERVO",
+  "group": "divisões do plexo braquial",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Tronco superior do plexo, com fibras de C5 e C6.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65372
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   },
+   "passa": {
+    "text": "Junta-se às outras duas divisões posteriores e forma o fascículo posterior, atrás da artéria axilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65216
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 6
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-division-of-middle-trunk-of-brachial-plexus",
+  "type": "NERVO",
+  "group": "divisões do plexo braquial",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Tronco médio do plexo, com fibras de C7.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65373
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   },
+   "passa": {
+    "text": "Junta-se às outras duas divisões posteriores e forma o fascículo posterior, atrás da artéria axilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65218
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 6
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-division-of-inferior-trunk-of-brachial-plexus",
+  "type": "NERVO",
+  "group": "divisões do plexo braquial",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Tronco inferior do plexo, com fibras de C8 e T1.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65374
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   },
+   "passa": {
+    "text": "Junta-se às outras duas divisões posteriores e forma o fascículo posterior, atrás da artéria axilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65217
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 6
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--suprascapular-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Dor atrás do ombro com fraqueza para abrir o braço e rodar para fora pode vir deste nervo. Se só o infraespinal está fraco, a compressão é mais baixa, na incisura espinoglenoidal.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 4
+     }
+    ]
+   },
+   "sai": {
+    "text": "Tronco superior do plexo, com fibras de C5 e C6.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 79663
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   },
+   "passa": {
+    "text": "Cruza o pescoço, passa pela incisura da escápula, chega à fossa supraespinal e contorna a espinha da escápula até a fossa infraespinal.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   },
+   "move": {
+    "text": "Supraespinal e infraespinal.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 4
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     },
+     {
+      "source": "fma",
+      "page": 37025
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   },
+   "sente": {
+    "text": "As articulações do ombro: glenoumeral e acromioclavicular.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 37025
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Dor atrás do ombro e fraqueza da abdução e da rotação lateral. Os pontos comuns de compressão são a incisura da escápula e a incisura espinoglenoidal.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--muscular-branches-of-axillary-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Ramos anterior e posterior do nervo axilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 81285
+     },
+     {
+      "source": "fma",
+      "page": 81286
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   },
+   "move": {
+    "text": "O ramo anterior move a parte da frente do deltoide. O posterior move o redondo menor e a parte de trás do deltoide.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 81286
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superior-lateral-brachial-cutaneous-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Perda de sensibilidade sobre o lado do deltoide sugere lesão do nervo axilar.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 3
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 4
+     }
+    ]
+   },
+   "sai": {
+    "text": "Ramo posterior do nervo axilar.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 65303
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele sobre o lado do deltoide.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lateral-antebrachial-cutaneous-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Fica ao lado da veia cefálica e do tendão do bíceps. A coleta de sangue é a causa mais comum de lesão; a ruptura do tendão distal do bíceps vem em seguida.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 11
+     }
+    ]
+   },
+   "sai": {
+    "text": "É o fim do nervo musculocutâneo, já só sensitivo.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 9
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 39080
+     },
+     {
+      "source": "gray-1910",
+      "page": 1034
+     }
+    ]
+   },
+   "passa": {
+    "text": "Atravessa a fáscia pouco acima do cotovelo, ao lado do tendão do bíceps, e desce perto da veia cefálica até o punho.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 9
+     },
+     {
+      "source": "gray-1910",
+      "page": 1034
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele do lado radial do antebraço.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 11
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 9
+     },
+     {
+      "source": "gray-1910",
+      "page": 1034
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Pode ser comprimido entre a aponeurose do bíceps e a fáscia do braquial, ou por gesso perto do cotovelo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 11
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--medial-brachial-cutaneous-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Pode ser lesado em cirurgia perto da axila, como a retirada de linfonodos. A queixa é formigamento na axila e na parte de cima do braço.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 7
+     }
+    ]
+   },
+   "sai": {
+    "text": "Fascículo medial do plexo, com fibras de C8 e T1.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 45236
+     },
+     {
+      "source": "gray-1910",
+      "page": 1037
+     }
+    ]
+   },
+   "passa": {
+    "text": "Corre atrás da axila, perto da veia axilar, e atravessa a fáscia no lado medial do braço.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 1037
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele medial do terço de baixo do braço, sobre o epicôndilo medial e o olécrano.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 1037
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--medial-antebrachial-cutaneous-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Na dor do lado medial do antebraço, lembrar deste nervo: ele se lesa em coleta de sangue, injeção para epicondilite medial e cirurgia do túnel cubital. Dobrar e esticar o cotovelo muitas vezes também o irrita.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 8
+     }
+    ]
+   },
+   "sai": {
+    "text": "Fascículo medial do plexo, com fibras de C8 e T1.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 45236
+     },
+     {
+      "source": "gray-1910",
+      "page": 1035
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce ao lado da artéria braquial e segue com a veia basílica até o cotovelo. Depois se divide em dois ramos.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 7
+     },
+     {
+      "source": "gray-1910",
+      "page": 1037
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele do lado medial do antebraço.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 7
+     },
+     {
+      "source": "gray-1910",
+      "page": 1037
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-branch-of-medial-antebrachial-cutaneous-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo cutâneo medial do antebraço, perto do cotovelo.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 65311
+     },
+     {
+      "source": "gray-1910",
+      "page": 1037
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele da frente do antebraço, no lado ulnar, até o punho.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 7
+     },
+     {
+      "source": "gray-1910",
+      "page": 1037
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-branch-of-medial-antebrachial-cutaneous-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo cutâneo medial do antebraço, perto do cotovelo.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 65312
+     },
+     {
+      "source": "gray-1910",
+      "page": 1037
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele de trás do antebraço, no lado ulnar, até o punho.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 7
+     },
+     {
+      "source": "gray-1910",
+      "page": 1037
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--muscular-branches-of-median-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Tronco do nervo mediano, perto do cotovelo, e na palma da mão.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 288517
+     },
+     {
+      "source": "gray-1910",
+      "page": 1038
+     }
+    ]
+   },
+   "move": {
+    "text": "No antebraço: pronador redondo, flexor radial do carpo, palmar longo e flexor superficial dos dedos. Na mão: abdutor curto, oponente e parte do flexor curto do polegar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 288517
+     },
+     {
+      "source": "fma",
+      "page": 291308
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "gray-1910",
+      "page": 1038
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--palmar-branch-of-median-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Passa por cima do retináculo dos flexores, e não dentro do túnel do carpo. Por isso pode ser cortado na cirurgia do túnel.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervo mediano, no fim do antebraço.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 44836
+     },
+     {
+      "source": "gray-1910",
+      "page": 1038
+     }
+    ]
+   },
+   "passa": {
+    "text": "Atravessa a fáscia entre os tendões do flexor radial do carpo e do palmar longo.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 14
+     },
+     {
+      "source": "gray-1910",
+      "page": 1038
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele da palma e da base do polegar.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 14
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 6
+     },
+     {
+      "source": "gray-1910",
+      "page": 1038
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--communicating-branch-of-median-nerve-with-ulnar-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "É uma ligação entre os nervos mediano e ulnar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 326786
+     },
+     {
+      "source": "gray-1910",
+      "page": 1038
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--common-palmar-digital-branches-of-median-nerve",
+  "type": "NERVO",
+  "group": "ramos digitais palmares do nervo mediano",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo mediano, na palma da mão.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 288517
+     },
+     {
+      "source": "gray-1910",
+      "page": 1038
+     }
+    ]
+   },
+   "passa": {
+    "text": "Seguem para os espaços entre os dedos e se dividem nos ramos próprios de cada dedo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 291316
+     },
+     {
+      "source": "fma",
+      "page": 291322
+     },
+     {
+      "source": "gray-1910",
+      "page": 1038
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--proper-palmar-digital-branches-of-median-nerve",
+  "type": "NERVO",
+  "group": "ramos digitais palmares do nervo mediano",
+  "fields": {
+   "pratica": {
+    "text": "Lesão de nervo do dedo tira a destreza da mão e causa dormência ou dor que corre pelo dedo. A causa mais comum é o corte ou outro trauma.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 10
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 11
+     }
+    ]
+   },
+   "sai": {
+    "text": "Ramos digitais comuns do nervo mediano.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 291316
+     },
+     {
+      "source": "gray-1910",
+      "page": 1038
+     }
+    ]
+   },
+   "sente": {
+    "text": "Os lados do polegar, do indicador e do médio, e o lado do anelar que olha para o médio.",
+    "refs": [
+     {
+      "source": "tunel-do-carpo",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 44854
+     },
+     {
+      "source": "fma",
+      "page": 44859
+     },
+     {
+      "source": "fma",
+      "page": 44864
+     },
+     {
+      "source": "gray-1910",
+      "page": 1038
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--muscular-branches-of-ulnar-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo ulnar, perto do cotovelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65245
+     },
+     {
+      "source": "gray-1910",
+      "page": 1039
+     }
+    ]
+   },
+   "move": {
+    "text": "Flexor ulnar do carpo e metade medial do flexor profundo dos dedos.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 6
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 9
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "gray-1910",
+      "page": 1039
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--dorsal-branch-of-ulnar-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Pode ser comprimido por pulseira ou placa de metal no antebraço. A lesão dele também anda junto com a inflamação do tendão do extensor ulnar do carpo.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 14
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervo ulnar, no fim do antebraço.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 292828
+     },
+     {
+      "source": "gray-1910",
+      "page": 1039
+     }
+    ]
+   },
+   "passa": {
+    "text": "Passa por baixo do tendão do flexor ulnar do carpo e vai para o dorso do punho.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 14
+     },
+     {
+      "source": "gray-1910",
+      "page": 1039
+     }
+    ]
+   },
+   "sente": {
+    "text": "O dorso do dedo mínimo e o lado ulnar do dorso do anelar e da mão.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 14
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 9
+     },
+     {
+      "source": "gray-1910",
+      "page": 1039
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--dorsal-digital-branches-of-ulnar-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Ramo dorsal do nervo ulnar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 292828
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 14
+     },
+     {
+      "source": "gray-1910",
+      "page": 1039
+     }
+    ]
+   },
+   "sente": {
+    "text": "O dorso do dedo mínimo e do lado ulnar do anelar. São dois ou três ramos.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 44929
+     },
+     {
+      "source": "gray-1910",
+      "page": 1039
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--common-palmar-digital-branches-of-ulnar-nerve",
+  "type": "NERVO",
+  "group": "ramos digitais palmares do nervo ulnar",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Ramo superficial do nervo ulnar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44889
+     },
+     {
+      "source": "gray-1910",
+      "page": 1040
+     }
+    ]
+   },
+   "passa": {
+    "text": "Divide-se nos ramos próprios dos lados do anelar e do dedo mínimo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44889
+     },
+     {
+      "source": "gray-1910",
+      "page": 1040
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--proper-palmar-digital-branches-of-ulnar-nerve",
+  "type": "NERVO",
+  "group": "ramos digitais palmares do nervo ulnar",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Lesão de nervo do dedo tira a destreza da mão e causa dormência ou dor que corre pelo dedo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 10
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 11
+     }
+    ]
+   },
+   "sai": {
+    "text": "Ramos do ramo superficial do nervo ulnar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44876
+     },
+     {
+      "source": "fma",
+      "page": 44889
+     },
+     {
+      "source": "gray-1910",
+      "page": 1040
+     }
+    ]
+   },
+   "sente": {
+    "text": "Os dois lados do dedo mínimo e o lado ulnar do anelar.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 44889
+     },
+     {
+      "source": "fma",
+      "page": 44876
+     },
+     {
+      "source": "gray-1910",
+      "page": 1040
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--muscular-branches-of-radial-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo radial, na axila e no braço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65261
+     },
+     {
+      "source": "gray-1910",
+      "page": 1040
+     }
+    ]
+   },
+   "move": {
+    "text": "Tríceps, ancôneo, braquiorradial e extensor radial longo do carpo. Um ramo vai para a parte lateral do braquial.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 65261
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 51
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "gray-1910",
+      "page": 1040
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--inferior-lateral-brachial-cutaneous-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo radial, no braço.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 44949
+     },
+     {
+      "source": "gray-1910",
+      "page": 1041
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele do lado do braço, abaixo do deltoide.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 44949
+     },
+     {
+      "source": "gray-1910",
+      "page": 1041
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-antebrachial-cutaneous-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Passa perto do epicôndilo lateral. Pode se irritar na epicondilite lateral crônica e ficar preso na cicatriz depois da cirurgia.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 11
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervo radial, perto da saída do sulco no úmero.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 11
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 39145
+     },
+     {
+      "source": "gray-1910",
+      "page": 1041
+     }
+    ]
+   },
+   "passa": {
+    "text": "Vem para baixo da pele no braço e desce por trás do antebraço, no lado do polegar.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 11
+     },
+     {
+      "source": "gray-1910",
+      "page": 1041
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele de trás do antebraço, até o punho.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 39145
+     },
+     {
+      "source": "gray-1910",
+      "page": 1041
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superficial-branch-of-radial-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Pulseira, relógio ou algema apertada podem comprimi-lo: é a síndrome de Wartenberg. Em quem não tem trauma, vale olhar os tendões da tenossinovite de De Quervain.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 13
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervo radial, perto do cotovelo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 292885
+     },
+     {
+      "source": "gray-1910",
+      "page": 1040
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce por baixo do braquiorradial, ao lado da artéria radial. Perto do punho atravessa a fáscia e vai para o dorso da mão.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 11
+     },
+     {
+      "source": "gray-1910",
+      "page": 1041
+     }
+    ]
+   },
+   "sente": {
+    "text": "O dorso da mão e dos dedos no lado do polegar.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 11
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 1042
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--dorsal-digital-branches-of-radial-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Ramo superficial do nervo radial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 292885
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 11
+     },
+     {
+      "source": "gray-1910",
+      "page": 1042
+     }
+    ]
+   },
+   "sente": {
+    "text": "O dorso do polegar, do indicador, do médio e do lado radial do anelar.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 44971
+     },
+     {
+      "source": "fma",
+      "page": 292951
+     },
+     {
+      "source": "gray-1910",
+      "page": 1042
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--deep-branch-of-radial-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "É o ponto mais comum de compressão do nervo radial no antebraço. O aperto acontece na arcada de Frohse, na borda do supinador, e girar o antebraço muitas vezes pode provocar.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervo radial, na frente do cotovelo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 77559
+     },
+     {
+      "source": "gray-1910",
+      "page": 1040
+     }
+    ]
+   },
+   "passa": {
+    "text": "Atravessa o supinador e passa para trás do antebraço, onde vira o nervo interósseo posterior.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 1042
+     }
+    ]
+   },
+   "move": {
+    "text": "Extensor radial curto do carpo e supinador. Depois, como interósseo posterior, os outros extensores do antebraço.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "fma",
+      "page": 77559
+     },
+     {
+      "source": "gray-1910",
+      "page": 1042
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Dor no lado do cotovelo e fraqueza para estender os dedos e o punho.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--roots-of-brachial-plexus",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Escápula alada junto com braço fraco sugere lesão alta, nas raízes: o nervo torácico longo sai antes dos troncos.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 8
+     }
+    ]
+   },
+   "sai": {
+    "text": "Ramos anteriores dos nervos espinais de C5 a T1.",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 2
+     },
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   },
+   "passa": {
+    "text": "Descem no pescoço entre os músculos escaleno anterior e escaleno médio. Em parte das pessoas, C5 ou C6 atravessa o escaleno anterior ou passa na frente dele.",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superior-trunk-of-brachial-plexus",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "É o tronco mais atingido no esporte. O ombro fica fraco e a mão continua boa: é a paralisia de Erb.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 8
+     },
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 13
+     }
+    ]
+   },
+   "sai": {
+    "text": "União das raízes de C5 e C6.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65216
+     },
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   },
+   "passa": {
+    "text": "Passa entre os escalenos e se divide em parte anterior e parte posterior. Dele também saem o nervo supraescapular e o nervo subclávio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65216
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   },
+   "move": {
+    "text": "Pelos ramos diretos, o supraespinal, o infraespinal e o subclávio.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 4
+     },
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 79663
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Fraqueza de deltoide, bíceps, supraespinal e braquiorradial, com dormência do ombro ao polegar. O tríceps e a mão costumam estar normais.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--middle-trunk-of-brachial-plexus",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Continuação da raiz de C7, sem se juntar a outra.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65218
+     },
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   },
+   "passa": {
+    "text": "Fica entre o tronco superior e o inferior. A parte anterior vai para o fascículo lateral, e a posterior, para o fascículo posterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65218
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--inferior-trunk-of-brachial-plexus",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Mão fraca com ombro forte aponta para este tronco: é a paralisia de Klumpke.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 8
+     }
+    ]
+   },
+   "sai": {
+    "text": "União das raízes de C8 e T1.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65217
+     },
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   },
+   "passa": {
+    "text": "Fica baixo, perto da primeira costela e da artéria subclávia. A parte anterior vira o fascículo medial, e a posterior entra no fascículo posterior.",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 65217
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Fraqueza dos músculos pequenos da mão. Pupila pequena e pálpebra caída do mesmo lado indicam que a lesão está perto da coluna, em C8 e T1.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-cord-of-brachial-plexus",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "União das divisões posteriores dos três troncos, com fibras de C5 a T1.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45237
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   },
+   "passa": {
+    "text": "Fica atrás da artéria axilar, embaixo do peitoral menor. Termina nos nervos axilar e radial.",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 45237
+     },
+     {
+      "source": "gray-1910",
+      "page": 1031
+     }
+    ]
+   },
+   "move": {
+    "text": "Pelos ramos dele: subescapular, redondo maior, latíssimo do dorso, deltoide, redondo menor e os extensores do cotovelo, do punho e dos dedos.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 45237
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--dorsal-scapular-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Pode causar dor na borda medial da escápula, que às vezes desce para o braço. É mais comum em quem trabalha com os braços levantados, como pintor e eletricista.",
+    "refs": [
+     {
+      "source": "nervo-dorsal-da-escapula",
+      "page": 1
+     }
+    ]
+   },
+   "sai": {
+    "text": "Raiz de C5.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 4
+     },
+     {
+      "source": "nervo-dorsal-da-escapula",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 65464
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   },
+   "passa": {
+    "text": "Costuma atravessar o escaleno médio e desce até o levantador da escápula e os romboides.",
+    "refs": [
+     {
+      "source": "nervo-dorsal-da-escapula",
+      "page": 1
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   },
+   "move": {
+    "text": "Romboide maior, romboide menor e, em parte das pessoas, o levantador da escápula.",
+    "refs": [
+     {
+      "source": "nervo-dorsal-da-escapula",
+      "page": 1
+     },
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 65279
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 45
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   },
+   "lesao": {
+    "text": "O ponto comum de compressão é o escaleno médio. A lesão pode deixar a escápula alada.",
+    "refs": [
+     {
+      "source": "nervo-dorsal-da-escapula",
+      "page": 1
+     },
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--long-thoracic-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "É a causa mais comum de escápula alada. O serrátil anterior fraco deixa os romboides puxarem a escápula para dentro.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 8
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 2
+     }
+    ]
+   },
+   "sai": {
+    "text": "Raízes de C5, C6 e C7.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 65463
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   },
+   "passa": {
+    "text": "C5 e C6 atravessam o escaleno médio. O nervo passa por baixo da clavícula e desce pelo lado do tórax, sobre o serrátil anterior.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   },
+   "move": {
+    "text": "Serrátil anterior.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 65275
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Fraqueza do serrátil anterior e escápula alada. Pode ser comprimido no escaleno médio, entre a segunda costela e a clavícula ou o coracoide, ou esticado ao levantar o braço.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--subclavian-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "O nervo frênico acessório, quando existe, costuma vir junto com este.",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 5
+     }
+    ]
+   },
+   "sai": {
+    "text": "Tronco superior do plexo, com fibras de C5 e C6.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 65465
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   },
+   "move": {
+    "text": "Subclávio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65280
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lateral-pectoral-nerve",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Fascículo lateral do plexo, com fibras de C5 a C7.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 65482
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   },
+   "move": {
+    "text": "Peitoral maior, principalmente a parte da clavícula. Um ramo ajuda no peitoral menor.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 65296
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--medial-pectoral-nerve",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Fascículo medial do plexo, com fibras de C8 e T1.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65466
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   },
+   "passa": {
+    "text": "Atravessa o peitoral menor e chega ao peitoral maior.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 65466
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   },
+   "move": {
+    "text": "Peitoral menor e a parte do esterno do peitoral maior.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 65466
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 48
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superior-subscapular-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Fascículo posterior do plexo, com fibras de C5 e C6.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 65473
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   },
+   "move": {
+    "text": "Parte de cima do subescapular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 65304
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--inferior-subscapular-nerve",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Fascículo posterior do plexo, com fibras de C5 e C6.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 65474
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   },
+   "move": {
+    "text": "Subescapular e redondo maior.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 65307
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 47
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--thoracodorsal-nerve",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Fascículo posterior do plexo, com fibras de C6 a C8.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 65479
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   },
+   "move": {
+    "text": "Latíssimo do dorso.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 43
+     },
+     {
+      "source": "fma",
+      "page": 65479
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--axillary-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Pode ser lesado na luxação anterior do ombro. O deltoide fraco e a pele dormente sobre ele são os sinais.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 3
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1042
+     }
+    ]
+   },
+   "sai": {
+    "text": "Fascículo posterior do plexo, com fibras de C5 e C6.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 65264
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai da axila pelo espaço quadrangular, entre o redondo menor, o redondo maior, a cabeça longa do tríceps e o úmero. Vai junto com a artéria circunflexa posterior do úmero.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   },
+   "move": {
+    "text": "Deltoide e redondo menor.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 3
+     },
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 44
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 46
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele sobre o lado do deltoide e parte da articulação do ombro.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 1033
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Fraqueza do deltoide e do redondo menor, formigamento na pele do ombro e dor atrás dele. O ponto mais comum de compressão é o espaço quadrangular.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 3
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--musculocutaneous-nerve",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Fascículo lateral do plexo, com fibras de C5 a C7.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 65241
+     },
+     {
+      "source": "gray-1910",
+      "page": 1034
+     }
+    ]
+   },
+   "passa": {
+    "text": "Atravessa o coracobraquial e desce entre o bíceps e o braquial. Perto do cotovelo vira o nervo cutâneo lateral do antebraço.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 11
+     },
+     {
+      "source": "gray-1910",
+      "page": 1034
+     }
+    ]
+   },
+   "move": {
+    "text": "Coracobraquial, bíceps braquial e braquial.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 11
+     },
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 49
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 50
+     },
+     {
+      "source": "gray-1910",
+      "page": 1034
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele do lado do antebraço, pela continuação dele, e parte da articulação do cotovelo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 11
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 9
+     },
+     {
+      "source": "gray-1910",
+      "page": 1034
+     }
+    ]
+   },
+   "lesao": {
+    "text": "O ponto comum de compressão é dentro do coracobraquial.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--median-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "É o nervo da síndrome do túnel do carpo. Formigamento no polegar, no indicador, no médio e em metade do anelar, com o polegar fraco para abrir e opor, aponta para ele.",
+    "refs": [
+     {
+      "source": "tunel-do-carpo",
+      "page": 1
+     },
+     {
+      "source": "tunel-do-carpo",
+      "page": 2
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 103
+     }
+    ]
+   },
+   "sai": {
+    "text": "Fascículos lateral e medial do plexo, com fibras de C6 a T1.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 291053
+     },
+     {
+      "source": "gray-1910",
+      "page": 1037
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce pelo braço junto da artéria braquial, entra no antebraço entre as duas cabeças do pronador redondo e segue entre os flexores dos dedos. Chega à mão pelo túnel do carpo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 6
+     },
+     {
+      "source": "gray-1910",
+      "page": 1037
+     }
+    ]
+   },
+   "move": {
+    "text": "Quase todos os músculos da frente do antebraço. Na mão, os da base do polegar e os dois primeiros lumbricais.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 71
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     },
+     {
+      "source": "gray-1910",
+      "page": 1038
+     }
+    ]
+   },
+   "sente": {
+    "text": "A palma do lado do polegar e a face palmar do polegar, do indicador, do médio e de metade do anelar.",
+    "refs": [
+     {
+      "source": "tunel-do-carpo",
+      "page": 1
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 6
+     },
+     {
+      "source": "gray-1910",
+      "page": 1043
+     }
+    ]
+   },
+   "lesao": {
+    "text": "No túnel do carpo: dor, formigamento e, nos casos graves, a base do polegar murcha e fraca. Também pode ser comprimido no pronador redondo e pelo ligamento de Struthers, perto do cotovelo.",
+    "refs": [
+     {
+      "source": "tunel-do-carpo",
+      "page": 2
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-interosseous-nerve-of-forearm",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Quem perde este nervo fica com o flexor longo do polegar e o pronador quadrado fracos.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 6
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 10
+     },
+     {
+      "source": "fma",
+      "page": 44822
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervo mediano, no antebraço.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 44822
+     },
+     {
+      "source": "gray-1910",
+      "page": 1038
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce pela parte funda da frente do antebraço até o pronador quadrado.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 44822
+     },
+     {
+      "source": "gray-1910",
+      "page": 1038
+     }
+    ]
+   },
+   "move": {
+    "text": "Flexor longo do polegar, metade lateral do flexor profundo dos dedos e pronador quadrado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44822
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 6
+     },
+     {
+      "source": "gray-1910",
+      "page": 1038
+     }
+    ]
+   },
+   "sente": {
+    "text": "Só articulações: a do punho e a radioulnar distal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44822
+     },
+     {
+      "source": "gray-1910",
+      "page": 1038
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Pode ser comprimido pela cabeça profunda do pronador redondo ou pelo arco do flexor superficial dos dedos.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--ulnar-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Formigamento no dedo mínimo e no anelar, com a mão fraca, aponta para este nervo. Ele fica preso com mais frequência no cotovelo, e ficar muito tempo de cotovelo dobrado piora.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 9
+     },
+     {
+      "source": "nervo-ulnar-no-cotovelo",
+      "page": 2
+     }
+    ]
+   },
+   "sai": {
+    "text": "Fascículo medial do plexo, com fibras de C8 e T1.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 65245
+     },
+     {
+      "source": "gray-1910",
+      "page": 1039
+     }
+    ]
+   },
+   "passa": {
+    "text": "Passa atrás do cotovelo, entre o epicôndilo medial e o olécrano, e desce pelo lado ulnar do antebraço. Entra na mão pelo canal ulnar, ao lado do pisiforme.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 6
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 9
+     },
+     {
+      "source": "gray-1910",
+      "page": 1039
+     }
+    ]
+   },
+   "move": {
+    "text": "No antebraço, só o flexor ulnar do carpo e a metade medial do flexor profundo dos dedos. Na mão, os interósseos, os músculos do dedo mínimo, o adutor do polegar e os dois últimos lumbricais.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 9
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 72
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     },
+     {
+      "source": "gray-1910",
+      "page": 1039
+     },
+     {
+      "source": "gray-1910",
+      "page": 1040
+     }
+    ]
+   },
+   "sente": {
+    "text": "O lado ulnar da mão, o dedo mínimo e metade do anelar.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 9
+     },
+     {
+      "source": "nervo-ulnar-no-cotovelo",
+      "page": 2
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 14
+     },
+     {
+      "source": "gray-1910",
+      "page": 1043
+     }
+    ]
+   },
+   "lesao": {
+    "text": "No cotovelo, é a síndrome do túnel cubital, a mais comum deste nervo. No punho, a pressão do guidão da bicicleta pode comprimir o nervo no canal ulnar.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 9
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--palmar-branch-of-ulnar-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo ulnar, no antebraço.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 44878
+     },
+     {
+      "source": "gray-1910",
+      "page": 1039
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele da palma, no lado ulnar.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 9
+     },
+     {
+      "source": "gray-1910",
+      "page": 1039
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superficial-branch-of-ulnar-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Corre logo abaixo da pele da palma e dos dedos, sem proteção. Por isso se machuca em cortes e batidas.",
+    "refs": [
+     {
+      "source": "nervo-ulnar-no-punho",
+      "page": 2
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervo ulnar, no canal ulnar do punho.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 44876
+     },
+     {
+      "source": "gray-1910",
+      "page": 1039
+     }
+    ]
+   },
+   "sente": {
+    "text": "A face palmar do dedo mínimo e do lado ulnar do anelar.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 44876
+     },
+     {
+      "source": "gray-1910",
+      "page": 1040
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--deep-branch-of-ulnar-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Dificuldade nos movimentos finos da mão pode vir só deste ramo. A fratura do gancho do hamato, por pancada na palma, é uma das causas.",
+    "refs": [
+     {
+      "source": "nervo-ulnar-no-punho",
+      "page": 6
+     },
+     {
+      "source": "nervo-ulnar-no-punho",
+      "page": 7
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervo ulnar, no canal ulnar do punho.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 44877
+     },
+     {
+      "source": "gray-1910",
+      "page": 1039
+     }
+    ]
+   },
+   "passa": {
+    "text": "Passa por baixo do arco entre o pisiforme e o hamato, onde nascem os músculos do dedo mínimo, e atravessa o fundo da palma.",
+    "refs": [
+     {
+      "source": "nervo-ulnar-no-punho",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 1040
+     }
+    ]
+   },
+   "move": {
+    "text": "Músculos do dedo mínimo, interósseos palmares e dorsais, terceiro e quarto lumbricais, adutor do polegar e parte do flexor curto do polegar.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 9
+     },
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 44877
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 96
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 97
+     },
+     {
+      "source": "gray-1910",
+      "page": 1040
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--radial-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Encosta no úmero no terço de baixo do braço. Por isso a fratura da diáfise do úmero é a causa mais comum de lesão, e a pessoa não consegue estender o punho nem os dedos.",
+    "refs": [
+     {
+      "source": "lesao-do-nervo-radial",
+      "page": 5
+     },
+     {
+      "source": "lesao-do-nervo-radial",
+      "page": 7
+     }
+    ]
+   },
+   "sai": {
+    "text": "Fascículo posterior do plexo, com fibras de C5 a T1.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1032
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce por trás do úmero, entre as cabeças do tríceps e pelo sulco do nervo radial. Passa para a frente perto do cotovelo e se divide em ramo superficial e ramo profundo.",
+    "refs": [
+     {
+      "source": "lesao-do-nervo-radial",
+      "page": 2
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 4
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 1040
+     }
+    ]
+   },
+   "move": {
+    "text": "Tríceps, ancôneo, braquiorradial, supinador e os extensores do punho e dos dedos.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 51
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 70
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 73
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     },
+     {
+      "source": "gray-1910",
+      "page": 1040
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele de trás do braço e do antebraço e o dorso da mão, no lado do polegar.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "lesao-do-nervo-radial",
+      "page": 7
+     },
+     {
+      "source": "gray-1910",
+      "page": 1041
+     }
+    ]
+   },
+   "lesao": {
+    "text": "No braço: o punho e os dedos não se estendem, e a sensibilidade cai atrás do antebraço e no dorso da mão. O tríceps só enfraquece quando a lesão é alta, na axila.",
+    "refs": [
+     {
+      "source": "lesao-do-nervo-radial",
+      "page": 7
+     },
+     {
+      "source": "gray-1910",
+      "page": 1043
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-interosseous-nerve-of-forearm",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "A compressão dá dor no lado do cotovelo com fraqueza para estender o punho e os dedos.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     }
+    ]
+   },
+   "sai": {
+    "text": "É a continuação do ramo profundo do nervo radial, depois do supinador.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 1042
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce por trás do antebraço, entre os músculos extensores.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 1042
+     }
+    ]
+   },
+   "move": {
+    "text": "Extensores dos dedos, extensor ulnar do carpo, abdutor longo e extensores do polegar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77559
+     },
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 5
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 74
+     },
+     {
+      "source": "gray-1910",
+      "page": 1042
+     }
+    ]
+   },
+   "sente": {
+    "text": "Só articulações do punho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77559
+     },
+     {
+      "source": "gray-1910",
+      "page": 1042
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Dor no lado do cotovelo e fraqueza para estender o punho e os dedos. Costuma ficar preso no supinador.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 5
+     }
+    ]
+   }
+  }
+ }
+]
