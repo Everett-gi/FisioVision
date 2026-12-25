@@ -213,7 +213,7 @@
 }
 
 /* Tablet em pé: o sumário em duas colunas, embaixo da prancha. */
-@media (min-width: 40rem) and (max-width: 63.99rem) {
+@media (min-width: 40rem) and (max-width: 69.99rem) {
   .contents {
     columns: 2;
     column-gap: var(--space-6);
@@ -224,7 +224,7 @@
   }
 }
 
-@media (min-width: 64rem) {
+@media (min-width: 70rem) {
   .page {
     grid-template: auto 1fr / minmax(0, 1fr) 21rem;
     align-items: start;
@@ -248,7 +248,7 @@
 }
 
 /* Prancha larga: o corpo no meio, dois nomes de cada lado. */
-@media (min-width: 64rem), (orientation: landscape) and (max-height: 34rem) {
+@media (min-width: 60rem), (orientation: landscape) and (max-height: 34rem) {
   .sheet {
     inline-size: 100%;
   }
