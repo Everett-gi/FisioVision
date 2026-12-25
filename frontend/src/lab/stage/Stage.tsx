@@ -235,7 +235,7 @@ function Tracker({ loaded, marks, layer, compass, onDrawn }: TrackerProps) {
   return null
 }
 
-const PHOTO_CREDIT = 'FisioVision · modelos 3D: Z-Anatomy, Anatomed e BodyParts3D, CC BY-SA 4.0'
+const PHOTO_CREDIT = 'fisionation · modelos 3D: Z-Anatomy, Anatomed e BodyParts3D, CC BY-SA 4.0'
 
 /** Foto com o dobro da nitidez da tela e o crédito dos modelos, que a licença pede para acompanhar a imagem. */
 function Photographer({ ref }: { ref: React.Ref<{ photo: () => Promise<Blob | null> }> }) {

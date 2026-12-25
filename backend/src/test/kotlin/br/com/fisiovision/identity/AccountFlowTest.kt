@@ -97,7 +97,7 @@ class AccountFlowTest(private val mvc: MockMvc, private val json: JsonMapper, pr
             assertThat(code(login)).isEqualTo("CREDENCIAIS_INVALIDAS")
             assertThat(browser.post("/api/v1/auth/forgot-password", mapOf("email" to address)).status).isEqualTo(202)
         }
-        assertThat(mailbox.last(known).subject).isEqualTo("Crie uma nova senha no FisioVision")
+        assertThat(mailbox.last(known).subject).isEqualTo("Crie uma nova senha no fisionation")
     }
 
     @Test

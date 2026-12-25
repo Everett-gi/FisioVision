@@ -1,4 +1,4 @@
-# FisioVision
+# fisionation
 
 Plataforma de estudos de Fisioterapia em que cada informação mostra a fonte e a página de onde saiu.
 
@@ -23,7 +23,7 @@ Fases 0 a 8 do [roadmap](docs/ROADMAP.md) prontas; a 9, auditoria e lançamento,
 
 As telas de casos e protocolos estão prontas, mas vazias: o conteúdo depende dos PDFs das diretrizes e de relatos de caso publicados.
 
-O FisioVision é material de estudo. Não serve para diagnosticar nem para prescrever exercício a uma pessoa real.
+O fisionation é material de estudo. Não serve para diagnosticar nem para prescrever exercício a uma pessoa real.
 
 ## Rodar no computador
 

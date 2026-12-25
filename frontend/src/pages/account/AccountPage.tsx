@@ -9,7 +9,7 @@ import ui from '../../ui/parts.module.css'
 const message = (error: unknown) => (error instanceof Error ? error.message : undefined)
 
 const LINK_RESULT: Record<string, string> = {
-  PROVEDOR_EM_USO: 'Esta conta Google já está ligada a outra conta do FisioVision.',
+  PROVEDOR_EM_USO: 'Esta conta Google já está ligada a outra conta do fisionation.',
   PROVEDOR_FALHOU: 'O Google não concluiu a ligação. Tente de novo.',
 }
 

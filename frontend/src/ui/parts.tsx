@@ -10,7 +10,7 @@ import css from './parts.module.css'
 /** Título da página que mostra um item: vai também para a aba, que é o que o leitor de tela anuncia primeiro. */
 export function PageTitle({ children, className }: { children: string; className?: string }) {
   useEffect(() => {
-    document.title = `${children} · FisioVision`
+    document.title = `${children} · fisionation`
   }, [children])
   return <h1 className={className}>{children}</h1>
 }

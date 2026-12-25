@@ -81,7 +81,7 @@ O plano grátis manda 300 e-mails por dia.
    - DMARC (TXT)
 3. O Registro.br costuma completar o nome com o domínio. Se a Brevo mostrar `mail._domainkey.SEU.DOMINIO`, digite só `mail._domainkey`.
 4. Volte à Brevo e clique em autenticar. Pode levar algumas horas.
-5. **Remetente.** Na mesma área, em Senders, crie `FisioVision` com `nao-responda@SEU.DOMINIO`. Essa caixa não precisa existir.
+5. **Remetente.** Na mesma área, em Senders, crie `fisionation` com `nao-responda@SEU.DOMINIO`. Essa caixa não precisa existir.
 6. **Chave.** Na página [SMTP](https://app.brevo.com/settings/keys/smtp), gere uma **chave SMTP**. Não é a chave de API. Guarde o login (parecido com `abc123@smtp-brevo.com`) e a chave.
 
 Se a conta bloquear endereço desconhecido (Settings → Security → Authorized IPs), autorize o IP do servidor. O erro disso é `525 Unauthorized IP address`.
