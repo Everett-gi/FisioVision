@@ -21,7 +21,7 @@
  },
  "ligamentos-da-coluna-e-da-cabeca.json": {
   "date": "2026-12-25",
-  "sha256": "1380ad9be3e89fc685d84abdbea78e80055b8c4e9d5bd0f3ad7d559b8c017a68"
+  "sha256": "ed23bf6e84e559c1b6226980ac2563ed9676eafd3e7abda21cded029b7bfef07"
  },
  "ligamentos-da-pelve-e-da-perna.json": {
   "date": "2026-12-25",
@@ -29,7 +29,7 @@
  },
  "ligamentos-do-braco.json": {
   "date": "2026-12-25",
-  "sha256": "70537c2dcc5dcf240231ce559e812e6e5daaf6831cfbe2b18932e11605ea82e5"
+  "sha256": "c187b61e28e24a402e34d9c90201f4f91984c70c4c86774d3d2490738fbccaae"
  },
  "linfonodos.json": {
   "date": "2026-12-25",

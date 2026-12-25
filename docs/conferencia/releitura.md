@@ -6,6 +6,7 @@ Feito em 25/12/2026, com as 1.673 fichas escritas. As 1.830 estruturas do labora
 
 - Em cada lote, as frases foram comparadas de novo com as páginas citadas.
 - No fim, as fichas foram cruzadas entre si: o nervo que a ficha do músculo cita contra a lista de músculos da ficha do nervo, e o lado (direito ou esquerdo) de cada peça contra o texto.
+- Depois, 36 frases foram sorteadas e comparadas mais uma vez com a página: 35 batiam e uma não (hérnia no tórax). Por causa dela, todas as frases com número, "mais comum", "raro" ou "nunca" que citam artigo foram conferidas de novo.
 - Isso é conferência por inteligência artificial. Nenhum profissional de saúde leu.
 
 ## O que mudou na releitura
@@ -16,6 +17,9 @@ Feito em 25/12/2026, com as 1.673 fichas escritas. As 1.830 estruturas do labora
 | Digástrico (os dois ventres), bucinador e levantador do lábio e da asa do nariz | Ganharam o nervo, que estava vazio |
 | Veias intercostais superiores | Avisam que a peça do laboratório mostra quase todas as intercostais do lado |
 | Região sacral | Página certa para a ferida por pressão |
+| Discos do tórax | Dizia que a hérnia é rara. A fonte diz que raro é ela dar sintoma |
+| Cápsula do ombro | Dizia que o ombro sai para baixo. Agora diz que a luxação mais comum é para a frente, com fonte nova |
+| Ligamento escafolunar | Mesmo nome do laboratório em todas as fichas |
 
 ## O que ficou sem fonte
 

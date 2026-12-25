@@ -398,8 +398,12 @@
   "group": "Ligamentos do ombro",
   "fields": {
    "pratica": {
-    "text": "O ombro costuma sair para baixo, onde há menos músculo e ligamento de apoio.",
+    "text": "A luxação mais comum do ombro é para a frente. A cápsula tem menos apoio embaixo, e é por ali que o osso escapa.",
     "refs": [
+     {
+      "source": "luxacao-do-ombro-e-plexo",
+      "page": 1
+     },
      {
       "source": "openstax-anatomia-2e",
       "page": 9

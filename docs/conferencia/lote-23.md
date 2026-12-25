@@ -16,6 +16,7 @@ Pontos em que as fontes discordam ou não bastam, e o que foi escrito:
 | Extrínseco ou intrínseco: ligamento intercarpal dorsal | A revisão de 2022 põe entre os extrínsecos. O artigo de ultrassom de 2021 põe entre os intrínsecos | A ficha não escolhe: diz que cruza o dorso do carpo de lado a lado |
 | Teste do escafoide | Usado como teste de rotina. Estudo de 2022, p. 1: sensibilidade de 0,50 | Teste negativo não descarta |
 | Código da FMA do ligamento colateral ulnar do cotovelo | O cruzamento automático apontava para o ligamento do punho | Trocado à mão. A ficha usa outras fontes |
+| Para onde o ombro sai do lugar | OpenStax, cap. 9: para baixo, onde há menos apoio. Revisão de 2020, p. 1: a luxação para a frente é a mais comum das grandes articulações | Mais comum para a frente, com o osso escapando pela parte de baixo da cápsula |
 
 ## O que ficou vazio e por quê
 

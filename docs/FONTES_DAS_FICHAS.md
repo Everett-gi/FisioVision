@@ -2,7 +2,7 @@
 
 Gerado de `content/fontes.json` em 25/12/2026. São as fontes que entraram depois do [mapa do conteúdo](MAPA_DO_CONTEUDO.md). Todas são de licença aberta que permite uso comercial. Nenhuma é NC nem ND.
 
-Total: 329 fontes. A última coluna diz em quantas fichas cada uma aparece.
+Total: 330 fontes. A última coluna diz em quantas fichas cada uma aparece.
 
 | Obra | Publicação | Licença | Fichas |
 | --- | --- | --- | --- |
@@ -333,5 +333,6 @@ Total: 329 fontes. A última coluna diz em quantas fichas cada uma aparece.
 | [The role of foot pressure measurement in the prediction and prevention of diabetic foot ulceration-A comprehensive review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7317473/) | Diabetes/Metabolism Research and Reviews, 36(4):e3258, 2019 | CC BY 4.0 | 1 |
 | [Effectiveness of physiotherapist-led exercise interventions for burn rehabilitation: A systematic review and meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11687864/) | PLOS ONE, 19(12):e0316658, 2024 | CC BY 4.0 | 1 |
 | [High-Frequency Ultrasonography and Evaporimetry in Non-invasive Evaluation of the Nail Unit](https://pmc.ncbi.nlm.nih.gov/articles/PMC8236586/) | Frontiers in Medicine, 8:686470, 2021 | CC BY 4.0 | 1 |
+| [Brachial plexus injury after shoulder dislocation: a literature review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7186242/) | Neurosurgical Review, 43(2):407-423, 2018 | CC BY 4.0 | 1 |
 | [Anatomed: modelos 3D de anatomia (v3, 24/10/2026)](https://github.com/pitfa19/anatomed-mcp) | , 2026 | CC BY-SA 4.0 | 0 |
 | [Atlas Anatômico Humano: modelos 3D](https://github.com/Sacimia/anatomia/tree/b336ab7d0f23927164da52ddd8934c7a03b5befc/public/modelos) | GitHub, Sacimia/anatomia, 2026 | CC BY-SA 2.1 JP | 0 |

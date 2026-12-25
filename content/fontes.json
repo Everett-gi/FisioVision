@@ -7405,5 +7405,24 @@
    "pages": 10,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "luxacao-do-ombro-e-plexo",
+  "type": "ARTIGO",
+  "title": "Brachial plexus injury after shoulder dislocation: a literature review",
+  "authors": "Olga Gutkowska; Jacek Martynkiewicz; Maciej Urban; Jerzy Gosk",
+  "publisher": "Neurosurgical Review, 43(2):407-423",
+  "year": 2018,
+  "doi": "10.1007/s10143-018-1001-x",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7186242/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 14. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7186242.pdf",
+   "sha256": "48f6f89806adda70a7a968e39af1b724884f7597e85890752425b5e696e5e3bf",
+   "pages": 17,
+   "pagesWithoutText": 0
+  }
  }
 ]

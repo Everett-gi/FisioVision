@@ -13,6 +13,7 @@ Pontos em que as fontes discordam ou não bastam, e o que foi escrito:
 | Hérnia de disco e cirurgia | OpenStax, cap. 7, mostra a retirada do disco. Revisão de 2022, p. 1: parte das hérnias lombares diminui sozinha e o tratamento sem cirurgia vem primeiro na maioria | A ficha diz que algumas diminuem sem cirurgia |
 | Terapia manual na radiculopatia do pescoço | Muito usada. Revisão de 2016, p. 1: prova de nível baixo, e tração não foi melhor que tração falsa | Diz que pode aliviar e que a prova ainda é fraca |
 | Estalo da mandíbula | Costuma assustar. Revisão de 2019, p. 1 e 2: aparece em 33% de quem não tem queixa e em geral não pede tratamento | Diz que sem dor nem travamento em geral não precisa tratar |
+| Hérnia de disco no tórax | Costuma ser chamada de rara. Artigo de 2013, p. 1: aparece em 11 a 37% de quem não tem queixa; com sintoma, uma em um milhão por ano | Quase nunca dá sintoma |
 | Ligamento supraespinal | OpenStax: une os processos espinhosos torácicos e lombares. FMA 13425: da sétima cervical ao sacro | A FMA, mais exata, com a OpenStax de apoio |
 
 ## O que ficou vazio e por quê

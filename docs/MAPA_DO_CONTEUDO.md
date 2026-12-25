@@ -19,7 +19,7 @@ As quantidades são metas. Onde a fonte não sustentar uma afirmação, o campo 
 | 9. Coluna na clínica | Lombalgia; dor cervical | 40 questões, 2 casos, 2 protocolos, 1 linha do tempo | Diretriz VA/DoD de lombalgia e os artigos da coluna |
 | 10. Idoso, neurologia e respiratória | Quedas; AVC; DPOC; reabilitação após a UTI | 50 questões, 3 casos, 3 protocolos, 2 mapas | Diretriz VA/DoD de AVC, STEADI e os artigos da área |
 | 11. Profissão | Leis e história da fisioterapia no Brasil | 15 questões, 1 linha do tempo | Leis brasileiras e o artigo de história |
-| 12. Todas as estruturas do laboratório | Nervos, vasos, órgãos, cérebro, ligamentos, ossos, músculos, fáscias, linfonodos, glândulas, regiões e pele | Fichas das 1.673 estruturas que não tinham (lotes 10 a 29); 118 questões; 12 mapas | OpenStax, Hands-on Anatomy, FMA, Gray de 1910 (nunca sozinho) e [329 fontes novas](FONTES_DAS_FICHAS.md) |
+| 12. Todas as estruturas do laboratório | Nervos, vasos, órgãos, cérebro, ligamentos, ossos, músculos, fáscias, linfonodos, glândulas, regiões e pele | Fichas das 1.673 estruturas que não tinham (lotes 10 a 29); 118 questões; 12 mapas | OpenStax, Hands-on Anatomy, FMA, Gray de 1910 (nunca sozinho) e [330 fontes novas](FONTES_DAS_FICHAS.md) |
 
 Regras que valem para todos os blocos:
 
