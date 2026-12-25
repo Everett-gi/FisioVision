@@ -15,7 +15,7 @@ import { Rubric, StepCard } from '../../clinical/CasePages'
 import cl from '../../clinical/Clinical.module.css'
 import { ProtocolContent } from '../../clinical/ProtocolPages'
 import { CitedList, EducationalNotice } from '../../clinical/parts'
-import { openSteps } from '../../clinical/words'
+import { openSteps, SOURCES_SEAL } from '../../clinical/words'
 import { Link, useNavigate, useParams } from '../../nav'
 import { when } from '../../quiz/words'
 import { formCss as css, Field, FormError } from '../../ui/forms'
@@ -488,8 +488,8 @@ function Review(props: {
           </div>
           {open.review.method === 'IA' && (
             <p>
-              Quem estuda vai ler: “Conferido por inteligência artificial com as fontes. Nenhum profissional
-              de saúde revisou.” Se você conferir as páginas, o selo passa a dizer que foi você.
+              Quem estuda vai ler: “{SOURCES_SEAL}” Se você conferir as páginas, o selo passa a dizer que foi
+              você.
             </p>
           )}
           {dirty && <p>Há mudança não salva. Salve ou recarregue a página antes de publicar.</p>}

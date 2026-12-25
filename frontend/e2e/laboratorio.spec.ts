@@ -207,7 +207,7 @@ test('ficha de nervo mostra os campos dela, quem conferiu e o grupo', async ({ p
       'Na fisioterapia',
       'O que sente',
     ])
-    await expect(page.getByText('Nenhum profissional de saúde revisou.')).toBeVisible()
+    await expect(page.getByText('Conferido com base nas fontes presentes no acervo.')).toBeVisible()
     await expect(page.getByText('nervos da pele da perna')).toBeVisible()
   }
 })

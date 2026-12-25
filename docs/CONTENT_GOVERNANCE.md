@@ -53,7 +53,7 @@ Cada estrutura tem um tipo, e cada tipo tem os seus campos ([ADR-0019](adr/0019-
 - quando a fonte só fala do grupo, a ficha diz de que grupo ela fala
 - livro antigo, em domínio público, só entra junto com uma fonte atual que diga o mesmo
 
-Ficha conferida por IA mostra o selo: "Conferido por inteligência artificial com as fontes. Nenhum profissional de saúde revisou." Vale para o arquivo que ela leu: quem mudar um arquivo de `content/fichas` compara de novo com as fontes e roda `node tools/conferencia/assinar.mjs AAAA-MM-DD arquivo.json`. Texto que você editar na tela perde o selo.
+Ficha conferida por IA mostra o selo: "Conferido com base nas fontes presentes no acervo." ([ADR-0020](adr/0020-frase-do-selo.md)) Vale para o arquivo que ela leu: quem mudar um arquivo de `content/fichas` compara de novo com as fontes e roda `node tools/conferencia/assinar.mjs AAAA-MM-DD arquivo.json`. Texto que você editar na tela perde o selo.
 
 ## Tirar fonte sem licença
 
@@ -127,7 +127,7 @@ Com o rascunho completo e salvo, a parte "Revisão" lista cada página citada, c
 
 As revisões de todas as versões ficam na página do caso ou do protocolo. Quem estuda vê a data e as páginas conferidas, sem o seu nome.
 
-Os casos e protocolos que vêm com o app já chegam com a conferência feita por IA, e o selo diz isso: "Conferido por inteligência artificial com as fontes. Nenhum profissional de saúde revisou." Você pode publicar assim ou clicar em "Conferir eu mesmo"; aí o selo passa a dizer que foi você. O que foi comparado e o que mudou está em [conferencia/clinica.md](conferencia/clinica.md).
+Os casos e protocolos que vêm com o app já chegam com a conferência feita por IA. O selo diz: "Conferido com base nas fontes presentes no acervo." Dentro dele, a tela explica que foi a IA que comparou. Você pode publicar assim ou clicar em "Conferir eu mesmo"; aí o selo passa a dizer que foi você. O que foi comparado e o que mudou está em [conferencia/clinica.md](conferencia/clinica.md).
 
 A conferência da IA vale para o texto que ela leu. Quem mudar um arquivo de `content/casos` ou `content/protocolos` compara de novo com as fontes e roda `node tools/conferencia/assinar.mjs AAAA-MM-DD id`. Sem isso, o arquivo entra sem revisão e o teste falha. Rascunho que você não editou, não conferiu e não publicou acompanha o arquivo quando o app é atualizado ([ADR-0017](adr/0017-conferencia-clinica-por-ia.md)).
 

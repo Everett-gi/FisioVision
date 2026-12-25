@@ -58,6 +58,10 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Registro
 
+### 25/12/2026, a frase do selo
+
+O dono pediu que o selo diga "Conferido com base nas fontes presentes no acervo". Vale para fichas, casos e protocolos: [ADR-0020](adr/0020-frase-do-selo.md). Os PRs 44 a 68 foram para o site no mesmo dia, com 1.672 fichas, 118 questões e 12 mapas em rascunho.
+
 ### 25/12/2026, fase 10: tudo que é novo conferido frase por frase
 
 O dono viu o site de ensaio e mandou verificar o conteúdo inteiro.
