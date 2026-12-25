@@ -64,6 +64,7 @@ O dono mandou conferir "tudo como um anatomista faria" e aceitou trocar a frase 
 - o selo agora diz "Conferido por inteligência artificial com as fontes. Nenhum profissional de saúde revisou." Se o dono conferir um item, o selo passa a dizer que foi ele
 - a conferência vale para um texto: se o arquivo mudar, ela cai, e o teste avisa
 - as correções chegam aos rascunhos que já estão no site, se ninguém mexeu neles
+- no Safari, o índice do laboratório pulava ao rolar, e o clique podia cair na estrutura de baixo. A lista estimava a altura das linhas que não estavam à vista, e os nomes de duas linhas eram mais altos. Agora ela mede todas, e abre tão rápido quanto antes
 
 Nada foi publicado. O que mudou, item por item: [conferencia/clinica.md](conferencia/clinica.md). A decisão: [ADR-0017](adr/0017-conferencia-clinica-por-ia.md).
 
