@@ -3415,5 +3415,461 @@
    "pages": 5,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "territorios-das-arterias-do-cerebro",
+  "type": "ARTIGO",
+  "title": "Digital 3D Brain MRI Arterial Territories Atlas",
+  "authors": "Chin-Fu Liu; Johnny Hsu; Xin Xu; Ganghyun Kim; Shannon M. Sheppard; Erin L. Meier; Michael I. Miller; Argye E. Hillis; Andreia V. Faria",
+  "publisher": "Scientific Data, 10(1):74",
+  "year": 2023,
+  "doi": "10.1038/s41597-022-01923-0",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9899211/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 17. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9899211.pdf",
+   "sha256": "7f1833cb2d7eeab4d2175e73ee9521108fc682661d2eac9f839d478ad5a8b51c",
+   "pages": 17,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "visao-apos-avc",
+  "type": "ARTIGO",
+  "title": "Systematic evaluation of high-level visual deficits and lesions in posterior cerebral artery stroke",
+  "authors": "Ro Julia Robotham; Grace E Rice; Alex P Leff; Matthew A Lambon Ralph; Randi Starrfelt",
+  "publisher": "Brain Communications, 5(2):fcad050",
+  "year": 2023,
+  "doi": "10.1093/braincomms/fcad050",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10018645/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10018645.pdf",
+   "sha256": "e243f7ab8bb62504d05fd753a6320dcf76b49213208d014652886f106d31bc84",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "oclusao-da-basilar",
+  "type": "ARTIGO",
+  "title": "European Stroke Organisation (ESO) and European Society for Minimally Invasive Neurological Therapy (ESMINT) guideline on acute management of basilar artery occlusion",
+  "authors": "Daniel Strbian; Georgios Tsivgoulis; Johanna Ospel; Silja Räty; Petra Cimflova; Georgios Georgiopoulos; Teresa Ullberg; Caroline Arquizan; Jan Gralla; Kamil Zelenak; Salman Hussain; Jens Fiehler; Patrik Michel; Guillaume Turc; Wim H van Zwam",
+  "publisher": "Journal of NeuroInterventional Surgery, 16(9):1-32",
+  "year": 2024,
+  "doi": "10.1136/jnis-2024-022053",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11347260/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 31. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11347260.pdf",
+   "sha256": "48f2b5f872ce99804a663e8c95f1749d60c757e3c7538055c2f7b268c9a7d980",
+   "pages": 32,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "sindrome-do-encarceramento",
+  "type": "ARTIGO",
+  "title": "Locked-In Syndrome: A Systematic Review of Long-Term Management and Prognosis",
+  "authors": "Taras Halan; Juan Fernando Ortiz; Dinesh Reddy; Abbas Altamimi; Abimbola O Ajibowo; Stephanie P Fabara",
+  "publisher": "Cureus",
+  "year": 2021,
+  "doi": "10.7759/cureus.16727",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8402869/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8402869.pdf",
+   "sha256": "35b21a28aa82713754fc370cec1124be04f9dd59690fcd9e7bac2c3a4c3818c6",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arterias-lenticuloestriadas",
+  "type": "ARTIGO",
+  "title": "Visualisation of lenticulostriate arteries using contrast-enhanced time-of-flight magnetic resonance angiography at 7 Tesla",
+  "authors": "Christopher N. Osuafor; Catarina Rua; Andrew D. Mackinnon; Marco Egle; Philip Benjamin; Daniel J. Tozer; Christopher T. Rodgers; Hugh S. Markus",
+  "publisher": "Scientific Reports, 12(1):20306",
+  "year": 2022,
+  "doi": "10.1038/s41598-022-24832-z",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9700841/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 9. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9700841.pdf",
+   "sha256": "e5230bde939d8b857df767a2ec79e12750516d57388a3e53816e6bdf6767c041",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-meningea-media",
+  "type": "ARTIGO",
+  "title": "Middle Meningeal Artery Embolization and the Treatment of a Chronic Subdural Hematoma",
+  "authors": "Likowsky L Désir; Randy D'Amico; Thomas Link; Danilo Silva; Jason A Ellis; Omer Doron; David  J Langer; Rafael Ortiz; Yafell Serulle",
+  "publisher": "Cureus",
+  "year": 2021,
+  "doi": "10.7759/cureus.18868",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8570051/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8570051.pdf",
+   "sha256": "ddb879f838ec05e1ff1cf751b3336ed665164c423d8ef9457b85e7b45cae5082",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-oftalmica",
+  "type": "ARTIGO",
+  "title": "Anatomy of the Ophthalmic Artery: A Review concerning Its Modern Surgical and Clinical Applications",
+  "authors": "Adamantios Michalinos; Sofia Zogana; Evangelos Kotsiomitis; Antonios Mazarakis; Theodore Troupis",
+  "publisher": "Anatomy Research International, 2015:1-8",
+  "year": 2015,
+  "doi": "10.1155/2015/591961",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4655262/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1; a versão 3.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4655262.pdf",
+   "sha256": "f30c4f5a211cbf0fc8493f712da6513a392ab4f3494446448e83a7e078a0683a",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-esfenopalatina",
+  "type": "ARTIGO",
+  "title": "The sphenopalatine artery: a surgical challenge in epistaxis",
+  "authors": "Gustavo Lara Rezende; Vitor Yamashiro Rocha Soares; Waldete Cabral Moraes; Carlos Augusto Costa Pires de Oliveira; Márcio Nakanishi",
+  "publisher": "Brazilian Journal of Otorhinolaryngology, 78(4):42-47",
+  "year": 2015,
+  "doi": "10.1590/S1808-86942012000400009",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9446192/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença no registro do artigo no PMC (Creative Commons Attribution), sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9446192.pdf",
+   "sha256": "3406b6cc02a3167f5ded57944be6f0749f57642199e29bcf1005b7225e2e2c20",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-espinal-anterior",
+  "type": "ARTIGO",
+  "title": "Role of the Cervical Anterior Spinal Artery in the Endovascular Treatment of Vascular Diseases: Bystander, Accomplice, Victim, or Friend?",
+  "authors": "Kun Zhang; Chao Li; Kun Hou; Jinlu Yu",
+  "publisher": "Frontiers in Neurology, 12:761006",
+  "year": 2021,
+  "doi": "10.3389/fneur.2021.761006",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8576071/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 15; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8576071.pdf",
+   "sha256": "52c34fe74bc08f1de94eed5221fbffa8ed053141a008799ed70699e42f4c63a1",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "veia-jugular-externa",
+  "type": "ARTIGO",
+  "title": "Anatomical Variations of the External Jugular Vein: A Pictorial and Critical Review",
+  "authors": "Mugurel Constantin Rusu; Răzvan Costin Tudose; Alexandra Diana Vrapciu; Corneliu Toader; Şerban Arghir Popescu",
+  "publisher": "Medicina, 59(3):622",
+  "year": 2023,
+  "doi": "10.3390/medicina59030622",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10052824/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10052824.pdf",
+   "sha256": "30f2faf546753ef67be98dee62a222c0cce8b63676ffbdba9be034b7ca2c3352",
+   "pages": 24,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-etmoidal-anterior",
+  "type": "ARTIGO",
+  "title": "Anatomical landmarks for localisation of the anterior ethmoidal artery: a combined radiological and cadaveric (endoscopic) study",
+  "authors": "Livashin Naidu; Lindokuhle A. Sibiya; Okikioluwa S. Aladeyelu; Carmen O. Rennie",
+  "publisher": "Surgical and Radiologic Anatomy, 45(5):545-554",
+  "year": 2023,
+  "doi": "10.1007/s00276-023-03122-x",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10129993/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 10. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10129993.pdf",
+   "sha256": "932f6901413f3c8cac044e29b2c488cfeaaba202e759e45b57458b44678d5328",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-alveolar-superior",
+  "type": "ARTIGO",
+  "title": "Evaluation of the position of the posterior superior alveolar artery in relation to the maxillary sinus using the Cone-Beam computed tomography scans",
+  "authors": "MT Chitsazi; A Shirmohammadi; M Faramarzi; F Esmaieli; S Chitsazi",
+  "publisher": "Journal of Clinical and Experimental Dentistry:0-0",
+  "year": 2017,
+  "doi": "10.4317/jced.53213",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5347288/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença no registro do artigo no PMC (Creative Commons Attribution), sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5347288.pdf",
+   "sha256": "d37f870e03e5f7945d93d372a5c5dff6c8ec1085ec6363424ec070fcb82532a1",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "faringea-ascendente",
+  "type": "ARTIGO",
+  "title": "Origin Variants of the Ascending Pharyngeal Artery and Sequential External Carotid Branching Classification",
+  "authors": "Rodica Narcisa Calotă; Alexandra Diana Vrapciu; Sorin Hostiuc; Marius Ioan Rusu; Răzvan Costin Tudose; Mihail Silviu Tudosie; George Triantafyllou; Maria Piagkou; Mugurel Constantin Rusu",
+  "publisher": "Diagnostics, 15(24):3106",
+  "year": 2025,
+  "doi": "10.3390/diagnostics15243106",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12732154/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12732154.pdf",
+   "sha256": "06e047deefa69af4554d419e83a5db1730727c8d1fd9e2602656de9dac3e6a18",
+   "pages": 36,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "carotida-externa",
+  "type": "ARTIGO",
+  "title": "Morphometric Study and Branching Patterns of External Carotid Artery Using Computed Tomography Angiography Among the South Indian Population: A Retrospective Study",
+  "authors": "Nandhini Sasikumar; Vijayalakshmi S; Gunapriya Raghunath; Balaji Karunakaran; Nithya S; Priya Dharshini KS; Kumaresan M; Sankara Narayanan G; Karthikeyan Gurusamy; Yuvaraj Maria Francis",
+  "publisher": "Cureus",
+  "year": 2023,
+  "doi": "10.7759/cureus.35624",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10065170/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 1, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10065170.pdf",
+   "sha256": "f5231f2666487232e52e4c4b6ed249a0c95df8f81b0346c8c325d4474058b32b",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-facial",
+  "type": "ARTIGO",
+  "title": "Analyzing the Anatomical Characteristics of the Facial Artery Branches: A Human Cadaveric Study",
+  "authors": "Getsy Metilda; Lakshmi Rathan A C; Pratheepa S Natarajan; Vivek N; Jyotsna Rajan",
+  "publisher": "Cureus",
+  "year": 2024,
+  "doi": "10.7759/cureus.71149",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11548982/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11548982.pdf",
+   "sha256": "fac35e76abae0609e5a1975e0a04eec051fcf6d6bee4ff0048f4e2f8356c34d2",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "transversa-da-face",
+  "type": "ARTIGO",
+  "title": "The transverse facial artery anatomy: Implications for plastic surgery procedures",
+  "authors": "Mateusz Koziej; Jakub Polak; Jakub Wnuk; Marek Trybus; Jerzy Walocha; Anna Chrapusta; Paweł Brzegowy; Ewa Mizia; Tadeusz Popiela; Mateusz Hołda",
+  "publisher": "PLOS ONE, 14(2):e0211974",
+  "year": 2019,
+  "doi": "10.1371/journal.pone.0211974",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6366864/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6366864.pdf",
+   "sha256": "5cd588b5f0f27eac843031a36f5703be495bf11707ac4c911bec43ceb0fc13ad",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-temporal-superficial",
+  "type": "ARTIGO",
+  "title": "Clinical importance of the superficial temporal artery in neurovascular diseases: A PRISMA-compliant systematic review",
+  "authors": "Kun Hou; Yunbao Guo; Kan Xu; Jinlu Yu",
+  "publisher": "International Journal of Medical Sciences, 16(10):1377-1385",
+  "year": 2019,
+  "doi": "10.7150/ijms.36698",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6818193/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6818193.pdf",
+   "sha256": "1a1a2332abaccf53a1c1cf003482ee6715f44ce28abdf2717d7fe4c0a396ae56",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-maxilar",
+  "type": "ARTIGO",
+  "title": "Mapping the Maxillary Artery and Lateral Pterygoid Muscle Relationship: Insights from Radiological and Meta-Analytic Evidence",
+  "authors": "Maria Piagkou; George Triantafyllou; Panagiotis Papadopoulos-Manolarakis; Fotis Demetriou; George Tsakotos; Łukasz Olewnik; Fabrice Duparc",
+  "publisher": "Medicina, 61(7):1201",
+  "year": 2025,
+  "doi": "10.3390/medicina61071201",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12299694/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12299694.pdf",
+   "sha256": "fb1492720769fbffd4668f1164473b78475ae5cd92fca10990fbd6d908563bd8",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "veia-facial",
+  "type": "ARTIGO",
+  "title": "The Course and Variation of the Facial Vein in the Face—Known and Unknown Facts: An Anatomical Study",
+  "authors": "Martin Siwetz; Hannes Widni-Pajank; Niels Hammer; Ulrike Pilsl; Simon Bruneder; Andreas Wree; Veronica Antipova",
+  "publisher": "Medicina, 59(8):1479",
+  "year": 2023,
+  "doi": "10.3390/medicina59081479",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10456631/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10456631.pdf",
+   "sha256": "ef9b45beea6c7f1d1be78b865b85c33f8da1449afbdb43d256e32767373b1b77",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "veia-facial-e-seios",
+  "type": "ARTIGO",
+  "title": "New Insights into the Communications of the Facial Vein with the Dural Venous Sinuses",
+  "authors": "Martin Siwetz; Hannes Widni-Pajank; Niels Hammer; Ulrike Pilsl; Simon Bruneder; Andreas Wree; Veronica Antipova",
+  "publisher": "Medicina, 59(3):609",
+  "year": 2023,
+  "doi": "10.3390/medicina59030609",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10052974/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10052974.pdf",
+   "sha256": "12021ddcaedb439db042cdff18bbf46e5a2f5670e61a9c026a885852dd110adf",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "nuca-e-nervo-occipital",
+  "type": "ARTIGO",
+  "title": "Topographical study of the trapezius muscle, greater occipital nerve, and occipital artery for facilitating blockade of the greater occipital nerve",
+  "authors": "Hyung-Jin Won; Hyun-Ju Ji; Jae Kyeong Song; Yeon-Dong Kim; Hyung-Sun Won",
+  "publisher": "PLOS ONE, 13(8):e0202448",
+  "year": 2018,
+  "doi": "10.1371/journal.pone.0202448",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6093687/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6093687.pdf",
+   "sha256": "facfc14fa2a840b64e5b408f8e29322b731fdd66b87b0ef390d2471ae7a28579",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "trombose-venosa-cerebral",
+  "type": "ARTIGO",
+  "title": "Diagnosis and Treatment of Cerebral Venous Thrombosis: A Review",
+  "authors": "Yaxi Luo; Xin Tian; Xuefeng Wang",
+  "publisher": "Frontiers in Aging Neuroscience, 10:2",
+  "year": 2018,
+  "doi": "10.3389/fnagi.2018.00002",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5797620/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 15; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5797620.pdf",
+   "sha256": "7fc8b832e93d59a1e30eec10b1414133647997f15b112376bb826b0d9f3a589a",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "circulo-arterial",
+  "type": "ARTIGO",
+  "title": "Variations in the Circle of Willis in a large population sample using 3D TOF angiography: The Tromsø Study",
+  "authors": "Lars B. Hindenes; Asta K. Håberg; Liv Hege Johnsen; Ellisiv B. Mathiesen; David Robben; Torgil R. Vangberg",
+  "publisher": "PLOS ONE, 15(11):e0241373",
+  "year": 2020,
+  "doi": "10.1371/journal.pone.0241373",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7608873/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7608873.pdf",
+   "sha256": "559403096bc848401ce62b416a8fd091838f016ae3f37f0ce990b3040e89b80f",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-vertebral",
+  "type": "ARTIGO",
+  "title": "Radiological anatomy of the intracranial vertebral artery in a select South African cohort of patients",
+  "authors": "B. R. Omotoso; R. Harrichandparsad; K. S. Satyapal; I. G. Moodley; L. Lazarus",
+  "publisher": "Scientific Reports, 11(1):12138",
+  "year": 2021,
+  "doi": "10.1038/s41598-021-91744-9",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8190432/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 9. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8190432.pdf",
+   "sha256": "bae5bcbd6c7f0bf710a6393dc24e2b0aa4cf88b11070ca4cda7ee29b81e97f7c",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
  }
 ]
