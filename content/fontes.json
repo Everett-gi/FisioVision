@@ -4441,5 +4441,442 @@
    "pages": 9,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "anatomia-e-carga-do-punho",
+  "type": "ARTIGO",
+  "title": "Anatomy, Biomechanics, and Loads of the Wrist Joint",
+  "authors": "Jörg Eschweiler; Jianzhang Li; Valentin Quack; Björn Rath; Alice Baroncini; Frank Hildebrand; Filippo Migliorini",
+  "publisher": "Life, 12(2):188",
+  "year": 2022,
+  "doi": "10.3390/life12020188",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8880601/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8880601.pdf",
+   "sha256": "96e3edeb6f753c2649e97dc6ba4b84af9d313e4517ff9719d55ae69bd7ccc0dc",
+   "pages": 17,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "trauma-e-instabilidade-do-carpo",
+  "type": "ARTIGO",
+  "title": "Imaging Diagnosis and Management of Carpal Trauma and Instability—An Illustrated Guide",
+  "authors": "Chukwuemeka K. Okoro; Matthew R. Skalski; Dakshesh B. Patel; Eric A. White; George R. Matcuk",
+  "publisher": "Life, 13(7):1426",
+  "year": 2023,
+  "doi": "10.3390/life13071426",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10381215/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10381215.pdf",
+   "sha256": "0181e167254a172bacf1bf9a4dcae237654abd417f47767d888a7a2eb0c6a7cd",
+   "pages": 29,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ultrassom-dos-ligamentos-do-punho",
+  "type": "ARTIGO",
+  "title": "Sonoanatomy and Stepwise/Systematic Ultrasound Examination of the Extrinsic/Intrinsic Wrist Ligaments",
+  "authors": "Jia-Chi Wang; Wei-Ting Wu; Ke-Vin Chang; Lan-Rong Chen; Yuko Nakashima; Levent Özçakar",
+  "publisher": "Diagnostics, 11(10):1834",
+  "year": 2021,
+  "doi": "10.3390/diagnostics11101834",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8534780/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8534780.pdf",
+   "sha256": "57dc7f839e0ab3c3d720eb23d1501380a37e162d255e68c8c1829c8af323af4a",
+   "pages": 18,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "anatomia-do-ombro-na-imagem",
+  "type": "ARTIGO",
+  "title": "Shoulder Anatomy and Normal Variants",
+  "authors": "Redouane Kadi; Annemieke Milants; Maryam Shahabpour",
+  "publisher": "Journal of the Belgian Society of Radiology, 101(S2):3",
+  "year": 2017,
+  "doi": "10.5334/jbr-btr.1467",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6251069/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 18. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6251069.pdf",
+   "sha256": "b14b746e661b470f704ec5331833d628e6145c33334bf9ae6cb21b9d2eb624d7",
+   "pages": 18,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ligamentos-glenoumerais",
+  "type": "ARTIGO",
+  "title": "The Glenohumeral Ligaments of the Anterior Aspect of the Shoulder: Anatomical Patterning and Morphometry",
+  "authors": "Emilio González-Arnay; Artimes García-Parra; Isabel Pérez-Santos; Marye Merce Méndez-Ojeda; Elena Bañón-Boulet; Pablo Díaz-Rojas; Lidia Real-Yanes; Noé Liria-Martín; Marta Rodríguez-Padrón; Mario Fajardo-Pérez",
+  "publisher": "Journal of Functional Morphology and Kinesiology, 11(2):209",
+  "year": 2026,
+  "doi": "10.3390/jfmk11020209",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13301648/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13301648.pdf",
+   "sha256": "6a78b23ee571d07f6d48f54aca89d151ad744f52d095c2b8bb9e527dccc9ac06",
+   "pages": 19,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "capsula-do-ombro",
+  "type": "ARTIGO",
+  "title": "Anatomic analysis of the whole articular capsule of the shoulder joint, with reference to the capsular attachment and thickness",
+  "authors": "Daisuke Momma; Akimoto Nimura; Satoru Muro; Hitomi Fujishiro; Takashi Miyamoto; Tadanao Funakoshi; Tomoyuki Mochizuki; Norimasa Iwasaki; Keiichi Akita",
+  "publisher": "Journal of Experimental Orthopaedics, 5(1):16",
+  "year": 2018,
+  "doi": "10.1186/s40634-018-0134-8",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5992113/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5992113.pdf",
+   "sha256": "ba9b2b2038dec660f5dc03fec1ab01b276f74e67ed32571ed662a08e4bd5a5f2",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ligamentos-do-cotovelo",
+  "type": "ARTIGO",
+  "title": "The elbow: review of anatomy and common collateral ligament complex pathology using MRI",
+  "authors": "José Acosta Batlle; Luis Cerezal; María Dolores López Parra; Beatriz Alba; Santiago Resano; Javier Blázquez Sánchez",
+  "publisher": "Insights into Imaging, 10(1):43",
+  "year": 2019,
+  "doi": "10.1186/s13244-019-0725-7",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6447645/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6447645.pdf",
+   "sha256": "35c37c10ee8a0f329467ed4553df7c6e54f824669edc3681ea710ff399cd3497",
+   "pages": 25,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ligamentos-da-acromioclavicular",
+  "type": "ARTIGO",
+  "title": "Acromioclavicular joint instability on cross-body adduction view: the biomechanical effect of acromioclavicular and coracoclavicular ligaments sectioning",
+  "authors": "Shimpei Kurata; Kazuya Inoue; Takamasa Shimizu; Mitsuyuki Nagashima; Hirakazu Murayama; Kenji Kawamura; Shohei Omokawa; Pasuk Mahakkanukrauh; Yasuhito Tanaka",
+  "publisher": "BMC Musculoskeletal Disorders, 23(1):279",
+  "year": 2022,
+  "doi": "10.1186/s12891-022-05245-5",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8943985/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8943985.pdf",
+   "sha256": "5f0d721b907dc4f1932a14567e34004c906958e4e2e85f3b8421d45047096beb",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "articulacao-esternoclavicular",
+  "type": "ARTIGO",
+  "title": "Balser Plate Stabilization for Traumatic Sternoclavicular Instabilities or Medial Clavicle Fractures: A Case Series and Literature Review",
+  "authors": "Wei‐lou Feng; Xiao Cai; Shu‐hao Li; Zi‐jun Li; Kun Zhang; Hao Wang; Jun Zhang; Yang‐jun Zhu; Dong‐xu Feng",
+  "publisher": "Orthopaedic Surgery, 12(6):1627-1634",
+  "year": 2020,
+  "doi": "10.1111/os.12726",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7767773/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7767773.pdf",
+   "sha256": "9a69b9cd12e1196b1752b4389a0b50ecc986fc4cc69013ef29db283944ddb24b",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "alongar-o-ligamento-coracoumeral",
+  "type": "ARTIGO",
+  "title": "Stretching positions for the coracohumeral ligament: Strain measurement during passive motion using fresh/frozen cadaver shoulders",
+  "authors": "Tomoki Izumi; Mitsuhiro Aoki; Yoshitaka Tanaka; Eiichi Uchiyama; Daisuke Suzuki; Shigenori Miyamoto; Mineko Fujimiya",
+  "publisher": "Sports Medicine, Arthroscopy, Rehabilitation, Therapy & Technology, 3(1):2",
+  "year": 2011,
+  "doi": "10.1186/1758-2555-3-2",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3033355/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 2.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC3033355.pdf",
+   "sha256": "84e2ba6873459a5d596b838860ea918bae72e2b80dd6ec582aed2cd11b4d310a",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "nervo-supraescapular",
+  "type": "ARTIGO",
+  "title": "Suprascapular Nerve Pathology: A Review of the Literature",
+  "authors": "Lazaros Kostretzis; Ioannis Theodoroudis; Achilleas Boutsiadis; Nikolaos Papadakis; Pericles Papadopoulos",
+  "publisher": "The Open Orthopaedics Journal, 11(1):140-153",
+  "year": 2017,
+  "doi": "10.2174/1874325001711010140",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5366386/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 14. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5366386.pdf",
+   "sha256": "b234008f241fb0b036ccdc294efe08a4c11c02cafd415c534f160707468038f5",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "luxacao-da-cabeca-do-radio",
+  "type": "ARTIGO",
+  "title": "Biomechanical study of isolated radial head dislocation",
+  "authors": "Naoki Hayami; Shohei Omokawa; Akio Iida; Jirachart Kraisarin; Hisao Moritomo; Pasuk Mahakkanukrauh; Takamasa Shimizu; Kenji Kawamura; Yasuhito Tanaka",
+  "publisher": "BMC Musculoskeletal Disorders, 18(1):470",
+  "year": 2017,
+  "doi": "10.1186/s12891-017-1829-1",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5697087/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5697087.pdf",
+   "sha256": "c26941baf065d149722f4708e84528b00f470ba991615cc541e1b28ee1042182",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "membrana-interossea-do-antebraco",
+  "type": "ARTIGO",
+  "title": "Digitalization of the IOM: A comprehensive cadaveric study for obtaining three-dimensional models and morphological properties of the forearm’s interosseous membrane",
+  "authors": "Fabio Carrillo; Simon Suter; Fabio A. Casari; Reto Sutter; Ladislav Nagy; Jess G. Snedeker; Philipp Fürnstahl",
+  "publisher": "Scientific Reports, 10(1):6401",
+  "year": 2020,
+  "doi": "10.1038/s41598-020-63436-3",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7156465/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 15. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7156465.pdf",
+   "sha256": "f1953657a69d10eb9cbd658a8aaba836750deb0169b9f5b88c77138c0e5bb8ab",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "fibrocartilagem-triangular",
+  "type": "ARTIGO",
+  "title": "Sonographic Anatomy and Imaging of the Triangular Fibrocartilage Complex and the Distal Radio‐Ulnar Joint",
+  "authors": "Craig Winnett; Michelle Fenech",
+  "publisher": "Australasian Journal of Ultrasound in Medicine, 28(3):e70012",
+  "year": 2025,
+  "doi": "10.1002/ajum.70012",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12209593/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12209593.pdf",
+   "sha256": "3f3e8cc88c65c3df6f3926328c18bc261dd9a338a8c50f061c28b2c5bc246e4a",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "capuz-extensor-e-placa-palmar",
+  "type": "ARTIGO",
+  "title": "Boxer's knuckle: Sonographic anatomy and assessment of sagittal band tears of the dorsal hood",
+  "authors": "Michelle Fenech",
+  "publisher": "Australasian Journal of Ultrasound in Medicine, 26(4):216-229",
+  "year": 2023,
+  "doi": "10.1002/ajum.12363",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10716571/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10716571.pdf",
+   "sha256": "6d8ef38fa3adc127de594f1ad47d7c09b45c34e19290908ff1cc60d1946f2682",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "placa-volar-do-dedo",
+  "type": "ARTIGO",
+  "title": "The role of ultrasonography in diagnosing acute closed volar plate injury of proximal interphalangeal joint",
+  "authors": "Tiezheng Wang; Fei Guo; Hengtao Qi; Liyuan Cui; Lihua Liu; Shougang Bao; Jianbo Teng",
+  "publisher": "BMC Medical Imaging, 23(1):117",
+  "year": 2023,
+  "doi": "10.1186/s12880-023-01079-2",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10478303/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10478303.pdf",
+   "sha256": "e5973cadc7033599730b16d14106aa7dd5a243a6523f3e24dcf529913c23521c",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ligamento-colateral-do-polegar",
+  "type": "ARTIGO",
+  "title": "Rupture of the ulnar collateral ligament of the thumb – a review",
+  "authors": "Mandhkani Mahajan; Steven J Rhemrev",
+  "publisher": "International Journal of Emergency Medicine, 6(1):31",
+  "year": 2013,
+  "doi": "10.1186/1865-1380-6-31",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3765347/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 2.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC3765347.pdf",
+   "sha256": "7c2eaebb6c86d4f7f9f27979d8d644e89d777100d68a2ba5b5e5b715e59e24eb",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ligamento-colateral-ulnar-do-cotovelo",
+  "type": "ARTIGO",
+  "title": "Conservative Versus Surgical Management of Elbow Medial Ulnar Collateral Ligament Injury: A Systematic Review",
+  "authors": "Carlo Biz; Alberto Crimì; Elisa Belluzzi; Nicola Maschio; Riccardo Baracco; Andrea Volpin; Pietro Ruggieri",
+  "publisher": "Orthopaedic Surgery, 11(6):974-984",
+  "year": 2019,
+  "doi": "10.1111/os.12571",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6904592/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6904592.pdf",
+   "sha256": "0b9bde88b49fbd9c01c532d2f588179f92f1dfa2eeb3653f7f7682b260093b35",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "teste-do-escafoide",
+  "type": "ARTIGO",
+  "title": "Relevance of the Scaphoid Shift Test for the Investigation of Scapholunate Ligament Injuries",
+  "authors": "Daniel Schmauss; Sebastian Pöhlmann; Andrea Weinzierl; Verena Schmauss; Philipp Moog; Günter Germann; Berthold Bickert; Kai Megerle",
+  "publisher": "Journal of Clinical Medicine, 11(21):6322",
+  "year": 2022,
+  "doi": "10.3390/jcm11216322",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9656589/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9656589.pdf",
+   "sha256": "4c3a891222f3558307a84c978f8e4e71669e6046c5273345ac4caf9fb918c33a",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "instabilidade-radioulnar-distal",
+  "type": "ARTIGO",
+  "title": "Advancements in Diagnosis and Management of Distal Radioulnar Joint Instability: A Comprehensive Review Including a New Classification for DRUJ Injuries",
+  "authors": "Awad Dmour; Stefan-Dragos Tirnovanu; Dragos-Cristian Popescu; Norin Forna; Tudor Pinteala; Bianca-Ana Dmour; Liliana Savin; Bogdan Veliceasa; Alexandru Filip; Adrian Claudiu Carp; Paul Dan Sirbu; Ovidiu Alexa",
+  "publisher": "Journal of Personalized Medicine, 14(9):943",
+  "year": 2024,
+  "doi": "10.3390/jpm14090943",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11433100/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11433100.pdf",
+   "sha256": "9e4c68c7bb00d724894e32ced739d8e5ab5649ea3e815c516ae445f38ae3c0af",
+   "pages": 22,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "rigidez-do-dedo-e-ortese",
+  "type": "ARTIGO",
+  "title": "A Comparison between Two Intervals of Daily Total End Range Time for Treatment of Proximal Interphalangeal Joint Flexion Contracture Using an Elastic Tension Digital Neoprene Orthosis",
+  "authors": "Vicenç Punsola-Izard; Aroa Casado; Nuria Carnicero; Elena Ozaes-Lara; Judit Mendieta-Zamora; Gemma Romera-Orfila; Karen S. Schultz; Manuel Llusà",
+  "publisher": "Journal of Clinical Medicine, 12(5):1987",
+  "year": 2023,
+  "doi": "10.3390/jcm12051987",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10003935/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10003935.pdf",
+   "sha256": "d71c63ac9b11d13a65796edc475d05e41d2b87661a0f97ab6da198518b5ec525",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ligamento-coracoacromial",
+  "type": "ARTIGO",
+  "title": "Alteration of coracoacromial ligament thickness at the acromial undersurface in patients with rotator cuff tears",
+  "authors": "Satoshi Miyake; Mikihito Tamai; Yusuke Takeuchi; Teruaki Izaki; Yasuhara Arashiro; Yozo Shibata; Terufumi Shibata; Takuaki Yamamoto",
+  "publisher": "JSES International, 6(3):468-472",
+  "year": 2022,
+  "doi": "10.1016/j.jseint.2021.12.006",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9091775/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9091775.pdf",
+   "sha256": "5799c57736577be8816f98597b45cf2ec3ab0f85510824708355c81104131ff0",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "sulco-do-biceps",
+  "type": "ARTIGO",
+  "title": "Review of Bicipital Groove Morphology and Its Analysis in North Indian Population",
+  "authors": "Singh Rajani; Singh Man",
+  "publisher": "ISRN Anatomy, 2013:1-7",
+  "year": 2013,
+  "doi": "10.5402/2013/243780",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4392950/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1; a versão 3.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4392950.pdf",
+   "sha256": "b272eeea1af8c9d301fa7028a3a96faa8f896d877aa8fe08ca322cf43d3a443a",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
  }
 ]
