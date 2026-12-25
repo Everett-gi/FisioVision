@@ -3,9 +3,12 @@ package br.com.fisiovision.clinical
 import br.com.fisiovision.IntegrationTest
 import br.com.fisiovision.content.ClinicalKind
 import br.com.fisiovision.content.ClinicalShelf
+import br.com.fisiovision.content.QuestionRef
+import br.com.fisiovision.content.ReviewMethod
 import br.com.fisiovision.content.clinical.ClinicalDraft
 import br.com.fisiovision.content.clinical.ClinicalImporter
 import br.com.fisiovision.content.clinical.ClinicalService
+import br.com.fisiovision.content.clinical.ReviewDeclaration
 import br.com.fisiovision.content.questions.QuestionState
 import br.com.fisiovision.content.shipped.ShippedDrafts
 import br.com.fisiovision.platform.FisioVisionProperties
@@ -19,6 +22,8 @@ import org.springframework.transaction.support.TransactionTemplate
 import tools.jackson.databind.json.JsonMapper
 import java.nio.file.Files
 import java.nio.file.Path
+import java.security.MessageDigest
+import java.util.HexFormat
 
 /** Os casos que vêm com o app: completos, citados e nunca no ar sem a conferência do dono. */
 class ClinicalImporterTest(
@@ -122,6 +127,81 @@ class ClinicalImporterTest(
         importer(dir).run(DefaultApplicationArguments())
         assertThat(clinical.view("caso-demo-ligado")!!.open!!.body.links.itemIds)
             .containsExactly("protocolo-demo-ligado")
+    }
+
+    /** O que a IA leu, assinado com o SHA-256 do arquivo, como `tools/conferencia/assinar.mjs` faz. */
+    private fun sign(dir: Path, vararg texts: Pair<String, String>) {
+        val entries = texts.joinToString { (id, text) ->
+            val sha = HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(text.toByteArray()))
+            """"$id": {"date": "2026-12-25", "sha256": "$sha"}"""
+        }
+        Files.writeString(dir.resolve("conferencia-clinica.json"), "{$entries}")
+    }
+
+    @Test
+    fun `a conferência da IA entra junto, só para o texto que ela leu, e o selo diz que foi ela`(@TempDir dir: Path) {
+        val (read, changed) = listOf("caso-demo-lido", "caso-demo-mudado")
+        write(dir, "casos", read, case(read))
+        write(dir, "casos", changed, case(changed).replace("pessoa inventada", "outra pessoa inventada"))
+        sign(dir, read to case(read), changed to case(changed))
+        importer(dir).run(DefaultApplicationArguments())
+
+        assertThat(clinical.view(changed)!!.open!!.review).`as`("mudou depois da conferência").isNull()
+        val review = clinical.view(read)!!.open!!.review!!
+        assertThat(review.method).isEqualTo(ReviewMethod.IA)
+        assertThat(review.reviewer).isEqualTo("Inteligência artificial")
+        assertThat(review.reviewedAt).startsWith("2026-12-25")
+        assertThat(review.sources.map { it.pageStart }).containsExactly(5)
+        assertThat(clinical.view(read)!!.published).`as`("publicar é do dono").isNull()
+
+        clinical.publish(read, "dono")
+        val seal = shelf.published(ClinicalKind.CASO, read)!!.review
+        assertThat(seal.method).isEqualTo(ReviewMethod.IA)
+        clinical.archive(read, "dono")
+    }
+
+    @Test
+    fun `arquivo corrigido troca só o rascunho em que ninguém mexeu`(@TempDir dir: Path) {
+        val ids = listOf("caso-demo-intocado", "caso-demo-editado", "caso-demo-conferido", "caso-demo-no-ar")
+        val (untouched, edited, checked, onAir) = ids
+        ids.forEach { write(dir, "casos", it, case(it)) }
+        importer(dir).run(DefaultApplicationArguments())
+
+        val pages = listOf(QuestionRef("demo-superior", 5, 5))
+        val before = clinical.view(edited)!!.open!!
+        clinical.edit(edited, ClinicalDraft("Título do dono", null, null, before.taxonomyId, before.body), "dono")
+        clinical.review(checked, ReviewDeclaration(pages, noRealPerson = true, note = null), "dono")
+        clinical.review(onAir, ReviewDeclaration(pages, noRealPerson = true, note = null), "dono")
+        clinical.publish(onAir, "dono")
+
+        val fixed = ids.associateWith { case(it).replace("fechamento de teste", "fechamento corrigido") }
+        fixed.forEach { (id, text) -> write(dir, "casos", id, text) }
+        sign(dir, *fixed.toList().toTypedArray())
+        repeat(2) { importer(dir).run(DefaultApplicationArguments()) }
+
+        fun closing(id: String): String {
+            val view = clinical.view(id)!!
+            return (view.open ?: view.published!!).body.case!!.closing.single().text
+        }
+        assertThat(closing(untouched)).isEqualTo("fechamento corrigido")
+        assertThat(clinical.view(untouched)!!.open!!.review!!.method).isEqualTo(ReviewMethod.IA)
+        assertThat(clinical.view(untouched)!!.open!!.number).isEqualTo(1)
+        listOf(edited, checked, onAir).forEach { assertThat(closing(it)).`as`(it).isEqualTo("fechamento de teste") }
+        assertThat(clinical.view(edited)!!.open!!.title).isEqualTo("Título do dono")
+        assertThat(clinical.view(edited)!!.open!!.review).isNull()
+        assertThat(clinical.view(checked)!!.open!!.review!!.method).isEqualTo(ReviewMethod.PESSOA)
+        clinical.archive(onAir, "dono")
+    }
+
+    @Test
+    fun `a revisão do dono toma o lugar da revisão da IA`(@TempDir dir: Path) {
+        val id = "caso-demo-duas-revisoes"
+        write(dir, "casos", id, case(id))
+        sign(dir, id to case(id))
+        importer(dir).run(DefaultApplicationArguments())
+        val pages = clinical.view(id)!!.open!!.citations.map { it.ref }
+        val view = clinical.review(id, ReviewDeclaration(pages, noRealPerson = true, note = null), "dono")
+        assertThat(view.reviews.single().method).isEqualTo(ReviewMethod.PESSOA)
     }
 
     /** Caso e protocolo apontam para questões e mapas: se subirem antes, o vínculo não existe e eles ficam de fora. */

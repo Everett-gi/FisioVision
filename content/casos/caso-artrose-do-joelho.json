@@ -177,7 +177,7 @@
      "multiple": true,
      "options": [
       {
-       "text": "Explicar que o exercício não piora a artrose e alivia a dor",
+       "text": "Explicar que caminhar não parece piorar a artrose e alivia a dor",
        "rating": "ADEQUADA",
        "feedback": "Até 10 mil passos por dia não parecem piorar a artrose. O exercício melhora a dor e a função.",
        "refs": [
@@ -203,7 +203,7 @@
       {
        "text": "Escolher com ela um exercício de que goste",
        "rating": "ADEQUADA",
-       "feedback": "Nenhum tipo se mostrou melhor que os outros. O melhor é o que ela vai manter.",
+       "feedback": "Nenhum tipo se mostrou melhor que os outros. Por isso, a preferência dela pesa na escolha.",
        "refs": [
         {
          "sourceId": "artrose-diretriz",
@@ -267,9 +267,9 @@
        ]
       },
       {
-       "text": "Que o ganho diminui quando se para, e combinar como continuar",
+       "text": "Que o ganho costuma diminuir com o tempo, e combinar como continuar",
        "rating": "ADEQUADA",
-       "feedback": "O efeito é maior perto dos dois meses e depois cai. Uma das razões é parar de fazer.",
+       "feedback": "O efeito é maior perto dos dois meses e depois cai. Uma das razões pode ser deixar de fazer.",
        "refs": [
         {
          "sourceId": "exercicio-na-artrose",
@@ -286,7 +286,7 @@
       {
        "text": "Que pode parar, porque o joelho sarou",
        "rating": "INADEQUADA",
-       "feedback": "A artrose continua ali. O ganho depende de manter.",
+       "feedback": "A artrose continua ali, e o efeito do exercício diminui com o tempo.",
        "refs": [
         {
          "sourceId": "exercicio-na-artrose",
@@ -321,7 +321,7 @@
     ]
    },
    {
-    "text": "Medo de gastar o joelho afasta a pessoa do que mais ajuda.",
+    "text": "Medo de gastar o joelho afasta a pessoa de algo que alivia a dor e melhora a função.",
     "refs": [
      {
       "sourceId": "diretriz-de-atividade-fisica",
@@ -331,7 +331,7 @@
     ]
    },
    {
-    "text": "O plano só funciona se couber na vida dela.",
+    "text": "Crença, apoio e acesso ao lugar pesam para a pessoa continuar. Monte o plano com isso em mente.",
     "refs": [
      {
       "sourceId": "exercicio-na-artrose",

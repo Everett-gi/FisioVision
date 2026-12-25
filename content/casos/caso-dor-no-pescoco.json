@@ -170,7 +170,7 @@
       {
        "text": "Usar o colar o dia todo por um mês",
        "rating": "INADEQUADA",
-       "feedback": "A maioria das diretrizes é contra. Elas pedem para ficar ativo.",
+       "feedback": "A maioria das diretrizes é contra o colar macio. Várias pedem para ficar ativo.",
        "refs": [
         {
          "sourceId": "cervicalgia-diretrizes",
@@ -200,6 +200,11 @@
          "sourceId": "cervicalgia-diretrizes",
          "pageStart": 5,
          "pageEnd": 5
+        },
+        {
+         "sourceId": "cervicalgia-diretrizes",
+         "pageStart": 9,
+         "pageEnd": 9
         }
        ]
       }
@@ -338,7 +343,7 @@
       {
        "text": "Manter tudo igual por mais dois meses",
        "rating": "INADEQUADA",
-       "feedback": "O exercício precisa aumentar com o tempo para continuar treinando.",
+       "feedback": "O exercício de carga deve ficar mais difícil com o tempo.",
        "refs": [
         {
          "sourceId": "exercicio-cervical-consenso",
@@ -362,6 +367,11 @@
       "sourceId": "cervicalgia-diretrizes",
       "pageStart": 5,
       "pageEnd": 5
+     },
+     {
+      "sourceId": "cervicalgia-diretrizes",
+      "pageStart": 9,
+      "pageEnd": 9
      }
     ]
    },

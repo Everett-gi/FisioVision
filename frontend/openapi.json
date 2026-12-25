@@ -3764,6 +3764,10 @@
       },
       "ReviewRecord" : {
         "properties" : {
+          "method" : {
+            "enum" : [ "PESSOA", "IA" ],
+            "type" : "string"
+          },
           "noRealPerson" : {
             "type" : "boolean"
           },
@@ -3787,7 +3791,7 @@
             "type" : "array"
           }
         },
-        "required" : [ "noRealPerson", "number", "reviewedAt", "reviewer", "sources" ],
+        "required" : [ "method", "noRealPerson", "number", "reviewedAt", "reviewer", "sources" ],
         "type" : "object"
       },
       "ReviewRequest" : {
@@ -3825,6 +3829,10 @@
       },
       "ReviewSeal" : {
         "properties" : {
+          "method" : {
+            "enum" : [ "PESSOA", "IA" ],
+            "type" : "string"
+          },
           "reviewedAt" : {
             "type" : "string"
           },
@@ -3835,7 +3843,7 @@
             "type" : "array"
           }
         },
-        "required" : [ "reviewedAt", "sources" ],
+        "required" : [ "method", "reviewedAt", "sources" ],
         "type" : "object"
       },
       "RoleView" : {

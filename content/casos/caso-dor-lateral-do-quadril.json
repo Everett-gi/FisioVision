@@ -147,31 +147,31 @@
       {
        "text": "Começar com saltos, para fortalecer rápido",
        "rating": "INADEQUADA",
-       "feedback": "O caminho começa leve e só depois vai ao excêntrico e ao apoio num pé só.",
+       "feedback": "O caminho começa com contração leve. A carga pesada e o excêntrico vêm depois, conforme a pessoa tolera.",
        "refs": [
         {
          "sourceId": "dor-lateral-do-quadril",
-         "pageStart": 5,
-         "pageEnd": 5
+         "pageStart": 4,
+         "pageEnd": 4
         }
        ]
       },
       {
        "text": "Começar com contração isométrica leve dos abdutores",
        "rating": "ADEQUADA",
-       "feedback": "É o começo sugerido, junto com exercícios de controle do tronco e da pelve.",
+       "feedback": "O fortalecimento começa com contração isométrica leve. A perda de controle da pelve também entra no alvo.",
        "refs": [
         {
          "sourceId": "dor-lateral-do-quadril",
-         "pageStart": 5,
-         "pageEnd": 5
+         "pageStart": 4,
+         "pageEnd": 4
         }
        ]
       },
       {
        "text": "Orientar a não deitar sobre o lado que dói",
        "rating": "ADEQUADA",
-       "feedback": "A orientação inclui evitar posições que apertam o lado do quadril.",
+       "feedback": "Evite posições que apertam o lado do quadril. Dá para dormir de costas, com travesseiro sob os joelhos, ou de lado, com travesseiro entre as pernas.",
        "refs": [
         {
          "sourceId": "dor-lateral-do-quadril",
@@ -180,17 +180,22 @@
         },
         {
          "sourceId": "dor-lateral-do-quadril",
-         "pageStart": 5,
-         "pageEnd": 5
+         "pageStart": 4,
+         "pageEnd": 4
         }
        ]
       },
       {
        "text": "Parar o alongamento que cruza a perna",
        "rating": "ADEQUADA",
-       "feedback": "Ele aperta os tendões dos glúteos contra o osso.",
+       "feedback": "Cruzar a perna leva o quadril à adução, e isso aperta os tendões dos glúteos.",
        "consequence": "Em uma semana, a dor da noite diminui.",
        "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 4,
+         "pageEnd": 4
+        },
         {
          "sourceId": "dor-lateral-do-quadril",
          "pageStart": 5,
@@ -218,21 +223,21 @@
      "multiple": false,
      "options": [
       {
-       "text": "Avançar para exercício excêntrico e num pé só, com controle da pelve",
+       "text": "Avançar para mais carga e exercício excêntrico, com controle da pelve",
        "rating": "ADEQUADA",
        "feedback": "É a progressão sugerida quando a pessoa tolera.",
        "refs": [
         {
          "sourceId": "dor-lateral-do-quadril",
-         "pageStart": 5,
-         "pageEnd": 5
+         "pageStart": 4,
+         "pageEnd": 4
         }
        ]
       },
       {
        "text": "Dar alta",
        "rating": "INADEQUADA",
-       "feedback": "A escada ainda dói, e falta o controle no apoio num pé só.",
+       "feedback": "A escada ainda dói, e a força ainda precisa subir.",
        "refs": [
         {
          "sourceId": "dor-lateral-do-quadril",
@@ -241,8 +246,8 @@
         },
         {
          "sourceId": "dor-lateral-do-quadril",
-         "pageStart": 5,
-         "pageEnd": 5
+         "pageStart": 4,
+         "pageEnd": 4
         }
        ]
       },
@@ -277,12 +282,12 @@
     ]
    },
    {
-    "text": "Primeiro se tira o que aperta o tendão. Depois se aumenta a carga.",
+    "text": "Tirar o que aperta o tendão e aumentar a carga aos poucos andam juntos.",
     "refs": [
      {
       "sourceId": "dor-lateral-do-quadril",
-      "pageStart": 5,
-      "pageEnd": 5
+      "pageStart": 4,
+      "pageEnd": 4
      }
     ]
    }

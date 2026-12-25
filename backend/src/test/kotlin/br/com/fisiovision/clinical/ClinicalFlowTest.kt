@@ -157,6 +157,7 @@ class ClinicalFlowTest(private val mvc: MockMvc, private val json: JsonMapper, p
         val full = mapOf("checked" to pages, "noRealPerson" to true, "note" to "nota de teste")
         val review = owner.post("$admin/$id/review", full).body()["open"]["review"]
         assertThat(review["reviewer"].asString()).isEqualTo("Admin")
+        assertThat(review["method"].asString()).isEqualTo("PESSOA")
         assertThat(review["reviewedAt"].asString()).isNotBlank()
         assertThat(review["sources"].items().map { it["pageStart"].asInt() }).containsExactly(5, 6, 7)
         assertThat(review["sources"][0]["title"].asString()).isNotBlank()

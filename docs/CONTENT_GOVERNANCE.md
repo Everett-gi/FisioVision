@@ -14,7 +14,7 @@
 10. PDF de terceiro só abre no app quando o dono libera a leitura e registra o motivo (licença aberta ou autorização). Fechado, o app cita, não distribui. Livro de licença aberta com figura "usada com permissão" fica fechado: a licença não cobre a figura.
 11. Vídeo só vai ao ar com origem, licença ou autorização e legenda em português (ou a marca de que não tem fala).
 12. Mapa e linha do tempo: toda ligação diz o que significa; relação cruzada, nota de conceito e evento só vão ao ar com fonte e página.
-13. Caso clínico e protocolo só vão ao ar com a revisão registrada: quem conferiu, quando e com quais páginas. Mudar o rascunho apaga a revisão. O banco recusa a publicação sem ela.
+13. Caso clínico e protocolo só vão ao ar com a revisão registrada: quem conferiu (uma pessoa ou a IA), quando e com quais páginas. Mudar o rascunho apaga a revisão. O banco recusa a publicação sem ela.
 14. Caso é fictício ou tirado de relato publicado e citado. Dado de paciente real não entra, nem sem nome.
 15. O que a fonte não diz não se completa: marca-se que ela não diz.
 
@@ -42,7 +42,7 @@ Em Administração → Fontes: "Nova fonte", preencha os dados e envie o PDF. O 
 
 `content/fichas`, `content/questoes`, `content/mapas`, `content/linhas-do-tempo`, `content/simulados`, `content/protocolos` e `content/casos` entram como rascunho quando o app sobe. Cada item entra uma vez: depois disso, vale o que você editou, e o que você descartou não volta. Se você já tem ficha de uma estrutura, a que vem com o app não entra por cima.
 
-Corrigir um arquivo em `content/` não muda o que já entrou: a correção se faz na tela. Item novo no arquivo entra na próxima vez que o app subir.
+Corrigir um arquivo em `content/` não muda o que já entrou: a correção se faz na tela. A exceção são os casos e protocolos em que você ainda não mexeu: eles acompanham o arquivo ([ADR-0017](adr/0017-conferencia-clinica-por-ia.md)). Item novo no arquivo entra na próxima vez que o app subir.
 
 ## Tirar fonte sem licença
 
@@ -115,5 +115,9 @@ Escreva com suas palavras. O app resume e cita; cada texto tem limite de 800 let
 Com o rascunho completo e salvo, a parte "Revisão" lista cada página citada, com tudo que ela sustenta. Abra a página ali mesmo (se o PDF foi enviado) ou no seu exemplar, compare e marque. Em caso clínico, confirme também que nada identifica uma pessoa real. "Registrar revisão" guarda seu nome, a data e as páginas. Só depois aparece "Publicar".
 
 As revisões de todas as versões ficam na página do caso ou do protocolo. Quem estuda vê a data e as páginas conferidas, sem o seu nome.
+
+Os casos e protocolos que vêm com o app já chegam com a conferência feita por IA, e o selo diz isso: "Conferido por inteligência artificial com as fontes. Nenhum profissional de saúde revisou." Você pode publicar assim ou clicar em "Conferir eu mesmo"; aí o selo passa a dizer que foi você. O que foi comparado e o que mudou está em [conferencia/clinica.md](conferencia/clinica.md).
+
+A conferência da IA vale para o texto que ela leu. Quem mudar um arquivo de `content/casos` ou `content/protocolos` compara de novo com as fontes e roda `node tools/conferencia/assinar.mjs AAAA-MM-DD id`. Sem isso, o arquivo entra sem revisão e o teste falha. Rascunho que você não editou, não conferiu e não publicou acompanha o arquivo quando o app é atualizado ([ADR-0017](adr/0017-conferencia-clinica-por-ia.md)).
 
 Escalas de avaliação (como a amplitude de movimento por goniometria e a escala de força de Daniels) ainda não têm cartão: precisam de página citada numa fonte do acervo, e de um tipo de cartão de pergunta livre, que não existe ainda. Questão sobre escala segue a mesma regra: sem página citada, não entra.

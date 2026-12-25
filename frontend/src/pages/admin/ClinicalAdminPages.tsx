@@ -440,6 +440,8 @@ function Review(props: {
   const [checked, setChecked] = useState<Set<string>>(new Set())
   const [noRealPerson, setNoRealPerson] = useState(false)
   const [note, setNote] = useState('')
+  // A revisão da IA vale para publicar, mas o dono pode conferir ele mesmo: aí o selo passa a ser o dele.
+  const [redo, setRedo] = useState(false)
   const path = { params: { path: { id: view.id } } }
   const review = useMutation({
     mutationFn: async () =>
@@ -453,7 +455,10 @@ function Review(props: {
           },
         }),
       ),
-    onSuccess: onDone,
+    onSuccess: (data) => {
+      setRedo(false)
+      onDone(data)
+    },
   })
   const publish = useMutation({
     mutationFn: async () => unwrap(await api.POST('/api/v1/admin/clinical/{id}/publish', path)),
@@ -472,7 +477,7 @@ function Review(props: {
   return (
     <section className={css.section} aria-labelledby="revisao">
       <h2 id="revisao">Revisão</h2>
-      {open.review ? (
+      {open.review && !redo ? (
         <>
           <div className={css.done} role="status">
             <p>
@@ -481,6 +486,12 @@ function Review(props: {
               {open.review.sources.length === 1 ? 'página conferida' : 'páginas conferidas'}.
             </p>
           </div>
+          {open.review.method === 'IA' && (
+            <p>
+              Quem estuda vai ler: “Conferido por inteligência artificial com as fontes. Nenhum profissional
+              de saúde revisou.” Se você conferir as páginas, o selo passa a dizer que foi você.
+            </p>
+          )}
           {dirty && <p>Há mudança não salva. Salve ou recarregue a página antes de publicar.</p>}
           <FormError message={message(publish.error)} />
           <div className={css.actions}>
@@ -492,6 +503,11 @@ function Review(props: {
             >
               Publicar versão {open.number}
             </button>
+            {open.review.method === 'IA' && (
+              <button type="button" className={css.secondary} onClick={() => setRedo(true)} disabled={dirty}>
+                Conferir eu mesmo
+              </button>
+            )}
           </div>
         </>
       ) : !complete || dirty ? (

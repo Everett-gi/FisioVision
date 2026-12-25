@@ -47,7 +47,7 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Pendências
 
-- **Casos e protocolos** (fase 10): os 11 casos e os 12 protocolos dos lotes 6 a 9 estão no app como rascunho. Cada um só vai ao ar com a revisão registrada, e quem estuda lê que o responsável pelo app abriu e conferiu as páginas. Por isso eles não foram publicados junto com o resto: falta o dono conferir, ou decidir por outra frase.
+- **Publicar casos e protocolos** (fase 10): os 11 casos e os 12 protocolos foram conferidos por IA com as fontes em 25/12/2026, e o selo diz isso ([o que mudou](conferencia/clinica.md)). Falta a ordem do dono para pôr no ar.
 - **Conferir o que está no ar** (fase 10): as fichas, os cartões, as questões, os mapas, as linhas do tempo e os simulados dos nove lotes foram publicados por ordem do dono, sem ele ter conferido página por página. As listas: [1](conferencia/lote-1.md), [2](conferencia/lote-2.md), [3](conferencia/lote-3.md), [4](conferencia/lote-4.md), [5](conferencia/lote-5.md), [6](conferencia/lote-6.md), [7](conferencia/lote-7.md), [8](conferencia/lote-8.md) e [9](conferencia/lote-9.md).
 - **Importador** (fase 10) de vídeos, com `ShippedDrafts`, como os outros. Só faz sentido quando houver um vídeo com licença confirmada.
 - **Limpar o banco no ar** (fase 10): o dono atualiza e apaga as fontes fechadas pela tela ([passos](COMPUTADOR.md)).
@@ -55,6 +55,17 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 25/12/2026, casos e protocolos conferidos por IA
+
+O dono mandou conferir "tudo como um anatomista faria" e aceitou trocar a frase do selo, que dizia que ele tinha aberto as páginas.
+
+- os 11 casos e os 12 protocolos foram comparados com as 132 páginas citadas. Mudaram 20 dos 23. O mais sério: o protocolo do AVC não trazia quatro contraindicações da fonte, como a pessoa sonolenta que não abre os olhos
+- o selo agora diz "Conferido por inteligência artificial com as fontes. Nenhum profissional de saúde revisou." Se o dono conferir um item, o selo passa a dizer que foi ele
+- a conferência vale para um texto: se o arquivo mudar, ela cai, e o teste avisa
+- as correções chegam aos rascunhos que já estão no site, se ninguém mexeu neles
+
+Nada foi publicado. O que mudou, item por item: [conferencia/clinica.md](conferencia/clinica.md). A decisão: [ADR-0017](adr/0017-conferencia-clinica-por-ia.md).
 
 ### 25/12/2026, laboratório: nomes conferidos e acidentes em todos os ossos
 

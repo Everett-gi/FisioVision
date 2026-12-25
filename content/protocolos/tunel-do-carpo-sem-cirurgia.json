@@ -176,7 +176,7 @@
       "parameters": [
        {
         "kind": "EXECUCAO",
-        "text": "Tração e deslizamento para o dorso e para a palma na primeira fileira do carpo.",
+        "text": "Tração e deslizamento para o dorso e para a palma na primeira fileira do carpo. Outro estudo deslizou o escafoide e o hamato.",
         "refs": [
          {
           "sourceId": "tunel-do-carpo",
@@ -199,11 +199,12 @@
       },
       "conceptIds": [
        "skeleton--scaphoid-bone",
-       "skeleton--lunate-bone"
+       "skeleton--lunate-bone",
+       "skeleton--hamate-bone"
       ]
      },
      {
-      "name": "Deslizamento dos tendões e do nervo na mão",
+      "name": "Deslizamento do nervo mediano na mão",
       "parameters": [
        {
         "kind": "EXECUCAO",
@@ -258,7 +259,7 @@
        },
        {
         "kind": "FREQUENCIA",
-        "text": "À noite. Foi o uso mais comum nos estudos.",
+        "text": "À noite, como na maioria dos estudos que somaram a tala à eletroterapia.",
         "refs": [
          {
           "sourceId": "tunel-do-carpo",

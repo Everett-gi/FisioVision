@@ -1,6 +1,6 @@
 # ADR-0012: Casos clínicos e protocolos de exercícios
 
-21/12/2026 · aceita
+21/12/2026 · aceita. A [ADR-0017](0017-conferencia-clinica-por-ia.md) muda os itens 2 e 12: a revisão pode ser feita por IA, e o selo diz.
 
 ## Contexto
 

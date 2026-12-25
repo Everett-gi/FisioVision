@@ -29,7 +29,7 @@
   "criteria": [],
   "evidence": {
    "level": "BAIXA",
-   "note": "Juntar controle motor e exercício com carga deu o melhor resultado a curto prazo. A melhor dose ainda não é conhecida, e falta estudo de longo prazo.",
+   "note": "Juntar controle motor e exercício com carga deu o melhor resultado a curto prazo. Mas, dos dois estudos sobre dor, um achou efeito muito grande e o outro não achou efeito. A melhor dose ainda não é conhecida, e falta estudo de longo prazo.",
    "refs": [
     {
      "sourceId": "exercicio-cervical-dose",
@@ -277,7 +277,8 @@
        ]
       },
       "conceptIds": [
-       "muscles--esternocleidomastoideo"
+       "muscles--esternocleidomastoideo",
+       "muscles--splenius-capitis-muscle"
       ]
      }
     ],
@@ -398,7 +399,8 @@
        ]
       },
       "conceptIds": [
-       "muscles--esternocleidomastoideo"
+       "muscles--esternocleidomastoideo",
+       "muscles--splenius-capitis-muscle"
       ]
      },
      {

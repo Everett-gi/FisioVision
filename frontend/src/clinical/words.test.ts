@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { CaseBody, ProtocolExercise } from '../api/client'
-import { byKind, EVIDENCES, missingDose, needsCaution, openSteps, size, tallyWords } from './words'
+import { byKind, EVIDENCES, missingDose, needsCaution, openSteps, sealLine, size, tallyWords } from './words'
 
 const exercise = (...kinds: ProtocolExercise['parameters'][number]['kind'][]): ProtocolExercise => ({
   id: 'exercicio-1',
@@ -16,6 +16,15 @@ describe('palavras da prática clínica', () => {
     expect(tallyWords({ adequate: 0, partial: 1, inadequate: 0 })).toBe('1 parcialmente adequada')
     expect(tallyWords({ adequate: 0, partial: 0, inadequate: 0 })).toBe('nenhuma escolha ainda')
     expect(size(1, 2)).toBe('1 etapa, 2 decisões')
+  })
+
+  it('o selo diz quando foi a IA que conferiu, e que nenhum profissional revisou', () => {
+    const ai = sealLine('IA', '25 de dezembro de 2026', 1)
+    expect(ai).toContain('por inteligência artificial')
+    expect(ai).toContain('Nenhum profissional de saúde revisou')
+    expect(sealLine('PESSOA', '25 de dezembro de 2026', 2)).toBe(
+      'Conferido com as fontes em 25 de dezembro de 2026, versão 2.',
+    )
   })
 
   it('só evidência alta ou moderada fica sem alerta', () => {

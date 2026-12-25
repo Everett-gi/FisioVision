@@ -49,23 +49,8 @@
     }
    ]
   },
-  "contraindicationsMissing": true,
+  "contraindicationsMissing": false,
   "precautions": [
-   {
-    "text": "Na fase de dor forte, evitar a mobilização vigorosa: ela pode aumentar a inflamação e a dor.",
-    "refs": [
-     {
-      "sourceId": "ombro-congelado",
-      "pageStart": 3,
-      "pageEnd": 3
-     },
-     {
-      "sourceId": "ombro-congelado",
-      "pageStart": 4,
-      "pageEnd": 4
-     }
-    ]
-   },
    {
     "text": "Investigar diabetes e, com suspeita, doença da tireoide. Sem controle, o quadro pode durar mais.",
     "refs": [
@@ -93,6 +78,16 @@
       "sourceId": "ombro-congelado",
       "pageStart": 8,
       "pageEnd": 8
+     }
+    ]
+   },
+   {
+    "text": "Em quem tem diabetes, a infiltração com corticoide pode subir a glicose por alguns dias. Com diabetes sem controle, deve ser evitada.",
+    "refs": [
+     {
+      "sourceId": "ombro-congelado",
+      "pageStart": 4,
+      "pageEnd": 4
      }
     ]
    }
@@ -420,6 +415,23 @@
      }
     ],
     "advanceMissing": true
+   }
+  ],
+  "contraindications": [
+   {
+    "text": "Mobilização vigorosa na fase de dor forte: ela pode aumentar a inflamação e a dor.",
+    "refs": [
+     {
+      "sourceId": "ombro-congelado",
+      "pageStart": 3,
+      "pageEnd": 3
+     },
+     {
+      "sourceId": "ombro-congelado",
+      "pageStart": 4,
+      "pageEnd": 4
+     }
+    ]
    }
   ]
  },

@@ -167,8 +167,11 @@ data class ClinicalExtras(
     val protocols: List<LinkedContent>,
 )
 
-/** A revisão registrada, como quem estuda vê: quando foi e com quais páginas. */
-data class ReviewSeal(val reviewedAt: String, val sources: List<CardSource>)
+/** Quem comparou o texto com as fontes. A tela diz qual dos dois foi (ADR-0017). */
+enum class ReviewMethod { PESSOA, IA }
+
+/** A revisão registrada, como quem estuda vê: quem fez (pessoa ou IA), quando foi e com quais páginas. */
+data class ReviewSeal(val method: ReviewMethod, val reviewedAt: String, val sources: List<CardSource>)
 
 data class PublishedClinical(
     val id: String,

@@ -214,7 +214,10 @@
        "muscles--vasto-lateral",
        "muscles--vasto-medial",
        "muscles--gluteo-medio",
-       "muscles--soleo"
+       "muscles--biceps-femoral",
+       "muscles--gastrocnemio",
+       "muscles--soleo",
+       "muscles--tibial-anterior"
       ]
      },
      {
