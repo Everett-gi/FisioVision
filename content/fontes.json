@@ -6056,5 +6056,499 @@
    "pages": 13,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "musculos-da-coluna-na-imagem",
+  "type": "ARTIGO",
+  "title": "Pictorial Essay on Ultrasound and Magnetic Resonance Imaging of Paraspinal Muscles for Myofascial Pain Syndrome",
+  "authors": "Chen-Yu Hung; Bow Wang; Hsiang-Chi Chang; Wei-Ting Wu; Ping-Tang Liu; Ke-Vin Chang; Daniel Chiung-Jui Su; Kamal Mezian; Vincenzo Ricci; Levent Özçakar",
+  "publisher": "Life, 14(4):499",
+  "year": 2024,
+  "doi": "10.3390/life14040499",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11051048/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11051048.pdf",
+   "sha256": "0a92ba3af8e90946ca88ff2f8cb0b8092009671cb99f3c3e4f4cd0d4bcbe63f7",
+   "pages": 29,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "juncao-do-cranio-com-o-pescoco",
+  "type": "ARTIGO",
+  "title": "Immersive Surgical Anatomy of the Craniocervical Junction",
+  "authors": "Vera Vigo; Ankit Hirpara; Mohamed Yassin; Minghao Wang; Dean Chou; Pasquale De Bonis; Adib Abla; Roberto Rodriguez Rubio",
+  "publisher": "Cureus",
+  "year": 2020,
+  "doi": "10.7759/cureus.10364",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7549867/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7549867.pdf",
+   "sha256": "f87ef7e1c961000840c45fd013b399ec1ff73bf46809b999e64f1eb0b5c24412",
+   "pages": 17,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "longo-do-pescoco-e-da-cabeca",
+  "type": "ARTIGO",
+  "title": "Management of Anterocapitis and Anterocollis: A Novel Ultrasound Guided Approach Combined with Electromyography for Botulinum Toxin Injection of Longus Colli and Longus Capitis",
+  "authors": "Michael Farrell; Barbara I. Karp; Panagiotis Kassavetis; William Berrigan; Simge Yonter; Debra Ehrlich; Katharine E. Alter",
+  "publisher": "Toxins, 12(10):626",
+  "year": 2020,
+  "doi": "10.3390/toxins12100626",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7650774/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 10. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7650774.pdf",
+   "sha256": "ecf72252653c83bc0f463be34e6f8fd763f77ad917eb00a2a7da6fb7ab5a85ce",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "suboccipitais-e-tontura",
+  "type": "ARTIGO",
+  "title": "Suboccipital Muscles, Forward Head Posture, and Cervicogenic Dizziness",
+  "authors": "Yun-Hee Sung",
+  "publisher": "Medicina, 58(12):1791",
+  "year": 2022,
+  "doi": "10.3390/medicina58121791",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9786116/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9786116.pdf",
+   "sha256": "02cac9f011892d351ac8bf2fe1008c7108be46a54ed2c1c6b2f2eb342e06380e",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "flexores-profundos-do-pescoco",
+  "type": "ARTIGO",
+  "title": "Effects of deep cervical flexor training on impaired physiological functions associated with chronic neck pain: a systematic review",
+  "authors": "Johannes Blomgren; Erika Strandell; Gwendolen Jull; Irene Vikman; Ulrik Röijezon",
+  "publisher": "BMC Musculoskeletal Disorders, 19(1):415",
+  "year": 2018,
+  "doi": "10.1186/s12891-018-2324-z",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6263552/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6263552.pdf",
+   "sha256": "bdd9c51a143aad11f640f1072c53dabe8175ab3e0388d9be2939a4578ac0c25b",
+   "pages": 17,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "dor-cervical-e-gordura-no-musculo",
+  "type": "ARTIGO",
+  "title": "Greater muscle volume and muscle fat infiltrate in the deep cervical spine extensor muscles (multifidus with semispinalis cervicis) in individuals with chronic idiopathic neck pain compared to age and sex-matched asymptomatic controls: a cross-sectional study",
+  "authors": "Suzanne J Snodgrass; Peter Stanwell; Kenneth A. Weber; Samala Shepherd; Olivia Kennedy; Hannah J Thompson; James M Elliott",
+  "publisher": "BMC Musculoskeletal Disorders, 23(1):973",
+  "year": 2022,
+  "doi": "10.1186/s12891-022-05924-3",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9647973/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9647973.pdf",
+   "sha256": "84373642ff09ce6f5cea6c3a81f2d4dd1476ce223f921cf8fc1585011ab87345",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "multifido-e-lombalgia",
+  "type": "ARTIGO",
+  "title": "Multifidus dysfunction and restorative neurostimulation: a scoping review",
+  "authors": "Vinicius Tieppo Francio; Benjamin D Westerhaus; Alexios G Carayannopoulos; Dawood Sayed",
+  "publisher": "Pain Medicine, 24(12):1341-1354",
+  "year": 2023,
+  "doi": "10.1093/pm/pnad098",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10690869/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10690869.pdf",
+   "sha256": "f7253bfcd546cc25c038f6b092e6cb2ccc64e257a6dfaa8ff320ff09fe540a29",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "transverso-do-torax",
+  "type": "ARTIGO",
+  "title": "Variety of transversus thoracis muscle in relation to the internal thoracic artery: an autopsy study of 120 subjects",
+  "authors": "Lazar Jelev; Stanislav Hristov; Wladimir Ovtscharoff",
+  "publisher": "Journal of Cardiothoracic Surgery, 6(1):11",
+  "year": 2011,
+  "doi": "10.1186/1749-8090-6-11",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3037302/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 2.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC3037302.pdf",
+   "sha256": "777c15ce1accb5a7d5dbe1147df19164d5ba6c95b00dd6f3e5ee3ce51ad80345",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "piramidal-e-adutor-longo",
+  "type": "ARTIGO",
+  "title": "The pyramidalis–anterior pubic ligament–adductor longus complex (PLAC) and its role with adductor injuries: a new anatomical concept",
+  "authors": "Ernest Schilders; Srino Bharam; Elan Golan; Alexandra Dimitrakopoulou; Adam Mitchell; Mattias Spaepen; Clive Beggs; Carlton Cooke; Per Holmich",
+  "publisher": "Knee Surgery, Sports Traumatology, Arthroscopy, 25(12):3969-3977",
+  "year": 2017,
+  "doi": "10.1007/s00167-017-4688-2",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5698379/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 8. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5698379.pdf",
+   "sha256": "90ddbf03917c61897fe2fd20564793b0896cf10b2c44bef2e1621e49ed675f81",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "piramidal-do-abdome",
+  "type": "ARTIGO",
+  "title": "Morphometry and Frequency of the Pyramidalis Muscle in Adult Humans: A Pyramidalis Muscle’s Anatomical Analysis",
+  "authors": "Flávio Carneiro Hojaij; Rudolph Octaviano Kogima; Raquel Ajub Moyses; Flávia Emi Akamatsu; Alfredo Luiz Jacomo",
+  "publisher": "Clinics, 75:e1623",
+  "year": 2020,
+  "doi": "10.6061/clinics/2020/e1623",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7337215/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7337215.pdf",
+   "sha256": "58acbd204bf3ba42a8494c88c53540f62e065bfc0261b1c4a38ca13e4ff33481",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "fibular-terceiro",
+  "type": "ARTIGO",
+  "title": "The Fibularis (Peroneus) Tertius Muscle in Humans: A Meta-Analysis of Anatomical Studies with Clinical and Evolutionary Implications",
+  "authors": "Kaissar Yammine; Mirela Erić",
+  "publisher": "BioMed Research International, 2017:1-12",
+  "year": 2017,
+  "doi": "10.1155/2017/6021707",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5449999/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5449999.pdf",
+   "sha256": "f84aa351878d87a21e0e79eb81b0a75b26e379320eb6d339c39fef0bdd99311e",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "extensor-longo-do-halux",
+  "type": "ARTIGO",
+  "title": "A cadaveric study of the morphology of the extensor hallucis longus - a proposal for a new classification",
+  "authors": "Łukasz Olewnik; Michał Podgórski; Michał Polguj; Kacper Ruzik; Mirosław Topol",
+  "publisher": "BMC Musculoskeletal Disorders, 20(1):310",
+  "year": 2019,
+  "doi": "10.1186/s12891-019-2688-8",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6607556/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6607556.pdf",
+   "sha256": "b7bbab6c18e8661af6a8c3a3651481ad7fed5ea3b89f7d080bef103b47836792",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "flexor-longo-do-halux-na-danca",
+  "type": "ARTIGO",
+  "title": "Flexor hallucis longus tendon morphology in dancers clinically diagnosed with tendinopathy",
+  "authors": "Pamela Mikkelsen; Alyssa Andersen; Hai-Jung Steffi Shih; K. Michael Rowley; Kornelia Kulig",
+  "publisher": "Journal of Ultrasound, 27(1):41-49",
+  "year": 2023,
+  "doi": "10.1007/s40477-023-00793-5",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10908900/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 8. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10908900.pdf",
+   "sha256": "516706bcb0f64b46396aafdc0a6def5ef718e33c70808c91164e938f4f10c8d3",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "musculos-pequenos-do-pe",
+  "type": "ARTIGO",
+  "title": "Effect of intrinsic foot muscles training on foot function and dynamic postural balance: A systematic review and meta-analysis",
+  "authors": "Zhen Wei; Ziwei Zeng; Min Liu; Lin Wang",
+  "publisher": "PLOS ONE, 17(4):e0266525",
+  "year": 2022,
+  "doi": "10.1371/journal.pone.0266525",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9020712/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9020712.pdf",
+   "sha256": "2bb02fe806f07466aac120af90c1cfd59b2b8b9ffcda347de3f90baedab657c9",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "musculos-do-pe-em-camadas",
+  "type": "ARTIGO",
+  "title": "Importance and challenges of measuring intrinsic foot muscle strength",
+  "authors": "Achini Soysa; Claire Hiller; Kathryn Refshauge; Joshua Burns",
+  "publisher": "Journal of Foot and Ankle Research, 5(1):29",
+  "year": 2012,
+  "doi": "10.1186/1757-1146-5-29",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3544647/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 2.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC3544647.pdf",
+   "sha256": "8249ad9f1e42c47cca6c101705eb3d53ca1fd6f5ebf1ec1a47632056f7e109b4",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "quadrado-femoral-e-dor-glutea",
+  "type": "ARTIGO",
+  "title": "Safety and Anatomical Accuracy of Dry Needling of the Quadratus Femoris Muscle: A Cadaveric Study",
+  "authors": "Marta Sánchez-Montoya; Jaime Almazán-Polo; Néstor Vallecillo Hernández; Charles Cotteret; Fabien Guerineau; Domingo de Guzman Monreal-Redondo; Ángel González-de-la-Flor",
+  "publisher": "Healthcare, 13(15):1828",
+  "year": 2025,
+  "doi": "10.3390/healthcare13151828",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12346365/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12346365.pdf",
+   "sha256": "38aad8570824aeecd78156d3b6ca46850832c8c79d3caa7c37c8cf439c96fd14",
+   "pages": 20,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "obturador-interno-no-futebol",
+  "type": "ARTIGO",
+  "title": "Isolated Obturator Internus Muscle Strain Injury in a Professional Football Player: A Case Report",
+  "authors": "Alexandros Toliopoulos",
+  "publisher": "Cureus",
+  "year": 2022,
+  "doi": "10.7759/cureus.23949",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9080343/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9080343.pdf",
+   "sha256": "12f1e43498363caff67607f1a1bd5e8b6d85c0967bb23c4159da571c01bcbf83",
+   "pages": 4,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "exercicios-para-engolir",
+  "type": "ARTIGO",
+  "title": "Comparison of three different types of exercises for selective contractions of supra- and infrahyoid muscles",
+  "authors": "Min Cheol Chang; Sungwon Park; Joo Young Cho; Byung Joo Lee; Jong-Moon Hwang; KwanMyung Kim; Donghwi Park",
+  "publisher": "Scientific Reports, 11(1):7131",
+  "year": 2021,
+  "doi": "10.1038/s41598-021-86502-w",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8010107/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 11. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8010107.pdf",
+   "sha256": "9399209eb7c289b2865bd4ac026f7a1bbb7bba334ca6b64cb8ea2c13b7f7c034",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "paralisia-facial-e-exercicio",
+  "type": "ARTIGO",
+  "title": "Physical therapy for facial nerve paralysis (Bell's palsy): An updated and extended systematic review of the evidence for facial exercise therapy",
+  "authors": "Amir J Khan; Ala Szczepura; Shea Palmer; Chris Bark; Catriona Neville; David Thomson; Helen Martin; Charles Nduka",
+  "publisher": "Clinical Rehabilitation, 36(11):1424-1449",
+  "year": 2022,
+  "doi": "10.1177/02692155221110727",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9510940/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença no registro do artigo no PMC (Creative Commons Attribution); a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9510940.pdf",
+   "sha256": "cd7940b94a2a4bbb4c192131d629d6d5f4b44e272decabe1e6fada345bf65b02",
+   "pages": 26,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "musculos-do-olho",
+  "type": "ARTIGO",
+  "title": "Normal Anatomy and Anomalies of the Rectus Extraocular Muscles in Human: A Review of the Recent Data and Findings",
+  "authors": "Robert Haładaj",
+  "publisher": "BioMed Research International, 2019:1-9",
+  "year": 2019,
+  "doi": "10.1155/2019/8909162",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6954479/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 5. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6954479.pdf",
+   "sha256": "2afc2597c7fff07bd3e277917ca5d52e38f9de18a78595176db9defcc4d43b20",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "palato-mole-e-nervos",
+  "type": "ARTIGO",
+  "title": "The innervation of the soft palate muscles involved in cleft palate: a review of the literature",
+  "authors": "Robrecht J. H. Logjes; Ronald L. A. W. Bleys; Corstiaan C. Breugem",
+  "publisher": "Clinical Oral Investigations, 20(5):895-901",
+  "year": 2016,
+  "doi": "10.1007/s00784-016-1791-6",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4873542/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 6. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4873542.pdf",
+   "sha256": "7bd328da928e2ee8136dce7c52581d3d1a762caa867d6d2303dd0f86df7876bc",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "levantador-do-anus",
+  "type": "ARTIGO",
+  "title": "Twisted orientation of the muscle bundles in the levator ani functional parts in women: Implications for pelvic floor support mechanism",
+  "authors": "Satoru Muro; Shoko Moue; Keiichi Akita",
+  "publisher": "Journal of Anatomy, 244(3):486-496",
+  "year": 2023,
+  "doi": "10.1111/joa.13968",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10862148/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10862148.pdf",
+   "sha256": "ef110493b0d7a87ef71fd5813d1df4f021a3dcf80e5874905211781bb97333bb",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "musculos-da-laringe",
+  "type": "ARTIGO",
+  "title": "A Functional Larynx Dissection Utilizing Mandibular Rotation: A Technical Report",
+  "authors": "Mario Loomis; Brandon Trevino; Bradley Engel; Kyle Stitle; Hayden Fanguy; Yashna Thakker; Nicholas Fong; Matt Mackler; Natalie Mendoza",
+  "publisher": "Cureus",
+  "year": 2025,
+  "doi": "10.7759/cureus.80767",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12005468/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12005468.pdf",
+   "sha256": "c269c11e3917da359f45f19a742fda37c919b3af8f408c0c4b6ff29ace8af0a0",
+   "pages": 16,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "obturador-externo-no-futebol",
+  "type": "ARTIGO",
+  "title": "What is the Functional Role of Obturator Externus Muscle? The Case of a Moderate Tear in a Professional Soccer Player: A Case Report",
+  "authors": "Abate M; Cocco G; Sammarchi L; Salini V",
+  "publisher": "Malaysian Orthopaedic Journal, 20(1):162-166",
+  "year": 2026,
+  "doi": "10.5704/MOJ.2603.021",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13133579/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 1, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13133579.pdf",
+   "sha256": "86663695060ee8fbc33530571431cac1f6f51f3289fb3e8db2d46f330b8b0fe7",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "paralisia-das-duas-pregas-vocais",
+  "type": "ARTIGO",
+  "title": "Management of Pediatric Bilateral Vocal Fold Paralysis: A State-of-the-Art Review of Etiologies, Diagnosis, and Treatments",
+  "authors": "Jerome R. Lechien",
+  "publisher": "Children, 11(4):398",
+  "year": 2024,
+  "doi": "10.3390/children11040398",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11049505/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11049505.pdf",
+   "sha256": "c7c712611ef38555cedb30fdeb8242ded94e2f0713a33863d35cd1dc7d681acb",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "nervos-da-laringe",
+  "type": "ARTIGO",
+  "title": "A review of the peripheral proprioceptive apparatus in the larynx",
+  "authors": "Ignacio Hernández-Morato; Victoria X. Yu; Michael J. Pitman",
+  "publisher": "Frontiers in Neuroanatomy, 17:1114817",
+  "year": 2023,
+  "doi": "10.3389/fnana.2023.1114817",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998684/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9998684.pdf",
+   "sha256": "ad54af6e1c1b0e2fcf136a8c6bef561fc4bfd949d3617be8866725cf218e752a",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
  }
 ]

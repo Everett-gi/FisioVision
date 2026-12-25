@@ -1,0 +1,6209 @@
+[
+ {
+  "conceptId": "muscles--tensor-fasciae-latae",
+  "type": "MUSCULO",
+  "group": "Músculos do quadril",
+  "fields": {
+   "origem": {
+    "text": "Espinha ilíaca anterossuperior e parte da frente da crista ilíaca.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 146
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Trato iliotibial, que vai até o côndilo lateral da tíbia.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 146
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dobra e abre a coxa e roda para dentro. Estica o trato iliotibial e firma o joelho por fora.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 146
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo glúteo superior.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 146
+     },
+     {
+      "source": "fma",
+      "page": 22423
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--obturator-internus",
+  "type": "MUSCULO",
+  "group": "Músculos do quadril",
+  "fields": {
+   "origem": {
+    "text": "Face de dentro da membrana obturatória e osso em volta.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "obturador-interno-no-futebol",
+      "page": 3
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Trocanter maior do fêmur.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "fma",
+      "page": 22298
+     }
+    ]
+   },
+   "acao": {
+    "text": "Roda a coxa para fora com o quadril esticado e abre a coxa com o quadril dobrado.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo do obturador interno, do plexo sacral.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "fma",
+      "page": 22298
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Lesão é rara e quase sempre em quem chuta bola. Um jogador voltou em 14 dias, com exercício isométrico, água e fisioterapia.",
+    "refs": [
+     {
+      "source": "obturador-interno-no-futebol",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--obturator-externus",
+  "type": "MUSCULO",
+  "group": "Músculos do quadril",
+  "fields": {
+   "insercao": {
+    "text": "Trocanter maior do fêmur.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22299
+     }
+    ]
+   },
+   "acao": {
+    "text": "Roda a coxa para fora e dá firmeza ao quadril.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "obturador-externo-no-futebol",
+      "page": 1
+     },
+     {
+      "source": "obturador-externo-no-futebol",
+      "page": 4
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo posterior do nervo obturatório (L3 e L4).",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22299
+     }
+    ]
+   },
+   "observacao": {
+    "text": "No jogador de futebol, a lesão pode dar dor vaga na frente do quadril e na parte de dentro da coxa.",
+    "refs": [
+     {
+      "source": "obturador-externo-no-futebol",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--superior-gemellus-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do quadril",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Espinha isquiática.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Trocanter maior do fêmur.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     }
+    ]
+   },
+   "acao": {
+    "text": "Roda a coxa para fora com o quadril esticado e abre a coxa com o quadril dobrado.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo do obturador interno.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "fma",
+      "page": 22318
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--inferior-gemellus-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do quadril",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Túber isquiático.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Trocanter maior do fêmur.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     }
+    ]
+   },
+   "acao": {
+    "text": "Roda a coxa para fora com o quadril esticado e abre a coxa com o quadril dobrado.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo do quadrado femoral.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "fma",
+      "page": 22320
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--quadratus-femoris-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do quadril",
+  "fields": {
+   "origem": {
+    "text": "Túber isquiático, na borda de fora.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "quadrado-femoral-e-dor-glutea",
+      "page": 2
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Crista intertrocantérica do fêmur.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "quadrado-femoral-e-dor-glutea",
+      "page": 2
+     }
+    ]
+   },
+   "acao": {
+    "text": "Roda a coxa para fora e ajuda a fechar a coxa.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "quadrado-femoral-e-dor-glutea",
+      "page": 2
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo do quadrado femoral.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "fma",
+      "page": 22321
+     },
+     {
+      "source": "quadrado-femoral-e-dor-glutea",
+      "page": 2
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Pode ser apertado entre o ísquio e o fêmur. Dá dor funda na nádega e pode irritar o nervo isquiático, que passa ao lado.",
+    "refs": [
+     {
+      "source": "quadrado-femoral-e-dor-glutea",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--adductor-minimus",
+  "type": "MUSCULO",
+  "group": "Músculos do quadril",
+  "cards": false,
+  "fields": {
+   "acao": {
+    "text": "Fecha a coxa.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 43885
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É a parte de cima do adutor magno, nem sempre separada.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43885
+     },
+     {
+      "source": "gray-1910",
+      "page": 520
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--extensor-digitorum-longus",
+  "type": "MUSCULO",
+  "group": "Músculos da perna",
+  "fields": {
+   "origem": {
+    "text": "Côndilo lateral da tíbia, fíbula e membrana interóssea.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falanges média e distal do segundo ao quinto dedo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estica os dedos e levanta o pé.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo fibular profundo (L5 e S1).",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     },
+     {
+      "source": "fma",
+      "page": 22534
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--extensor-hallucis-longus",
+  "type": "MUSCULO",
+  "group": "Músculos da perna",
+  "fields": {
+   "origem": {
+    "text": "Meio da fíbula e membrana interóssea.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     },
+     {
+      "source": "extensor-longo-do-halux",
+      "page": 1
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falange distal do hálux.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estica o hálux e levanta o pé.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo fibular profundo (L5 e S1).",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     },
+     {
+      "source": "fma",
+      "page": 22533
+     }
+    ]
+   },
+   "observacao": {
+    "text": "L5 é a raiz que mais comanda este músculo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22533
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--fibularis-tertius-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da perna",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Parte de baixo da fíbula e membrana interóssea.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 171
+     },
+     {
+      "source": "fibular-terceiro",
+      "page": 1
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base do quinto metatarsal, no dorso.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 171
+     },
+     {
+      "source": "fibular-terceiro",
+      "page": 1
+     }
+    ]
+   },
+   "acao": {
+    "text": "Levanta o pé e vira a planta para fora.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 171
+     },
+     {
+      "source": "fibular-terceiro",
+      "page": 1
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo fibular profundo (L5 e S1).",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 171
+     },
+     {
+      "source": "fma",
+      "page": 22538
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Cerca de uma em cada quinze pessoas não tem este músculo.",
+    "refs": [
+     {
+      "source": "fibular-terceiro",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--flexor-digitorum-longus",
+  "type": "MUSCULO",
+  "group": "Músculos da perna",
+  "fields": {
+   "origem": {
+    "text": "Tíbia, atrás.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base da falange distal do segundo ao quinto dedo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dobra os dedos e aponta o pé para baixo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo tibial (L5 a S2).",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     },
+     {
+      "source": "fma",
+      "page": 51071
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--flexor-hallucis-longus",
+  "type": "MUSCULO",
+  "group": "Músculos da perna",
+  "fields": {
+   "origem": {
+    "text": "Dois terços de baixo da fíbula, atrás, e membrana interóssea.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 174
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base da falange distal do hálux.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 174
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dobra o hálux e aponta o pé para baixo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 174
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo tibial (L5 a S2).",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 174
+     },
+     {
+      "source": "fma",
+      "page": 22593
+     }
+    ]
+   },
+   "observacao": {
+    "text": "A tendinopatia dele é comum em bailarinos, que ficam na ponta do pé.",
+    "refs": [
+     {
+      "source": "flexor-longo-do-halux-na-danca",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--extensor-digitorum-brevis",
+  "type": "MUSCULO",
+  "group": "Músculos do pé",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Calcâneo e retináculo dos extensores.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 194
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Tendões do extensor longo, no segundo ao quarto dedo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 194
+     },
+     {
+      "source": "gray-1910",
+      "page": 541
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estica os dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 194
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo fibular profundo (L5 e S1).",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 194
+     },
+     {
+      "source": "fma",
+      "page": 51140
+     },
+     {
+      "source": "musculos-do-pe-em-camadas",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--extensor-hallucis-brevis",
+  "type": "MUSCULO",
+  "group": "Músculos do pé",
+  "cards": false,
+  "fields": {
+   "insercao": {
+    "text": "Base da falange proximal do hálux.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estica o hálux.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     },
+     {
+      "source": "gray-1910",
+      "page": 541
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo fibular profundo (L5 e S1).",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 51141
+     },
+     {
+      "source": "musculos-do-pe-em-camadas",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--abductor-hallucis",
+  "type": "MUSCULO",
+  "group": "Músculos do pé",
+  "fields": {
+   "origem": {
+    "text": "Calcâneo, na parte de dentro, e aponeurose plantar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 195
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base da falange proximal do hálux.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 195
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   },
+   "acao": {
+    "text": "Afasta e dobra o hálux.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 195
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo plantar medial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 195
+     },
+     {
+      "source": "fma",
+      "page": 37448
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Treinar os músculos pequenos do pé melhora o arco e o equilíbrio em movimento. O exercício do pé curto é um deles.",
+    "refs": [
+     {
+      "source": "musculos-pequenos-do-pe",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--flexor-digitorum-brevis",
+  "type": "MUSCULO",
+  "group": "Músculos do pé",
+  "fields": {
+   "origem": {
+    "text": "Calcâneo, na parte de dentro, e aponeurose plantar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 194
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falange média do segundo ao quinto dedo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 194
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dobra os dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 194
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo plantar medial.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 194
+     },
+     {
+      "source": "fma",
+      "page": 37450
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Treinar os músculos pequenos do pé melhora o arco e o equilíbrio em movimento. O exercício do pé curto é um deles.",
+    "refs": [
+     {
+      "source": "musculos-pequenos-do-pe",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--abductor-digiti-minimi-of-foot",
+  "type": "MUSCULO",
+  "group": "Músculos do pé",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Calcâneo e aponeurose plantar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 195
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base da falange proximal do quinto dedo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 195
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   },
+   "acao": {
+    "text": "Afasta e dobra o quinto dedo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 195
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo plantar lateral.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 195
+     },
+     {
+      "source": "fma",
+      "page": 37451
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Treinar os músculos pequenos do pé melhora o arco e o equilíbrio em movimento. O exercício do pé curto é um deles.",
+    "refs": [
+     {
+      "source": "musculos-pequenos-do-pe",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--quadratus-plantae-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do pé",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Calcâneo, dos dois lados.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-do-pe-em-camadas",
+      "page": 3
+     }
+    ]
+   },
+   "acao": {
+    "text": "Ajuda a dobrar os dedos. Uma teoria diz que ele corrige a puxada do flexor longo, para o dedo dobrar reto.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-do-pe-em-camadas",
+      "page": 3
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo plantar lateral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 37452
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Só existe no pé. A mão não tem músculo parecido.",
+    "refs": [
+     {
+      "source": "musculos-do-pe-em-camadas",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--lumbrical-muscles-of-foot",
+  "type": "MUSCULO",
+  "group": "Músculos do pé",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Tendões do flexor longo dos dedos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dobram a base dos dedos e esticam as pontas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos plantares, ramos do nervo tibial.",
+    "refs": [
+     {
+      "source": "musculos-do-pe-em-camadas",
+      "page": 2
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Treinar os músculos pequenos do pé melhora o arco e o equilíbrio em movimento. O exercício do pé curto é um deles.",
+    "refs": [
+     {
+      "source": "musculos-pequenos-do-pe",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--medial-head-of-flexor-hallucis-brevis",
+  "type": "MUSCULO",
+  "group": "Músculos do pé",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Cuneiforme lateral e cuboide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "ultrassom-do-antepe",
+      "page": 6
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falange proximal do hálux, do lado de dentro. O sesamoide medial fica no tendão.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     },
+     {
+      "source": "ultrassom-do-antepe",
+      "page": 9
+     },
+     {
+      "source": "gray-1910",
+      "page": 544
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dobra a base do hálux.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos plantares, ramos do nervo tibial.",
+    "refs": [
+     {
+      "source": "musculos-do-pe-em-camadas",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--lateral-head-of-flexor-hallucis-brevis",
+  "type": "MUSCULO",
+  "group": "Músculos do pé",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Cuneiforme lateral e cuboide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "ultrassom-do-antepe",
+      "page": 6
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falange proximal do hálux, do lado de fora. O sesamoide lateral fica no tendão.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     },
+     {
+      "source": "ultrassom-do-antepe",
+      "page": 9
+     },
+     {
+      "source": "gray-1910",
+      "page": 544
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dobra a base do hálux.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos plantares, ramos do nervo tibial.",
+    "refs": [
+     {
+      "source": "musculos-do-pe-em-camadas",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--oblique-head-of-adductor-hallucis",
+  "type": "MUSCULO",
+  "group": "Músculos do pé",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Base do segundo ao quarto metatarsal e bainha do fibular longo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falange proximal do hálux, do lado de fora.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     },
+     {
+      "source": "gray-1910",
+      "page": 544
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aproxima o hálux dos outros dedos e ajuda a dobrar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos plantares, ramos do nervo tibial.",
+    "refs": [
+     {
+      "source": "musculos-do-pe-em-camadas",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--transverse-head-of-adductor-hallucis",
+  "type": "MUSCULO",
+  "group": "Músculos do pé",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Ligamentos das articulações metatarsofalângicas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Falange proximal do hálux, do lado de fora.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     },
+     {
+      "source": "gray-1910",
+      "page": 544
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aproxima o hálux dos outros dedos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos plantares, ramos do nervo tibial.",
+    "refs": [
+     {
+      "source": "musculos-do-pe-em-camadas",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--flexor-digiti-minimi-of-foot",
+  "type": "MUSCULO",
+  "group": "Músculos do pé",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Base do quinto metatarsal e bainha do fibular longo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 191
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base da falange proximal do quinto dedo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dobra o quinto dedo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos plantares, ramos do nervo tibial.",
+    "refs": [
+     {
+      "source": "musculos-do-pe-em-camadas",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--opponens-digiti-minimi-muscle-of-foot",
+  "type": "MUSCULO",
+  "group": "Músculos do pé",
+  "cards": false,
+  "fields": {
+   "observacao": {
+    "text": "Músculo pequeno da planta do pé, junto ao quinto dedo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 86033
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2681
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--dorsal-interossei-muscles-of-foot",
+  "type": "MUSCULO",
+  "group": "Músculos do pé",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Lados dos metatarsais vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 191
+     }
+    ]
+   },
+   "acao": {
+    "text": "Afastam os dedos do segundo dedo, dobram a base e esticam as pontas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo plantar lateral. O primeiro e o segundo recebem também do fibular profundo.",
+    "refs": [
+     {
+      "source": "musculos-do-pe-em-camadas",
+      "page": 2
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Treinar os músculos pequenos do pé melhora o arco e o equilíbrio em movimento. O exercício do pé curto é um deles.",
+    "refs": [
+     {
+      "source": "musculos-pequenos-do-pe",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--plantar-interossei-muscles",
+  "type": "MUSCULO",
+  "group": "Músculos do pé",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Terceiro, quarto e quinto metatarsais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 191
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aproximam o terceiro, o quarto e o quinto dedo do segundo, dobram a base e esticam as pontas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "gray-1910",
+      "page": 546
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos plantares, ramos do nervo tibial.",
+    "refs": [
+     {
+      "source": "musculos-do-pe-em-camadas",
+      "page": 2
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Treinar os músculos pequenos do pé melhora o arco e o equilíbrio em movimento. O exercício do pé curto é um deles.",
+    "refs": [
+     {
+      "source": "musculos-pequenos-do-pe",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--superficial-head-of-flexor-pollicis-brevis",
+  "type": "MUSCULO",
+  "group": "Músculos da mão",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Trapézio e retináculo dos flexores.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base da falange proximal do polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dobra o polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Raízes C8 e T1.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46104
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--deep-head-of-flexor-pollicis-brevis",
+  "type": "MUSCULO",
+  "group": "Músculos da mão",
+  "cards": false,
+  "fields": {
+   "insercao": {
+    "text": "Base da falange proximal do polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dobra o polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo profundo do nervo ulnar (C8 e T1).",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46107
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É a parte do músculo que o nervo ulnar comanda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46107
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--oblique-head-of-adductor-pollicis",
+  "type": "MUSCULO",
+  "group": "Músculos da mão",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Capitato, trapezoide e base do segundo e do terceiro metacarpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base da falange proximal do polegar, do lado de dentro.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aproxima o polegar da palma.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo profundo do nervo ulnar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--transverse-head-of-adductor-pollicis",
+  "type": "MUSCULO",
+  "group": "Músculos da mão",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Frente do terceiro metacarpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Base da falange proximal do polegar, do lado de dentro.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aproxima o polegar da palma.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo profundo do nervo ulnar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 95
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--iliocostalis-lumborum-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "fields": {
+   "origem": {
+    "text": "Sacro e crista ilíaca, pelo tendão comum.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Ângulo das costelas de baixo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dos dois lados, estica a coluna.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     },
+     {
+      "source": "fma",
+      "page": 22702
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Fica por fora do longuíssimo, na lombar. Ponto de gatilho aqui dá dor na lombar e na nádega.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 20,
+      "to": 21
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--iliocostalis-thoracis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Ângulo das seis costelas de baixo.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 18
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Ângulo das seis costelas de cima e processo transverso de C7.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 18
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dos dois lados, estica a coluna.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     },
+     {
+      "source": "fma",
+      "page": 22703
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--iliocostalis-colli-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Ângulo da terceira à sexta costela.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 13
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processos transversos de C4 a C6.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 22704
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estica o pescoço.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     },
+     {
+      "source": "fma",
+      "page": 22704
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--longissimus-thoracis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "fields": {
+   "origem": {
+    "text": "Sacro, crista ilíaca e espinhos da lombar, por um tendão largo.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 18
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processos transversos do tórax e da lombar e costelas vizinhas.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 18
+     },
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 20
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dos dois lados, estica a coluna.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     },
+     {
+      "source": "fma",
+      "page": 22709
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É a maior parte dos eretores da espinha.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 18
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--longissimus-colli-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processos transversos das quatro ou cinco vértebras de cima do tórax.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 15
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processos transversos de C2 a C6.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 15
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estica o pescoço.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     },
+     {
+      "source": "fma",
+      "page": 22711
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--longissimus-capitis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processos transversos das vértebras de baixo do pescoço e de cima do tórax.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 12
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo mastoide.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 12
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estica a cabeça. De um lado só, inclina e gira a cabeça para o mesmo lado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     },
+     {
+      "source": "fma",
+      "page": 22714
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--spinalis-thoracis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processos espinhosos do tórax de baixo e da lombar de cima.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     },
+     {
+      "source": "gray-1910",
+      "page": 413
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processos espinhosos do tórax.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dos dois lados, estica a coluna.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     },
+     {
+      "source": "fma",
+      "page": 22765
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--spinalis-colli-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "insercao": {
+    "text": "Processos espinhosos do pescoço.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estica o pescoço.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Nem todas as pessoas têm. É uma variação.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22770
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--spinalis-capitis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "acao": {
+    "text": "Estica a cabeça e o pescoço.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 118
+     },
+     {
+      "source": "fma",
+      "page": 22775
+     }
+    ]
+   },
+   "observacao": {
+    "text": "No ultrassom é difícil separar dos músculos vizinhos.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--semispinalis-thoracis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processos transversos de T6 a T10.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 19
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processos espinhosos de C6 a T4.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 19
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estica e gira a coluna.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     },
+     {
+      "source": "fma",
+      "page": 22828
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--semispinalis-colli-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processos transversos das cinco ou seis vértebras de cima do tórax.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 16
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processos espinhosos de C2 a C5.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 16
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estica o pescoço.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 16
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     },
+     {
+      "source": "fma",
+      "page": 22829
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em dor crônica no pescoço, os extensores fundos têm mais gordura dentro do músculo.",
+    "refs": [
+     {
+      "source": "dor-cervical-e-gordura-no-musculo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--multifidus-lumborum-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "fields": {
+   "origem": {
+    "text": "Processos mamilares da lombar e face de trás do sacro.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 20
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processos espinhosos, de duas a cinco vértebras acima.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 20
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estica e inclina a coluna. Dá quase dois terços da firmeza da lombar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 21
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     },
+     {
+      "source": "fma",
+      "page": 22831
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Na dor lombar crônica pode ficar inibido e perder volume. Exercício de controle motor com orientação diminui a dor no curto prazo.",
+    "refs": [
+     {
+      "source": "multifido-e-lombalgia",
+      "page": 1,
+      "to": 2
+     },
+     {
+      "source": "multifido-e-lombalgia",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--multifidus-thoracis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processos transversos do tórax.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 19
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processos espinhosos, de duas a cinco vértebras acima.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 19
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estica e gira a coluna.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     },
+     {
+      "source": "fma",
+      "page": 22832
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--multifidus-colli-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processos articulares de C4 a C7.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 17
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processos espinhosos, de duas a quatro vértebras acima.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 17
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estica e gira o pescoço.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     },
+     {
+      "source": "fma",
+      "page": 22833
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Em dor crônica no pescoço, os extensores fundos têm mais gordura dentro do músculo.",
+    "refs": [
+     {
+      "source": "dor-cervical-e-gordura-no-musculo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--rotatores",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processo transverso da vértebra.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo espinhoso das vértebras logo acima.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     },
+     {
+      "source": "gray-1910",
+      "page": 414
+     }
+    ]
+   },
+   "acao": {
+    "text": "Giram e esticam a coluna.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--interspinales-colli-muscles",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processo espinhoso de uma vértebra do pescoço.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo espinhoso da vértebra vizinha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dá firmeza entre uma vértebra e a outra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--interspinales-thoracis-muscles",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processo espinhoso de uma vértebra do tórax.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo espinhoso da vértebra vizinha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dá firmeza entre uma vértebra e a outra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--interspinales-lumborum-muscles",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processo espinhoso de uma vértebra da lombar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo espinhoso da vértebra vizinha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dá firmeza entre uma vértebra e a outra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--dorsal-parts-of-lateral-intertransversarii-lumborum-muscles",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processo transverso de uma vértebra lombar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo transverso da vértebra vizinha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dá firmeza entre uma vértebra e a outra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--ventral-parts-of-lateral-intertransversarii-lumborum-muscles",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processo transverso de uma vértebra lombar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo transverso da vértebra vizinha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dá firmeza entre uma vértebra e a outra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--splenius-capitis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "fields": {
+   "origem": {
+    "text": "Ligamento nucal e processos espinhosos de C7 a T3.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 12
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo mastoide e osso occipital.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 12
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "De um lado, gira e inclina a cabeça para o mesmo lado. Dos dois, leva a cabeça para trás.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 12
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     },
+     {
+      "source": "fma",
+      "page": 22653
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--splenius-colli-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processos espinhosos de T3 a T6.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 15
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processos transversos de C1 a C3.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 15
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estica, inclina e gira o pescoço.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos posteriores dos nervos espinhais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 119
+     },
+     {
+      "source": "fma",
+      "page": 22681
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--serratus-posterior-superior-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Ligamento nucal e processos espinhosos de C7 a T3.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 13401
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Segunda à quinta costela.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 9
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     },
+     {
+      "source": "fma",
+      "page": 13401
+     }
+    ]
+   },
+   "acao": {
+    "text": "Sobe as costelas e ajuda a puxar o ar fundo.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 9
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos intercostais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     },
+     {
+      "source": "fma",
+      "page": 13401
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--serratus-posterior-inferior-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processos espinhosos de T11 a L2 ou L3.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 13402
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Quatro últimas costelas.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 9
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 124
+     },
+     {
+      "source": "fma",
+      "page": 13402
+     }
+    ]
+   },
+   "acao": {
+    "text": "Desce as costelas.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 124
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos anteriores dos nervos do tórax.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 124
+     },
+     {
+      "source": "fma",
+      "page": 13402
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--quadratus-lumborum-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos das costas",
+  "fields": {
+   "origem": {
+    "text": "Crista ilíaca e ligamento iliolombar.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 25
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 120
+     }
+    ]
+   },
+   "insercao": {
+    "text": "12ª costela e processos transversos de L1 a L4.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 25
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 120
+     }
+    ]
+   },
+   "acao": {
+    "text": "Inclina a coluna para o lado e sobe a pelve. Dos dois lados, estica a lombar.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 25
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 120
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos do plexo lombar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 120
+     },
+     {
+      "source": "fma",
+      "page": 15569
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--rectus-posterior-major-capitis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da nuca",
+  "fields": {
+   "origem": {
+    "text": "Processo espinhoso de C2.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 21
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Linha nucal inferior do occipital.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 21
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "acao": {
+    "text": "Leva a cabeça para trás e gira para o mesmo lado.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 21
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo suboccipital (C1).",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 32525
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Os músculos pequenos da nuca têm muitos sensores de posição. Tensos, podem dar dor de cabeça e tontura que vem do pescoço.",
+    "refs": [
+     {
+      "source": "suboccipitais-e-tontura",
+      "page": 1,
+      "to": 2
+     },
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--rectus-posterior-minor-capitis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da nuca",
+  "fields": {
+   "origem": {
+    "text": "Tubérculo posterior de C1.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 21
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Linha nucal inferior do occipital, perto do meio.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 21
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "acao": {
+    "text": "Leva a cabeça para trás.",
+    "refs": [
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo suboccipital (C1).",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 32526
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Os músculos pequenos da nuca têm muitos sensores de posição. Tensos, podem dar dor de cabeça e tontura que vem do pescoço.",
+    "refs": [
+     {
+      "source": "suboccipitais-e-tontura",
+      "page": 1,
+      "to": 2
+     },
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--obliquus-superior-capitis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da nuca",
+  "fields": {
+   "origem": {
+    "text": "Processo transverso de C1.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 21
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Linha nucal inferior do occipital, do lado de fora.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 21
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "acao": {
+    "text": "Leva a cabeça para trás e inclina para o mesmo lado.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 21
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo suboccipital (C1).",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 32527
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Os músculos pequenos da nuca têm muitos sensores de posição. Tensos, podem dar dor de cabeça e tontura que vem do pescoço.",
+    "refs": [
+     {
+      "source": "suboccipitais-e-tontura",
+      "page": 1,
+      "to": 2
+     },
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--obliquus-inferior-capitis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da nuca",
+  "fields": {
+   "origem": {
+    "text": "Processo espinhoso de C2.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 21
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Processo transverso de C1.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 21
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "acao": {
+    "text": "Gira a cabeça para o mesmo lado.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 21
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo suboccipital (C1).",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 32528
+     }
+    ]
+   },
+   "observacao": {
+    "text": "O nervo occipital maior passa por cima dele. Tenso, pode dar dor de cabeça e tontura que vem do pescoço.",
+    "refs": [
+     {
+      "source": "musculos-da-coluna-na-imagem",
+      "page": 21
+     },
+     {
+      "source": "suboccipitais-e-tontura",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--longus-cervicis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da frente do pescoço",
+  "fields": {
+   "origem": {
+    "text": "Frente das vértebras de C5 a T3 e processos transversos de C3 a C6.",
+    "refs": [
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     },
+     {
+      "source": "longo-do-pescoco-e-da-cabeca",
+      "page": 3
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Arco da frente de C1, corpo de C2 a C4 e processos transversos de C5 e C6.",
+    "refs": [
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dobra o pescoço para a frente.",
+    "refs": [
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     },
+     {
+      "source": "longo-do-pescoco-e-da-cabeca",
+      "page": 1
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos anteriores de C2 a C6.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13370
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Na dor crônica do pescoço costuma ficar menos ativo. Treino leve, deitado, com o gesto de dizer sim com a cabeça, melhora o controle.",
+    "refs": [
+     {
+      "source": "flexores-profundos-do-pescoco",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--longus-capitis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da frente do pescoço",
+  "fields": {
+   "origem": {
+    "text": "Processos transversos de C3 a C6.",
+    "refs": [
+     {
+      "source": "longo-do-pescoco-e-da-cabeca",
+      "page": 3
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Parte basilar do osso occipital.",
+    "refs": [
+     {
+      "source": "longo-do-pescoco-e-da-cabeca",
+      "page": 3
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dobra a cabeça e o alto do pescoço para a frente.",
+    "refs": [
+     {
+      "source": "longo-do-pescoco-e-da-cabeca",
+      "page": 1
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos anteriores de C1 a C3.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46308
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Na dor crônica do pescoço costuma ficar menos ativo. Treino leve, deitado, com o gesto de dizer sim com a cabeça, melhora o controle.",
+    "refs": [
+     {
+      "source": "flexores-profundos-do-pescoco",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--rectus-anterior-capitis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da frente do pescoço",
+  "cards": false,
+  "fields": {
+   "inervacao": {
+    "text": "Ramos anteriores de C1 e C2.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46312
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Pequeno, vai do atlas à base do crânio, na frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46312
+     },
+     {
+      "source": "gray-1910",
+      "page": 401
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--rectus-lateralis-capitis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da frente do pescoço",
+  "cards": false,
+  "fields": {
+   "inervacao": {
+    "text": "Ramos anteriores de C1 e C2.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46316
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Pequeno, vai do atlas à base do crânio, do lado. Marca um dos limites de um triângulo que o cirurgião usa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46316
+     },
+     {
+      "source": "juncao-do-cranio-com-o-pescoco",
+      "page": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--scalenus-anterior-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da frente do pescoço",
+  "fields": {
+   "origem": {
+    "text": "Processos transversos de C3 a C6.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "fma",
+      "page": 13385
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Primeira costela.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "fma",
+      "page": 13385
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dobra e inclina o pescoço e sobe a primeira costela.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos anteriores de C4 a C6.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13385
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Entre ele e o escaleno médio passa o plexo braquial, que pode ser apertado ali.",
+    "refs": [
+     {
+      "source": "desfiladeiro-toracico",
+      "page": 1
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--scalenus-medius-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da frente do pescoço",
+  "fields": {
+   "origem": {
+    "text": "Processos transversos de C2 a C7.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13386
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Primeira costela.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "fma",
+      "page": 13386
+     }
+    ]
+   },
+   "acao": {
+    "text": "Dobra e inclina o pescoço e sobe a primeira costela.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos anteriores do pescoço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13386
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Entre ele e o escaleno anterior passa o plexo braquial, que pode ser apertado ali.",
+    "refs": [
+     {
+      "source": "desfiladeiro-toracico",
+      "page": 1
+     },
+     {
+      "source": "plexo-braquial",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--scalenus-posterior-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da frente do pescoço",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processos transversos de C4 a C6.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13387
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Segunda costela.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "fma",
+      "page": 13387
+     }
+    ]
+   },
+   "acao": {
+    "text": "Inclina o pescoço e sobe a segunda costela ao puxar o ar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos anteriores de C6 a C8.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13387
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 215
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--anterior-belly-of-digastric-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do osso hioide",
+  "fields": {
+   "origem": {
+    "text": "Mandíbula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "exercicios-para-engolir",
+      "page": 1
+     }
+    ]
+   },
+   "acao": {
+    "text": "Sobe o hioide e a laringe ao engolir e ajuda a abrir a boca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Ajuda a engolir. O exercício de deitar e levantar só a cabeça (Shaker) e o de apertar o queixo contra uma resistência trabalham este grupo.",
+    "refs": [
+     {
+      "source": "exercicios-para-engolir",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--posterior-belly-of-digastric-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do osso hioide",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Osso temporal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Sobe o hioide e a laringe ao engolir e ajuda a abrir a boca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--stylohyoid-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do osso hioide",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Processo estiloide do osso temporal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "gray-1910",
+      "page": 390
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Osso hioide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Sobe o hioide e leva para trás ao engolir.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 9625
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--mylohyoid-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do osso hioide",
+  "fields": {
+   "origem": {
+    "text": "Mandíbula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Osso hioide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Sobe o hioide e aperta a língua contra o céu da boca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo milo-hióideo, ramo do nervo mandibular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46320
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Ajuda a engolir. O exercício de deitar e levantar só a cabeça (Shaker) e o de apertar o queixo contra uma resistência trabalham este grupo.",
+    "refs": [
+     {
+      "source": "exercicios-para-engolir",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--geniohyoid-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do osso hioide",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Mandíbula, atrás do queixo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "gray-1910",
+      "page": 391
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Osso hioide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Leva o hioide para cima e para a frente e abre a faringe ao engolir.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Fibras de C1, com o nervo hipoglosso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46325
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--omohyoid-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do osso hioide",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Escápula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Osso hioide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Desce o hioide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Raízes C1 a C3.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13342
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Tem dois ventres, um de cima e um de baixo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--sternohyoid-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do osso hioide",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Esterno e clavícula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "gray-1910",
+      "page": 389
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Osso hioide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Desce o hioide ao engolir e ao falar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Raízes C1 a C3.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13341
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--sternothyroid-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do osso hioide",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Esterno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Cartilagem tireoide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "gray-1910",
+      "page": 389
+     }
+    ]
+   },
+   "acao": {
+    "text": "Desce a laringe e muda o tom da voz.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Raízes C1 a C3.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13343
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Trabalha nos exercícios para engolir.",
+    "refs": [
+     {
+      "source": "exercicios-para-engolir",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--thyrohyoid-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do osso hioide",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Cartilagem tireoide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Osso hioide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aproxima a laringe do hioide. Ajuda a engolir e a fazer sons agudos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Fibras de C1.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13344
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Trabalha nos exercícios para engolir.",
+    "refs": [
+     {
+      "source": "exercicios-para-engolir",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--genioglossus-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da língua e da garganta",
+  "fields": {
+   "origem": {
+    "text": "Mandíbula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Língua.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Põe a língua para fora e para baixo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo hipoglosso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46690
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Exercício de força aumenta a força da língua. Serve para quem tem dificuldade de engolir.",
+    "refs": [
+     {
+      "source": "forca-da-lingua",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--hyoglossus-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da língua e da garganta",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Osso hioide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 46691
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Lado da língua.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46691
+     }
+    ]
+   },
+   "acao": {
+    "text": "Desce e achata a língua.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo hipoglosso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46691
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Exercício de força aumenta a força da língua. Serve para quem tem dificuldade de engolir.",
+    "refs": [
+     {
+      "source": "forca-da-lingua",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--superior-pharyngeal-constrictor",
+  "type": "MUSCULO",
+  "group": "Músculos da língua e da garganta",
+  "cards": false,
+  "fields": {
+   "insercao": {
+    "text": "Tubérculo faríngeo do occipital, atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46621
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aperta a faringe e empurra o alimento para baixo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Plexo faríngeo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46621
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--middle-pharyngeal-constrictor",
+  "type": "MUSCULO",
+  "group": "Músculos da língua e da garganta",
+  "cards": false,
+  "fields": {
+   "acao": {
+    "text": "Aperta a faringe e empurra o alimento para baixo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Plexo faríngeo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46622
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--inferior-pharyngeal-constrictor",
+  "type": "MUSCULO",
+  "group": "Músculos da língua e da garganta",
+  "cards": false,
+  "fields": {
+   "acao": {
+    "text": "Aperta a faringe e empurra o alimento para baixo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Plexo faríngeo e ramos do nervo vago.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46623
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Continua no esfíncter de cima do esôfago, que controla a entrada do alimento.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--stylopharyngeus-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da língua e da garganta",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Base do processo estiloide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46664
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Lado da faringe, entre o constritor superior e o médio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46664
+     }
+    ]
+   },
+   "acao": {
+    "text": "Sobe a laringe.",
+    "refs": [
+     {
+      "source": "musculos-da-laringe",
+      "page": 9
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo glossofaríngeo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46664
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--palatopharyngeus-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da língua e da garganta",
+  "cards": false,
+  "fields": {
+   "acao": {
+    "text": "Sobe a laringe.",
+    "refs": [
+     {
+      "source": "musculos-da-laringe",
+      "page": 9
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Fibras do nervo acessório, que chegam pelo vago e pelo glossofaríngeo, e nervo palatino menor.",
+    "refs": [
+     {
+      "source": "palato-mole-e-nervos",
+      "page": 1
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Forma o arco de trás da garganta, atrás das tonsilas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--posterior-crico-arytenoid-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da laringe",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Cartilagem cricoide, atrás.",
+    "refs": [
+     {
+      "source": "musculos-da-laringe",
+      "page": 12
+     },
+     {
+      "source": "gray-1910",
+      "page": 1172
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Cartilagem aritenoide.",
+    "refs": [
+     {
+      "source": "musculos-da-laringe",
+      "page": 12
+     }
+    ]
+   },
+   "acao": {
+    "text": "Abre as pregas vocais.",
+    "refs": [
+     {
+      "source": "musculos-da-laringe",
+      "page": 12
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo laríngeo recorrente, ramo do vago.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46576
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É o músculo que abre a glote. Se os dois lados param, vem falta de ar e barulho ao puxar o ar.",
+    "refs": [
+     {
+      "source": "paralisia-das-duas-pregas-vocais",
+      "page": 1
+     },
+     {
+      "source": "musculos-da-laringe",
+      "page": 12
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--lateral-crico-arytenoid-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da laringe",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Cartilagem cricoide, do lado.",
+    "refs": [
+     {
+      "source": "musculos-da-laringe",
+      "page": 12
+     },
+     {
+      "source": "gray-1910",
+      "page": 1172
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Cartilagem aritenoide.",
+    "refs": [
+     {
+      "source": "musculos-da-laringe",
+      "page": 12
+     }
+    ]
+   },
+   "acao": {
+    "text": "Fecha as pregas vocais.",
+    "refs": [
+     {
+      "source": "musculos-da-laringe",
+      "page": 12,
+      "to": 13
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo laríngeo recorrente, ramo do vago.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46579
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--transverse-arytenoid-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da laringe",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Cartilagem aritenoide de um lado.",
+    "refs": [
+     {
+      "source": "musculos-da-laringe",
+      "page": 13
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Cartilagem aritenoide do outro lado.",
+    "refs": [
+     {
+      "source": "musculos-da-laringe",
+      "page": 13
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aproxima as aritenoides e fecha a parte de trás da glote.",
+    "refs": [
+     {
+      "source": "musculos-da-laringe",
+      "page": 13
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo laríngeo recorrente, ramo do vago.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46582
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--external-part-of-thyro-arytenoid-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da laringe",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Cartilagem tireoide, na frente.",
+    "refs": [
+     {
+      "source": "musculos-da-laringe",
+      "page": 12
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Cartilagem aritenoide.",
+    "refs": [
+     {
+      "source": "musculos-da-laringe",
+      "page": 12
+     }
+    ]
+   },
+   "acao": {
+    "text": "Ajuda a fechar a glote.",
+    "refs": [
+     {
+      "source": "musculos-da-laringe",
+      "page": 12,
+      "to": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--thyro-epiglottic-part-of-thyro-arytenoid-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da laringe",
+  "cards": false,
+  "fields": {
+   "observacao": {
+    "text": "Parte do tireoaritenóideo que sobe para a epiglote.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46594
+     },
+     {
+      "source": "gray-1910",
+      "page": 1174
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--ary-epiglottic-part-of-oblique-arytenoid-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da laringe",
+  "cards": false,
+  "fields": {
+   "observacao": {
+    "text": "Parte do aritenóideo oblíquo que segue até a epiglote.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46602
+     },
+     {
+      "source": "gray-1910",
+      "page": 1173
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--straight-part-of-cricothyroid-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da laringe",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Cartilagem cricoide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46609
+     },
+     {
+      "source": "gray-1910",
+      "page": 1172
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Cartilagem tireoide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46609
+     },
+     {
+      "source": "gray-1910",
+      "page": 1172
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo externo do nervo laríngeo superior.",
+    "refs": [
+     {
+      "source": "nervos-da-laringe",
+      "page": 2
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É a parte de pé, na frente, do músculo cricotireóideo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46609
+     },
+     {
+      "source": "gray-1910",
+      "page": 1172
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--oblique-part-of-cricothyroid-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos da laringe",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Cartilagem cricoide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46610
+     },
+     {
+      "source": "gray-1910",
+      "page": 1172
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Cartilagem tireoide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46610
+     },
+     {
+      "source": "gray-1910",
+      "page": 1172
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo externo do nervo laríngeo superior.",
+    "refs": [
+     {
+      "source": "nervos-da-laringe",
+      "page": 2
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É a parte inclinada, mais para trás, do músculo cricotireóideo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46610
+     },
+     {
+      "source": "gray-1910",
+      "page": 1172
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--frontalis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do rosto",
+  "fields": {
+   "origem": {
+    "text": "Aponeurose epicrânica.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 2
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Pele da testa e músculo orbicular do olho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 2
+     }
+    ]
+   },
+   "acao": {
+    "text": "Levanta as sobrancelhas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 3
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo facial.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Na paralisia facial, o exercício do rosto ajuda, tanto no começo quanto nos casos antigos.",
+    "refs": [
+     {
+      "source": "paralisia-facial-e-exercicio",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--occipitalis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do rosto",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Osso occipital e processo mastoide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Aponeurose epicrânica.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Puxa o couro cabeludo para trás.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--temporoparietalis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do rosto",
+  "cards": false,
+  "fields": {
+   "observacao": {
+    "text": "Folha fina acima da orelha, parte do músculo que cobre o crânio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46753
+     },
+     {
+      "source": "gray-1910",
+      "page": 366
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--corrugator-supercilii",
+  "type": "MUSCULO",
+  "group": "Músculos do rosto",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Osso frontal, na borda da órbita.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 6
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Pele da sobrancelha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 6
+     }
+    ]
+   },
+   "acao": {
+    "text": "Junta e abaixa as sobrancelhas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos temporais do nervo facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46794
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Na paralisia facial, o exercício do rosto ajuda, tanto no começo quanto nos casos antigos.",
+    "refs": [
+     {
+      "source": "paralisia-facial-e-exercicio",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--procerus-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do rosto",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Fáscia sobre o osso nasal.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 5
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Pele entre as sobrancelhas.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 5
+     }
+    ]
+   },
+   "acao": {
+    "text": "Desce a ponta de dentro da sobrancelha e enruga entre os olhos.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 5
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46769
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--nasalis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do rosto",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Maxila.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 9
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Osso nasal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 9
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aperta o nariz.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 9
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo bucal do nervo facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46770
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--depressor-septi-nasi",
+  "type": "MUSCULO",
+  "group": "Músculos do rosto",
+  "cards": false,
+  "fields": {
+   "acao": {
+    "text": "Desce o septo do nariz.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2065
+     },
+     {
+      "source": "gray-1910",
+      "page": 372
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo bucal do nervo facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46777
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--levator-nasolabialis",
+  "type": "MUSCULO",
+  "group": "Músculos do rosto",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Osso nasal.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 9
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 15
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Asa do nariz e lábio de cima.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 15
+     }
+    ]
+   },
+   "acao": {
+    "text": "Levanta o lábio de cima e mostra os dentes.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--levator-labii-superioris",
+  "type": "MUSCULO",
+  "group": "Músculos do rosto",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Maxila, embaixo da órbita.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Lábio de cima.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Levanta o lábio de cima.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo bucal do nervo facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46805
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 11
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Na paralisia facial, o exercício do rosto ajuda, tanto no começo quanto nos casos antigos.",
+    "refs": [
+     {
+      "source": "paralisia-facial-e-exercicio",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--levator-anguli-oris",
+  "type": "MUSCULO",
+  "group": "Músculos do rosto",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Maxila.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 12
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Ângulo da boca.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 12
+     }
+    ]
+   },
+   "acao": {
+    "text": "Levanta o canto da boca.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 12
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo bucal do nervo facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46822
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Na paralisia facial, o exercício do rosto ajuda, tanto no começo quanto nos casos antigos.",
+    "refs": [
+     {
+      "source": "paralisia-facial-e-exercicio",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--risorius-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do rosto",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Fáscia da parótida.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 16
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Canto da boca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 16
+     }
+    ]
+   },
+   "acao": {
+    "text": "Puxa o canto da boca para o lado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46838
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--bucinador",
+  "type": "MUSCULO",
+  "group": "Músculos do rosto",
+  "fields": {
+   "origem": {
+    "text": "Maxila, mandíbula e rafe pterigomandibular.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 15
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Músculo orbicular da boca, no canto da boca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 16
+     }
+    ]
+   },
+   "acao": {
+    "text": "Aperta a bochecha contra os dentes. Serve para mastigar, soprar e sugar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Na paralisia facial, o exercício do rosto ajuda, tanto no começo quanto nos casos antigos.",
+    "refs": [
+     {
+      "source": "paralisia-facial-e-exercicio",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--depressor-anguli-oris",
+  "type": "MUSCULO",
+  "group": "Músculos do rosto",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Mandíbula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 18
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Canto da boca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 19
+     }
+    ]
+   },
+   "acao": {
+    "text": "Desce o canto da boca.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 19
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo marginal da mandíbula, do nervo facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46828
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Na paralisia facial, o exercício do rosto ajuda, tanto no começo quanto nos casos antigos.",
+    "refs": [
+     {
+      "source": "paralisia-facial-e-exercicio",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--depressor-labii-inferioris",
+  "type": "MUSCULO",
+  "group": "Músculos do rosto",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Mandíbula.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 18
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Pele do lábio de baixo.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 18
+     }
+    ]
+   },
+   "acao": {
+    "text": "Desce o lábio de baixo.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 18
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo marginal da mandíbula, do nervo facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46816
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Na paralisia facial, o exercício do rosto ajuda, tanto no começo quanto nos casos antigos.",
+    "refs": [
+     {
+      "source": "paralisia-facial-e-exercicio",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--mentalis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do rosto",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Frente da mandíbula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 17
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Pele do queixo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 17
+     }
+    ]
+   },
+   "acao": {
+    "text": "Sobe o queixo e empurra o lábio de baixo para fora.",
+    "refs": [
+     {
+      "source": "musculos-da-face",
+      "page": 17
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo marginal da mandíbula, do nervo facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 46825
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--superior-rectus-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do olho",
+  "fields": {
+   "origem": {
+    "text": "Anel tendíneo comum, no fundo da órbita.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-do-olho",
+      "page": 3
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Parte de cima do olho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Leva o olho para cima e um pouco para dentro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo superior do nervo oculomotor.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49035
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--inferior-rectus-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do olho",
+  "fields": {
+   "origem": {
+    "text": "Anel tendíneo comum, no fundo da órbita.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-do-olho",
+      "page": 3
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Parte de baixo do olho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Leva o olho para baixo e um pouco para dentro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo inferior do nervo oculomotor.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49036
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--medial-rectus-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do olho",
+  "fields": {
+   "origem": {
+    "text": "Anel tendíneo comum, no fundo da órbita.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-do-olho",
+      "page": 3
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Lado de dentro do olho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Leva o olho para o lado do nariz.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo inferior do nervo oculomotor.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49037
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--lateral-rectus-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do olho",
+  "fields": {
+   "origem": {
+    "text": "Anel tendíneo comum, no fundo da órbita.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "musculos-do-olho",
+      "page": 3
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Lado de fora do olho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Leva o olho para fora.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo abducente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49038
+     },
+     {
+      "source": "musculos-do-olho",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--superior-oblique-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do olho",
+  "fields": {
+   "origem": {
+    "text": "Osso esfenoide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Olho, entre o reto superior e o reto lateral.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Leva o olho para baixo e para fora e gira.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo troclear.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49039
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--inferior-oblique-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do olho",
+  "fields": {
+   "origem": {
+    "text": "Chão da órbita, na maxila.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Olho, entre o reto inferior e o reto lateral.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Leva o olho para cima e para fora e gira.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo inferior do nervo oculomotor.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49040
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--levator-palpebrae-superioris",
+  "type": "MUSCULO",
+  "group": "Músculos do olho",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Teto da órbita, no esfenoide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Pele da pálpebra de cima.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Abre o olho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramo superior do nervo oculomotor.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49041
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--innermost-intercostal-muscles",
+  "type": "MUSCULO",
+  "group": "Músculos do tórax e do abdome",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Uma costela.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     }
+    ]
+   },
+   "insercao": {
+    "text": "A costela vizinha.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     }
+    ]
+   },
+   "acao": {
+    "text": "Ajudam os intercostais internos a soltar o ar com força.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos intercostais.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     }
+    ]
+   },
+   "observacao": {
+    "text": "São os intercostais mais fundos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--levatores-breves-costarum",
+  "type": "MUSCULO",
+  "group": "Músculos do tórax e do abdome",
+  "cards": false,
+  "fields": {
+   "observacao": {
+    "text": "Vão da vértebra à costela logo abaixo, atrás. O nome diz a função: levantar a costela.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2310
+     },
+     {
+      "source": "gray-1910",
+      "page": 418
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--levatores-longi-costarum",
+  "type": "MUSCULO",
+  "group": "Músculos do tórax e do abdome",
+  "cards": false,
+  "fields": {
+   "observacao": {
+    "text": "Vão da vértebra à segunda costela abaixo, atrás. O nome diz a função: levantar a costela.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2309
+     },
+     {
+      "source": "gray-1910",
+      "page": 418
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--transversus-thoracis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do tórax e do abdome",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Esterno, embaixo e por dentro.",
+    "refs": [
+     {
+      "source": "transverso-do-torax",
+      "page": 1
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Segunda à sexta cartilagem costal.",
+    "refs": [
+     {
+      "source": "transverso-do-torax",
+      "page": 1
+     }
+    ]
+   },
+   "acao": {
+    "text": "Puxa as cartilagens das costelas para baixo ao soltar o ar.",
+    "refs": [
+     {
+      "source": "transverso-do-torax",
+      "page": 5
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos intercostais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 9760
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Muda muito de pessoa para pessoa e até de um lado para o outro.",
+    "refs": [
+     {
+      "source": "transverso-do-torax",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--pyramidalis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do tórax e do abdome",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Crista do púbis.",
+    "refs": [
+     {
+      "source": "piramidal-e-adutor-longo",
+      "page": 1
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Linha alba, entre o púbis e o umbigo.",
+    "refs": [
+     {
+      "source": "piramidal-do-abdome",
+      "page": 1
+     }
+    ]
+   },
+   "acao": {
+    "text": "Estica a linha alba.",
+    "refs": [
+     {
+      "source": "piramidal-e-adutor-longo",
+      "page": 2
+     },
+     {
+      "source": "piramidal-do-abdome",
+      "page": 1
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervos de T12 a L2.",
+    "refs": [
+     {
+      "source": "piramidal-do-abdome",
+      "page": 1
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prende também no adutor longo. Quando o adutor longo arranca, este é o músculo que continua preso a ele. Falta em cerca de uma em cada sete pessoas.",
+    "refs": [
+     {
+      "source": "piramidal-e-adutor-longo",
+      "page": 1,
+      "to": 2
+     },
+     {
+      "source": "piramidal-do-abdome",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--pubococcygeus-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do assoalho da pelve",
+  "fields": {
+   "origem": {
+    "text": "Púbis.",
+    "refs": [
+     {
+      "source": "levantador-do-anus",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Vísceras da pelve, em volta da uretra, da vagina e do reto.",
+    "refs": [
+     {
+      "source": "levantador-do-anus",
+      "page": 2
+     }
+    ]
+   },
+   "acao": {
+    "text": "Segura as vísceras e controla a saída da urina e das fezes.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "observacao": {
+    "text": "O treino destes músculos trata a perda de urina e ajuda no prolapso.",
+    "refs": [
+     {
+      "source": "assoalho-pelvico-e-incontinencia",
+      "page": 1
+     },
+     {
+      "source": "prolapso-e-assoalho-pelvico",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--iliococcygeus-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do assoalho da pelve",
+  "fields": {
+   "origem": {
+    "text": "Arco tendíneo do levantador do ânus.",
+    "refs": [
+     {
+      "source": "levantador-do-anus",
+      "page": 2
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Cóccix.",
+    "refs": [
+     {
+      "source": "levantador-do-anus",
+      "page": 2
+     }
+    ]
+   },
+   "acao": {
+    "text": "Segura as vísceras e controla a saída da urina e das fezes.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "observacao": {
+    "text": "O treino destes músculos trata a perda de urina e ajuda no prolapso.",
+    "refs": [
+     {
+      "source": "assoalho-pelvico-e-incontinencia",
+      "page": 1
+     },
+     {
+      "source": "prolapso-e-assoalho-pelvico",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--pubo-analis-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do assoalho da pelve",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Púbis.",
+    "refs": [
+     {
+      "source": "levantador-do-anus",
+      "page": 5
+     },
+     {
+      "source": "levantador-do-anus",
+      "page": 2
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Parede do canal anal, entre os dois esfíncteres.",
+    "refs": [
+     {
+      "source": "levantador-do-anus",
+      "page": 6
+     }
+    ]
+   },
+   "acao": {
+    "text": "Segura o canal anal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "levantador-do-anus",
+      "page": 6
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É uma parte do pubococcígeo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77254
+     },
+     {
+      "source": "levantador-do-anus",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--coccygeus-muscle",
+  "type": "MUSCULO",
+  "group": "Músculos do assoalho da pelve",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Ísquio, na espinha isquiática.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "gray-1910",
+      "page": 454
+     }
+    ]
+   },
+   "insercao": {
+    "text": "Cóccix e sacro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "gray-1910",
+      "page": 454
+     }
+    ]
+   },
+   "acao": {
+    "text": "Puxa o cóccix para a frente e fecha a pelve atrás.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Ramos de S3 e S4.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 19088
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--external-anal-sphincter",
+  "type": "MUSCULO",
+  "group": "Músculos do assoalho da pelve",
+  "cards": false,
+  "fields": {
+   "origem": {
+    "text": "Ligamento anococcígeo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "acao": {
+    "text": "Fecha o ânus por vontade.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo anal inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21930
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Na lesão da medula, apertar o ânus por vontade ajuda a dizer se a lesão é completa.",
+    "refs": [
+     {
+      "source": "andar-apos-lesao-da-medula",
+      "page": 1
+     }
+    ]
+   }
+  }
+ }
+]
