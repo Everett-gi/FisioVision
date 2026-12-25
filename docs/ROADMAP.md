@@ -58,6 +58,15 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Registro
 
+### 25/12/2026, laboratório: o acidente ósseo só aparece quando escolhido
+
+O dono pediu, ao testar: osso como a maxila, com 22 acidentes, enchia a tela de pontos.
+
+- o osso abre sem nenhum ponto. Tocar num nome da lista mostra o ponto; tocar de novo esconde. Vários podem ficar à vista
+- "Mostrar todos" e "Esconder todos" no alto da lista. Bolinha vazia quer dizer escondido
+- a busca, os links e o endereço que citam um acidente já abrem com ele à vista
+- em "O que mostrar", a opção virou "Origem e inserção no osso" e vale só para os pontos dos músculos
+
 ### 25/12/2026, fase 10, lotes 10 a 29: ficha para todas as estruturas
 
 As 1.830 estruturas do laboratório têm ficha. Eram 157.

@@ -155,12 +155,13 @@ function Lab({ catalog }: { catalog: Catalog }) {
     [catalog, selected],
   )
   const marks = useMemo(() => {
-    if (!selected || (!lab.marks && !lab.landmark)) return []
-    if (attached[0]?.muscleId === selected.id)
+    if (!selected) return []
+    if (attached[0]?.muscleId === selected.id) {
+      if (!lab.marks) return []
       return attachmentMarks(attached, kinds, (id) => displayName(byId.get(id) as Concept).text, lab.side)
-    const all = landmarkMarks(selected, lab.side)
-    return lab.marks ? all : all.filter((mark) => mark.landmark === lab.landmark)
-  }, [selected, attached, kinds, byId, lab.marks, lab.side, lab.landmark])
+    }
+    return landmarkMarks(selected, lab.side).filter((mark) => lab.points.has(mark.id))
+  }, [selected, attached, kinds, byId, lab.marks, lab.side, lab.points])
   const patches = useMemo(
     () => (attached.length ? new Set(attached.map((a) => a.id)) : undefined),
     [attached],
@@ -169,9 +170,11 @@ function Lab({ catalog }: { catalog: Catalog }) {
   const crossed = useCrossed(loaded)
 
   const onMark = useCallback((mark: Mark) => {
-    const { select, setLandmark, landmark } = useLab.getState()
-    if (mark.landmark) setLandmark(mark.landmark === landmark ? undefined : mark.landmark)
-    else select(mark.conceptId)
+    const { select, setLandmark, togglePoint, landmark } = useLab.getState()
+    if (!mark.landmark) select(mark.conceptId)
+    // O primeiro toque leva a câmera ao ponto; o segundo esconde.
+    else if (mark.landmark === landmark) togglePoint(mark.landmark)
+    else setLandmark(mark.landmark)
   }, [])
 
   useShortcuts(stage, () => setSearching(true))
@@ -566,7 +569,7 @@ function Showing({ dark, onDark }: { dark: boolean; onDark: () => void }) {
             Nomes no 3D
           </Check>
           <Check checked={lab.marks} onChange={() => lab.toggle('marks')}>
-            Pontos no osso
+            Origem e inserção no osso
           </Check>
           <Check checked={sources.shown} onChange={sources.toggle}>
             Fontes

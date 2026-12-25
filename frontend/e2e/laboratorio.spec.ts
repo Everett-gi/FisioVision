@@ -73,13 +73,29 @@ test('articulação aparece com a região escolhida, e não só no corpo todo', 
   await expect(detail(page)).toContainText('Ligamentum cruciatum anterius')
 })
 
-test('osso mostra os acidentes, e o escolhido fica no endereço', async ({ page }) => {
+test('o osso abre sem pontos, e cada acidente aparece só quando escolhido', async ({ page }) => {
   await page.goto('/laboratorio?estrutura=skeleton--femur&lado=direito')
-  const landmarks = await openFold(page, 'Acidentes ósseos')
-  await landmarks.getByRole('button', { name: 'Trocanter maior', exact: true }).click()
-  await expect(page).toHaveURL(/acidente=femur--trocanter-maior/)
   await modelsReady(page)
+  const points = stage(page).locator('[data-kind="acidente"]')
+  await expect(points).toHaveCount(0)
+
+  const landmarks = await openFold(page, 'Acidentes ósseos')
+  const choice = (name: string) => landmarks.getByRole('button', { name, exact: true })
+  await choice('Trocanter maior').click()
+  await expect(page).toHaveURL(/acidente=femur--trocanter-maior/)
   await expect(stage(page).locator('[data-chosen="true"]')).toHaveText('Trocanter maior')
+  await expect(points).toHaveCount(1)
+
+  await choice('Trocanter menor').click()
+  await expect(points).toHaveCount(2)
+  await choice('Trocanter maior').click()
+  await expect(points).toHaveText(['Trocanter menor'])
+
+  await choice('Mostrar todos').click()
+  const listed = await landmarks.getByRole('listitem').count()
+  await expect(points).toHaveCount(listed)
+  await choice('Esconder todos').click()
+  await expect(points).toHaveCount(0)
 })
 
 test('camadas, opacidade e corte: o endereço guarda, e o corte diz o que atravessa', async ({ page }) => {
