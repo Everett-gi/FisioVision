@@ -104,9 +104,9 @@ class EditorialStore(private val db: DSLContext, private val json: JsonMapper, p
     }
 
     /** Texto novo derruba a conferência da IA, a não ser que ela tenha lido este texto ([aiCheckedOn]). */
-    fun replaceDraft(itemId: String, number: Int, draft: Draft, aiCheckedOn: String? = null) {
+    fun replaceDraft(itemId: String, number: Int, draft: Draft, actorId: String?, aiCheckedOn: String?) {
         db.update(v).set(v.PAYLOAD, json.writeValueAsString(draft.fields)).set(v.UPDATED_AT, now())
-            .set(v.AI_CHECKED_ON, aiCheckedOn)
+            .set(v.AUTHOR_ID, actorId).set(v.AI_CHECKED_ON, aiCheckedOn)
             .where(v.ITEM_ID.eq(itemId), v.NUMBER.eq(number)).execute()
         db.deleteFrom(CONTENT_REFERENCE)
             .where(CONTENT_REFERENCE.ITEM_ID.eq(itemId), CONTENT_REFERENCE.NUMBER.eq(number)).execute()
@@ -115,7 +115,7 @@ class EditorialStore(private val db: DSLContext, private val json: JsonMapper, p
 
     /** Igual a [replaceDraft], mas as duas horas ficam iguais: para o app, o rascunho continua sem edição de ninguém. */
     fun refreshDraft(itemId: String, number: Int, draft: Draft, aiCheckedOn: String?) {
-        replaceDraft(itemId, number, draft, aiCheckedOn)
+        replaceDraft(itemId, number, draft, actorId = null, aiCheckedOn)
         db.update(v).set(v.CREATED_AT, v.UPDATED_AT).where(v.ITEM_ID.eq(itemId), v.NUMBER.eq(number)).execute()
     }
 

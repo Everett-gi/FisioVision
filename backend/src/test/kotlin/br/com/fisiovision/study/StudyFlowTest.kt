@@ -110,8 +110,9 @@ class StudyFlowTest(
         val owner = owner()
         val muscle = publishFicha(owner, "muscles--supraespinal", "demo-superior", 40, mapOf("origem" to "um osso"))
         val nerve = publishFicha(owner, "nerves--ulnar-nerve", "demo-superior", 41, mapOf("lesao" to "mão em garra"))
-        val cards = (cardsOf(owner, muscle) + cardsOf(owner, nerve)).map { it["id"].asString() }
-        owner.post("$admin/cards/publish", mapOf("ids" to cards))
+        // Outro teste pode ter deixado cartão de campo que esta versão da ficha não tem.
+        val cards = (cardsOf(owner, muscle) + cardsOf(owner, nerve)).filter { it["ready"].asBoolean() }
+        owner.post("$admin/cards/publish", mapOf("ids" to cards.map { it["id"].asString() }))
         val student = student()
         val overview = student.get("/api/v1/study/overview?sistema=nervoso").body()
         assertThat(overview["total"].asInt()).isEqualTo(1)
