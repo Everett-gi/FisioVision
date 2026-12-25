@@ -11,7 +11,7 @@ Linfonodos parotídeos intraglandulares	Intraglandular parotid nodes	endocrino	5
 Linfonodo bucinatório	Bucinator node	endocrino	5207	
 Linfonodo nasolabial	Nasolabial node	endocrino	5208	
 Linfonodo mandibular	Mandibular node	endocrino	5210	
-Linfonodos submentais	Submental nodes	endocrino	5213	
+Linfonodos submentuais	Submental nodes	endocrino	5213	
 Linfonodos submandibulares	Submandibular nodes	endocrino	5214	
 Linfonodos cervicais anteriores superficiais	Superficial anterior cervical nodes	endocrino	5216	
 Linfonodos tireóideos	Thyroid nodes	endocrino	5220	
@@ -157,7 +157,7 @@ Sulco temporal inferior	Inferior temporal sulcus	nervoso	5496
 Giro temporal inferior	Inferior temporal gyrus	nervoso	5497	
 Sulco occipitotemporal	Occipitotemporal sulcus (Lateral part*)	nervoso	5498	
 Giro occipitotemporal lateral	Lateral occipitotemporal gyrus	nervoso	5500	
-Ínsula	Insula (Subcentral gyrus and ant. and post. sulci*)	nervoso	5502	
+	Insula (Subcentral gyrus and ant. and post. sulci*)	nervoso		
 Giro do cíngulo	Cingulate gyrus (Posteroventral part*)|Cingulate gyrus and sulcus (Middle anterior part)|Cingulate gyrus and sulcus (Middle posterior part)|Cingulate gyrus and sulcus (Posterior dorsal part)	nervoso	5513	
 Giro para-hipocampal	Medial occipitotemporal gyrus (Parahippocampal*)	nervoso	5515	
 Hipocampo	Hippocampus	nervoso	5518	
@@ -234,7 +234,7 @@ Núcleo posterior do nervo vago	Posterior nucleus of vagus nerve	nervoso	6013
 Núcleo salivatório inferior	Inferior salivatory nucleus	nervoso	6014	
 Corno posterior da medula espinal	Posterior horn of spinal cord	nervoso	6064	
 Núcleo próprio	Nucleus proprius	nervoso	6068	
-Formação reticular espinal	Spinal reticular process	nervoso	6071	
+Processo reticular espinal	Spinal reticular process	nervoso	6071	Formação reticular espinal
 Substância intermediária lateral	Lateral intermediate substance	nervoso	6075	
 Núcleo intermediolateral	Intermediolateral nucleus	nervoso	6078	
 Corno anterior da medula espinal	Anterior horn of spinal cord	nervoso	6079	
@@ -246,7 +246,7 @@ Fascículo cuneado	Cuneate fasciculus	nervoso	6089
 Trato posterolateral	Posterolateral tract	nervoso	6092	
 Fascículo próprio lateral	Lateral fasciculus proprius	nervoso	6094	
 Trato corticospinal lateral	Lateral corticospinal tract	nervoso	6095	
-Trato reticuloespinal lateral	Lateral reticulospinal tract	nervoso	6096	
+Trato reticulospinal lateral	Lateral reticulospinal tract	nervoso	6096	
 Trato rubrospinal	Rubrospinal tract	nervoso	6097	
 Trato espinocerebelar posterior	Posterior spinocerebellar tract	nervoso	6099	
 Trato espinocerebelar anterior	Anterior spinocerebellar tract	nervoso	6100	
@@ -255,9 +255,9 @@ Trato espinotalâmico lateral	Lateral spinothalamic tract	nervoso	6104
 Trato espinotetal	Spinotectal tract	nervoso	6107	
 Fascículo próprio anterior	Anterior fasciculus proprius	nervoso	6111	
 Trato corticospinal anterior	Anterior corticospinal tract	nervoso	6112	
-Trato vestibuloespinal lateral	Lateral vestibulospinal tract	nervoso	6113	
-Trato vestibuloespinal medial	Medial vestibulospinal tract	nervoso	6114	
-Trato reticuloespinal medial	Medial reticulospinal tract	nervoso	6118	
+Trato vestibulospinal lateral	Lateral vestibulospinal tract	nervoso	6113	
+Trato vestibulospinal medial	Medial vestibulospinal tract	nervoso	6114	
+Trato reticulospinal medial	Medial reticulospinal tract	nervoso	6118	
 Trato tetospinal	Tectospinal tract	nervoso	6119	
 Canal central	Central canal|Central canal'	nervoso	6127	
 Raiz anterior do nervo espinal	Anterior root of spinal nerve	nervoso	6145	
@@ -368,7 +368,7 @@ Raiz anterior do nervo cutâneo femoral posterior	Anterior root of posterior fem
 Nervo cutâneo femoral posterior	Posterior femoral cutaneous nerve	nervoso	6566	
 Nervo isquiático	Sciatic nerve	nervoso	6569	Nervo ciático
 Nervo fibular comum	Common fibular nerve	nervoso	6571	
-Ramo comunicante fibular do nervo sural	Sural communicating branch of common fibular nerve	nervoso	6573	
+Ramo comunicante sural do nervo fibular comum	Sural communicating branch of common fibular nerve	nervoso	6573	Ramo comunicante fibular do nervo sural
 Nervo fibular superficial	Superficial fibular nerve	nervoso	6574	
 Nervo cutâneo dorsal medial do pé	Medial dorsal cutaneous nerve of foot	nervoso	6576	
 Nervo cutâneo dorsal intermediário do pé	Intermediate dorsal cutaneous nerve of foot	nervoso	6577	
@@ -413,7 +413,7 @@ Núcleo intermediomedial	Intermediomedial nucleus	nervoso	7221
 	Posterior transverse collateral sulcus	nervoso		
 	Anterior occipital sulcus*	nervoso		
 	Inferior occipital gyrus and sulcus*	nervoso		
-	Lateral occipital gyrus (Middle occipital gyrus*)	nervoso		
+Giro occipital lateral	Lateral occipital gyrus (Middle occipital gyrus*)	nervoso	5482	Giro occipital médio
 	Sulcus interm_prim-Jensen	nervoso		
 Palato mole	Soft palate	digestorio	2780	
 Úvula do palato	Uvula of palate	digestorio	2781	
@@ -469,22 +469,22 @@ Brônquio segmentar lateral do pulmão direito (BIV)	Lateral segmental bronchus 
 Brônquio segmentar medial do pulmão direito (BV)	Medial segmental bronchus of right lung	respiratorio	3245	
 Brônquio lobar inferior direito	Right inferior lobar bronchus	respiratorio	3246	
 Brônquio segmentar superior do pulmão direito (BVI)	Superior segmental bronchus of right lung	respiratorio	3247	
-Brônquio medial basal segmentar do pulmão direito (BVII)	Medial basal segmental bronchus of right lung	respiratorio	3248	
+Brônquio segmentar basal medial do pulmão direito (BVII)	Medial basal segmental bronchus of right lung	respiratorio	3248	
 Brônquio segmentar basal lateral do pulmão direito (BIX)	Lateral basal segmental bronchus of right lung	respiratorio	3250	
 Brônquio segmentar basal posterior do pulmão direito (BX)	Posterior basal segmental bronchus of right lung	respiratorio	3251	
 Brônquio principal esquerdo	Left main bronchus	respiratorio	3252	
 Brônquio lobar superior esquerdo	Left superior lobar bronchus	respiratorio	3253	
 Brônquio segmentar apicoposterior do pulmão esquerdo (BI+BII)	Apicoposterior segmental bronchus of left lung (BI+BII)	respiratorio	3254	
 Brônquio segmentar anterior do pulmão esquerdo (BIII)	Anterior segmental bronchus of left lung (BIII)	respiratorio	3255	
-Brônquio segmentar lingular superior-pulmão esquerdo (BIV)	Superior lingular segmental broncus of left lung (BIV)	respiratorio	3256	
+Brônquio segmentar lingular superior do pulmão esquerdo (BIV)	Superior lingular segmental broncus of left lung (BIV)	respiratorio	3256	
 Brônquio segmentar lingular inferior do pulmão esquerdo (BV)	Inferior lingular segmental bronchus of left lung (BV)	respiratorio	3257	
 Brônquio lobar inferior esquerdo	Left inferior lobar bronchus	respiratorio	3258	
-Brônquio segmentar superior do pulmão esquerdo(BVI)	Superior segmental bronchus of left lung	respiratorio	3259	
-Brônquio medial basal segmentar do pulmão esquerdo(BVII)	Medial basal segmental bronchus of left lung	respiratorio	3260	
+Brônquio segmentar superior do pulmão esquerdo (BVI)	Superior segmental bronchus of left lung	respiratorio	3259	
+Brônquio segmentar basal medial do pulmão esquerdo (BVII)	Medial basal segmental bronchus of left lung	respiratorio	3260	
 Brônquio segmentar basal anteromedial do pulmão esquerdo	Anteromedial basal segmental bronchus of left lung	respiratorio	3261	
-Brônquio segmentar basal anterior do pulmão esquerdo(BVIII)	Anterior basal segmental bronchus of left lung	respiratorio	3262	
-Brônquio segmentar basal lateral do pulmão esquerdo(BIX)	Lateral basal segmental bronchus of left lung	respiratorio	3263	
-Brônquio segmentar basal posterior do pulmão esquerdo(BX)	Posterior basal segmental bronchus of left lung	respiratorio	3264	
+Brônquio segmentar basal anterior do pulmão esquerdo (BVIII)	Anterior basal segmental bronchus of left lung	respiratorio	3262	
+Brônquio segmentar basal lateral do pulmão esquerdo (BIX)	Lateral basal segmental bronchus of left lung	respiratorio	3263	
+Brônquio segmentar basal posterior do pulmão esquerdo (BX)	Posterior basal segmental bronchus of left lung	respiratorio	3264	
 Lobo superior do pulmão direito	Superior lobe of right lung	respiratorio	3284	
 Lobo médio do pulmão direito	Middle lobe of right lung	respiratorio	3289	
 Lobo inferior do pulmão direito	Inferior lobe of right lung	respiratorio	3293	
@@ -509,7 +509,7 @@ Mesocólon	Mesocolon	digestorio	3744
 Mesoapêndice	Meso-appendix	digestorio	3749	
 Omento menor	Lesser omentum	digestorio	3750	
 Omento maior	Greater omentum	digestorio	3757	
-Adenohipófise	Adenohypophysis	endocrino	3855	
+Adeno-hipófise	Adenohypophysis	endocrino	3855	
 Neuro-hipófise	Neurohypophysis	endocrino	3859	
 Glândula pineal	Pineal gland	endocrino	3862	
 Glândula tireoide	Thyroid gland	endocrino	3863	
@@ -559,16 +559,16 @@ Comissura labial	Labial commissure	tegumentar	224
 Sulco mentolabial	Mentolabial sulcus	tegumentar	226	
 Região mentual	Mental region	tegumentar	227	
 Trígono submandibular	Submandibular triangle	tegumentar	232	
-Triângulo submentual	Submental triangle	tegumentar	233	
+Trígono submentual	Submental triangle	tegumentar	233	Triângulo submentual
 Trígono carótico	Carotid triangle	tegumentar	235	
-Triângulo muscular	Muscular triangle	tegumentar	236	
+Trígono muscular	Muscular triangle	tegumentar	236	Triângulo muscular
 Região esternocleidomastóidea	Sternocleidomastoid region	tegumentar	237	
 Fossa supraclavicular menor	Lesser supraclavicular fossa	tegumentar	238	
 Região lateral do pescoço	Lateral region of neck	tegumentar	239	
 Fossa supraclavicular maior	Greater subclavian fossa	tegumentar	240	
 Região pré-esternal	Presternal region	tegumentar	247	
 Fossa infraclavicular	Infraclavicular fossa	tegumentar	248	
-Trígono clavipeitoral	Deltopectoral triangle	tegumentar	249	
+Trígono deltopeitoral	Deltopectoral triangle	tegumentar	249	Trígono clavipeitoral
 Região peitoral	Pectoral region	tegumentar	251	
 Região mamária	Mammary region	tegumentar	252	
 Região inframamária	Inframammary region	tegumentar	253	
@@ -645,10 +645,10 @@ Perioníquio do pé	Peryonix (foot)	tegumentar	7071
 Perioníquio da mão	Peryonix	tegumentar	7071	
 Lâmina da unha do pé	Nail plate (foot)	tegumentar	7208	
 Região interescapular	Interscapular region*	tegumentar	7209	
-	Eminencia fossae triangularis	tegumentar		
-	Eminencia scaphae	tegumentar		
-	Parotidomassetereic region	tegumentar		
-	Posterior cervical region	tegumentar		
+Eminência da fossa triangular	Eminencia fossae triangularis	tegumentar	201	
+Eminência da escafa	Eminencia scaphae	tegumentar	200	
+Região parotideomassetérica	Parotidomassetereic region	tegumentar	214	
+Região posterior do pescoço	Posterior cervical region	tegumentar	243	
 Válvula inferior da valva atrioventricular direita	Inferior leaflet of right atrioventricular valve	cardiovascular	3985	
 Válvula septal da valva atrioventricular direita	Septal leaflet of right atrioventricular valve	cardiovascular	3986	
 Válvula posterior da valva atrioventricular esquerda	Posterior leaflet of left atrioventricular valve	cardiovascular	3990	
@@ -1051,14 +1051,14 @@ Artéria testicular esquerda	Left testicular artery	cardiovascular	7206
 Artéria testicular direita	Right testicular artery	cardiovascular	7207	
 Veia subclávia esquerda	Left subclavian vein	cardiovascular	7211	
 Veia subclávia direita	Right subclavian vein	cardiovascular	7212	
-	Anterior temporal branch	cardiovascular		
+Ramo temporal anterior da artéria cerebral média	Anterior temporal branch	cardiovascular	4513	
 	Artery of central sulcus	cardiovascular		
 	Artery of precentral sulcus	cardiovascular		
 	Branch to angular gyrus	cardiovascular		
-	Distal lateral striate branches	cardiovascular		
-	Lateral frontobasal artery	cardiovascular		
-	Posterior parietal artery	cardiovascular		
-	Posterior temporal branch	cardiovascular		
+Ramos estriados laterais distais	Distal lateral striate branches	cardiovascular	4510	
+Artéria frontobasal lateral	Lateral frontobasal artery	cardiovascular	4511	
+Artéria parietal posterior	Posterior parietal artery	cardiovascular	4515	
+Ramo temporal posterior da artéria cerebral média	Posterior temporal branch	cardiovascular	4513	
 	Prefrontal artery	cardiovascular		
-	Proximal lateral striate branches	cardiovascular		
+Ramos estriados laterais proximais	Proximal lateral striate branches	cardiovascular	4510	
 	Temporo-occipital branch	cardiovascular		

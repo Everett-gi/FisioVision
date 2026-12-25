@@ -242,7 +242,7 @@
       {
        "text": "Exercício excêntrico dos extensores do punho, com carga que ela tolere",
        "rating": "ADEQUADA",
-       "feedback": "Ele virou a primeira escolha. A melhor dose ainda não está definida, então ajuste pela resposta dela e registre.",
+       "feedback": "Ele vem se tornando uma das primeiras escolhas. A melhor dose ainda não está definida, então ajuste pela resposta dela e registre.",
        "refs": [
         {
          "sourceId": "epicondilite-lateral",
@@ -371,7 +371,7 @@
     ]
    },
    {
-    "text": "O exercício excêntrico é a primeira escolha, mas ninguém definiu a melhor dose. Quem trata ajusta e registra.",
+    "text": "O exercício excêntrico está entre as primeiras escolhas, mas ninguém definiu a melhor dose. Quem trata ajusta e registra.",
     "refs": [
      {
       "sourceId": "epicondilite-lateral",

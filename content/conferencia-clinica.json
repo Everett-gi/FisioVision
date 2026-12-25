@@ -1,0 +1,94 @@
+{
+ "avc-hospital": {
+  "date": "2026-12-25",
+  "sha256": "67a7ddde8be1b1913adb519011778beb842086a5002b28e6f2c55fa95ab7f8e5"
+ },
+ "calcanhar-cuidado-em-passos": {
+  "date": "2026-12-25",
+  "sha256": "676db2d5b4b212183464d600e8ff9777856b0849a2f5f9d7eb1a2cd52ab4d1f7"
+ },
+ "caso-artrose-do-joelho": {
+  "date": "2026-12-25",
+  "sha256": "993eae2353df7aaa1266f380e0f6ae9fd046a87856ddb2e07cd2c8b74681fe62"
+ },
+ "caso-avc-no-hospital": {
+  "date": "2026-12-25",
+  "sha256": "e744e83e31fa3e5b2a68e061011bbd959c16e92b183dbf3ab7e0440404c0fa84"
+ },
+ "caso-dor-lateral-do-quadril": {
+  "date": "2026-12-25",
+  "sha256": "e09afe8113b984aba2fcbc60f4666e8afd994683b7e6774d3860ca3163e1754b"
+ },
+ "caso-dor-lombar-recente": {
+  "date": "2026-12-25",
+  "sha256": "3930c54f34960b0f04559829c99909048f8b463dd52d206d00cfe83da433e8f4"
+ },
+ "caso-dor-no-calcanhar": {
+  "date": "2026-12-25",
+  "sha256": "c0656c9030c8f815f5c35acc335108bfcb6153e3a099180ca18e05c11f8073b7"
+ },
+ "caso-dor-no-cotovelo": {
+  "date": "2026-12-25",
+  "sha256": "263f554840222ba98f34fb88984134d702ec4b98e7f7e1170837b93c77b13737"
+ },
+ "caso-dor-no-pescoco": {
+  "date": "2026-12-25",
+  "sha256": "5dee9d51c9458a449161c61c17eb9f1e23a59cde278314aaf448dfb9c33e123d"
+ },
+ "caso-dpoc-sem-academia": {
+  "date": "2026-12-25",
+  "sha256": "6243672c19ba613757ca63ccd934210b3970a5a827cec0b7f14880307ec75012"
+ },
+ "caso-entorse-no-volei": {
+  "date": "2026-12-25",
+  "sha256": "6864fedb0bd0efcf0044b20fe723584c6695864e9eca54ad19a8aa3243139b90"
+ },
+ "caso-ombro-rigido": {
+  "date": "2026-12-25",
+  "sha256": "da238375c480c8c085d57dab59781f180e496f89c56dcf6ce04afe5916e16dc9"
+ },
+ "caso-queda-no-idoso": {
+  "date": "2026-12-25",
+  "sha256": "3ba37eee7b7a7b778d0b4a328b58484154b73c7290a9b8f8509e40b10ce02418"
+ },
+ "cervicalgia-controle-e-carga": {
+  "date": "2026-12-25",
+  "sha256": "20b500475d4422e6246d47acda8fc94cc2f2a1481080019bc6dde21fcf9e22ba"
+ },
+ "cervicalgia-isometrico-com-faixa": {
+  "date": "2026-12-25",
+  "sha256": "5a61af2c8b173377bce2fc4d0e133a9c019f3e618955b4720a84287e5080dc0f"
+ },
+ "dpoc-em-qualquer-lugar": {
+  "date": "2026-12-25",
+  "sha256": "59b7b03d56241b350c8236a282ca5bebf07f7a7c1fa4c55c8136f5a306d6d395"
+ },
+ "lombalgia-cuidado-pelo-tempo": {
+  "date": "2026-12-25",
+  "sha256": "2eca699df63f3577d39263b141a367eee53f04c6f00442aa462e64bafa22248c"
+ },
+ "menisco-sutura-vertical": {
+  "date": "2026-12-25",
+  "sha256": "8eaa1cf6eb4895941a2a2f7748c44541ffda7d7818d5208ab7444248d8b63b12"
+ },
+ "ombro-congelado-por-fase": {
+  "date": "2026-12-25",
+  "sha256": "0dbd753b392134f2924ec4da2b43bb39d64cf78832d87f6e526a92135ec6b4fd"
+ },
+ "quedas-otago": {
+  "date": "2026-12-25",
+  "sha256": "03530b0440d73761b76a8ae4f795b7817dd690e9fdc552239f5e000db01f8a38"
+ },
+ "reparo-dos-gluteos": {
+  "date": "2026-12-25",
+  "sha256": "6b9939492bfe9c333f0a4b3be2c4cb5d879ac7ff311e0371403ae824c09c8e0a"
+ },
+ "tornozelo-treino-de-equilibrio": {
+  "date": "2026-12-25",
+  "sha256": "453be8b521e9e32a6f48adfa2308affd7b0286e69df6ec586f4c14e112373a5d"
+ },
+ "tunel-do-carpo-sem-cirurgia": {
+  "date": "2026-12-25",
+  "sha256": "e32b9135249336fdf353f8495b9350365af6a86e48e218f2bbbf7a5942763219"
+ }
+}

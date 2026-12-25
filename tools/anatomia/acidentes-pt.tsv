@@ -1,10 +1,25 @@
-# osso (id do conceito, sem "skeleton--")	nome em português	rótulo do modelo 3D (vazio: o modelo não marca o ponto)	número do termo na TA2
+# osso (id do conceito, sem "skeleton--")	nome em português	rótulo do modelo 3D (vazio: o ponto está em pontos.tsv)	número do termo na TA2
 # O número é o da Terminologia Anatomica (TA2), na lista aberta do Z-Anatomy (fonte `z-anatomy-ta2`). O nome é a tradução do projeto.
-# O ponto 3D vem do traço do rótulo dentro de skeleton.glb. Osso repetido (costela, vértebra, falange) tem rótulo em um só do grupo.
+# O ponto 3D vem do traço do rótulo dentro de skeleton.glb. Quando o modelo não traz o rótulo, ou o traz no lugar errado, vale o ponto de pontos.tsv.
+1st-metacarpal-bone	Base do metacarpo		1266
+1st-metacarpal-bone	Corpo do metacarpo		1267
+1st-metacarpal-bone	Cabeça do metacarpo		1268
+2d-metacarpal-bone	Base do metacarpo		1266
+2d-metacarpal-bone	Corpo do metacarpo		1267
+2d-metacarpal-bone	Cabeça do metacarpo		1268
 3d-metacarpal-bone	Base do metacarpo	Metacarpal base	1266
 3d-metacarpal-bone	Corpo do metacarpo	Body of metacarpal bone	1267
 3d-metacarpal-bone	Cabeça do metacarpo	Head of metacarpal bone	1268
 3d-metacarpal-bone	Processo estiloide do metacarpo III	Styloid process of third metacarpal bone	1270
+4th-metacarpal-bone	Base do metacarpo		1266
+4th-metacarpal-bone	Corpo do metacarpo		1267
+4th-metacarpal-bone	Cabeça do metacarpo		1268
+5th-metacarpal-bone	Base do metacarpo		1266
+5th-metacarpal-bone	Corpo do metacarpo		1267
+5th-metacarpal-bone	Cabeça do metacarpo		1268
+atlas-c1	Forame vertebral		1022
+atlas-c1	Processo transverso		1024
+atlas-c1	Forame transversário		1034
 atlas-c1	Massa lateral	Lateral mass	1039
 atlas-c1	Face articular superior do atlas	Superior articular surface of atlas	1040
 atlas-c1	Face articular inferior do atlas	Inferior articular surface of atlas	1041
@@ -14,8 +29,18 @@ atlas-c1	Faceta para o dente	Facet for dens	1044
 atlas-c1	Tubérculo anterior do atlas	Anterior tubercle of atlas	1045
 atlas-c1	Arco posterior do atlas	Posterior arch of atlas	1046
 atlas-c1	Sulco para a artéria vertebral	Groove for vertebral artery	1047
-atlas-c1	Canal para a artéria vertebral	Canal for vertebral artery	1048
 atlas-c1	Tubérculo posterior do atlas	Posterior tubercle of atlas	1049
+axis-c2	Corpo vertebral		1012
+axis-c2	Arco vertebral		1015
+axis-c2	Pedículo do arco vertebral		1016
+axis-c2	Lâmina do arco vertebral		1017
+axis-c2	Forame vertebral		1022
+axis-c2	Processo espinhoso		1023
+axis-c2	Processo transverso		1024
+axis-c2	Faceta articular superior da vértebra		1028
+axis-c2	Processo articular inferior da vértebra		1029
+axis-c2	Faceta articular inferior da vértebra		1030
+axis-c2	Forame transversário		1034
 axis-c2	Dente do áxis	Dens axis	1051
 axis-c2	Ápice do dente do áxis	Apex of dens axis	1052
 axis-c2	Faceta articular anterior do dente do áxis	Anterior articular facet of dens axis	1053
@@ -52,12 +77,46 @@ coccyx	Ápice do cóccix	Apex of coccyx	1095
 cuboid-bone	Sulco para o tendão do fibular longo no cuboide	Groove for tendon of fibularis longus muscle of cuboid bone	1490
 cuboid-bone	Tuberosidade do cuboide	Tuberosity of cuboid	1491
 cuboid-bone	Processo calcâneo do cuboide		1492
+distal-phalanx-of-1st-finger	Base da falange da mão		1273
+distal-phalanx-of-1st-finger	Corpo da falange da mão		1274
+distal-phalanx-of-1st-finger	Tuberosidade da falange distal da mão		1280
+distal-phalanx-of-2d-finger	Base da falange da mão		1273
+distal-phalanx-of-2d-finger	Corpo da falange da mão		1274
+distal-phalanx-of-2d-finger	Tuberosidade da falange distal da mão		1280
+distal-phalanx-of-3d-finger	Base da falange da mão		1273
+distal-phalanx-of-3d-finger	Corpo da falange da mão		1274
 distal-phalanx-of-3d-finger	Tuberosidade da falange distal da mão	Tuberosity of distal phalanx of hand	1280
+distal-phalanx-of-4th-finger	Base da falange da mão		1273
+distal-phalanx-of-4th-finger	Corpo da falange da mão		1274
+distal-phalanx-of-4th-finger	Tuberosidade da falange distal da mão		1280
+distal-phalanx-of-5th-finger	Base da falange da mão		1273
+distal-phalanx-of-5th-finger	Corpo da falange da mão		1274
+distal-phalanx-of-5th-finger	Tuberosidade da falange distal da mão		1280
+distal-phalanx-of-fifth-finger-of-foot	Base da falange do pé		1506
+distal-phalanx-of-fifth-finger-of-foot	Corpo da falange do pé		1507
+distal-phalanx-of-fifth-finger-of-foot	Tuberosidade da falange distal do pé		1513
+distal-phalanx-of-first-finger-of-foot	Base da falange do pé		1506
+distal-phalanx-of-first-finger-of-foot	Corpo da falange do pé		1507
+distal-phalanx-of-first-finger-of-foot	Tuberosidade da falange distal do pé		1513
+distal-phalanx-of-fourth-finger-of-foot	Base da falange do pé		1506
+distal-phalanx-of-fourth-finger-of-foot	Corpo da falange do pé		1507
+distal-phalanx-of-fourth-finger-of-foot	Tuberosidade da falange distal do pé		1513
+distal-phalanx-of-second-finger-of-foot	Base da falange do pé		1506
+distal-phalanx-of-second-finger-of-foot	Corpo da falange do pé		1507
+distal-phalanx-of-second-finger-of-foot	Tuberosidade da falange distal do pé		1513
+distal-phalanx-of-third-finger-of-foot	Base da falange do pé		1506
+distal-phalanx-of-third-finger-of-foot	Corpo da falange do pé		1507
 distal-phalanx-of-third-finger-of-foot	Tuberosidade da falange distal do pé	Tuberosity of distal phalanx of foot	1513
+eleventh-rib	Cabeça da costela		1119
+eleventh-rib	Facetas articulares da cabeça da costela		1120
+eleventh-rib	Corpo da costela		1124
+eleventh-rib	Ângulo da costela		1127
+eleventh-rib	Sulco costal		1128
 ethmoid-bone	Lâmina cribriforme		722
 ethmoid-bone	Crista galli		724
 ethmoid-bone	Lâmina perpendicular do etmoide		726
 ethmoid-bone	Labirinto etmoidal		727
+ethmoid-bone	Lâmina orbital do labirinto etmoidal		732
 ethmoid-bone	Concha nasal superior		734
 ethmoid-bone	Concha nasal média		735
 ethmoid-bone	Processo uncinado do etmoide		737
@@ -107,11 +166,46 @@ fibula	Maléolo lateral	Lateral malleolus	1442
 fibula	Faceta articular do maléolo lateral	Articular facet of lateral malleolus	1443
 fibula	Fossa maleolar	Malleolar fossa	1444
 fibula	Sulco maleolar da fíbula	Malleolar groove of fibula	1445
+fifth-metatarsal-bone	Base do metatarso		1497
+fifth-metatarsal-bone	Corpo do metatarso		1498
+fifth-metatarsal-bone	Cabeça do metatarso		1499
 fifth-metatarsal-bone	Tuberosidade do metatarso V		1503
+fifth-rib	Cabeça da costela		1119
+fifth-rib	Facetas articulares da cabeça da costela		1120
+fifth-rib	Crista da cabeça da costela		1121
+fifth-rib	Colo da costela		1122
+fifth-rib	Crista do colo da costela		1123
+fifth-rib	Corpo da costela		1124
+fifth-rib	Tubérculo da costela		1125
+fifth-rib	Faceta articular do tubérculo da costela		1126
+fifth-rib	Ângulo da costela		1127
+fifth-rib	Sulco costal		1128
+first-metatarsal-bone	Base do metatarso		1497
+first-metatarsal-bone	Corpo do metatarso		1498
+first-metatarsal-bone	Cabeça do metatarso		1499
 first-metatarsal-bone	Tuberosidade do metatarso I		1501
 first-rib	Tubérculo do escaleno		1108
 first-rib	Sulco da artéria subclávia		1109
 first-rib	Sulco da veia subclávia		1110
+first-rib	Cabeça da costela		1119
+first-rib	Facetas articulares da cabeça da costela		1120
+first-rib	Colo da costela		1122
+first-rib	Corpo da costela		1124
+first-rib	Tubérculo da costela		1125
+first-rib	Faceta articular do tubérculo da costela		1126
+fourth-metatarsal-bone	Base do metatarso		1497
+fourth-metatarsal-bone	Corpo do metatarso		1498
+fourth-metatarsal-bone	Cabeça do metatarso		1499
+fourth-rib	Cabeça da costela		1119
+fourth-rib	Facetas articulares da cabeça da costela		1120
+fourth-rib	Crista da cabeça da costela		1121
+fourth-rib	Colo da costela		1122
+fourth-rib	Crista do colo da costela		1123
+fourth-rib	Corpo da costela		1124
+fourth-rib	Tubérculo da costela		1125
+fourth-rib	Faceta articular do tubérculo da costela		1126
+fourth-rib	Ângulo da costela		1127
+fourth-rib	Sulco costal		1128
 frontal-bone	Parte escamosa do osso frontal	Squamous part of frontal bone	521
 frontal-bone	Face externa da parte escamosa do osso frontal	External surface of squamous part of frontal bone	522
 frontal-bone	Eminência frontal	Frontal eminence	523
@@ -139,6 +233,16 @@ frontal-bone	Margem esfenoidal do osso frontal	Sphenoidal margin of frontal bone
 frontal-bone	Incisura etmoidal	Ethmoidal notch	548
 frontal-bone	Abertura do seio frontal	Opening of frontal sinus	550
 hamate-bone	Hâmulo do hamato	Hook of hamate bone	1260
+heighth-rib	Cabeça da costela		1119
+heighth-rib	Facetas articulares da cabeça da costela		1120
+heighth-rib	Crista da cabeça da costela		1121
+heighth-rib	Colo da costela		1122
+heighth-rib	Crista do colo da costela		1123
+heighth-rib	Corpo da costela		1124
+heighth-rib	Tubérculo da costela		1125
+heighth-rib	Faceta articular do tubérculo da costela		1126
+heighth-rib	Ângulo da costela		1127
+heighth-rib	Sulco costal		1128
 hip-bone	Acetábulo	Acetabulum	1308
 hip-bone	Margem acetabular	Acetabular margin	1309
 hip-bone	Fossa acetabular	Acetabular fossa	1310
@@ -156,7 +260,7 @@ hip-bone	Asa do ílio	Ala of ilium	1321
 hip-bone	Crista ilíaca	Iliac crest	1322
 hip-bone	Lábio externo da crista ilíaca	Outer lip of iliac crest	1323
 hip-bone	Tubérculo ilíaco	Iliac tubercle	1324
-hip-bone	Zona intermediária da crista ilíaca	Intermediate zone	1325
+hip-bone	Linha intermédia da crista ilíaca	Intermediate zone	1325
 hip-bone	Lábio interno da crista ilíaca	Inner lip of iliac crest	1326
 hip-bone	Espinha ilíaca anterossuperior	Anterior superior iliac spine	1327
 hip-bone	Espinha ilíaca anteroinferior	Anterior inferior iliac spine	1328
@@ -226,6 +330,7 @@ incus	Faceta articular para o martelo	Articular facet for malleus	890
 incus	Ramo longo da bigorna	Long limb of incus	891
 incus	Processo lenticular da bigorna	Lenticular process of incus	892
 incus	Faceta articular para o estribo	Articular facet for stapes	893
+incus	Ramo curto da bigorna		894
 inferior-nasal-concha-bone	Processo lacrimal		741
 inferior-nasal-concha-bone	Processo maxilar da concha nasal inferior		742
 inferior-nasal-concha-bone	Processo etmoidal		743
@@ -243,8 +348,8 @@ mandible	Base da mandíbula	Base of mandible	837
 mandible	Sínfise da mandíbula	Mandibular symphysis	838
 mandible	Protuberância mentual	Mental protuberance	840
 mandible	Tubérculo mentual	Mental tubercle	841
-mandible	Espinha mental superior	Superior mental spine	842
-mandible	Espinha mental inferior	Inferior mental spine	843
+mandible	Espinha mentual superior	Superior mental spine	842
+mandible	Espinha mentual inferior	Inferior mental spine	843
 mandible	Forame mentual	Mental foramen	845
 mandible	Linha oblíqua da mandíbula	Oblique line	846
 mandible	Fossa digástrica	Digastric fossa	847
@@ -252,6 +357,7 @@ mandible	Linha milo-hióidea	Mylohyoid line	848
 mandible	Fossa sublingual	Sublingual fossa	850
 mandible	Fossa submandibular		851
 mandible	Parte alveolar da mandíbula		852
+mandible	Alvéolos dentais da mandíbula		854
 mandible	Fossa retromolar		859
 mandible	Ramo da mandíbula		860
 mandible	Ângulo da mandíbula		861
@@ -270,6 +376,7 @@ manubrium-of-sternum	Incisura jugular do esterno		1132
 maxilla	Corpo da maxila		757
 maxilla	Face orbital da maxila		758
 maxilla	Sulco infraorbital		760
+maxilla	Parte maxilar da margem orbital		761
 maxilla	Face anterior da maxila		762
 maxilla	Forame infraorbital		763
 maxilla	Fossa canina		764
@@ -278,14 +385,60 @@ maxilla	Espinha nasal anterior		766
 maxilla	Face infratemporal da maxila		767
 maxilla	Tuberosidade da maxila		773
 maxilla	Face nasal da maxila		774
+maxilla	Sulco lacrimal da maxila		775
+maxilla	Hiato da maxila		778
 maxilla	Processo frontal da maxila		781
 maxilla	Crista lacrimal anterior		782
 maxilla	Processo zigomático da maxila		785
 maxilla	Processo palatino da maxila		786
+maxilla	Crista nasal da maxila		787
 maxilla	Processo alveolar da maxila		791
+maxilla	Alvéolos dentais da maxila		793
 maxilla	Forames incisivos		797
+middle-phalanx-of-2d-finger	Base da falange da mão		1273
+middle-phalanx-of-2d-finger	Corpo da falange da mão		1274
+middle-phalanx-of-2d-finger	Cabeça da falange da mão		1275
+middle-phalanx-of-2d-finger	Tróclea da falange da mão		1276
+middle-phalanx-of-3rd-finger	Base da falange da mão		1273
+middle-phalanx-of-3rd-finger	Corpo da falange da mão		1274
+middle-phalanx-of-3rd-finger	Cabeça da falange da mão		1275
+middle-phalanx-of-3rd-finger	Tróclea da falange da mão		1276
+middle-phalanx-of-4th-finger	Base da falange da mão		1273
+middle-phalanx-of-4th-finger	Corpo da falange da mão		1274
+middle-phalanx-of-4th-finger	Cabeça da falange da mão		1275
+middle-phalanx-of-4th-finger	Tróclea da falange da mão		1276
+middle-phalanx-of-5th-finger	Base da falange da mão		1273
+middle-phalanx-of-5th-finger	Corpo da falange da mão		1274
+middle-phalanx-of-5th-finger	Cabeça da falange da mão		1275
+middle-phalanx-of-5th-finger	Tróclea da falange da mão		1276
+middle-phalanx-of-fifth-finger-of-foot	Base da falange do pé		1506
+middle-phalanx-of-fifth-finger-of-foot	Corpo da falange do pé		1507
+middle-phalanx-of-fifth-finger-of-foot	Cabeça da falange do pé		1508
+middle-phalanx-of-fifth-finger-of-foot	Tróclea da falange do pé		1509
+middle-phalanx-of-fourth-finger-of-foot	Base da falange do pé		1506
+middle-phalanx-of-fourth-finger-of-foot	Corpo da falange do pé		1507
+middle-phalanx-of-fourth-finger-of-foot	Cabeça da falange do pé		1508
+middle-phalanx-of-fourth-finger-of-foot	Tróclea da falange do pé		1509
+middle-phalanx-of-second-finger-of-foot	Base da falange do pé		1506
+middle-phalanx-of-second-finger-of-foot	Corpo da falange do pé		1507
+middle-phalanx-of-second-finger-of-foot	Cabeça da falange do pé		1508
+middle-phalanx-of-second-finger-of-foot	Tróclea da falange do pé		1509
+middle-phalanx-of-third-finger-of-foot	Base da falange do pé		1506
+middle-phalanx-of-third-finger-of-foot	Corpo da falange do pé		1507
+middle-phalanx-of-third-finger-of-foot	Cabeça da falange do pé		1508
+middle-phalanx-of-third-finger-of-foot	Tróclea da falange do pé		1509
 nasal-bone	Sulco etmoidal		749
 navicular-bone	Tuberosidade do navicular	Tuberosity of navicular bone	1485
+ninth-rib	Cabeça da costela		1119
+ninth-rib	Facetas articulares da cabeça da costela		1120
+ninth-rib	Crista da cabeça da costela		1121
+ninth-rib	Colo da costela		1122
+ninth-rib	Crista do colo da costela		1123
+ninth-rib	Corpo da costela		1124
+ninth-rib	Tubérculo da costela		1125
+ninth-rib	Faceta articular do tubérculo da costela		1126
+ninth-rib	Ângulo da costela		1127
+ninth-rib	Sulco costal		1128
 occipital-bone	Forame magno	Foramen magnum	553
 occipital-bone	Parte basilar do osso occipital	Basilar part of occipital bone	554
 occipital-bone	Tubérculo faríngeo	Pharyngeal tubercle	555
@@ -315,9 +468,13 @@ occipital-bone	Fossa cerebral	Cerebral fossa	581
 occipital-bone	Fossa cerebelar	Cerebellar fossa	582
 occipital-bone	Fossa vermiana	Vermian fossa	583
 palatine-bone	Lâmina perpendicular do osso palatino		799
+palatine-bone	Incisura esfenopalatina		802
 palatine-bone	Processo piramidal		804
+palatine-bone	Processo orbital do osso palatino		809
+palatine-bone	Processo esfenoidal do osso palatino		810
 palatine-bone	Lâmina horizontal do osso palatino		811
 palatine-bone	Espinha nasal posterior		815
+palatine-bone	Crista nasal do osso palatino		816
 parietal-bone	Face interna do osso parietal	Internal surface of parietal bone	505
 parietal-bone	Sulco para a artéria meníngea média	Groove for middle meningeal artery	506
 parietal-bone	Face externa do osso parietal	External surface of parietal bone	507
@@ -337,10 +494,42 @@ patella	Base da patela		1391
 patella	Ápice da patela		1392
 patella	Face articular da patela		1393
 patella	Face anterior da patela		1394
+proximal-phalanx-of-1st-finger	Base da falange da mão		1273
+proximal-phalanx-of-1st-finger	Corpo da falange da mão		1274
+proximal-phalanx-of-1st-finger	Cabeça da falange da mão		1275
+proximal-phalanx-of-1st-finger	Tróclea da falange da mão		1276
+proximal-phalanx-of-2d-finger	Base da falange da mão		1273
+proximal-phalanx-of-2d-finger	Corpo da falange da mão		1274
+proximal-phalanx-of-2d-finger	Cabeça da falange da mão		1275
+proximal-phalanx-of-2d-finger	Tróclea da falange da mão		1276
 proximal-phalanx-of-3rd-finger	Base da falange da mão	Base of phalanx of hand	1273
 proximal-phalanx-of-3rd-finger	Corpo da falange da mão	Body of phalanx of hand	1274
 proximal-phalanx-of-3rd-finger	Cabeça da falange da mão	Head of phalanx of hand	1275
 proximal-phalanx-of-3rd-finger	Tróclea da falange da mão	Trochlea of phalanx of hand	1276
+proximal-phalanx-of-4th-finger	Base da falange da mão		1273
+proximal-phalanx-of-4th-finger	Corpo da falange da mão		1274
+proximal-phalanx-of-4th-finger	Cabeça da falange da mão		1275
+proximal-phalanx-of-4th-finger	Tróclea da falange da mão		1276
+proximal-phalanx-of-5th-finger	Base da falange da mão		1273
+proximal-phalanx-of-5th-finger	Corpo da falange da mão		1274
+proximal-phalanx-of-5th-finger	Cabeça da falange da mão		1275
+proximal-phalanx-of-5th-finger	Tróclea da falange da mão		1276
+proximal-phalanx-of-fifth-finger-of-foot	Base da falange do pé		1506
+proximal-phalanx-of-fifth-finger-of-foot	Corpo da falange do pé		1507
+proximal-phalanx-of-fifth-finger-of-foot	Cabeça da falange do pé		1508
+proximal-phalanx-of-fifth-finger-of-foot	Tróclea da falange do pé		1509
+proximal-phalanx-of-first-finger-of-foot	Base da falange do pé		1506
+proximal-phalanx-of-first-finger-of-foot	Corpo da falange do pé		1507
+proximal-phalanx-of-first-finger-of-foot	Cabeça da falange do pé		1508
+proximal-phalanx-of-first-finger-of-foot	Tróclea da falange do pé		1509
+proximal-phalanx-of-fourth-finger-of-foot	Base da falange do pé		1506
+proximal-phalanx-of-fourth-finger-of-foot	Corpo da falange do pé		1507
+proximal-phalanx-of-fourth-finger-of-foot	Cabeça da falange do pé		1508
+proximal-phalanx-of-fourth-finger-of-foot	Tróclea da falange do pé		1509
+proximal-phalanx-of-second-finger-of-foot	Base da falange do pé		1506
+proximal-phalanx-of-second-finger-of-foot	Corpo da falange do pé		1507
+proximal-phalanx-of-second-finger-of-foot	Cabeça da falange do pé		1508
+proximal-phalanx-of-second-finger-of-foot	Tróclea da falange do pé		1509
 proximal-phalanx-of-third-finger-of-foot	Base da falange do pé	Base of phalanx of foot	1506
 proximal-phalanx-of-third-finger-of-foot	Corpo da falange do pé	Body of phalanx of foot	1507
 proximal-phalanx-of-third-finger-of-foot	Cabeça da falange do pé	Head of phalanx of foot	1508
@@ -372,7 +561,7 @@ sacrum	Parte lateral do sacro	Lateral part of sacrum	1076
 sacrum	Face auricular do sacro	Auricular surface of sacrum	1077
 sacrum	Tuberosidade do sacro	Sacral tuberosity	1078
 sacrum	Face pélvica do sacro	Pelvic surface of sacrum	1079
-sacrum	Cristas transversas	Transverse ridges	1080
+sacrum	Linhas transversas do sacro	Transverse ridges	1080
 sacrum	Forames intervertebrais	Intervertebral foramina	1081
 sacrum	Forames sacrais anteriores	Anterior sacral foramina	1082
 sacrum	Face dorsal do sacro	Dorsal surface of sacrum	1083
@@ -409,7 +598,29 @@ scapula	Tubérculo infraglenoidal	Infraglenoid tubercle	1164
 scapula	Colo da escápula	Neck of scapula	1165
 scapula	Borda lateral da escápula	Lateral border of scapula	1166
 scapula	Ângulo inferior da escápula	Inferior angle of scapula	1167
+second-metatarsal-bone	Base do metatarso		1497
+second-metatarsal-bone	Corpo do metatarso		1498
+second-metatarsal-bone	Cabeça do metatarso		1499
 second-rib	Tuberosidade para o serrátil anterior		1112
+second-rib	Cabeça da costela		1119
+second-rib	Facetas articulares da cabeça da costela		1120
+second-rib	Crista da cabeça da costela		1121
+second-rib	Colo da costela		1122
+second-rib	Crista do colo da costela		1123
+second-rib	Corpo da costela		1124
+second-rib	Tubérculo da costela		1125
+second-rib	Faceta articular do tubérculo da costela		1126
+second-rib	Ângulo da costela		1127
+seventh-rib	Cabeça da costela		1119
+seventh-rib	Facetas articulares da cabeça da costela		1120
+seventh-rib	Crista da cabeça da costela		1121
+seventh-rib	Colo da costela		1122
+seventh-rib	Crista do colo da costela		1123
+seventh-rib	Corpo da costela		1124
+seventh-rib	Tubérculo da costela		1125
+seventh-rib	Faceta articular do tubérculo da costela		1126
+seventh-rib	Ângulo da costela		1127
+seventh-rib	Sulco costal		1128
 sixth-rib	Cabeça da costela	Head of rib	1119
 sixth-rib	Facetas articulares da cabeça da costela	Articular facets of head of rib	1120
 sixth-rib	Crista da cabeça da costela	Crest of head of rib	1121
@@ -462,6 +673,7 @@ sphenoid-bone	Hâmulo pterigóideo	Pterygoid hamulus	637
 sphenoid-bone	Sulco do hâmulo pterigóideo	Groove of the pterygoid hamulus	638
 sphenoid-bone	Canal pterigóideo	Pterygoid canal	639
 sphenoid-bone	Processo pterigoespinhoso	Pterygospinous process	640
+stapes	Cabeça do estribo		896
 stapes	Faceta articular da cabeça do estribo	Articular facet of head of stapes	897
 stapes	Ramo anterior do estribo	Anterior limb of stapes	898
 stapes	Ramo posterior do estribo	Posterior limb of stapes	899
@@ -502,13 +714,33 @@ temporal-bone	Parte timpânica do osso temporal	Tympanic part of temporal bone	6
 temporal-bone	Meato acústico externo		696
 temporal-bone	Parte escamosa do osso temporal	Squamous part of temporal bone	702
 temporal-bone	Borda parietal do osso temporal		703
+temporal-bone	Incisura parietal		704
 temporal-bone	Processo zigomático do osso temporal		708
 temporal-bone	Crista supramastóidea		709
 temporal-bone	Fossa mandibular		712
 temporal-bone	Tubérculo articular do osso temporal		714
+tenth-rib	Cabeça da costela		1119
+tenth-rib	Facetas articulares da cabeça da costela		1120
+tenth-rib	Crista da cabeça da costela		1121
+tenth-rib	Colo da costela		1122
+tenth-rib	Corpo da costela		1124
+tenth-rib	Tubérculo da costela		1125
+tenth-rib	Faceta articular do tubérculo da costela		1126
+tenth-rib	Ângulo da costela		1127
+tenth-rib	Sulco costal		1128
 third-metatarsal-bone	Base do metatarso	Base of metatarsal bone	1497
 third-metatarsal-bone	Corpo do metatarso	Body of metatarsal bone	1498
 third-metatarsal-bone	Cabeça do metatarso	Head of metatarsal bone	1499
+third-rib	Cabeça da costela		1119
+third-rib	Facetas articulares da cabeça da costela		1120
+third-rib	Crista da cabeça da costela		1121
+third-rib	Colo da costela		1122
+third-rib	Crista do colo da costela		1123
+third-rib	Corpo da costela		1124
+third-rib	Tubérculo da costela		1125
+third-rib	Faceta articular do tubérculo da costela		1126
+third-rib	Ângulo da costela		1127
+third-rib	Sulco costal		1128
 tibia	Platô tibial	Tibial plateau	1398
 tibia	Faces articulares superiores da tíbia	Superior articular surfaces of tibia	1399
 tibia	Face articular do côndilo medial da tíbia	Articular surface of medial condyle	1400
@@ -539,6 +771,9 @@ tibia	Maléolo posterior	Posterior malleolus	1424
 tibia	Incisura fibular	Fibular notch	1425
 tibia	Face articular inferior da tíbia	Inferior articular surface of tibia	1426
 trapezium-bone	Tubérculo do trapézio	Tubercle of trapezium bone	1256
+twelfth-rib	Cabeça da costela		1119
+twelfth-rib	Facetas articulares da cabeça da costela		1120
+twelfth-rib	Corpo da costela		1124
 ulna	Olécrano	Olecranon	1231
 ulna	Processo coronoide da ulna	Coronoid process of ulna	1232
 ulna	Tuberosidade da ulna	Tuberosity of ulna	1233
@@ -555,12 +790,119 @@ ulna	Borda anterior da ulna	Anterior border of ulna	1244
 ulna	Cabeça da ulna	Head of ulna	1245
 ulna	Circunferência articular da cabeça da ulna	Articular circumference of head of ulna	1246
 ulna	Processo estiloide da ulna	Ulnar styloid process	1247
+vertebra-c3	Corpo vertebral		1012
+vertebra-c3	Face intervertebral		1013
+vertebra-c3	Arco vertebral		1015
+vertebra-c3	Pedículo do arco vertebral		1016
+vertebra-c3	Lâmina do arco vertebral		1017
+vertebra-c3	Forame vertebral		1022
+vertebra-c3	Processo espinhoso		1023
+vertebra-c3	Processo transverso		1024
+vertebra-c3	Processo articular superior da vértebra		1027
+vertebra-c3	Faceta articular superior da vértebra		1028
+vertebra-c3	Processo articular inferior da vértebra		1029
+vertebra-c3	Faceta articular inferior da vértebra		1030
+vertebra-c3	Processo uncinado da vértebra cervical		1033
+vertebra-c3	Forame transversário		1034
+vertebra-c3	Tubérculo anterior do processo transverso		1035
+vertebra-c3	Tubérculo posterior do processo transverso		1036
+vertebra-c3	Sulco do nervo espinal		1037
+vertebra-c4	Corpo vertebral		1012
+vertebra-c4	Face intervertebral		1013
+vertebra-c4	Arco vertebral		1015
+vertebra-c4	Pedículo do arco vertebral		1016
+vertebra-c4	Lâmina do arco vertebral		1017
+vertebra-c4	Forame vertebral		1022
+vertebra-c4	Processo espinhoso		1023
+vertebra-c4	Processo transverso		1024
+vertebra-c4	Processo articular superior da vértebra		1027
+vertebra-c4	Faceta articular superior da vértebra		1028
+vertebra-c4	Processo articular inferior da vértebra		1029
+vertebra-c4	Faceta articular inferior da vértebra		1030
 vertebra-c4	Processo uncinado da vértebra cervical	Uncinate process of cervical vertebra	1033
 vertebra-c4	Forame transversário	Foramen transversarium	1034
 vertebra-c4	Tubérculo anterior do processo transverso	Anterior tubercle of transverse process	1035
 vertebra-c4	Tubérculo posterior do processo transverso	Posterior tubercle of transverse process	1036
 vertebra-c4	Sulco do nervo espinal	Groove for spinal nerve	1037
+vertebra-c5	Corpo vertebral		1012
+vertebra-c5	Face intervertebral		1013
+vertebra-c5	Arco vertebral		1015
+vertebra-c5	Pedículo do arco vertebral		1016
+vertebra-c5	Lâmina do arco vertebral		1017
+vertebra-c5	Forame vertebral		1022
+vertebra-c5	Processo espinhoso		1023
+vertebra-c5	Processo transverso		1024
+vertebra-c5	Processo articular superior da vértebra		1027
+vertebra-c5	Faceta articular superior da vértebra		1028
+vertebra-c5	Processo articular inferior da vértebra		1029
+vertebra-c5	Faceta articular inferior da vértebra		1030
+vertebra-c5	Processo uncinado da vértebra cervical		1033
+vertebra-c5	Forame transversário		1034
+vertebra-c5	Tubérculo anterior do processo transverso		1035
+vertebra-c5	Tubérculo posterior do processo transverso		1036
+vertebra-c5	Sulco do nervo espinal		1037
+vertebra-c6	Corpo vertebral		1012
+vertebra-c6	Face intervertebral		1013
+vertebra-c6	Arco vertebral		1015
+vertebra-c6	Pedículo do arco vertebral		1016
+vertebra-c6	Lâmina do arco vertebral		1017
+vertebra-c6	Forame vertebral		1022
+vertebra-c6	Processo espinhoso		1023
+vertebra-c6	Processo transverso		1024
+vertebra-c6	Processo articular superior da vértebra		1027
+vertebra-c6	Faceta articular superior da vértebra		1028
+vertebra-c6	Processo articular inferior da vértebra		1029
+vertebra-c6	Faceta articular inferior da vértebra		1030
+vertebra-c6	Processo uncinado da vértebra cervical		1033
+vertebra-c6	Forame transversário		1034
+vertebra-c6	Tubérculo posterior do processo transverso		1036
+vertebra-c6	Sulco do nervo espinal		1037
 vertebra-c6	Tubérculo carotídeo		1056
+vertebra-c7	Corpo vertebral		1012
+vertebra-c7	Face intervertebral		1013
+vertebra-c7	Arco vertebral		1015
+vertebra-c7	Pedículo do arco vertebral		1016
+vertebra-c7	Lâmina do arco vertebral		1017
+vertebra-c7	Forame vertebral		1022
+vertebra-c7	Processo espinhoso		1023
+vertebra-c7	Processo transverso		1024
+vertebra-c7	Processo articular superior da vértebra		1027
+vertebra-c7	Faceta articular superior da vértebra		1028
+vertebra-c7	Processo articular inferior da vértebra		1029
+vertebra-c7	Faceta articular inferior da vértebra		1030
+vertebra-c7	Forame transversário		1034
+vertebra-l1	Corpo vertebral		1012
+vertebra-l1	Face intervertebral		1013
+vertebra-l1	Arco vertebral		1015
+vertebra-l1	Pedículo do arco vertebral		1016
+vertebra-l1	Lâmina do arco vertebral		1017
+vertebra-l1	Incisura vertebral superior		1020
+vertebra-l1	Incisura vertebral inferior		1021
+vertebra-l1	Forame vertebral		1022
+vertebra-l1	Processo espinhoso		1023
+vertebra-l1	Processo transverso		1024
+vertebra-l1	Processo articular superior da vértebra		1027
+vertebra-l1	Faceta articular superior da vértebra		1028
+vertebra-l1	Processo articular inferior da vértebra		1029
+vertebra-l1	Faceta articular inferior da vértebra		1030
+vertebra-l1	Processo acessório		1069
+vertebra-l1	Processo mamilar		1070
+vertebra-l2	Corpo vertebral		1012
+vertebra-l2	Face intervertebral		1013
+vertebra-l2	Arco vertebral		1015
+vertebra-l2	Pedículo do arco vertebral		1016
+vertebra-l2	Lâmina do arco vertebral		1017
+vertebra-l2	Incisura vertebral superior		1020
+vertebra-l2	Incisura vertebral inferior		1021
+vertebra-l2	Forame vertebral		1022
+vertebra-l2	Processo espinhoso		1023
+vertebra-l2	Processo transverso		1024
+vertebra-l2	Processo articular superior da vértebra		1027
+vertebra-l2	Faceta articular superior da vértebra		1028
+vertebra-l2	Processo articular inferior da vértebra		1029
+vertebra-l2	Faceta articular inferior da vértebra		1030
+vertebra-l2	Processo acessório		1069
+vertebra-l2	Processo mamilar		1070
 vertebra-l3	Corpo vertebral	Vertebral body	1012
 vertebra-l3	Face intervertebral	Intervertebral surface	1013
 vertebra-l3	Epífise anular	Annular epiphysis	1014
@@ -578,13 +920,242 @@ vertebra-l3	Parte lateral do processo transverso	Lateral part of transverse proc
 vertebra-l3	Parte costal do processo transverso	Costal part of transverse process	1026
 vertebra-l3	Processo articular superior da vértebra	Superior articular process of vertebra	1027
 vertebra-l3	Faceta articular superior da vértebra	Superior articular facet of vertebra	1028
+vertebra-l3	Processo articular inferior da vértebra		1029
 vertebra-l3	Faceta articular inferior da vértebra	Inferior articular facet of vertebra	1030
 vertebra-l3	Processo acessório		1069
 vertebra-l3	Processo mamilar		1070
+vertebra-l4	Corpo vertebral		1012
+vertebra-l4	Face intervertebral		1013
+vertebra-l4	Arco vertebral		1015
+vertebra-l4	Pedículo do arco vertebral		1016
+vertebra-l4	Lâmina do arco vertebral		1017
+vertebra-l4	Incisura vertebral superior		1020
+vertebra-l4	Incisura vertebral inferior		1021
+vertebra-l4	Forame vertebral		1022
+vertebra-l4	Processo espinhoso		1023
+vertebra-l4	Processo transverso		1024
+vertebra-l4	Processo articular superior da vértebra		1027
+vertebra-l4	Faceta articular superior da vértebra		1028
+vertebra-l4	Processo articular inferior da vértebra		1029
+vertebra-l4	Faceta articular inferior da vértebra		1030
+vertebra-l4	Processo acessório		1069
+vertebra-l4	Processo mamilar		1070
+vertebra-l5	Corpo vertebral		1012
+vertebra-l5	Face intervertebral		1013
+vertebra-l5	Arco vertebral		1015
+vertebra-l5	Pedículo do arco vertebral		1016
+vertebra-l5	Lâmina do arco vertebral		1017
+vertebra-l5	Incisura vertebral superior		1020
+vertebra-l5	Incisura vertebral inferior		1021
+vertebra-l5	Forame vertebral		1022
+vertebra-l5	Processo espinhoso		1023
+vertebra-l5	Processo transverso		1024
+vertebra-l5	Processo articular superior da vértebra		1027
+vertebra-l5	Faceta articular superior da vértebra		1028
+vertebra-l5	Processo articular inferior da vértebra		1029
+vertebra-l5	Faceta articular inferior da vértebra		1030
+vertebra-l5	Processo acessório		1069
+vertebra-l5	Processo mamilar		1070
+vertebra-t1	Corpo vertebral		1012
+vertebra-t1	Face intervertebral		1013
+vertebra-t1	Arco vertebral		1015
+vertebra-t1	Pedículo do arco vertebral		1016
+vertebra-t1	Lâmina do arco vertebral		1017
+vertebra-t1	Incisura vertebral superior		1020
+vertebra-t1	Incisura vertebral inferior		1021
+vertebra-t1	Forame vertebral		1022
+vertebra-t1	Processo espinhoso		1023
+vertebra-t1	Processo transverso		1024
+vertebra-t1	Processo articular superior da vértebra		1027
+vertebra-t1	Faceta articular superior da vértebra		1028
+vertebra-t1	Processo articular inferior da vértebra		1029
+vertebra-t1	Faceta articular inferior da vértebra		1030
+vertebra-t1	Faceta costal superior		1060
+vertebra-t1	Faceta costal inferior		1061
+vertebra-t1	Faceta costal do processo transverso		1062
 vertebra-t1	Processo uncinado da primeira vértebra torácica	Uncinate process of first thoracic vertebra	1064
+vertebra-t10	Corpo vertebral		1012
+vertebra-t10	Face intervertebral		1013
+vertebra-t10	Arco vertebral		1015
+vertebra-t10	Pedículo do arco vertebral		1016
+vertebra-t10	Lâmina do arco vertebral		1017
+vertebra-t10	Incisura vertebral superior		1020
+vertebra-t10	Incisura vertebral inferior		1021
+vertebra-t10	Forame vertebral		1022
+vertebra-t10	Processo espinhoso		1023
+vertebra-t10	Processo transverso		1024
+vertebra-t10	Processo articular superior da vértebra		1027
+vertebra-t10	Faceta articular superior da vértebra		1028
+vertebra-t10	Processo articular inferior da vértebra		1029
+vertebra-t10	Faceta articular inferior da vértebra		1030
+vertebra-t10	Faceta costal superior		1060
+vertebra-t10	Faceta costal do processo transverso		1062
+vertebra-t11	Corpo vertebral		1012
+vertebra-t11	Face intervertebral		1013
+vertebra-t11	Arco vertebral		1015
+vertebra-t11	Pedículo do arco vertebral		1016
+vertebra-t11	Lâmina do arco vertebral		1017
+vertebra-t11	Incisura vertebral superior		1020
+vertebra-t11	Incisura vertebral inferior		1021
+vertebra-t11	Forame vertebral		1022
+vertebra-t11	Processo espinhoso		1023
+vertebra-t11	Processo transverso		1024
+vertebra-t11	Processo articular superior da vértebra		1027
+vertebra-t11	Faceta articular superior da vértebra		1028
+vertebra-t11	Processo articular inferior da vértebra		1029
+vertebra-t11	Faceta articular inferior da vértebra		1030
+vertebra-t11	Faceta costal		1066
+vertebra-t12	Corpo vertebral		1012
+vertebra-t12	Face intervertebral		1013
+vertebra-t12	Arco vertebral		1015
+vertebra-t12	Pedículo do arco vertebral		1016
+vertebra-t12	Lâmina do arco vertebral		1017
+vertebra-t12	Incisura vertebral superior		1020
+vertebra-t12	Incisura vertebral inferior		1021
+vertebra-t12	Forame vertebral		1022
+vertebra-t12	Processo espinhoso		1023
+vertebra-t12	Processo transverso		1024
+vertebra-t12	Processo articular superior da vértebra		1027
+vertebra-t12	Faceta articular superior da vértebra		1028
+vertebra-t12	Processo articular inferior da vértebra		1029
+vertebra-t12	Faceta articular inferior da vértebra		1030
+vertebra-t12	Faceta costal		1066
+vertebra-t2	Corpo vertebral		1012
+vertebra-t2	Face intervertebral		1013
+vertebra-t2	Arco vertebral		1015
+vertebra-t2	Pedículo do arco vertebral		1016
+vertebra-t2	Lâmina do arco vertebral		1017
+vertebra-t2	Incisura vertebral superior		1020
+vertebra-t2	Incisura vertebral inferior		1021
+vertebra-t2	Forame vertebral		1022
+vertebra-t2	Processo espinhoso		1023
+vertebra-t2	Processo transverso		1024
+vertebra-t2	Processo articular superior da vértebra		1027
+vertebra-t2	Faceta articular superior da vértebra		1028
+vertebra-t2	Processo articular inferior da vértebra		1029
+vertebra-t2	Faceta articular inferior da vértebra		1030
+vertebra-t2	Faceta costal superior		1060
+vertebra-t2	Faceta costal inferior		1061
+vertebra-t2	Faceta costal do processo transverso		1062
+vertebra-t3	Corpo vertebral		1012
+vertebra-t3	Face intervertebral		1013
+vertebra-t3	Arco vertebral		1015
+vertebra-t3	Pedículo do arco vertebral		1016
+vertebra-t3	Lâmina do arco vertebral		1017
+vertebra-t3	Incisura vertebral superior		1020
+vertebra-t3	Incisura vertebral inferior		1021
+vertebra-t3	Forame vertebral		1022
+vertebra-t3	Processo espinhoso		1023
+vertebra-t3	Processo transverso		1024
+vertebra-t3	Processo articular superior da vértebra		1027
+vertebra-t3	Faceta articular superior da vértebra		1028
+vertebra-t3	Processo articular inferior da vértebra		1029
+vertebra-t3	Faceta articular inferior da vértebra		1030
+vertebra-t3	Faceta costal superior		1060
+vertebra-t3	Faceta costal inferior		1061
+vertebra-t3	Faceta costal do processo transverso		1062
+vertebra-t4	Corpo vertebral		1012
+vertebra-t4	Face intervertebral		1013
+vertebra-t4	Arco vertebral		1015
+vertebra-t4	Pedículo do arco vertebral		1016
+vertebra-t4	Lâmina do arco vertebral		1017
+vertebra-t4	Incisura vertebral superior		1020
+vertebra-t4	Incisura vertebral inferior		1021
+vertebra-t4	Forame vertebral		1022
+vertebra-t4	Processo espinhoso		1023
+vertebra-t4	Processo transverso		1024
+vertebra-t4	Processo articular superior da vértebra		1027
+vertebra-t4	Faceta articular superior da vértebra		1028
+vertebra-t4	Processo articular inferior da vértebra		1029
+vertebra-t4	Faceta articular inferior da vértebra		1030
+vertebra-t4	Faceta costal superior		1060
+vertebra-t4	Faceta costal inferior		1061
+vertebra-t4	Faceta costal do processo transverso		1062
+vertebra-t5	Corpo vertebral		1012
+vertebra-t5	Face intervertebral		1013
+vertebra-t5	Arco vertebral		1015
+vertebra-t5	Pedículo do arco vertebral		1016
+vertebra-t5	Lâmina do arco vertebral		1017
+vertebra-t5	Incisura vertebral superior		1020
+vertebra-t5	Incisura vertebral inferior		1021
+vertebra-t5	Forame vertebral		1022
+vertebra-t5	Processo espinhoso		1023
+vertebra-t5	Processo transverso		1024
+vertebra-t5	Processo articular superior da vértebra		1027
+vertebra-t5	Faceta articular superior da vértebra		1028
+vertebra-t5	Processo articular inferior da vértebra		1029
+vertebra-t5	Faceta articular inferior da vértebra		1030
+vertebra-t5	Faceta costal superior		1060
+vertebra-t5	Faceta costal inferior		1061
+vertebra-t5	Faceta costal do processo transverso		1062
+vertebra-t6	Corpo vertebral		1012
+vertebra-t6	Face intervertebral		1013
+vertebra-t6	Arco vertebral		1015
+vertebra-t6	Pedículo do arco vertebral		1016
+vertebra-t6	Lâmina do arco vertebral		1017
+vertebra-t6	Incisura vertebral superior		1020
+vertebra-t6	Incisura vertebral inferior		1021
+vertebra-t6	Forame vertebral		1022
+vertebra-t6	Processo espinhoso		1023
+vertebra-t6	Processo transverso		1024
+vertebra-t6	Processo articular superior da vértebra		1027
+vertebra-t6	Faceta articular superior da vértebra		1028
+vertebra-t6	Processo articular inferior da vértebra		1029
+vertebra-t6	Faceta articular inferior da vértebra		1030
+vertebra-t6	Faceta costal superior		1060
+vertebra-t6	Faceta costal inferior		1061
+vertebra-t6	Faceta costal do processo transverso		1062
+vertebra-t7	Corpo vertebral		1012
+vertebra-t7	Face intervertebral		1013
+vertebra-t7	Arco vertebral		1015
+vertebra-t7	Pedículo do arco vertebral		1016
+vertebra-t7	Lâmina do arco vertebral		1017
+vertebra-t7	Incisura vertebral superior		1020
+vertebra-t7	Incisura vertebral inferior		1021
+vertebra-t7	Forame vertebral		1022
+vertebra-t7	Processo espinhoso		1023
+vertebra-t7	Processo transverso		1024
+vertebra-t7	Processo articular superior da vértebra		1027
+vertebra-t7	Faceta articular superior da vértebra		1028
+vertebra-t7	Processo articular inferior da vértebra		1029
+vertebra-t7	Faceta articular inferior da vértebra		1030
+vertebra-t7	Faceta costal superior		1060
+vertebra-t7	Faceta costal inferior		1061
+vertebra-t7	Faceta costal do processo transverso		1062
+vertebra-t8	Corpo vertebral		1012
+vertebra-t8	Face intervertebral		1013
+vertebra-t8	Arco vertebral		1015
+vertebra-t8	Pedículo do arco vertebral		1016
+vertebra-t8	Lâmina do arco vertebral		1017
+vertebra-t8	Incisura vertebral superior		1020
+vertebra-t8	Incisura vertebral inferior		1021
+vertebra-t8	Forame vertebral		1022
+vertebra-t8	Processo espinhoso		1023
+vertebra-t8	Processo transverso		1024
+vertebra-t8	Processo articular superior da vértebra		1027
+vertebra-t8	Faceta articular superior da vértebra		1028
+vertebra-t8	Processo articular inferior da vértebra		1029
+vertebra-t8	Faceta articular inferior da vértebra		1030
 vertebra-t8	Faceta costal superior	Superior costal facet	1060
 vertebra-t8	Faceta costal inferior	Inferior costal facet	1061
 vertebra-t8	Faceta costal do processo transverso	Transverse costal facet	1062
+vertebra-t9	Corpo vertebral		1012
+vertebra-t9	Face intervertebral		1013
+vertebra-t9	Arco vertebral		1015
+vertebra-t9	Pedículo do arco vertebral		1016
+vertebra-t9	Lâmina do arco vertebral		1017
+vertebra-t9	Incisura vertebral superior		1020
+vertebra-t9	Incisura vertebral inferior		1021
+vertebra-t9	Forame vertebral		1022
+vertebra-t9	Processo espinhoso		1023
+vertebra-t9	Processo transverso		1024
+vertebra-t9	Processo articular superior da vértebra		1027
+vertebra-t9	Faceta articular superior da vértebra		1028
+vertebra-t9	Processo articular inferior da vértebra		1029
+vertebra-t9	Faceta articular inferior da vértebra		1030
+vertebra-t9	Faceta costal superior		1060
+vertebra-t9	Faceta costal inferior		1061
+vertebra-t9	Faceta costal do processo transverso		1062
 vomer	Asa do vômer		752
 vomer	Sulco do vômer		753
 vomer	Crista coanal do vômer		754
@@ -593,5 +1164,6 @@ zygomatic-bone	Face temporal do osso zigomático		821
 zygomatic-bone	Face orbital do osso zigomático		822
 zygomatic-bone	Processo temporal do osso zigomático		823
 zygomatic-bone	Processo frontal do osso zigomático		824
+zygomatic-bone	Tubérculo orbital		825
 zygomatic-bone	Forame zigomaticofacial		828
 zygomatic-bone	Forame zigomaticotemporal		829

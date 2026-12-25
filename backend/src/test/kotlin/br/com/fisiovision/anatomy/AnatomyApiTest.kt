@@ -21,7 +21,7 @@ class AnatomyApiTest(
         assertThat(pectoral.structures).hasSize(6) // três partes, dois lados
         assertThat(pectoral.portugueseName!!.sourceId).isEqualTo("z-anatomy-ta2")
         assertThat(pectoral.portugueseName.page).isEqualTo(2301)
-        assertThat(pectoral.portugueseName.state).isEqualTo(EditorialState.EM_REVISAO)
+        assertThat(pectoral.portugueseName.state).isEqualTo(EditorialState.APROVADO)
     }
 
     /** Sem região, o filtro do laboratório esconde a estrutura: foi assim que as articulações sumiram. */
@@ -44,17 +44,34 @@ class AnatomyApiTest(
     }
 
     @Test
-    fun `osso traz os acidentes com fonte, e o ponto só quando o modelo marca`() {
+    fun `osso traz os acidentes, cada um com fonte e lugar`() {
         val concepts = queries.catalog().concepts.associateBy { it.id }
         val trochanter = concepts.getValue("skeleton--femur").landmarks.single { it.name == "Trocanter maior" }
         assertThat(trochanter.sourceId).isEqualTo("z-anatomy-ta2")
         assertThat(trochanter.page).isEqualTo(1364)
-        assertThat(trochanter.at).isNotNull()
-        assertThat(trochanter.view).isNotNull()
+        assertThat(concepts.values.flatMap { it.landmarks }).allMatch { it.at != null && it.view != null }
 
-        val patella = concepts.getValue("skeleton--patella").landmarks
-        assertThat(patella.map { it.name }).contains("Ápice da patela")
-        assertThat(patella).allMatch { it.at == null && it.view == null }
+        val maxilla = concepts.getValue("skeleton--maxilla").landmarks
+        assertThat(maxilla.map { it.name }).contains("Forame infraorbital", "Processo zigomático da maxila")
+    }
+
+    @Test
+    fun `só fica sem acidente o osso a que a terminologia não dá nenhum`() {
+        val without = queries.catalog().concepts
+            .filter { c -> c.structures.any { it.modelId == "esqueletico" } && c.landmarks.isEmpty() }
+            .map { it.id.removePrefix("skeleton--") }
+            .filterNot { it.startsWith("costal-cartilage-of-") }
+        assertThat(without).containsExactlyInAnyOrder(
+            "capitate-bone", "lunate-bone", "triquetrum-bone", "pisiform-bone", "trapezoid-bone",
+            "medial-cuneiform-bone", "intermediate-cuneiform-bone", "lateral-cuneiform-bone",
+            "sesamoid-bones-of-foot", "xiphoid-process",
+        )
+    }
+
+    @Test
+    fun `todo nome em português foi conferido com a lista da fonte`() {
+        val names = queries.catalog().concepts.mapNotNull { it.portugueseName }
+        assertThat(names).hasSizeGreaterThan(1800).allMatch { it.state == EditorialState.APROVADO }
     }
 
     @Test
@@ -80,25 +97,19 @@ class AnatomyApiTest(
         }.hasMessageContaining("CHECK")
     }
 
+    /** Nome e conferência são do catálogo: correção dele chega a quem já tinha o nome antigo. */
     @Test
-    fun `reimportar não duplica nem desfaz revisão humana`() {
+    fun `reimportar não duplica e traz o nome e a conferência do catálogo`() {
         val before = queries.catalog().concepts.size
         db.execute(
-            "update anatomy_concept set name_pt = 'Úmero revisado', name_pt_state = 'APROVADO' where id = 'skeleton--humerus'",
+            "update anatomy_concept set name_pt = 'Úmero antigo', name_pt_state = 'EM_REVISAO' where id = 'skeleton--humerus'",
         )
-        try {
-            importer.run(DefaultApplicationArguments())
-            val concepts = queries.catalog().concepts
-            assertThat(concepts).hasSize(before)
-            assertThat(
-                concepts.single {
-                    it.id == "skeleton--humerus"
-                }.portugueseName!!.name,
-            ).isEqualTo("Úmero revisado")
-        } finally {
-            db.execute("update anatomy_concept set name_pt_state = 'EM_REVISAO' where id = 'skeleton--humerus'")
-            importer.run(DefaultApplicationArguments())
-        }
+        importer.run(DefaultApplicationArguments())
+        val concepts = queries.catalog().concepts
+        assertThat(concepts).hasSize(before)
+        val humerus = concepts.single { it.id == "skeleton--humerus" }.portugueseName!!
+        assertThat(humerus.name).isEqualTo("Úmero")
+        assertThat(humerus.state).isEqualTo(EditorialState.APROVADO)
     }
 
     @Test

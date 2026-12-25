@@ -13,7 +13,7 @@ import { Link } from '../../nav'
 import { FICHA_FIELDS } from '../../pages/admin/fields'
 import { LinkedText } from '../../ui/LinkedText'
 import { Citation, ConceptName, EditorialBadge, Skeleton } from '../../ui/parts'
-import { displayName, modelBones, systemOfConcept } from '../anatomy'
+import { displayName, isBone, systemOfConcept } from '../anatomy'
 import { type AttachmentKind, groupAttachments } from '../attachments'
 import { useLab, useLabPrefs } from '../store'
 import { areaName, systemColor, systemName } from '../systems'
@@ -110,7 +110,7 @@ export function Detail({ concept, catalog, byId, kinds, onFrame }: DetailProps) 
 
       <Ficha concept={concept} />
       <Attachments concept={concept} attached={attached} byId={byId} kinds={kinds} />
-      <Landmarks bone={concept} byId={byId} />
+      <Landmarks bone={concept} />
       <Practice conceptId={concept.id} />
       <Origin concept={concept} />
     </section>
@@ -221,17 +221,19 @@ function Attachments(props: {
 }
 
 /** Acidentes do osso. Os que o modelo marca são botões e levam a câmera; os outros ficam só como nome. */
-function Landmarks({ bone, byId }: { bone: Concept; byId: ReadonlyMap<string, Concept> }) {
+function Landmarks({ bone }: { bone: Concept }) {
   const active = useLab((state) => state.landmark)
   const setLandmark = useLab((state) => state.setLandmark)
-  const select = useLab((state) => state.select)
-  const models = modelBones(bone).flatMap((id) => byId.get(id) ?? [])
-  if (!bone.landmarks.length && !models.length) return null
+  if (!bone.landmarks.length) {
+    return isBone(bone) ? (
+      <p className={css.note}>A terminologia anatômica não dá nome a acidentes deste osso.</p>
+    ) : null
+  }
   const marked = bone.landmarks.filter((l) => l.at)
   const named = bone.landmarks.filter((l) => !l.at)
   return (
     <section className={css.group} aria-label="Acidentes ósseos">
-      <h3>Acidentes ósseos {bone.landmarks.length > 0 && `(${bone.landmarks.length})`}</h3>
+      <h3>Acidentes ósseos ({bone.landmarks.length})</h3>
       {marked.length > 0 && (
         <ul className={css.landmarks}>
           {marked.map((landmark) => (
@@ -251,20 +253,6 @@ function Landmarks({ bone, byId }: { bone: Concept; byId: ReadonlyMap<string, Co
         <p className={css.note}>
           {marked.length > 0 ? 'Sem ponto no modelo 3D: ' : 'O modelo 3D não marca o lugar destes: '}
           {named.map((l) => l.name).join('; ')}.
-        </p>
-      )}
-      {models.length > 0 && (
-        <p className={css.note}>
-          Os comuns a todo o grupo estão marcados em{' '}
-          {models.map((model, i) => (
-            <Fragment key={model.id}>
-              {i > 0 && ' e '}
-              <button type="button" className={css.inline} onClick={() => select(model.id)}>
-                {displayName(model).text}
-              </button>
-            </Fragment>
-          ))}
-          .
         </p>
       )}
       <LandmarkSource landmarks={bone.landmarks} />

@@ -6,6 +6,7 @@ import br.com.fisiovision.content.ClinicalKind
 import br.com.fisiovision.content.ClinicalLinks
 import br.com.fisiovision.content.ProtocolBody
 import br.com.fisiovision.content.QuestionRef
+import br.com.fisiovision.content.ReviewMethod
 import br.com.fisiovision.content.questions.QuestionState
 
 /** Gravado em `clinical_version.payload`. O tipo do item decide qual das duas partes existe. */
@@ -31,6 +32,7 @@ data class CitationUse(val ref: QuestionRef, val uses: List<String>)
 
 data class ReviewRecord(
     val number: Int,
+    val method: ReviewMethod,
     val reviewer: String,
     val reviewedAt: String,
     val sources: List<CardSource>,

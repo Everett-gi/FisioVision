@@ -1,6 +1,6 @@
 # nome em português	expressão regular sobre o nome em inglês do modelo	região (só para músculos)	número do termo na TA2
 # O número é o da Terminologia Anatomica (TA2), conferido na lista aberta do Z-Anatomy (fonte `z-anatomy-ta2`).
-# O nome é a tradução do projeto. Costela, vértebra, metacarpo e metatarso sem termo próprio usam o do grupo.
+# O nome é a tradução do projeto. Costela, vértebra, metacarpo, metatarso, falange, dente e cartilagem costal sem termo próprio usam o do grupo.
 Atlas	^Atlas \(C1\)$		1038
 Áxis	^Axis \(C2\)		1050
 Sacro	^Sacrum$		1071
@@ -47,6 +47,75 @@ Palatino	^Palatine bone$		798
 Nasal	^Nasal bone$		748
 Lacrimal	^Lacrimal bone$		744
 Hioide	^Hyoid bone$		876
+Concha nasal inferior	^Inferior nasal concha bone$		740
+Martelo	^Malleus$		881
+Bigorna	^Incus$		888
+Estribo	^Stapes$		895
+Falange proximal do polegar	^Proximal phalanx of 1st finger$		1277
+Falange proximal do 2º dedo da mão	^Proximal phalanx of 2d finger$		1277
+Falange proximal do 3º dedo da mão	^Proximal phalanx of 3rd finger$		1277
+Falange proximal do 4º dedo da mão	^Proximal phalanx of 4th finger$		1277
+Falange proximal do 5º dedo da mão	^Proximal phalanx of 5th finger$		1277
+Falange proximal do hálux	^Proximal phalanx of first finger of foot$		1510
+Falange proximal do 2º dedo do pé	^Proximal phalanx of second finger of foot$		1510
+Falange proximal do 3º dedo do pé	^Proximal phalanx of third finger of foot$		1510
+Falange proximal do 4º dedo do pé	^Proximal phalanx of fourth finger of foot$		1510
+Falange proximal do 5º dedo do pé	^Proximal phalanx of fifth finger of foot$		1510
+Falange média do 2º dedo da mão	^Middle phalanx of 2d finger$		1278
+Falange média do 3º dedo da mão	^Middle phalanx of 3rd finger$		1278
+Falange média do 4º dedo da mão	^Middle phalanx of 4th finger$		1278
+Falange média do 5º dedo da mão	^Middle phalanx of 5th finger$		1278
+Falange média do 2º dedo do pé	^Middle phalanx of second finger of foot$		1511
+Falange média do 3º dedo do pé	^Middle phalanx of third finger of foot$		1511
+Falange média do 4º dedo do pé	^Middle phalanx of fourth finger of foot$		1511
+Falange média do 5º dedo do pé	^Middle phalanx of fifth finger of foot$		1511
+Falange distal do polegar	^Distal phalanx of 1st finger$		1279
+Falange distal do 2º dedo da mão	^Distal phalanx of 2d finger$		1279
+Falange distal do 3º dedo da mão	^Distal phalanx of 3d finger$		1279
+Falange distal do 4º dedo da mão	^Distal phalanx of 4th finger$		1279
+Falange distal do 5º dedo da mão	^Distal phalanx of 5th finger$		1279
+Falange distal do hálux	^Distal phalanx of first finger of foot$		1512
+Falange distal do 2º dedo do pé	^Distal phalanx of second finger of foot$		1512
+Falange distal do 3º dedo do pé	^Distal phalanx of third finger of foot$		1512
+Falange distal do 4º dedo do pé	^Distal phalanx of fourth finger of foot$		1512
+Falange distal do 5º dedo do pé	^Distal phalanx of fifth finger of foot$		1512
+Ossos sesamoides do pé	^Sesamoid bones of foot$		1514
+Cartilagem costal da 1ª costela	^Costal cartilage of 1st rib$		1140
+Cartilagem costal da 2ª costela	^Costal cartilage of 2nd rib$		1139
+Cartilagem costal da 3ª costela	^Costal cartilage of 3rd rib$		1139
+Cartilagem costal da 4ª costela	^Costal cartilage of 4th rib$		1139
+Cartilagem costal da 5ª costela	^Costal cartilage of 5th rib$		1139
+Cartilagem costal da 6ª costela	^Costal cartilage of 6th rib$		1139
+Cartilagem costal da 7ª costela	^Costal cartilage of 7th rib$		1139
+Cartilagem costal da 8ª costela	^Costal cartilage of 8th rib$		1139
+Cartilagem costal da 9ª costela	^Costal cartilage of 9th rib$		1139
+Cartilagem costal da 10ª costela	^Costal cartilage of 10th rib$		1139
+Cartilagem tireóidea	^Thyroid cartilage$		967
+Cartilagem cricóidea	^Cricoid cartilage$		978
+Cartilagem aritenóidea	^Arytenoid cartilage$		983
+Cartilagem corniculada	^Corniculate cartilage$		997
+Cartilagem do septo nasal	^Nasal septal cartilage$		946
+Processo lateral da cartilagem do septo nasal	^Lateral process of nasal septal cartilage$		947
+Cartilagem alar maior	^Major alar cartilage$		940
+Células etmoidais anteriores	^Anterior cells of ethmoid bone$		3181
+Células etmoidais médias	^Middle cells of ethmoid bone$		3182
+Células etmoidais posteriores	^Posterior cells of ethmoid bone$		3183
+Seio frontal	^Sinus of frontal bone$		3179
+Seio esfenoidal	^Sinus of sphenoid bone$		3178
+Incisivo central superior	^Upper medial incisor$		906
+Incisivo lateral superior	^Upper lateral incisor$		906
+Canino superior	^Upper canine$		907
+Primeiro pré-molar superior	^Upper first premolar$		909
+Segundo pré-molar superior	^Upper second premolar$		909
+Primeiro molar superior	^Upper first molar tooth$		910
+Segundo molar superior	^Upper second molar tooth$		910
+Incisivo central inferior	^Lower medial incisor$		906
+Incisivo lateral inferior	^Lower lateral incisor$		906
+Canino inferior	^Lower canine$		907
+Primeiro pré-molar inferior	^Lower first premolar$		909
+Segundo pré-molar inferior	^Lower second premolar$		909
+Primeiro molar inferior	^Lower first molar tooth$		910
+Segundo molar inferior	^Lower second molar tooth$		910
 1ª costela	^First rib$		1107
 2ª costela	^Second rib$		1111
 3ª costela	^Third rib$		1105
@@ -54,10 +123,10 @@ Hioide	^Hyoid bone$		876
 5ª costela	^Fifth rib$		1105
 6ª costela	^Sixth rib$		1105
 7ª costela	^Seventh rib$		1105
-8ª costela	^Heighth rib$		1105
+8ª costela	^Heighth rib$		1113
 9ª costela	^Ninth rib$		1105
 10ª costela	^Tenth rib$		1105
-11ª costela	^Eleventh rib$		1105
+11ª costela	^Eleventh rib$		1114
 12ª costela	^Twelfth rib$		1105
 Metacarpo I	^1st metacarpal bone$		1265
 Metacarpo II	^2d metacarpal bone$		1265
@@ -73,8 +142,11 @@ Vértebra $1	^Vertebra (C6)$		1055
 Vértebra $1	^Vertebra (C7)$		1057
 Vértebra $1	^Vertebra (C\d+)$		1032
 Vértebra $1	^Vertebra (T1)$		1063
-Vértebra $1	^Vertebra (T\d+)$		1059
-Vértebra $1	^Vertebra (L\d+)$		1068
+Vértebra $1	^Vertebra (T2)$		1059
+Vértebra $1	^Vertebra (T7)$		1065
+Vértebra $1	^Vertebra (T\d+)$		1058
+Vértebra $1	^Vertebra (L1)$		1068
+Vértebra $1	^Vertebra (L\d+)$		1067
 Peitoral maior	pectoralis major	tronco	2301
 Peitoral menor	^Pectoralis minor muscle$	tronco	2305
 Serrátil anterior	^Serratus anterior	tronco	2307
@@ -145,6 +217,6 @@ Zigomático menor	^Zygomaticus minor	cabeca-e-pescoco	2080
 Platisma	^Platysma	cabeca-e-pescoco	2147
 Masseter	masseter	cabeca-e-pescoco	2105
 Temporal	^Temporalis	cabeca-e-pescoco	2108
-Pterigoideo medial	medial pterygoid	cabeca-e-pescoco	2113
-Pterigoideo lateral	lateral pterygoid	cabeca-e-pescoco	2109
-Esternocleidomastoideo	sternocleidomastoid	cabeca-e-pescoco	2156
+Pterigóideo medial	medial pterygoid	cabeca-e-pescoco	2113
+Pterigóideo lateral	lateral pterygoid	cabeca-e-pescoco	2109
+Esternocleidomastóideo	sternocleidomastoid	cabeca-e-pescoco	2156

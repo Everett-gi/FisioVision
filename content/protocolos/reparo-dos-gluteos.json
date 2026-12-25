@@ -210,6 +210,38 @@
     ],
     "exercises": [
      {
+      "name": "Apoio do peso",
+      "parameters": [
+       {
+        "kind": "PROGRESSAO",
+        "text": "Aumentar aos poucos até o peso todo, conforme a pessoa tolera.",
+        "refs": [
+         {
+          "sourceId": "dor-lateral-do-quadril",
+          "pageStart": 6,
+          "pageEnd": 6
+         }
+        ]
+       }
+      ],
+      "evidence": {
+       "level": "OPINIAO",
+       "note": "É a recomendação do grupo de especialistas.",
+       "refs": [
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 6,
+         "pageEnd": 6
+        },
+        {
+         "sourceId": "dor-lateral-do-quadril",
+         "pageStart": 7,
+         "pageEnd": 7
+        }
+       ]
+      }
+     },
+     {
       "name": "Bicicleta parada",
       "parameters": [
        {

@@ -7,8 +7,15 @@ import type {
   EvidenceLevel,
   ParameterKind,
   ProtocolExercise,
+  ReviewSeal,
   RunStep,
 } from '../api/client'
+
+/** O selo fechado já diz quem conferiu. Com IA, diz também que nenhum profissional revisou (ADR-0017). */
+export const sealLine = (method: ReviewSeal['method'], day: string, number: number) =>
+  method === 'IA'
+    ? `Conferido por inteligência artificial com as fontes em ${day}, versão ${number}. Nenhum profissional de saúde revisou.`
+    : `Conferido com as fontes em ${day}, versão ${number}.`
 
 export const STAGE_LABELS: Record<CaseStage, string> = {
   APRESENTACAO: 'Apresentação',

@@ -233,11 +233,6 @@
   border-block: 1px solid var(--atlas-line);
 }
 
-.index li {
-  content-visibility: auto;
-  contain-intrinsic-block-size: 2.4rem;
-}
-
 .index button,
 .crossed li button,
 .landmarks button {

@@ -10,7 +10,6 @@ import br.com.fisiovision.platform.persistence.schema.tables.references.ANATOMY_
 import br.com.fisiovision.platform.persistence.schema.tables.references.ANATOMY_STRUCTURE
 import org.jooq.DSLContext
 import org.jooq.impl.DSL.excluded
-import org.jooq.impl.DSL.`when`
 import org.slf4j.LoggerFactory
 import org.springframework.boot.ApplicationArguments
 import org.springframework.boot.ApplicationRunner
@@ -70,8 +69,6 @@ class AnatomyImporter(
 
     private fun upsertConcept(concept: ConceptEntry) {
         val t = ANATOMY_CONCEPT
-        // Nome já revisado por gente não volta para "em revisão" por causa de uma reimportação.
-        val unreviewed = t.NAME_PT_STATE.isNull.or(t.NAME_PT_STATE.`in`("RASCUNHO", "EM_REVISAO"))
         db.insertInto(t)
             .set(t.ID, concept.id)
             .set(t.NAME_LA, concept.la)
@@ -81,16 +78,17 @@ class AnatomyImporter(
             .set(t.NAME_PT, concept.pt?.name)
             .set(t.NAME_PT_SOURCE, concept.pt?.source)
             .set(t.NAME_PT_PAGE, concept.pt?.page)
-            .set(t.NAME_PT_STATE, concept.pt?.let { "EM_REVISAO" })
+            .set(t.NAME_PT_STATE, concept.pt?.let { if (it.reviewed) "APROVADO" else "EM_REVISAO" })
             .onConflict(t.ID).doUpdate()
             .set(t.NAME_LA, excluded(t.NAME_LA))
             .set(t.NAME_EN, excluded(t.NAME_EN))
             .set(t.REGION_ID, excluded(t.REGION_ID))
             .set(t.MODEL_SOURCE, excluded(t.MODEL_SOURCE))
-            .set(t.NAME_PT, `when`(unreviewed, excluded(t.NAME_PT)).otherwise(t.NAME_PT))
-            .set(t.NAME_PT_SOURCE, `when`(unreviewed, excluded(t.NAME_PT_SOURCE)).otherwise(t.NAME_PT_SOURCE))
-            .set(t.NAME_PT_PAGE, `when`(unreviewed, excluded(t.NAME_PT_PAGE)).otherwise(t.NAME_PT_PAGE))
-            .set(t.NAME_PT_STATE, `when`(unreviewed, excluded(t.NAME_PT_STATE)).otherwise(t.NAME_PT_STATE))
+            // A conferência do nome é feita no catálogo (tools/anatomia/conferidos.tsv), não no app.
+            .set(t.NAME_PT, excluded(t.NAME_PT))
+            .set(t.NAME_PT_SOURCE, excluded(t.NAME_PT_SOURCE))
+            .set(t.NAME_PT_PAGE, excluded(t.NAME_PT_PAGE))
+            .set(t.NAME_PT_STATE, excluded(t.NAME_PT_STATE))
             .execute()
     }
 
@@ -138,12 +136,12 @@ class AnatomyImporter(
             nameSource = entry.source
             namePage = entry.page
             position = index
-            x = entry.at?.get(0)
-            y = entry.at?.get(1)
-            z = entry.at?.get(2)
-            viewX = entry.view?.get(0)
-            viewY = entry.view?.get(1)
-            viewZ = entry.view?.get(2)
+            x = entry.at[0]
+            y = entry.at[1]
+            z = entry.at[2]
+            viewX = entry.view[0]
+            viewY = entry.view[1]
+            viewZ = entry.view[2]
         }.store()
     }
 
@@ -178,7 +176,13 @@ class AnatomyImporter(
         val modelSource: String?,
     )
 
-    private data class PortugueseName(val name: String, val source: String, val page: Int)
+    /** `reviewed`: o nome e o número foram comparados com a lista da fonte. */
+    private data class PortugueseName(
+        val name: String,
+        val source: String,
+        val page: Int,
+        val reviewed: Boolean = false,
+    )
 
     private data class StructureEntry(val id: String, val model: String, val side: String)
 
@@ -195,7 +199,7 @@ class AnatomyImporter(
         val name: String,
         val source: String,
         val page: Int,
-        val at: List<Double>?,
-        val view: List<Double>?,
+        val at: List<Double>,
+        val view: List<Double>,
     )
 }

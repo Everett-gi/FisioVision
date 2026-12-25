@@ -3131,6 +3131,8 @@ export interface components {
             repeated: boolean;
         };
         ReviewRecord: {
+            /** @enum {string} */
+            method: "PESSOA" | "IA";
             noRealPerson: boolean;
             note?: string | null;
             /** Format: int32 */
@@ -3151,6 +3153,8 @@ export interface components {
             sessionId: string;
         };
         ReviewSeal: {
+            /** @enum {string} */
+            method: "PESSOA" | "IA";
             reviewedAt: string;
             sources: components["schemas"]["CardSource"][];
         };

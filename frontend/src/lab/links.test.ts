@@ -43,6 +43,24 @@ const glossary = buildGlossary({
     concept('skeleton--vertebra-l3', 'Vértebra L3', {
       landmarks: [landmark('l3--espinhoso', 'Processo espinhoso')],
     }),
+    concept('skeleton--vertebra-c4', 'Vértebra C4', {
+      landmarks: [
+        landmark('c4--espinhoso', 'Processo espinhoso'),
+        landmark('c4--forame', 'Forame transversário'),
+      ],
+    }),
+    concept('skeleton--vertebra-c7', 'Vértebra C7', {
+      landmarks: [
+        landmark('c7--espinhoso', 'Processo espinhoso'),
+        landmark('c7--forame', 'Forame transversário'),
+      ],
+    }),
+    concept('skeleton--third-rib', '3ª costela', {
+      landmarks: [landmark('r3--angulo', 'Ângulo da costela')],
+    }),
+    concept('skeleton--sixth-rib', '6ª costela', {
+      landmarks: [landmark('r6--angulo', 'Ângulo da costela')],
+    }),
     concept('muscles--trapezio', 'Trapézio'),
     concept('skeleton--trapezium', 'Trapézio'),
     concept('skeleton--humerus', 'Úmero', {
@@ -103,12 +121,24 @@ describe('nomes que levam ao laboratório', () => {
     ])
   })
 
-  it('só leva à vértebra de exemplo quando o texto não fala de outra', () => {
+  it('leva à vértebra que o texto cita, e à L3 quando ele não cita nenhuma', () => {
     const example = [['processo espinhoso', 'l3--espinhoso']]
     expect(links('O processo espinhoso é a ponta que se palpa')).toEqual(example)
     expect(links('O processo espinhoso da L3')).toEqual(example)
-    expect(links('O processo espinhoso da C7 é comprido')).toEqual([])
+    expect(links('O processo espinhoso da C7 é comprido')).toEqual([['processo espinhoso', 'c7--espinhoso']])
+    expect(links('O processo espinhoso da T5')).toEqual([])
+    expect(links('Entre C4 e C7, o processo espinhoso muda')).toEqual([])
     expect(links('Nas vértebras torácicas, o processo espinhoso é longo')).toEqual([])
+  })
+
+  it('nome que só existe numa região vale quando o texto fala dela', () => {
+    expect(links('O forame transversário das vértebras cervicais')).toEqual([
+      ['forame transversário', 'c4--forame'],
+    ])
+  })
+
+  it('osso que se repete: vale o típico do grupo', () => {
+    expect(links('O ângulo da costela')).toEqual([['ângulo da costela', 'r6--angulo']])
   })
 
   it('leva ao acidente ósseo e liga cada nome uma vez só', () => {

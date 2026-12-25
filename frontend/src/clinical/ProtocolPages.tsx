@@ -131,6 +131,7 @@ function ProtocolLoader() {
         {p.summary && <p className={css.lead}>{p.summary}</p>}
       </header>
       <EducationalNotice text={p.notice} />
+      <ReviewSealView review={p.review} number={p.number} />
       {p.objective && (
         <p>
           <strong>Para estudar:</strong> {p.objective}
@@ -138,7 +139,6 @@ function ProtocolLoader() {
       )}
       <ProtocolContent body={p.body} extras={p.extras} view={p} />
       <Related extras={p.extras} />
-      <ReviewSealView review={p.review} number={p.number} />
     </div>
   )
 }

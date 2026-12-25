@@ -95,6 +95,13 @@ const complement = (await table('complemento-pt.tsv')).map(([id, pt, model, numb
   others: list(others),
 }))
 
+// O que foi conferido com a lista da fonte: vale para aquele nome com aquele número. Mudou um dos dois, volta a esperar.
+const reviewed = new Set((await table('conferidos.tsv')).map(([id, name, number]) => `${id}|${name}|${number}`))
+// Nome trocado no arquivo de origem: a peça é outra. Sem termo na TA2, a tela mostra este nome em inglês.
+const WRONG_NAMES = new Map([
+  ['Insula (Subcentral gyrus and ant. and post. sulci*)', 'Subcentral gyrus and subcentral sulci'],
+])
+
 // 2. Malhas
 step('lendo as malhas')
 const upstream = JSON.parse(await fetchOnce('parts-catalog.json', PARTS_URL)).parts
@@ -211,9 +218,13 @@ for (const piece of complement) {
 
 for (const concept of concepts.values()) {
   const names = new Set(concept.structures.map((s) => s.en))
+  const renamed = WRONG_NAMES.get(concept.en)
+  if (renamed) Object.assign(concept, { en: renamed, la: '' })
+  if (concept.pt && reviewed.has(`${concept.id}|${concept.pt.name}|${concept.pt.page}`)) concept.pt.reviewed = true
   const latin = new Set(concept.structures.map((s) => s.la))
   concept.en ??= names.size === 1 ? [...names][0] : [...names].join(' + ')
   concept.la ??= latin.size === 1 ? [...latin][0] : null
+  concept.la ||= null
 }
 const ids = structures.map((s) => s.id)
 if (new Set(ids).size !== ids.length) throw new Error('Há estruturas com o mesmo id')
@@ -254,23 +265,34 @@ for (const { part, text, points } of labels) {
     distance: near.distance,
   })
 }
-for (const [bone, pt, label, number] of await table('acidentes-pt.tsv')) {
+const points = new Map(
+  (await table('pontos.tsv')).map(([bone, number, ...values]) => {
+    const [x, y, z, vx, vy, vz] = values.map(Number)
+    return [`${bone}|${number}`, { at: [x, y, z], view: [vx, vy, vz] }]
+  }),
+)
+const landmarkRows = await table('acidentes-pt.tsv')
+for (const [bone, pt, label, number] of landmarkRows) {
   const concept = concepts.get(`skeleton--${bone}`)
   if (!concept) throw new Error(`Acidente de osso que não existe: ${bone}`)
   const mark = label ? marks.get(`${concept.id}|${label}`) : null
   if (label && !mark) throw new Error(`Rótulo que não está no modelo: ${label} (${bone})`)
-  // Rótulo que o modelo pendurou no osso errado (longe dele e sem ser um vão): fica o nome, sem ponto.
-  const placed = mark && (mark.distance <= TOUCH || GAPS.test(label))
-  if (mark && !placed) console.warn(`Sem ponto: ${pt} (${bone}), a ${Math.round(mark.distance * 1000)} mm do osso`)
+  const own = points.get(`${bone}|${number}`)
+  // Rótulo que o modelo pendurou no osso errado: longe dele e sem ser um vão.
+  const placed = own ?? (mark && (mark.distance <= TOUCH || GAPS.test(label)) ? mark : null)
+  if (!placed) throw new Error(`Acidente sem ponto: ${pt} (${bone}). Ponha o lugar em pontos.tsv`)
   concept.landmarks.push({
     id: `${bone}--${slug(pt)}`,
     name: pt,
     source: NAMES_SOURCE,
     page: Number(number),
-    at: placed ? mark.at : null,
-    view: placed ? mark.view : null,
+    at: placed.at,
+    view: placed.view,
   })
 }
+const listed = new Set(landmarkRows.map(([bone, , , number]) => `${bone}|${number}`))
+const stray = [...points.keys()].filter((key) => !listed.has(key))
+if (stray.length) throw new Error(`Ponto de acidente que não está na lista: ${stray}`)
 const landmarkIds = [...concepts.values()].flatMap((c) => c.landmarks.map((l) => l.id))
 if (new Set(landmarkIds).size !== landmarkIds.length) throw new Error('Há acidentes com o mesmo id')
 
@@ -360,6 +382,8 @@ await writeFile(
   )}\n],\n"attachments": [\n${lines(attachments)}\n]}\n`,
 )
 const named = catalog.filter((c) => c.pt).length
+const waiting = catalog.filter((c) => c.pt && !c.pt.reviewed)
+if (waiting.length) console.warn(`${waiting.length} nomes a conferir: ${waiting.slice(0, 5).map((c) => c.pt.name)}…`)
 console.log(
   `${catalog.length} conceitos, ${ids.length} estruturas, ${named} com nome em português citado, ` +
     `${landmarkIds.length} acidentes ósseos, ${attachments.length} fixações`,

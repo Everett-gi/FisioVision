@@ -198,12 +198,17 @@
       "parameters": [
        {
         "kind": "EXECUCAO",
-        "text": "No quadro da diretriz dos EUA, o programa orientado começa na 4ª semana. Em outra revisão, 9 de 13 diretrizes já o recomendam na dor aguda.",
+        "text": "No quadro da diretriz dos EUA, o programa orientado começa na 4ª semana, mas a recomendação dela vale para qualquer tempo de dor. Em outra revisão, 9 de 13 diretrizes já o recomendam na dor aguda.",
         "refs": [
          {
           "sourceId": "lombalgia-diretriz",
           "pageStart": 22,
           "pageEnd": 22
+         },
+         {
+          "sourceId": "lombalgia-diretriz",
+          "pageStart": 38,
+          "pageEnd": 38
          },
          {
           "sourceId": "lombalgia-comparacao",
@@ -297,7 +302,7 @@
       "parameters": [
        {
         "kind": "EXECUCAO",
-        "text": "Pode ser aeróbico, na água, de mobilidade, controle motor, Pilates, força, caminhada ou tai chi. Nenhum se mostrou melhor que os outros.",
+        "text": "Pode ser aeróbico, na água, de mobilidade, de controle motor, de força, Pilates, caminhada, tai chi ou diagnóstico e terapia mecânica (método McKenzie). Nenhum se mostrou melhor que os outros.",
         "refs": [
          {
           "sourceId": "lombalgia-diretriz",
@@ -522,7 +527,7 @@
       "parameters": [
        {
         "kind": "EXECUCAO",
-        "text": "Com profissional treinado. Pode vir junto com o exercício.",
+        "text": "Com profissional treinado. Pode ser mais uma parte do plano.",
         "refs": [
          {
           "sourceId": "lombalgia-diretriz",

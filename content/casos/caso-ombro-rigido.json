@@ -190,7 +190,7 @@
       {
        "text": "Congelando",
        "rating": "ADEQUADA",
-       "feedback": "A dor é a queixa principal, e a perda de movimento está começando. Essa fase dura de 2 a 6 meses.",
+       "feedback": "A dor é a queixa principal, e o movimento ainda está caindo. Essa fase dura de 2 a 6 meses.",
        "refs": [
         {
          "sourceId": "ombro-congelado",
@@ -202,7 +202,7 @@
       {
        "text": "Congelado",
        "rating": "PARCIAL",
-       "feedback": "Ela já perdeu bastante movimento. Mas nessa fase a dor começa a diminuir, e a rigidez passa a mandar.",
+       "feedback": "Ela já perdeu bastante movimento. Mas nessa fase a dor vai diminuindo, e a rigidez passa a mandar. Com ela, a dor ainda é a queixa principal.",
        "refs": [
         {
          "sourceId": "ombro-congelado",
@@ -230,7 +230,7 @@
       {
        "text": "Imobilizar o braço até a dor sumir",
        "rating": "INADEQUADA",
-       "feedback": "A meta também é manter o movimento. Nenhum tratamento tira a dor toda, e esperar por isso só atrasa.",
+       "feedback": "A meta também é manter o movimento, e nenhum tratamento tira a dor toda.",
        "refs": [
         {
          "sourceId": "ombro-congelado",
@@ -242,7 +242,7 @@
       {
        "text": "Conversar com o médico sobre o controle do diabetes e a dor",
        "rating": "ADEQUADA",
-       "feedback": "Diabetes mal controlado pode deixar o quadro mais longo. Remédio ou infiltração, decididos pelo médico, ajudam a fazer a fisioterapia.",
+       "feedback": "Diabetes mal controlado pode deixar o quadro mais longo. Remédio ou infiltração, decididos pelo médico, ajudam a fazer a fisioterapia. A infiltração com corticoide pode subir a glicose por alguns dias, e deve ser evitada com diabetes sem controle.",
        "refs": [
         {
          "sourceId": "ombro-congelado",

@@ -1,5 +1,5 @@
 import { useQuery } from '@tanstack/react-query'
-import { CircleDashed, RotateCw } from 'lucide-react'
+import { Check, CircleDashed, RotateCw } from 'lucide-react'
 import { type ReactNode, useEffect } from 'react'
 import { type CitedName, type Concept, sourcesQuery } from '../api/client'
 import { displayName } from '../lab/anatomy'
@@ -58,7 +58,7 @@ export function ConceptName({ concept }: { concept: Concept }) {
 const STATES: Record<CitedName['state'], string> = {
   RASCUNHO: 'Rascunho',
   EM_REVISAO: 'Aguarda revisão',
-  APROVADO: 'Aprovado',
+  APROVADO: 'Conferido',
   PUBLICADO: 'Publicado',
   ARQUIVADO: 'Arquivado',
 }
@@ -67,7 +67,7 @@ export function EditorialBadge({ state }: { state: CitedName['state'] }) {
   const reviewed = state === 'APROVADO' || state === 'PUBLICADO'
   return (
     <span className={css.badge} data-reviewed={reviewed}>
-      {!reviewed && <CircleDashed size={14} aria-hidden="true" />}
+      {reviewed ? <Check size={14} aria-hidden="true" /> : <CircleDashed size={14} aria-hidden="true" />}
       {STATES[state]}
     </span>
   )

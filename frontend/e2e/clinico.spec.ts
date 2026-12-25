@@ -119,7 +119,8 @@ test('o dono escreve, revisa e publica o caso; o aluno decide etapa por etapa e 
   await axe(student)
   await student.getByRole('link', { name: title }).click()
   await expect(student.getByRole('note', { name: 'Aviso educacional' })).toContainText('simulação')
-  await expect(student.getByText('Conferido com as fontes em')).toBeVisible()
+  // Quem conferiu foi o dono: o selo não pode falar em IA.
+  await expect(student.getByText(/^Conferido com as fontes em .+, versão 1\.$/)).toBeVisible()
   await expect(student).toHaveTitle(`${title} · fisionation`)
   await axe(student)
 

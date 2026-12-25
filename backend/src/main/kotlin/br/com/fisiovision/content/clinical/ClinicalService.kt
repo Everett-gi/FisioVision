@@ -11,6 +11,7 @@ import br.com.fisiovision.content.LinkedContent
 import br.com.fisiovision.content.LinkedStructure
 import br.com.fisiovision.content.PublishedClinical
 import br.com.fisiovision.content.QuestionRef
+import br.com.fisiovision.content.ReviewMethod
 import br.com.fisiovision.content.ReviewSeal
 import br.com.fisiovision.content.VideoState
 import br.com.fisiovision.content.editorial.EditorialStore
@@ -41,12 +42,17 @@ import org.springframework.transaction.annotation.Transactional
 import tools.jackson.databind.json.JsonMapper
 import tools.jackson.module.kotlin.readValue
 import java.time.Clock
+import java.time.Duration
+import java.time.Instant
+import java.time.LocalDate
+import java.time.LocalTime
+import java.time.ZoneOffset
 import java.util.UUID
 
 /**
  * Casos clínicos e protocolos do dono. Mesmo ciclo do mapa (rascunho, publicação, versão nova), com um passo a
- * mais: a revisão registrada. Ela lista as páginas conferidas, cai quando o rascunho muda, e sem ela o próprio
- * banco recusa a publicação (ADR-0012).
+ * mais: a revisão registrada, de uma pessoa ou da IA (ADR-0017). Ela lista as páginas conferidas, cai quando o
+ * rascunho muda, e sem ela o próprio banco recusa a publicação (ADR-0012).
  */
 @Service
 @Transactional
@@ -73,24 +79,62 @@ class ClinicalService(
 
     /**
      * Rascunho que vem com o app, em `content/casos` ou `content/protocolos`. Entra uma vez: depois pertence ao
-     * dono, que edita, publica ou joga fora. Item sem autor é o que veio daqui.
+     * dono, que edita, publica ou joga fora. Item sem autor é o que veio daqui. [aiReviewed] é o dia em que a IA
+     * comparou este texto com as fontes: a revisão entra junto, e publicar continua com o dono (ADR-0017).
      */
-    fun importDraft(id: String, kind: ClinicalKind, draft: ClinicalDraft): Boolean {
+    fun importDraft(id: String, kind: ClinicalKind, draft: ClinicalDraft, aiReviewed: LocalDate? = null): Boolean {
         if (db.fetchExists(i, i.ID.eq(id))) return false
+        val clean = shipped(id, kind, draft)
+        db.insertInto(i).set(i.ID, id).set(i.KIND, kind.name).set(i.CREATED_AT, now()).execute()
+        insertVersion(id, 1, clean, actorId = null)
+        audit.record(AuditAction.CLINICO_CRIADO, actorId = null, targetId = id, detail = "${kind.name}, veio com o app")
+        aiReviewed?.let { recordAiReview(id, 1, clean.body, it) }
+        return true
+    }
+
+    /**
+     * O arquivo mudou numa versão nova do app. Troca só o rascunho que veio daqui e em que ninguém mexeu: o que o
+     * dono editou, conferiu ou publicou fica como está.
+     */
+    fun refreshDraft(id: String, kind: ClinicalKind, draft: ClinicalDraft, aiReviewed: LocalDate?): Boolean {
+        val open = openVersion(id) ?: return false
+        val review = reviewOf(id, open.number)
+        if (!untouched(id, open) || review?.method == ReviewMethod.PESSOA.name) return false
+        val clean = shipped(id, kind, draft)
+        val same = clean == with(open) { ClinicalDraft(title, summary, objective, taxonomyId, body(this)) }
+        if (same && (aiReviewed == null || review != null)) return false
+        if (!same) {
+            // As duas horas ficam iguais: para o app, o rascunho continua sem edição de ninguém.
+            val at = now()
+            db.update(v).set(v.TITLE, clean.title).set(v.SUMMARY, clean.summary).set(v.OBJECTIVE, clean.objective)
+                .set(v.TAXONOMY_ID, clean.taxonomyId).set(v.PAYLOAD, json.writeValueAsString(clean.body))
+                .set(v.CREATED_AT, at).set(v.UPDATED_AT, at)
+                .where(v.ITEM_ID.eq(id), v.NUMBER.eq(open.number)).execute()
+            audit.record(AuditAction.CLINICO_EDITADO, actorId = null, targetId = id, detail = "arquivo novo do app")
+        }
+        aiReviewed?.let { recordAiReview(id, open.number, clean.body, it) }
+        return true
+    }
+
+    private fun shipped(id: String, kind: ClinicalKind, draft: ClinicalDraft): ClinicalDraft {
         val body = ClinicalRules.clean(kind, draft.body)
         checkLinks(id, draft.taxonomyId, body)
         ClinicalRules.refs(body).distinct().forEach(editorial::checkReference)
-        db.insertInto(i).set(i.ID, id).set(i.KIND, kind.name).set(i.CREATED_AT, now()).execute()
-        val clean = ClinicalDraft(
-            title(draft.title),
-            note(draft.summary),
-            note(draft.objective),
-            draft.taxonomyId,
-            body,
-        )
-        insertVersion(id, 1, clean, actorId = null)
-        audit.record(AuditAction.CLINICO_CRIADO, actorId = null, targetId = id, detail = "${kind.name}, veio com o app")
-        return true
+        return ClinicalDraft(title(draft.title), note(draft.summary), note(draft.objective), draft.taxonomyId, body)
+    }
+
+    private fun untouched(id: String, open: ClinicalVersionRecord): Boolean {
+        val lived = Duration.between(Instant.parse(open.createdAt), Instant.parse(open.updatedAt))
+        return require(id).createdBy == null && open.authorId == null && lived < Duration.ofSeconds(1)
+    }
+
+    /** Texto incompleto fica sem revisão, como na tela. O caso que vem com o app é sempre fictício ou publicado. */
+    private fun recordAiReview(id: String, number: Int, body: ClinicalBody, day: LocalDate) {
+        if (ClinicalRules.problems(body).isNotEmpty()) return
+        val at = day.atTime(LocalTime.NOON).toInstant(ZoneOffset.UTC).toDb()
+        val sources = sources(ClinicalRules.refs(body).distinct())
+        insertReview(ClinicalReviewRecord(id, number, AI, at, json.writeValueAsString(sources), 1, null, "IA"))
+        audit.record(AuditAction.CLINICO_REVISADO, null, id, detail = "versão $number, IA, ${sources.size} páginas")
     }
 
     fun edit(id: String, draft: ClinicalDraft, actorId: String): ClinicalAdminView {
@@ -100,7 +144,9 @@ class ClinicalService(
         val body = ClinicalRules.clean(kind, draft.body)
         checkLinks(id, draft.taxonomyId, body)
         ClinicalRules.refs(body).distinct().forEach(editorial::checkReference)
+        // Rascunho que veio com o app passa a ter autor: daí em diante, arquivo novo não passa por cima dele.
         db.update(v).set(v.TITLE, title(draft.title)).set(v.SUMMARY, note(draft.summary))
+            .set(v.AUTHOR_ID, DSL.coalesce(v.AUTHOR_ID, actorId))
             .set(v.OBJECTIVE, note(draft.objective)).set(v.TAXONOMY_ID, draft.taxonomyId)
             .set(v.PAYLOAD, json.writeValueAsString(body)).set(v.UPDATED_AT, now())
             .where(v.ITEM_ID.eq(id), v.NUMBER.eq(open.number)).execute()
@@ -123,19 +169,20 @@ class ClinicalService(
         if (kind == ClinicalKind.CASO && !declaration.noRealPerson) {
             throw RuleException("PACIENTE_REAL", "Confirme que o caso não identifica uma pessoa real.")
         }
-        val titles = db.select(SOURCE.ID, SOURCE.TITLE).from(SOURCE)
-            .where(
-                SOURCE.ID.`in`(
-                    cited.map {
-                        it.sourceId
-                    }.toSet(),
-                ),
-            ).fetch().associate { it.value1()!! to it.value2()!! }
-        val sources = cited.map { CardSource(it.sourceId, titles.getValue(it.sourceId), it.pageStart, it.pageEnd) }
-        db.deleteFrom(r).where(r.ITEM_ID.eq(id), r.NUMBER.eq(open.number)).execute()
-        db.insertInto(r).set(r.ITEM_ID, id).set(r.NUMBER, open.number).set(r.REVIEWER_ID, actorId)
-            .set(r.REVIEWED_AT, now()).set(r.SOURCES, json.writeValueAsString(sources))
-            .set(r.NO_REAL_PERSON, if (declaration.noRealPerson) 1 else 0).set(r.NOTE, note(declaration.note)).execute()
+        val sources = sources(cited)
+        val noRealPerson = if (declaration.noRealPerson) 1 else 0
+        insertReview(
+            ClinicalReviewRecord(
+                id,
+                open.number,
+                actorId,
+                now(),
+                json.writeValueAsString(sources),
+                noRealPerson,
+                note(declaration.note),
+                ReviewMethod.PESSOA.name,
+            ),
+        )
         audit.record(
             AuditAction.CLINICO_REVISADO,
             actorId,
@@ -143,6 +190,19 @@ class ClinicalService(
             detail = "versão ${open.number}, ${sources.size} páginas",
         )
         return view(id)!!
+    }
+
+    private fun sources(cited: List<QuestionRef>): List<CardSource> {
+        val titles = db.select(SOURCE.ID, SOURCE.TITLE).from(SOURCE)
+            .where(SOURCE.ID.`in`(cited.map { it.sourceId }.toSet()))
+            .fetch().associate { it.value1()!! to it.value2()!! }
+        return cited.map { CardSource(it.sourceId, titles.getValue(it.sourceId), it.pageStart, it.pageEnd) }
+    }
+
+    /** Uma revisão por versão: a nova toma o lugar da anterior. */
+    private fun insertReview(review: ClinicalReviewRecord) {
+        db.deleteFrom(r).where(r.ITEM_ID.eq(review.itemId), r.NUMBER.eq(review.number)).execute()
+        db.insertInto(r).set(review).execute()
     }
 
     fun publish(id: String, actorId: String): ClinicalAdminView {
@@ -293,7 +353,7 @@ class ClinicalService(
         i.KIND.eq(kind.name).and(i.ARCHIVED_AT.isNull).and(v.STATE.eq(QuestionState.PUBLICADO.name))
 
     private fun publishedWhere(condition: Condition): List<PublishedClinical> {
-        val rows = db.select(i.KIND, r.REVIEWED_AT, r.SOURCES, v.asterisk()).from(i)
+        val rows = db.select(i.KIND, r.METHOD, r.REVIEWED_AT, r.SOURCES, v.asterisk()).from(i)
             .join(v).on(v.ITEM_ID.eq(i.ID))
             .join(r).on(r.ITEM_ID.eq(v.ITEM_ID), r.NUMBER.eq(v.NUMBER))
             .where(condition).orderBy(v.TITLE).fetch()
@@ -313,7 +373,11 @@ class ClinicalService(
                 protocol = body.protocol,
                 links = body.links,
                 publishedAt = version.publishedAt!!,
-                review = ReviewSeal(row[r.REVIEWED_AT]!!, json.readValue(row[r.SOURCES]!!)),
+                review = ReviewSeal(
+                    ReviewMethod.valueOf(row[r.METHOD]!!),
+                    row[r.REVIEWED_AT]!!,
+                    json.readValue(row[r.SOURCES]!!),
+                ),
             )
         }
     }
@@ -354,10 +418,11 @@ class ClinicalService(
     }
 
     private fun insertVersion(id: String, number: Int, draft: ClinicalDraft, actorId: String?) {
+        val at = now()
         db.insertInto(v).set(v.ITEM_ID, id).set(v.NUMBER, number).set(v.STATE, QuestionState.RASCUNHO.name)
             .set(v.TITLE, draft.title).set(v.SUMMARY, draft.summary).set(v.OBJECTIVE, draft.objective)
             .set(v.TAXONOMY_ID, draft.taxonomyId).set(v.PAYLOAD, json.writeValueAsString(draft.body))
-            .set(v.AUTHOR_ID, actorId).set(v.CREATED_AT, now()).set(v.UPDATED_AT, now()).execute()
+            .set(v.AUTHOR_ID, actorId).set(v.CREATED_AT, at).set(v.UPDATED_AT, at).execute()
     }
 
     private fun versionView(record: ClinicalVersionRecord): ClinicalVersionView {
@@ -381,7 +446,8 @@ class ClinicalService(
 
     private fun reviewView(record: ClinicalReviewRecord) = ReviewRecord(
         record.number,
-        editorial.userName(record.reviewerId),
+        ReviewMethod.valueOf(record.method!!),
+        if (record.method == ReviewMethod.IA.name) AI_NAME else editorial.userName(record.reviewerId),
         record.reviewedAt,
         json.readValue<List<CardSource>>(record.sources),
         record.noRealPerson == 1,
@@ -413,5 +479,7 @@ class ClinicalService(
 
     private companion object {
         const val MAX_NOTE = 1_000
+        const val AI = "ia"
+        const val AI_NAME = "Inteligência artificial"
     }
 }

@@ -109,7 +109,7 @@
        },
        {
         "kind": "DURACAO",
-        "text": "20 minutos por sessão na maioria. Variou de 5 a 20 minutos, por 4 a 6 semanas.",
+        "text": "20 minutos por sessão em 4 dos 7 estudos que dizem o tempo. Variou de 5 a 20 minutos, por 4 a 6 semanas.",
         "refs": [
          {
           "sourceId": "instabilidade-do-tornozelo",
@@ -121,12 +121,17 @@
       ],
       "evidence": {
        "level": "NAO_INFORMADA",
-       "note": "Contra não treinar, melhorou o equilíbrio e a função no esporte. Contra o treino de força, melhorou mais as notas dos questionários e empatou na estabilidade.",
+       "note": "Contra não treinar, melhorou o equilíbrio e a função no esporte. Contra o treino de força, melhorou mais duas das três notas de questionário e empatou na estabilidade.",
        "refs": [
         {
          "sourceId": "instabilidade-do-tornozelo",
          "pageStart": 1,
          "pageEnd": 1
+        },
+        {
+         "sourceId": "instabilidade-do-tornozelo",
+         "pageStart": 5,
+         "pageEnd": 5
         },
         {
          "sourceId": "instabilidade-do-tornozelo",
@@ -155,7 +160,7 @@
        },
        {
         "kind": "EXECUCAO",
-        "text": "Inclua os eversores, com atenção à descida controlada (excêntrica).",
+        "text": "A força dos eversores, sobretudo a excêntrica, conta na decisão de voltar ao esporte. A fonte fala em medir e não dá a dose do treino.",
         "refs": [
          {
           "sourceId": "volta-ao-esporte-no-tornozelo",

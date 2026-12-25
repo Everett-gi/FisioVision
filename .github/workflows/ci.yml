@@ -92,7 +92,7 @@ jobs:
         working-directory: frontend
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: failure()
-        with: { name: "navegadores-${{ matrix.tela }}", path: frontend/e2e/playwright-report }
+        with: { name: "navegadores-${{ matrix.tela }}", path: frontend/playwright-report }
 
   docker:
     # O servidor grátis da Oracle é ARM; o notebook e a maioria dos outros, Intel/AMD.

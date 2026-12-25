@@ -56,6 +56,16 @@
   },
   "contraindications": [
    {
+    "text": "Sonolência: não abre os olhos, ou só abre com estímulo forte e fecha de novo.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 8,
+      "pageEnd": 8
+     }
+    ]
+   },
+   {
     "text": "Coração abaixo de 40 ou acima de 110 batimentos por minuto em repouso.",
     "refs": [
      {
@@ -136,7 +146,52 @@
     ]
    },
    {
-    "text": "Saturação abaixo de 90%: converse com a equipe médica.",
+    "text": "Saturação abaixo de 90%: converse com a equipe médica. A diretriz brasileira de 2022 usa 92%, com oxigênio.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 9,
+      "pageEnd": 9
+     },
+     {
+      "sourceId": "avc-diretriz-brasileira",
+      "pageStart": 4,
+      "pageEnd": 4
+     }
+    ]
+   },
+   {
+    "text": "Pressão máxima abaixo de 110 em qualquer AVC, pela diretriz brasileira de 2022.",
+    "refs": [
+     {
+      "sourceId": "avc-diretriz-brasileira",
+      "pageStart": 4,
+      "pageEnd": 4
+     }
+    ]
+   },
+   {
+    "text": "Remédio na veia para baixar a pressão numa emergência.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 8,
+      "pageEnd": 8
+     }
+    ]
+   },
+   {
+    "text": "Vasoespasmo depois da clipagem de um aneurisma.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 8,
+      "pageEnd": 8
+     }
+    ]
+   },
+   {
+    "text": "Dor no tronco, no braço ou na perna em quem caiu no começo do AVC, até afastar fratura.",
     "refs": [
      {
       "sourceId": "avc-primeiros-dias",
@@ -148,7 +203,7 @@
   ],
   "precautions": [
    {
-    "text": "Tontura, enjoo e vômito nos primeiros 2 dias podem ser piora do AVC. Peça a liberação médica.",
+    "text": "Tontura, enjoo ou vômito: só com liberação médica. Nos primeiros 2 dias, o mais seguro é não mobilizar, porque pode ser piora do AVC.",
     "refs": [
      {
       "sourceId": "avc-primeiros-dias",
@@ -209,6 +264,31 @@
       "sourceId": "avc-primeiros-dias",
       "pageStart": 7,
       "pageEnd": 7
+     }
+    ]
+   },
+   {
+    "text": "Crânio operado, suspeita de sangramento ou respiração acima de 30 por minuto: converse antes com a equipe médica.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 8,
+      "pageEnd": 8
+     },
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 9,
+      "pageEnd": 9
+     }
+    ]
+   },
+   {
+    "text": "Dor no peito: afaste antes uma causa do coração.",
+    "refs": [
+     {
+      "sourceId": "avc-primeiros-dias",
+      "pageStart": 8,
+      "pageEnd": 8
      }
     ]
    }

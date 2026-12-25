@@ -1,5 +1,5 @@
 import { useMutation, useQuery } from '@tanstack/react-query'
-import { Box, ShieldCheck, TriangleAlert } from 'lucide-react'
+import { Bot, Box, ShieldCheck, TriangleAlert } from 'lucide-react'
 import {
   api,
   type CitedText,
@@ -14,7 +14,7 @@ import { Link, useNavigate } from '../nav'
 import { FormError, formCss } from '../ui/forms'
 import { Citation, ConceptName, Place } from '../ui/parts'
 import css from './Clinical.module.css'
-import { EVIDENCE_LABELS, needsCaution } from './words'
+import { EVIDENCE_LABELS, needsCaution, sealLine } from './words'
 
 /** Aviso fixo de todo caso e protocolo. O texto vem do servidor, e não há botão para fechar. */
 export function EducationalNotice({ text }: { text: string }) {
@@ -71,15 +71,21 @@ export function EvidenceNote({ evidence }: { evidence: Evidence }) {
   )
 }
 
-/** A revisão registrada: quando foi e as páginas conferidas. Sem ela nada chega a esta tela. */
+/** A revisão registrada: quem fez (pessoa ou IA), quando foi e as páginas. Sem ela nada chega a esta tela. */
 export function ReviewSealView({ review, number }: { review: ReviewSeal; number: number }) {
   const day = new Date(review.reviewedAt).toLocaleDateString('pt-BR', { dateStyle: 'long' })
+  const ai = review.method === 'IA'
   return (
     <details className={css.seal}>
       <summary>
-        <ShieldCheck size={18} aria-hidden="true" /> Conferido com as fontes em {day}, versão {number}
+        {ai ? <Bot size={18} aria-hidden="true" /> : <ShieldCheck size={18} aria-hidden="true" />}
+        <span>{sealLine(review.method, day, number)}</span>
       </summary>
-      <p>O responsável pelo app abriu e conferiu estas páginas antes de publicar:</p>
+      <p>
+        {ai
+          ? 'A inteligência artificial comparou cada afirmação com estas páginas. Ela pode errar: na dúvida, abra a fonte.'
+          : 'O responsável pelo app abriu e conferiu estas páginas antes de publicar:'}
+      </p>
       <ul>
         {review.sources.map((s) => (
           <li key={`${s.sourceId}-${s.pageStart}-${s.pageEnd}`}>

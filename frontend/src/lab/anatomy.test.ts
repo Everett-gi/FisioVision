@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Concept } from '../api/client'
-import { displayName, isMuscle, listConcepts, modelBones, search } from './anatomy'
+import { displayName, isBone, isMuscle, listConcepts, search } from './anatomy'
 
 const concept = (id: string, over: Partial<Concept> = {}): Concept => ({
   id,
@@ -88,22 +88,9 @@ describe('músculo de verdade', () => {
   })
 })
 
-describe('osso que se repete', () => {
-  it('aponta o osso do grupo em que o modelo marca os acidentes', () => {
-    expect(modelBones(concept('skeleton--third-rib'))).toEqual(['skeleton--sixth-rib'])
-    expect(modelBones(concept('skeleton--vertebra-t5'))).toEqual([
-      'skeleton--vertebra-t8',
-      'skeleton--vertebra-l3',
-    ])
-    expect(modelBones(concept('skeleton--middle-phalanx-of-second-finger-of-foot'))).toEqual([
-      'skeleton--proximal-phalanx-of-third-finger-of-foot',
-    ])
-  })
-
-  it('não aponta para si mesmo, nem inventa grupo para osso único ou cartilagem', () => {
-    expect(modelBones(concept('skeleton--sixth-rib'))).toEqual([])
-    expect(modelBones(concept('skeleton--femur'))).toEqual([])
-    expect(modelBones(concept('skeleton--costal-cartilage-of-6th-rib'))).toEqual([])
-    expect(modelBones(concept('joints--vertebra-c4'))).toEqual([])
+describe('osso de verdade', () => {
+  it('não conta a cartilagem costal, que está no mesmo modelo', () => {
+    expect(isBone(concept('skeleton--third-rib', { englishName: 'Third rib' }))).toBe(true)
+    expect(isBone(concept('x', { englishName: 'Costal cartilage of 3rd rib' }))).toBe(false)
   })
 })

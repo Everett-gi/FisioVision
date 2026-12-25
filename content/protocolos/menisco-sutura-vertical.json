@@ -51,7 +51,7 @@
   },
   "contraindications": [
    {
-    "text": "Nos primeiros 4 meses: agachamento fundo, salto e giro sobre o joelho.",
+    "text": "Por pelo menos 4 meses: agachamento fundo, salto e giro sobre o joelho.",
     "refs": [
      {
       "sourceId": "menisco-parte-1",
@@ -63,7 +63,7 @@
   ],
   "precautions": [
    {
-    "text": "Ruptura radial, na raiz ou complexa: carga e movimento são limitados por 4 a 6 semanas, e a reabilitação pode durar de 6 a 9 meses.",
+    "text": "Ruptura radial, na raiz, horizontal ou complexa: carga e movimento são limitados por 4 a 6 semanas, e a reabilitação pode durar de 6 a 9 meses.",
     "refs": [
      {
       "sourceId": "menisco-parte-1",
@@ -74,6 +74,11 @@
       "sourceId": "menisco-parte-1",
       "pageStart": 6,
       "pageEnd": 6
+     },
+     {
+      "sourceId": "menisco-parte-1",
+      "pageStart": 8,
+      "pageEnd": 8
      },
      {
       "sourceId": "menisco-parte-1",
@@ -150,8 +155,8 @@
          },
          {
           "sourceId": "menisco-parte-1",
-          "pageStart": 9,
-          "pageEnd": 9
+          "pageStart": 8,
+          "pageEnd": 8
          }
         ]
        }
@@ -182,8 +187,8 @@
          },
          {
           "sourceId": "menisco-parte-1",
-          "pageStart": 9,
-          "pageEnd": 9
+          "pageStart": 8,
+          "pageEnd": 8
          }
         ]
        }
@@ -495,7 +500,29 @@
       }
      }
     ],
-    "advanceMissing": true
+    "advanceMissing": false,
+    "advance": [
+     {
+      "text": "Para voltar ao esporte: amplitude, inchaço, e força e ativação do quadríceps e dos isquiotibiais. Testes de salto ajudam a medir.",
+      "refs": [
+       {
+        "sourceId": "menisco-parte-2",
+        "pageStart": 6,
+        "pageEnd": 6
+       }
+      ]
+     },
+     {
+      "text": "A pessoa se sente pronta para voltar.",
+      "refs": [
+       {
+        "sourceId": "menisco-parte-2",
+        "pageStart": 6,
+        "pageEnd": 6
+       }
+      ]
+     }
+    ]
    }
   ]
  },

@@ -19,9 +19,9 @@ Fases 0 a 8 do [roadmap](docs/ROADMAP.md) prontas; a 9, auditoria e lançamento,
 - mapas mentais e linhas do tempo, em desenho e em lista, com o significado de cada ligação e a fonte de cada afirmação; mapa de inervação por região gerado das fichas;
 - casos clínicos: a história aparece por etapas, quem estuda decide, e cada opção é comentada com a fonte e a página;
 - protocolos de exercícios: fases, dose, progressão, critério para avançar e contraindicações, cada um com a página da diretriz, e alerta quando a evidência é limitada;
-- revisão registrada: caso e protocolo só vão ao ar depois que você confere cada página citada. Fica guardado quem conferiu, quando e com quais páginas.
+- revisão registrada: caso e protocolo só vão ao ar depois de comparados com cada página citada. Fica guardado quem conferiu (uma pessoa ou a IA), quando e com quais páginas, e quem estuda lê isso.
 
-As telas de casos e protocolos estão prontas, mas vazias: o conteúdo depende dos PDFs das diretrizes e de relatos de caso publicados.
+O app vem com 11 casos e 12 protocolos em rascunho, [conferidos por IA com as fontes](docs/conferencia/clinica.md). Nenhum profissional de saúde os revisou, e o selo de cada um diz isso.
 
 O fisionation é material de estudo. Não serve para diagnosticar nem para prescrever exercício a uma pessoa real.
 
