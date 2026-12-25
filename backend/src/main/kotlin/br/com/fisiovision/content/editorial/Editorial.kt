@@ -31,16 +31,23 @@ enum class FichaType(vararg fields: String) {
             fun named(pattern: String) = Regex(pattern, RegexOption.IGNORE_CASE).containsMatchIn(englishName)
             return when (system) {
                 "esqueletico" -> OSSO
+
                 "articular" -> ARTICULACAO
+
                 "nervoso" -> if (named("nerve|branch|plexus|trunk|ganglion|root")) NERVO else CENTRAL
+
                 "cardiovascular" -> when {
                     named("vein|venous|sinus") -> VEIA
                     named("atrium|ventricle|leaflet|papillary|valve") -> ORGAO
                     else -> ARTERIA
                 }
+
                 "respiratorio", "digestorio", "urinario", "genital-masculino", "genital-feminino" -> ORGAO
+
                 "endocrino" -> if (named("node")) LINFONODO else GLANDULA
+
                 "tegumentar" -> REGIAO
+
                 else -> if (named("fascia|bursa|sheath|retinaculum|septum|aponeurosis")) ENVOLTORIO else MUSCULO
             }
         }

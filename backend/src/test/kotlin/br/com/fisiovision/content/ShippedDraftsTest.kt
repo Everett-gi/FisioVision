@@ -129,7 +129,8 @@ class ShippedDraftsTest(
     @Test
     fun `ficha traz tipo, grupo e a conferência da IA, e acompanha o arquivo até alguém mexer`(@TempDir dir: Path) {
         val (nerve, edited) = listOf("nerves--sural-nerve", "nerves--saphenous-nerve")
-        fun typed(concept: String, text: String) = """{"conceptId": "$concept", "type": "NERVO", "group": "nervos da perna",
+        fun typed(concept: String, text: String) =
+            """{"conceptId": "$concept", "type": "NERVO", "group": "nervos da perna",
             "cards": false, "fields": {"sente": {"text": "$text", "refs": [${ref(5)}]}}}"""
         fun sign() {
             val text = Files.readString(dir.resolve("fichas/lote.json"))

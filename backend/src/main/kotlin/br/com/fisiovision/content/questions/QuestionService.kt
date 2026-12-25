@@ -13,8 +13,8 @@ import br.com.fisiovision.content.QuestionFilter
 import br.com.fisiovision.content.QuestionRef
 import br.com.fisiovision.content.QuestionType
 import br.com.fisiovision.content.QuizPlan
-import br.com.fisiovision.content.editorial.FichaType
 import br.com.fisiovision.content.editorial.EditorialStore
+import br.com.fisiovision.content.editorial.FichaType
 import br.com.fisiovision.content.editorial.VersionState
 import br.com.fisiovision.platform.persistence.schema.tables.records.QuestionVersionRecord
 import br.com.fisiovision.platform.persistence.schema.tables.references.ATTEMPT_QUESTION

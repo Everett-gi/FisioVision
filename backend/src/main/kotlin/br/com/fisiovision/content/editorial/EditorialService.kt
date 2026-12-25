@@ -72,7 +72,7 @@ class EditorialService(
             store.item(itemId)!!.open!!.references.toSet() == clean.references.toSet()
         val setUp = store.setUp(itemId, conceptId, setup)
         if (sameText) return setUp
-        store.refreshDraft(itemId, open.number!!, clean, checkedOn)
+        store.refreshDraft(itemId, open.number, clean, checkedOn)
         audit.record(AuditAction.CONTEUDO_EDITADO, actorId = null, targetId = itemId, detail = "arquivo novo do app")
         return true
     }
