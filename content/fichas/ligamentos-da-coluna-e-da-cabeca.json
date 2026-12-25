@@ -2749,6 +2749,10 @@
     "refs": [
      {
       "source": "ligamentos-costovertebrais",
+      "page": 2
+     },
+     {
+      "source": "ligamentos-costovertebrais",
       "page": 7
      }
     ]
@@ -2806,6 +2810,10 @@
    "limita": {
     "text": "Segura a costela na vértebra e deixa a costela mexer na respiração.",
     "refs": [
+     {
+      "source": "ligamentos-costovertebrais",
+      "page": 2
+     },
      {
       "source": "ligamentos-costovertebrais",
       "page": 7

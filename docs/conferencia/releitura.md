@@ -6,7 +6,7 @@ Feito em 25/12/2026, com as 1.673 fichas escritas. As 1.830 estruturas do labora
 
 - Em cada lote, as frases foram comparadas de novo com as páginas citadas.
 - No fim, as fichas foram cruzadas entre si: o nervo que a ficha do músculo cita contra a lista de músculos da ficha do nervo, e o lado (direito ou esquerdo) de cada peça contra o texto.
-- Depois, 36 frases foram sorteadas e comparadas mais uma vez com a página: 35 batiam e uma não (hérnia no tórax). Por causa dela, todas as frases com número, "mais comum", "raro" ou "nunca" que citam artigo foram conferidas de novo.
+- Depois, 60 frases foram sorteadas e comparadas mais uma vez com a página: 59 batiam e uma não (hérnia no tórax). Por causa dela, todas as frases com número, "mais comum", "raro" ou "nunca" que citam artigo foram conferidas de novo.
 - Isso é conferência por inteligência artificial. Nenhum profissional de saúde leu.
 
 ## O que mudou na releitura
