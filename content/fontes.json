@@ -3985,5 +3985,195 @@
    "pages": 8,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "massagem-e-constipacao",
+  "type": "ARTIGO",
+  "title": "Comparisons between Manual Lymph Drainage, Abdominal Massage, and Electrical Stimulation on Functional Constipation Outcomes: A Randomized, Controlled Trial",
+  "authors": "Jacqueline S. Drouin; Lucinda Pfalzer; Jung Myo Shim; Seong Jung Kim",
+  "publisher": "International Journal of Environmental Research and Public Health, 17(11):3924",
+  "year": 2020,
+  "doi": "10.3390/ijerph17113924",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7313091/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 14. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7313091.pdf",
+   "sha256": "f9ac98b82e526b4d9fca3bdfb6ccf1ccc67c2da8c08cde6be92f0f5a0520e875",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "respiracao-e-refluxo",
+  "type": "ARTIGO",
+  "title": "Efficacy and Safety of Diaphragmatic Breathing Exercises for Gastroesophageal Reflux Disease: A Systematic Review and Meta-Analysis",
+  "authors": "Omar Abureesh; Faris Qaqish; Mohammad Abu-Shaban; Chloe Lahoud; Toni Habib; Joelle Sleiman; Elie Moussa; Youssef El Douaihy; Jean Chalhoub; Sherif Andrawes",
+  "publisher": "Journal of Clinical Medicine, 15(9):3406",
+  "year": 2026,
+  "doi": "10.3390/jcm15093406",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13164494/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13164494.pdf",
+   "sha256": "6a428cba317087a2c0aac4ec58055e4d09f32fcacadff0d0b5f73c22c5975850",
+   "pages": 17,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "forca-da-lingua",
+  "type": "ARTIGO",
+  "title": "Effects of tongue strengthening exercises on tongue muscle strength: a systematic review and meta-analysis of randomized controlled trials",
+  "authors": "Chien-Ju Lin; Yu-Shan Lee; Ching-Fang Hsu; Shu-Jung Liu; Jyun-Ying Li; Yin-Lan Ho; Hsin-Hao Chen",
+  "publisher": "Scientific Reports, 12(1):10438",
+  "year": 2022,
+  "doi": "10.1038/s41598-022-14335-2",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9213467/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 10. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9213467.pdf",
+   "sha256": "8651064d3e9c10a29547a6fadfd557785353079be4224e39191a483c15e71fa7",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "assoalho-pelvico-e-incontinencia",
+  "type": "ARTIGO",
+  "title": "Pelvic Floor Muscle Training for Urinary Incontinence with or without Biofeedback or Electrostimulation in Women: A Systematic Review",
+  "authors": "Souhail Alouini; Sejla Memic; Annabelle Couillandre",
+  "publisher": "International Journal of Environmental Research and Public Health, 19(5):2789",
+  "year": 2022,
+  "doi": "10.3390/ijerph19052789",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8910078/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8910078.pdf",
+   "sha256": "a765cf16713e8e2940a8acd2829b0928290a9d26155c5209af4e6d2d2162c6df",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "trigono-da-bexiga",
+  "type": "ARTIGO",
+  "title": "Bladder Trigone as a Sensory Hub: A Narrative Review",
+  "authors": "Takuya Sadahira; Yuki Maruyama; Yosuke Mitsui; Takanori Sekito; Tomofumi Watanabe; Masami Watanabe",
+  "publisher": "Cureus",
+  "year": 2025,
+  "doi": "10.7759/cureus.94951",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12627254/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 1, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12627254.pdf",
+   "sha256": "5a4de209184e705612dbbf4845be40decaa6cbfea740a6ce5e7d1a843bacad65",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "parotida-e-nervo-facial",
+  "type": "ARTIGO",
+  "title": "The stylomastoid artery as an anatomical landmark to the facial nerve during parotid surgery: a clinico-anatomic study",
+  "authors": "Tahwinder Upile; Waseem Jerjes; Seyed Ahmad Reza Nouraei; Sandeep U Singh; Panagiotis Kafas; Ann Sandison; Holger Sudhoff; Colin Hopper",
+  "publisher": "World Journal of Surgical Oncology, 7(1):71",
+  "year": 2009,
+  "doi": "10.1186/1477-7819-7-71",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2760553/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 2.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC2760553.pdf",
+   "sha256": "cfde9be52ad3d39f44078fd4ef980e6040ee753e27aab6cad1c418422fc03058",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "segmentos-do-figado",
+  "type": "ARTIGO",
+  "title": "Repeatability and reproducibility of deep-learning-based liver volume and Couinaud segment volume measurement tool",
+  "authors": "Amirkasra Mojtahed; Luis Núñez; John Connell; Alessandro Fichera; Rowan Nicholls; Angela Barone; Mariana Marieiro; Anthony Puddu; Zobair Arya; Carlos Ferreira; Ged Ridgway; Matt Kelly; Hildo J. Lamb; Felipe Caseiro-Alves; J. Michael Brady; Rajarshi Banerjee",
+  "publisher": "Abdominal Radiology, 47(1):143-151",
+  "year": 2021,
+  "doi": "10.1007/s00261-021-03262-x",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8776724/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 8. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8776724.pdf",
+   "sha256": "56a645f9732328430b8771ce69a994159fb8123b1525dcd092df313b8013b0bc",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "colica-renal",
+  "type": "ARTIGO",
+  "title": "Analysis of clinical and demographic characteristics of patients presenting with renal colic in the emergency department",
+  "authors": "Mustafa Serinken; Ozgur Karcioglu; Ibrahim Turkcuer; Halis Ozkan; Mustafa Keysan; Aytaç Bukiran",
+  "publisher": "BMC Research Notes, 1(1):79",
+  "year": 2008,
+  "doi": "10.1186/1756-0500-1-79",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2556689/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 2.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC2556689.pdf",
+   "sha256": "13fcbe4a3e91b1bc0248b27886b1f9e9f797a0af6ffebc284ee09c43fe4fb127",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "cirurgia-dos-segmentos-do-figado",
+  "type": "ARTIGO",
+  "title": "Laparoscopic versus open resections in the posterosuperior liver segments within an enhanced recovery programme (ORANGE Segments): study protocol for a multicentre randomised controlled trial",
+  "authors": "Christoph Kuemmerli; Robert S. Fichtinger; Alma Moekotte; Luca A. Aldrighetti; Somaiah Aroori; Marc G. H. Besselink; Mathieu D’Hondt; Rafael Díaz-Nieto; Bjørn Edwin; Mikhail Efanov; Giuseppe M. Ettorre; Krishna V. Menon; Aali J. Sheen; Zahir Soonawalla; Robert Sutcliffe; Roberto I. Troisi; Steven A. White; Lloyd Brandts; Gerard J. P. van Breukelen; Jasper Sijberden; Siân A. Pugh; Zina Eminton; John N. Primrose; Ronald van Dam; Mohammed Abu Hilal; ",
+  "publisher": "Trials, 23(1):206",
+  "year": 2022,
+  "doi": "10.1186/s13063-022-06112-3",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8908665/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8908665.pdf",
+   "sha256": "efafaf6cc91b56fb34e170cf238bb53f4cac4ee61ecc0d998ae49c2db92f4768",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "modelo-dos-segmentos-do-figado",
+  "type": "ARTIGO",
+  "title": "Human liver segments: role of cryptic liver lobes and vascular physiology in the development of liver veins and left-right asymmetry",
+  "authors": "Jill P. J. M. Hikspoors; Mathijs M. J. P. Peeters; Nutmethee Kruepunga; Hayelom K. Mekonen; Greet M. C. Mommen; S. Eleonore Köhler; Wouter H. Lamers",
+  "publisher": "Scientific Reports, 7(1):17109",
+  "year": 2017,
+  "doi": "10.1038/s41598-017-16840-1",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5719430/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 12. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5719430.pdf",
+   "sha256": "4510ad7da04ee1fe9b08492b4d8b719dedf5d1663cd85eec52e237e8209311d6",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
  }
 ]

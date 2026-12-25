@@ -3,6 +3,10 @@
   "date": "2026-12-25",
   "sha256": "6dac8fa8cb8f750f4b599d86ae3310e979d89df5e5bbd680234f1270a64bbcea"
  },
+ "digestorio-e-urinario.json": {
+  "date": "2026-12-25",
+  "sha256": "b8492a748ec0d5dfa623e14d46156f876f9c1c306a708adb692669011a7845e5"
+ },
  "giros-e-sulcos.json": {
   "date": "2026-12-25",
   "sha256": "79556fb6d23c8aa0812b1489e9a701c2610feb62661938cf439e073be4d01a3d"
