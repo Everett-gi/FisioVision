@@ -1,5 +1,5 @@
 import { useMutation, useQuery } from '@tanstack/react-query'
-import { Bot, Box, ShieldCheck, TriangleAlert } from 'lucide-react'
+import { BookCheck, Box, ShieldCheck, TriangleAlert } from 'lucide-react'
 import {
   api,
   type CitedText,
@@ -80,12 +80,12 @@ export function ReviewSealView({ review, number }: { review: ReviewSeal; number:
   return (
     <details className={css.seal}>
       <summary>
-        {ai ? <Bot size={18} aria-hidden="true" /> : <ShieldCheck size={18} aria-hidden="true" />}
+        {ai ? <BookCheck size={18} aria-hidden="true" /> : <ShieldCheck size={18} aria-hidden="true" />}
         <span>{sealLine(review.method, day, number)}</span>
       </summary>
       <p>
         {ai
-          ? 'A inteligência artificial comparou cada afirmação com estas páginas. Ela pode errar: na dúvida, abra a fonte.'
+          ? `A inteligência artificial comparou cada afirmação com estas páginas em ${day}, versão ${number}. Ela pode errar: na dúvida, abra a fonte.`
           : 'O responsável pelo app abriu e conferiu estas páginas antes de publicar:'}
       </p>
       <ul>

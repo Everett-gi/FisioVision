@@ -18,10 +18,10 @@ describe('palavras da prática clínica', () => {
     expect(size(1, 2)).toBe('1 etapa, 2 decisões')
   })
 
-  it('o selo diz quando foi a IA que conferiu, e que nenhum profissional revisou', () => {
-    const ai = sealLine('IA', '25 de dezembro de 2026', 1)
-    expect(ai).toContain('por inteligência artificial')
-    expect(ai).toContain('Nenhum profissional de saúde revisou')
+  it('o selo usa a frase do dono, e a conferência de uma pessoa leva a data', () => {
+    expect(sealLine('IA', '25 de dezembro de 2026', 1)).toBe(
+      'Conferido com base nas fontes presentes no acervo.',
+    )
     expect(sealLine('PESSOA', '25 de dezembro de 2026', 2)).toBe(
       'Conferido com as fontes em 25 de dezembro de 2026, versão 2.',
     )

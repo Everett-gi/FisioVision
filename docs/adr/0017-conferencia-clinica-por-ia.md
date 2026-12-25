@@ -1,6 +1,6 @@
 # ADR-0017: Conferência clínica feita por IA, dita no selo
 
-25/12/2026 · aceita. Muda os itens 2 e 12 da [ADR-0012](0012-casos-e-protocolos.md).
+25/12/2026 · aceita. Muda os itens 2 e 12 da [ADR-0012](0012-casos-e-protocolos.md). A [ADR-0020](0020-frase-do-selo.md) troca a frase do item 2.
 
 ## Contexto
 
