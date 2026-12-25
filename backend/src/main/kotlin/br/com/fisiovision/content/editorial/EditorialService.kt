@@ -92,7 +92,7 @@ class EditorialService(
         val version = open(itemId, VersionState.RASCUNHO, "Só rascunho pode ser editado. Retire da revisão antes.")
         val clean = clean(store.typeOf(itemId), draft)
         val untouched = clean.fields == store.fields(version)
-        store.replaceDraft(itemId, version.number, clean, version.aiCheckedOn.takeIf { untouched })
+        store.replaceDraft(itemId, version.number, clean, actorId, version.aiCheckedOn.takeIf { untouched })
         audit.record(AuditAction.CONTEUDO_EDITADO, actorId, itemId)
         return store.item(itemId)!!
     }
