@@ -325,7 +325,8 @@ Os itens da FMA são o número de cada termo na base; estão em cada campo da fi
 
 | Página | Fichas |
 | --- | --- |
-| 4 | Região sacral (na fisioterapia); Região calcânea (na fisioterapia) |
+| 4 | Região calcânea (na fisioterapia) |
+| 7 | Região sacral (na fisioterapia) |
 
 ### Normal width of the linea alba, prevalence, and risk factors for diastasis recti abdominis in adults, a cross-sectional study
 
