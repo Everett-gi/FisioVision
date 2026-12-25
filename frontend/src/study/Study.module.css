@@ -336,13 +336,6 @@
   text-align: center;
 }
 
-/* Atalho de teclado só faz sentido com teclado físico. */
-@media (pointer: coarse) {
-  .key {
-    display: none;
-  }
-}
-
 .secondaryButton {
   composes: secondary from "../ui/forms.module.css";
 }

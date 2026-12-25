@@ -16,7 +16,7 @@ import type { AttachmentKind } from '../attachments'
 import { useLab } from '../store'
 import { systemName, systemOf } from '../systems'
 import { Anatomy } from './Anatomy'
-import { layOut, type Mark } from './marks'
+import { layOut, type Mark, type Rect } from './marks'
 import { offsetOf, type Piece, readyToTouch } from './piece'
 import { Rig, type RigHandle } from './Rig'
 import css from './Stage.module.css'
@@ -39,6 +39,8 @@ interface StageProps {
   fine: boolean
   dark: boolean
   onMark: (mark: Mark) => void
+  /** O primeiro quadro já está na tela. */
+  onDrawn: () => void
   compass: React.RefObject<HTMLElement | null>
   ref: React.Ref<StageHandle>
 }
@@ -130,20 +132,50 @@ interface TrackerProps {
   marks: Mark[]
   layer: React.RefObject<HTMLDivElement | null>
   compass: React.RefObject<HTMLElement | null>
+  onDrawn: () => void
+}
+
+/** Botões e avisos por cima do palco. Quem os marca é a página do laboratório. */
+const overStage = (layer: HTMLElement | null) => [
+  ...(layer?.closest('section')?.querySelectorAll('[data-over-stage]') ?? []),
+]
+
+function coveredIn(layer: HTMLElement): Rect[] {
+  const stage = layer.getBoundingClientRect()
+  return overStage(layer)
+    .map((element) => element.getBoundingClientRect())
+    .filter((box) => box.width > 0)
+    .map((box) => [
+      box.left - stage.left,
+      box.top - stage.top,
+      box.right - stage.left,
+      box.bottom - stage.top,
+    ])
 }
 
 /** Leva pontos do corpo para a tela a cada quadro: nomes dos acidentes e bússola. Mexe direto no DOM, sem React. */
-function Tracker({ loaded, marks, layer, compass }: TrackerProps) {
+function Tracker({ loaded, marks, layer, compass, onDrawn }: TrackerProps) {
   const { camera, size, invalidate } = useThree()
   const { selected, side, explode, landmark } = useLab()
   const chosen = useMemo(
     () => loaded.flatMap((m) => m.pieces).filter((p) => p.concept?.id === selected),
     [loaded, selected],
   )
-  // biome-ignore lint/correctness/useExhaustiveDependencies: trocar os nomes ou o escolhido pede quadro novo
-  useEffect(() => invalidate(), [invalidate, marks, landmark])
+  // Sem lista: os nomes, o escolhido ou os botões por cima do palco podem ter mudado, e o quadro acerta os lugares.
+  useEffect(() => {
+    invalidate()
+    const watch = new ResizeObserver(() => invalidate())
+    for (const element of overStage(layer.current)) watch.observe(element)
+    return () => watch.disconnect()
+  })
+  const drawn = useRef(false)
 
   useFrame(() => {
+    if (!drawn.current) {
+      drawn.current = true
+      // Isto roda antes de desenhar. No quadro seguinte, o primeiro já está pronto.
+      requestAnimationFrame(onDrawn)
+    }
     const eye = camera.getWorldDirection(new Vector3()).negate()
     for (const [name, axis] of COMPASS) {
       const label = compass.current?.querySelector<HTMLElement>(`[data-axis="${name}"]`)
@@ -186,7 +218,7 @@ function Tracker({ loaded, marks, layer, compass }: TrackerProps) {
     })
     const visible = points.filter((p) => p.shown || p.first)
     const middle = visible.reduce((sum, p) => sum + p.x, 0) / (visible.length || 1)
-    const placed = layOut(visible, middle, size.width)
+    const placed = visible.length ? layOut(visible, middle, size, coveredIn(layer.current)) : []
     let next = 0
     points.forEach((point, i) => {
       const element = layer.current?.children[i] as HTMLElement | undefined
@@ -195,6 +227,7 @@ function Tracker({ loaded, marks, layer, compass }: TrackerProps) {
       element.hidden = !spot
       if (!spot) return
       element.style.transform = `translate(${spot.x.toFixed(1)}px, ${spot.y.toFixed(1)}px)`
+      element.style.setProperty('--shift', `${spot.shift}px`)
       element.dataset.left = String(spot.left)
       element.dataset.named = String(spot.named)
     })
@@ -243,6 +276,7 @@ export default function Stage({
   fine,
   dark,
   onMark,
+  onDrawn,
   compass,
   ref,
 }: StageProps) {
@@ -286,7 +320,7 @@ export default function Stage({
         <Paper dark={dark} />
         <Lights detailed={detailed} />
         <Anatomy loaded={loaded} detailed={detailed} kinds={kinds} patches={patches} onHover={onHover} />
-        <Tracker loaded={loaded} marks={marks} layer={layer} compass={compass} />
+        <Tracker loaded={loaded} marks={marks} layer={layer} compass={compass} onDrawn={onDrawn} />
         <Photographer ref={camera} />
         <Rig ref={rig} loaded={loaded} />
         {detailed && !plain && (

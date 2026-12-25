@@ -148,7 +148,9 @@ function Drawing(props: {
           <Plus size={18} aria-hidden="true" />
         </button>
         <span className={formCss.hint}>
-          Clique num nó para recolher ou abrir o ramo. Para ler com o teclado, use a Lista.
+          Toque num nó para recolher ou abrir o ramo.{' '}
+          <span className="com-mouse">Para ler com o teclado, use a Lista.</span>
+          <span className="com-dedo">Se o desenho ficar pequeno, use a Lista.</span>
         </span>
       </div>
       <section

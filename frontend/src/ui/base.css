@@ -16,6 +16,13 @@ html {
   }
 }
 
+/* Deitado, o menu sobe para o cabeçalho (Shell.module.css), que fica preso no alto. */
+@media (orientation: landscape) and (max-height: 34rem) and (max-width: 59.99rem) {
+  html {
+    scroll-padding-block: 4rem env(safe-area-inset-bottom);
+  }
+}
+
 body {
   margin: 0;
   background: var(--ground);
@@ -124,6 +131,21 @@ em {
   overflow: hidden;
   clip-path: inset(50%);
   white-space: nowrap;
+}
+
+/* Instrução que só serve para um jeito de usar a tela. Quem tem mouse e toque segue o principal do aparelho. */
+.com-dedo.com-dedo {
+  display: none;
+}
+
+@media (pointer: coarse) {
+  .com-dedo.com-dedo {
+    display: revert;
+  }
+
+  .com-mouse.com-mouse {
+    display: none;
+  }
 }
 
 /* O gesto da marca: a fita estica a partir da ponta presa. */

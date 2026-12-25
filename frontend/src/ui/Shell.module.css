@@ -299,3 +299,60 @@
     padding: 0;
   }
 }
+
+/*
+ * Celular deitado: cabeçalho e barra de baixo comiam um terço da altura. O menu sobe para o cabeçalho, só com
+ * os nomes, e o conteúdo fica com o resto.
+ */
+@media (orientation: landscape) and (max-height: 34rem) and (max-width: 59.99rem) {
+  /* O que gruda no alto da página fica embaixo do cabeçalho. */
+  .shell {
+    --stuck: 3rem;
+  }
+
+  .rail {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 5;
+    gap: var(--space-1);
+    padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
+  }
+
+  .brand {
+    min-block-size: 3rem;
+    padding-inline: var(--space-3);
+  }
+
+  .brand > span {
+    display: none;
+  }
+
+  .nav {
+    position: static;
+    grid-auto-columns: auto;
+    padding: 0;
+  }
+
+  .place {
+    min-block-size: var(--tap);
+    padding-inline: var(--space-3);
+  }
+
+  .place > svg {
+    display: none;
+  }
+
+  .main {
+    padding-block-end: var(--space-5);
+    padding-inline: max(var(--space-4), env(safe-area-inset-left))
+      max(var(--space-4), env(safe-area-inset-right));
+  }
+
+  .shell[data-atlas="true"] .nav {
+    border: 0;
+  }
+
+  .shell[data-atlas="true"] .main {
+    padding: 0 env(safe-area-inset-right) 0 env(safe-area-inset-left);
+  }
+}

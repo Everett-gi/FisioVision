@@ -99,6 +99,9 @@ function Lab({ catalog }: { catalog: Catalog }) {
   const [supported] = useState(hasWebGL)
   // Há navegador que diz ter WebGL e falha na hora de desenhar. Às vezes a segunda tentativa abre.
   const [broken, setBroken] = useState(false)
+  /** Montar o corpo na placa de vídeo leva segundos no celular: até lá o palco está vazio, e o aviso continua. */
+  const [drawn, setDrawn] = useState(false)
+  const onDrawn = useCallback(() => setDrawn(true), [])
   const [searching, setSearching] = useState(false)
   const [sheet, setSheet] = useState<'ferramentas' | 'indice'>()
 
@@ -136,6 +139,9 @@ function Lab({ catalog }: { catalog: Catalog }) {
   const { loaded, loading, failed, retry } = useModels(wanted, light, owners, supported && ready)
   const missing = wanted.some((model) => !model.available)
   const live = supported && !broken && loaded.length > 0
+  useEffect(() => {
+    if (!live) setDrawn(false)
+  }, [live])
 
   const attached = useMemo(
     () => catalog.attachments.filter((a) => a.muscleId === selected?.id || a.boneId === selected?.id),
@@ -236,6 +242,7 @@ function Lab({ catalog }: { catalog: Catalog }) {
               fine={prefs.quality === 'alta'}
               dark={theme.dark}
               onMark={onMark}
+              onDrawn={onDrawn}
               compass={compass}
             />
           </StageBoundary>
@@ -243,7 +250,7 @@ function Lab({ catalog }: { catalog: Catalog }) {
           <StaticStage />
         )}
 
-        <div ref={compass} className={css.compass} aria-hidden="true" hidden={!live}>
+        <div ref={compass} className={css.compass} aria-hidden="true" hidden={!live} data-over-stage>
           <div className={css.ring}>
             {['Sup', 'Inf', 'D', 'E', 'Ant', 'Post'].map((axis) => (
               <span key={axis} data-axis={axis}>
@@ -256,7 +263,7 @@ function Lab({ catalog }: { catalog: Catalog }) {
           </p>
         </div>
 
-        <div className={css.corner}>
+        <div className={css.corner} data-over-stage>
           {searching ? (
             <SearchBox concepts={catalog.concepts} onClose={() => setSearching(false)} />
           ) : (
@@ -288,7 +295,7 @@ function Lab({ catalog }: { catalog: Catalog }) {
         </div>
 
         {live && (
-          <div className={css.camera} role="toolbar" aria-label="Câmera">
+          <div className={css.camera} role="toolbar" aria-label="Câmera" data-over-stage>
             <IconButton label="Girar para a esquerda" hint="←" onClick={() => stage.current?.turn(-45)}>
               <RotateCcw size={18} aria-hidden="true" />
             </IconButton>
@@ -307,9 +314,9 @@ function Lab({ catalog }: { catalog: Catalog }) {
           </div>
         )}
 
-        {(loading.length > 0 || problem) && (
-          <div className={css.message} role="status">
-            {problem ?? `Carregando: ${loading.join(', ')}…`}
+        {(loading.length > 0 || problem || (live && !drawn)) && (
+          <div className={css.message} role="status" data-over-stage>
+            {problem ?? (loading.length > 0 ? `Carregando: ${loading.join(', ')}…` : 'Abrindo o 3D…')}
             {(failed || broken) && supported && !missing && (
               <button type="button" onClick={failed ? retry : () => setBroken(false)}>
                 Tentar de novo
@@ -318,14 +325,14 @@ function Lab({ catalog }: { catalog: Catalog }) {
           </div>
         )}
         {lab.areas.length > 0 && (
-          <p className={css.region}>
-            Região: <strong>{lab.areas.map(areaName).join(', ')}</strong>
-            <button type="button" onClick={() => lab.setAreas([])}>
-              <X size={15} aria-hidden="true" /> Corpo inteiro
+          <p className={css.region} data-over-stage>
+            <span>Região:</span> <strong>{lab.areas.map(areaName).join(', ')}</strong>
+            <button type="button" onClick={() => lab.setAreas([])} title="Corpo inteiro">
+              <X size={15} aria-hidden="true" /> <span>Corpo inteiro</span>
             </button>
           </p>
         )}
-        <p className={css.credits}>
+        <p className={css.credits} data-over-stage>
           <span>Lado direito do corpo à esquerda da tela.</span> <Credits />
         </p>
 
@@ -506,7 +513,12 @@ function HowTo() {
     <section className={panel.howTo} aria-label="Como usar">
       <p>Como usar</p>
       <h2>Toque numa estrutura</h2>
-      <p>A ficha aparece aqui. Passe o mouse sobre o modelo para ver os nomes, ou use a busca no alto.</p>
+      <p>
+        A ficha aparece aqui.{' '}
+        <span className="com-mouse">Passe o mouse sobre o modelo para ver os nomes.</span>
+        <span className="com-dedo">Arraste para girar e use dois dedos para aproximar.</span> A busca fica no
+        alto.
+      </p>
       <p>
         Use as <strong>camadas</strong> para trocar rápido o que aparece, ou escolha uma{' '}
         <strong>região</strong> para estudar uma parte do corpo.
