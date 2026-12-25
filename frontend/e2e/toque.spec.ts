@@ -48,8 +48,12 @@ test('toda tela de estudo cabe na largura, e o menu não cobre o último botão'
 })
 
 test('entrada: os nomes das regiões não se cobrem e cabem na prancha', async ({ page, viewport }) => {
-  const sizes = [viewport, { width: 360, height: 640 }, { width: 640, height: 360 }].filter((s) => s !== null)
-  for (const size of sizes) {
+  const others = [
+    { width: 360, height: 640 },
+    { width: 640, height: 360 },
+    { width: 1024, height: 768 },
+  ]
+  for (const size of [...(viewport ? [viewport] : []), ...others]) {
     await page.setViewportSize(size)
     await page.goto('/')
     const plate = page.getByRole('region', { name: 'Regiões do corpo' })
@@ -66,7 +70,14 @@ test('entrada: os nomes das regiões não se cobrem e cabem na prancha', async (
             Math.min(p.bottom, q.bottom) - Math.max(p.top, q.top) > 1,
         ),
       )
-      return [...out, ...over].map(({ a }) => a.textContent)
+      // A contagem é uma linha só. Onde não cabe, ela some (celular pequeno).
+      const broken = boxes.filter(({ a }) => {
+        const count = a.querySelector('span')
+        return count
+          ? count.offsetHeight > 1.6 * Number.parseFloat(getComputedStyle(count).lineHeight)
+          : false
+      })
+      return [...out, ...over, ...broken].map(({ a }) => a.textContent)
     })
     expect(wrong, `${size.width}x${size.height}`).toEqual([])
   }
