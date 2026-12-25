@@ -7367,5 +7367,43 @@
    "pages": 13,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "nervos-do-bucinador",
+  "type": "ARTIGO",
+  "title": "Anatomy and Histology of Sensorimotor Connections Between the Facial and Trigeminal Nerve in the Buccinator Muscle",
+  "authors": "Ahneesh J. Mohanty; Joep A. F. van Rooij; Renée M. L. Miseré; Arno Lataster; Shai M. Rozen; René R. W. J. van der Hulst; Stefania M. H. Tuinder",
+  "publisher": "Head & Neck, 47(3):928-935",
+  "year": 2024,
+  "doi": "10.1002/hed.27990",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11816563/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11816563.pdf",
+   "sha256": "81d7bc4351f2db3ea9c57fa5d3f48803a5910ca81538018a1004edee6a8086fa",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ventre-posterior-do-digastrico",
+  "type": "ARTIGO",
+  "title": "Anatomy-Based Botulinum Toxin Injection of the Posterior Belly of Digastric Muscle",
+  "authors": "Hyun Jin Park; You-Jin Choi",
+  "publisher": "Toxins, 18(7):302",
+  "year": 2026,
+  "doi": "10.3390/toxins18070302",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13417076/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13417076.pdf",
+   "sha256": "56d431715da071aadeb6ede7ce3771d7a3339e78a3cd66158e3c0152c52c9303",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
  }
 ]

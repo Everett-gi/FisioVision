@@ -2272,7 +2272,7 @@
   "cards": false,
   "fields": {
    "passa": {
-    "text": "Termina na veia braquiocefálica esquerda.",
+    "text": "Termina na veia braquiocefálica esquerda. No laboratório, a peça com este nome mostra quase todas as intercostais deste lado.",
     "refs": [
      {
       "source": "fma",
@@ -2318,7 +2318,7 @@
   "cards": false,
   "fields": {
    "passa": {
-    "text": "Termina na veia ázigo.",
+    "text": "Termina na veia ázigo. No laboratório, a peça com este nome mostra quase todas as intercostais deste lado.",
     "refs": [
      {
       "source": "fma",

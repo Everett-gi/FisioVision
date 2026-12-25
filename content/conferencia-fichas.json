@@ -1,7 +1,7 @@
 {
  "coracao-e-vasos-do-torax.json": {
   "date": "2026-12-25",
-  "sha256": "6dac8fa8cb8f750f4b599d86ae3310e979d89df5e5bbd680234f1270a64bbcea"
+  "sha256": "053e8cb6eeecc1a4200c8cc76c48dd843726b48013bc627bf5a437f653229fc0"
  },
  "digestorio-e-urinario.json": {
   "date": "2026-12-25",
@@ -41,7 +41,7 @@
  },
  "musculos-que-faltavam.json": {
   "date": "2026-12-25",
-  "sha256": "906f7794293469a496de4b2be77c1f70f514df7c67f5dadcbf99d6a117b068ed"
+  "sha256": "ccb14a69c7eec22c0a9f308d7b89b7d14ecaa22749e521fc737e5c5ab5f7b2c9"
  },
  "nervos-do-braco.json": {
   "date": "2026-12-25",
@@ -49,7 +49,7 @@
  },
  "nervos-do-tronco-e-da-perna.json": {
   "date": "2026-12-25",
-  "sha256": "dd7ac96ab1c99dffdcb159a32b3850e422ffa230cc3d1932550f2262142d2c76"
+  "sha256": "95ec662a0acabbb1f1d908687b6d2e86f13af691d928487da2e74d32fa3f9660"
  },
  "nucleos-cerebelo-tronco-olho-e-orelha.json": {
   "date": "2026-12-25",

@@ -3659,6 +3659,23 @@
      }
     ]
    },
+   "inervacao": {
+    "text": "Nervo milo-hióideo, ramo do nervo mandibular.",
+    "refs": [
+     {
+      "source": "nervo-trigemeo",
+      "page": 4
+     },
+     {
+      "source": "ventre-posterior-do-digastrico",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 53247
+     }
+    ]
+   },
    "observacao": {
     "text": "Ajuda a engolir. O exercício de deitar e levantar só a cabeça (Shaker) e o de apertar o queixo contra uma resistência trabalham este grupo.",
     "refs": [
@@ -3691,6 +3708,19 @@
      {
       "source": "openstax-anatomia-2e",
       "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo facial.",
+    "refs": [
+     {
+      "source": "ventre-posterior-do-digastrico",
+      "page": 1
+     },
+     {
+      "source": "ventre-posterior-do-digastrico",
+      "page": 3
      }
     ]
    }
@@ -5030,6 +5060,19 @@
       "page": 10
      }
     ]
+   },
+   "inervacao": {
+    "text": "Nervo facial.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "nervos-do-bucinador",
+      "page": 1
+     }
+    ]
    }
   }
  },
@@ -5240,6 +5283,15 @@
      {
       "source": "openstax-anatomia-2e",
       "page": 11
+     }
+    ]
+   },
+   "inervacao": {
+    "text": "Nervo facial. É o único músculo da mastigação que é dele.",
+    "refs": [
+     {
+      "source": "nervos-do-bucinador",
+      "page": 2
      }
     ]
    },
