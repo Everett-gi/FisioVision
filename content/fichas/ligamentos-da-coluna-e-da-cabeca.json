@@ -1,0 +1,3209 @@
+[
+ {
+  "conceptId": "joints--intervertebral-disc-c2-c3",
+  "type": "ARTICULACAO",
+  "group": "Discos do pescoço",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra C2 e corpo da C3.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7154
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-c3-c4",
+  "type": "ARTICULACAO",
+  "group": "Discos do pescoço",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra C3 e corpo da C4.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13896
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7155
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-c4-c5",
+  "type": "ARTICULACAO",
+  "group": "Discos do pescoço",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra C4 e corpo da C5.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13897
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7156
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-c5-c6",
+  "type": "ARTICULACAO",
+  "group": "Discos do pescoço",
+  "fields": {
+   "pratica": {
+    "text": "Hérnia aqui dá dor no pescoço, no ombro e no braço. Mobilização do pescoço com exercício pode aliviar, mas a prova ainda é fraca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "terapia-manual-na-radiculopatia-cervical",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra C5 e corpo da C6.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13898
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7157
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-c6-c7",
+  "type": "ARTICULACAO",
+  "group": "Discos do pescoço",
+  "fields": {
+   "pratica": {
+    "text": "Hérnia aqui dá dor no pescoço, no ombro e no braço. Mobilização do pescoço com exercício pode aliviar, mas a prova ainda é fraca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "terapia-manual-na-radiculopatia-cervical",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra C6 e corpo da C7.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13899
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7158
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-c7-t1",
+  "type": "ARTICULACAO",
+  "group": "Discos do pescoço",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra C7 e corpo da T1.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13900
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7159
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-t1-t2",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Hérnia no tórax é rara, mas pode apertar a medula. Fraqueza nas pernas, andar instável ou mudança na urina pedem avaliação do médico.",
+    "refs": [
+     {
+      "source": "hernia-toracica",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra T1 e corpo da T2.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 10458
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7165
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-t2-t3",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Hérnia no tórax é rara, mas pode apertar a medula. Fraqueza nas pernas, andar instável ou mudança na urina pedem avaliação do médico.",
+    "refs": [
+     {
+      "source": "hernia-toracica",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra T2 e corpo da T3.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13495
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7166
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-t3-t4",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Hérnia no tórax é rara, mas pode apertar a medula. Fraqueza nas pernas, andar instável ou mudança na urina pedem avaliação do médico.",
+    "refs": [
+     {
+      "source": "hernia-toracica",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra T3 e corpo da T4.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13500
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7167
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-t4-t5",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Hérnia no tórax é rara, mas pode apertar a medula. Fraqueza nas pernas, andar instável ou mudança na urina pedem avaliação do médico.",
+    "refs": [
+     {
+      "source": "hernia-toracica",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra T4 e corpo da T5.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13501
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7168
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-t5-t6",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Hérnia no tórax é rara, mas pode apertar a medula. Fraqueza nas pernas, andar instável ou mudança na urina pedem avaliação do médico.",
+    "refs": [
+     {
+      "source": "hernia-toracica",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra T5 e corpo da T6.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13502
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7169
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-t6-t7",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Hérnia no tórax é rara, mas pode apertar a medula. Fraqueza nas pernas, andar instável ou mudança na urina pedem avaliação do médico.",
+    "refs": [
+     {
+      "source": "hernia-toracica",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra T6 e corpo da T7.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13503
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7170
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-t7-t8",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Hérnia no tórax é rara, mas pode apertar a medula. Fraqueza nas pernas, andar instável ou mudança na urina pedem avaliação do médico.",
+    "refs": [
+     {
+      "source": "hernia-toracica",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra T7 e corpo da T8.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13504
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7171
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-t8-t9",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Hérnia no tórax é rara, mas pode apertar a medula. Fraqueza nas pernas, andar instável ou mudança na urina pedem avaliação do médico.",
+    "refs": [
+     {
+      "source": "hernia-toracica",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra T8 e corpo da T9.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13505
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7172
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-t9-t10",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Hérnia no tórax é rara, mas pode apertar a medula. Fraqueza nas pernas, andar instável ou mudança na urina pedem avaliação do médico.",
+    "refs": [
+     {
+      "source": "hernia-toracica",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra T9 e corpo da T10.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13506
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7173
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-t10-t11",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Hérnia no tórax é rara, mas pode apertar a medula. Fraqueza nas pernas, andar instável ou mudança na urina pedem avaliação do médico.",
+    "refs": [
+     {
+      "source": "hernia-toracica",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra T10 e corpo da T11.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13507
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7174
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-t11-t12",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Hérnia no tórax é rara, mas pode apertar a medula. Fraqueza nas pernas, andar instável ou mudança na urina pedem avaliação do médico.",
+    "refs": [
+     {
+      "source": "hernia-toracica",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra T11 e corpo da T12.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13508
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7175
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-t12-l1",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Hérnia no tórax é rara, mas pode apertar a medula. Fraqueza nas pernas, andar instável ou mudança na urina pedem avaliação do médico.",
+    "refs": [
+     {
+      "source": "hernia-toracica",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra T12 e corpo da L1.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13509
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7176
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-l1-l2",
+  "type": "ARTICULACAO",
+  "group": "Discos da lombar",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Hérnia aqui é menos comum que em L4-L5 e L5-S1. Exercício ajuda na dor e na função.",
+    "refs": [
+     {
+      "source": "hernia-lombar-sem-cirurgia",
+      "page": 2
+     },
+     {
+      "source": "exercicio-na-hernia-lombar",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso. Na lombar o disco é mais grosso, porque leva mais peso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra L1 e corpo da L2.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 16033
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7160
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-l2-l3",
+  "type": "ARTICULACAO",
+  "group": "Discos da lombar",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Hérnia aqui é menos comum que em L4-L5 e L5-S1. Exercício ajuda na dor e na função.",
+    "refs": [
+     {
+      "source": "hernia-lombar-sem-cirurgia",
+      "page": 2
+     },
+     {
+      "source": "exercicio-na-hernia-lombar",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso. Na lombar o disco é mais grosso, porque leva mais peso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra L2 e corpo da L3.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 16034
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7161
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-l3-l4",
+  "type": "ARTICULACAO",
+  "group": "Discos da lombar",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Hérnia aqui é menos comum que em L4-L5 e L5-S1. Exercício ajuda na dor e na função.",
+    "refs": [
+     {
+      "source": "hernia-lombar-sem-cirurgia",
+      "page": 2
+     },
+     {
+      "source": "exercicio-na-hernia-lombar",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso. Na lombar o disco é mais grosso, porque leva mais peso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra L3 e corpo da L4.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 16035
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7162
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-l4-l5",
+  "type": "ARTICULACAO",
+  "group": "Discos da lombar",
+  "fields": {
+   "pratica": {
+    "text": "É um dos dois discos que mais têm hérnia. Ela pode dar ciática. Exercício ajuda na dor e na função, e algumas hérnias diminuem sem cirurgia.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "exercicio-na-hernia-lombar",
+      "page": 1
+     },
+     {
+      "source": "reabsorcao-da-hernia-lombar",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso. Na lombar o disco é mais grosso, porque leva mais peso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra L4 e corpo da L5.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 16036
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7163
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-disc-l5-s1",
+  "type": "ARTICULACAO",
+  "group": "Discos da lombar",
+  "fields": {
+   "pratica": {
+    "text": "É um dos dois discos que mais têm hérnia. Ela pode dar ciática. Exercício ajuda na dor e na função, e algumas hérnias diminuem sem cirurgia.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "exercicio-na-hernia-lombar",
+      "page": 1
+     },
+     {
+      "source": "reabsorcao-da-hernia-lombar",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel fibroso por fora e centro gelatinoso. Na lombar o disco é mais grosso, porque leva mais peso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Corpo da vértebra L5 e sacro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 16037
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7164
+     }
+    ]
+   },
+   "limita": {
+    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-c2-c3",
+  "type": "ARTICULACAO",
+  "group": "Discos do pescoço",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre C2 e C3.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7178
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-c3-c4",
+  "type": "ARTICULACAO",
+  "group": "Discos do pescoço",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre C3 e C4.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24927
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7179
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-c4-c5",
+  "type": "ARTICULACAO",
+  "group": "Discos do pescoço",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre C4 e C5.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24928
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7180
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-c5-c6",
+  "type": "ARTICULACAO",
+  "group": "Discos do pescoço",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Dobrar para a frente com carga pode empurrar o núcleo para trás, pelo anel enfraquecido. É a hérnia de disco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre C5 e C6.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24929
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7181
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-c6-c7",
+  "type": "ARTICULACAO",
+  "group": "Discos do pescoço",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Dobrar para a frente com carga pode empurrar o núcleo para trás, pelo anel enfraquecido. É a hérnia de disco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre C6 e C7.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24930
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7182
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-c7-t1",
+  "type": "ARTICULACAO",
+  "group": "Discos do pescoço",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre C7 e T1.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 24931
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7183
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-t1-t2",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre T1 e T2.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10459
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7189
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-t2-t3",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre T2 e T3.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13497
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7190
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-t3-t4",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre T3 e T4.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13510
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7191
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-t4-t5",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre T4 e T5.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13511
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7192
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-t5-t6",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre T5 e T6.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13512
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7193
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-t6-t7",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre T6 e T7.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13513
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7194
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-t7-t8",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre T7 e T8.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13514
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7195
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-t8-t9",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre T8 e T9.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13515
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7196
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-t9-t10",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre T9 e T10.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13516
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7197
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-t10-t11",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre T10 e T11.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13517
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7198
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-t11-t12",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre T11 e T12.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13518
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7199
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-t12-l1",
+  "type": "ARTICULACAO",
+  "group": "Discos do tórax",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre T12 e L1.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13519
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7200
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-l1-l2",
+  "type": "ARTICULACAO",
+  "group": "Discos da lombar",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre L1 e L2. Na lombar, um pouco mais para trás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16063
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7184
+     },
+     {
+      "source": "disco-lombar",
+      "page": 3
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-l2-l3",
+  "type": "ARTICULACAO",
+  "group": "Discos da lombar",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre L2 e L3. Na lombar, um pouco mais para trás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16064
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7185
+     },
+     {
+      "source": "disco-lombar",
+      "page": 3
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-l3-l4",
+  "type": "ARTICULACAO",
+  "group": "Discos da lombar",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Com a idade ele perde água. O disco fica mais fino e a coluna, menos flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre L3 e L4. Na lombar, um pouco mais para trás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16065
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7186
+     },
+     {
+      "source": "disco-lombar",
+      "page": 3
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-l4-l5",
+  "type": "ARTICULACAO",
+  "group": "Discos da lombar",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Dobrar para a frente com carga pode empurrar o núcleo para trás, pelo anel enfraquecido. É a hérnia de disco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre L4 e L5. Na lombar, um pouco mais para trás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16066
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7187
+     },
+     {
+      "source": "disco-lombar",
+      "page": 3
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nucleus-pulposus-l5-s1",
+  "type": "ARTICULACAO",
+  "group": "Discos da lombar",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Dobrar para a frente com carga pode empurrar o núcleo para trás, pelo anel enfraquecido. É a hérnia de disco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Centro gelatinoso do disco, com muita água.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica no meio do disco entre L5 e S1. Na lombar, um pouco mais para trás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16067
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7188
+     },
+     {
+      "source": "disco-lombar",
+      "page": 3
+     }
+    ]
+   },
+   "limita": {
+    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--anterior-longitudinal-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da coluna",
+  "fields": {
+   "pratica": {
+    "text": "No chicote (batida de carro), o pescoço vai muito para trás e pode esticar ou rasgar este ligamento.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "A frente dos corpos das vértebras, do crânio ao sacro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 31893
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "limita": {
+    "text": "Inclinação para trás.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--posterior-longitudinal-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da coluna",
+  "fields": {
+   "une": {
+    "text": "A parte de trás dos corpos das vértebras, dentro do canal, na frente da medula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 31894
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "limita": {
+    "text": "Ajuda a segurar a coluna quando ela dobra para a frente.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--ligamenta-flava",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da coluna",
+  "fields": {
+   "pratica": {
+    "text": "Com o desgaste do disco ele engrossa e pode estreitar o canal da lombar.",
+    "refs": [
+     {
+      "source": "ligamento-amarelo",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Ligamento amarelo, rico em fibras elásticas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "As lâminas das vértebras vizinhas, atrás da medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "gray-1910",
+      "page": 271
+     },
+     {
+      "source": "fma",
+      "page": 76816
+     }
+    ]
+   },
+   "limita": {
+    "text": "Estica quando a coluna dobra para a frente e depois volta, porque é elástico.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--supraspinous-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da coluna",
+  "fields": {
+   "une": {
+    "text": "As pontas dos processos espinhosos, da sétima cervical ao sacro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13425
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "limita": {
+    "text": "Inclinação para a frente.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--interspinous-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da coluna",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Processos espinhosos vizinhos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13424
+     },
+     {
+      "source": "gray-1910",
+      "page": 272
+     }
+    ]
+   },
+   "limita": {
+    "text": "Estica quando a coluna dobra para a frente.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "gray-1910",
+      "page": 273
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intertransverse-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da coluna",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Processos transversos vizinhos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13426
+     },
+     {
+      "source": "gray-1910",
+      "page": 272
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--nuchal-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da coluna",
+  "fields": {
+   "pratica": {
+    "text": "Incline a cabeça para a frente e palpe atrás do pescoço: ele salta e estica.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "tipo": {
+    "text": "É a continuação do ligamento supraespinal no pescoço.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13427
+     }
+    ]
+   },
+   "une": {
+    "text": "Processos espinhosos do pescoço e base do crânio, até a protuberância occipital externa.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13427
+     }
+    ]
+   },
+   "limita": {
+    "text": "Inclinação da cabeça e do pescoço para a frente.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intervertebral-symphysis-sacrum-coccyx",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da coluna",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Dor nesta região é a coccidínia. Piora ao ficar muito tempo sentado, ao se inclinar para trás sentado e ao levantar.",
+    "refs": [
+     {
+      "source": "coccidinia",
+      "page": 1
+     }
+    ]
+   },
+   "une": {
+    "text": "Sacro e cóccix.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 1688
+     },
+     {
+      "source": "gray-1910",
+      "page": 292
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intercornual-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da coluna",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Cornos do sacro e cornos do cóccix, atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21506
+     },
+     {
+      "source": "gray-1910",
+      "page": 293
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--radiate-ligament-of-head-of-rib",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos das costelas",
+  "fields": {
+   "pratica": {
+    "text": "Dor destas articulações costuma ser bem localizada. As duas primeiras podem dar dor no braço.",
+    "refs": [
+     {
+      "source": "ligamentos-costovertebrais",
+      "page": 9
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Parte grossa da frente da cápsula.",
+    "refs": [
+     {
+      "source": "ligamentos-costovertebrais",
+      "page": 2
+     }
+    ]
+   },
+   "une": {
+    "text": "Cabeça da costela e corpos das vértebras, na frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8961
+     },
+     {
+      "source": "ligamentos-costovertebrais",
+      "page": 2
+     },
+     {
+      "source": "ligamentos-costovertebrais",
+      "page": 6
+     }
+    ]
+   },
+   "limita": {
+    "text": "Segura a cabeça da costela na coluna e deixa a costela mexer na respiração.",
+    "refs": [
+     {
+      "source": "ligamentos-costovertebrais",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intra-articular-ligament-of-head-of-rib",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos das costelas",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Curto e deitado. Divide a articulação em duas partes, uma de cima e uma de baixo.",
+    "refs": [
+     {
+      "source": "ligamentos-costovertebrais",
+      "page": 2
+     }
+    ]
+   },
+   "une": {
+    "text": "Cabeça da costela e disco intervertebral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8962
+     },
+     {
+      "source": "ligamentos-costovertebrais",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--costotransverse-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos das costelas",
+  "fields": {
+   "une": {
+    "text": "Colo da costela e processo transverso da vértebra.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12163
+     },
+     {
+      "source": "ligamentos-costovertebrais",
+      "page": 6
+     }
+    ]
+   },
+   "limita": {
+    "text": "Segura a costela na vértebra e deixa a costela mexer na respiração.",
+    "refs": [
+     {
+      "source": "ligamentos-costovertebrais",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--external-intercostal-membrane",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos das costelas",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Continua o músculo intercostal externo onde ele falta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10475
+     },
+     {
+      "source": "gray-1910",
+      "page": 418
+     }
+    ]
+   },
+   "une": {
+    "text": "Costelas vizinhas, na frente, perto do esterno.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10475
+     },
+     {
+      "source": "gray-1910",
+      "page": 418
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--internal-intercostal-membrane",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos das costelas",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Continua o músculo intercostal interno onde ele falta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10476
+     },
+     {
+      "source": "gray-1910",
+      "page": 418
+     }
+    ]
+   },
+   "une": {
+    "text": "Costelas vizinhas, atrás, perto da coluna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10476
+     },
+     {
+      "source": "gray-1910",
+      "page": 418
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-capsule-of-temporomandibular-joint",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mandíbula e do crânio",
+  "fields": {
+   "pratica": {
+    "text": "Na dor da articulação da mandíbula, terapia manual e exercício diminuem a dor e aumentam a abertura da boca.",
+    "refs": [
+     {
+      "source": "fisioterapia-na-dtm",
+      "page": 1
+     }
+    ]
+   },
+   "une": {
+    "text": "Côndilo da mandíbula e osso temporal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 57050
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-disc-of-temporomandibular-joint",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mandíbula e do crânio",
+  "fields": {
+   "pratica": {
+    "text": "Estalo ao abrir a boca pode ser o disco voltando ao lugar. Sem dor nem travamento, em geral não precisa de tratamento.",
+    "refs": [
+     {
+      "source": "disco-da-atm",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica entre o côndilo da mandíbula e o osso temporal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 57059
+     }
+    ]
+   },
+   "limita": {
+    "text": "Suaviza o movimento. Ao abrir a boca, desliza para a frente junto com a mandíbula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--lateral-temporomandibular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mandíbula e do crânio",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Raiz do arco zigomático e colo da mandíbula, por fora.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 57071
+     },
+     {
+      "source": "gray-1910",
+      "page": 279
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--sphenomandibular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mandíbula e do crânio",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Espinha do esfenoide e língula da mandíbula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 57077
+     },
+     {
+      "source": "ligamento-esfenomandibular",
+      "page": 1
+     }
+    ]
+   },
+   "limita": {
+    "text": "Movimento exagerado da mandíbula.",
+    "refs": [
+     {
+      "source": "ligamento-esfenomandibular",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--stylomandibular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mandíbula e do crânio",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Parte mais grossa da fáscia da parótida.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 57083
+     }
+    ]
+   },
+   "une": {
+    "text": "Processo estiloide e ângulo da mandíbula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 57083
+     },
+     {
+      "source": "gray-1910",
+      "page": 280
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--stylohyoid-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mandíbula e do crânio",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Processo estiloide e corno menor do osso hioide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72308
+     },
+     {
+      "source": "cadeia-estilo-hioidea",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--pterygospinous-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mandíbula e do crânio",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Pode virar osso e formar uma ponte.",
+    "refs": [
+     {
+      "source": "barra-pterigoespinhosa",
+      "page": 1
+     }
+    ]
+   },
+   "une": {
+    "text": "Lâmina lateral do pterigoide e espinha do esfenoide.",
+    "refs": [
+     {
+      "source": "barra-pterigoespinhosa",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 72307
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--median-cricothyroid-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da laringe",
+  "fields": {
+   "pratica": {
+    "text": "É por aqui que o médico abre a via aérea numa emergência. Achar o ponto só com o dedo falha muito, mais ainda em mulheres.",
+    "refs": [
+     {
+      "source": "membrana-cricotireoidea",
+      "page": 1
+     }
+    ]
+   },
+   "une": {
+    "text": "Cartilagem cricoide e cartilagem tireoide, na frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 55237
+     },
+     {
+      "source": "gray-1910",
+      "page": 1168
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--median-thyrohyoid-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da laringe",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Parte grossa do meio da membrana tíreo-hióidea.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 55138
+     }
+    ]
+   },
+   "une": {
+    "text": "Osso hioide e incisura da cartilagem tireoide, no meio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 55138
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--lateral-thyrohyoid-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da laringe",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Cordão elástico que forma a borda de trás da membrana tíreo-hióidea.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 55139
+     }
+    ]
+   },
+   "une": {
+    "text": "Corno superior da cartilagem tireoide e ponta do corno maior do hioide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 55139
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--cricopharyngeal-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da laringe",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Cartilagem cricoide e faringe.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 55260
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--quadrangular-membrane",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da laringe",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Membrana fibroelástica. Segura por um tempo o avanço de um tumor.",
+    "refs": [
+     {
+      "source": "membranas-da-laringe",
+      "page": 6
+     }
+    ]
+   },
+   "une": {
+    "text": "Fica na parte de cima da laringe. A borda de baixo forma o ligamento vestibular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 55247
+     }
+    ]
+   }
+  }
+ }
+]

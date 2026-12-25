@@ -5524,5 +5524,309 @@
    "pages": 9,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "ligamentos-costovertebrais",
+  "type": "ARTIGO",
+  "title": "Ligaments of the Costovertebral Joints including Biomechanics, Innervations, and Clinical Applications: A Comprehensive Review with Application to Approaches to the Thoracic Spine",
+  "authors": "Erfanul Saker; Rachel A Graham; Renee Nicholas; Anthony  V D’Antoni; Marios Loukas; Rod J Oskouian; R. Shane Tubbs",
+  "publisher": "Cureus",
+  "year": 2016,
+  "doi": "10.7759/cureus.874",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5154401/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5154401.pdf",
+   "sha256": "0859c31371326c7b2a1b9a28f01aefcc29d1975410f9a44f46805a752866162f",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "reabsorcao-da-hernia-lombar",
+  "type": "ARTIGO",
+  "title": "Characteristics and mechanisms of resorption in lumbar disc herniation",
+  "authors": "Pengfei Yu; Feng Mao; Jingyun Chen; Xiaoying Ma; Yuxiang Dai; Guanhong Liu; Feng Dai; Jingtao Liu",
+  "publisher": "Arthritis Research & Therapy, 24(1):205",
+  "year": 2022,
+  "doi": "10.1186/s13075-022-02894-8",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9396855/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9396855.pdf",
+   "sha256": "23f52ae489169b475301f606c7be9e1b517289e7632a960b5b9ea5f696bcafd9",
+   "pages": 18,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "disco-lombar",
+  "type": "ARTIGO",
+  "title": "Lumbar Intervertebral Disc and Discovertebral Segment, Part 1: An Imaging Review of Normal Anatomy",
+  "authors": "Daphne J Theodorou; Stavroula J Theodorou; Ioannis D Gelalis; Yousuke Kakitsubata",
+  "publisher": "Cureus",
+  "year": 2022,
+  "doi": "10.7759/cureus.25558",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9249043/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 1, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9249043.pdf",
+   "sha256": "61a1c368279c3e8c2aa4b6c70af248dd5b899bc1721b50a88e9ee04de3bfe0ef",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "exercicio-na-hernia-lombar",
+  "type": "ARTIGO",
+  "title": "Clinical efficacy of exercise therapy for lumbar disc herniation: a systematic review and meta-analysis of randomized controlled trials",
+  "authors": "Shaojie Du; Zeyu Cui; Shurui Peng; Jieyu Wu; Jinhai Xu; Wen Mo; Jie Ye",
+  "publisher": "Frontiers in Medicine, 12:1531637",
+  "year": 2025,
+  "doi": "10.3389/fmed.2025.1531637",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11985520/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11985520.pdf",
+   "sha256": "4d3a68d7e1fb843743802bbbc426a62e5dd6e83dcf9690d3dda9f2f3ce7693c7",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "hernia-lombar-sem-cirurgia",
+  "type": "ARTIGO",
+  "title": "Non-Surgical Approaches to the Management of Lumbar Disc Herniation Associated with Radiculopathy: A Narrative Review",
+  "authors": "Ahmed M. El Melhat; Ahmed S. A. Youssef; Moustafa R. Zebdawi; Maya A. Hafez; Lamia H. Khalil; Deed E. Harrison",
+  "publisher": "Journal of Clinical Medicine, 13(4):974",
+  "year": 2024,
+  "doi": "10.3390/jcm13040974",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10888666/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10888666.pdf",
+   "sha256": "8c4e8f4179afb821f4d55d2ac9f72553314acf346e92b2b4f7c34685733f6b58",
+   "pages": 16,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "terapia-manual-na-radiculopatia-cervical",
+  "type": "ARTIGO",
+  "title": "Effectiveness of manual therapy for cervical radiculopathy, a review",
+  "authors": "E. J. Thoomes",
+  "publisher": "Chiropractic & Manual Therapies, 24(1):45",
+  "year": 2016,
+  "doi": "10.1186/s12998-016-0126-7",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5146882/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5146882.pdf",
+   "sha256": "a10d55aa8daf58c0ec3bdc98a01c6e7b8b9bdae39159b121e51f6c22eeed7f5a",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "disco-da-atm",
+  "type": "ARTIGO",
+  "title": "Temporomandibular joint disc displacement with reduction: a review of mechanisms and clinical presentation",
+  "authors": "Rodrigo Lorenzi POLUHA; Giancarlo De la Torre CANALES; Yuri Martins COSTA; Eduardo GROSSMANN; Leonardo Rigoldi BONJARDIM; Paulo César Rodrigues CONTI",
+  "publisher": "Journal of Applied Oral Science, 27:e20180433",
+  "year": 2019,
+  "doi": "10.1590/1678-7757-2018-0433",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6382319/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença no registro do artigo no PMC (Creative Commons Attribution); a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6382319.pdf",
+   "sha256": "1983be0ae7bbc40582949cbe3cb4d8ffc5d3001b45608116af383f3707b53bcf",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "fisioterapia-na-dtm",
+  "type": "ARTIGO",
+  "title": "Effects of Physiotherapy on Pain and Mouth Opening in Temporomandibular Disorders: An Umbrella and Mapping Systematic Review with Meta-Meta-Analysis",
+  "authors": "Manuel Arribas-Pascual; Sofia Hernández-Hernández; Christian Jiménez-Arranz; Mónica Grande-Alonso; Santiago Angulo-Díaz-Parreño; Roy La Touche; Alba Paris-Alemany",
+  "publisher": "Journal of Clinical Medicine, 12(3):788",
+  "year": 2023,
+  "doi": "10.3390/jcm12030788",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9917698/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9917698.pdf",
+   "sha256": "a1d6424eff9ce6e5aad2d1e773ef2d33b1d9e284425b4e4938f44ca6bf0d0a6f",
+   "pages": 50,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ligamento-esfenomandibular",
+  "type": "ARTIGO",
+  "title": "The calcified Sphenomandibular ligament: case report, surgical management and literature review",
+  "authors": "Shareef Araidy; George Batshon; Roman Mirochnik; Imad Abu El-Naaj",
+  "publisher": "Frontiers in Oral Health, 6:1581583",
+  "year": 2025,
+  "doi": "10.3389/froh.2025.1581583",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12060255/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12060255.pdf",
+   "sha256": "4a0ba8b22f10e95b07302c5de5c7b1f5ae3956ff4080d258422f8d1312698b74",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "cadeia-estilo-hioidea",
+  "type": "ARTIGO",
+  "title": "The Anatomy of the Stylohyoid Chain: A Systematic Review with Meta-Analysis",
+  "authors": "George Triantafyllou; Ioannis Paschopoulos; Fabrice Duparc; George Tsakotos; Panagiotis Papadopoulos-Manolarakis; Maria Piagkou",
+  "publisher": "Diagnostics, 15(7):925",
+  "year": 2025,
+  "doi": "10.3390/diagnostics15070925",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11988981/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11988981.pdf",
+   "sha256": "216ce78ceb8e8d6ae9e11a26e2d1c9bdae640954dad9dd3c98124c5e7aefbabb",
+   "pages": 16,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "barra-pterigoespinhosa",
+  "type": "ARTIGO",
+  "title": "Prevalence, morphology, and morphometry of the pterygospinous bar: a meta-analysis",
+  "authors": "Brandon Michael Henry; Przemysław A. Pękala; Paulina A. Frączek; Jakub R. Pękala; Konstantinos Natsis; Maria Piagkou; Krzysztof A. Tomaszewski; Iwona M. Tomaszewska",
+  "publisher": "Surgical and Radiologic Anatomy, 42(5):497-507",
+  "year": 2019,
+  "doi": "10.1007/s00276-019-02305-9",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7096365/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 10. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7096365.pdf",
+   "sha256": "acd60c3cdc71969e063064abae710265b170f5d021956f9d7a2e023052815313",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "hernia-toracica",
+  "type": "ARTIGO",
+  "title": "Atypical Presentation of Thoracic Disc Herniation: Case Series and Review of the Literature",
+  "authors": "Ali Shirzadi; Doniel Drazin; Sunil Jeswani; Leah Lovely; John Liu",
+  "publisher": "Case Reports in Orthopedics, 2013(1):621476",
+  "year": 2013,
+  "doi": "10.1155/2013/621476",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3638501/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1; a versão 3.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC3638501.pdf",
+   "sha256": "95731ba22bca8ac2e0288b783d8834fb81594d26d3f104498711fffba0432e03",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ligamento-amarelo",
+  "type": "ARTIGO",
+  "title": "Analysis of the Thickness of Ligamentum Flavum and Its Relationship With Degenerative Disc Changes at L3-4, L4-5, and L5-S1 Levels in Patients Undergoing Magnetic Resonance Imaging (MRI) of the Lumbosacral Spine",
+  "authors": "Gaurav Kumar; Anil Kumar Sakalecha; Jagannathan Krishnan; Mahima Kale R; Neelam Katre",
+  "publisher": "Cureus",
+  "year": 2024,
+  "doi": "10.7759/cureus.74233",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11663540/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11663540.pdf",
+   "sha256": "3971d749600a02abd01672f7ef49540ca17870d6030b45ec9c638d06a0407914",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "coccidinia",
+  "type": "ARTIGO",
+  "title": "Retrospective evaluation of pain in patients with coccydynia who underwent impar ganglion block",
+  "authors": "Ozlem Sagir; Hafize Fisun Demir; Fatih Ugun; Bulent Atik",
+  "publisher": "BMC Anesthesiology, 20(1):110",
+  "year": 2020,
+  "doi": "10.1186/s12871-020-01034-6",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7212553/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7212553.pdf",
+   "sha256": "99baf8fa9f5d4ec9bcd94fc9edd49692ab4a19a2b9803d1506e12f763a74c9ff",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "membranas-da-laringe",
+  "type": "ARTIGO",
+  "title": "Laryngeal Anatomy and Morphometry: Foundations for Interdisciplinary Collaboration and Personalized Management of Laryngeal Pathology",
+  "authors": "Anca Simioniuc-Petrescu; Mihai Dumitru; Adrian Costache; Daniela Vrinceanu; Andreea Marinescu; Nicoleta Sanda; Alina Lavinia Antoaneta Oancea; Adina Zamfir Chiru Anton; Romica Cergan",
+  "publisher": "Diagnostics, 16(17):2739",
+  "year": 2026,
+  "doi": "10.3390/diagnostics16172739",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565635/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13565635.pdf",
+   "sha256": "549726bbfb5df2abead6616fd9ffa4675ef30a75a7f4eb01826971e61487fea0",
+   "pages": 22,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "membrana-cricotireoidea",
+  "type": "ARTIGO",
+  "title": "The accuracy of locating the cricothyroid membrane by palpation – an intergender study",
+  "authors": "Mark Campbell; Hilary Shanahan; Simon Ash; Jonathan Royds; Viera Husarova; Conan McCaul",
+  "publisher": "BMC Anesthesiology, 14(1):108",
+  "year": 2014,
+  "doi": "10.1186/1471-2253-14-108",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4384292/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4384292.pdf",
+   "sha256": "cfb5d1006d0fd69cce1eefe547a2283f77f29347ea67d63dab1fa9f91e6f00a6",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
  }
 ]
