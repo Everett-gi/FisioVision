@@ -155,20 +155,6 @@ export function Controls({ light, crossed, nameOf, onView, onPhoto }: ControlsPr
             Isolar
           </Tool>
           <Tool
-            pressed={lab.names}
-            onClick={() => lab.toggle('names')}
-            title="Nomes na estrutura apontada e ao lado dos pontos"
-          >
-            Rótulos
-          </Tool>
-          <Tool
-            pressed={lab.marks}
-            onClick={() => lab.toggle('marks')}
-            title="Pontos no osso escolhido e nas fixações do músculo escolhido"
-          >
-            Acidentes
-          </Tool>
-          <Tool
             disabled={!lab.hidden.size && !lab.isolated}
             onClick={lab.showAll}
             title="Traz de volta o que foi escondido (0)"
@@ -279,7 +265,7 @@ export function Controls({ light, crossed, nameOf, onView, onPhoto }: ControlsPr
         </p>
         <p className={`${css.note} com-dedo`}>
           Arraste com um dedo para girar. Com dois dedos, aproxime, afaste ou mova. Toque numa estrutura para
-          abrir a ficha dela.
+          abrir a ficha dela. Com a seta ligada, um dedo mostra os nomes, e dois giram e aproximam.
         </p>
         <dl className={`${css.keys} com-mouse`}>
           {[

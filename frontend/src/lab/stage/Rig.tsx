@@ -1,4 +1,4 @@
-import { CameraControls } from '@react-three/drei'
+import { CameraControls, CameraControlsImpl } from '@react-three/drei'
 import { useThree } from '@react-three/fiber'
 import { useCallback, useEffect, useImperativeHandle, useMemo, useRef } from 'react'
 import { Box3, MathUtils, Vector3 } from 'three'
@@ -6,7 +6,7 @@ import type { Landmark } from '../../api/client'
 import type { SideId } from '../address'
 import { displayName } from '../anatomy'
 import { lookOf } from '../look'
-import { useLab } from '../store'
+import { useLab, useLabPrefs } from '../store'
 import { VIEWS, type ViewId } from '../systems'
 import { planesOf } from './Anatomy'
 import { offsetOf, type Piece } from './piece'
@@ -21,6 +21,8 @@ export interface RigHandle {
 
 /** Como na tomografia: a transversal se olha de baixo, com o lado direito do corpo à esquerda da tela. */
 const SLICE_VIEW = { sagital: 'esquerda', coronal: 'anterior', transversal: 'inferior' } as const
+
+const { ACTION } = CameraControlsImpl
 
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches
 
@@ -180,6 +182,14 @@ export function Rig({ loaded, ref }: { loaded: Loaded[]; ref: React.Ref<RigHandl
     zoom,
     frame,
   ])
+
+  // Com a seta ligada, um dedo só aponta. Girar passa para dois dedos, junto com aproximar.
+  const pointer = useLabPrefs((state) => state.pointer)
+  useEffect(() => {
+    if (!controls.current) return
+    controls.current.touches.one = pointer ? ACTION.NONE : ACTION.TOUCH_ROTATE
+    controls.current.touches.two = pointer ? ACTION.TOUCH_DOLLY_ROTATE : ACTION.TOUCH_DOLLY_TRUCK
+  }, [pointer])
 
   // Duplo clique: gira em torno do ponto tocado.
   useEffect(() => {

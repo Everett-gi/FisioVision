@@ -17,6 +17,7 @@ import { Link, MenuLink, useNavigate } from '../nav'
 import { Skeleton } from './parts'
 import ui from './parts.module.css'
 import css from './Shell.module.css'
+import { SourcesSwitch } from './sources'
 
 const PLACES: {
   to: '/' | '/estudar' | '/questoes' | '/laboratorio' | '/acervo'
@@ -186,6 +187,7 @@ export function Shell() {
             ))}
           </ul>
         </nav>
+        <SourcesSwitch />
         <AccountLinks />
       </header>
       <ScrollRestoration />

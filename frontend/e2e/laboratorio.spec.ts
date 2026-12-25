@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, type Page, test } from '@playwright/test'
-import { findStructure } from './helpers'
+import { findStructure, openFold } from './helpers'
 
 const detail = (page: Page) => page.getByRole('region', { name: 'Estrutura escolhida' })
 const stage = (page: Page) => page.getByRole('region', { name: 'Modelo 3D' })
@@ -75,7 +75,7 @@ test('articulação aparece com a região escolhida, e não só no corpo todo', 
 
 test('osso mostra os acidentes, e o escolhido fica no endereço', async ({ page }) => {
   await page.goto('/laboratorio?estrutura=skeleton--femur&lado=direito')
-  const landmarks = page.getByRole('region', { name: 'Acidentes ósseos' })
+  const landmarks = await openFold(page, 'Acidentes ósseos')
   await landmarks.getByRole('button', { name: 'Trocanter maior', exact: true }).click()
   await expect(page).toHaveURL(/acidente=femur--trocanter-maior/)
   await modelsReady(page)
@@ -107,11 +107,8 @@ test('sem WebGL, o índice e as fontes continuam', async ({ page }) => {
   const index = page.getByRole('button', { name: 'Índice', exact: true })
   if (await index.isVisible()) await index.click()
   await page.getByRole('button', { name: 'Fêmur', exact: true }).click()
-  await expect(
-    detail(page)
-      .getByRole('link', { name: /Z-Anatomy.*item 1360/ })
-      .first(),
-  ).toBeVisible()
+  const sources = await openFold(page, 'Fontes')
+  await expect(sources.getByRole('link', { name: /Z-Anatomy.*item 1360/ }).first()).toBeVisible()
 })
 
 test('3D que falha na hora de desenhar vira a figura, avisa e deixa tentar de novo', async ({ page }) => {
@@ -185,6 +182,10 @@ test('ficha com duas fontes no mesmo campo: cada link tem espaço para o dedo', 
   }
   await page.route('**/api/v1/content/fichas', (route) => route.fulfill({ json: [ficha] }))
   await page.route('**/api/v1/content/fichas/skeleton--scapula', (route) => route.fulfill({ json: ficha }))
+  // As fontes ligadas, como fica guardado no aparelho de quem as quer sempre.
+  await page.addInitScript(() =>
+    localStorage.setItem('fontes', JSON.stringify({ state: { shown: true }, version: 0 })),
+  )
   for (const url of [
     '/laboratorio?estrutura=skeleton--scapula',
     '/estudar/leitura?estrutura=skeleton--scapula',
@@ -199,7 +200,8 @@ test('ficha com duas fontes no mesmo campo: cada link tem espaço para o dedo', 
       .soft(violations.map((v) => `${url} ${v.id}: ${v.nodes.map((n) => n.target).join(' | ')}`))
       .toEqual([])
     const heights = await page
-      .locator('dl a[href^="/acervo#"]')
+      .locator('dl a')
+      .filter({ hasText: /, (p\.|item) 3$/ })
       .evaluateAll((links) => links.map((a) => a.getBoundingClientRect().height))
     expect.soft(heights).toHaveLength(2)
     expect.soft(Math.min(...heights), url).toBeGreaterThanOrEqual(24)

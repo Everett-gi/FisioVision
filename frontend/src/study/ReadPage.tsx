@@ -10,6 +10,7 @@ import { formCss } from '../ui/forms'
 import { LinkedText } from '../ui/LinkedText'
 import { Citation, ConceptName, Notice, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
+import { useSourcesShown } from '../ui/sources'
 import css from './Study.module.css'
 import { Choice } from './StudyPage'
 
@@ -132,6 +133,7 @@ export function ReadPage() {
 
 function Reading(props: { card: ReadingCard; place: string; moved: boolean; go?: (step: -1 | 1) => void }) {
   const { card, place, moved, go } = props
+  const sources = useSourcesShown()
   const { concept, ficha } = card
   const heading = useRef<HTMLHeadingElement>(null)
   // Ao trocar de cartão o foco vai para o nome dele; ao abrir a página, não.
@@ -171,13 +173,14 @@ function Reading(props: { card: ReadingCard; place: string; moved: boolean; go?:
             <dt>{label}</dt>
             <dd>
               <LinkedText text={ficha.fields[key] ?? ''} except={concept.id} />
-              {ficha.references
-                .filter((r) => r.field === key)
-                .map((r) => (
-                  <span key={`${r.sourceId}-${r.pageStart}`} className={css.factSource}>
-                    <Citation sourceId={r.sourceId} page={r.pageStart} end={r.pageEnd} />
-                  </span>
-                ))}
+              {sources &&
+                ficha.references
+                  .filter((r) => r.field === key)
+                  .map((r) => (
+                    <span key={`${r.sourceId}-${r.pageStart}`} className={css.factSource}>
+                      <Citation sourceId={r.sourceId} page={r.pageStart} end={r.pageEnd} />
+                    </span>
+                  ))}
             </dd>
           </div>
         ))}

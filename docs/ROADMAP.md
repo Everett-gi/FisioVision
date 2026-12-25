@@ -56,6 +56,18 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Registro
 
+### 25/12/2026, tela mais leve e o dedo como seta
+
+O dono pediu, no celular, um modo de passar o dedo e ver os nomes, como com o mouse, e uma tela com menos texto junto, em que ele escolhe o que aparece.
+
+- **Seta:** botão no palco do laboratório, só em tela de toque. Ligado, um dedo move a seta, que fica acima dele, e o nome aparece. Tirar o dedo deixa o nome na tela; tocar no nome abre a ficha. Dois dedos giram e aproximam. A escolha fica guardada
+- **Fontes:** escondidas até a pessoa pedir, num botão só para o app todo ([ADR-0018](adr/0018-fontes-sob-demanda.md)). O protocolo do AVC ficou com 6.621 px de altura no celular, em vez de 11.629
+- **Ficha do laboratório em partes** que abrem pelo título. O app lembra quais ficam abertas
+- **"O que mostrar"**, no palco: nomes, pontos, fontes e tema escuro. No toque, a câmera ficou com dois botões, e os outros três vêm quando pedidos
+- o nome que aparece ao passar o mouse não é mais cortado na beirada do palco
+
+Não testado em celular de verdade: o toque foi simulado no Chrome.
+
 ### 25/12/2026, casos e protocolos conferidos por IA
 
 O dono mandou conferir "tudo como um anatomista faria" e aceitou trocar a frase do selo, que dizia que ele tinha aberto as páginas.

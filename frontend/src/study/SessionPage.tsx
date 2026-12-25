@@ -15,8 +15,9 @@ import {
 import { Link, useSearch } from '../nav'
 import { FormError } from '../ui/forms'
 import { LinkedText } from '../ui/LinkedText'
-import { Notice, Place, Skeleton } from '../ui/parts'
+import { Notice, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
+import { SourceList } from '../ui/sources'
 import css from './Study.module.css'
 import { NeedsAccount } from './StudyPage'
 import { clock, FIELD_LABELS, interval, RATINGS, reason } from './words'
@@ -199,15 +200,7 @@ function CardView(props: {
             <p className={css.answer}>
               <LinkedText text={card.answer} except={card.conceptId} />
             </p>
-            <ul className={css.sources} aria-label="Fonte">
-              {card.sources.map((s) => (
-                <li key={`${s.sourceId}-${s.pageStart}`}>
-                  <Link to="/acervo" hash={s.sourceId}>
-                    {s.title}, <Place sourceId={s.sourceId} page={s.pageStart} end={s.pageEnd} />
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            <SourceList sources={card.sources} />
             <Link to="/laboratorio" search={{ estrutura: card.conceptId }} className={css.quietLink}>
               <Box size={18} aria-hidden="true" /> Ver no laboratório 3D
             </Link>

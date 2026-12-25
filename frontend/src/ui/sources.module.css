@@ -1,0 +1,47 @@
+/* Fica à direita, junto da conta, com a mesma cara dos vizinhos. */
+.switch {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: var(--tap);
+  margin-inline-start: auto;
+  padding-inline: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-tape);
+  background: none;
+  color: var(--ink-2);
+  font-weight: 600;
+}
+
+.switch:hover {
+  background: var(--panel-2);
+  color: var(--ink);
+}
+
+.switch[aria-pressed="true"] {
+  border-color: var(--link);
+  background: var(--panel-2);
+  color: var(--link);
+}
+
+.list {
+  display: grid;
+  gap: var(--space-1);
+  font-size: var(--text-sm);
+}
+
+/* Celular pequeno: o desenho basta, e o nome continua para o leitor de tela. */
+@media (max-width: 26rem) {
+  .switch {
+    gap: 0;
+    font-size: 0;
+  }
+}
+
+/* Em 320 px, a marca fica só com o desenho para o "Sair" caber. */
+@media (max-width: 22rem) {
+  :global(header):has(> .switch) > a:first-child {
+    padding-inline-end: 0;
+    font-size: 0;
+  }
+}

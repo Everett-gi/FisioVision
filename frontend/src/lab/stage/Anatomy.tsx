@@ -16,7 +16,7 @@ import type { SideId } from '../address'
 import { displayName } from '../anatomy'
 import type { AttachmentKind } from '../attachments'
 import { type Look, lookOf, type PieceFacts } from '../look'
-import { type Cut, type LabState, useLab } from '../store'
+import { type Cut, type LabState, useLab, useLabPrefs } from '../store'
 import { addFibers, offsetOf, type Piece, readyToTouch } from './piece'
 import { materialFor, shared } from './tissues'
 import type { Loaded } from './useModels'
@@ -28,7 +28,8 @@ interface Props {
   kinds: ReadonlyMap<string, AttachmentKind>
   /** Áreas pintadas da estrutura escolhida; sem escolhida, todas. */
   patches?: ReadonlySet<string>
-  onHover: (piece: Piece | undefined, x: number, y: number) => void
+  /** `arrow`: quem aponta é o dedo no modo seta, e não o mouse. */
+  onHover: (piece: Piece | undefined, x: number, y: number, arrow: boolean) => void
 }
 
 const factsOf = (piece: Piece): PieceFacts => ({
@@ -87,6 +88,15 @@ const behindMaterial = new MeshBasicMaterial({
 })
 
 const DRAG_PX = 6
+/** A seta fica acima do dedo, que senão esconderia o que ela aponta. Perto do pé do palco, encosta nele. */
+const LIFT_PX = 56
+
+/** Um ponto da tela, com o jeito de apontar: o dedo é mais grosso que a seta. */
+interface Spot {
+  clientX: number
+  clientY: number
+  pointerType: string
+}
 const TUBES = new Set(['nervo', 'arteria', 'veia', 'porta', 'linfa', 'arteria-pulmonar', 'veia-pulmonar'])
 
 export function Anatomy({ loaded, detailed, kinds, patches, onHover }: Props) {
@@ -165,10 +175,21 @@ export function Anatomy({ loaded, detailed, kinds, patches, onHover }: Props) {
   useEffect(() => {
     const canvas = gl.domElement
     const visible = () => [...looks.current.keys()]
+    const fingers = new Set<number>()
     let down = { x: 0, y: 0, moved: false }
     let pending = 0
+    let aiming = false
 
-    const setHover = (piece: Piece | undefined, event: PointerEvent) => {
+    /** O dedo como seta: passa por cima e mostra o nome, como o mouse. */
+    const pointing = (event: PointerEvent) => event.pointerType === 'touch' && useLabPrefs.getState().pointer
+    const above = (event: PointerEvent): Spot => {
+      const foot = canvas.getBoundingClientRect().bottom
+      const lift = Math.min(LIFT_PX, Math.max(foot - event.clientY, 0))
+      return { clientX: event.clientX, clientY: event.clientY - lift, pointerType: 'seta' }
+    }
+
+    const setHover = (piece: Piece | undefined, event: Spot, arrow = false) => {
+      aiming = arrow
       const before = hovered.current
       hovered.current = piece
       if (before !== piece) {
@@ -178,14 +199,29 @@ export function Anatomy({ loaded, detailed, kinds, patches, onHover }: Props) {
       }
       canvas.style.cursor = piece ? 'pointer' : ''
       const bounds = canvas.getBoundingClientRect()
-      onHover(piece, event.clientX - bounds.left, event.clientY - bounds.top)
+      onHover(piece, event.clientX - bounds.left, event.clientY - bounds.top, arrow)
     }
     const onDown = (event: PointerEvent) => {
+      if (event.pointerType === 'touch') fingers.add(event.pointerId)
+      // O segundo dedo vai girar ou aproximar: a seta apontaria para outro lugar.
+      if (fingers.size > 1) {
+        cancelAnimationFrame(pending)
+        setHover(undefined, event)
+      }
       down = { x: event.clientX, y: event.clientY, moved: false }
     }
     const onMove = (event: PointerEvent) => {
       if (event.buttons) {
         down.moved ||= Math.hypot(event.clientX - down.x, event.clientY - down.y) > DRAG_PX
+        if (pointing(event)) {
+          if (!down.moved || fingers.size !== 1) return
+          const spot = above(event)
+          cancelAnimationFrame(pending)
+          pending = requestAnimationFrame(() =>
+            setHover(pick(spot, canvas, camera, visible(), looks.current, planes, flat), spot, true),
+          )
+          return
+        }
         if (down.moved) setHover(undefined, event)
         return
       }
@@ -196,6 +232,9 @@ export function Anatomy({ loaded, detailed, kinds, patches, onHover }: Props) {
       )
     }
     const onUp = (event: PointerEvent) => {
+      fingers.delete(event.pointerId)
+      // Quem passou a seta só queria ler o nome: a escolha é de quem dá um toque curto.
+      if (pointing(event) && down.moved) return
       if (event.button !== 0 || Math.hypot(event.clientX - down.x, event.clientY - down.y) > DRAG_PX) return
       if (event.target !== canvas) return
       const piece = pick(event, canvas, camera, visible(), looks.current, planes, flat)
@@ -204,19 +243,33 @@ export function Anatomy({ loaded, detailed, kinds, patches, onHover }: Props) {
       select(piece.concept.id, piece.side === 'MEDIANO' ? undefined : (piece.side as SideId))
     }
     const onLeave = (event: PointerEvent) => {
+      fingers.delete(event.pointerId)
+      // O dedo sai da tela a cada gesto. A seta fica onde parou, para dar tempo de ler.
+      if (pointing(event) && down.moved) return
       cancelAnimationFrame(pending)
       setHover(undefined, event)
     }
+    const letGo = () => {
+      if (aiming) setHover(undefined, { clientX: 0, clientY: 0, pointerType: 'seta' })
+    }
+    const unfollow = [
+      useLabPrefs.subscribe(letGo),
+      // Escolheu, fechou a ficha ou mudou a camada: o que estava embaixo da seta pode não estar mais.
+      useLab.subscribe(letGo),
+    ]
     canvas.addEventListener('pointerdown', onDown)
     canvas.addEventListener('pointermove', onMove)
     canvas.addEventListener('pointerup', onUp)
     canvas.addEventListener('pointerleave', onLeave)
+    canvas.addEventListener('pointercancel', onLeave)
     return () => {
+      for (const stop of unfollow) stop()
       cancelAnimationFrame(pending)
       canvas.removeEventListener('pointerdown', onDown)
       canvas.removeEventListener('pointermove', onMove)
       canvas.removeEventListener('pointerup', onUp)
       canvas.removeEventListener('pointerleave', onLeave)
+      canvas.removeEventListener('pointercancel', onLeave)
     }
   }, [gl, camera, planes, flat, paint, onHover, invalidate])
 
@@ -249,7 +302,7 @@ function Behind({ piece, explode }: { piece: Piece; explode: number }) {
 
 /** A peça embaixo do ponteiro. Nervo e vaso são finos: valem também um pouquinho para os lados. */
 function pick(
-  event: PointerEvent,
+  event: Spot,
   canvas: HTMLCanvasElement,
   camera: Camera,
   pieces: Piece[],

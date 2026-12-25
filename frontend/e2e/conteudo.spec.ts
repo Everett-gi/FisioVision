@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test'
-import { findStructure, login } from './helpers'
+import { findStructure, login, openFold } from './helpers'
 
 /** PDF mínimo com uma página de texto. Gerado aqui: nenhum material de terceiro no repositório. */
 function demoPdf(text: string): Buffer {
@@ -62,7 +62,7 @@ test('o dono escreve, confere e publica, e a ficha aparece no laboratório', asy
   await findStructure(student, name)
   const ficha = student.getByRole('region', { name: 'Ficha' })
   await expect(ficha).toContainText(marker)
-  await expect(ficha).toContainText('item 3')
+  await expect(await openFold(student, 'Fontes')).toContainText('item 3')
 
   await owner.getByRole('button', { name: 'Tirar do ar' }).click()
   await expect(owner.getByRole('button', { name: 'Tirar do ar' })).toHaveCount(0)

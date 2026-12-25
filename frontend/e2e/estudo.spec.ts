@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, type Page, test } from '@playwright/test'
-import { givePaidPlan, login } from './helpers'
+import { givePaidPlan, login, showSources } from './helpers'
 
 async function axe(page: Page) {
   const { violations } = await new AxeBuilder({ page })
@@ -79,6 +79,7 @@ test('cartão nasce da ficha publicada, o dono confere e o aluno estuda até o l
   }
   await expect(student.getByRole('heading', { level: 1 })).toHaveText(name)
   await expect(student.getByText(marker)).toBeVisible()
+  await showSources(student)
   await expect(student.getByRole('list', { name: 'Fonte' })).toContainText('item 3')
   await axe(student)
 

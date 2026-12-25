@@ -2,22 +2,23 @@ import { useQuery } from '@tanstack/react-query'
 import {
   ChevronsLeft,
   ChevronsRight,
+  Ellipsis,
   Expand,
+  Eye,
   Maximize,
   Minus,
-  Moon,
+  MousePointer2,
   PanelLeftClose,
   PanelLeftOpen,
   Plus,
   RotateCcw,
   RotateCw,
   Search,
-  Sun,
   X,
 } from 'lucide-react'
 import { Component, type ReactNode, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useLocation, useNavigate as useRouterNavigate } from 'react-router-dom'
-import { type Catalog, type Concept, catalogQuery, fichasQuery, sourcesQuery } from '../api/client'
+import { type Catalog, type Concept, catalogQuery, fichasQuery } from '../api/client'
 import { type LabSearch, readPlace, writePlace } from '../lab/address'
 import { displayName } from '../lab/anatomy'
 import { kindsFrom } from '../lab/attachments'
@@ -26,6 +27,7 @@ import { Controls } from '../lab/panels/Controls'
 import { Detail } from '../lab/panels/Detail'
 import { Index } from '../lab/panels/Index'
 import panel from '../lab/panels/Panels.module.css'
+import { Check } from '../lab/panels/parts'
 import { SearchBox } from '../lab/panels/SearchBox'
 import { crossedBy, planesOf } from '../lab/stage/Anatomy'
 import { attachmentMarks, landmarkMarks, type Mark } from '../lab/stage/marks'
@@ -35,6 +37,7 @@ import { useLab, useLabPrefs } from '../lab/store'
 import { areaName, SYSTEMS, systemOf } from '../lab/systems'
 import { href, Link, useSearch } from '../nav'
 import { Notice, Skeleton } from '../ui/parts'
+import { useSourcesPref } from '../ui/sources'
 import { useTheme } from '../ui/theme'
 import { BodyFigure } from './BodyFigure'
 import css from './LabPage.module.css'
@@ -103,6 +106,10 @@ function Lab({ catalog }: { catalog: Catalog }) {
   const [drawn, setDrawn] = useState(false)
   const onDrawn = useCallback(() => setDrawn(true), [])
   const [searching, setSearching] = useState(false)
+  const [moreCamera, setMoreCamera] = useState(false)
+  /** Já apontou com o dedo: a explicação do modo seta não precisa mais aparecer. */
+  const [aimed, setAimed] = useState(false)
+  const onAim = useCallback(() => setAimed(true), [])
   const [sheet, setSheet] = useState<'ferramentas' | 'indice'>()
 
   const byId = useMemo(() => new Map(catalog.concepts.map((c) => [c.id, c])), [catalog])
@@ -243,6 +250,7 @@ function Lab({ catalog }: { catalog: Catalog }) {
               dark={theme.dark}
               onMark={onMark}
               onDrawn={onDrawn}
+              onAim={onAim}
               compass={compass}
             />
           </StageBoundary>
@@ -286,34 +294,65 @@ function Lab({ catalog }: { catalog: Catalog }) {
               <PanelLeftOpen size={19} aria-hidden="true" />
             )}
           </IconButton>
-          <IconButton label={theme.dark ? 'Usar tema claro' : 'Usar tema escuro'} onClick={theme.toggle}>
-            {theme.dark ? <Sun size={19} aria-hidden="true" /> : <Moon size={19} aria-hidden="true" />}
-          </IconButton>
+          <span className="com-dedo">
+            <IconButton
+              label="Usar o dedo como seta"
+              pressed={prefs.pointer}
+              onClick={() => {
+                setAimed(false)
+                prefs.togglePointer()
+              }}
+            >
+              <MousePointer2 size={19} aria-hidden="true" />
+            </IconButton>
+          </span>
+          <Showing dark={theme.dark} onDark={theme.toggle} />
           <IconButton label="Tela cheia" onClick={fullscreen}>
             <Maximize size={19} aria-hidden="true" />
           </IconButton>
         </div>
 
         {live && (
-          <div className={css.camera} role="toolbar" aria-label="Câmera" data-over-stage>
-            <IconButton label="Girar para a esquerda" hint="←" onClick={() => stage.current?.turn(-45)}>
+          <div
+            className={css.camera}
+            role="toolbar"
+            aria-label="Câmera"
+            data-more={moreCamera}
+            data-over-stage
+          >
+            <IconButton label="Girar para a esquerda" hint="←" extra onClick={() => stage.current?.turn(-45)}>
               <RotateCcw size={18} aria-hidden="true" />
             </IconButton>
-            <IconButton label="Girar para a direita" hint="→" onClick={() => stage.current?.turn(45)}>
+            <IconButton label="Girar para a direita" hint="→" extra onClick={() => stage.current?.turn(45)}>
               <RotateCw size={18} aria-hidden="true" />
             </IconButton>
-            <IconButton label="Aproximar" hint="+" onClick={() => stage.current?.zoom(1)}>
+            <IconButton label="Aproximar" hint="+" extra onClick={() => stage.current?.zoom(1)}>
               <Plus size={18} aria-hidden="true" />
             </IconButton>
-            <IconButton label="Afastar" hint="−" onClick={() => stage.current?.zoom(-1)}>
+            <IconButton label="Afastar" hint="−" extra onClick={() => stage.current?.zoom(-1)}>
               <Minus size={18} aria-hidden="true" />
             </IconButton>
             <IconButton label="Enquadrar" hint="F" onClick={() => stage.current?.frame()}>
               <Expand size={18} aria-hidden="true" />
             </IconButton>
+            {/* No toque, o dedo já gira e aproxima: estes ficam guardados para quem prefere botão. */}
+            <button
+              type="button"
+              className={`${css.icon} ${css.more}`}
+              aria-expanded={moreCamera}
+              aria-label="Botões de girar e aproximar"
+              onClick={() => setMoreCamera(!moreCamera)}
+            >
+              {moreCamera ? <X size={18} aria-hidden="true" /> : <Ellipsis size={18} aria-hidden="true" />}
+            </button>
           </div>
         )}
 
+        {live && drawn && !loading.length && !problem && prefs.pointer && !aimed && (
+          <div className={`${css.message} ${css.hint} com-dedo`} role="status" data-over-stage>
+            Passe o dedo: a seta mostra o nome. Dois dedos giram.
+          </div>
+        )}
         {(loading.length > 0 || problem || (live && !drawn)) && (
           <div className={css.message} role="status" data-over-stage>
             {problem ?? (loading.length > 0 ? `Carregando: ${loading.join(', ')}…` : 'Abrindo o 3D…')}
@@ -333,7 +372,10 @@ function Lab({ catalog }: { catalog: Catalog }) {
           </p>
         )}
         <p className={css.credits} data-over-stage>
-          <span>Lado direito do corpo à esquerda da tela.</span> <Credits />
+          <span>Lado direito do corpo à esquerda da tela.</span>{' '}
+          <Link to="/acervo" hash="anatomed-modelos-3d">
+            Créditos dos modelos
+          </Link>
         </p>
 
         <PanelToggle
@@ -350,14 +392,7 @@ function Lab({ catalog }: { catalog: Catalog }) {
 
       <aside className={`${panel.panel} ${css.right}`} aria-label="Informações">
         {selected ? (
-          <Detail
-            key={selected.id}
-            concept={selected}
-            catalog={catalog}
-            byId={byId}
-            kinds={kinds}
-            onFrame={() => stage.current?.frame()}
-          />
+          <Detail key={selected.id} concept={selected} catalog={catalog} byId={byId} kinds={kinds} />
         ) : (
           <HowTo />
         )}
@@ -464,21 +499,84 @@ function IconButton(props: {
   label: string
   hint?: string
   wide?: boolean
+  /** No toque, só aparece quando a pessoa pede mais botões. */
+  extra?: boolean
+  pressed?: boolean
   onClick: () => void
   children: ReactNode
 }) {
-  const { label, hint, wide, onClick, children } = props
+  const { label, hint, wide, extra, pressed, onClick, children } = props
   return (
     <button
       type="button"
       className={css.icon}
       data-wide={wide}
+      data-extra={extra}
+      aria-pressed={pressed}
       aria-label={label}
       title={hint ? `${label} (${hint})` : label}
       onClick={onClick}
     >
       {children}
     </button>
+  )
+}
+
+/** Um lugar só para escolher o que aparece na tela: nomes, pontos, fontes e tema. */
+function Showing({ dark, onDark }: { dark: boolean; onDark: () => void }) {
+  const lab = useLab()
+  const sources = useSourcesPref()
+  const [open, setOpen] = useState(false)
+  const box = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    if (!open) return
+    const outside = (event: PointerEvent) => {
+      if (!box.current?.contains(event.target as Node)) setOpen(false)
+    }
+    const onEscape = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return
+      // O mesmo Esc fecharia a ficha.
+      event.stopPropagation()
+      setOpen(false)
+      box.current?.querySelector('button')?.focus()
+    }
+    document.addEventListener('pointerdown', outside)
+    document.addEventListener('keydown', onEscape)
+    return () => {
+      document.removeEventListener('pointerdown', outside)
+      document.removeEventListener('keydown', onEscape)
+    }
+  }, [open])
+  return (
+    <div ref={box} className={css.showing}>
+      <button
+        type="button"
+        className={css.icon}
+        aria-expanded={open}
+        aria-label="O que mostrar"
+        title="O que mostrar"
+        onClick={() => setOpen(!open)}
+      >
+        <Eye size={19} aria-hidden="true" />
+      </button>
+      {open && (
+        <fieldset className={css.choices}>
+          <legend>O que mostrar</legend>
+          <Check checked={lab.names} onChange={() => lab.toggle('names')}>
+            Nomes no 3D
+          </Check>
+          <Check checked={lab.marks} onChange={() => lab.toggle('marks')}>
+            Pontos no osso
+          </Check>
+          <Check checked={sources.shown} onChange={sources.toggle}>
+            Fontes
+          </Check>
+          <Check checked={dark} onChange={onDark}>
+            Tema escuro
+          </Check>
+        </fieldset>
+      )}
+    </div>
   )
 }
 
@@ -516,8 +614,10 @@ function HowTo() {
       <p>
         A ficha aparece aqui.{' '}
         <span className="com-mouse">Passe o mouse sobre o modelo para ver os nomes.</span>
-        <span className="com-dedo">Arraste para girar e use dois dedos para aproximar.</span> A busca fica no
-        alto.
+        <span className="com-dedo">
+          Arraste para girar e use dois dedos para aproximar. Ligue a seta para ver os nomes passando o dedo.
+        </span>{' '}
+        A busca fica no alto.
       </p>
       <p>
         Use as <strong>camadas</strong> para trocar rápido o que aparece, ou escolha uma{' '}
@@ -548,25 +648,4 @@ class StageBoundary extends Component<{ onFail: () => void; children: ReactNode 
   override render() {
     return this.state.failed ? null : this.props.children
   }
-}
-
-const MODEL_SOURCES = ['anatomed-modelos-3d', 'atlas-anatomico-modelos']
-
-function Credits() {
-  const { data } = useQuery(sourcesQuery)
-  const sources = data?.filter((source) => MODEL_SOURCES.includes(source.id)) ?? []
-  if (!sources.length) return null
-  return (
-    <span>
-      Modelos:{' '}
-      <Link to="/acervo" hash="anatomed-modelos-3d">
-        Anatomed, Z-Anatomy, BodyParts3D
-      </Link>{' '}
-      e{' '}
-      <Link to="/acervo" hash="atlas-anatomico-modelos">
-        Atlas Anatômico
-      </Link>
-      , CC BY-SA
-    </span>
-  )
 }

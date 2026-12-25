@@ -1,5 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
+import { openFold } from './helpers'
 
 const PAGES = [
   ['início', '/'],
@@ -46,9 +47,11 @@ test('da região do corpo até a fonte que cita a estrutura', async ({ page }) =
 
   const detail = page.getByRole('region', { name: 'Estrutura escolhida' })
   await expect(detail.getByRole('heading', { level: 2 })).toHaveText('Deltoide')
-  await expect(detail.getByText('Conferido', { exact: true })).toBeVisible()
+  await expect(detail.getByRole('link', { name: /Z-Anatomy/ })).toHaveCount(0)
+  const sources = await openFold(page, 'Fontes')
+  await expect(sources.getByText('Conferido', { exact: true })).toBeVisible()
   // A primeira citação é a do nome; se houver ficha publicada, as dos campos vêm depois.
-  await detail
+  await sources
     .getByRole('link', { name: /Z-Anatomy.*item 2452/ })
     .first()
     .click()
