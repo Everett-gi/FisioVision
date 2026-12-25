@@ -15,6 +15,14 @@ async function openSheet(page: Page, name: 'Camadas e ferramentas' | 'Índice') 
 async function modelsReady(page: Page) {
   await expect(stage(page).getByRole('toolbar', { name: 'Câmera' })).toBeVisible({ timeout: 30_000 })
   await expect(stage(page).getByRole('status')).toHaveCount(0, { timeout: 30_000 })
+  // O canvas nasce com 300x150 e só cresce depois de medir o palco. Antes disso, o toque cai fora do corpo.
+  const fills = () =>
+    stage(page).evaluate((area) => {
+      const canvas = area.querySelector('canvas')
+      const gap = (side: 'clientWidth' | 'clientHeight') => Math.abs((canvas?.[side] ?? 0) - area[side])
+      return gap('clientWidth') <= 1 && gap('clientHeight') <= 1
+    })
+  await expect.poll(fills, { message: 'o canvas ocupa o palco', timeout: 30_000 }).toBe(true)
 }
 
 // Sem placa de vídeo, como no CI, desenhar o corpo demora.
