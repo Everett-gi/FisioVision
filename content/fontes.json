@@ -1933,5 +1933,404 @@
    "pages": 11,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "funcoes-do-cerebelo",
+  "type": "ARTIGO",
+  "title": "Functional gradients of the cerebellum",
+  "authors": "Xavier Guell; Jeremy D Schmahmann; John DE Gabrieli; Satrajit S Ghosh",
+  "publisher": "eLife, 7:e36652",
+  "year": 2018,
+  "doi": "10.7554/eLife.36652",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6092123/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6092123.pdf",
+   "sha256": "f4045d749297f3051d26c568fc73f12c67824b13fff8ae712c9757b6881996fc",
+   "pages": 22,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "nucleo-rubro",
+  "type": "ARTIGO",
+  "title": "Red nucleus structure and function: from anatomy to clinical neurosciences",
+  "authors": "Gianpaolo Antonio Basile; Marina Quartu; Salvatore Bertino; Maria Pina Serra; Marianna Boi; Alessia Bramanti; Giuseppe Pio Anastasi; Demetrio Milardi; Alberto Cacciola",
+  "publisher": "Brain Structure and Function, 226(1):69-91",
+  "year": 2020,
+  "doi": "10.1007/s00429-020-02171-x",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7817566/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 15. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7817566.pdf",
+   "sha256": "363d574491f36b38258b6f993c498add0f48f16d32c986eb25f361fc5259756d",
+   "pages": 23,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "corpo-caloso",
+  "type": "ARTIGO",
+  "title": "The splenium of the corpus callosum: embryology, anatomy, function and imaging with pathophysiological hypothesis",
+  "authors": "J. Blaauw; L. C. Meiners",
+  "publisher": "Neuroradiology, 62(5):563-585",
+  "year": 2020,
+  "doi": "10.1007/s00234-019-02357-z",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7186255/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 20. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7186255.pdf",
+   "sha256": "8a900d5589939deb2bd9be1bf710e4dac2f875cd58878ab164257979f1b1c785",
+   "pages": 23,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "sindrome-do-empurrador",
+  "type": "ARTIGO",
+  "title": "Research progress in Pusher Syndrome after stroke",
+  "authors": "Huayong Wu; Haoyang Duan",
+  "publisher": "Frontiers in Neurology, 16:1591872",
+  "year": 2025,
+  "doi": "10.3389/fneur.2025.1591872",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12040677/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12040677.pdf",
+   "sha256": "a0187b4c0095bb98f1f8b58f8801bba7e6bd10314b8e11261777fbc1d65aef50",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "fornice-e-memoria",
+  "type": "ARTIGO",
+  "title": "Alzheimer’s disease and the fornix",
+  "authors": "Kenichi Oishi; Constantine G. Lyketsos",
+  "publisher": "Frontiers in Aging Neuroscience, 6",
+  "year": 2014,
+  "doi": "10.3389/fnagi.2014.00241",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4161001/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 9, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4161001.pdf",
+   "sha256": "2a66e42abbf9d7e0778d917681a873124a865a534fe937cadbc643fce2338038",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "comissura-posterior",
+  "type": "ARTIGO",
+  "title": "Microsurgical Anatomy of the Posterior Commissure and Habenular Commissure in the Human Cadaveric Brain",
+  "authors": "Aysegul Esen Aydin; Mehmet Emin Akdeniz; Orhun Mete Cevik",
+  "publisher": "Brain Sciences, 16(5):490",
+  "year": 2026,
+  "doi": "10.3390/brainsci16050490",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13204166/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13204166.pdf",
+   "sha256": "d290c5080cac108779e03c81f953958bdc5b76d336887cee22f09de0b759ad59",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "corpos-mamilares",
+  "type": "ARTIGO",
+  "title": "How do mammillary body inputs contribute to anterior thalamic function?",
+  "authors": "Christopher M. Dillingham; Aura Frizzati; Andrew J.D. Nelson; Seralynne D. Vann",
+  "publisher": "Neuroscience & Biobehavioral Reviews, 54:108-119",
+  "year": 2015,
+  "doi": "10.1016/j.neubiorev.2014.07.025",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4462591/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4462591.pdf",
+   "sha256": "2cdeb5482a05ca0be407d15d56916c6d70672fa9c284a80073f8e7cff1caa177",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "tentorio-do-cerebelo",
+  "type": "ARTIGO",
+  "title": "The Tentorium Cerebelli: A Comprehensive Review Including Its Anatomy, Embryology, and Surgical Techniques",
+  "authors": "Rabjot Rai; Joe Iwanaga; Gaffar Shokouhi; Rod J Oskouian; R. Shane Tubbs",
+  "publisher": "Cureus",
+  "year": 2018,
+  "doi": "10.7759/cureus.3079",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6168052/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6168052.pdf",
+   "sha256": "aa464c395c4f16e60594721a0df7c68597d32a3f01514eb3bf75c291d0218c71",
+   "pages": 13,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "oliva-e-tremor",
+  "type": "ARTIGO",
+  "title": "Hypertrophic Olivary Degeneration and Palatal or Oculopalatal Tremor",
+  "authors": "Caroline Tilikete; Virginie Desestret",
+  "publisher": "Frontiers in Neurology, 8:302",
+  "year": 2017,
+  "doi": "10.3389/fneur.2017.00302",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5490180/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 11, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5490180.pdf",
+   "sha256": "adb263e8905ccad8c27a47d5215e908ecea497f87e5642d0aeba544b9763c848",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "tronco-na-ressonancia",
+  "type": "ARTIGO",
+  "title": "The brainstem in multiple sclerosis: MR identification of tracts and nuclei damage",
+  "authors": "Thien Huong Nguyen; Alexis Vaussy; Violette Le Gaudu; Jennifer Aboab; Sophie Espinoza; Irina Curajos; Emmanuel Heron; Christophe Habas",
+  "publisher": "Insights into Imaging, 12(1):151",
+  "year": 2021,
+  "doi": "10.1186/s13244-021-01101-7",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8531176/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8531176.pdf",
+   "sha256": "7a3414decf53a1cb78d584be35a5ee163c14b6af7f18f06c1642a5929eb3ce51",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "tuba-auditiva",
+  "type": "ARTIGO",
+  "title": "Imaging of the Eustachian tube and its function: a systematic review",
+  "authors": "M. E. Smith; D. J. Scoffings; J. R. Tysome",
+  "publisher": "Neuroradiology, 58(6):543-556",
+  "year": 2016,
+  "doi": "10.1007/s00234-016-1663-4",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877436/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 12. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4877436.pdf",
+   "sha256": "5e9c6bfddb3e7bb70b1b3aa9386131d691b7a95e7faf61db45ec686515f79860",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "glandula-lacrimal",
+  "type": "ARTIGO",
+  "title": "Review: The Lacrimal Gland and Its Role in Dry Eye",
+  "authors": "Christopher D. Conrady; Zachary P. Joos; Bhupendra C. K. Patel",
+  "publisher": "Journal of Ophthalmology, 2016:1-11",
+  "year": 2016,
+  "doi": "10.1155/2016/7542929",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4793137/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4793137.pdf",
+   "sha256": "e02681590e96bfd2547e0c6f267c1db7f6c5254cf06920d46a2d1673ca4ce720",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "liquido-cerebrospinal",
+  "type": "ARTIGO",
+  "title": "A new look at cerebrospinal fluid circulation",
+  "authors": "Thomas Brinker; Edward Stopa; John Morrison; Petra Klinge",
+  "publisher": "Fluids and Barriers of the CNS, 11(1):10",
+  "year": 2014,
+  "doi": "10.1186/2045-8118-11-10",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4016637/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 2.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4016637.pdf",
+   "sha256": "59c66aeab4b399c9be550d053e5e10bb07b8533bc9ca0176343578c11e997c74",
+   "pages": 16,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "habenula",
+  "type": "ARTIGO",
+  "title": "The medial habenula: still neglected",
+  "authors": "Humsini Viswanath; Asasia Q. Carter; Philip R. Baldwin; David L. Molfese; Ramiro Salas",
+  "publisher": "Frontiers in Human Neuroscience, 7",
+  "year": 2014,
+  "doi": "10.3389/fnhum.2013.00931",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3894476/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 6, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC3894476.pdf",
+   "sha256": "22ff51e27bb59d41cc045ff082f203bbad3650a91dd129e0ace593ec251c0fcc",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ritmo-no-parkinson",
+  "type": "ARTIGO",
+  "title": "The Impact of Exercise Intervention with Rhythmic Auditory Stimulation to Improve Gait and Mobility in Parkinson Disease: An Umbrella Review",
+  "authors": "Roberta Forte; Nicoletta Tocci; Giuseppe De Vito",
+  "publisher": "Brain Sciences, 11(6):685",
+  "year": 2021,
+  "doi": "10.3390/brainsci11060685",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8224645/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8224645.pdf",
+   "sha256": "cd0e712ed5d3373fc8e36771fb9fb0471251c8d8416ae02d7739331f1f0b85b0",
+   "pages": 17,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "dor-central-apos-avc",
+  "type": "ARTIGO",
+  "title": "Stroke-Induced Central Pain: Overview of the Mechanisms, Management, and Emerging Targets of Central Post-Stroke Pain",
+  "authors": "Anugeetha Thacheril Mohanan; Sermugapandian Nithya; Yousra Nomier; Dalin A. Hassan; Abdulmajeed M. Jali; Marwa Qadri; Shamna Machanchery",
+  "publisher": "Pharmaceuticals, 16(8):1103",
+  "year": 2023,
+  "doi": "10.3390/ph16081103",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10459894/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10459894.pdf",
+   "sha256": "e9f9ffa23332e3bff3cbf6ad74753dec6c2a77895e0ee3105cfedd470404f710",
+   "pages": 16,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "reabilitacao-vestibular",
+  "type": "ARTIGO",
+  "title": "Interaction between Vestibular Compensation Mechanisms and Vestibular Rehabilitation Therapy: 10 Recommendations for Optimal Functional Recovery",
+  "authors": "Michel Lacour; Laurence Bernard-Demanze",
+  "publisher": "Frontiers in Neurology, 5",
+  "year": 2015,
+  "doi": "10.3389/fneur.2014.00285",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4285093/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 14, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4285093.pdf",
+   "sha256": "edb35a6b4d560508e7f222bff3f89468c2bc4dc201605aebd4de3e7ea13e20dd",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "zonula-ciliar",
+  "type": "ARTIGO",
+  "title": "The Biomechanics of Fibrillin Microfibrils: Lessons from the Ciliary Zonule",
+  "authors": "Pooja Rathaur; Juan Rodriguez; John Kuchtey; Samuel Insignares; Wendell B. Jones; Rachel W. Kuchtey; Steven Bassnett",
+  "publisher": "Cells, 13(24):2097",
+  "year": 2024,
+  "doi": "10.3390/cells13242097",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11674075/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11674075.pdf",
+   "sha256": "635e0a2683f94786cdc973b9aba2c65fdf0ff4be75a99f7d56a2958f95e0daa5",
+   "pages": 18,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "foice-do-cerebro",
+  "type": "ARTIGO",
+  "title": "Artificial Intelligence-Assisted Segmentation of a Falx Cerebri Calcification on Cone-Beam Computed Tomography: A Case Report",
+  "authors": "Julien Issa; Alexandre Chidiac; Paul Mozdziak; Bartosz Kempisty; Barbara Dorocka-Bobkowska; Katarzyna Mehr; Marta Dyszkiewicz-Konwińska",
+  "publisher": "Medicina, 60(12):2048",
+  "year": 2024,
+  "doi": "10.3390/medicina60122048",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11676691/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11676691.pdf",
+   "sha256": "495cfc1a8f6901887a46267a27e359b3e82d3a965d13459a5cfa50aca56d2722",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "comissura-anterior",
+  "type": "ARTIGO",
+  "title": "Interhemispheric Connections between the Primary Visual Cortical Areas via the Anterior Commissure in Human Callosal Agenesis",
+  "authors": "Nathalie van Meer; Anne C. Houtman; Peter Van Schuerbeek; Tim Vanderhasselt; Chantal Milleret; Marcel P. ten Tusscher",
+  "publisher": "Frontiers in Systems Neuroscience, 10",
+  "year": 2016,
+  "doi": "10.3389/fnsys.2016.00101",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5183601/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 9, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5183601.pdf",
+   "sha256": "c89b8f7fbcbe70d0551f8c9da284126ebb0761f347fbc0423dc8646bba40f1d7",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "septo-pelucido",
+  "type": "ARTIGO",
+  "title": "A Newly Identified Frontal Path from Fornix in Septum Pellucidum with 7.0T MRI Track Density Imaging (TDI) – The Septum Pellucidum Tract (SPT)",
+  "authors": "Zang-Hee Cho; Je-Geun Chi; Sang-Han Choi; Se-Hong Oh; Sung-Yeon Park; Sun Ha Paek; Chan-Woong Park; Fernando Calamante; Young-Bo Kim",
+  "publisher": "Frontiers in Neuroanatomy, 9",
+  "year": 2015,
+  "doi": "10.3389/fnana.2015.00151",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4661233/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 8, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4661233.pdf",
+   "sha256": "06ada06e20b370a2d46b1a3e88719626fc25fad4e1310e85c70ee39a3d3c39a6",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
  }
 ]

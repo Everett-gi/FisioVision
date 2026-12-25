@@ -14,5 +14,9 @@
  "nervos-do-tronco-e-da-perna.json": {
   "date": "2026-12-25",
   "sha256": "dd7ac96ab1c99dffdcb159a32b3850e422ffa230cc3d1932550f2262142d2c76"
+ },
+ "nucleos-cerebelo-tronco-olho-e-orelha.json": {
+  "date": "2026-12-25",
+  "sha256": "a8e85f60e963f11a5726c9d6735857fbb5e3fa87df3fc2e553c4f35b31f6f568"
  }
 }

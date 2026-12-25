@@ -1,0 +1,3376 @@
+[
+ {
+  "conceptId": "nerves--caudate-nucleus",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "No Parkinson, falta dopamina aqui e o movimento fica pequeno e lento de começar. Exercício com ritmo (música ou metrônomo) melhora o andar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "ritmo-no-parkinson",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Fundo do cérebro, ao lado do ventrículo lateral. Tem forma de C.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 61833
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Com o putamen, forma o estriado. Recebe do córtex e da substância negra e manda para o globo pálido.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 61833
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Ajuda a escolher quando o movimento acontece ou fica parado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--putamen",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "No Parkinson, falta dopamina aqui e o movimento fica pequeno e lento de começar. Exercício com ritmo (música ou metrônomo) melhora o andar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "ritmo-no-parkinson",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Fundo do cérebro, ao lado do globo pálido.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 61835
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Com o caudado, forma o estriado. Recebe do córtex e da substância negra e manda para o globo pálido.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 61834
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Ajuda a escolher quando o movimento acontece ou fica parado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--globus-pallidus",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Fundo do cérebro, entre o putamen e a cápsula interna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 61835
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe do estriado e manda para o tálamo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 61835
+     }
+    ]
+   },
+   "funcao": {
+    "text": "É a saída dos núcleos da base: freia ou solta o tálamo, e com ele o movimento.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lentiform-nucleus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "É o conjunto de dois núcleos encostados: o putamen e o globo pálido.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 61834
+     },
+     {
+      "source": "fma",
+      "page": 61835
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Controle do movimento.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--amygdaloid-body",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Parte medial do lobo temporal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "fma",
+      "page": 61841
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Faz parte do sistema límbico e manda sinais para o hipotálamo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "fma",
+      "page": 61841
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Emoção e medo. Põe o corpo em alerta: o coração acelera e o estresse sobe.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--hippocampus",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "Sem ele a pessoa não guarda fatos novos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "onde": {
+    "text": "Parte medial do lobo temporal, no assoalho do ventrículo lateral.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "fma",
+      "page": 275020
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Manda fibras para o hipotálamo pelo fórnice.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 275020
+     },
+     {
+      "source": "fornice-e-memoria",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 61965
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Forma as memórias novas de longo prazo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Amnésia: a pessoa não guarda o que acontece depois da lesão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--septal-nuclei",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Base da frente do cérebro, junto ao septo pelúcido.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "fma",
+      "page": 61845
+     },
+     {
+      "source": "fma",
+      "page": 61844
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebem fibras do fórnice e mandam para o hipotálamo.",
+    "refs": [
+     {
+      "source": "fornice-e-memoria",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--thalamus",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "No AVC do tálamo, teste toque, dor e posição do lado oposto. Pode surgir dor meses depois, e alguns pacientes empurram o corpo para o lado fraco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "dor-central-apos-avc",
+      "page": 1
+     },
+     {
+      "source": "dor-central-apos-avc",
+      "page": 2
+     },
+     {
+      "source": "sindrome-do-empurrador",
+      "page": 1
+     },
+     {
+      "source": "sindrome-do-empurrador",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Centro do cérebro, nas paredes do terceiro ventrículo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 62007
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe quase todos os sentidos, o cerebelo e os núcleos da base. Manda para o córtex.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 62007
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Estação de passagem: o que se sente passa por ele antes de chegar ao córtex.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Dor central depois do AVC, com toque leve que passa a doer.",
+    "refs": [
+     {
+      "source": "dor-central-apos-avc",
+      "page": 1
+     },
+     {
+      "source": "dor-central-apos-avc",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--hypothalamus",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Abaixo e um pouco à frente do tálamo, no assoalho do terceiro ventrículo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 62008
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Comanda a hipófise e os nervos automáticos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Mantém o corpo em equilíbrio: controla os hormônios e o sistema nervoso autônomo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--mamillary-body",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Base do hipotálamo, no assoalho do terceiro ventrículo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 74877
+     },
+     {
+      "source": "gray-1910",
+      "page": 908
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe o fórnice e manda para a parte da frente do tálamo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 74877
+     },
+     {
+      "source": "corpos-mamilares",
+      "page": 1
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Memória.",
+    "refs": [
+     {
+      "source": "corpos-mamilares",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--habenula",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte de trás do diencéfalo, perto da glândula pineal.",
+    "refs": [
+     {
+      "source": "habenula",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 62032
+     },
+     {
+      "source": "gray-1910",
+      "page": 908
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe a estria medular do tálamo, que vem do sistema límbico.",
+    "refs": [
+     {
+      "source": "habenula",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 62080
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lateral-geniculate-body",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Parte de trás do tálamo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 62209
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe o trato óptico e manda para a área visual, no lobo occipital.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 62209
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Passagem da visão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--medial-geniculate-body",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Parte de trás do tálamo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 62211
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe do colículo inferior e manda para a área da audição, no lobo temporal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 62211
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Passagem da audição.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--stria-medullaris-thalami",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Feixe fino na face de cima do diencéfalo. Termina na habênula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 62080
+     },
+     {
+      "source": "habenula",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--interpeduncular-fossa",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Espaço na base do cérebro, entre os dois pedúnculos cerebrais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83740
+     },
+     {
+      "source": "gray-1910",
+      "page": 908
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--corpus-callosum",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Meio do cérebro, no fundo da fenda entre os dois hemisférios.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "corpo-caloso",
+      "page": 1
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Liga o hemisfério direito ao esquerdo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "corpo-caloso",
+      "page": 1
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Passa informação de um lado do cérebro para o outro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "corpo-caloso",
+      "page": 1
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Os dois lados deixam de conversar. A pessoa pode não conseguir dizer o nome do que o lado direito do cérebro percebeu.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--fornix",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Arco de fibras no meio do cérebro, abaixo do corpo caloso.",
+    "refs": [
+     {
+      "source": "fornice-e-memoria",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 945
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Sai do hipocampo e vai aos corpos mamilares, no hipotálamo.",
+    "refs": [
+     {
+      "source": "fornice-e-memoria",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 61965
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Memória de fatos vividos.",
+    "refs": [
+     {
+      "source": "fornice-e-memoria",
+      "page": 2
+     },
+     {
+      "source": "fornice-e-memoria",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-commissure",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Feixe pequeno que cruza a linha média, na frente do terceiro ventrículo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61961
+     },
+     {
+      "source": "gray-1910",
+      "page": 947
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Liga os dois hemisférios do cérebro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61961
+     },
+     {
+      "source": "comissura-anterior",
+      "page": 1
+     },
+     {
+      "source": "gray-1910",
+      "page": 947
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-commissure",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Feixe fino no teto da parte de trás do terceiro ventrículo.",
+    "refs": [
+     {
+      "source": "comissura-posterior",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 62072
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Reflexo da pupila à luz e olhar para cima e para baixo.",
+    "refs": [
+     {
+      "source": "comissura-posterior",
+      "page": 2
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Dificuldade para olhar para cima ou para baixo.",
+    "refs": [
+     {
+      "source": "comissura-posterior",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--hippocampal-commissure",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre os dois ramos do fórnice, junto ao fim do corpo caloso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61970
+     },
+     {
+      "source": "corpo-caloso",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 945
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Une os dois lados do fórnice.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61970
+     },
+     {
+      "source": "fornice-e-memoria",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--stria-terminalis",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "ligacoes": {
+    "text": "Feixe de fibras que sai da amígdala.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61974
+     },
+     {
+      "source": "fma",
+      "page": 61841
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--septum-pellucidum",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lâmina fina e em pé, no meio do cérebro. O fórnice passa junto dela.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61844
+     },
+     {
+      "source": "septo-pelucido",
+      "page": 5
+     },
+     {
+      "source": "septo-pelucido",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 946
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--white-matter-of-telencephalon",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Miolo do cérebro, abaixo do córtex.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 83930
+     }
+    ]
+   },
+   "funcao": {
+    "text": "São os fios que ligam uma área do cérebro à outra e ao resto do corpo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 12
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--sulcus-interm-prim-jensen",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lobo parietal. Pode separar o giro supramarginal do giro angular.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lateral-ventricle",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Um em cada hemisfério, no fundo do cérebro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 78448
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Abre no terceiro ventrículo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Guarda e faz circular o líquor.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "liquido-cerebrospinal",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--third-ventricle",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Fenda no meio do cérebro, entre os dois tálamos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 78454
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe dos ventrículos laterais e abre no aqueduto do mesencéfalo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Faz circular o líquor.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "liquido-cerebrospinal",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--fourth-ventricle",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Entre o cerebelo, atrás, e a ponte e o bulbo, na frente.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 78469
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe do aqueduto. Abre no espaço em volta do cérebro e da medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Faz circular o líquor.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "liquido-cerebrospinal",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--aqueduct-of-midbrain",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Canal fino que passa por dentro do mesencéfalo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 78467
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Leva o líquor do terceiro para o quarto ventrículo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--choroid-plexus",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Dentro dos quatro ventrículos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "liquido-cerebrospinal",
+      "page": 1
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Produz a maior parte do líquor, filtrando o sangue.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "liquido-cerebrospinal",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--falx-cerebri",
+  "type": "ENVOLTORIO",
+  "fields": {
+   "onde": {
+    "text": "Dobra da dura-máter no meio da cabeça. Vai da crista galli, na frente, até o tentório, atrás.",
+    "refs": [
+     {
+      "source": "foice-do-cerebro",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 83967
+     },
+     {
+      "source": "gray-1910",
+      "page": 968
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Separa os dois hemisférios do cérebro.",
+    "refs": [
+     {
+      "source": "foice-do-cerebro",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 83967
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--tentorium-cerebelli",
+  "type": "ENVOLTORIO",
+  "fields": {
+   "onde": {
+    "text": "Dobra da dura-máter entre o cérebro e o cerebelo. Tem forma de tenda.",
+    "refs": [
+     {
+      "source": "tentorio-do-cerebelo",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 83966
+     }
+    ]
+   },
+   "envolve": {
+    "text": "É o teto do cerebelo e segura o peso do cérebro acima dele.",
+    "refs": [
+     {
+      "source": "tentorio-do-cerebelo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--midbrain",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Alto do tronco encefálico, entre o tálamo e a ponte.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 61993
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Por ele descem as fibras do movimento, nos pedúnculos cerebrais. Dele saem os nervos III e IV.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Une visão, som e toque para virar os olhos e a cabeça. Tem a substância negra e o núcleo rubro, ligados ao movimento.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--pons",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Meio do tronco encefálico, entre o mesencéfalo e o bulbo, na frente do cerebelo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 67943
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Liga o cérebro ao cerebelo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "fma",
+      "page": 67943
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Manda ao cerebelo uma cópia da ordem do movimento. Ajuda a controlar a respiração e a circulação.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--medulla-oblongata",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "Aqui as fibras do movimento cruzam. Por isso a lesão acima do bulbo enfraquece o lado oposto do corpo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "onde": {
+    "text": "Base do tronco encefálico, entre a ponte e a medula espinal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 62004
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Ajuda a controlar a respiração, o coração e a pressão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--pyramid-of-medulla-oblongata",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "É onde o trato corticospinal cruza. Acima dela, a lesão atinge o lado oposto do corpo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "onde": {
+    "text": "Frente do bulbo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 75254
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva a ordem do movimento do córtex para a medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--base-of-peduncle",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente do mesencéfalo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 84360
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva a ordem do movimento do córtex para a ponte, o bulbo e a medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--olive",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Frente e lado do bulbo, ao lado da pirâmide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72243
+     },
+     {
+      "source": "gray-1910",
+      "page": 875
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe do cerebelo e manda de volta para ele.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72243
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "oliva-e-tremor",
+      "page": 2
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva informação ao cerebelo, que ajusta o movimento.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Se a ligação dela com o cerebelo se rompe, pode surgir tremor do palato e dos olhos.",
+    "refs": [
+     {
+      "source": "oliva-e-tremor",
+      "page": 1
+     },
+     {
+      "source": "oliva-e-tremor",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--red-nucleus",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Mesencéfalo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 62407
+     },
+     {
+      "source": "nucleo-rubro",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe do cerebelo e do córtex. Manda para a medula e para a oliva.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "nucleo-rubro",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 62407
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Corrige o movimento e a postura junto com o cerebelo. Em pessoas, a via dele até a medula parece ter pouca função.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "nucleo-rubro",
+      "page": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superior-colliculus",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Parte de trás do mesencéfalo, em cima.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 62403
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe da visão, da audição e do toque. Manda para a medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Vira os olhos e a cabeça para o que chamou a atenção.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--inferior-colliculus",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Parte de trás do mesencéfalo, embaixo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 62404
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe dos núcleos cocleares e manda para o tálamo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 62404
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Passagem da audição.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superior-cerebellar-peduncle",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Liga o cerebelo ao mesencéfalo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "fma",
+      "page": 72495
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Vai ao núcleo rubro e ao tálamo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "fma",
+      "page": 72495
+     }
+    ]
+   },
+   "funcao": {
+    "text": "É a principal saída do cerebelo: leva a correção do movimento.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--vestibular-nuclei",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "Na tontura por perda do labirinto, a reabilitação vestibular cedo e ativa ajuda o cérebro a se adaptar.",
+    "refs": [
+     {
+      "source": "reabilitacao-vestibular",
+      "page": 1
+     },
+     {
+      "source": "reabilitacao-vestibular",
+      "page": 3
+     }
+    ]
+   },
+   "onde": {
+    "text": "Entre a ponte e o bulbo, junto ao quarto ventrículo.",
+    "refs": [
+     {
+      "source": "tronco-na-ressonancia",
+      "page": 6
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebem do labirinto. Mandam para os nervos dos olhos, a medula e o tálamo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Equilíbrio, postura e olhar firme quando a cabeça se move.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-cochlear-nucleus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Alto do bulbo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 54621
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe a audição pelo nervo vestibulococlear e manda para o colículo inferior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 54621
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-cochlear-nucleus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Alto do bulbo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 54624
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe a audição pelo nervo vestibulococlear e manda para o colículo inferior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 54624
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--nucleus-of-oculomotor-nerve",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Mesencéfalo, na altura do colículo superior.",
+    "refs": [
+     {
+      "source": "tronco-na-ressonancia",
+      "page": 6
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Move quatro dos seis músculos que viram o olho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 54510
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--accessory-nucleus-of-oculomotor-nerve",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Mesencéfalo, junto ao núcleo do nervo oculomotor. É também chamado de núcleo de Edinger-Westphal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Fecha a pupila quando há muita luz.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--nucleus-of-trochlear-nerve",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Mesencéfalo, na altura do colículo inferior.",
+    "refs": [
+     {
+      "source": "tronco-na-ressonancia",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 54518
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Move um dos músculos que viram o olho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--nucleus-of-abducens-nerve",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Ponte, junto ao quarto ventrículo.",
+    "refs": [
+     {
+      "source": "tronco-na-ressonancia",
+      "page": 3
+     },
+     {
+      "source": "tronco-na-ressonancia",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 54504
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Move o músculo que vira o olho para fora.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--motor-nucleus-of-facial-nerve",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte de baixo da ponte.",
+    "refs": [
+     {
+      "source": "tronco-na-ressonancia",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 54582
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Move os músculos do rosto.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superior-salivatory-nucleus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Ponte.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72482
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Faz sair saliva, pelo nervo facial.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--inferior-salivatory-nucleus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Bulbo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72601
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Faz sair saliva, pelo nervo glossofaríngeo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--nucleus-ambiguus",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "Comanda a deglutição e a voz.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   },
+   "onde": {
+    "text": "Bulbo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "gray-1910",
+      "page": 883
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Move os músculos da faringe e da laringe, pelo nervo vago, para engolir e falar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-nucleus-of-vagus-nerve",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Bulbo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "fma",
+      "page": 54585
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Diminui os batimentos do coração e fecha os brônquios.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--nucleus-of-solitary-tract",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Bulbo.",
+    "refs": [
+     {
+      "source": "tronco-na-ressonancia",
+      "page": 3
+     },
+     {
+      "source": "tronco-na-ressonancia",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 256691
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe o gosto, pelos nervos facial e glossofaríngeo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Participa do paladar e do controle do coração.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--nucleus-of-accessory-nerve",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte de cima da medula, no pescoço.",
+    "refs": [
+     {
+      "source": "pares-cranianos",
+      "page": 8
+     },
+     {
+      "source": "compressao-de-nervos-do-braco",
+      "page": 2
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Move o esternocleidomastóideo e o trapézio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "gray-1910",
+      "page": 881
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--nucleus-of-hypoglossal-nerve",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Bulbo, junto ao quarto ventrículo.",
+    "refs": [
+     {
+      "source": "tronco-na-ressonancia",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 54505
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Move a língua.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lingula-of-cerebellum",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente e alto do verme, na linha média. É o lóbulo I.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83884
+     },
+     {
+      "source": "gray-1910",
+      "page": 888
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento do corpo, equilíbrio e marcha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--central-lobule",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente e alto do verme, logo atrás da língula. São os lóbulos II e III.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72519
+     },
+     {
+      "source": "gray-1910",
+      "page": 888
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento do corpo, equilíbrio e marcha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--culmen",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Alto do verme. São os lóbulos IV e V.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83886
+     },
+     {
+      "source": "gray-1910",
+      "page": 888
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento do corpo, equilíbrio e marcha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--declive",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Alto do verme, atrás do cúlmen. É o lóbulo VI.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83887
+     },
+     {
+      "source": "gray-1910",
+      "page": 888
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento do corpo, equilíbrio e marcha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--folium-of-vermis",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Faixa fina na parte de trás do verme, entre o declive e o túber.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83889
+     },
+     {
+      "source": "gray-1910",
+      "page": 888
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento do corpo, equilíbrio e marcha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--tuber-of-vermis",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte de trás do verme, embaixo do fólio. É o lóbulo VII B.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83890
+     },
+     {
+      "source": "gray-1910",
+      "page": 888
+     },
+     {
+      "source": "gray-1910",
+      "page": 889
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento do corpo, equilíbrio e marcha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--pyramis-of-vermis",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte de baixo do verme. É o lóbulo VIII.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83888
+     },
+     {
+      "source": "gray-1910",
+      "page": 888
+     },
+     {
+      "source": "gray-1910",
+      "page": 889
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento do corpo, equilíbrio e marcha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--uvula-of-vermis",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte de baixo do verme, entre as duas tonsilas do cerebelo. É o lóbulo IX.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83883
+     },
+     {
+      "source": "gray-1910",
+      "page": 888
+     },
+     {
+      "source": "gray-1910",
+      "page": 889
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento do corpo, equilíbrio e marcha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--nodule-of-vermis",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "Com o flóculo, cuida do equilíbrio. Teste em pé, num pé só e na marcha em linha reta, com um pé na frente do outro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "onde": {
+    "text": "Fim do verme, na parte de baixo. É o lóbulo X.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83882
+     },
+     {
+      "source": "gray-1910",
+      "page": 890
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe do labirinto.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Equilíbrio e marcha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--flocculus",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "Com o nódulo, cuida do equilíbrio. Teste em pé, num pé só e na marcha em linha reta, com um pé na frente do outro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "onde": {
+    "text": "Parte de baixo do cerebelo, um de cada lado. É o lóbulo X do hemisfério.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83881
+     },
+     {
+      "source": "gray-1910",
+      "page": 888
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe do labirinto.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Equilíbrio e marcha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--peduncle-of-flocculus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "ligacoes": {
+    "text": "Feixe que liga o flóculo ao resto do cerebelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72543
+     },
+     {
+      "source": "gray-1910",
+      "page": 890
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--wing-of-central-lobule",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente e alto do cerebelo, dos dois lados do lóbulo central.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76941
+     },
+     {
+      "source": "gray-1910",
+      "page": 888
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento do braço e da perna: compara a ordem do cérebro com o que o corpo sente e corrige.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "funcoes-do-cerebelo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-quadrangular-lobule",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Face de cima do hemisfério do cerebelo, na frente. São os lóbulos IV e V.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72516
+     },
+     {
+      "source": "gray-1910",
+      "page": 888
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento do braço e da perna: compara a ordem do cérebro com o que o corpo sente e corrige.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "funcoes-do-cerebelo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-quadrangular-lobule",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Face de cima do hemisfério do cerebelo, atrás do quadrangular anterior. É o lóbulo VI.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 256399
+     },
+     {
+      "source": "gray-1910",
+      "page": 888
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento do braço e da perna: compara a ordem do cérebro com o que o corpo sente e corrige.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "funcoes-do-cerebelo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superior-semilunar-lobule",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte de trás do hemisfério do cerebelo, em cima. É também chamado de crus I.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72524
+     },
+     {
+      "source": "gray-1910",
+      "page": 888
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Participa mais do pensamento do que do movimento.",
+    "refs": [
+     {
+      "source": "funcoes-do-cerebelo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--inferior-semilunar-lobule",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte de trás do hemisfério do cerebelo, embaixo. É também chamado de crus II.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72525
+     },
+     {
+      "source": "gray-1910",
+      "page": 889
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Participa mais do pensamento do que do movimento.",
+    "refs": [
+     {
+      "source": "funcoes-do-cerebelo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--gracile-lobule",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Face de baixo do hemisfério do cerebelo, entre os lóbulos semilunar inferior e biventral. É o lóbulo VII B.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72523
+     },
+     {
+      "source": "gray-1910",
+      "page": 888
+     },
+     {
+      "source": "gray-1910",
+      "page": 889
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Participa mais do pensamento do que do movimento.",
+    "refs": [
+     {
+      "source": "funcoes-do-cerebelo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--biventral-lobule",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Face de baixo do hemisfério do cerebelo, ao lado da pirâmide do verme. É o lóbulo VIII.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72526
+     },
+     {
+      "source": "gray-1910",
+      "page": 889
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento do braço e da perna: compara a ordem do cérebro com o que o corpo sente e corrige.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "funcoes-do-cerebelo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--tonsil-of-cerebellum",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Face de baixo do cerebelo, ao lado da úvula do verme.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83464
+     },
+     {
+      "source": "gray-1910",
+      "page": 889
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--cornea",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Frente do olho. É transparente.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 58238
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Deixa a luz entrar e ajuda a focar a imagem.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--sclera",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "É o branco do olho. Cobre a maior parte dele.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 58269
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Nela se prendem os músculos que movem o olho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--iris",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Parte colorida do olho, em volta da pupila.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Fecha a pupila na luz forte e abre na luz fraca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lens",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Dentro do olho, atrás da íris.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 58241
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Muda de forma para focar a imagem na retina.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "zonula-ciliar",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--zonular-fibres",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Fios finos entre o corpo ciliar e o cristalino.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "zonula-ciliar",
+      "page": 2
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Seguram o cristalino e ajudam a mudar o foco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "zonula-ciliar",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--retina",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Camada de dentro do olho, no fundo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 58301
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Transforma a luz em sinal nervoso, que sai pelo nervo óptico.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 58301
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--vitreous-body",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Gel que enche o olho, entre o cristalino e a retina.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 58827
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-chamber-of-eyeball",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Espaço com líquido, atrás da córnea.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 58078
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-segment-of-eyeball",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte da frente do olho: córnea, íris, corpo ciliar e cristalino.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 58865
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-segment-of-eyeball",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte do olho atrás do cristalino, com o corpo vítreo e a retina.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 58868
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--suspensory-ligament-of-eyeball",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Faixa de tecido que segura o bulbo do olho dentro da órbita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 322153
+     },
+     {
+      "source": "gray-1910",
+      "page": 1089
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lacrimal-gland",
+  "type": "GLANDULA",
+  "fields": {
+   "onde": {
+    "text": "Órbita, acima do olho e do lado de fora.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "glandula-lacrimal",
+      "page": 1
+     }
+    ]
+   },
+   "produz": {
+    "text": "Lágrima.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "glandula-lacrimal",
+      "page": 4
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Lava e protege o olho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "glandula-lacrimal",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lacrimal-canaliculus",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Canal fino no canto de dentro da pálpebra.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 58245
+     },
+     {
+      "source": "gray-1910",
+      "page": 1118
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva a lágrima do olho para o saco lacrimal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 58245
+     },
+     {
+      "source": "gray-1910",
+      "page": 1118
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--ampulla-of-lacrimal-canaliculus",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte mais larga do canalículo lacrimal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 59585
+     },
+     {
+      "source": "gray-1910",
+      "page": 1118
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lacrimal-sac",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Canto de dentro do olho, num sulco do osso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20289
+     },
+     {
+      "source": "gray-1910",
+      "page": 1118
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Recebe a lágrima dos canalículos e passa para o ducto lacrimonasal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20289
+     },
+     {
+      "source": "gray-1910",
+      "page": 1118
+     },
+     {
+      "source": "gray-1910",
+      "page": 1119
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--nasolacrimal-duct",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Vai do saco lacrimal até dentro do nariz.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 9703
+     },
+     {
+      "source": "gray-1910",
+      "page": 1119
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva a lágrima para o nariz.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 9703
+     },
+     {
+      "source": "gray-1910",
+      "page": 1119
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--tympanic-membrane",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Fim do canal da orelha. Separa a orelha externa da média.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 9595
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Vibra com o som e passa a vibração para os ossículos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--auditory-tube",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Vai da orelha média até a parte da garganta atrás do nariz.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "tuba-auditiva",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 9705
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Iguala a pressão do ar dos dois lados do tímpano. Abre quando se engole.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "tuba-auditiva",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--cochlea",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Orelha interna. Tem forma de caracol.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 60201
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Audição: transforma a vibração em sinal nervoso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--vestibule",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "Quando o labirinto falha, a pessoa sente tontura e perde o equilíbrio. A reabilitação vestibular ajuda a recuperar.",
+    "refs": [
+     {
+      "source": "reabilitacao-vestibular",
+      "page": 1
+     },
+     {
+      "source": "reabilitacao-vestibular",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Orelha interna, entre a cóclea e os canais semicirculares.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "partes": {
+    "text": "Utrículo e sáculo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Equilíbrio: percebe a posição da cabeça.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ }
+]
