@@ -1667,5 +1667,271 @@
    "pages": 11,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "giros-e-sulcos",
+  "type": "ARTIGO",
+  "title": "Toward a Common Terminology for the Gyri and Sulci of the Human Cerebral Cortex",
+  "authors": "Hans J. ten Donkelaar; Nathalie Tzourio-Mazoyer; Jürgen K. Mai",
+  "publisher": "Frontiers in Neuroanatomy, 12:93",
+  "year": 2018,
+  "doi": "10.3389/fnana.2018.00093",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6252390/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 17; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6252390.pdf",
+   "sha256": "8dcb593f8856883682b2cf55879d742b7836928fb97385da3c23041d9adfa39c",
+   "pages": 17,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "giro-fusiforme",
+  "type": "ARTIGO",
+  "title": "Anatomy and white matter connections of the fusiform gyrus",
+  "authors": "Ali H. Palejwala; Kyle P. O’Connor; Camille K. Milton; Chris Anderson; Panayiotis Pelargos; Robert G. Briggs; Andrew K. Conner; Daniel L. O’Donoghue; Chad A. Glenn; Michael E. Sughrue",
+  "publisher": "Scientific Reports, 10(1):13489",
+  "year": 2020,
+  "doi": "10.1038/s41598-020-70410-6",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7417738/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 12. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7417738.pdf",
+   "sha256": "8a41144fc02507845ac7739a98a2a0cc5408be3643a4f71123d1c463a3477897",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "lobulo-parietal-inferior",
+  "type": "ARTIGO",
+  "title": "White matter connections of the inferior parietal lobule: A study of surgical anatomy",
+  "authors": "Joshua D. Burks; Lillian B. Boettcher; Andrew K. Conner; Chad A. Glenn; Phillip A. Bonney; Cordell M. Baker; Robert G. Briggs; Nathan A. Pittman; Daniel L. O'Donoghue; Dee H. Wu; Michael E. Sughrue",
+  "publisher": "Brain and Behavior, 7(4):e00640",
+  "year": 2017,
+  "doi": "10.1002/brb3.640",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5390831/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5390831.pdf",
+   "sha256": "54a3163692cbc03c1b760ff9b4a153b595bf88ffe8b97277df8f8ebac01fdf0e",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "giro-angular",
+  "type": "ARTIGO",
+  "title": "The Angular Gyrus: Multiple Functions and Multiple Subdivisions",
+  "authors": "Mohamed L. Seghier",
+  "publisher": "The Neuroscientist, 19(1):43-61",
+  "year": 2013,
+  "doi": "10.1177/1073858412440596",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4107834/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença no registro do artigo no PMC (Creative Commons Attribution), sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4107834.pdf",
+   "sha256": "456a326498dfec04326872a3e1f8a83d5f56520a499360cbb060bfb3c88a4ba6",
+   "pages": 19,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "propriocepcao-apos-avc",
+  "type": "ARTIGO",
+  "title": "The Right Supramarginal Gyrus Is Important for Proprioception in Healthy and Stroke-Affected Participants: A Functional MRI Study",
+  "authors": "Ettie Ben-Shabat; Thomas A. Matyas; Gaby S. Pell; Amy Brodtmann; Leeanne M. Carey",
+  "publisher": "Frontiers in Neurology, 6",
+  "year": 2015,
+  "doi": "10.3389/fneur.2015.00248",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4668288/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 14, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4668288.pdf",
+   "sha256": "807747592e0be37586bcc07553d0a95d2a1da38886bc3259d4126ed90105b165",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "negligencia-apos-avc",
+  "type": "ARTIGO",
+  "title": "Spatial Neglect in Stroke: Identification, Disease Process and Association with Outcome During Inpatient Rehabilitation",
+  "authors": "Ulrike Hammerbeck; Matthew Gittins; Andy Vail; Lizz Paley; Sarah F Tyson; Audrey Bowen",
+  "publisher": "Brain Sciences, 9(12):374",
+  "year": 2019,
+  "doi": "10.3390/brainsci9120374",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6956021/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 10. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6956021.pdf",
+   "sha256": "138473db3e1acbd7ae98a288516164620128d5b2155dbbd8509cc2189bdd23ff",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "avc-da-cerebral-anterior",
+  "type": "ARTIGO",
+  "title": "Clinical prognosis of isolated anterior cerebral artery territory infarction: a retrospective study",
+  "authors": "Hyungjong Park; Young Seok Jeong; Seo Hyeon Lee; Seong Hwa Jang; Doo Hyuk Kwon; Jeong-Ho Hong; Sung-Il Sohn; Joonsang Yoo",
+  "publisher": "BMC Neurology, 21(1):171",
+  "year": 2021,
+  "doi": "10.1186/s12883-021-02194-9",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8059002/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8059002.pdf",
+   "sha256": "e85a6626d424941fac5203661f0855dd2c04719c6204b8dd5d577c709ab1583e",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "apraxia-no-dia-a-dia",
+  "type": "ARTIGO",
+  "title": "The tool in the brain: apraxia in ADL. Behavioral and neurological correlates of apraxia in daily living",
+  "authors": "Marta M. N. BieÅ„kiewicz; Marie-Luise Brandi; Georg Goldenberg; Charmayne M. L. Hughes; Joachim HermsdÃ¶rfer",
+  "publisher": "Frontiers in Psychology, 5",
+  "year": 2014,
+  "doi": "10.3389/fpsyg.2014.00353",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4005934/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 13, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4005934.pdf",
+   "sha256": "30d3b4bffa545cca20b800fe6f2b4a0402d64c6fc09584c544a1deac1738c09a",
+   "pages": 13,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "cortex-do-cingulo",
+  "type": "ARTIGO",
+  "title": "Function of the Human Cingulate Cortex: A Brainnetome Atlas‐Based Study via Cortical Electrical Stimulation in Patients With Epilepsy",
+  "authors": "Qinqin Deng; Mengyang Wang; Guanpeng Chen; Xiongfei Wang; Zhaofen Yan; Huajun Yang; Yujiao Yang; Minghui Wang; Mengyi Guo; Zhonghua Xiong; Nan Guan; Jian Zhou; Yuguang Guan; Guoming Luan; Tianfu Li; Jing Wang",
+  "publisher": "CNS Neuroscience & Therapeutics, 32(1):e70768",
+  "year": 2026,
+  "doi": "10.1002/cns.70768",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12828339/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12828339.pdf",
+   "sha256": "4934517649fe27ac017c96fa46ccce9d37dbcf52350aec4fe61b4803855fba67",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "alcancar-e-pegar",
+  "type": "ARTIGO",
+  "title": "Contribution of the posterior parietal cortex in reaching, grasping, and using objects and tools",
+  "authors": "Guy Vingerhoets",
+  "publisher": "Frontiers in Psychology, 5",
+  "year": 2014,
+  "doi": "10.3389/fpsyg.2014.00151",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3942635/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 17, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC3942635.pdf",
+   "sha256": "3f468152a79a926893fc7d758160de0d4c4b773d526540df430081f0d321b9a2",
+   "pages": 17,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "cortex-parietal-posterior",
+  "type": "ARTIGO",
+  "title": "The Visuospatial and Sensorimotor Functions of Posterior Parietal Cortex in Drawing Tasks: A Review",
+  "authors": "Shuwei Bai; Wenyan Liu; Yangtai Guan",
+  "publisher": "Frontiers in Aging Neuroscience, 13:717002",
+  "year": 2021,
+  "doi": "10.3389/fnagi.2021.717002",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8551751/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 12; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8551751.pdf",
+   "sha256": "bfa816599159fdc61b78ca4b74e9843379a547e3c68454875f703bb759824859",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "area-motora-suplementar",
+  "type": "ARTIGO",
+  "title": "Insights from the supplementary motor area syndrome in balancing movement initiation and inhibition",
+  "authors": "A. R. E. Potgieser; B. M. de Jong; M. Wagemakers; E. W. Hoving; R. J. M. Groen",
+  "publisher": "Frontiers in Human Neuroscience, 8",
+  "year": 2014,
+  "doi": "10.3389/fnhum.2014.00960",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4246659/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 11, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4246659.pdf",
+   "sha256": "36302bc691c3cda3e7c14b5edb8c115171193f07822a988524f83e744de89d9e",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "cortex-orbitofrontal",
+  "type": "ARTIGO",
+  "title": "The orbitofrontal cortex: reward, emotion and depression",
+  "authors": "Edmund T Rolls; Wei Cheng; Jianfeng Feng",
+  "publisher": "Brain Communications, 2(2):fcaa196",
+  "year": 2020,
+  "doi": "10.1093/braincomms/fcaa196",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7749795/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7749795.pdf",
+   "sha256": "e965f1fef7a2718ab188ed96c12b7fb477de72a69bde9a1fe47ec184d54d278f",
+   "pages": 25,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "cortex-para-hipocampal",
+  "type": "ARTIGO",
+  "title": "The Parahippocampal Cortex Mediates Contextual Associative Memory: Evidence from an fMRI Study",
+  "authors": "Mi Li; Shengfu Lu; Ning Zhong",
+  "publisher": "BioMed Research International, 2016:1-11",
+  "year": 2016,
+  "doi": "10.1155/2016/9860604",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4876207/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4876207.pdf",
+   "sha256": "c5fbfc0517b18299bfcbd39356c7d4b5235a9053faebef38bfd60537de339e76",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
  }
 ]

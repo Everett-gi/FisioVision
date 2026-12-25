@@ -1,0 +1,1604 @@
+[
+ {
+  "conceptId": "nerves--central-sulcus",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Entre o lobo frontal e o lobo parietal. Na frente dele fica o giro pré-central; atrás, o giro pós-central.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 83752
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Separa a área que move da área que sente.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--sulco-lateral",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Lado do cérebro, entre o lobo temporal, embaixo, e os lobos frontal e parietal, em cima. No fundo dele fica a ínsula.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 2
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 5
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 77801
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--parieto-occipital-sulcus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Face medial do cérebro, entre o lobo parietal e o lobo occipital.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 83754
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--calcarine-sulcus",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Face medial do lobo occipital, entre o cúneo, em cima, e o giro lingual, embaixo.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 83749
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Dos dois lados dele fica a área visual primária.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--sulco-pre-central",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lobo frontal, na frente do giro pré-central.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83800
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--postcentral-sulcus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lobo parietal, atrás do giro pós-central.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83774
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superior-frontal-sulcus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lobo frontal, entre os giros frontais superior e médio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83755
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--inferior-frontal-sulcus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lobo frontal, entre os giros frontais médio e inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83757
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superior-temporal-sulcus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lobo temporal, entre os giros temporais superior e médio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83783
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--inferior-temporal-sulcus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lobo temporal, entre os giros temporais médio e inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83784
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--intraparietal-sulcus",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Lobo parietal, entre os lóbulos parietais superior e inferior.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 83772
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Ajuda a alcançar e a pegar objetos: junta o que se vê com a posição da mão.",
+    "refs": [
+     {
+      "source": "alcancar-e-pegar",
+      "page": 1
+     },
+     {
+      "source": "cortex-parietal-posterior",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--occipitotemporal-sulcus-lateral-part",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Face de baixo do lobo temporal, entre o giro temporal inferior e o giro fusiforme.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 61908
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--collateral-sulcus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Face de baixo do cérebro, entre o giro para-hipocampal e o giro fusiforme.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 83751
+     },
+     {
+      "source": "giro-fusiforme",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-transverse-collateral-sulcus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "É um sulco da superfície do cérebro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 275538
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--circular-sulcus-of-insula",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Em volta da ínsula, no fundo do sulco lateral.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--cingulate-sulcus-marginal-part",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Fim do sulco do cíngulo, que sobe na face medial do cérebro logo atrás da ponta do sulco central.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 8
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lunate-sulcus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lado do lobo occipital, no meio do giro occipital médio.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--olfactory-sulcus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Face de baixo do lobo frontal, entre o giro reto e os giros orbitais. Nele se apoiam o bulbo e o trato olfatórios.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--sulcos-orbitais",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Face de baixo do lobo frontal, entre os giros orbitais.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 12
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--transverse-occipital-sulcus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lobo occipital, entre os giros occipitais superior e lateral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 83786
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--paracentral-sulcus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Face medial do lobo frontal, na frente do sulco central.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 5
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--subparietal-sulcus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Face medial do cérebro, entre o fim do sulco do cíngulo e o sulco parieto-occipital.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 5
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 10
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-occipital-sulcus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lado do cérebro. Marca o limite da frente do lobo occipital.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--precentral-gyrus",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "É a área motora primária. Lesão num lado enfraquece o lado oposto do corpo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "onde": {
+    "text": "Lobo frontal, na frente do sulco central.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 61894
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Manda o trato corticospinal até a medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 12
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Comanda o movimento voluntário.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Fraqueza do outro lado do corpo, com sinais de neurônio motor superior: espasticidade, reflexos fortes e sinal de Babinski.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superior-frontal-gyrus",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "A área motora suplementar fica aqui, na face medial. Depois de lesão dela a pessoa quase não inicia o movimento, mesmo com força.",
+    "refs": [
+     {
+      "source": "area-motora-suplementar",
+      "page": 1
+     },
+     {
+      "source": "avc-da-cerebral-anterior",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Alto do lobo frontal, acima do sulco frontal superior. Continua na face medial do cérebro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61857
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 8
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Prepara e dá início ao movimento, pela área motora suplementar.",
+    "refs": [
+     {
+      "source": "area-motora-suplementar",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--middle-frontal-gyrus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lobo frontal, entre os sulcos frontais superior e inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61859
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Participa do uso de ferramentas e dos gestos.",
+    "refs": [
+     {
+      "source": "apraxia-no-dia-a-dia",
+      "page": 6
+     },
+     {
+      "source": "apraxia-no-dia-a-dia",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--opercular-part-of-inferior-frontal-gyrus",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "Faz parte da área de Broca, quase sempre no lado esquerdo. Com lesão, a fala sai pouca e quebrada.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "onde": {
+    "text": "Parte de trás do giro frontal inferior, na frente do giro pré-central.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61981
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Produção da fala.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Afasia de expressão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--triangular-part-of-inferior-frontal-gyrus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Meio do giro frontal inferior, entre a parte orbital e a parte opercular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61980
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Junto com a parte opercular, forma a área de Broca, da produção da fala.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 61980
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--orbital-part-of-inferior-frontal-gyrus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente do giro frontal inferior. Continua na face de baixo do lobo frontal.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 61982
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--giros-orbitais",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Face de baixo do lobo frontal, acima da órbita.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 11
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 12
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Emoção e valor de recompensa: diz se algo é bom ou ruim para a pessoa.",
+    "refs": [
+     {
+      "source": "cortex-orbitofrontal",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--straight-gyrus-gyrus-rectus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Face de baixo do lobo frontal, junto do meio, ao lado do sulco olfatório.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 61893
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--transverse-frontopolar-gyrus-and-sulcus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Ponta da frente do lobo frontal.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--insula-subcentral-gyrus-and-ant-and-post-sulci",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Base do sulco central. Une os giros pré-central e pós-central, logo acima do sulco lateral.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 274737
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--paracentral-gyrus-and-sulcus",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "Move e sente a perna do lado oposto. No AVC da artéria cerebral anterior ele é atingido, e a perna fica mais fraca do que o braço.",
+    "refs": [
+     {
+      "source": "avc-da-cerebral-anterior",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "onde": {
+    "text": "Face medial do cérebro, em volta da ponta do sulco central.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 77534
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento e sensibilidade da perna e do pé do lado oposto.",
+    "refs": [
+     {
+      "source": "avc-da-cerebral-anterior",
+      "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 8
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Fraqueza da perna do lado oposto. Costuma melhorar mais depressa do que a do braço.",
+    "refs": [
+     {
+      "source": "avc-da-cerebral-anterior",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--giro-do-cingulo",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "Lesão pode tirar a iniciativa: a pessoa quase não fala nem age.",
+    "refs": [
+     {
+      "source": "avc-da-cerebral-anterior",
+      "page": 7
+     }
+    ]
+   },
+   "onde": {
+    "text": "Face medial do cérebro, em volta do corpo caloso.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 12
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 8
+     },
+     {
+      "source": "cortex-do-cingulo",
+      "page": 1
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Faz parte do sistema límbico e continua no giro para-hipocampal.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 62434
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Participa da emoção, da dor, da sensibilidade e do movimento.",
+    "refs": [
+     {
+      "source": "cortex-do-cingulo",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--postcentral-gyrus",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "É a área da sensibilidade. O corpo inteiro tem um mapa ali, com a perna na face medial.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "onde": {
+    "text": "Lobo parietal, atrás do sulco central.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 61896
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 6
+     }
+    ]
+   },
+   "ligacoes": {
+    "text": "Recebe do tálamo a sensibilidade do lado oposto do corpo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Percebe toque, dor, temperatura e posição do corpo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superior-parietal-lobule",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Alto do lobo parietal, acima do sulco intraparietal.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 61899
+     },
+     {
+      "source": "cortex-parietal-posterior",
+      "page": 2
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Junta visão e posição do corpo para alcançar e usar objetos.",
+    "refs": [
+     {
+      "source": "alcancar-e-pegar",
+      "page": 1
+     },
+     {
+      "source": "cortex-parietal-posterior",
+      "page": 7
+     },
+     {
+      "source": "apraxia-no-dia-a-dia",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--supramarginal-gyrus",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "Depois de AVC no lado direito, avalie a propriocepção: este giro participa de saber onde está o braço sem olhar.",
+    "refs": [
+     {
+      "source": "propriocepcao-apos-avc",
+      "page": 1
+     },
+     {
+      "source": "propriocepcao-apos-avc",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Lobo parietal, em volta da ponta de trás do sulco lateral.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 61897
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Propriocepção e uso de ferramentas.",
+    "refs": [
+     {
+      "source": "propriocepcao-apos-avc",
+      "page": 1
+     },
+     {
+      "source": "apraxia-no-dia-a-dia",
+      "page": 8
+     },
+     {
+      "source": "lobulo-parietal-inferior",
+      "page": 9
+     }
+    ]
+   },
+   "lesao": {
+    "text": "No lado direito, a lesão do lóbulo parietal inferior pode dar negligência: a pessoa ignora o lado esquerdo. No esquerdo, dificuldade para usar objetos (apraxia).",
+    "refs": [
+     {
+      "source": "lobulo-parietal-inferior",
+      "page": 9
+     },
+     {
+      "source": "negligencia-apos-avc",
+      "page": 1
+     },
+     {
+      "source": "apraxia-no-dia-a-dia",
+      "page": 8
+     },
+     {
+      "source": "apraxia-no-dia-a-dia",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--angular-gyrus",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Lobo parietal, atrás do giro supramarginal e em volta da ponta do sulco temporal superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61898
+     },
+     {
+      "source": "lobulo-parietal-inferior",
+      "page": 2
+     },
+     {
+      "source": "giro-angular",
+      "page": 1
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Junta informações de vários sentidos para dar significado ao que se lê, ouve e conta.",
+    "refs": [
+     {
+      "source": "giro-angular",
+      "page": 1
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Dificuldade para calcular, escrever, reconhecer os dedos e se orientar no espaço.",
+    "refs": [
+     {
+      "source": "giro-angular",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--precuneus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Face medial do lobo parietal, na frente do sulco parieto-occipital.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61900
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 11
+     },
+     {
+      "source": "cortex-parietal-posterior",
+      "page": 2
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Participa do movimento de alcançar.",
+    "refs": [
+     {
+      "source": "cortex-parietal-posterior",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superior-temporal-gyrus-lateral-part",
+  "type": "CENTRAL",
+  "fields": {
+   "pratica": {
+    "text": "A parte de trás é a área de Wernicke. Com lesão, a pessoa não entende bem o que ouve.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   },
+   "onde": {
+    "text": "Alto do lobo temporal, logo abaixo do sulco lateral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61905
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Audição e compreensão da fala.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--transverse-temporal-gyri",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Face de cima do giro temporal superior, escondidos dentro do sulco lateral.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 273671
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Área primária da audição.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--temporal-plane",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Face de cima do giro temporal superior, atrás dos giros temporais transversos. Costuma ser maior no lado esquerdo.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--middle-temporal-gyrus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lado do lobo temporal, entre os sulcos temporais superior e inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61906
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--inferior-temporal-gyrus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte de baixo do lobo temporal, abaixo do sulco temporal inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61907
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lateral-occipitotemporal-gyrus",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Face de baixo dos lobos temporal e occipital, ao lado do sulco colateral. É também chamado de giro fusiforme.",
+    "refs": [
+     {
+      "source": "giro-fusiforme",
+      "page": 1
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 61908
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Reconhece rostos, corpos e palavras.",
+    "refs": [
+     {
+      "source": "giro-fusiforme",
+      "page": 1
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--medial-occipitotemporal-gyrus-parahippocampal",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Face de baixo e medial do lobo temporal. É a continuação do giro do cíngulo.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 11
+     },
+     {
+      "source": "giros-e-sulcos",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 61918
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Memória de fatos vividos e de lugares.",
+    "refs": [
+     {
+      "source": "cortex-para-hipocampal",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--temporal-pole",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Ponta da frente do lobo temporal.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 74890
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--cuneus",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Face medial do lobo occipital, entre o sulco parieto-occipital e o sulco calcarino.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 61903
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Visão. A área visual primária fica nas bordas do sulco calcarino.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lingual-gyrus",
+  "type": "CENTRAL",
+  "fields": {
+   "onde": {
+    "text": "Face medial do lobo occipital, abaixo do sulco calcarino.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 61904
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Visão. A área visual primária fica nas bordas do sulco calcarino.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superior-occipital-gyri",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Alto da face lateral do lobo occipital, atrás do giro angular.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 61901
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Visão, como o resto do lobo occipital.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lateral-occipital-gyrus-middle-occipital-gyrus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Meio da face lateral do lobo occipital, entre os giros occipitais superior e inferior.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 61902
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Visão, como o resto do lobo occipital.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--inferior-occipital-gyrus-and-sulcus",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte de baixo da face lateral do lobo occipital.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 273129
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Visão, como o resto do lobo occipital.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--occipital-pole",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Ponta de trás do cérebro, no fim do lobo occipital.",
+    "refs": [
+     {
+      "source": "giros-e-sulcos",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 74892
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Visão, como o resto do lobo occipital.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ }
+]

@@ -1,4 +1,8 @@
 {
+ "giros-e-sulcos.json": {
+  "date": "2026-12-25",
+  "sha256": "79556fb6d23c8aa0812b1489e9a701c2610feb62661938cf439e073be4d01a3d"
+ },
  "medula-e-pares-cranianos.json": {
   "date": "2026-12-25",
   "sha256": "a0cf20aa4089fb76b06e492e85ccb61f33afc3874e2593a692dbc35908a85802"
