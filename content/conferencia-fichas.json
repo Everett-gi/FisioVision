@@ -2,5 +2,9 @@
  "nervos-do-braco.json": {
   "date": "2026-12-25",
   "sha256": "eb465e45d17af76c2dc2fcce62a4f49c5e918274e8ebe89d2ba1bb641e1dfe59"
+ },
+ "nervos-do-tronco-e-da-perna.json": {
+  "date": "2026-12-25",
+  "sha256": "dd7ac96ab1c99dffdcb159a32b3850e422ffa230cc3d1932550f2262142d2c76"
  }
 }
