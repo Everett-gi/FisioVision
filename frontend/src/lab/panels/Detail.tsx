@@ -11,6 +11,7 @@ import {
 } from '../../api/client'
 import { Link } from '../../nav'
 import { FICHA_FIELDS } from '../../pages/admin/fields'
+import { FichaNotes } from '../../ui/FichaNotes'
 import { LinkedText } from '../../ui/LinkedText'
 import { Citation, ConceptName, EditorialBadge, Skeleton } from '../../ui/parts'
 import { useSourcesPref } from '../../ui/sources'
@@ -151,6 +152,7 @@ function Ficha({ concept }: { concept: Concept }) {
           </div>
         ))}
       </dl>
+      <FichaNotes ficha={ficha.data} />
       {editor && (
         <Link to="/admin/conteudo" search={{ estrutura: concept.id }} className={css.cite}>
           Editar a ficha

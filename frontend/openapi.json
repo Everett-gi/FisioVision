@@ -487,7 +487,7 @@
             "type" : "integer"
           },
           "field" : {
-            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO" ],
+            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO", "SAI", "MOVE", "SENTE", "LESAO", "VEM", "IRRIGA", "ONDE", "FUNCAO", "UNE", "LIMITA", "ARTICULA", "DRENA", "MANDA", "PRODUZ", "ENVOLVE", "LIMITES", "EMBAIXO" ],
             "type" : "string"
           },
           "id" : {
@@ -520,6 +520,9 @@
           },
           "structure" : {
             "$ref" : "#/components/schemas/StructureName"
+          },
+          "systemId" : {
+            "type" : [ "string", "null" ]
           },
           "topicIds" : {
             "items" : {
@@ -1883,7 +1886,7 @@
             "type" : "integer"
           },
           "field" : {
-            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO" ],
+            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO", "SAI", "MOVE", "SENTE", "LESAO", "VEM", "IRRIGA", "ONDE", "FUNCAO", "UNE", "LIMITA", "ARTICULA", "DRENA", "MANDA", "PRODUZ", "ENVOLVE", "LIMITES", "EMBAIXO" ],
             "type" : "string"
           }
         },
@@ -1904,6 +1907,12 @@
             },
             "type" : "array"
           },
+          "systems" : {
+            "items" : {
+              "$ref" : "#/components/schemas/Option"
+            },
+            "type" : "array"
+          },
           "topics" : {
             "items" : {
               "$ref" : "#/components/schemas/Option"
@@ -1911,7 +1920,7 @@
             "type" : "array"
           }
         },
-        "required" : [ "fields", "regions", "topics" ],
+        "required" : [ "fields", "regions", "systems", "topics" ],
         "type" : "object"
       },
       "GenerationReport" : {
@@ -2000,6 +2009,15 @@
           "conceptName" : {
             "type" : [ "string", "null" ]
           },
+          "fieldKeys" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "group" : {
+            "type" : [ "string", "null" ]
+          },
           "id" : {
             "type" : "string"
           },
@@ -2020,9 +2038,13 @@
             }, {
               "type" : "null"
             } ]
+          },
+          "type" : {
+            "enum" : [ "MUSCULO", "NERVO", "CENTRAL", "ARTERIA", "VEIA", "ORGAO", "ARTICULACAO", "OSSO", "LINFONODO", "GLANDULA", "ENVOLTORIO", "REGIAO" ],
+            "type" : "string"
           }
         },
-        "required" : [ "archived", "id", "kind" ],
+        "required" : [ "archived", "fieldKeys", "id", "kind", "type" ],
         "type" : "object"
       },
       "LandmarkView" : {
@@ -3162,7 +3184,7 @@
         "required" : [ "body", "id", "kind", "number", "publishedAt", "title" ],
         "type" : "object"
       },
-      "PublishedView" : {
+      "PublishedEntry" : {
         "properties" : {
           "conceptId" : {
             "type" : "string"
@@ -3172,6 +3194,27 @@
               "type" : "string"
             },
             "type" : "object"
+          }
+        },
+        "required" : [ "conceptId", "fields" ],
+        "type" : "object"
+      },
+      "PublishedView" : {
+        "properties" : {
+          "aiCheckedOn" : {
+            "type" : [ "string", "null" ]
+          },
+          "conceptId" : {
+            "type" : "string"
+          },
+          "fields" : {
+            "additionalProperties" : {
+              "type" : "string"
+            },
+            "type" : "object"
+          },
+          "group" : {
+            "type" : [ "string", "null" ]
           },
           "number" : {
             "format" : "int32",
@@ -3185,9 +3228,13 @@
               "$ref" : "#/components/schemas/Reference"
             },
             "type" : "array"
+          },
+          "type" : {
+            "enum" : [ "MUSCULO", "NERVO", "CENTRAL", "ARTERIA", "VEIA", "ORGAO", "ARTICULACAO", "OSSO", "LINFONODO", "GLANDULA", "ENVOLTORIO", "REGIAO" ],
+            "type" : "string"
           }
         },
-        "required" : [ "conceptId", "fields", "number", "publishedAt", "references" ],
+        "required" : [ "conceptId", "fields", "number", "publishedAt", "references", "type" ],
         "type" : "object"
       },
       "QuestionAdminView" : {
@@ -3203,7 +3250,7 @@
             "type" : [ "string", "null" ]
           },
           "field" : {
-            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO" ],
+            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO", "SAI", "MOVE", "SENTE", "LESAO", "VEM", "IRRIGA", "ONDE", "FUNCAO", "UNE", "LIMITA", "ARTICULA", "DRENA", "MANDA", "PRODUZ", "ENVOLVE", "LIMITES", "EMBAIXO" ],
             "type" : [ "string", "null" ]
           },
           "id" : {
@@ -4542,7 +4589,7 @@
             "type" : "integer"
           },
           "field" : {
-            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO" ],
+            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO", "SAI", "MOVE", "SENTE", "LESAO", "VEM", "IRRIGA", "ONDE", "FUNCAO", "UNE", "LIMITA", "ARTICULA", "DRENA", "MANDA", "PRODUZ", "ENVOLVE", "LIMITES", "EMBAIXO" ],
             "type" : "string"
           },
           "id" : {
@@ -4562,6 +4609,9 @@
           },
           "structure" : {
             "$ref" : "#/components/schemas/StructureName"
+          },
+          "systemId" : {
+            "type" : [ "string", "null" ]
           },
           "topicIds" : {
             "items" : {
@@ -4859,6 +4909,9 @@
       },
       "VersionView" : {
         "properties" : {
+          "aiCheckedOn" : {
+            "type" : [ "string", "null" ]
+          },
           "authorName" : {
             "type" : [ "string", "null" ]
           },
@@ -7533,7 +7586,7 @@
               "*/*" : {
                 "schema" : {
                   "items" : {
-                    "$ref" : "#/components/schemas/PublishedView"
+                    "$ref" : "#/components/schemas/PublishedEntry"
                   },
                   "type" : "array"
                 }
@@ -8527,7 +8580,14 @@
           "name" : "tipo",
           "required" : false,
           "schema" : {
-            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO" ],
+            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO", "SAI", "MOVE", "SENTE", "LESAO", "VEM", "IRRIGA", "ONDE", "FUNCAO", "UNE", "LIMITA", "ARTICULA", "DRENA", "MANDA", "PRODUZ", "ENVOLVE", "LIMITES", "EMBAIXO" ],
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "sistema",
+          "required" : false,
+          "schema" : {
             "type" : "string"
           }
         }, {
@@ -8576,7 +8636,14 @@
           "name" : "tipo",
           "required" : false,
           "schema" : {
-            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO" ],
+            "enum" : [ "ORIGEM", "INSERCAO", "ACAO", "INERVACAO", "SAI", "MOVE", "SENTE", "LESAO", "VEM", "IRRIGA", "ONDE", "FUNCAO", "UNE", "LIMITA", "ARTICULA", "DRENA", "MANDA", "PRODUZ", "ENVOLVE", "LIMITES", "EMBAIXO" ],
+            "type" : "string"
+          }
+        }, {
+          "in" : "query",
+          "name" : "sistema",
+          "required" : false,
+          "schema" : {
             "type" : "string"
           }
         } ],

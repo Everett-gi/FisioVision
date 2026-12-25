@@ -60,7 +60,11 @@ class EditorialFlowTest(private val mvc: MockMvc, private val json: JsonMapper, 
                     concept
             }
         }
-        assertThat(listed()).containsExactly(published)
+        assertThat(published["type"].asString()).isEqualTo("MUSCULO")
+        assertThat(published["aiCheckedOn"].isNull).isTrue()
+        // A lista leva só o que o laboratório precisa; o texto inteiro vem quando a ficha abre.
+        assertThat(listed().single().propertyNames().toList()).containsExactlyInAnyOrder("conceptId", "fields")
+        assertThat(listed().single()["fields"]).isEqualTo(published["fields"])
 
         owner.post("$base/items/$id/revision")
         owner.put(
@@ -102,6 +106,23 @@ class EditorialFlowTest(private val mvc: MockMvc, private val json: JsonMapper, 
             ),
         )
         assertThat(response.code()).isEqualTo("PAGINA_INVALIDA")
+    }
+
+    @Test
+    fun `cada tipo de estrutura tem os seus campos`() {
+        val owner = owner()
+        val concept = "nerves--femoral-nerve"
+        db.forgetFicha(concept)
+        val item = owner.post("$base/fichas", mapOf("conceptId" to concept)).body()
+        assertThat(item["type"].asString()).isEqualTo("NERVO")
+        assertThat(item["fieldKeys"].toList().map { it.asString() })
+            .containsExactly("pratica", "sai", "passa", "move", "sente", "lesao")
+        fun save(field: String) = owner.put(
+            "$base/items/${item["id"].asString()}/draft",
+            mapOf("fields" to mapOf(field to "teste"), "references" to listOf(reference(field, 5))),
+        )
+        assertThat(save("origem").code()).isEqualTo("CAMPO_DESCONHECIDO")
+        assertThat(save("sente").status).isEqualTo(200)
     }
 
     @Test

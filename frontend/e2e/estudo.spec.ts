@@ -28,8 +28,8 @@ test('cartão nasce da ficha publicada, o dono confere e o aluno estuda até o l
   const owner = await (await browser.newContext()).newPage()
   await login(owner, 'admin@exemplo.test')
   await owner.goto('/admin/conteudo')
-  // "muscle" acha mais de cem músculos pelo nome em inglês; computador pega o primeiro livre, celular o último.
-  await owner.getByLabel('Nova ficha: buscar estrutura sem ficha').fill('muscle')
+  // "levator" só acha músculo, que tem origem e inserção; computador pega o primeiro livre, celular o último.
+  await owner.getByLabel('Nova ficha: buscar estrutura sem ficha').fill('levator')
   const options = owner.getByRole('region', { name: 'Nova ficha' }).getByRole('button')
   const picked = mobile ? options.last() : options.first()
   const name = ((await picked.textContent()) ?? '').replace('sem nome em português citado', '').trim()

@@ -1,14 +1,37 @@
 package br.com.fisiovision.content
 
-/** Campo da ficha que vira cartão. A observação fica de fora: não tem pergunta própria. */
+/**
+ * Campo da ficha que vira cartão. Ficam de fora os que não têm resposta curta (por onde passa, ramos, partes) e os que
+ * não têm pergunta própria (observação, na fisioterapia).
+ */
 enum class CardField(val key: String, val question: String) {
     ORIGEM("origem", "Qual é a origem?"),
     INSERCAO("insercao", "Qual é a inserção?"),
     ACAO("acao", "Qual é a ação?"),
     INERVACAO("inervacao", "Qual é a inervação?"),
+    SAI("sai", "De onde sai?"),
+    MOVE("move", "O que move?"),
+    SENTE("sente", "O que sente?"),
+    LESAO("lesao", "O que acontece na lesão?"),
+    VEM("vem", "De onde vem?"),
+    IRRIGA("irriga", "O que irriga?"),
+    ONDE("onde", "Onde fica?"),
+    FUNCAO("funcao", "Qual é a função?"),
+    UNE("une", "O que une?"),
+    LIMITA("limita", "O que limita?"),
+    ARTICULA("articula", "Com quem se articula?"),
+    DRENA("drena", "O que drena?"),
+    MANDA("manda", "Para onde manda a linfa?"),
+    PRODUZ("produz", "O que produz?"),
+    ENVOLVE("envolve", "O que envolve ou protege?"),
+    LIMITES("limites", "Quais são os limites?"),
+    EMBAIXO("embaixo", "O que há embaixo?"),
     ;
 
     companion object {
+        /** Os campos de músculo: só eles geram questão sozinhos. Nos outros tipos, duas fichas dizem quase o mesmo. */
+        val QUIZZED = listOf(ORIGEM, INSERCAO, ACAO, INERVACAO)
+
         fun of(key: String) = entries.first { it.key == key }
     }
 }
@@ -20,13 +43,14 @@ data class StructureName(val text: String, val lang: String)
 
 /**
  * Um cartão publicado, pronto para estudo. A resposta e as fontes são as da ficha publicada agora.
- * `regionId` é uma das quatro regiões; `topicIds`, os nós da taxonomia abaixo dela, se houver.
+ * `regionId` é uma das quatro regiões; `systemId`, o sistema do corpo; `topicIds`, os nós da taxonomia abaixo dela, se houver.
  */
 data class StudyCard(
     val id: String,
     val conceptId: String,
     val structure: StructureName,
     val regionId: String?,
+    val systemId: String?,
     val topicIds: List<String>,
     val field: CardField,
     val question: String,

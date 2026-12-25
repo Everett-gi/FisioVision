@@ -13,6 +13,7 @@ import br.com.fisiovision.content.editorial.Draft
 import br.com.fisiovision.content.editorial.EditorialService
 import br.com.fisiovision.content.editorial.EditorialStore
 import br.com.fisiovision.content.editorial.FichaImporter
+import br.com.fisiovision.content.editorial.FichaType
 import br.com.fisiovision.content.questions.QuestionImporter
 import br.com.fisiovision.content.questions.QuestionService
 import br.com.fisiovision.content.questions.QuestionState
@@ -22,6 +23,7 @@ import br.com.fisiovision.content.questions.QuizService
 import br.com.fisiovision.content.shipped.ShippedDrafts
 import br.com.fisiovision.platform.FisioVisionProperties
 import br.com.fisiovision.platform.persistence.schema.tables.references.ANATOMY_CONCEPT
+import br.com.fisiovision.platform.persistence.schema.tables.references.FLASHCARD
 import org.assertj.core.api.Assertions.assertThat
 import org.jooq.DSLContext
 import org.junit.jupiter.api.Test
@@ -32,6 +34,8 @@ import tools.jackson.databind.JsonNode
 import tools.jackson.databind.json.JsonMapper
 import java.nio.file.Files
 import java.nio.file.Path
+import java.security.MessageDigest
+import java.util.HexFormat
 
 /** O que vem com o app em `content/`: entra uma vez, como rascunho, e o que o dono faz prevalece. */
 class ShippedDraftsTest(
@@ -120,6 +124,50 @@ class ShippedDraftsTest(
         assertThat(questions.view("demo-questao-dois")).isNull()
         // Descartar a que veio com o app deixa o lugar livre para a do dono.
         assertThat(editorial.createFicha(thrown, "dono").open).isNotNull()
+    }
+
+    @Test
+    fun `ficha traz tipo, grupo e a conferência da IA, e acompanha o arquivo até alguém mexer`(@TempDir dir: Path) {
+        val (nerve, edited) = listOf("nerves--sural-nerve", "nerves--saphenous-nerve")
+        fun typed(concept: String, text: String) = """{"conceptId": "$concept", "type": "NERVO", "group": "nervos da perna",
+            "cards": false, "fields": {"sente": {"text": "$text", "refs": [${ref(5)}]}}}"""
+        fun sign() {
+            val text = Files.readString(dir.resolve("fichas/lote.json"))
+            val sha = HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(text.toByteArray()))
+            Files.writeString(
+                dir.resolve("conferencia-fichas.json"),
+                """{"lote.json": {"date": "2026-12-26", "sha256": "$sha"}}""",
+            )
+        }
+        write(dir, "fichas", listOf(typed(nerve, "texto um"), typed(edited, "texto um")))
+        sign()
+        import(dir)
+        val item = fichas.item(fichas.itemForConcept(ContentKind.FICHA_ANATOMICA, nerve)!!)!!
+        assertThat(item.type).isEqualTo(FichaType.NERVO)
+        assertThat(item.group).isEqualTo("nervos da perna")
+        assertThat(item.open!!.aiCheckedOn).isEqualTo("2026-12-26")
+        val mine = fichas.itemForConcept(ContentKind.FICHA_ANATOMICA, edited)!!
+        editorial.edit(mine, Draft(mapOf("sente" to "texto do dono"), draft(edited)!!.references), "dono")
+        assertThat(draft(edited)!!.aiCheckedOn).`as`("a IA não leu o texto do dono").isNull()
+
+        write(dir, "fichas", listOf(typed(nerve, "texto dois"), typed(edited, "texto dois")))
+        import(dir)
+        assertThat(draft(nerve)!!.fields).containsEntry("sente", "texto dois")
+        assertThat(draft(nerve)!!.aiCheckedOn).`as`("arquivo mudado perde a conferência").isNull()
+        assertThat(draft(edited)!!.fields).containsEntry("sente", "texto do dono")
+        sign()
+        import(dir)
+        assertThat(draft(nerve)!!.aiCheckedOn).isEqualTo("2026-12-26")
+
+        editorial.publish(item.id, "dono")
+        val published = fichas.published(ContentKind.FICHA_ANATOMICA, nerve)!!
+        assertThat(published.aiCheckedOn).isEqualTo("2026-12-26")
+        assertThat(published.group).isEqualTo("nervos da perna")
+        assertThat(db.fetchCount(FLASHCARD, FLASHCARD.ITEM_ID.eq(item.id))).`as`("esta só se lê").isZero()
+        write(dir, "fichas", listOf(typed(nerve, "texto três"), typed(edited, "texto três")))
+        import(dir)
+        assertThat(fichas.published(ContentKind.FICHA_ANATOMICA, nerve)!!.fields).containsEntry("sente", "texto dois")
+        editorial.archive(item.id, "dono")
     }
 
     @Test
@@ -256,6 +304,14 @@ class ShippedDraftsTest(
                 assertThat(view).`as`("$concept não entrou").isNotNull()
                 assertThat(view!!.references.map { it.field }.toSet()).`as`(concept).isEqualTo(view.fields.keys)
                 assertThat(view.references).`as`(concept).allSatisfy { assertThat(it.sourceId).isIn(sources) }
+            }
+            assertThat(items("fichas").filter { it["type"] != null }).allSatisfy { file ->
+                val concept = file["conceptId"].asString()
+                assertThat(draft(concept)!!.aiCheckedOn)
+                    .`as`("$concept mudou depois da conferência: compare com as fontes e rode assinar.mjs")
+                    .isNotNull()
+                assertThat(draft(concept)!!.fields).`as`("$concept: nada foi cortado ao salvar")
+                    .isEqualTo(file["fields"].properties().associate { it.key to it.value["text"].asString() })
             }
             val ids = items("questoes").map { it["id"].asString() }
             assertThat(ids).isNotEmpty().doesNotHaveDuplicates().allSatisfy { id ->

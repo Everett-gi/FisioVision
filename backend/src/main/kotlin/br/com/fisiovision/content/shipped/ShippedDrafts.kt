@@ -9,7 +9,10 @@ import org.slf4j.LoggerFactory
 import org.springframework.stereotype.Component
 import org.springframework.transaction.support.TransactionTemplate
 import java.io.File
+import java.security.MessageDigest
 import java.time.Clock
+import java.time.LocalDate
+import java.util.HexFormat
 
 /**
  * O que vem com o app em `content/` entra como rascunho, uma vez só. Depois disso vale o que o dono editou
@@ -67,6 +70,15 @@ class ShippedDrafts(
 
     private fun remember(kind: String, id: String) {
         db.insertInto(s).set(s.KIND, kind).set(s.ID, id).set(s.IMPORTED_AT, clock.instant().toDb()).execute()
+    }
+}
+
+/** A conferência feita por IA de um arquivo: o dia e a impressão digital do texto que ela leu. */
+data class AiCheck(val date: LocalDate, val sha256: String) {
+    /** O dia da conferência, se foi mesmo este texto. Fim de linha do Unix: o arquivo vale no Windows e no Linux. */
+    fun dayFor(text: String): LocalDate? = date.takeIf {
+        val digest = MessageDigest.getInstance("SHA-256").digest(text.replace("\r\n", "\n").toByteArray())
+        sha256 == HexFormat.of().formatHex(digest)
     }
 }
 

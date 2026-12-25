@@ -22,6 +22,7 @@ export type ItemView = Schemas['ItemView']
 export type VersionView = Schemas['VersionView']
 export type Reference = Schemas['Reference']
 export type PublishedFicha = Schemas['PublishedView']
+export type PublishedEntry = Schemas['PublishedEntry']
 export type VersionState = Schemas['VersionView']['state']
 export type AuditPage = Schemas['AuditPage']
 export type StudyCard = Schemas['StudyCard']
@@ -266,13 +267,14 @@ export const meQuery = queryOptions({
   },
 })
 
-/** Ficha publicada de uma estrutura; `null` quando ainda não há. */
+/** As estruturas com ficha publicada. O texto inteiro de cada uma vem na hora de ler. */
 export const fichasQuery = queryOptions({
   queryKey: ['ficha'],
   staleTime,
   queryFn: async ({ signal }) => unwrap(await api.GET('/api/v1/content/fichas', { signal })),
 })
 
+/** Ficha publicada de uma estrutura; `null` quando ainda não há. */
 export const fichaQuery = (conceptId: string) =>
   queryOptions({
     queryKey: ['ficha', conceptId],
@@ -290,12 +292,14 @@ export const fichaQuery = (conceptId: string) =>
 /** Filtros do estudo, com os nomes que vão na URL. */
 export interface StudySearch {
   regiao?: string
+  sistema?: string
   tema?: string
   tipo?: CardField
 }
 
 const studyQuery = (search: StudySearch) => ({
   regiao: search.regiao,
+  sistema: search.sistema,
   tema: search.tema,
   tipo: search.tipo,
 })

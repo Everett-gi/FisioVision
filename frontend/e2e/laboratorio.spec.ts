@@ -165,9 +165,40 @@ test('busca aberta, corte e nomes no palco passam no axe', async ({ page }) => {
   expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(' | ')}`)).toEqual([])
 })
 
+test('ficha de nervo mostra os campos dela, quem conferiu e o grupo', async ({ page }) => {
+  const ficha = {
+    conceptId: 'nerves--sural-nerve',
+    type: 'NERVO',
+    group: 'nervos da pele da perna',
+    number: 1,
+    publishedAt: '2026-12-26T12:00:00Z',
+    aiCheckedOn: '2026-12-26',
+    fields: { sente: 'DEMO sente.', pratica: 'DEMO prática.' },
+    references: [],
+  }
+  await page.route('**/api/v1/content/fichas', (route) =>
+    route.fulfill({ json: [{ conceptId: ficha.conceptId, fields: {} }] }),
+  )
+  await page.route('**/api/v1/content/fichas/nerves--sural-nerve', (route) => route.fulfill({ json: ficha }))
+  for (const url of [
+    '/laboratorio?estrutura=nerves--sural-nerve',
+    '/estudar/leitura?sistema=nervoso&estrutura=nerves--sural-nerve',
+  ]) {
+    await page.goto(url)
+    // O que serve para a fisioterapia vem primeiro.
+    await expect(page.locator('dl dt').filter({ hasText: /^(Na fisioterapia|O que sente)$/ })).toHaveText([
+      'Na fisioterapia',
+      'O que sente',
+    ])
+    await expect(page.getByText('Nenhum profissional de saúde revisou.')).toBeVisible()
+    await expect(page.getByText('nervos da pele da perna')).toBeVisible()
+  }
+})
+
 test('ficha com duas fontes no mesmo campo: cada link tem espaço para o dedo', async ({ page }) => {
   const ficha = {
     conceptId: 'skeleton--scapula',
+    type: 'OSSO',
     number: 1,
     publishedAt: '2026-12-23T12:00:00Z',
     // O nome com link fica bem em cima da primeira fonte: também é vizinho dela.

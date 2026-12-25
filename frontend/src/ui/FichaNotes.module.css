@@ -1,0 +1,18 @@
+/* Vale no laboratório e no resto do app: herda a tinta de quem mostra. */
+.notes {
+  display: grid;
+  gap: var(--space-2);
+  margin-block-start: var(--space-3);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.notes p {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.notes svg {
+  flex: none;
+  margin-block-start: 0.1rem;
+}

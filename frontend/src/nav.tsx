@@ -12,6 +12,7 @@ import {
 import type { CardField, Difficulty, MarkColor, QuestionType, QuizSearch, StudySearch } from './api/client'
 import type { LabSearch } from './lab/address'
 import { readLabSearch } from './lab/address'
+import { SYSTEM_IDS, type SystemId } from './lab/systems'
 import type { CardTab } from './pages/admin/CardsPage'
 import type { ContentTab } from './pages/admin/ContentPage'
 import type { QuestionTab } from './pages/admin/QuestionsPage'
@@ -35,6 +36,7 @@ const none = () => ({})
 
 const study = (q: URLSearchParams): StudySearch => ({
   regiao: text(q.get('regiao')),
+  sistema: oneOf(SYSTEM_IDS, q.get('sistema')),
   tema: text(q.get('tema')),
   tipo: oneOf<CardField>(FIELDS, q.get('tipo')),
 })
@@ -56,8 +58,9 @@ const SEARCH = {
   }),
   '/estudar': study,
   '/estudar/sessao': study,
-  '/estudar/leitura': (q: URLSearchParams): { regiao?: string; estrutura?: string } => ({
+  '/estudar/leitura': (q: URLSearchParams): { regiao?: string; sistema?: SystemId; estrutura?: string } => ({
     regiao: text(q.get('regiao')),
+    sistema: oneOf(SYSTEM_IDS, q.get('sistema')),
     estrutura: text(q.get('estrutura')),
   }),
   '/estudar/progresso': none,

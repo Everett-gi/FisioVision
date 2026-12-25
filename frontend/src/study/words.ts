@@ -5,6 +5,23 @@ export const FIELD_LABELS: Record<CardField, string> = {
   INSERCAO: 'Inserção',
   ACAO: 'Ação',
   INERVACAO: 'Inervação',
+  SAI: 'De onde sai',
+  MOVE: 'O que move',
+  SENTE: 'O que sente',
+  LESAO: 'Na lesão',
+  VEM: 'De onde vem',
+  IRRIGA: 'O que irriga',
+  ONDE: 'Onde fica',
+  FUNCAO: 'Função',
+  UNE: 'O que une',
+  LIMITA: 'O que limita',
+  ARTICULA: 'Com quem se articula',
+  DRENA: 'O que drena',
+  MANDA: 'Para onde manda',
+  PRODUZ: 'O que produz',
+  ENVOLVE: 'O que envolve ou protege',
+  LIMITES: 'Limites',
+  EMBAIXO: 'O que há embaixo',
 }
 
 export const FIELDS = Object.keys(FIELD_LABELS) as CardField[]

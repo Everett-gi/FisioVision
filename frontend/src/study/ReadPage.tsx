@@ -1,11 +1,12 @@
 import { useQuery } from '@tanstack/react-query'
 import { ArrowLeft, ArrowRight, Box } from 'lucide-react'
 import { useEffect, useMemo, useRef } from 'react'
-import { type Concept, catalogQuery, fichasQuery, type PublishedFicha, regionsQuery } from '../api/client'
+import { type Concept, catalogQuery, fichaQuery, fichasQuery, regionsQuery } from '../api/client'
 import { displayName, systemOfConcept } from '../lab/anatomy'
-import { systemName } from '../lab/systems'
+import { SYSTEM_IDS, SYSTEMS, type SystemId, systemName } from '../lab/systems'
 import { Link, useNavigate, useSearch } from '../nav'
 import { FICHA_FIELDS } from '../pages/admin/fields'
+import { FichaNotes } from '../ui/FichaNotes'
 import { formCss } from '../ui/forms'
 import { LinkedText } from '../ui/LinkedText'
 import { Citation, ConceptName, Notice, Skeleton } from '../ui/parts'
@@ -13,11 +14,6 @@ import ui from '../ui/parts.module.css'
 import { useSourcesShown } from '../ui/sources'
 import css from './Study.module.css'
 import { Choice } from './StudyPage'
-
-interface ReadingCard {
-  ficha: PublishedFicha
-  concept: Concept
-}
 
 /** Cartões só de leitura: a ficha publicada inteira, sem pergunta, nota nem limite por dia. Não pede conta. */
 export function ReadPage() {
@@ -30,13 +26,9 @@ export function ReadPage() {
   const all = useMemo(() => {
     const concepts = new Map(catalog.data?.concepts.map((c) => [c.id, c]))
     return (fichas.data ?? [])
-      .flatMap((ficha): ReadingCard[] => {
-        const concept = concepts.get(ficha.conceptId)
-        return concept ? [{ ficha, concept }] : []
-      })
-      .toSorted((a, b) =>
-        displayName(a.concept).text.localeCompare(displayName(b.concept).text, 'pt-BR', { numeric: true }),
-      )
+      .map(({ conceptId }) => concepts.get(conceptId))
+      .filter((concept) => concept !== undefined)
+      .toSorted((a, b) => displayName(a).text.localeCompare(displayName(b).text, 'pt-BR', { numeric: true }))
   }, [fichas.data, catalog.data])
 
   if (fichas.isPending || catalog.isPending) return <Skeleton lines={8} label="Carregando os cartões" />
@@ -52,17 +44,19 @@ export function ReadPage() {
     )
   }
 
-  const cards = all.filter(({ concept }) => !search.regiao || concept.regionId === search.regiao)
+  const inSystem = all.filter((concept) => !search.sistema || systemOfConcept(concept) === search.sistema)
+  const cards = inSystem.filter((concept) => !search.regiao || concept.regionId === search.regiao)
   const index = Math.max(
-    cards.findIndex(({ concept }) => concept.id === search.estrutura),
+    cards.findIndex((concept) => concept.id === search.estrutura),
     0,
   )
   const card = cards[index]
-  const open = (next: { regiao?: string; estrutura?: string }) =>
+  const open = (next: { regiao?: string; sistema?: SystemId; estrutura?: string }) =>
     void navigate({ to: '/estudar/leitura', search: next, replace: true })
+  const { regiao, sistema } = search
   const go = (step: -1 | 1) => {
     const next = cards[(index + step + cards.length) % cards.length]
-    if (next) open({ regiao: search.regiao, estrutura: next.concept.id })
+    if (next) open({ regiao, sistema, estrutura: next.id })
   }
 
   return (
@@ -77,16 +71,16 @@ export function ReadPage() {
       <section className={css.filters} aria-label="Escolher cartões">
         <fieldset className={css.choices}>
           <legend>Região</legend>
-          <Choice pressed={!search.regiao} onClick={() => open({})}>
-            Todas <small>{all.length}</small>
+          <Choice pressed={!regiao} onClick={() => open({ sistema })}>
+            Todas <small>{inSystem.length}</small>
           </Choice>
           {(regions.data ?? []).map((region) => {
-            const n = all.filter(({ concept }) => concept.regionId === region.id).length
+            const n = inSystem.filter((concept) => concept.regionId === region.id).length
             return (
               <Choice
                 key={region.id}
-                pressed={search.regiao === region.id}
-                onClick={() => open({ regiao: region.id })}
+                pressed={regiao === region.id}
+                onClick={() => open({ regiao: region.id, sistema })}
                 disabled={n === 0}
               >
                 {region.name} <small>{n}</small>
@@ -94,15 +88,30 @@ export function ReadPage() {
             )
           })}
         </fieldset>
+        <label className={formCss.field}>
+          <span>Sistema</span>
+          <select
+            className={css.select}
+            value={sistema ?? ''}
+            onChange={(e) => open({ regiao, sistema: SYSTEM_IDS.find((id) => id === e.target.value) })}
+          >
+            <option value="">Todos</option>
+            {SYSTEMS.filter(({ id }) => all.some((concept) => systemOfConcept(concept) === id)).map((s) => (
+              <option key={s.id} value={s.id}>
+                {s.name}
+              </option>
+            ))}
+          </select>
+        </label>
         {card && (
           <label className={formCss.field}>
             <span>Ir para</span>
             <select
               className={css.select}
-              value={card.concept.id}
-              onChange={(e) => open({ regiao: search.regiao, estrutura: e.target.value })}
+              value={card.id}
+              onChange={(e) => open({ regiao, sistema, estrutura: e.target.value })}
             >
-              {cards.map(({ concept }) => (
+              {cards.map((concept) => (
                 <option key={concept.id} value={concept.id}>
                   {displayName(concept).text}
                 </option>
@@ -114,8 +123,8 @@ export function ReadPage() {
 
       {card ? (
         <Reading
-          key={card.concept.id}
-          card={card}
+          key={card.id}
+          concept={card}
           place={`${index + 1} de ${cards.length}`}
           moved={Boolean(search.estrutura)}
           go={cards.length > 1 ? go : undefined}
@@ -123,7 +132,7 @@ export function ReadPage() {
       ) : (
         <p className={css.empty}>
           {all.length
-            ? 'Nenhum cartão publicado nesta região ainda.'
+            ? 'Nenhum cartão publicado com esse filtro ainda.'
             : 'Ainda não há cartões publicados. Eles aparecem aqui quando a ficha da estrutura é publicada.'}
         </p>
       )}
@@ -131,10 +140,11 @@ export function ReadPage() {
   )
 }
 
-function Reading(props: { card: ReadingCard; place: string; moved: boolean; go?: (step: -1 | 1) => void }) {
-  const { card, place, moved, go } = props
+function Reading(props: { concept: Concept; place: string; moved: boolean; go?: (step: -1 | 1) => void }) {
+  const { concept, place, moved, go } = props
   const sources = useSourcesShown()
-  const { concept, ficha } = card
+  const query = useQuery(fichaQuery(concept.id))
+  const ficha = query.data
   const heading = useRef<HTMLHeadingElement>(null)
   // Ao trocar de cartão o foco vai para o nome dele; ao abrir a página, não.
   useEffect(() => {
@@ -167,14 +177,20 @@ function Reading(props: { card: ReadingCard; place: string; moved: boolean; go?:
         )}
       </div>
 
+      {query.isPending && <Skeleton lines={4} label="Carregando a ficha" />}
+      {query.isError && (
+        <Notice title="Não consegui carregar esta ficha" retry={() => void query.refetch()}>
+          Confira sua conexão.
+        </Notice>
+      )}
       <dl className={css.facts}>
-        {FICHA_FIELDS.filter(([key]) => ficha.fields[key]).map(([key, label]) => (
+        {FICHA_FIELDS.filter(([key]) => ficha?.fields[key]).map(([key, label]) => (
           <div key={key}>
             <dt>{label}</dt>
             <dd>
-              <LinkedText text={ficha.fields[key] ?? ''} except={concept.id} />
+              <LinkedText text={ficha?.fields[key] ?? ''} except={concept.id} />
               {sources &&
-                ficha.references
+                ficha?.references
                   .filter((r) => r.field === key)
                   .map((r) => (
                     <span key={`${r.sourceId}-${r.pageStart}`} className={css.factSource}>
@@ -205,6 +221,8 @@ function Reading(props: { card: ReadingCard; place: string; moved: boolean; go?:
           </div>
         )}
       </dl>
+
+      {ficha && <FichaNotes ficha={ficha} />}
 
       <Link to="/laboratorio" search={{ estrutura: concept.id }} className={css.quietLink}>
         <Box size={18} aria-hidden="true" /> Ver no laboratório 3D

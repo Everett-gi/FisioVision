@@ -2,6 +2,7 @@ package br.com.fisiovision.content.cards
 
 import br.com.fisiovision.audit.AuditAction
 import br.com.fisiovision.audit.AuditLog
+import br.com.fisiovision.content.BodySystems
 import br.com.fisiovision.content.CardField
 import br.com.fisiovision.content.CardSource
 import br.com.fisiovision.content.StructureName
@@ -10,6 +11,7 @@ import br.com.fisiovision.content.StudyCards
 import br.com.fisiovision.content.editorial.ContentKind
 import br.com.fisiovision.content.editorial.VersionState
 import br.com.fisiovision.platform.persistence.schema.tables.references.ANATOMY_CONCEPT
+import br.com.fisiovision.platform.persistence.schema.tables.references.ANATOMY_STRUCTURE
 import br.com.fisiovision.platform.persistence.schema.tables.references.CONTENT_ITEM
 import br.com.fisiovision.platform.persistence.schema.tables.references.CONTENT_REFERENCE
 import br.com.fisiovision.platform.persistence.schema.tables.references.CONTENT_VERSION
@@ -38,6 +40,7 @@ data class CardView(
     val conceptId: String,
     val structure: StructureName,
     val regionId: String?,
+    val systemId: String?,
     /** Nós da taxonomia abaixo da região, do mais específico ao mais geral. */
     val topicIds: List<String>,
     val field: CardField,
@@ -144,7 +147,7 @@ class CardService(
     private fun toStudy(card: CardView): StudyCard? {
         if (!card.ready) return null
         return StudyCard(
-            card.id, card.conceptId, card.structure, card.regionId, card.topicIds, card.field,
+            card.id, card.conceptId, card.structure, card.regionId, card.systemId, card.topicIds, card.field,
             card.question, card.answer!!, card.sources, card.contentRevision,
         )
     }
@@ -156,6 +159,7 @@ class CardService(
                 CONTENT_VERSION.STATE.eq(VersionState.PUBLICADO.name),
             )
             .where(CONTENT_ITEM.KIND.eq(ContentKind.FICHA_ANATOMICA.name), CONTENT_ITEM.ARCHIVED_AT.isNull, scope)
+            .and(CONTENT_ITEM.MAKES_CARDS.eq(1))
             .fetch()
         val existing = db.select(f.ITEM_ID, f.FIELD).from(f).fetch().map { it[f.ITEM_ID] to it[f.FIELD] }.toSet()
         var created = 0
@@ -199,6 +203,9 @@ class CardService(
         )
             .from(ANATOMY_CONCEPT).where(ANATOMY_CONCEPT.ID.`in`(rows.map { it[CONTENT_ITEM.CONCEPT_ID] }))
             .fetch().associateBy { it[ANATOMY_CONCEPT.ID]!! }
+        val systems = db.select(ANATOMY_STRUCTURE.CONCEPT_ID, ANATOMY_STRUCTURE.MODEL_ID).from(ANATOMY_STRUCTURE)
+            .where(ANATOMY_STRUCTURE.CONCEPT_ID.`in`(concepts.keys)).orderBy(ANATOMY_STRUCTURE.ID.desc()).fetch()
+            .associate { it[ANATOMY_STRUCTURE.CONCEPT_ID]!! to BodySystems.of(it[ANATOMY_STRUCTURE.MODEL_ID]!!) }
         val references = db.select(
             CONTENT_REFERENCE.ITEM_ID,
             CONTENT_REFERENCE.NUMBER,
@@ -251,6 +258,7 @@ class CardService(
                     else -> StructureName(concept?.get(ANATOMY_CONCEPT.NAME_EN) ?: conceptId, "en")
                 },
                 regionId = concept?.get(ANATOMY_CONCEPT.REGION_ID)?.let { chain(it).last() },
+                systemId = systems[conceptId],
                 topicIds = concept?.get(ANATOMY_CONCEPT.REGION_ID)?.let { chain(it).dropLast(1) }.orEmpty(),
                 field = field,
                 question = field.question,

@@ -106,6 +106,24 @@ class StudyFlowTest(
     }
 
     @Test
+    fun `dá para estudar um sistema só, e o tipo de cartão segue o sistema`() {
+        val owner = owner()
+        val muscle = publishFicha(owner, "muscles--supraespinal", "demo-superior", 40, mapOf("origem" to "um osso"))
+        val nerve = publishFicha(owner, "nerves--ulnar-nerve", "demo-superior", 41, mapOf("lesao" to "mão em garra"))
+        val cards = (cardsOf(owner, muscle) + cardsOf(owner, nerve)).map { it["id"].asString() }
+        owner.post("$admin/cards/publish", mapOf("ids" to cards))
+        val student = student()
+        val overview = student.get("/api/v1/study/overview?sistema=nervoso").body()
+        assertThat(overview["total"].asInt()).isEqualTo(1)
+        val systems = overview["options"]["systems"].toList().map { it["id"].asString() }
+        assertThat(systems).containsExactlyInAnyOrder("muscular", "nervoso")
+        assertThat(overview["options"]["fields"].toList().map { it["field"].asString() }).containsExactly("LESAO")
+        val card = next(student, "?sistema=nervoso")["card"]
+        assertThat(card["question"].asString()).isEqualTo("O que acontece na lesão?")
+        assertThat(card["answer"].asString()).isEqualTo("mão em garra")
+    }
+
+    @Test
     fun `no plano grátis estuda-se o dia, e no pago dá para adiantar os próximos dias`() {
         val owner = owner()
         val item = publishFicha(

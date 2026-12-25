@@ -47,7 +47,8 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Pendências
 
-- **Publicar casos e protocolos** (fase 10): os 11 casos e os 12 protocolos foram conferidos por IA com as fontes em 25/12/2026, e o selo diz isso ([o que mudou](conferencia/clinica.md)). Falta a ordem do dono para pôr no ar.
+- **Protocolo do AVC no hospital** (fase 10): os 11 casos e os outros 11 protocolos foram publicados em 25/12/2026, por ordem do dono. Este fica fora até um fisioterapeuta ler.
+- **Ficha das 1.673 estruturas sem conteúdo** (fase 10): vinte lotes, do 10 ao 29, um PR cada ([ADR-0019](adr/0019-fichas-por-tipo.md)). Falta o dono autorizar o merge, instalar, e mandar publicar. O que ficou sem fonte está na lista de cada lote.
 - **Conferir o que está no ar** (fase 10): as fichas, os cartões, as questões, os mapas, as linhas do tempo e os simulados dos nove lotes foram publicados por ordem do dono, sem ele ter conferido página por página. As listas: [1](conferencia/lote-1.md), [2](conferencia/lote-2.md), [3](conferencia/lote-3.md), [4](conferencia/lote-4.md), [5](conferencia/lote-5.md), [6](conferencia/lote-6.md), [7](conferencia/lote-7.md), [8](conferencia/lote-8.md) e [9](conferencia/lote-9.md).
 - **Importador** (fase 10) de vídeos, com `ShippedDrafts`, como os outros. Só faz sentido quando houver um vídeo com licença confirmada.
 - **Limpar o banco no ar** (fase 10): o dono atualiza e apaga as fontes fechadas pela tela ([passos](COMPUTADOR.md)).
@@ -55,6 +56,18 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 25/12/2026, fichas para todo tipo de estrutura: a base
+
+O dono aprovou o plano: campos próprios para cada tipo, selo da IA nas fichas novas, cartões só das estruturas principais, e os lotes 10 a 29 sem pausa.
+
+- doze tipos de ficha, cada um com os seus campos. O de músculo não mudou
+- a ficha diz quem conferiu e, quando a fonte só fala do grupo, de que grupo ela fala
+- Estudar e os cartões de leitura ganharam o filtro por sistema
+- a lista de fichas que o celular baixa vai sem o texto: com 1.830 fichas seriam cerca de 1,6 MB a cada visita
+- a tabela de cartões foi refeita para aceitar os campos novos. Um teste leva cartão, revisão e progresso de antes para depois da troca
+
+A decisão: [ADR-0019](adr/0019-fichas-por-tipo.md).
 
 ### 25/12/2026, tela mais leve e o dedo como seta
 

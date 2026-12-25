@@ -23,9 +23,15 @@ import java.time.Duration
 import java.time.Instant
 import java.time.ZoneId
 
-data class StudyFilter(val region: String? = null, val topic: String? = null, val field: CardField? = null) {
+data class StudyFilter(
+    val region: String? = null,
+    val topic: String? = null,
+    val field: CardField? = null,
+    val system: String? = null,
+) {
     fun matches(card: StudyCard) = (region == null || card.regionId == region) &&
-        (topic == null || topic in card.topicIds) && (field == null || card.field == field)
+        (topic == null || topic in card.topicIds) && (field == null || card.field == field) &&
+        (system == null || card.systemId == system)
 }
 
 /** Por que o cartão está na fila. */

@@ -34,7 +34,7 @@ test('o dono escreve, confere e publica, e a ficha aparece no laboratório', asy
   // Cada projeto (computador, celular) mexe numa família de músculos diferente: rodam ao mesmo tempo.
   await owner
     .getByLabel('Nova ficha: buscar estrutura sem ficha')
-    .fill(info.project.name === 'celular' ? 'flexor' : 'extensor')
+    .fill(info.project.name === 'celular' ? 'iliocostal' : 'longissimus')
   const options = owner.getByRole('region', { name: 'Nova ficha' }).getByRole('button')
   const name = ((await options.first().textContent()) ?? '')
     .replace('sem nome em português citado', '')
