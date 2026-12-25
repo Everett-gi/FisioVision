@@ -124,6 +124,59 @@ test('laboratório: nenhum nome embaixo de botão, nenhum botão em cima de outr
   }
 })
 
+test('laboratório: com a seta ligada, o dedo mostra os nomes, e tocar no nome abre a ficha', async ({
+  page,
+  browserName,
+}) => {
+  test.slow()
+  await page.goto('/laboratorio?regiao=membro-inferior&camadas=esqueletico')
+  const arrow = page.getByRole('button', { name: 'Usar o dedo como seta' })
+  const finger = await page.evaluate(() => matchMedia('(pointer: coarse)').matches)
+  if (!finger) return expect(arrow).toBeHidden()
+  // Toque de verdade, com o dedo arrastando, só existe no Chrome do Playwright.
+  test.skip(browserName !== 'chromium', 'sem toque arrastado neste navegador')
+
+  const stage = page.getByRole('region', { name: 'Modelo 3D' })
+  await expect(stage.getByRole('toolbar', { name: 'Câmera' })).toBeVisible({ timeout: 30_000 })
+  await expect(stage.getByRole('status')).toHaveCount(0, { timeout: 30_000 })
+  await arrow.click()
+  await expect(arrow).toHaveAttribute('aria-pressed', 'true')
+  await expect(stage.getByRole('status')).toContainText('Passe o dedo')
+
+  const box = await stage.locator('canvas').boundingBox()
+  if (!box) throw new Error('canvas sem tamanho')
+  const device = await page.context().newCDPSession(page)
+  const touch = (type: 'touchStart' | 'touchMove' | 'touchEnd', ...points: [number, number][]) =>
+    device.send('Input.dispatchTouchEvent', { type, touchPoints: points.map(([x, y], id) => ({ x, y, id })) })
+  const name = stage.locator('button[data-tap="true"]')
+  // A pose é fixa, mas a tela muda: atravessa as coxas até a seta, que fica acima do dedo, achar um osso.
+  const y = box.y + box.height * 0.5
+  await touch('touchStart', [box.x + box.width * 0.25, y])
+  for (let step = 0.27; step <= 0.75 && !(await name.isVisible()); step += 0.01) {
+    await touch('touchMove', [box.x + box.width * step, y])
+    await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))))
+  }
+  await touch('touchEnd')
+
+  // O dedo saiu: o nome fica para ler, nada foi escolhido e o corpo não girou.
+  await expect(name).toBeVisible()
+  await expect(stage.getByRole('status')).toHaveCount(0)
+  await expect(page).not.toHaveURL(/estrutura=/)
+  await expect(stage.locator('[data-view]')).toHaveText('Anterior')
+  const inside = await name.evaluate((element) => {
+    const own = element.getBoundingClientRect()
+    const area = element.parentElement?.getBoundingClientRect()
+    return area && own.left >= area.left && own.right <= area.right && own.top >= area.top
+  })
+  expect(inside, 'o nome cabe no palco').toBe(true)
+
+  const bone = await name.locator('strong').innerText()
+  await name.tap()
+  const detail = page.getByRole('region', { name: 'Estrutura escolhida' })
+  await expect(detail.getByRole('heading', { level: 2 })).toHaveText(bone)
+  await expect(name).toBeHidden()
+})
+
 test('laboratório: o aviso fica até o corpo aparecer', async ({ page }) => {
   // Atrasa a medida do palco, como num celular lento: os botões já estão lá, e o palco ainda está vazio.
   await page.addInitScript(() => {

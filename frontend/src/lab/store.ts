@@ -152,6 +152,9 @@ function without(all: ReadonlySet<string>, id: string): ReadonlySet<string> {
   return left
 }
 
+/** Partes da ficha que abrem e fecham. As fontes têm a própria preferência, que vale para o app todo. */
+export type FoldId = 'ficha' | 'fixacoes' | 'acidentes'
+
 export interface LabPrefs {
   quality: Quality
   /** Relevo, brilho e sombra de contato. */
@@ -159,10 +162,16 @@ export interface LabPrefs {
   leftOpen: boolean
   rightOpen: boolean
   favorites: string[]
+  /** O dedo vira seta: passa por cima e mostra o nome, sem girar o corpo. Só vale para toque. */
+  pointer: boolean
+  /** O que fica aberto na ficha, igual para toda estrutura. */
+  folds: Partial<Record<FoldId, boolean>>
   setQuality: (quality: Quality) => void
   toggleRealistic: () => void
   setPanel: (panel: 'leftOpen' | 'rightOpen', open: boolean) => void
   toggleFavorite: (id: string) => void
+  togglePointer: () => void
+  setFold: (fold: FoldId, open: boolean) => void
 }
 
 /** Gosto de cada um, guardado neste aparelho. */
@@ -174,6 +183,8 @@ export const useLabPrefs = create<LabPrefs>()(
       leftOpen: true,
       rightOpen: true,
       favorites: [],
+      pointer: false,
+      folds: { ficha: true },
       setQuality: (quality) => set({ quality }),
       toggleRealistic: () => set((old) => ({ realistic: !old.realistic })),
       setPanel: (panel, open) => set({ [panel]: open }),
@@ -183,6 +194,8 @@ export const useLabPrefs = create<LabPrefs>()(
             ? old.favorites.filter((other) => other !== id)
             : [...old.favorites, id],
         })),
+      togglePointer: () => set((old) => ({ pointer: !old.pointer })),
+      setFold: (fold, open) => set((old) => ({ folds: { ...old.folds, [fold]: open } })),
     }),
     { name: 'laboratorio' },
   ),

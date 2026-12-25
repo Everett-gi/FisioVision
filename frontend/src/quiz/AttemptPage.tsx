@@ -17,8 +17,9 @@ import css from '../study/Study.module.css'
 import { NeedsAccount } from '../study/StudyPage'
 import { FormError, formCss } from '../ui/forms'
 import { LinkedText } from '../ui/LinkedText'
-import { Notice, PageTitle, Place, Skeleton } from '../ui/parts'
+import { Notice, PageTitle, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
+import { SourceList } from '../ui/sources'
 import q from './Quiz.module.css'
 import {
   letter,
@@ -664,15 +665,7 @@ function FeedbackView({ question, feedback }: { question: StudentQuestion; feedb
           <LinkedText text={feedback.explanation} />
         </p>
       )}
-      <ul className={css.sources} aria-label="Fonte">
-        {feedback.sources.map((s) => (
-          <li key={`${s.sourceId}-${s.pageStart}`}>
-            <Link to="/acervo" hash={s.sourceId}>
-              {s.title}, <Place sourceId={s.sourceId} page={s.pageStart} end={s.pageEnd} />
-            </Link>
-          </li>
-        ))}
-      </ul>
+      <SourceList sources={feedback.sources} />
       {question.conceptId && (
         <Link to="/laboratorio" search={{ estrutura: question.conceptId }} className={css.quietLink}>
           <Box size={18} aria-hidden="true" /> Ver no laboratório 3D

@@ -123,8 +123,47 @@
   background: var(--atlas-hover);
 }
 
+.icon[aria-pressed="true"],
+.showing > .icon[aria-expanded="true"] {
+  border-color: var(--atlas-accent);
+  background: var(--atlas-on);
+  color: var(--atlas-accent);
+}
+
 .icon[data-wide="true"] {
   display: none;
+}
+
+.showing {
+  position: relative;
+}
+
+/* Desce do botão, por cima do palco. */
+.choices {
+  position: absolute;
+  inset: calc(100% + var(--space-2)) 0 auto auto;
+  display: grid;
+  gap: var(--space-1);
+  inline-size: 13.5rem;
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--atlas-line);
+  border-radius: 0.5rem;
+  background: var(--atlas-card);
+  box-shadow: 0 6px 20px rgb(0 0 0 / 22%);
+}
+
+.choices legend {
+  float: inline-start;
+  padding: 0;
+  color: var(--atlas-ink-2);
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.choices label {
+  align-items: center;
+  min-block-size: 2.4rem;
 }
 
 .corner {
@@ -142,25 +181,33 @@
   inset: auto var(--space-3) var(--space-3) auto;
   z-index: 2;
   display: grid;
+  gap: 1px;
+  overflow: hidden;
+  border: 1px solid var(--atlas-line);
   border-radius: 0.5rem;
+  background: var(--atlas-line);
   box-shadow: 0 1px 4px rgb(60 40 20 / 14%);
 }
 
 .camera .icon {
+  border: 0;
   border-radius: 0;
   box-shadow: none;
 }
 
-.camera .icon + .icon {
-  border-block-start: 0;
+/* Com mouse, os cinco ficam à vista. No toque, o dedo faz quase tudo: sobram dois, e os outros vêm quando pedidos. */
+.more {
+  display: none;
 }
 
-.camera .icon:first-child {
-  border-radius: 0.5rem 0.5rem 0 0;
-}
+@media (pointer: coarse) {
+  .more {
+    display: grid;
+  }
 
-.camera .icon:last-child {
-  border-radius: 0 0 0.5rem 0.5rem;
+  .camera[data-more="false"] [data-extra="true"] {
+    display: none;
+  }
 }
 
 .compass:not([hidden]) {
@@ -254,6 +301,12 @@
   font-weight: 600;
 }
 
+/* Explica o modo seta sem ficar na frente do dedo. */
+.hint {
+  text-align: center;
+  pointer-events: none;
+}
+
 .region {
   position: absolute;
   inset: auto auto 2.2rem 50%;
@@ -316,20 +369,6 @@
 @container (max-height: 24rem) {
   .camera {
     grid-template-columns: repeat(2, auto);
-    gap: 1px;
-    overflow: hidden;
-    border: 1px solid var(--atlas-line);
-    background: var(--atlas-line);
-  }
-
-  .camera .icon.icon {
-    border: 0;
-    border-radius: 0;
-  }
-
-  .camera .icon:last-child {
-    grid-column: 1 / -1;
-    inline-size: auto;
   }
 
   .credits {
@@ -357,6 +396,32 @@
   .lab[data-chosen="true"] .region button {
     min-inline-size: var(--tap);
     justify-content: center;
+  }
+}
+
+@container (max-height: 24rem) {
+  /* Com mouse são cinco: o último ocupa a linha toda. */
+  @media (pointer: fine) {
+    .camera .icon:nth-last-child(2) {
+      grid-column: 1 / -1;
+      inline-size: auto;
+    }
+  }
+}
+
+/* Palco baixo: o menu em duas colunas cabe inteiro. */
+@container (max-height: 19rem) {
+  .choices {
+    grid-template-columns: 1fr 1fr;
+    column-gap: var(--space-3);
+    inline-size: min(20rem, calc(100cqi - 7.5rem));
+    max-block-size: calc(100cqb - 5rem);
+    padding: var(--space-2) var(--space-3);
+    overflow-y: auto;
+  }
+
+  .choices legend {
+    grid-column: 1 / -1;
   }
 }
 

@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, type Page, test } from '@playwright/test'
-import { login } from './helpers'
+import { login, showSources } from './helpers'
 
 async function axe(page: Page) {
   for (const colorScheme of ['dark', 'light'] as const) {
@@ -100,6 +100,7 @@ test('linha do tempo publicada sai em ordem, com fonte em cada evento', async ({
   await expect(events.nth(0)).toContainText('evento anterior de demonstração')
   await expect(events.nth(1)).toContainText('evento posterior de demonstração')
   await events.nth(0).getByText('evento anterior de demonstração').click()
+  await showSources(visitor)
   await expect(events.nth(0).getByRole('link', { name: /item 1/ })).toBeVisible()
   await axe(visitor)
 })

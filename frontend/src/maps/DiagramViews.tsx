@@ -5,6 +5,7 @@ import { Link } from '../nav'
 import { formCss } from '../ui/forms'
 import { Citation } from '../ui/parts'
 import ui from '../ui/parts.module.css'
+import { useSourcesShown } from '../ui/sources'
 import css from './Maps.module.css'
 import {
   GROUP_LABELS,
@@ -23,7 +24,8 @@ import { counting, UNITS, when } from './when'
 type Ref = MapNode['refs'][number]
 
 function Refs({ refs }: { refs: Ref[] }) {
-  if (refs.length === 0) return null
+  const shown = useSourcesShown()
+  if (!shown || refs.length === 0) return null
   return (
     <span className={css.refs}>
       {refs.map((r) => (

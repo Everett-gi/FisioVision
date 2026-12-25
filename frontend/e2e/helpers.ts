@@ -27,6 +27,21 @@ export async function givePaidPlan(owner: Page, email: string) {
   expect(status).toBe(204)
 }
 
+/** As fontes começam escondidas (ADR-0018). Fora do laboratório, o botão fica no alto da tela. */
+export async function showSources(page: Page) {
+  const button = page.getByRole('button', { name: 'Fontes', exact: true })
+  await button.click()
+  await expect(button).toHaveAttribute('aria-pressed', 'true')
+}
+
+/** Partes da ficha do laboratório: abre a que estiver fechada. */
+export async function openFold(page: Page, name: 'Acidentes ósseos' | 'Fontes') {
+  const fold = page.getByRole('region', { name, exact: true })
+  const button = fold.getByRole('heading').getByRole('button')
+  if ((await button.getAttribute('aria-expanded')) === 'false') await button.click()
+  return fold
+}
+
 /** Busca do laboratório, pelo teclado, como quem não usa o mouse. */
 export async function findStructure(page: Page, name: string) {
   await page.getByRole('button', { name: 'Buscar estrutura' }).press('Enter')

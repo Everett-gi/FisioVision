@@ -13,6 +13,7 @@ import {
 import { Link, useNavigate } from '../nav'
 import { FormError, formCss } from '../ui/forms'
 import { Citation, ConceptName, Place } from '../ui/parts'
+import { useSourcesShown } from '../ui/sources'
 import css from './Clinical.module.css'
 import { EVIDENCE_LABELS, needsCaution, sealLine } from './words'
 
@@ -27,7 +28,8 @@ export function EducationalNotice({ text }: { text: string }) {
 }
 
 export function Refs({ refs }: { refs: QuestionRef[] }) {
-  if (refs.length === 0) return null
+  const shown = useSourcesShown()
+  if (!shown || refs.length === 0) return null
   return (
     <span className={css.refs}>
       {refs.map((r) => (

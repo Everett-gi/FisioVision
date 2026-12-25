@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, type Page, test } from '@playwright/test'
-import { login } from './helpers'
+import { login, showSources } from './helpers'
 
 // Em ordem: a prática do segundo teste usa a questão publicada no primeiro.
 test.describe.configure({ mode: 'serial' })
@@ -87,6 +87,7 @@ test('o dono escreve a questão e monta o simulado; o aluno faz a prova e vê a 
   await student.getByRole('button', { name: 'Finalizar agora' }).click()
   await expect(student.getByRole('heading', { level: 1 })).toHaveText('1 de 1 (100%)')
   await expect(student.getByText('explicação de demonstração')).toBeVisible()
+  await showSources(student)
   await expect(student.getByRole('list', { name: 'Fonte' })).toContainText('item 3')
   await axe(student)
 })
@@ -104,6 +105,7 @@ test('prática em modo estudo corrige na hora', async ({ page }) => {
   await page.getByRole('radio').first().check()
   await page.getByRole('button', { name: 'Conferir' }).click()
   await expect(page.getByRole('heading', { level: 3, name: /Certo|Errado/ })).toBeVisible()
+  await showSources(page)
   await expect(page.getByRole('list', { name: 'Fonte' })).toBeVisible()
   await axe(page)
   await page.getByRole('button', { name: 'Finalizar a prática' }).click()

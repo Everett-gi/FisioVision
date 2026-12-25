@@ -5,33 +5,33 @@ import {
   type Catalog,
   type Concept,
   fichaQuery,
-  type Landmark,
   meQuery,
+  type PublishedFicha,
   quizOverviewQuery,
 } from '../../api/client'
 import { Link } from '../../nav'
 import { FICHA_FIELDS } from '../../pages/admin/fields'
 import { LinkedText } from '../../ui/LinkedText'
 import { Citation, ConceptName, EditorialBadge, Skeleton } from '../../ui/parts'
+import { useSourcesPref } from '../../ui/sources'
 import { displayName, isBone, systemOfConcept } from '../anatomy'
 import { type AttachmentKind, groupAttachments } from '../attachments'
 import { useLab, useLabPrefs } from '../store'
 import { areaName, systemColor, systemName } from '../systems'
 import css from './Panels.module.css'
-import { Pill, Swatch, Tool } from './parts'
+import { Fold, Pill, Swatch, Tool } from './parts'
 
 interface DetailProps {
   concept: Concept
   catalog: Catalog
   byId: ReadonlyMap<string, Concept>
   kinds: ReadonlyMap<string, AttachmentKind>
-  onFrame: () => void
 }
 
 const SIDE_WORDS = { DIREITO: 'lado direito', ESQUERDO: 'lado esquerdo' } as const
 
 /** Painel da direita com uma estrutura escolhida. */
-export function Detail({ concept, catalog, byId, kinds, onFrame }: DetailProps) {
+export function Detail({ concept, catalog, byId, kinds }: DetailProps) {
   const lab = useLab()
   const favorite = useLabPrefs((state) => state.favorites.includes(concept.id))
   const toggleFavorite = useLabPrefs((state) => state.toggleFavorite)
@@ -90,8 +90,7 @@ export function Detail({ concept, catalog, byId, kinds, onFrame }: DetailProps) 
           </Pill>
         </fieldset>
       )}
-      <div className={css.grid2}>
-        <Tool onClick={onFrame}>Enquadrar</Tool>
+      <div className={css.actions}>
         <Tool pressed={lab.isolated} onClick={() => lab.toggle('isolated')}>
           Isolar
         </Tool>
@@ -103,24 +102,28 @@ export function Detail({ concept, catalog, byId, kinds, onFrame }: DetailProps) 
             className={css.tool}
             data-strong="true"
           >
-            Ficha completa
+            Ler a ficha
           </Link>
         )}
       </div>
 
-      <Ficha concept={concept} />
-      <Attachments concept={concept} attached={attached} byId={byId} kinds={kinds} />
-      <Landmarks bone={concept} />
+      <div>
+        <Ficha concept={concept} />
+        <Attachments concept={concept} attached={attached} byId={byId} kinds={kinds} />
+        <Landmarks bone={concept} />
+        <Sources concept={concept} references={ficha.data?.references ?? []} />
+      </div>
       <Practice conceptId={concept.id} />
-      <Origin concept={concept} />
     </section>
   )
 }
 
-/** Ficha publicada: só o que passou por conferência aparece aqui, com a fonte de cada campo. */
+/** Ficha publicada: só o que passou por conferência aparece aqui. De onde veio cada campo fica em Fontes. */
 function Ficha({ concept }: { concept: Concept }) {
   const ficha = useQuery(fichaQuery(concept.id))
   const me = useQuery(meQuery)
+  const open = useLabPrefs((state) => state.folds.ficha ?? false)
+  const setFold = useLabPrefs((state) => state.setFold)
   const editor = me.data?.permissions.includes('conteudo:publicar')
   if (ficha.isPending) return <Skeleton lines={3} label="Carregando a ficha" />
   if (!ficha.data) {
@@ -135,22 +138,15 @@ function Ficha({ concept }: { concept: Concept }) {
       </p>
     )
   }
-  const { fields, references } = ficha.data
+  const { fields } = ficha.data
   return (
-    <section aria-label="Ficha">
+    <Fold title="Ficha" open={open} onToggle={(next) => setFold('ficha', next)}>
       <dl className={css.facts}>
         {FICHA_FIELDS.filter(([key]) => fields[key]).map(([key, label]) => (
           <div key={key}>
             <dt>{label}</dt>
             <dd>
               <LinkedText text={fields[key] ?? ''} except={concept.id} />
-              {references
-                .filter((r) => r.field === key)
-                .map((r) => (
-                  <span key={`${r.sourceId}-${r.pageStart}`} className={css.cite}>
-                    <Citation sourceId={r.sourceId} page={r.pageStart} end={r.pageEnd} />
-                  </span>
-                ))}
             </dd>
           </div>
         ))}
@@ -160,7 +156,7 @@ function Ficha({ concept }: { concept: Concept }) {
           Editar a ficha
         </Link>
       )}
-    </section>
+    </Fold>
   )
 }
 
@@ -173,6 +169,8 @@ function Attachments(props: {
 }) {
   const { concept, attached, byId, kinds } = props
   const select = useLab((state) => state.select)
+  const open = useLabPrefs((state) => state.folds.fixacoes ?? false)
+  const setFold = useLabPrefs((state) => state.setFold)
   if (!attached.length) return null
   const muscle = attached[0]?.muscleId === concept.id
   const groups = groupAttachments(attached, kinds, muscle ? 'boneId' : 'muscleId')
@@ -182,8 +180,12 @@ function Attachments(props: {
     ['fixacao', muscle ? 'Também se prende em' : 'Também se prendem', groups.fixacao],
   ] as const
   return (
-    <section className={css.group}>
-      <h3>{muscle ? 'Ossos de fixação' : 'Músculos que se fixam aqui'}</h3>
+    <Fold
+      title={muscle ? 'Ossos de fixação' : 'Músculos que se fixam aqui'}
+      count={new Set(rows.flatMap(([, , ids]) => ids)).size}
+      open={open}
+      onToggle={(next) => setFold('fixacoes', next)}
+    >
       <dl className={css.facts}>
         {rows
           .filter(([, , ids]) => ids.length)
@@ -216,7 +218,7 @@ function Attachments(props: {
           se é origem ou inserção.
         </p>
       )}
-    </section>
+    </Fold>
   )
 }
 
@@ -224,6 +226,8 @@ function Attachments(props: {
 function Landmarks({ bone }: { bone: Concept }) {
   const active = useLab((state) => state.landmark)
   const setLandmark = useLab((state) => state.setLandmark)
+  const kept = useLabPrefs((state) => state.folds.acidentes ?? false)
+  const setFold = useLabPrefs((state) => state.setFold)
   if (!bone.landmarks.length) {
     return isBone(bone) ? (
       <p className={css.note}>A terminologia anatômica não dá nome a acidentes deste osso.</p>
@@ -232,8 +236,12 @@ function Landmarks({ bone }: { bone: Concept }) {
   const marked = bone.landmarks.filter((l) => l.at)
   const named = bone.landmarks.filter((l) => !l.at)
   return (
-    <section className={css.group} aria-label="Acidentes ósseos">
-      <h3>Acidentes ósseos ({bone.landmarks.length})</h3>
+    <Fold
+      title="Acidentes ósseos"
+      count={bone.landmarks.length}
+      open={kept}
+      onToggle={(next) => setFold('acidentes', next)}
+    >
       {marked.length > 0 && (
         <ul className={css.landmarks}>
           {marked.map((landmark) => (
@@ -255,20 +263,75 @@ function Landmarks({ bone }: { bone: Concept }) {
           {named.map((l) => l.name).join('; ')}.
         </p>
       )}
-      <LandmarkSource landmarks={bone.landmarks} />
-    </section>
+    </Fold>
   )
 }
 
-/** Os acidentes de um osso vêm seguidos na mesma lista: uma citação serve a todos. */
-function LandmarkSource({ landmarks }: { landmarks: Landmark[] }) {
-  const [first] = landmarks
-  if (!first) return null
-  const pages = landmarks.map((l) => l.page)
+/** De onde vem tudo que a ficha mostra: o nome, cada campo, os acidentes e a peça 3D. Num lugar só, e só se pedir. */
+function Sources({ concept, references }: { concept: Concept; references: PublishedFicha['references'] }) {
+  const { shown, toggle } = useSourcesPref()
+  const name = concept.portugueseName
+  const [landmark] = concept.landmarks
+  // Os acidentes de um osso vêm seguidos na mesma lista: uma citação serve a todos.
+  const pages = concept.landmarks.map((l) => l.page)
   return (
-    <p className={css.cite}>
-      <Citation sourceId={first.sourceId} page={Math.min(...pages)} end={Math.max(...pages)} />
-    </p>
+    <Fold title="Fontes" open={shown} onToggle={toggle}>
+      <dl className={css.sources}>
+        <div>
+          <dt>Nome</dt>
+          <dd>
+            {name ? (
+              <>
+                <Citation sourceId={name.sourceId} page={name.page} /> <EditorialBadge state={name.state} />
+              </>
+            ) : (
+              'As fontes do acervo ainda não dão um nome em português para esta estrutura.'
+            )}
+          </dd>
+        </div>
+        {FICHA_FIELDS.map(([key, label]) => {
+          const own = references.filter((r) => r.field === key)
+          return own.length > 0 ? (
+            <div key={key}>
+              <dt>{label}</dt>
+              {own.map((r) => (
+                <dd key={`${r.sourceId}-${r.pageStart}`}>
+                  <Citation sourceId={r.sourceId} page={r.pageStart} end={r.pageEnd} />
+                </dd>
+              ))}
+            </div>
+          ) : null
+        })}
+        {landmark && (
+          <div>
+            <dt>Acidentes ósseos</dt>
+            <dd>
+              <Citation sourceId={landmark.sourceId} page={Math.min(...pages)} end={Math.max(...pages)} />
+            </dd>
+          </div>
+        )}
+        <div>
+          <dt>Peça 3D</dt>
+          <dd>
+            {concept.modelSourceId ? (
+              <>
+                <Link to="/acervo" hash={concept.modelSourceId}>
+                  Atlas Anatômico Humano
+                </Link>
+                , CC BY-SA. Pode ser esquemática: mostra o lugar, não a medida.
+              </>
+            ) : (
+              <>
+                <Link to="/acervo" hash="anatomed-modelos-3d">
+                  Anatomed, Z-Anatomy e BodyParts3D
+                </Link>
+                , CC BY-SA
+              </>
+            )}
+          </dd>
+        </div>
+      </dl>
+    </Fold>
   )
 }
 
@@ -282,31 +345,5 @@ function Practice({ conceptId }: { conceptId: string }) {
     <Link to="/questoes" search={{ estrutura: conceptId }} className={css.tool}>
       {count === 1 ? 'Praticar 1 questão' : `Praticar ${count} questões`}
     </Link>
-  )
-}
-
-/** De onde vêm o nome e, quando é de outra fonte, a peça. */
-function Origin({ concept }: { concept: Concept }) {
-  const cited = concept.portugueseName
-  return (
-    <div className={css.origin}>
-      {cited ? (
-        <p>
-          Nome: <Citation sourceId={cited.sourceId} page={cited.page} />{' '}
-          <EditorialBadge state={cited.state} />
-        </p>
-      ) : (
-        <p>As fontes do acervo ainda não dão um nome em português para esta estrutura.</p>
-      )}
-      {concept.modelSourceId && (
-        <p>
-          Peça 3D:{' '}
-          <Link to="/acervo" hash={concept.modelSourceId}>
-            Atlas Anatômico Humano
-          </Link>
-          . Pode ser esquemática: mostra o lugar, não a medida.
-        </p>
-      )}
-    </div>
   )
 }

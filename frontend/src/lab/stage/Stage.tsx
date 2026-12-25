@@ -1,6 +1,14 @@
 import { Canvas, useFrame, useThree } from '@react-three/fiber'
 import { EffectComposer, N8AO } from '@react-three/postprocessing'
-import { useCallback, useEffect, useImperativeHandle, useMemo, useRef, useState } from 'react'
+import {
+  useCallback,
+  useEffect,
+  useImperativeHandle,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+} from 'react'
 import {
   CanvasTexture,
   type DirectionalLight,
@@ -11,9 +19,10 @@ import {
   Vector3,
 } from 'three'
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
+import type { SideId } from '../address'
 import { displayName } from '../anatomy'
 import type { AttachmentKind } from '../attachments'
-import { useLab } from '../store'
+import { useLab, useLabPrefs } from '../store'
 import { systemName, systemOf } from '../systems'
 import { Anatomy } from './Anatomy'
 import { layOut, type Mark, type Rect } from './marks'
@@ -41,6 +50,8 @@ interface StageProps {
   onMark: (mark: Mark) => void
   /** O primeiro quadro já está na tela. */
   onDrawn: () => void
+  /** A seta do dedo apontou para algum lugar. */
+  onAim: () => void
   compass: React.RefObject<HTMLElement | null>
   ref: React.Ref<StageHandle>
 }
@@ -266,6 +277,11 @@ function Photographer({ ref }: { ref: React.Ref<{ photo: () => Promise<Blob | nu
   return null
 }
 
+/** Em pontos da tela: folga entre o nome e quem aponta, largura da seta e margem do palco. */
+const TIP_GAP = 14
+const ARROW_WIDTH = 24
+const EDGE = 8
+
 /** Palco 3D. Só decora: tudo que ele faz também existe nos painéis, em texto e por teclado. */
 export default function Stage({
   loaded,
@@ -277,16 +293,20 @@ export default function Stage({
   dark,
   onMark,
   onDrawn,
+  onAim,
   compass,
   ref,
 }: StageProps) {
   const layer = useRef<HTMLDivElement>(null)
-  const tip = useRef<HTMLDivElement>(null)
+  const tip = useRef<HTMLButtonElement>(null)
+  const arrow = useRef<SVGSVGElement>(null)
   const rig = useRef<RigHandle>(null)
   const camera = useRef<{ photo: () => Promise<Blob | null> }>(null)
   const names = useLab((state) => state.names)
   const landmark = useLab((state) => state.landmark)
+  const pointer = useLabPrefs((state) => state.pointer)
   const [under, setUnder] = useState<Piece>()
+  const [aiming, setAiming] = useState(false)
 
   useImperativeHandle(ref, () => ({
     lookFrom: (view) => rig.current?.lookFrom(view),
@@ -296,10 +316,37 @@ export default function Stage({
     photo: () => camera.current?.photo() ?? Promise.resolve(null),
   }))
 
-  const onHover = useCallback((piece: Piece | undefined, x: number, y: number) => {
-    setUnder(piece)
-    if (tip.current) tip.current.style.transform = `translate(${x + 14}px, ${y + 14}px)`
+  const spot = useRef({ x: 0, y: 0, byFinger: false })
+  /** O nome fica junto de quem aponta e nunca sai do palco. Com o dedo, vai acima da seta, onde a mão não cobre. */
+  const placeTip = useCallback(() => {
+    const element = tip.current
+    const area = element?.parentElement
+    if (!element || !area) return
+    const { x, y, byFinger } = spot.current
+    const { offsetWidth: width, offsetHeight: height } = element
+    const { clientWidth, clientHeight } = area
+    const beside = (gap: number) => (x + gap + width > clientWidth - EDGE ? x - TIP_GAP - width : x + gap)
+    const roomAbove = y - TIP_GAP - height >= EDGE
+    const left = byFinger ? (roomAbove ? x - width / 2 : beside(ARROW_WIDTH + TIP_GAP)) : beside(TIP_GAP)
+    const below = y + TIP_GAP + height <= clientHeight - EDGE && !byFinger
+    const top = below ? y + TIP_GAP : y - TIP_GAP - height
+    const within = (value: number, size: number, room: number) =>
+      Math.max(EDGE, Math.min(value, room - size - EDGE))
+    element.style.transform = `translate(${within(left, width, clientWidth)}px, ${within(top, height, clientHeight)}px)`
   }, [])
+  const onHover = useCallback(
+    (piece: Piece | undefined, x: number, y: number, byFinger: boolean) => {
+      spot.current = { x, y, byFinger }
+      setUnder(piece)
+      setAiming(byFinger)
+      if (byFinger) onAim()
+      if (arrow.current) arrow.current.style.transform = `translate(${x}px, ${y}px)`
+      placeTip()
+    },
+    [onAim, placeTip],
+  )
+  // Nome novo tem outro tamanho: acerta o lugar antes de aparecer.
+  useLayoutEffect(placeTip)
   // Sombra de contato sai da profundidade: no corte ela mostraria que a peça é oca, e no fluxo custa caro por quadro.
   const plain = useLab((state) => Boolean(state.extras.sangue || state.extras.impulsos || state.cut.on))
 
@@ -354,15 +401,36 @@ export default function Stage({
         ))}
       </div>
 
-      <div ref={tip} className={css.tip} hidden={!under?.concept || !names}>
+      {pointer && (
+        <svg ref={arrow} className={css.arrow} data-on={aiming} viewBox="0 0 16 22" aria-hidden="true">
+          <path d="M1 1v16l4.4-4.1 2.9 6.9 3-1.3-2.9-6.7h6z" />
+        </svg>
+      )}
+      {/* Com a seta, o nome é também o botão que abre a ficha. Com o mouse, basta clicar na peça. */}
+      <button
+        ref={tip}
+        type="button"
+        tabIndex={-1}
+        className={css.tip}
+        data-tap={aiming}
+        hidden={!under?.concept || !(names || aiming)}
+        onClick={() => {
+          if (!under?.concept) return
+          const side = under.side === 'MEDIANO' ? undefined : (under.side as SideId)
+          useLab.getState().select(under.concept.id, side)
+        }}
+      >
         {under?.concept && (
           <>
             <strong>{displayName(under.concept).text}</strong>
             {under.side !== 'MEDIANO' && ` · ${under.side.toLowerCase()}`}
-            <small>{systemName(systemOf(under.model))}</small>
+            <small>
+              {systemName(systemOf(under.model))}
+              {aiming && ' · toque para abrir'}
+            </small>
           </>
         )}
-      </div>
+      </button>
     </div>
   )
 }

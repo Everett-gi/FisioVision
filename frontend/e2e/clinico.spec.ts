@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, type Locator, type Page, test } from '@playwright/test'
-import { login } from './helpers'
+import { login, showSources } from './helpers'
 
 async function axe(page: Page) {
   // Página rolada: o link que já passou por baixo do cabeçalho preso contaria como pequeno demais para o dedo.
@@ -139,6 +139,7 @@ test('o dono escreve, revisa e publica o caso; o aluno decide etapa por etapa e 
   const mine = comment.getByRole('listitem').filter({ hasText: '(sua escolha)' })
   await expect(mine).toContainText('Inadequada')
   await expect(mine).toContainText('Na simulação: consequência da Opção B')
+  await showSources(student)
   await expect(mine.getByRole('link', { name: /item 5/ })).toBeVisible()
   await expect(student.getByText('achado citado de demonstração')).toBeVisible()
 
@@ -215,6 +216,11 @@ test('protocolo publicado mostra a dose com página, o que falta e a evidência 
   await expect(student.getByText('Isso não quer dizer que elas não existam.')).toBeVisible()
   const shown = student.getByRole('region', { name: 'exercício de demonstração' })
   await expect(shown).toContainText('3 séries de demonstração')
+  // O texto vem limpo. As fontes aparecem quando a pessoa pede, e a escolha fica guardada.
+  await expect(shown.getByRole('link', { name: /item 5/ })).toHaveCount(0)
+  await showSources(student)
+  await expect(shown.getByRole('link', { name: /item 5/ })).toBeVisible()
+  await student.reload()
   await expect(shown.getByRole('link', { name: /item 5/ })).toBeVisible()
   await expect(shown).toContainText('Sem registro aqui: repetições ou duração, carga, progressão.')
   await student.getByRole('button', { name: 'Fase estudada' }).click()
