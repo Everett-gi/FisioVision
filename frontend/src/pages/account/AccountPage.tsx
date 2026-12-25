@@ -316,7 +316,7 @@ function YourData({ me }: { me: Me }) {
       const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }))
       Object.assign(document.createElement('a'), {
         href: url,
-        download: 'fisiovision-meus-dados.json',
+        download: 'fisionation-meus-dados.json',
       }).click()
       URL.revokeObjectURL(url)
     },
