@@ -937,7 +937,7 @@
       },
       {
         "id": "medula",
-        "label": "Medula",
+        "label": "Medula e raízes",
         "group": "ESTRUTURA"
       },
       {
@@ -1684,11 +1684,15 @@
       },
       {
         "id": "carotida",
-        "label": "Carótida comum",
+        "label": "Carótida interna",
         "group": "ESTRUTURA",
         "note": "Dor nova no pescoço ou na cabeça pode ser um rasgo na parede dela.",
-        "conceptId": "vessels--right-common-carotid-artery",
+        "conceptId": "vessels--internal-carotid-artery",
         "refs": [
+          {
+            "source": "disseccao-da-carotida-interna",
+            "page": 1
+          },
           {
             "source": "disseccao-no-pescoco",
             "page": 1,
@@ -1944,6 +1948,10 @@
         "to": "carotida",
         "label": "manda para a cabeça pela",
         "refs": [
+          {
+            "source": "disseccao-da-carotida-interna",
+            "page": 1
+          },
           {
             "source": "disseccao-no-pescoco",
             "page": 1,
@@ -4023,7 +4031,7 @@
         "id": "lca",
         "label": "Cruzado anterior",
         "group": "ESTRUTURA",
-        "note": "Rasga em troca rápida de direção, com torção e hiperextensão.",
+        "note": "Impede a tíbia de ir para a frente. Rasga em troca rápida de direção.",
         "conceptId": "joints--anterior-cruciate-ligament",
         "refs": [
           {
@@ -4033,6 +4041,10 @@
           {
             "source": "reabilitacao-antes-do-cruzado",
             "page": 1
+          },
+          {
+            "source": "ligamentos-do-joelho-e-enxertos",
+            "page": 3
           }
         ]
       },
@@ -4223,8 +4235,8 @@
             "page": 1
           },
           {
-            "source": "carga-no-cruzado-posterior",
-            "page": 2
+            "source": "ligamentos-do-joelho-e-enxertos",
+            "page": 3
           }
         ]
       },
@@ -4377,6 +4389,10 @@
           {
             "source": "reabilitacao-antes-do-cruzado",
             "page": 1
+          },
+          {
+            "source": "ligamentos-do-joelho-e-enxertos",
+            "page": 3
           }
         ]
       },

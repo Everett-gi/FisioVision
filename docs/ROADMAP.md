@@ -58,6 +58,16 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Registro
 
+### 25/12/2026, fase 10: tudo que é novo conferido frase por frase
+
+O dono viu o site de ensaio e mandou verificar o conteúdo inteiro.
+
+- as 3.700 frases diferentes das fichas novas lidas ao lado da página citada, mais as 118 questões e os 12 mapas
+- seis correções de fato e 91 textos que estavam no campo errado: [releitura](conferencia/releitura.md)
+- o campo "O que limita" passou a se chamar "O que limita ou segura"
+
+Conferido por IA. Nenhum profissional de saúde leu.
+
 ### 25/12/2026, laboratório: o acidente ósseo só aparece quando escolhido
 
 O dono pediu, ao testar: osso como a maxila, com 22 acidentes, enchia a tela de pontos.
@@ -73,7 +83,7 @@ As 1.830 estruturas do laboratório têm ficha. Eram 157.
 
 - 1.673 fichas novas, em vinte lotes, cada um com a lista do que entrou, do que ficou vazio e de onde as fontes discordam: [10](conferencia/lote-10.md) a [29](conferencia/lote-29.md)
 - cartão só nas estruturas que servem para a fisioterapia. As outras são só para ler
-- 330 fontes novas, todas de licença aberta que permite uso comercial: [lista](FONTES_DAS_FICHAS.md). O livro de Gray, de 1910, nunca é a única fonte de um campo
+- 332 fontes novas, todas de licença aberta que permite uso comercial: [lista](FONTES_DAS_FICHAS.md). O livro de Gray, de 1910, nunca é a única fonte de um campo
 - [118 questões e 12 mapas](conferencia/questoes-dos-sistemas.md) dos sistemas que ganharam ficha
 - no fim, as fichas foram [relidas e cruzadas entre si](conferencia/releitura.md)
 

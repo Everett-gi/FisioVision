@@ -18,7 +18,7 @@
     ]
    },
    "onde": {
-    "text": "Entre o acrômio e o tendão do supraespinal.",
+    "text": "Entre o acrômio e o tendão do supraespinal. Muitas vezes é uma só com a bolsa subdeltoide.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -31,15 +31,6 @@
      {
       "source": "fma",
       "page": 35515
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Muitas vezes é uma só com a bolsa subdeltoide.",
-    "refs": [
-     {
-      "source": "anatomia-do-ombro-na-imagem",
-      "page": 16
      }
     ]
    }
@@ -65,7 +56,7 @@
     ]
    },
    "onde": {
-    "text": "Entre o deltoide e o manguito rotador.",
+    "text": "Entre o deltoide e o manguito rotador. Muitas vezes é uma só com a bolsa subacromial.",
     "refs": [
      {
       "source": "anatomia-do-ombro-na-imagem",
@@ -74,15 +65,6 @@
      {
       "source": "fma",
       "page": 5035
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Muitas vezes é uma só com a bolsa subacromial.",
-    "refs": [
-     {
-      "source": "anatomia-do-ombro-na-imagem",
-      "page": 16
      }
     ]
    }
@@ -482,7 +464,7 @@
   "group": "Bolsas do quadril",
   "fields": {
    "onde": {
-    "text": "Entre o iliopsoas e a frente da cápsula do quadril.",
+    "text": "Entre o iliopsoas e a frente da cápsula do quadril. É a maior bolsa do corpo. Quase todas as pessoas têm.",
     "refs": [
      {
       "source": "bolsas-do-quadril",
@@ -491,12 +473,7 @@
      {
       "source": "fma",
       "page": 75385
-     }
-    ]
-   },
-   "envolve": {
-    "text": "É a maior bolsa do corpo. Quase todas as pessoas têm.",
-    "refs": [
+     },
      {
       "source": "bolsas-do-quadril",
       "page": 5
@@ -553,21 +530,12 @@
   "group": "Bolsas do joelho",
   "fields": {
    "onde": {
-    "text": "Acima da patela, entre o tendão do quadríceps e o fêmur.",
+    "text": "Acima da patela, entre o tendão do quadríceps e o fêmur. Continua com a cavidade da articulação do joelho.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 9
      },
-     {
-      "source": "fma",
-      "page": 12253
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Continua com a cavidade da articulação do joelho.",
-    "refs": [
      {
       "source": "fma",
       "page": 12253
@@ -810,7 +778,7 @@
   "cards": false,
   "fields": {
    "onde": {
-    "text": "Entre a cabeça medial do gastrocnêmio e o fêmur.",
+    "text": "Entre a cabeça medial do gastrocnêmio e o fêmur. Pode se comunicar com a articulação do joelho.",
     "refs": [
      {
       "source": "fma",
@@ -819,12 +787,7 @@
      {
       "source": "openstax-anatomia-2e",
       "page": 9
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Pode se comunicar com a articulação do joelho.",
-    "refs": [
+     },
      {
       "source": "cisto-de-baker",
       "page": 2
@@ -1991,7 +1954,7 @@
     ]
    },
    "onde": {
-    "text": "Atrás do tornozelo, até a tuberosidade do calcâneo.",
+    "text": "Atrás do tornozelo, até a tuberosidade do calcâneo. Une o gastrocnêmio, o sóleo e o plantar ao calcanhar.",
     "refs": [
      {
       "source": "fma",
@@ -2000,15 +1963,6 @@
      {
       "source": "hands-on-anatomy",
       "page": 196
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Une o gastrocnêmio, o sóleo e o plantar ao calcanhar.",
-    "refs": [
-     {
-      "source": "fma",
-      "page": 51061
      },
      {
       "source": "ultrassom-do-tornozelo-e-do-pe",
@@ -2025,7 +1979,7 @@
   "cards": false,
   "fields": {
    "onde": {
-    "text": "Frente do tornozelo e dorso do pé.",
+    "text": "Frente do tornozelo e dorso do pé. Vai do músculo às falanges média e distal do segundo ao quinto dedo.",
     "refs": [
      {
       "source": "fma",
@@ -2034,12 +1988,7 @@
      {
       "source": "ultrassom-do-tornozelo-e-do-pe",
       "page": 15
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Vai do músculo às falanges média e distal do segundo ao quinto dedo.",
-    "refs": [
+     },
      {
       "source": "hands-on-anatomy",
       "page": 172
@@ -2055,7 +2004,7 @@
   "cards": false,
   "fields": {
    "onde": {
-    "text": "Junto ao osso hioide.",
+    "text": "Junto ao osso hioide. Une os dois ventres do digástrico.",
     "refs": [
      {
       "source": "z-anatomy-ta2",
@@ -2064,19 +2013,10 @@
      {
       "source": "gray-1910",
       "page": 390
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Une os dois ventres do digástrico.",
-    "refs": [
+     },
      {
       "source": "openstax-anatomia-2e",
       "page": 11
-     },
-     {
-      "source": "z-anatomy-ta2",
-      "page": 2162
      }
     ]
    }
@@ -2147,7 +2087,7 @@
     ]
    },
    "onde": {
-    "text": "Da espinha ilíaca anterossuperior ao púbis.",
+    "text": "Da espinha ilíaca anterossuperior ao púbis. Borda de baixo da aponeurose do oblíquo externo.",
     "refs": [
      {
       "source": "fma",
@@ -2160,15 +2100,6 @@
      {
       "source": "nervos-da-pele-dos-membros",
       "page": 16
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Borda de baixo da aponeurose do oblíquo externo.",
-    "refs": [
-     {
-      "source": "fma",
-      "page": 19855
      }
     ]
    }
@@ -2193,7 +2124,7 @@
     ]
    },
    "onde": {
-    "text": "Meio do abdome, na frente, do esterno ao púbis.",
+    "text": "Meio do abdome, na frente, do esterno ao púbis. Une as bainhas dos dois retos do abdome.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -2202,15 +2133,6 @@
      {
       "source": "fma",
       "page": 11336
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Une as bainhas dos dois retos do abdome.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 11
      },
      {
       "source": "largura-da-linha-alba",
@@ -2261,7 +2183,7 @@
   "cards": false,
   "fields": {
    "onde": {
-    "text": "Parede da pelve, sobre a fáscia do obturador interno.",
+    "text": "Parede da pelve, sobre a fáscia do obturador interno. Nele prende o iliococcígeo, do assoalho da pelve.",
     "refs": [
      {
       "source": "obturador-interno-e-assoalho",
@@ -2270,19 +2192,10 @@
      {
       "source": "fma",
       "page": 46442
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Nele prende o iliococcígeo, do assoalho da pelve.",
-    "refs": [
+     },
      {
       "source": "levantador-do-anus",
       "page": 2
-     },
-     {
-      "source": "obturador-interno-e-assoalho",
-      "page": 6
      }
     ]
    }
@@ -2295,7 +2208,7 @@
   "cards": false,
   "fields": {
    "onde": {
-    "text": "Fundo da órbita.",
+    "text": "Fundo da órbita. Origem dos quatro músculos retos do olho.",
     "refs": [
      {
       "source": "fma",
@@ -2304,19 +2217,6 @@
      {
       "source": "musculos-do-olho",
       "page": 3
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 11
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Origem dos quatro músculos retos do olho.",
-    "refs": [
-     {
-      "source": "fma",
-      "page": 49071
      },
      {
       "source": "openstax-anatomia-2e",
@@ -2435,7 +2335,7 @@
   "cards": false,
   "fields": {
    "onde": {
-    "text": "Palma, perto da base dos dedos.",
+    "text": "Palma, perto da base dos dedos. Faixa deitada da fáscia da palma.",
     "refs": [
      {
       "source": "fma",
@@ -2444,15 +2344,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 2548
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Faixa deitada da fáscia da palma.",
-    "refs": [
-     {
-      "source": "fma",
-      "page": 42458
      }
     ]
    }
@@ -2465,7 +2356,7 @@
   "cards": false,
   "fields": {
    "onde": {
-    "text": "Planta, perto da base dos dedos.",
+    "text": "Planta, perto da base dos dedos. Faixa deitada da fáscia da planta.",
     "refs": [
      {
       "source": "fma",
@@ -2474,15 +2365,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 2721
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Faixa deitada da fáscia da planta.",
-    "refs": [
-     {
-      "source": "fma",
-      "page": 44560
      }
     ]
    }
@@ -2494,20 +2376,7 @@
   "group": "Fáscias da cabeça e do pescoço",
   "fields": {
    "onde": {
-    "text": "Alto da cabeça, embaixo do couro cabeludo.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 11
-     },
-     {
-      "source": "fma",
-      "page": 46768
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Une o músculo frontal ao occipital.",
+    "text": "Alto da cabeça, embaixo do couro cabeludo. Une o músculo frontal ao occipital.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -2596,7 +2465,7 @@
   "cards": false,
   "fields": {
    "onde": {
-    "text": "Em volta de todo o pescoço, embaixo do platisma.",
+    "text": "Em volta de todo o pescoço, embaixo do platisma. É a camada de fora da fáscia profunda do pescoço.",
     "refs": [
      {
       "source": "fascias-do-pescoco",
@@ -2605,15 +2474,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 2207
-     }
-    ]
-   },
-   "envolve": {
-    "text": "É a camada de fora da fáscia profunda do pescoço.",
-    "refs": [
-     {
-      "source": "fascias-do-pescoco",
-      "page": 3
      }
     ]
    }
@@ -2863,16 +2723,7 @@
     ]
    },
    "onde": {
-    "text": "Palma da mão, embaixo da pele.",
-    "refs": [
-     {
-      "source": "fma",
-      "page": 42435
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Recebe o tendão do palmar longo.",
+    "text": "Palma da mão, embaixo da pele. Recebe o tendão do palmar longo.",
     "refs": [
      {
       "source": "fma",
@@ -2914,7 +2765,7 @@
     ]
    },
    "onde": {
-    "text": "Lombar, atrás dos eretores da espinha.",
+    "text": "Lombar, atrás dos eretores da espinha. Continua o latíssimo do dorso e o glúteo máximo. Passa força de um lado para o outro.",
     "refs": [
      {
       "source": "bloqueio-do-quadrado-do-lombo",
@@ -2927,12 +2778,7 @@
      {
       "source": "fma",
       "page": 25074
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Continua o latíssimo do dorso e o glúteo máximo. Passa força de um lado para o outro.",
-    "refs": [
+     },
      {
       "source": "fascia-toracolombar-e-dor",
       "page": 3
@@ -2969,7 +2815,7 @@
   "cards": false,
   "fields": {
    "onde": {
-    "text": "Lombar, na frente do quadrado do lombo.",
+    "text": "Lombar, na frente do quadrado do lombo. Junta-se à fáscia do psoas e à fáscia transversal.",
     "refs": [
      {
       "source": "bloqueio-do-quadrado-do-lombo",
@@ -2978,15 +2824,6 @@
      {
       "source": "fma",
       "page": 18107
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Junta-se à fáscia do psoas e à fáscia transversal.",
-    "refs": [
-     {
-      "source": "bloqueio-do-quadrado-do-lombo",
-      "page": 2
      }
     ]
    }
@@ -3259,7 +3096,7 @@
   "cards": false,
   "fields": {
    "onde": {
-    "text": "Atrás do joelho, embaixo da pele.",
+    "text": "Atrás do joelho, embaixo da pele. Continua a fáscia lata, em cima, e a fáscia crural, embaixo.",
     "refs": [
      {
       "source": "fascia-da-perna",
@@ -3268,15 +3105,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 2707
-     }
-    ]
-   },
-   "envolve": {
-    "text": "Continua a fáscia lata, em cima, e a fáscia crural, embaixo.",
-    "refs": [
-     {
-      "source": "fascia-da-perna",
-      "page": 6
      }
     ]
    }
@@ -3477,7 +3305,7 @@
     ]
    },
    "onde": {
-    "text": "Planta do pé, do calcâneo aos dedos.",
+    "text": "Planta do pé, do calcâneo aos dedos. É o maior apoio do arco do pé.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -3486,15 +3314,6 @@
      {
       "source": "fma",
       "page": 45171
-     }
-    ]
-   },
-   "envolve": {
-    "text": "É o maior apoio do arco do pé.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 11
      }
     ]
    }

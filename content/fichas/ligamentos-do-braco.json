@@ -43,6 +43,15 @@
   "group": "Ligamentos do ombro",
   "cards": false,
   "fields": {
+   "tipo": {
+    "text": "Os ligamentos acromioclaviculares reforçam a cápsula em cima e embaixo.",
+    "refs": [
+     {
+      "source": "anatomia-do-ombro-na-imagem",
+      "page": 4
+     }
+    ]
+   },
    "une": {
     "text": "Acrômio e ponta de fora da clavícula.",
     "refs": [
@@ -50,15 +59,6 @@
       "source": "openstax-anatomia-2e",
       "page": 8
      },
-     {
-      "source": "anatomia-do-ombro-na-imagem",
-      "page": 4
-     }
-    ]
-   },
-   "limita": {
-    "text": "Os ligamentos acromioclaviculares reforçam a cápsula em cima e embaixo.",
-    "refs": [
      {
       "source": "anatomia-do-ombro-na-imagem",
       "page": 4
@@ -198,6 +198,19 @@
      }
     ]
    },
+   "tipo": {
+    "text": "Faz parte do arco coracoacromial, o teto do ombro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 25943
+     },
+     {
+      "source": "gray-1910",
+      "page": 301
+     }
+    ]
+   },
    "une": {
     "text": "Processo coracoide e acrômio, os dois na escápula.",
     "refs": [
@@ -208,19 +221,6 @@
      {
       "source": "gray-1910",
       "page": 299
-     }
-    ]
-   },
-   "limita": {
-    "text": "Faz parte do arco coracoacromial, o teto do ombro.",
-    "refs": [
-     {
-      "source": "fma",
-      "page": 25943
-     },
-     {
-      "source": "gray-1910",
-      "page": 301
      }
     ]
    }
@@ -410,6 +410,19 @@
      }
     ]
    },
+   "tipo": {
+    "text": "É fina e frouxa, por isso o ombro mexe muito. Embaixo é mais grossa que em cima.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "capsula-do-ombro",
+      "page": 1
+     }
+    ]
+   },
    "une": {
     "text": "Borda da cavidade glenoidal e colo anatômico do úmero.",
     "refs": [
@@ -422,19 +435,6 @@
       "page": 301
      }
     ]
-   },
-   "limita": {
-    "text": "É fina e frouxa, por isso o ombro mexe muito. Embaixo é mais grossa que em cima.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
-     },
-     {
-      "source": "capsula-do-ombro",
-      "page": 1
-     }
-    ]
    }
   }
  },
@@ -444,7 +444,7 @@
   "group": "Ligamentos do ombro",
   "fields": {
    "tipo": {
-    "text": "Anel de fibrocartilagem.",
+    "text": "Anel de fibrocartilagem. Deixa a cavidade maior sem travar o movimento.",
     "refs": [
      {
       "source": "anatomia-do-ombro-na-imagem",
@@ -453,6 +453,10 @@
      {
       "source": "gray-1910",
       "page": 303
+     },
+     {
+      "source": "anatomia-do-ombro-na-imagem",
+      "page": 4
      }
     ]
    },
@@ -466,15 +470,6 @@
      {
       "source": "gray-1910",
       "page": 303
-     }
-    ]
-   },
-   "limita": {
-    "text": "Deixa a cavidade maior sem travar o movimento.",
-    "refs": [
-     {
-      "source": "anatomia-do-ombro-na-imagem",
-      "page": 4
      }
     ]
    }
@@ -938,6 +933,19 @@
   "group": "Ligamentos do cotovelo e do antebraço",
   "cards": false,
   "fields": {
+   "tipo": {
+    "text": "Fina na frente e atrás. Grossa dos lados, onde ficam os ligamentos colaterais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "ligamentos-do-cotovelo",
+      "page": 11
+     }
+    ]
+   },
    "une": {
     "text": "Úmero, rádio e ulna: três articulações numa cápsula só.",
     "refs": [
@@ -948,19 +956,6 @@
      {
       "source": "gray-1910",
       "page": 307
-     }
-    ]
-   },
-   "limita": {
-    "text": "Fina na frente e atrás. Grossa dos lados, onde ficam os ligamentos colaterais.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
-     },
-     {
-      "source": "ligamentos-do-cotovelo",
-      "page": 11
      }
     ]
    }

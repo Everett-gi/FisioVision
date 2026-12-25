@@ -2,12 +2,12 @@
 
 Gerado de `content/fontes.json` em 25/12/2026. São as fontes que entraram depois do [mapa do conteúdo](MAPA_DO_CONTEUDO.md). Todas são de licença aberta que permite uso comercial. Nenhuma é NC nem ND.
 
-Total: 330 fontes. A última coluna diz em quantas fichas cada uma aparece.
+Total: 332 fontes. A última coluna diz em quantas fichas cada uma aparece.
 
 | Obra | Publicação | Licença | Fichas |
 | --- | --- | --- | --- |
 | [Foundational Model of Anatomy (FMA)](https://si.washington.edu/projects/fma) | University of Washington | CC BY 3.0 | 1453 |
-| [Anatomy, Descriptive and Applied (Gray's Anatomy, 18ª edição americana)](https://archive.org/details/anatomydescripti1910gray) | Lea & Febiger, 1910 | Domínio público (autores mortos há mais de 70 anos) | 283 |
+| [Anatomy, Descriptive and Applied (Gray's Anatomy, 18ª edição americana)](https://archive.org/details/anatomydescripti1910gray) | Lea & Febiger, 1910 | Domínio público (autores mortos há mais de 70 anos) | 284 |
 | [Z-Anatomy: termos da Terminologia Anatomica (TA2), com tradução](https://github.com/Z-Anatomy/Models-of-human-anatomy/blob/ba601dcd58059ae2d8502fc712e0743efaaf6c02/TA2.csv) | Z-Anatomy, 2026 | CC BY-SA 4.0 | 114 |
 | [Toward a Common Terminology for the Gyri and Sulci of the Human Cerebral Cortex](https://pmc.ncbi.nlm.nih.gov/articles/PMC6252390/) | Frontiers in Neuroanatomy, 12:93, 2018 | CC BY 4.0 | 52 |
 | [Nerve entrapment syndromes of the lower limb: a pictorial review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10545616/) | Insights into Imaging, 14(1):166, 2023 | CC BY 4.0 | 30 |
@@ -25,8 +25,8 @@ Total: 330 fontes. A última coluna diz em quantas fichas cada uma aparece.
 | [Epidemiology and treatment of phalangeal fractures: conservative treatment is the predominant therapeutic concept](https://pmc.ncbi.nlm.nih.gov/articles/PMC8825641/) | European Journal of Trauma and Emergency Surgery, 48(1):567-571, 2020 | CC BY 4.0 | 14 |
 | [Evaluating the Effectiveness of Virtual Fracture Clinics in Managing Toe Fractures: Patient Demographics and Outcomes](https://pmc.ncbi.nlm.nih.gov/articles/PMC11524605/) | Cureus, 2024 | CC BY | 14 |
 | [The fifth cranial nerve in headaches](https://pmc.ncbi.nlm.nih.gov/articles/PMC7275328/) | The Journal of Headache and Pain, 21(1):65, 2020 | CC BY 4.0 | 13 |
+| [Neuroanatomy and Neuropsychology of Pain](https://pmc.ncbi.nlm.nih.gov/articles/PMC5718877/) | Cureus, 2017 | CC BY 3.0 | 13 |
 | [Total Reconstruction of the Auricle: Our Experiences on Indications and Recent Techniques](https://pmc.ncbi.nlm.nih.gov/articles/PMC4005147/) | BioMed Research International, 2014:1-15 | CC BY 3.0 | 13 |
-| [Neuroanatomy and Neuropsychology of Pain](https://pmc.ncbi.nlm.nih.gov/articles/PMC5718877/) | Cureus, 2017 | CC BY 3.0 | 12 |
 | [Atypical Presentation of Thoracic Disc Herniation: Case Series and Review of the Literature](https://pmc.ncbi.nlm.nih.gov/articles/PMC3638501/) | Case Reports in Orthopedics, 2013(1):621476 | CC BY 3.0 | 12 |
 | [Importance and challenges of measuring intrinsic foot muscle strength](https://pmc.ncbi.nlm.nih.gov/articles/PMC3544647/) | Journal of Foot and Ankle Research, 5(1):29, 2012 | CC BY 2.0 | 12 |
 | [Boxer's knuckle: Sonographic anatomy and assessment of sagittal band tears of the dorsal hood](https://pmc.ncbi.nlm.nih.gov/articles/PMC10716571/) | Australasian Journal of Ultrasound in Medicine, 26(4):216-229, 2023 | CC BY 4.0 | 10 |
@@ -107,7 +107,6 @@ Total: 330 fontes. A última coluna diz em quantas fichas cada uma aparece.
 | [The Visuospatial and Sensorimotor Functions of Posterior Parietal Cortex in Drawing Tasks: A Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8551751/) | Frontiers in Aging Neuroscience, 13:717002, 2021 | CC BY 4.0 | 3 |
 | [Review: The Lacrimal Gland and Its Role in Dry Eye](https://pmc.ncbi.nlm.nih.gov/articles/PMC4793137/) | Journal of Ophthalmology, 2016:1-11 | CC BY 4.0 | 3 |
 | [Effects of physiotherapy on degenerative cerebellar ataxia: a systematic review and meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11757114/) | Frontiers in Neurology, 15:1491142, 2025 | CC BY 4.0 | 3 |
-| [Association between spinal manipulative therapy and cervical artery dissection in patients with neck pain or headache: a retrospective cohort study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13576314/) | Chiropractic & Manual Therapies, 34(1):53, 2026 | CC BY 4.0 | 3 |
 | [Comparative Anatomy of Mitral and Tricuspid Valve: What Can the Interventionlist Learn From the Surgeon](https://pmc.ncbi.nlm.nih.gov/articles/PMC6033960/) | Frontiers in Cardiovascular Medicine, 5:80, 2018 | CC BY 4.0 | 3 |
 | [Transcatheter Tricuspid Valve Therapy: From Anatomy to Intervention](https://pmc.ncbi.nlm.nih.gov/articles/PMC8639182/) | Frontiers in Cardiovascular Medicine, 8:778445, 2021 | CC BY 4.0 | 3 |
 | [Anatomical Considerations on Surgical Anatomy of the Carotid Bifurcation](https://pmc.ncbi.nlm.nih.gov/articles/PMC4800075/) | Anatomy Research International, 2016:1-8 | CC BY 4.0 | 3 |
@@ -150,6 +149,7 @@ Total: 330 fontes. A última coluna diz em quantas fichas cada uma aparece.
 | [Interaction between Vestibular Compensation Mechanisms and Vestibular Rehabilitation Therapy: 10 Recommendations for Optimal Functional Recovery](https://pmc.ncbi.nlm.nih.gov/articles/PMC4285093/) | Frontiers in Neurology, 5, 2015 | CC BY | 2 |
 | [The Biomechanics of Fibrillin Microfibrils: Lessons from the Ciliary Zonule](https://pmc.ncbi.nlm.nih.gov/articles/PMC11674075/) | Cells, 13(24):2097, 2024 | CC BY 4.0 | 2 |
 | [Exercise-based cardiac rehabilitation for coronary heart disease: a meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9902155/) | European Heart Journal, 44(6):452-469, 2023 | CC BY 4.0 | 2 |
+| [Association between spinal manipulative therapy and cervical artery dissection in patients with neck pain or headache: a retrospective cohort study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13576314/) | Chiropractic & Manual Therapies, 34(1):53, 2026 | CC BY 4.0 | 2 |
 | [Bed Rest versus Early Ambulation with Standard Anticoagulation in The Management of Deep Vein Thrombosis: A Meta-Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC4393252/) | PLOS ONE, 10(4):e0121388, 2015 | CC BY 4.0 | 2 |
 | [Functional Popliteal Artery Entrapment Syndrome: Poorly Understood and Frequently Missed? A Review of Clinical Features, Appropriate Investigations, and Treatment Options](https://pmc.ncbi.nlm.nih.gov/articles/PMC4590902/) | Journal of Sports Medicine, 2014:1-8 | CC BY 3.0 | 2 |
 | [Clinical anatomy of the cephalic vein for safe performance of venipuncture](https://pmc.ncbi.nlm.nih.gov/articles/PMC5804645/) | JA Clinical Reports, 3(1):50, 2017 | CC BY 4.0 | 2 |
@@ -334,5 +334,7 @@ Total: 330 fontes. A última coluna diz em quantas fichas cada uma aparece.
 | [Effectiveness of physiotherapist-led exercise interventions for burn rehabilitation: A systematic review and meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11687864/) | PLOS ONE, 19(12):e0316658, 2024 | CC BY 4.0 | 1 |
 | [High-Frequency Ultrasonography and Evaporimetry in Non-invasive Evaluation of the Nail Unit](https://pmc.ncbi.nlm.nih.gov/articles/PMC8236586/) | Frontiers in Medicine, 8:686470, 2021 | CC BY 4.0 | 1 |
 | [Brachial plexus injury after shoulder dislocation: a literature review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7186242/) | Neurosurgical Review, 43(2):407-423, 2018 | CC BY 4.0 | 1 |
+| [Current trends in graft choice for anterior cruciate ligament reconstruction - part I: anatomy, biomechanics, graft incorporation and fixation](https://pmc.ncbi.nlm.nih.gov/articles/PMC10067784/) | Journal of Experimental Orthopaedics, 10(1):37, 2023 | CC BY 4.0 | 1 |
+| [Styloid process-related internal carotid artery dissection: extensive literature review of diagnosis, treatment and outcomes (exemplified with a single-center case series)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12357798/) | Neuroradiology, 67(6):1355-1364, 2025 | CC BY 4.0 | 1 |
 | [Anatomed: modelos 3D de anatomia (v3, 24/10/2026)](https://github.com/pitfa19/anatomed-mcp) | , 2026 | CC BY-SA 4.0 | 0 |
 | [Atlas Anatômico Humano: modelos 3D](https://github.com/Sacimia/anatomia/tree/b336ab7d0f23927164da52ddd8934c7a03b5befc/public/modelos) | GitHub, Sacimia/anatomia, 2026 | CC BY-SA 2.1 JP | 0 |

@@ -2303,11 +2303,11 @@
     ]
    },
    "funcao": {
-    "text": "Faz parte da via da dor e da temperatura.",
+    "text": "Faz parte da via da dor, da temperatura e do toque.",
     "refs": [
      {
-      "source": "fma",
-      "page": 75684
+      "source": "caminhos-da-dor",
+      "page": 4
      },
      {
       "source": "openstax-anatomia-2e",

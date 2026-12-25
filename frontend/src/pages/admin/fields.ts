@@ -26,7 +26,7 @@ export const FICHA_FIELDS = [
   ['envolve', 'O que envolve ou protege'],
   ['embaixo', 'O que há embaixo'],
   ['movimentos', 'Movimentos'],
-  ['limita', 'O que limita'],
+  ['limita', 'O que limita ou segura'],
   ['funcao', 'Função'],
   ['vasos', 'Vasos e nervos'],
   ['lesao', 'Na lesão'],

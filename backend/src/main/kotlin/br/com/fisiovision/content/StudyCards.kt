@@ -18,7 +18,7 @@ enum class CardField(val key: String, val question: String) {
     ONDE("onde", "Onde fica?"),
     FUNCAO("funcao", "Qual é a função?"),
     UNE("une", "O que une?"),
-    LIMITA("limita", "O que limita?"),
+    LIMITA("limita", "O que limita ou segura?"),
     ARTICULA("articula", "Com quem se articula?"),
     DRENA("drena", "O que drena?"),
     MANDA("manda", "Para onde manda a linfa?"),

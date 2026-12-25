@@ -3,6 +3,20 @@
   "conceptId": "vessels--internal-carotid-artery",
   "type": "ARTERIA",
   "fields": {
+   "pratica": {
+    "text": "Rasgo na parede da artéria (dissecção) pode começar com dor nova no pescoço ou na cabeça e levar a um AVC.",
+    "refs": [
+     {
+      "source": "disseccao-da-carotida-interna",
+      "page": 1
+     },
+     {
+      "source": "disseccao-no-pescoco",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
    "vem": {
     "text": "Artéria carótida comum.",
     "refs": [
@@ -263,17 +277,12 @@
     ]
    },
    "passa": {
-    "text": "Faz parte do círculo arterial, na base do cérebro.",
+    "text": "Faz parte do círculo arterial, na base do cérebro. Se uma artéria entope, pode levar sangue do outro lado. O círculo é completo em poucas pessoas.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 20
-     }
-    ]
-   },
-   "irriga": {
-    "text": "Se uma artéria entope, pode levar sangue do outro lado. O círculo é completo em poucas pessoas.",
-    "refs": [
+     },
      {
       "source": "circulo-arterial",
       "page": 1
@@ -304,17 +313,12 @@
     ]
    },
    "passa": {
-    "text": "Faz parte do círculo arterial, na base do cérebro.",
+    "text": "Faz parte do círculo arterial, na base do cérebro. Falta dos dois lados em cerca de uma em cada quatro pessoas.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 20
-     }
-    ]
-   },
-   "irriga": {
-    "text": "Falta dos dois lados em cerca de uma em cada quatro pessoas.",
-    "refs": [
+     },
      {
       "source": "circulo-arterial",
       "page": 1
@@ -2476,11 +2480,16 @@
   "cards": false,
   "fields": {
    "vem": {
-    "text": "Artéria palatina descendente.",
+    "text": "Artéria maxilar, direto ou pela palatina descendente.",
     "refs": [
      {
       "source": "fma",
       "page": 85528
+     },
+     {
+      "source": "gray-1910",
+      "page": 604,
+      "to": 605
      }
     ]
    }

@@ -1218,15 +1218,11 @@
   "type": "ARTERIA",
   "fields": {
    "pratica": {
-    "text": "Rasgo na parede da artéria (dissecção) pode começar com dor nova no pescoço ou na cabeça e levar a um AVC.",
+    "text": "É uma das artérias em que se sente o pulso, no lado do pescoço. Aperte de leve.",
     "refs": [
      {
-      "source": "disseccao-no-pescoco",
-      "page": 1
-     },
-     {
-      "source": "disseccao-no-pescoco",
-      "page": 2
+      "source": "openstax-anatomia-2e",
+      "page": 20
      }
     ]
    },
@@ -1281,15 +1277,11 @@
   "type": "ARTERIA",
   "fields": {
    "pratica": {
-    "text": "Rasgo na parede da artéria (dissecção) pode começar com dor nova no pescoço ou na cabeça e levar a um AVC.",
+    "text": "É uma das artérias em que se sente o pulso, no lado do pescoço. Aperte de leve.",
     "refs": [
      {
-      "source": "disseccao-no-pescoco",
-      "page": 1
-     },
-     {
-      "source": "disseccao-no-pescoco",
-      "page": 2
+      "source": "openstax-anatomia-2e",
+      "page": 20
      }
     ]
    },

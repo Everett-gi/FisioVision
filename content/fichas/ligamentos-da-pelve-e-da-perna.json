@@ -286,7 +286,7 @@
   "cards": false,
   "fields": {
    "tipo": {
-    "text": "Disco de fibrocartilagem entre duas camadas de cartilagem lisa.",
+    "text": "Disco de fibrocartilagem entre duas camadas de cartilagem lisa. Une os dois lados da pelve e aguenta o peso do corpo.",
     "refs": [
      {
       "source": "sinfise-pubica-no-parto",
@@ -309,15 +309,6 @@
       "source": "sinfise-pubica-no-parto",
       "page": 2
      },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une os dois lados da pelve e aguenta o peso do corpo.",
-    "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 9
@@ -429,6 +420,15 @@
      }
     ]
    },
+   "tipo": {
+    "text": "Na frente é mais forte que atrás.",
+    "refs": [
+     {
+      "source": "capsula-do-quadril",
+      "page": 2
+     }
+    ]
+   },
    "une": {
     "text": "Borda do acetábulo e colo do fêmur.",
     "refs": [
@@ -439,15 +439,6 @@
      {
       "source": "gray-1910",
       "page": 322
-     }
-    ]
-   },
-   "limita": {
-    "text": "Na frente é mais forte que atrás.",
-    "refs": [
-     {
-      "source": "capsula-do-quadril",
-      "page": 2
      }
     ]
    }
@@ -654,7 +645,7 @@
     ]
    },
    "tipo": {
-    "text": "Anel de fibrocartilagem.",
+    "text": "Anel de fibrocartilagem. Deixa o encaixe da cabeça do fêmur mais fundo.",
     "refs": [
      {
       "source": "fma",
@@ -668,19 +659,6 @@
    },
    "une": {
     "text": "Contorna a borda do acetábulo.",
-    "refs": [
-     {
-      "source": "fma",
-      "page": 43521
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
-     }
-    ]
-   },
-   "limita": {
-    "text": "Deixa o encaixe da cabeça do fêmur mais fundo.",
     "refs": [
      {
       "source": "fma",
@@ -860,8 +838,12 @@
     ]
    },
    "limita": {
-    "text": "Hiperextensão do joelho.",
+    "text": "Tíbia que vai para a frente e gira para dentro. Também a hiperextensão do joelho.",
     "refs": [
+     {
+      "source": "ligamentos-do-joelho-e-enxertos",
+      "page": 3
+     },
      {
       "source": "openstax-anatomia-2e",
       "page": 9
@@ -1041,7 +1023,7 @@
     ]
    },
    "tipo": {
-    "text": "Fibrocartilagem em meia-lua. Por estar preso na borda, mexe menos e rasga mais que o lateral.",
+    "text": "Fibrocartilagem em meia-lua. Por estar preso na borda, mexe menos e rasga mais que o lateral. Amortece a carga e preenche o espaço entre o fêmur e a tíbia.",
     "refs": [
      {
       "source": "fma",
@@ -1060,15 +1042,6 @@
       "source": "fma",
       "page": 44620
      },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
-     }
-    ]
-   },
-   "limita": {
-    "text": "Amortece a carga e preenche o espaço entre o fêmur e a tíbia.",
-    "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 9
@@ -1093,7 +1066,7 @@
     ]
    },
    "tipo": {
-    "text": "Fibrocartilagem em meia-lua. Mexe mais que o medial.",
+    "text": "Fibrocartilagem em meia-lua. Mexe mais que o medial. Amortece a carga e preenche o espaço entre o fêmur e a tíbia.",
     "refs": [
      {
       "source": "fma",
@@ -1112,15 +1085,6 @@
       "source": "fma",
       "page": 44631
      },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
-     }
-    ]
-   },
-   "limita": {
-    "text": "Amortece a carga e preenche o espaço entre o fêmur e a tíbia.",
-    "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 9

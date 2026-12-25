@@ -991,7 +991,7 @@
   "cards": false,
   "fields": {
    "limites": {
-    "text": "Parte mole de baixo da orelha.",
+    "text": "Parte mole de baixo da orelha. Não tem cartilagem.",
     "refs": [
      {
       "source": "fma",
@@ -1000,15 +1000,6 @@
      {
       "source": "pavilhao-da-orelha",
       "page": 3
-     }
-    ]
-   },
-   "embaixo": {
-    "text": "Não tem cartilagem.",
-    "refs": [
-     {
-      "source": "fma",
-      "page": 60984
      },
      {
       "source": "gray-1910",
@@ -2125,21 +2116,12 @@
     ]
    },
    "limites": {
-    "text": "Cicatriz no centro do abdome, sobre a linha alba.",
+    "text": "Cicatriz no centro do abdome, sobre a linha alba. Marca o cruzamento das linhas que dividem o abdome em quatro partes.",
     "refs": [
      {
       "source": "fma",
       "page": 61584
      },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 1
-     }
-    ]
-   },
-   "embaixo": {
-    "text": "Marca o cruzamento das linhas que dividem o abdome em quatro partes.",
-    "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 1
@@ -3739,21 +3721,12 @@
     ]
    },
    "limites": {
-    "text": "Arco do lado de dentro do pé, do calcanhar à cabeça dos metatarsos.",
+    "text": "Arco do lado de dentro do pé, do calcanhar à cabeça dos metatarsos. É o arco mais alto. O tálus fica no topo.",
     "refs": [
      {
       "source": "fma",
       "page": 75032
      },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 8
-     }
-    ]
-   },
-   "embaixo": {
-    "text": "É o arco mais alto. O tálus fica no topo.",
-    "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 8
@@ -3769,21 +3742,12 @@
   "cards": false,
   "fields": {
    "limites": {
-    "text": "Arco do lado de fora do pé.",
+    "text": "Arco do lado de fora do pé. É quase plano.",
     "refs": [
      {
       "source": "fma",
       "page": 75031
      },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 8
-     }
-    ]
-   },
-   "embaixo": {
-    "text": "É quase plano.",
-    "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 8
@@ -3799,21 +3763,12 @@
   "cards": false,
   "fields": {
    "limites": {
-    "text": "Arco que cruza o meio do pé.",
+    "text": "Arco que cruza o meio do pé. Reparte o peso de lado a lado e ajuda em chão irregular.",
     "refs": [
      {
       "source": "fma",
       "page": 75033
      },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 8
-     }
-    ]
-   },
-   "embaixo": {
-    "text": "Reparte o peso de lado a lado e ajuda em chão irregular.",
-    "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 8
@@ -3960,21 +3915,12 @@
   "cards": false,
   "fields": {
    "limites": {
-    "text": "Pelo da cabeça.",
+    "text": "Pelo da cabeça. Cada fio nasce de um folículo, na derme.",
     "refs": [
      {
       "source": "fma",
       "page": 53667
      },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 5
-     }
-    ]
-   },
-   "embaixo": {
-    "text": "Cada fio nasce de um folículo, na derme.",
-    "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 5
@@ -3990,21 +3936,12 @@
   "cards": false,
   "fields": {
    "limites": {
-    "text": "Couro cabeludo.",
+    "text": "Couro cabeludo. Protege a cabeça do sol.",
     "refs": [
      {
       "source": "fma",
       "page": 54241
      },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 5
-     }
-    ]
-   },
-   "embaixo": {
-    "text": "Protege a cabeça do sol.",
-    "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 5
@@ -4020,21 +3957,12 @@
   "cards": false,
   "fields": {
    "limites": {
-    "text": "Sobrancelha.",
+    "text": "Sobrancelha. Impede o suor de cair nos olhos.",
     "refs": [
      {
       "source": "fma",
       "page": 54237
      },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 5
-     }
-    ]
-   },
-   "embaixo": {
-    "text": "Impede o suor de cair nos olhos.",
-    "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 5
@@ -4050,21 +3978,12 @@
   "cards": false,
   "fields": {
    "limites": {
-    "text": "Borda das pálpebras.",
+    "text": "Borda das pálpebras. Seguram poeira antes que chegue ao olho.",
     "refs": [
      {
       "source": "fma",
       "page": 70742
      },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 5
-     }
-    ]
-   },
-   "embaixo": {
-    "text": "Seguram poeira antes que chegue ao olho.",
-    "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 5
@@ -4149,7 +4068,7 @@
   "cards": false,
   "fields": {
    "limites": {
-    "text": "Pele em volta da unha da mão.",
+    "text": "Pele em volta da unha da mão. Dobras de pele que seguram a unha dos lados e na base.",
     "refs": [
      {
       "source": "z-anatomy-ta2",
@@ -4158,12 +4077,7 @@
      {
       "source": "unha-no-ultrassom",
       "page": 2
-     }
-    ]
-   },
-   "embaixo": {
-    "text": "Dobras de pele que seguram a unha dos lados e na base.",
-    "refs": [
+     },
      {
       "source": "openstax-anatomia-2e",
       "page": 5
@@ -4179,21 +4093,12 @@
   "cards": false,
   "fields": {
    "limites": {
-    "text": "Pele em volta da unha do pé.",
+    "text": "Pele em volta da unha do pé. Dobras de pele que seguram a unha dos lados e na base.",
     "refs": [
      {
       "source": "z-anatomy-ta2",
       "page": 7071
      },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 5
-     }
-    ]
-   },
-   "embaixo": {
-    "text": "Dobras de pele que seguram a unha dos lados e na base.",
-    "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 5

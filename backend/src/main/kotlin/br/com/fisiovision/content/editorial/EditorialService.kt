@@ -214,7 +214,7 @@ class EditorialService(
             "produz" to "o que produz",
             "envolve" to "o que envolve ou protege",
             "funcao" to "função",
-            "limita" to "o que limita",
+            "limita" to "o que limita ou segura",
             "lesao" to "na lesão",
             "vasos" to "vasos e nervos",
             "embaixo" to "o que há embaixo",

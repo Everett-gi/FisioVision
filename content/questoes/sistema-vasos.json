@@ -213,9 +213,9 @@
     "stem": "Dor nova no pescoço ou na cabeça pode ser um rasgo na parede de uma artéria, que leva a um AVC. Em que artérias?",
     "choices": [
       {
-        "text": "Carótida comum",
+        "text": "Carótida interna",
         "correct": true,
-        "explanation": "Leva sangue para a cabeça e o pescoço."
+        "explanation": "Leva sangue para o olho e a maior parte do cérebro."
       },
       {
         "text": "Vertebral",
@@ -238,6 +238,10 @@
     "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
     "difficulty": "MEDIA",
     "refs": [
+      {
+        "source": "disseccao-da-carotida-interna",
+        "page": 1
+      },
       {
         "source": "disseccao-no-pescoco",
         "page": 1,

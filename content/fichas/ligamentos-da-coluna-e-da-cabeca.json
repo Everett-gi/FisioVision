@@ -6,11 +6,15 @@
   "cards": false,
   "fields": {
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino.",
+    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -26,19 +30,6 @@
       "page": 7154
      }
     ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
-     }
-    ]
    }
   }
  },
@@ -49,11 +40,15 @@
   "cards": false,
   "fields": {
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino.",
+    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -73,19 +68,6 @@
       "page": 7155
      }
     ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
-     }
-    ]
    }
   }
  },
@@ -96,11 +78,15 @@
   "cards": false,
   "fields": {
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino.",
+    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -118,19 +104,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7156
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -155,11 +128,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino.",
+    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -177,19 +154,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7157
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -214,11 +178,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino.",
+    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -238,19 +206,6 @@
       "page": 7158
      }
     ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
-     }
-    ]
    }
   }
  },
@@ -261,11 +216,15 @@
   "cards": false,
   "fields": {
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino.",
+    "text": "Anel fibroso por fora e centro gelatinoso. No pescoço o disco é fino. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -283,19 +242,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7159
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -317,11 +263,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -339,19 +289,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7165
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -373,11 +310,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -395,19 +336,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7166
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -429,11 +357,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -451,19 +383,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7167
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -485,11 +404,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -507,19 +430,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7168
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -541,11 +451,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -563,19 +477,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7169
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -597,11 +498,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -619,19 +524,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7170
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -653,11 +545,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -675,19 +571,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7171
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -709,11 +592,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -731,19 +618,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7172
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -765,11 +639,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -787,19 +665,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7173
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -821,11 +686,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -843,19 +712,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7174
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -877,11 +733,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -899,19 +759,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7175
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -933,11 +780,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -955,19 +806,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7176
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -993,11 +831,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso. Na lombar o disco é mais grosso, porque leva mais peso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Na lombar o disco é mais grosso, porque leva mais peso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -1015,19 +857,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7160
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -1053,11 +882,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso. Na lombar o disco é mais grosso, porque leva mais peso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Na lombar o disco é mais grosso, porque leva mais peso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -1075,19 +908,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7161
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -1113,11 +933,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso. Na lombar o disco é mais grosso, porque leva mais peso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Na lombar o disco é mais grosso, porque leva mais peso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -1135,19 +959,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7162
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -1176,11 +987,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso. Na lombar o disco é mais grosso, porque leva mais peso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Na lombar o disco é mais grosso, porque leva mais peso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -1198,19 +1013,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7163
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -1239,11 +1041,15 @@
     ]
    },
    "tipo": {
-    "text": "Anel fibroso por fora e centro gelatinoso. Na lombar o disco é mais grosso, porque leva mais peso.",
+    "text": "Anel fibroso por fora e centro gelatinoso. Na lombar o disco é mais grosso, porque leva mais peso. Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
       "page": 7
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
      }
     ]
    },
@@ -1261,19 +1067,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7164
-     }
-    ]
-   },
-   "limita": {
-    "text": "Une as vértebras com firmeza, amortece a carga e deixa a coluna mexer um pouco.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     },
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }
@@ -1295,7 +1088,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -1309,15 +1102,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7178
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -1339,7 +1123,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -1357,15 +1141,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7179
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -1387,7 +1162,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -1405,15 +1180,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7180
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -1435,7 +1201,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -1453,15 +1219,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7181
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -1483,7 +1240,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -1501,15 +1258,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7182
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -1531,7 +1279,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -1549,15 +1297,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7183
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -1579,7 +1318,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -1597,15 +1336,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7189
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -1627,7 +1357,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -1645,15 +1375,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7190
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -1675,7 +1396,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -1693,15 +1414,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7191
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -1723,7 +1435,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -1741,15 +1453,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7192
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -1771,7 +1474,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -1789,15 +1492,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7193
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -1819,7 +1513,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -1837,15 +1531,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7194
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -1867,7 +1552,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -1885,15 +1570,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7195
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -1915,7 +1591,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -1933,15 +1609,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7196
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -1963,7 +1630,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -1981,15 +1648,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7197
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -2011,7 +1669,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -2029,15 +1687,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7198
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -2059,7 +1708,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -2077,15 +1726,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7199
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -2107,7 +1747,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -2125,15 +1765,6 @@
      {
       "source": "z-anatomy-ta2",
       "page": 7200
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -2155,7 +1786,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -2179,15 +1810,6 @@
       "page": 3
      }
     ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     }
-    ]
    }
   }
  },
@@ -2207,7 +1829,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -2231,15 +1853,6 @@
       "page": 3
      }
     ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     }
-    ]
    }
   }
  },
@@ -2259,7 +1872,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -2283,15 +1896,6 @@
       "page": 3
      }
     ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     }
-    ]
    }
   }
  },
@@ -2311,7 +1915,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -2335,15 +1939,6 @@
       "page": 3
      }
     ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
-     }
-    ]
    }
   }
  },
@@ -2363,7 +1958,7 @@
     ]
    },
    "tipo": {
-    "text": "Centro gelatinoso do disco, com muita água.",
+    "text": "Centro gelatinoso do disco, com muita água. Resiste à compressão e muda de forma quando a coluna dobra.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -2385,15 +1980,6 @@
      {
       "source": "disco-lombar",
       "page": 3
-     }
-    ]
-   },
-   "limita": {
-    "text": "Resiste à compressão e muda de forma quando a coluna dobra.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 7
      }
     ]
    }
@@ -2935,7 +2521,7 @@
     ]
    },
    "une": {
-    "text": "Fica entre o côndilo da mandíbula e o osso temporal.",
+    "text": "Fica entre o côndilo da mandíbula e o osso temporal. Suaviza o movimento. Ao abrir a boca, desliza para a frente junto com a mandíbula.",
     "refs": [
      {
       "source": "openstax-anatomia-2e",
@@ -2944,15 +2530,6 @@
      {
       "source": "fma",
       "page": 57059
-     }
-    ]
-   },
-   "limita": {
-    "text": "Suaviza o movimento. Ao abrir a boca, desliza para a frente junto com a mandíbula.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 9
      }
     ]
    }

@@ -14,7 +14,7 @@ export const FIELD_LABELS: Record<CardField, string> = {
   ONDE: 'Onde fica',
   FUNCAO: 'Função',
   UNE: 'O que une',
-  LIMITA: 'O que limita',
+  LIMITA: 'O que limita ou segura',
   ARTICULA: 'Com quem se articula',
   DRENA: 'O que drena',
   MANDA: 'Para onde manda',
