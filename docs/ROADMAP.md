@@ -57,6 +57,12 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Registro
 
+### 24/12/2026, teste do toque no laboratório
+
+O teste "tocar no modelo escolhe a estrutura" falhou na `main`, com o mesmo código que tinha passado no PR. O app estava certo. O canvas nasce com 300x150 e só cresce depois de medir o palco; o teste às vezes media antes disso e tocava fora do corpo. Agora ele espera o canvas ocupar o palco.
+
+Verificado nas máquinas do GitHub: com a medida do palco atrasada de propósito em 4 segundos, o teste antigo falha nas 10 vezes e o novo passa nas 10; sem atraso, o novo passa 50 vezes seguidas, em computador e celular.
+
 ### 23/12/2026, lotes 4 a 9 no ar
 
 O dono mandou publicar os lotes 4 a 9. Foram ao ar 53 fichas, 68 cartões, 385 questões, 9 mapas mentais, 7 linhas do tempo e 4 simulados. Com os lotes 1 a 3, são 157 fichas, 360 cartões, 587 questões, 17 mapas, 7 linhas e 7 simulados.
