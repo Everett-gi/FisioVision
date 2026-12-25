@@ -6550,5 +6550,575 @@
    "pages": 8,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "bolsas-do-quadril",
+  "type": "ARTIGO",
+  "title": "Anatomy and Pathology of Anterior and Lateral Hip Compartments Bursae: An Ultrasound Structured Approach in Sports Medicine",
+  "authors": "Antonio Corvino; Corrado Tagliati; Vincenzo Ricci; Fabio Corvino; Domenico Tafuri; Orlando Catalano; Giulio Cocco",
+  "publisher": "Diagnostics, 16(11):1731",
+  "year": 2026,
+  "doi": "10.3390/diagnostics16111731",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256531/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13256531.pdf",
+   "sha256": "85a5b80f22ad6e05e7b2a4e8aaa303a497f9edc6e18ed4b1aaeb0801c44939ef",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "fascite-plantar",
+  "type": "ARTIGO",
+  "title": "A Systematic Review of Systematic Reviews on the Epidemiology, Evaluation, and Treatment of Plantar Fasciitis",
+  "authors": "Hye Chang Rhim; Jangwon Kwon; Jewel Park; Joanne Borg-Stein; Adam S. Tenforde",
+  "publisher": "Life, 11(12):1287",
+  "year": 2021,
+  "doi": "10.3390/life11121287",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8705263/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8705263.pdf",
+   "sha256": "076deb3419f8e29872a6d643afc48c9b31dc0897721438b6a3ebaa08077f2adf",
+   "pages": 24,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "sindrome-do-trato-iliotibial",
+  "type": "ARTIGO",
+  "title": "A Review of Treatments for Iliotibial Band Syndrome in the Athletic Population",
+  "authors": "Corey Beals; David Flanigan",
+  "publisher": "Journal of Sports Medicine, 2013:1-6",
+  "year": 2013,
+  "doi": "10.1155/2013/367169",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4590904/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1; a versão 3.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4590904.pdf",
+   "sha256": "16c713d3aa9ecd3ae7c4da8e1cfc8eb87d4316f4eed625a74b423886a2605041",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "tenossinovite-de-de-quervain",
+  "type": "ARTIGO",
+  "title": "Management of de Quervain Tenosynovitis: A Systematic Review and Network Meta-Analysis",
+  "authors": "Dimitris Challoumas; Rohan Ramasubbu; Elliot Rooney; Emily Seymour-Jackson; Amit Putti; Neal L. Millar",
+  "publisher": "JAMA Network Open, 6(10):e2337001",
+  "year": 2023,
+  "doi": "10.1001/jamanetworkopen.2023.37001",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10611995/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença no registro do artigo no PMC (Creative Commons Attribution), sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10611995.pdf",
+   "sha256": "a343d04b9d81356c868154fe96bca75ec2bc1924e5cd276998f57980f4a6541e",
+   "pages": 43,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "tunel-do-tarso",
+  "type": "ARTIGO",
+  "title": "Fibrous and membranous tissues of the tarsal tunnel; quantitative 3D anatomy using a digital microscribe",
+  "authors": "Georga K. Bruechert; Casper G. Thorpe Lowis; William H. B. Edwards; Quentin A. Fogg",
+  "publisher": "Surgical and Radiologic Anatomy, 48(1):140",
+  "year": 2026,
+  "doi": "10.1007/s00276-026-03891-1",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13212641/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 7. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13212641.pdf",
+   "sha256": "b170a2f8c0dace65b6e0de3b996aadcb22837d8fa8a5de96141764e2f84bdd00",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "fascia-toracolombar-e-dor",
+  "type": "ARTIGO",
+  "title": "Potential Nociceptive Role of the Thoracolumbar Fascia: A Scope Review Involving In Vivo and Ex Vivo Studies",
+  "authors": "Larissa Sinhorim; Mayane dos Santos Amorim; Maria Eugênia Ortiz; Edsel Balduino Bittencourt; Gianluca Bianco; Fabiana Cristina da Silva; Verônica Vargas Horewicz; Robert Schleip; William R. Reed; Leidiane Mazzardo-Martins; Daniel F. Martins",
+  "publisher": "Journal of Clinical Medicine, 10(19):4342",
+  "year": 2021,
+  "doi": "10.3390/jcm10194342",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8509394/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8509394.pdf",
+   "sha256": "813e3d22d60b40e6b211204a7e1dc0835894beae7a7bd443235cedf58ac71dfa",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "tendinopatia-do-calcaneo",
+  "type": "ARTIGO",
+  "title": "Physical therapies for Achilles tendinopathy: systematic review and meta-analysis",
+  "authors": "Samuel P Sussmilch‐Leitch; Natalie J Collins; Andrea E Bialocerkowski; Stuart J Warden; Kay M Crossley",
+  "publisher": "Journal of Foot and Ankle Research, 5(1):15",
+  "year": 2012,
+  "doi": "10.1186/1757-1146-5-15",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3537637/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 2.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC3537637.pdf",
+   "sha256": "1ee0e2a77d763ee141a23d45f68b4f57db02787375beec82bc27fb4a0e648b89",
+   "pages": 16,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "fascia-da-perna",
+  "type": "ARTIGO",
+  "title": "Compartments of the crural fascia: clinically relevant ultrasound, anatomical and histological findings",
+  "authors": "S. Ortiz-Miguel; M. Miguel-Pérez; J. Blasi; A. Pérez-Bellmunt; J. C. Ortiz-Sagristà; I. Möller; J. L. Agullo; P. Iglesias; C. Martinoli",
+  "publisher": "Surgical and Radiologic Anatomy, 45(12):1603-1617",
+  "year": 2023,
+  "doi": "10.1007/s00276-023-03242-4",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10625514/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 14. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10625514.pdf",
+   "sha256": "a9933db1b87266384635aa92df86aa418ee7f25d0fa20677a78b5dbaa42f8338",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "diastase-e-exercicio",
+  "type": "ARTIGO",
+  "title": "What is the evidence for abdominal and pelvic floor muscle training to treat diastasis recti abdominis postpartum? A systematic review with meta-analysis",
+  "authors": "Sandra Gluppe; Marie Ellström Engh; Kari Bø",
+  "publisher": "Brazilian Journal of Physical Therapy, 25(6):664-675",
+  "year": 2021,
+  "doi": "10.1016/j.bjpt.2021.06.006",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8721086/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8721086.pdf",
+   "sha256": "3ded58b11c1f42e51662e2fdb0fa1179e4d4559468558ab62237987fb0d9367b",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "largura-da-linha-alba",
+  "type": "ARTIGO",
+  "title": "Normal width of the linea alba, prevalence, and risk factors for diastasis recti abdominis in adults, a cross-sectional study",
+  "authors": "R. L. Kaufmann; C. S. Reiner; U. A. Dietz; P. A. Clavien; R. Vonlanthen; S. A. Käser",
+  "publisher": "Hernia, 26(2):609-618",
+  "year": 2021,
+  "doi": "10.1007/s10029-021-02493-7",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9012734/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 9. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9012734.pdf",
+   "sha256": "eda80020da3f5f299a08e54cbcb36266ad025e74bf8d1bc7197a0f2ce364acad",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "doenca-de-dupuytren",
+  "type": "ARTIGO",
+  "title": "Imaging for Dupuytren disease: a systematic review of the literature",
+  "authors": "Sanne Molenkamp; Roel J. M. van Straalen; Paul M. N. Werker; Dieuwke C. Broekstra",
+  "publisher": "BMC Musculoskeletal Disorders, 20(1):224",
+  "year": 2019,
+  "doi": "10.1186/s12891-019-2606-0",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6525391/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6525391.pdf",
+   "sha256": "67a046c18235b6117695a39074c0f5431448330c45a2ab63851fb70a35dc0106",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "retinaculo-lateral-da-patela",
+  "type": "ARTIGO",
+  "title": "The lateral patellar retinaculum is thicker in paediatric and adolescent patients with patellofemoral instability: An MRI analysis",
+  "authors": "Danielle E. Chipman; Emilie Lijesen; Peter M. Cirrincione; Danielle S. Gorelick; Shae K. Simpson; Douglas N. Mintz; Daniel W. Green",
+  "publisher": "Journal of Experimental Orthopaedics, 12(2):e70202",
+  "year": 2025,
+  "doi": "10.1002/jeo2.70202",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11959504/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11959504.pdf",
+   "sha256": "8fabb4d98405f45ad9b95948a70db3f5d3cd3f3c11f3b6feccf114412c2ef29b",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "tunel-anterior-do-tarso",
+  "type": "ARTIGO",
+  "title": "Unravelling the Anatomy of the Anterior Tarsal Tunnel and Its Clinical Implications",
+  "authors": "Jahira Banu; Nithya Dhakshnamoorthy; Sulochana Sakthivel",
+  "publisher": "Cureus",
+  "year": 2024,
+  "doi": "10.7759/cureus.64282",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11316679/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11316679.pdf",
+   "sha256": "ef4f8e7175f32b0150605f44b85327175131343b4710923707450e64bdc280e7",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "bolsa-bicipitoradial",
+  "type": "ARTIGO",
+  "title": "Persistent Anterior Elbow Pain Caused by a Partial Distal Biceps Tendon Tear With Bicipitoradial Bursitis: A Case Report",
+  "authors": "Yusuke Yuasa; Seietsu Senma; Tsuyoshi Shirahata; Hikaru Saito; Naohisa Miyakoshi",
+  "publisher": "Cureus",
+  "year": 2026,
+  "doi": "10.7759/cureus.118287",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13785917/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13785917.pdf",
+   "sha256": "d04c0d0a3185b3bdbb0b723d7fe53375aaf72b131ff680f504bbee45e12f5f03",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "retinaculo-dos-fibulares",
+  "type": "ARTIGO",
+  "title": "The Ankle Fleck Sign Indicating Fibular Avulsion of the Superior Peroneal Retinaculum",
+  "authors": "Kris Mertens; Filip Vanhoenacker",
+  "publisher": "Journal of the Belgian Society of Radiology, 106(1):92",
+  "year": 2022,
+  "doi": "10.5334/jbsr.2884",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9563226/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 3. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9563226.pdf",
+   "sha256": "74e7eab113baf8069b7157289d2ea4857f8949232937c56446892e912ea50e9e",
+   "pages": 3,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "bolsa-do-calcaneo",
+  "type": "ARTIGO",
+  "title": "Surface Shape of the Calcaneal Tuberosity and the Occurrence of Retrocalcaneal Bursitis among Runners",
+  "authors": "Agnieszka Wnuk-Scardaccione; Ewa Mizia; Klaudia Zawojska; Jan Bilski; Jakub Wojdyła",
+  "publisher": "International Journal of Environmental Research and Public Health, 18(6):2860",
+  "year": 2021,
+  "doi": "10.3390/ijerph18062860",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7999584/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7999584.pdf",
+   "sha256": "1ec89b220b6b2b585f5a8aae613e00430f87824bfa2050ae19dba51a10402c01",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "polias-dos-dedos",
+  "type": "ARTIGO",
+  "title": "MRI of Finger Pulleys at 7T—Direct Characterization of Pulley Ruptures in an Ex Vivo Model",
+  "authors": "Rafael Heiss; Alexander Librimir; Christoph Lutter; Rolf Janka; Stefanie Kuerten; Frank W. Roemer; Armin M. Nagel; Michael Uder; Thomas Bayer",
+  "publisher": "Diagnostics, 11(7):1206",
+  "year": 2021,
+  "doi": "10.3390/diagnostics11071206",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8303165/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8303165.pdf",
+   "sha256": "6687fadf260b75d439228b7a4779eed5a1dddbea5498cde4b6b3b9ef75e53401",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "dor-na-bolsa-anserina",
+  "type": "ARTIGO",
+  "title": "The association between anserine bursa pain and fall susceptibility: a prospective analysis of the osteoarthritis initiative",
+  "authors": "Fugui Wang; Jianhua Xiao; Zhi Song; Chao Zhang; Zhengyuan Zhu",
+  "publisher": "Frontiers in Aging, 6:1666627",
+  "year": 2025,
+  "doi": "10.3389/fragi.2025.1666627",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12672913/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12672913.pdf",
+   "sha256": "028d6a4b4ba3e502ba5b3fd60d13554a7e5845a08383447088f57da4d7e76882",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "infeccao-nas-bainhas-da-mao",
+  "type": "ARTIGO",
+  "title": "Infections of Deep Hand and Wrist Compartments",
+  "authors": "Konstantinos N. Malizos; Zoe K. Papadopoulou; Anna N. Ziogkou; Nikolaos Rigopoulos; Efstratios D. Athanaselis; Socrates E. Varitimidis; Zoe C. Dailiana",
+  "publisher": "Microorganisms, 8(6):838",
+  "year": 2020,
+  "doi": "10.3390/microorganisms8060838",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7356554/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 14. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7356554.pdf",
+   "sha256": "60f8e3c20c9e14f2a406009be07d4514c7a181ccbd072992c0154063e284b792",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "bolsa-infrapatelar-superficial",
+  "type": "ARTIGO",
+  "title": "Ossified Superficial Infrapatellar Bursa: A Case Report",
+  "authors": "Sai Krishna MLV; Aparna Kadiveti; Ravi Mittal",
+  "publisher": "Cureus",
+  "year": 2023,
+  "doi": "10.7759/cureus.35500",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10050174/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10050174.pdf",
+   "sha256": "d85588a865529d20d85d09c3b90854c84ff17c05efe05581c6b9e652692fd264",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "bolsa-infrapatelar-profunda",
+  "type": "ARTIGO",
+  "title": "A Case of Chronic Deep Infrapatellar Bursitis Complicated by Patellar Tendinopathy and its Evaluation With Musculoskeletal Ultrasound",
+  "authors": "Debasish Jena; Apurba Barman; Jagannatha Sahoo; Ranjan Patel; Anchal Dalai",
+  "publisher": "Cureus",
+  "year": 2022,
+  "doi": "10.7759/cureus.22057",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8916200/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8916200.pdf",
+   "sha256": "ca3c2c503bb66dc994e9048d7df4d30e2b316c5904a4f5a6dc853e9d4d6f6aac",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "septos-do-braco",
+  "type": "ARTIGO",
+  "title": "The clinical triad: a structured approach to diagnosing peripheral nerve compressions",
+  "authors": "Elisabet Hagert",
+  "publisher": "International Orthopaedics, 49(4):899-909",
+  "year": 2025,
+  "doi": "10.1007/s00264-025-06452-0",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11971183/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 10. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11971183.pdf",
+   "sha256": "b5cf5b6c823dbece72ee90dd3ff48ef8282e198b611e2b3b85ffe8b754cb5210",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "fascias-do-pescoco",
+  "type": "ARTIGO",
+  "title": "Imaging assessment of penetrating injury of the neck and face",
+  "authors": "Curtis Offiah; Edward Hall",
+  "publisher": "Insights into Imaging, 3(5):419-431",
+  "year": 2012,
+  "doi": "10.1007/s13244-012-0191-y",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3443277/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 2.0",
+  "note": "Licença no registro do artigo no PMC (Creative Commons Attribution); a versão 2.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC3443277.pdf",
+   "sha256": "77b094927b5b4960b2180ba22d7cf04ff3e09143576fb800049cc952a5ad2822",
+   "pages": 13,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "retinaculo-do-tunel-do-carpo",
+  "type": "ARTIGO",
+  "title": "Clinical-applied anatomy of the carpal tunnel regarding mini-invasive carpal tunnel release",
+  "authors": "Peter Kaiser; Gernot Schmidle; Simone Bode; Ulrike Seeher; Hanne-Rose Honis; Bernhard Moriggl; Elisabeth Pechriggl; Hannes Stofferin; Marko Konschake",
+  "publisher": "Archives of Orthopaedic and Trauma Surgery, 144(11):4753-4765",
+  "year": 2024,
+  "doi": "10.1007/s00402-024-05560-7",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11582268/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 12. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11582268.pdf",
+   "sha256": "6333c7bebd0a2fb6c318c6d78b44a87a007e44a0b0f517682cb3ec2a63f00c52",
+   "pages": 13,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "bolsa-do-maleolo",
+  "type": "ARTIGO",
+  "title": "Septic Malleolar Bursitis in a Patient with an Ankle Electronic Monitoring Device: A Case Report",
+  "authors": "Bart Besinger; Sydney Ryckman",
+  "publisher": "Clinical Practice and Cases in Emergency Medicine, 5(1)",
+  "year": 2021,
+  "doi": "10.5811/cpcem.2020.12.50299",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7872597/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 4. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7872597.pdf",
+   "sha256": "6c9106fccf4afae3757fa8045ecf1456f736139838b228eed205f02689886c0a",
+   "pages": 4,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "cisto-de-baker",
+  "type": "ARTIGO",
+  "title": "Treatment of baker cyst, by using open posterior cystectomy and supine arthroscopy on recalcitrant cases (103 knees)",
+  "authors": "M. Saylik; K. Gökkuş",
+  "publisher": "BMC Musculoskeletal Disorders, 17(1):435",
+  "year": 2016,
+  "doi": "10.1186/s12891-016-1291-5",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5069796/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5069796.pdf",
+   "sha256": "9b1b4647311cda89d5e677d032b8dbef09afca45ec59f47b81c5d4128e974707",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "fascias-da-pelve",
+  "type": "ARTIGO",
+  "title": "The Female Pelvic Floor Fascia Anatomy: A Systematic Search and Review",
+  "authors": "Mélanie Roch; Nathaly Gaudreault; Marie-Pierre Cyr; Gabriel Venne; Nathalie J. Bureau; Mélanie Morin",
+  "publisher": "Life, 11(9):900",
+  "year": 2021,
+  "doi": "10.3390/life11090900",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8467746/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8467746.pdf",
+   "sha256": "4d6aa7a980aa9093b8d4d8864f11747dc3bd3a887e1c55909414dd3e7f6ab62e",
+   "pages": 43,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "bloqueio-do-quadrado-do-lombo",
+  "type": "ARTIGO",
+  "title": "Ultrasound-Guided Quadratus Lumborum Block: An Updated Review of Anatomy and Techniques",
+  "authors": "Hironobu Ueshima; Hiroshi Otake; Jui-An Lin",
+  "publisher": "BioMed Research International, 2017:1-7",
+  "year": 2017,
+  "doi": "10.1155/2017/2752876",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5244003/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5244003.pdf",
+   "sha256": "bb61de2c58bc362a28a0e0a07ba0d5cce1c47d73dcf2ff42d03c2299b5922b65",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "obturador-interno-e-assoalho",
+  "type": "ARTIGO",
+  "title": "Anatomical basis for contribution of hip joint motion by the obturator internus to defaecation/urinary functions by the levator ani via the obturator fascia",
+  "authors": "Satoru Muro; Akimoto Nimura; Takuya Ibara; Kenro Chikazawa; Masataka Nakazawa; Keiichi Akita",
+  "publisher": "Journal of Anatomy, 242(4):657-665",
+  "year": 2022,
+  "doi": "10.1111/joa.13810",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10008353/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10008353.pdf",
+   "sha256": "9267199db00b62f5fe8d86c33cca17a9dfd2fbc6946591cf9c76be51b8c7c531",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "camadas-da-tempora",
+  "type": "ARTIGO",
+  "title": "Temporal Fat Pad Filler Injection for Lifting Purposes: Shifting of the Superficial Layer of Deep Temporal Fascia",
+  "authors": "Kyu‐Ho Yi; Jovian Wan; Soo‐Bin Kim; Hee‐Jin Kim",
+  "publisher": "Journal of Cosmetic Dermatology, 24(3):e70023",
+  "year": 2025,
+  "doi": "10.1111/jocd.70023",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11859875/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11859875.pdf",
+   "sha256": "c32b62249c8faa46f5968b845b3b930055c9b69c32832a8fd7985c7a1b0ac9a6",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
  }
 ]

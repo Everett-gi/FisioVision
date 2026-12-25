@@ -1,0 +1,3503 @@
+[
+ {
+  "conceptId": "muscles--subacromial-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do ombro e do braço",
+  "fields": {
+   "pratica": {
+    "text": "Diminui o atrito entre o manguito, o acrômio e o deltoide. Inflamada, dói ao abrir o braço.",
+    "refs": [
+     {
+      "source": "anatomia-do-ombro-na-imagem",
+      "page": 16
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "onde": {
+    "text": "Entre o acrômio e o tendão do supraespinal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "anatomia-do-ombro-na-imagem",
+      "page": 16
+     },
+     {
+      "source": "fma",
+      "page": 35515
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Muitas vezes é uma só com a bolsa subdeltoide.",
+    "refs": [
+     {
+      "source": "anatomia-do-ombro-na-imagem",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subdeltoid-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do ombro e do braço",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Diminui o atrito entre o manguito, o acrômio e o deltoide. Inflamada, dói ao abrir o braço.",
+    "refs": [
+     {
+      "source": "anatomia-do-ombro-na-imagem",
+      "page": 16
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "onde": {
+    "text": "Entre o deltoide e o manguito rotador.",
+    "refs": [
+     {
+      "source": "anatomia-do-ombro-na-imagem",
+      "page": 16
+     },
+     {
+      "source": "fma",
+      "page": 5035
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Muitas vezes é uma só com a bolsa subacromial.",
+    "refs": [
+     {
+      "source": "anatomia-do-ombro-na-imagem",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subcutaneous-acromial-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do ombro e do braço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre a pele e o acrômio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 34990
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subtendinous-bursa-of-infraspinatus-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do ombro e do braço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre o tendão do infraespinal e o osso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 35518
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subtendinous-bursa-of-teres-major-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do ombro e do braço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre o tendão do redondo maior e o úmero.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 36921
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subtendinous-bursa-of-trapezius-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do ombro e do braço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre o tendão do trapézio e a escápula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 36948
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subtendinous-bursa-of-triceps-brachii-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do ombro e do braço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre o tendão do tríceps e a ulna, no cotovelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 37761
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--coracobrachial-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do ombro e do braço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto ao tendão do coracobraquial, no alto do braço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 37026
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2559
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--bicipitoradial-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do ombro e do braço",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Inflamada, dá dor na frente do cotovelo. Pode vir junto com rasgo do tendão do bíceps.",
+    "refs": [
+     {
+      "source": "bolsa-bicipitoradial",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Junto ao tendão do bíceps, perto do rádio, na dobra do cotovelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 42281
+     },
+     {
+      "source": "bolsa-bicipitoradial",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--trochanteric-bursa-of-gluteus-maximus-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do quadril",
+  "fields": {
+   "pratica": {
+    "text": "A dor do lado do quadril quase sempre vem do tendão do glúteo médio ou mínimo. Bolsa inchada aparece em cerca de 20% dos casos.",
+    "refs": [
+     {
+      "source": "bolsas-do-quadril",
+      "page": 10,
+      "to": 11
+     }
+    ]
+   },
+   "onde": {
+    "text": "Entre o glúteo máximo e o trocanter maior do fêmur.",
+    "refs": [
+     {
+      "source": "bolsas-do-quadril",
+      "page": 9,
+      "to": 10
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 45063
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--trochanteric-bursa-of-gluteus-medius-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do quadril",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "A dor do lado do quadril quase sempre vem do tendão do glúteo médio ou mínimo. Bolsa inchada aparece em cerca de 20% dos casos.",
+    "refs": [
+     {
+      "source": "bolsas-do-quadril",
+      "page": 10,
+      "to": 11
+     }
+    ]
+   },
+   "onde": {
+    "text": "Entre o tendão do glúteo médio e a frente do trocanter maior.",
+    "refs": [
+     {
+      "source": "bolsas-do-quadril",
+      "page": 9,
+      "to": 10
+     },
+     {
+      "source": "fma",
+      "page": 45072
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--trochanteric-bursa-of-gluteus-minimus-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do quadril",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "A dor do lado do quadril quase sempre vem do tendão do glúteo médio ou mínimo. Bolsa inchada aparece em cerca de 20% dos casos.",
+    "refs": [
+     {
+      "source": "bolsas-do-quadril",
+      "page": 10,
+      "to": 11
+     }
+    ]
+   },
+   "onde": {
+    "text": "Na frente e por dentro da ponta do tendão do glúteo mínimo, no trocanter maior.",
+    "refs": [
+     {
+      "source": "bolsas-do-quadril",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 45066
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subcutaneous-trochanteric-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do quadril",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre a pele e o trocanter maior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43581
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--intermuscular-gluteal-bursae",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do quadril",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre o fim do glúteo máximo e a parte de trás do fêmur.",
+    "refs": [
+     {
+      "source": "bolsas-do-quadril",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 76454
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--sciatic-bursa-of-gluteus-maximus-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do quadril",
+  "fields": {
+   "pratica": {
+    "text": "O túber isquiático leva o peso do corpo quando se senta. Inflamada, esta região dói ao sentar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "onde": {
+    "text": "Entre o glúteo máximo e o túber isquiático.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45075
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--sciatic-bursa-of-obturator-internus",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do quadril",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre o obturador interno e o ísquio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45078
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2728
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subtendinous-bursa-of-obturator-internus",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do quadril",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Embaixo do tendão do obturador interno, perto do quadril.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45021
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--bursa-of-piriformis-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do quadril",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto ao tendão do piriforme, perto do trocanter maior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45069
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2727
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--iliopectineal-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do quadril",
+  "fields": {
+   "onde": {
+    "text": "Entre o iliopsoas e a frente da cápsula do quadril.",
+    "refs": [
+     {
+      "source": "bolsas-do-quadril",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 75385
+     }
+    ]
+   },
+   "envolve": {
+    "text": "É a maior bolsa do corpo. Quase todas as pessoas têm.",
+    "refs": [
+     {
+      "source": "bolsas-do-quadril",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subtendinous-bursa-of-iliacus-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do quadril",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre o tendão do ilíaco e o fêmur.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45022
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--superior-bursa-of-biceps-femoris-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do quadril",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto à origem do bíceps femoral, no ísquio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45195
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2734
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--suprapatellar-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do joelho",
+  "fields": {
+   "onde": {
+    "text": "Acima da patela, entre o tendão do quadríceps e o fêmur.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 12253
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Continua com a cavidade da articulação do joelho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12253
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subcutaneous-prepatellar-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do joelho",
+  "fields": {
+   "pratica": {
+    "text": "Incha em quem trabalha ajoelhado, como quem assenta piso. Joelheira ajuda a proteger.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "onde": {
+    "text": "Entre a pele e a patela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 45198
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subfacial-prepatellar-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do joelho",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente da patela, embaixo da fáscia.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2736
+     },
+     {
+      "source": "gray-1910",
+      "page": 336
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subtendinous-prepatellar-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do joelho",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente da patela, embaixo das fibras do tendão.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45051
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subcutaneous-infrapatellar-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do joelho",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre a pele e o tendão patelar, abaixo da patela.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43791
+     },
+     {
+      "source": "bolsa-infrapatelar-superficial",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--deep-infrapatellar-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do joelho",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Inflama com pancada ou com uso demais do joelho.",
+    "refs": [
+     {
+      "source": "bolsa-infrapatelar-profunda",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Entre a ponta do tendão patelar e a tíbia.",
+    "refs": [
+     {
+      "source": "bolsa-infrapatelar-profunda",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 43794
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subcutaneous-bursa-of-tuberosity-of-tibia",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do joelho",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre a pele e a tuberosidade da tíbia.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45036
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--anserine-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do joelho",
+  "fields": {
+   "pratica": {
+    "text": "Para testar, aperte este ponto. Num estudo com pessoas com artrose do joelho ou risco de ter, quem tinha dor aqui caiu mais.",
+    "refs": [
+     {
+      "source": "dor-na-bolsa-anserina",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Do lado de dentro da tíbia, embaixo da linha da articulação, perto da pata de ganso.",
+    "refs": [
+     {
+      "source": "dor-na-bolsa-anserina",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 45201
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subtendinous-bursa-of-sartorius-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do joelho",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre o tendão do sartório e a tíbia.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45027
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--semimembranosus-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do joelho",
+  "fields": {
+   "pratica": {
+    "text": "Cheia de líquido, forma o cisto de Baker. Em geral, o líquido vem de um problema dentro do joelho.",
+    "refs": [
+     {
+      "source": "cisto-de-baker",
+      "page": 2
+     },
+     {
+      "source": "cisto-de-baker",
+      "page": 8
+     }
+    ]
+   },
+   "onde": {
+    "text": "Entre o semimembranáceo e a cabeça medial do gastrocnêmio, atrás do joelho.",
+    "refs": [
+     {
+      "source": "cisto-de-baker",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 45081
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--medial-subtendinous-bursa-of-gastrocnemius-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do joelho",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre a cabeça medial do gastrocnêmio e o fêmur.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45057
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Pode se comunicar com a articulação do joelho.",
+    "refs": [
+     {
+      "source": "cisto-de-baker",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--lateral-subtendinous-bursa-of-gastrocnemius-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do joelho",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre a cabeça lateral do gastrocnêmio e o fêmur.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45054
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--inferior-subtendinous-bursa-of-biceps-femoris-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do joelho",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Embaixo da ponta do tendão do bíceps femoral, do lado de fora do joelho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45030
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subtendinous-calcaneal-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do tornozelo e do pé",
+  "fields": {
+   "pratica": {
+    "text": "É apertada quando o pé sobe, mais ainda ao correr na subida. Inflamada, dói atrás do calcanhar.",
+    "refs": [
+     {
+      "source": "bolsa-do-calcaneo",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Entre o tendão calcâneo e o osso calcâneo.",
+    "refs": [
+     {
+      "source": "bolsa-do-calcaneo",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subcutaneous-calcaneal-bursa",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre a pele e o calcâneo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45045
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subcutaneous-bursa-of-lateral-malleolus",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Pode inchar com bota ou calçado apertado, como em quem patina.",
+    "refs": [
+     {
+      "source": "bolsa-do-maleolo",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Entre a pele e o maléolo lateral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45039
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subcutaneous-bursa-of-medial-malleolus",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Pode inchar com bota ou calçado apertado, como em quem patina.",
+    "refs": [
+     {
+      "source": "bolsa-do-maleolo",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Entre a pele e o maléolo medial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45042
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--subtendinous-bursa-of-tibialis-anterior",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do tornozelo e do pé",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre o tendão do tibial anterior e o osso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45033
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tendon-sheath-abd-pollicis-longus-ext-pollicis-brevis",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões da mão",
+  "fields": {
+   "pratica": {
+    "text": "Inflamada, é a tenossinovite de De Quervain. O que mais aliviou nos estudos foi infiltração com tala do polegar.",
+    "refs": [
+     {
+      "source": "tenossinovite-de-de-quervain",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Punho, do lado do polegar. É o primeiro compartimento do dorso.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2577
+     },
+     {
+      "source": "tenossinovite-de-de-quervain",
+      "page": 3
+     },
+     {
+      "source": "tenossinovite-de-de-quervain",
+      "page": 22
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendões do abdutor longo e do extensor curto do polegar.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2577
+     },
+     {
+      "source": "tenossinovite-de-de-quervain",
+      "page": 33
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tendon-sheath-of-extensors-carpi-radialis",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões da mão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dorso do punho, do lado do polegar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 40864
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendões do extensor radial longo e do extensor radial curto do carpo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 40864
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tendon-sheath-of-extensor-pollicis-longus",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões da mão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dorso do punho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 40865
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendão do extensor longo do polegar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 40865
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tendon-sheath-of-extensor-digitorum-and-extensor-indicis",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões da mão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dorso do punho, no meio. É o quarto compartimento.",
+    "refs": [
+     {
+      "source": "capuz-extensor-e-placa-palmar",
+      "page": 4
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2581
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendões do extensor dos dedos e do extensor do indicador.",
+    "refs": [
+     {
+      "source": "capuz-extensor-e-placa-palmar",
+      "page": 4
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2581
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tendon-sheath-of-extensor-digiti-minimi-manus",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões da mão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dorso do punho. É o quinto compartimento.",
+    "refs": [
+     {
+      "source": "capuz-extensor-e-placa-palmar",
+      "page": 4
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendão do extensor do dedo mínimo.",
+    "refs": [
+     {
+      "source": "capuz-extensor-e-placa-palmar",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tendon-sheath-of-extensor-carpi-ulnaris",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Faz parte do complexo da fibrocartilagem triangular. Pode ser causa de dor do lado ulnar do punho.",
+    "refs": [
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 1
+     },
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 4
+     }
+    ]
+   },
+   "onde": {
+    "text": "Dorso do punho, do lado do dedo mínimo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 40867
+     },
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 1
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendão do extensor ulnar do carpo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 40867
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tendon-sheath-of-flexor-carpi-radialis",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões da mão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente do punho, do lado do polegar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 40855
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendão do flexor radial do carpo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 40855
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tendon-sheath-of-flexor-pollicis-longus",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões da mão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Do punho à ponta do polegar, na palma. No punho chama-se bolsa radial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 40854
+     },
+     {
+      "source": "infeccao-nas-bainhas-da-mao",
+      "page": 7
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendão do flexor longo do polegar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 40854
+     },
+     {
+      "source": "infeccao-nas-bainhas-da-mao",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--common-flexor-tendon-sheath",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Infecção nesta bainha corre da mão ao punho. Dedo inchado, quente e que dói ao esticar pede médico logo.",
+    "refs": [
+     {
+      "source": "infeccao-nas-bainhas-da-mao",
+      "page": 7
+     }
+    ]
+   },
+   "onde": {
+    "text": "Punho e palma. Chama-se também bolsa ulnar.",
+    "refs": [
+     {
+      "source": "infeccao-nas-bainhas-da-mao",
+      "page": 7
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendões dos flexores dos dedos. Costuma seguir pelo dedo mínimo.",
+    "refs": [
+     {
+      "source": "infeccao-nas-bainhas-da-mao",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--synovial-sheaths-of-digits-of-hand",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões da mão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dedos da mão, na palma.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71600
+     },
+     {
+      "source": "infeccao-nas-bainhas-da-mao",
+      "page": 7
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendões dos flexores dentro de cada dedo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71600
+     },
+     {
+      "source": "infeccao-nas-bainhas-da-mao",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--cruciform-part-of-fibrous-sheath-of-digit-of-hand",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "A bainha fibrosa forma polias que seguram o tendão junto ao osso. Quem escala pode romper uma delas.",
+    "refs": [
+     {
+      "source": "polias-dos-dedos",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Dedos da mão, na palma, por cima dos tendões flexores.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76886
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--intertubercular-tendon-sheath",
+  "type": "ENVOLTORIO",
+  "group": "Bolsas do ombro e do braço",
+  "fields": {
+   "onde": {
+    "text": "No sulco do úmero, na frente do ombro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76881
+     },
+     {
+      "source": "sulco-do-biceps",
+      "page": 1
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendão da cabeça longa do bíceps.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76881
+     },
+     {
+      "source": "sulco-do-biceps",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tendon-sheath-of-tibialis-anterior",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões do pé",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente do tornozelo, do lado de dentro.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 15
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2756
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendão do tibial anterior.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2756
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tendon-sheath-of-extensor-hallucis-longus",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões do pé",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente do tornozelo, no meio.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 15
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2757
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendão do extensor longo do hálux.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2757
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tendon-sheath-of-extensor-digitorum-longus",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões do pé",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente do tornozelo, do lado de fora.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 15
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2758
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendões do extensor longo dos dedos.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2758
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tendon-sheath-of-tibialis-posterior-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões do pé",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás do maléolo medial, no túnel do tarso.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 16
+     },
+     {
+      "source": "tunel-do-tarso",
+      "page": 3
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendão do tibial posterior.",
+    "refs": [
+     {
+      "source": "tunel-do-tarso",
+      "page": 3
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2761
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tendon-sheath-of-flexor-digitorum-longus",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões do pé",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás do maléolo medial, no túnel do tarso.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 16
+     },
+     {
+      "source": "tunel-do-tarso",
+      "page": 3
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendão do flexor longo dos dedos.",
+    "refs": [
+     {
+      "source": "tunel-do-tarso",
+      "page": 3
+     },
+     {
+      "source": "tunel-do-tarso",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tendon-sheath-of-flexor-hallucis-longus",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões do pé",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás do maléolo medial, no túnel do tarso, mais para trás.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 16
+     },
+     {
+      "source": "tunel-do-tarso",
+      "page": 6
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendão do flexor longo do hálux.",
+    "refs": [
+     {
+      "source": "tunel-do-tarso",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--common-tendon-sheath-of-fibularis-muscles",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões do pé",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás do maléolo lateral.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 16
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2764
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendões do fibular longo e do fibular curto.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 16
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2764
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--plantar-tendon-sheath-of-fibularis-longus-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Bainhas dos tendões do pé",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Planta do pé, junto ao cuboide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2765
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendão do fibular longo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2765
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--flexor-retinaculum-of-wrist",
+  "type": "ENVOLTORIO",
+  "group": "Retináculos",
+  "fields": {
+   "pratica": {
+    "text": "Quando aumenta a pressão no túnel, o nervo mediano sofre: é a síndrome do túnel do carpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 103
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "onde": {
+    "text": "Frente do punho. Vai do escafoide e do trapézio ao pisiforme e ao hamato.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "retinaculo-do-tunel-do-carpo",
+      "page": 1
+     }
+    ]
+   },
+   "envolve": {
+    "text": "É o teto do túnel do carpo, por onde passam o nervo mediano e os tendões dos flexores.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 103
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--extensor-retinaculum-of-wrist",
+  "type": "ENVOLTORIO",
+  "group": "Retináculos",
+  "fields": {
+   "onde": {
+    "text": "Dorso do punho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 39987
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Segura os tendões dos extensores junto ao punho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--superior-extensor-retinaculum-of-ankle",
+  "type": "ENVOLTORIO",
+  "group": "Retináculos",
+  "fields": {
+   "onde": {
+    "text": "Frente da perna, logo acima do tornozelo, da tíbia à fíbula.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 15
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 49384
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendões do tibial anterior, do extensor do hálux, do extensor dos dedos e do fibular terceiro.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 15
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--inferior-extensor-retinaculum-of-ankle",
+  "type": "ENVOLTORIO",
+  "group": "Retináculos",
+  "fields": {
+   "pratica": {
+    "text": "O nervo fibular profundo passa embaixo dele e pode ser apertado ali. É o túnel anterior do tarso.",
+    "refs": [
+     {
+      "source": "tunel-anterior-do-tarso",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Frente do tornozelo e do pé, em forma de Y.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 15,
+      "to": 16
+     },
+     {
+      "source": "fma",
+      "page": 49385
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Segura os tendões dos extensores quando o pé sobe.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--flexor-retinaculum-of-ankle",
+  "type": "ENVOLTORIO",
+  "group": "Retináculos",
+  "fields": {
+   "pratica": {
+    "text": "O nervo tibial pode ser apertado embaixo dele. Dá dor e formigamento na planta do pé.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 4
+     },
+     {
+      "source": "tunel-anterior-do-tarso",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Do maléolo medial ao calcâneo.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 16
+     },
+     {
+      "source": "tunel-do-tarso",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 49372
+     }
+    ]
+   },
+   "envolve": {
+    "text": "É o teto do túnel do tarso: tibial posterior, flexores longos, vasos e nervo tibial.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 16
+     },
+     {
+      "source": "tunel-do-tarso",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--superior-fibular-retinaculum",
+  "type": "ENVOLTORIO",
+  "group": "Retináculos",
+  "fields": {
+   "pratica": {
+    "text": "Se arranca do osso, os tendões dos fibulares saem do lugar atrás do maléolo.",
+    "refs": [
+     {
+      "source": "retinaculo-dos-fibulares",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Do maléolo lateral ao calcâneo.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 16
+     },
+     {
+      "source": "fma",
+      "page": 51117
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Tendões do fibular longo e do fibular curto.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--inferior-fibular-retinaculum",
+  "type": "ENVOLTORIO",
+  "group": "Retináculos",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lado de fora do calcâneo.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 16
+     },
+     {
+      "source": "fma",
+      "page": 51118
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Dois túneis, um para o fibular longo e outro para o fibular curto.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 16
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--medial-patellar-retinaculum",
+  "type": "ENVOLTORIO",
+  "group": "Retináculos",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Do lado de dentro da patela.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44587
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2623
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--lateral-patellar-retinaculum",
+  "type": "ENVOLTORIO",
+  "group": "Retináculos",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "É mais grosso em jovens que têm a patela instável.",
+    "refs": [
+     {
+      "source": "retinaculo-lateral-da-patela",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Do lado de fora da patela.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44590
+     },
+     {
+      "source": "retinaculo-lateral-da-patela",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--calcaneal-tendon",
+  "type": "ENVOLTORIO",
+  "group": "Tendões e faixas",
+  "fields": {
+   "pratica": {
+    "text": "Na tendinopatia, comece pelo exercício excêntrico. Laser junto ou onda de choque são opções.",
+    "refs": [
+     {
+      "source": "tendinopatia-do-calcaneo",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Atrás do tornozelo, até a tuberosidade do calcâneo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 51061
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 196
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Une o gastrocnêmio, o sóleo e o plantar ao calcanhar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 51061
+     },
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--extensor-digitorum-longus-tendon",
+  "type": "ENVOLTORIO",
+  "group": "Tendões e faixas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente do tornozelo e dorso do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 47080
+     },
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 15
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Vai do músculo às falanges média e distal do segundo ao quinto dedo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--intermediate-tendon-of-digastric-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Tendões e faixas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto ao osso hioide.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2162
+     },
+     {
+      "source": "gray-1910",
+      "page": 390
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Une os dois ventres do digástrico.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2162
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--iliotibial-tract",
+  "type": "ENVOLTORIO",
+  "group": "Tendões e faixas",
+  "fields": {
+   "pratica": {
+    "text": "Dói do lado de fora do joelho em quem corre. Descanso, alongamento e mudar o treino resolveram 9 em cada 10 casos em seis meses.",
+    "refs": [
+     {
+      "source": "sindrome-do-trato-iliotibial",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Lado de fora da coxa, da crista ilíaca ao côndilo lateral da tíbia.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 51048
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 177
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 146
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Parte grossa da fáscia lata. O tensor da fáscia lata e o glúteo máximo puxam por ela.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 51048
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--inguinal-ligament",
+  "type": "ENVOLTORIO",
+  "group": "Tendões e faixas",
+  "fields": {
+   "pratica": {
+    "text": "O nervo cutâneo lateral da coxa passa embaixo dele e pode ser apertado. Muda a sensação do lado de fora da coxa.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     }
+    ]
+   },
+   "onde": {
+    "text": "Da espinha ilíaca anterossuperior ao púbis.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 19855
+     },
+     {
+      "source": "gray-1910",
+      "page": 434
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 16
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Borda de baixo da aponeurose do oblíquo externo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 19855
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--linea-alba",
+  "type": "ENVOLTORIO",
+  "group": "Tendões e faixas",
+  "fields": {
+   "pratica": {
+    "text": "Quando alarga, é a diástase. Ainda não há boa prova de qual exercício fecha melhor depois do parto.",
+    "refs": [
+     {
+      "source": "diastase-e-exercicio",
+      "page": 1
+     },
+     {
+      "source": "largura-da-linha-alba",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Meio do abdome, na frente, do esterno ao púbis.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 11336
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Une as bainhas dos dois retos do abdome.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "largura-da-linha-alba",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--iliopectineal-arch",
+  "type": "ENVOLTORIO",
+  "group": "Tendões e faixas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre o ligamento inguinal e o púbis, embaixo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 57861
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2695
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Faz parte da fáscia ilíaca. Separa a passagem do músculo da passagem dos vasos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 57861
+     },
+     {
+      "source": "gray-1910",
+      "page": 504
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--tendinous-arch-of-levator-ani",
+  "type": "ENVOLTORIO",
+  "group": "Tendões e faixas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parede da pelve, sobre a fáscia do obturador interno.",
+    "refs": [
+     {
+      "source": "obturador-interno-e-assoalho",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 46442
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Nele prende o iliococcígeo, do assoalho da pelve.",
+    "refs": [
+     {
+      "source": "levantador-do-anus",
+      "page": 2
+     },
+     {
+      "source": "obturador-interno-e-assoalho",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--common-tendinous-ring",
+  "type": "ENVOLTORIO",
+  "group": "Tendões e faixas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Fundo da órbita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49071
+     },
+     {
+      "source": "musculos-do-olho",
+      "page": 3
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Origem dos quatro músculos retos do olho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49071
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--trochlea-of-superior-oblique-muscle",
+  "type": "ENVOLTORIO",
+  "group": "Tendões e faixas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Alto da órbita, do lado do nariz.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49065
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2049
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Alça por onde passa o tendão do oblíquo superior do olho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49065
+     },
+     {
+      "source": "gray-1910",
+      "page": 371
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--superior-tarsus",
+  "type": "ENVOLTORIO",
+  "group": "Tendões e faixas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Pálpebra de cima.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 59087
+     },
+     {
+      "source": "glandula-lacrimal",
+      "page": 2
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Placa firme que dá forma à pálpebra.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 59087
+     },
+     {
+      "source": "glandula-lacrimal",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--inferior-tarsus",
+  "type": "ENVOLTORIO",
+  "group": "Tendões e faixas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Pálpebra de baixo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 59088
+     },
+     {
+      "source": "glandula-lacrimal",
+      "page": 3
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Placa firme que dá forma à pálpebra.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 59088
+     },
+     {
+      "source": "glandula-lacrimal",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--superficial-transverse-metacarpal-ligament",
+  "type": "ENVOLTORIO",
+  "group": "Tendões e faixas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Palma, perto da base dos dedos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 42458
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2548
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Faixa deitada da fáscia da palma.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 42458
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--superficial-transverse-metatarsal-ligament",
+  "type": "ENVOLTORIO",
+  "group": "Tendões e faixas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Planta, perto da base dos dedos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44560
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2721
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Faixa deitada da fáscia da planta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44560
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--epicranial-aponeurosis",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias da cabeça e do pescoço",
+  "fields": {
+   "onde": {
+    "text": "Alto da cabeça, embaixo do couro cabeludo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 46768
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Une o músculo frontal ao occipital.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 46768
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--superficial-layer-of-temporal-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Têmpora.",
+    "refs": [
+     {
+      "source": "camadas-da-tempora",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 76864
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Cobre o músculo temporal. É a camada de fora da fáscia temporal profunda.",
+    "refs": [
+     {
+      "source": "camadas-da-tempora",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 76864
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--masseteric-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lado do rosto, sobre o ramo da mandíbula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76861
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 14
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Cobre o masseter e continua com a fáscia da parótida.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76861
+     },
+     {
+      "source": "musculos-da-face",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--superficial-investing-cervical-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Em volta de todo o pescoço, embaixo do platisma.",
+    "refs": [
+     {
+      "source": "fascias-do-pescoco",
+      "page": 3
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2207
+     }
+    ]
+   },
+   "envolve": {
+    "text": "É a camada de fora da fáscia profunda do pescoço.",
+    "refs": [
+     {
+      "source": "fascias-do-pescoco",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--deltoid-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do ombro e do braço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Ombro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 38339
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Cobre o deltoide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 38339
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--pectoral-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do ombro e do braço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente do tórax.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 37803
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Cobre o peitoral maior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 37803
+     },
+     {
+      "source": "gray-1910",
+      "page": 459
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--clavipectoral-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do ombro e do braço",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Pode ajudar a apertar o plexo braquial e os vasos embaixo do coracoide.",
+    "refs": [
+     {
+      "source": "desfiladeiro-toracico",
+      "page": 3
+     }
+    ]
+   },
+   "onde": {
+    "text": "Entre a clavícula e a axila, atrás do peitoral maior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 37340
+     },
+     {
+      "source": "gray-1910",
+      "page": 460
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--brachial-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do ombro e do braço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Braço, embaixo da pele.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 37784
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 3
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Envolve os músculos do braço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 37784
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--antebrachial-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do ombro e do braço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Antebraço, embaixo da pele.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 38851
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Envolve os músculos do antebraço. Recebe fibras do tendão do bíceps.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 38851
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--medial-intermuscular-septum-of-arm",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do ombro e do braço",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "É um dos pontos em que o nervo ulnar pode ser apertado, acima do cotovelo.",
+    "refs": [
+     {
+      "source": "septos-do-braco",
+      "page": 7
+     }
+    ]
+   },
+   "onde": {
+    "text": "Braço, do lado de dentro, até o úmero.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 37886
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Separa os músculos da frente dos de trás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 37886
+     },
+     {
+      "source": "gray-1910",
+      "page": 468
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--lateral-intermuscular-septum-of-arm",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do ombro e do braço",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "O nervo radial atravessa este septo uns 10 cm acima do epicôndilo lateral. Ali ele pode ser apertado.",
+    "refs": [
+     {
+      "source": "septos-do-braco",
+      "page": 7,
+      "to": 8
+     }
+    ]
+   },
+   "onde": {
+    "text": "Braço, do lado de fora, até o úmero.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 37888
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Separa os músculos da frente dos de trás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 37888
+     },
+     {
+      "source": "gray-1910",
+      "page": 468
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--palmar-aponeurosis",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do ombro e do braço",
+  "fields": {
+   "pratica": {
+    "text": "Na doença de Dupuytren ela engrossa e puxa os dedos para dentro da palma.",
+    "refs": [
+     {
+      "source": "doenca-de-dupuytren",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Palma da mão, embaixo da pele.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 42435
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Recebe o tendão do palmar longo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 42435
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--dorsal-fascia-of-hand",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do ombro e do braço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dorso da mão, embaixo da pele.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 42443
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--posterior-layer-of-thoracolumbar-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do tronco",
+  "fields": {
+   "pratica": {
+    "text": "Tem fibras que sentem dor. Pode ser uma das origens da dor lombar.",
+    "refs": [
+     {
+      "source": "fascia-toracolombar-e-dor",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Lombar, atrás dos eretores da espinha.",
+    "refs": [
+     {
+      "source": "bloqueio-do-quadrado-do-lombo",
+      "page": 2
+     },
+     {
+      "source": "fascia-toracolombar-e-dor",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 25074
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Continua o latíssimo do dorso e o glúteo máximo. Passa força de um lado para o outro.",
+    "refs": [
+     {
+      "source": "fascia-toracolombar-e-dor",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--middle-layer-of-thoracolumbar-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do tronco",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lombar, entre os eretores da espinha e o quadrado do lombo.",
+    "refs": [
+     {
+      "source": "bloqueio-do-quadrado-do-lombo",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 25076
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--anterior-layer-of-thoracolumbar-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do tronco",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lombar, na frente do quadrado do lombo.",
+    "refs": [
+     {
+      "source": "bloqueio-do-quadrado-do-lombo",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 18107
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Junta-se à fáscia do psoas e à fáscia transversal.",
+    "refs": [
+     {
+      "source": "bloqueio-do-quadrado-do-lombo",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--diaphragmatic-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do tronco",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "No diafragma.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18093
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Cobre o diafragma.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18093
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--investing-abdominal-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do tronco",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parede do abdome.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76760
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Cobre os músculos da parede do abdome.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76760
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2384
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--transversalis-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do tronco",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parede do abdome, por dentro, na frente do peritônio.",
+    "refs": [
+     {
+      "source": "bloqueio-do-quadrado-do-lombo",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 12265
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Forra a parede do abdome por dentro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12265
+     },
+     {
+      "source": "bloqueio-do-quadrado-do-lombo",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--iliopsoas-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do tronco",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Da lombar à virilha, por dentro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18090
+     },
+     {
+      "source": "bloqueio-do-quadrado-do-lombo",
+      "page": 2
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Cobre o iliopsoas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18090
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--piriformis-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias do tronco",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parede de trás da pelve.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 19134
+     },
+     {
+      "source": "fascias-da-pelve",
+      "page": 13
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Cobre o piriforme.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 19134
+     },
+     {
+      "source": "fascias-da-pelve",
+      "page": 33
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--fascia-lata",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias da coxa, da perna e do pé",
+  "fields": {
+   "pratica": {
+    "text": "O nervo cutâneo lateral da coxa atravessa esta fáscia e pode ser apertado ali.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     }
+    ]
+   },
+   "onde": {
+    "text": "Coxa, embaixo da pele.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13902
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Envolve os músculos da coxa como uma meia. Ela separa a coxa em três compartimentos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13902
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--lateral-femoral-intermuscular-septum",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias da coxa, da perna e do pé",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Coxa, do lado de fora, da fáscia lata ao fêmur.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 58746
+     },
+     {
+      "source": "gray-1910",
+      "page": 509
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Separa o compartimento da frente do de trás.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "gray-1910",
+      "page": 509
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--medial-femoral-intermuscular-septum",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias da coxa, da perna e do pé",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Coxa, do lado de dentro, da fáscia lata ao fêmur.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 58749
+     },
+     {
+      "source": "gray-1910",
+      "page": 509
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Separa o compartimento da frente do de dentro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "gray-1910",
+      "page": 509
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--popliteal-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias da coxa, da perna e do pé",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás do joelho, embaixo da pele.",
+    "refs": [
+     {
+      "source": "fascia-da-perna",
+      "page": 6
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2707
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Continua a fáscia lata, em cima, e a fáscia crural, embaixo.",
+    "refs": [
+     {
+      "source": "fascia-da-perna",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--crural-fascia",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias da coxa, da perna e do pé",
+  "fields": {
+   "pratica": {
+    "text": "A fáscia não estica. Se a pressão sobe dentro de um compartimento, o músculo e o nervo sofrem. Dor muito forte com a perna dura é urgência.",
+    "refs": [
+     {
+      "source": "fascia-da-perna",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Perna, embaixo da pele. Prende na tíbia, na fíbula e nos maléolos.",
+    "refs": [
+     {
+      "source": "fascia-da-perna",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 45206
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Envolve os músculos da perna e forma os compartimentos.",
+    "refs": [
+     {
+      "source": "fascia-da-perna",
+      "page": 6
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--anterior-intermuscular-septum-of-leg",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias da coxa, da perna e do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "A fáscia não estica. Se a pressão sobe dentro de um compartimento, o músculo e o nervo sofrem. Dor muito forte com a perna dura é urgência.",
+    "refs": [
+     {
+      "source": "fascia-da-perna",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Perna, da fáscia crural à fíbula, na frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 58755
+     },
+     {
+      "source": "fascia-da-perna",
+      "page": 6
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Separa o compartimento da frente do compartimento lateral.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 58755
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--posterior-intermuscular-septum-of-leg",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias da coxa, da perna e do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "A fáscia não estica. Se a pressão sobe dentro de um compartimento, o músculo e o nervo sofrem. Dor muito forte com a perna dura é urgência.",
+    "refs": [
+     {
+      "source": "fascia-da-perna",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Perna, da fáscia crural à fíbula, atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 58758
+     },
+     {
+      "source": "fascia-da-perna",
+      "page": 6
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Separa o compartimento lateral do compartimento de trás.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 58758
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--transverse-intermuscular-septum-of-leg",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias da coxa, da perna e do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "A fáscia não estica. Se a pressão sobe dentro de um compartimento, o músculo e o nervo sofrem. Dor muito forte com a perna dura é urgência.",
+    "refs": [
+     {
+      "source": "fascia-da-perna",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Perna, atrás, entre os músculos rasos e os fundos.",
+    "refs": [
+     {
+      "source": "fascia-da-perna",
+      "page": 6
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 2711
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Separa o tríceps sural dos flexores fundos, dos vasos e do nervo tibial.",
+    "refs": [
+     {
+      "source": "fascia-da-perna",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "muscles--plantar-aponeurosis",
+  "type": "ENVOLTORIO",
+  "group": "Fáscias da coxa, da perna e do pé",
+  "fields": {
+   "pratica": {
+    "text": "Na fascite plantar dói o calcanhar, mais em quem tem peso alto. Alongamento, palmilha e onda de choque ajudam.",
+    "refs": [
+     {
+      "source": "fascite-plantar",
+      "page": 1
+     },
+     {
+      "source": "fascite-plantar",
+      "page": 9,
+      "to": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   },
+   "onde": {
+    "text": "Planta do pé, do calcâneo aos dedos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 45171
+     }
+    ]
+   },
+   "envolve": {
+    "text": "É o maior apoio do arco do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ }
+]
