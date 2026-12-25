@@ -4,6 +4,7 @@ import type { DiagramBody, MapEdge, MapNode } from '../api/client'
 import { Link } from '../nav'
 import { formCss } from '../ui/forms'
 import { Citation } from '../ui/parts'
+import ui from '../ui/parts.module.css'
 import css from './Maps.module.css'
 import {
   GROUP_LABELS,
@@ -62,7 +63,7 @@ export function MapView({ body }: { body: DiagramBody }) {
           <button
             type="button"
             aria-pressed={mode === 'mapa'}
-            className={mode === 'mapa' ? `${css.tab} fita` : css.tab}
+            className={ui.chip}
             onClick={() => setMode('mapa')}
           >
             Mapa
@@ -70,7 +71,7 @@ export function MapView({ body }: { body: DiagramBody }) {
           <button
             type="button"
             aria-pressed={mode === 'lista'}
-            className={mode === 'lista' ? `${css.tab} fita` : css.tab}
+            className={ui.chip}
             onClick={() => setMode('lista')}
           >
             Lista
@@ -148,7 +149,9 @@ function Drawing(props: {
           <Plus size={18} aria-hidden="true" />
         </button>
         <span className={formCss.hint}>
-          Clique num nó para recolher ou abrir o ramo. Para ler com o teclado, use a Lista.
+          Toque num nó para recolher ou abrir o ramo.{' '}
+          <span className="com-mouse">Para ler com o teclado, use a Lista.</span>
+          <span className="com-dedo">Se o desenho ficar pequeno, use a Lista.</span>
         </span>
       </div>
       <section

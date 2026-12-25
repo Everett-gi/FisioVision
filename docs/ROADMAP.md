@@ -15,7 +15,7 @@ Cada fase entrega algo que funciona de ponta a ponta. Uma fase só começa quand
 | 8 | Casos clínicos e protocolos | pronta, sem conteúdo real ainda |
 | 9 | Auditoria final e lançamento | em andamento |
 | 10 | Conteúdo completo, só de fontes abertas | em andamento |
-| 11 | App para celular e tablet, em APK fora da Play Store | pendente |
+| 11 | App para celular e tablet, em APK fora da Play Store | em andamento |
 
 Mudei uma coisa em relação ao plano: o laboratório 3D saiu da fase 7 para a 1. Era o maior risco técnico, e o conceito anatômico que ele trouxe é a base dos cartões e questões.
 
@@ -51,11 +51,36 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 - **Conferir o que está no ar** (fase 10): as fichas, os cartões, as questões, os mapas, as linhas do tempo e os simulados dos nove lotes foram publicados por ordem do dono, sem ele ter conferido página por página. As listas: [1](conferencia/lote-1.md), [2](conferencia/lote-2.md), [3](conferencia/lote-3.md), [4](conferencia/lote-4.md), [5](conferencia/lote-5.md), [6](conferencia/lote-6.md), [7](conferencia/lote-7.md), [8](conferencia/lote-8.md) e [9](conferencia/lote-9.md).
 - **Importador** (fase 10) de vídeos, com `ShippedDrafts`, como os outros. Só faz sentido quando houver um vídeo com licença confirmada.
 - **Limpar o banco no ar** (fase 10): o dono atualiza e apaga as fontes fechadas pela tela ([passos](COMPUTADOR.md)).
-- **Trocar o nome visível** de FisioVision para fisionation (fase 11).
-- **Telas do plano pago** e do "adiantar" (fase 11). O backend está pronto ([ADR-0014](adr/0014-planos.md)).
+- **Telas do plano pago** e do "adiantar": o dono deixou para outro momento, em 25/12/2026. O backend está pronto ([ADR-0014](adr/0014-planos.md)).
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 25/12/2026, fase 11: o toque e as cores do laboratório no app todo
+
+O dono deixou o plano pago para depois e pediu duas coisas: consertar o que faltava no toque e levar as cores do laboratório para o resto do app, sem mexer no visual do laboratório.
+
+Feito no toque:
+
+- nome de acidente ósseo não fica mais embaixo de botão, de outro nome ou em cima de outro ponto
+- celular deitado: o palco do laboratório tinha 107 px numa tela de 412, com um grupo de botões em cima do outro. O menu subiu para o cabeçalho, a ficha foi para o lado, e o palco ficou com 70% da altura
+- entre baixar os modelos e desenhar, o palco ficava vazio sem aviso. Agora diz "Abrindo o 3D…"
+- PDF: se o toque na cor desfazia a seleção, nada era destacado; arrastar pelo branco do fim da linha selecionava quase a página toda, também com o mouse. As cores ficam à vista enquanto há um trecho escolhido
+- instrução de mouse e de teclado só aparece para quem usa os dois
+
+Feito no visual ([ADR-0016](adr/0016-cores-do-laboratorio.md), [guia](DESIGN.md)): papel, tinta e vinho em todas as telas, nos dois temas; o menu no alto, como no laboratório; a entrada virou uma prancha de atlas, com o corpo metade osso, metade músculo, e um sumário no lugar do parágrafo de links; Estudar e Questões em duas colunas; casos, mapas e protocolos em índice.
+
+O nome que a pessoa vê passou a ser fisionation: telas, aba, e-mails, ícone e o crédito da foto do laboratório. Pacotes, banco, variáveis e pastas continuam com o nome antigo, porque mudar isso quebraria a instalação sem ganho para quem usa.
+
+Verificado: os testes novos rodam em computador, celular em pé e deitado, tablet em pé e deitado; o axe passou em 31 telas, nos dois temas, em computador e celular, com todo o conteúdo publicado num banco de ensaio; o laboratório foi comparado ponto a ponto antes e depois, e só mudaram a marca no canto e a frase de ajuda; o detector do impeccable só acusa o fundo creme, que é escolha do dono.
+
+Não verificado: aparelho de verdade. O navegador dos testes não imita segurar o dedo para selecionar texto: o teste escolhe o trecho por dentro da página e toca na cor.
+
+### 24/12/2026, teste do toque no laboratório
+
+O teste "tocar no modelo escolhe a estrutura" falhou na `main`, com o mesmo código que tinha passado no PR. O app estava certo. O canvas nasce com 300x150 e só cresce depois de medir o palco; o teste às vezes media antes disso e tocava fora do corpo. Agora ele espera o canvas ocupar o palco.
+
+Verificado nas máquinas do GitHub: com a medida do palco atrasada de propósito em 4 segundos, o teste antigo falha nas 10 vezes e o novo passa nas 10; sem atraso, o novo passa 50 vezes seguidas, em computador e celular.
 
 ### 23/12/2026, lotes 4 a 9 no ar
 

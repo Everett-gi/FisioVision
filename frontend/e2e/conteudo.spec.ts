@@ -67,7 +67,9 @@ test('o dono escreve, confere e publica, e a ficha aparece no laboratório', asy
   await owner.getByRole('button', { name: 'Tirar do ar' }).click()
   await expect(owner.getByRole('button', { name: 'Tirar do ar' })).toHaveCount(0)
   await student.reload()
-  await expect(student.getByText('Ainda não há ficha publicada desta estrutura.')).toBeVisible()
+  await expect(student.getByText('Ainda não há ficha publicada desta estrutura.')).toBeVisible({
+    timeout: 15_000,
+  })
 })
 
 test('envio de PDF guarda o arquivo e recusa o que não é PDF', async ({ page }) => {

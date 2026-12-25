@@ -27,9 +27,9 @@
 
 .warning {
   padding: var(--space-2) var(--space-3);
-  border-inline-start: 4px solid var(--tape);
   border-radius: var(--radius-panel);
-  background: var(--panel-2);
+  background: var(--review-bg);
+  color: var(--review-ink);
 }
 
 .choices {
@@ -48,25 +48,7 @@
 }
 
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
-  gap: var(--space-3);
-  padding: 0;
-  list-style: none;
-}
-
-.grid li {
-  display: grid;
-  align-content: start;
-  gap: var(--space-2);
-  padding: var(--space-4);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-panel);
-  background: var(--panel);
-}
-
-.grid h2 {
-  font-size: var(--text-lg);
+  composes: cards from "../maps/Maps.module.css";
 }
 
 .layout {
@@ -188,8 +170,8 @@
 }
 
 .time[aria-current="true"] {
-  background: var(--panel-2);
-  box-shadow: inset 3px 0 0 var(--tape);
+  background: var(--on);
+  color: var(--accent);
 }
 
 .time strong {

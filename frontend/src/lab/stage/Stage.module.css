@@ -58,7 +58,7 @@
 
 .mark span {
   position: absolute;
-  inset-block-start: -11px;
+  inset-block-start: calc(-11px + var(--shift, 0px));
   inset-inline-start: 12px;
   max-inline-size: 170px;
   padding: 0 0.45rem;

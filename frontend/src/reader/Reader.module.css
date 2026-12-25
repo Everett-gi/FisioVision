@@ -1,7 +1,10 @@
+/* Coluna, e não grade: numa grade, a barra de cores não teria para onde acompanhar a página. */
 .reader {
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: var(--space-4);
   min-inline-size: 0;
+  max-inline-size: 84rem;
 }
 
 .header {
@@ -16,9 +19,9 @@
 
 .warning {
   padding: var(--space-2) var(--space-3);
-  border-inline-start: 4px solid var(--tape);
   border-radius: var(--radius-panel);
-  background: var(--panel-2);
+  background: var(--review-bg);
+  color: var(--review-ink);
 }
 
 .toolbar,
@@ -58,6 +61,45 @@
   border-radius: var(--radius-panel);
   background: var(--panel);
   font-size: var(--text-sm);
+}
+
+/* Com um trecho escolhido, as cores ficam à vista, em qualquer altura da página. Nada muda de lugar embaixo do dedo. */
+.highlightBar[data-ready="true"] {
+  position: sticky;
+  inset-block-start: calc(var(--stuck, 0px) + var(--space-2));
+  z-index: 4;
+  box-shadow: var(--shadow-high);
+}
+
+.highlightBar > span {
+  min-inline-size: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* No celular: a frase em cima, as quatro cores numa linha só, do tamanho do dedo. */
+@media (max-width: 40rem) {
+  .highlightBar {
+    display: grid;
+    grid-template-columns: auto repeat(4, minmax(0, 1fr));
+  }
+
+  .highlightBar > span {
+    grid-column: 2 / -1;
+  }
+
+  .highlightBar > svg {
+    grid-column: 1;
+  }
+
+  .highlightBar > .swatch {
+    padding-inline: var(--space-1);
+  }
+
+  .highlightBar > .swatch:first-of-type {
+    grid-column: 1 / span 2;
+  }
 }
 
 .swatch {
@@ -177,8 +219,19 @@
   display: contents;
 }
 
+.text .sheet.sheet:not([hidden]) {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  transform: none;
+  cursor: text;
+  user-select: text;
+}
+
+/* A letra é a do desenho, embaixo; a daqui fica transparente também quando selecionada. */
 .text ::selection {
   background: rgb(0 100 255 / 0.3);
+  color: transparent;
 }
 
 .aside {

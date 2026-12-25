@@ -50,8 +50,8 @@ export function AdminNav() {
           to={to}
           search={{}}
           exact={to === '/admin'}
-          className={css.tab}
-          activeClassName={`${css.tab} fita`}
+          className={`${css.tab}`}
+          activeClassName={`${css.tab}`}
         >
           {label}
         </MenuLink>

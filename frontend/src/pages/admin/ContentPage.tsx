@@ -77,7 +77,7 @@ export function ContentPage() {
               key={key}
               to="/admin/conteudo"
               search={{ aba: key }}
-              className={tab === key ? `${ad.tab} fita` : ad.tab}
+              className={ad.tab}
               aria-current={tab === key ? 'page' : undefined}
             >
               {label}

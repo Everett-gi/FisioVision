@@ -1,9 +1,10 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { type FormEvent, useState } from 'react'
+import { type FormEvent, type ReactNode, useState } from 'react'
 import { ApiError, api, noticeQuery, optionsQuery, unwrap } from '../../api/client'
 import { Link, useNavigate, useSearch } from '../../nav'
 import { formCss as css, Done, Field, FormError, tokenFromHash } from '../../ui/forms'
 import ui from '../../ui/parts.module.css'
+import { BodyFigure, ModelCredit } from '../BodyFigure'
 
 const ERRORS: Record<string, string> = {
   EMAIL_JA_CADASTRADO:
@@ -47,6 +48,17 @@ function GoogleButton() {
   )
 }
 
+/** Entrar e criar conta: no computador, a prancha do lado mostra o que há lá dentro. */
+const Door = ({ children }: { children: ReactNode }) => (
+  <div className={css.door}>
+    <div className={css.page}>{children}</div>
+    <div className={css.doorPlate}>
+      <BodyFigure />
+      <ModelCredit />
+    </div>
+  </div>
+)
+
 export function LoginPage() {
   const { erro } = useSearch('/entrar')
   const enter = useEnter()
@@ -61,7 +73,7 @@ export function LoginPage() {
     login.mutate()
   }
   return (
-    <div className={css.page}>
+    <Door>
       <header>
         <h1>Entrar</h1>
         <p>Sua conta guarda o que você estudou e quando revisar.</p>
@@ -96,7 +108,7 @@ export function LoginPage() {
       <p>
         Ainda não tem conta? <Link to="/cadastrar">Criar conta</Link>
       </p>
-    </div>
+    </Door>
   )
 }
 
@@ -139,7 +151,7 @@ export function RegisterPage() {
     )
   }
   return (
-    <div className={css.page}>
+    <Door>
       <header>
         <h1>Criar conta</h1>
         <p>Só pedimos o necessário: nome, e-mail e senha.</p>
@@ -192,7 +204,7 @@ export function RegisterPage() {
       <p>
         Já tem conta? <Link to="/entrar">Entrar</Link>
       </p>
-    </div>
+    </Door>
   )
 }
 

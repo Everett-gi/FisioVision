@@ -84,6 +84,14 @@ function Reader() {
   const page = Math.min(Math.max(search.pagina ?? 1, 1), total)
   const [zoom, setZoom] = useState(1)
   const [selected, setSelected] = useState<Selected | null>(null)
+  const clearing = useRef(0)
+  // No celular, tocar na cor pode desfazer a seleção antes de o toque chegar ao botão: o trecho espera um instante.
+  const onSelect = useCallback((next: Selected | null) => {
+    clearTimeout(clearing.current)
+    if (next) setSelected(next)
+    else clearing.current = window.setTimeout(() => setSelected(null), 500)
+  }, [])
+  useEffect(() => () => clearTimeout(clearing.current), [])
   const [said, setSaid] = useState('')
   const go = useCallback(
     (to: number) => {
@@ -226,7 +234,7 @@ function Reader() {
         </button>
       </div>
 
-      <fieldset className={css.highlightBar}>
+      <fieldset className={css.highlightBar} data-ready={Boolean(selected)}>
         <legend className="sr-only">Destacar o trecho selecionado</legend>
         <Highlighter size={18} aria-hidden="true" />
         <span>
@@ -257,7 +265,7 @@ function Reader() {
           {pdf.state === 'loading' && <Skeleton lines={10} label="Abrindo o PDF" />}
           {pdf.state === 'error' && <Notice title="Não consegui abrir o PDF">{pdf.error}</Notice>}
           {pdf.state === 'ready' && (
-            <PageView doc={pdf.doc} number={page} zoom={zoom} marks={pageMarks} onSelect={setSelected} />
+            <PageView doc={pdf.doc} number={page} zoom={zoom} marks={pageMarks} onSelect={onSelect} />
           )}
         </div>
         <aside className={css.aside}>
@@ -342,6 +350,28 @@ function rangeFor(root: Node, start: number, end: number): Range | null {
     total += length
   }
   return null
+}
+
+/**
+ * No PDF, cada pedaço de texto fica solto na página. Arrastar a seleção pelo branco do fim da linha fazia o navegador
+ * pular para o fim da página. Esta folha invisível fica atrás do texto e, na ordem do documento, logo depois do ponto
+ * em que a seleção está: no branco, o cursor para ali. É a saída do visualizador do próprio pdf.js.
+ */
+function holdSelection(root: HTMLElement, sheet: HTMLElement) {
+  const { focusNode, focusOffset, anchorNode, anchorOffset, isCollapsed } = window.getSelection() ?? {}
+  const piece = focusNode instanceof Text ? focusNode.parentElement : null
+  if (isCollapsed || !focusNode || !anchorNode || !piece || !root.contains(piece)) {
+    // Sem seleção, a folha sai da frente: volta para o fim, sem altura.
+    if (isCollapsed) root.append(sheet)
+    sheet.hidden = Boolean(isCollapsed)
+    return
+  }
+  const order = anchorNode.compareDocumentPosition(focusNode)
+  const back =
+    order === 0 ? (focusOffset ?? 0) < (anchorOffset ?? 0) : Boolean(order & Node.DOCUMENT_POSITION_PRECEDING)
+  sheet.hidden = false
+  if (back || focusOffset === 0) piece.before(sheet)
+  else piece.after(sheet)
 }
 
 /**
@@ -454,7 +484,10 @@ function PageView(props: {
   useEffect(() => {
     const root = text.current
     if (!root) return
+    const sheet = document.createElement('div')
+    sheet.className = css.sheet ?? ''
     const onChange = () => {
+      holdSelection(root, sheet)
       const selection = window.getSelection()
       if (!selection || selection.isCollapsed || selection.rangeCount === 0) return onSelect(null)
       const range = selection.getRangeAt(0)
@@ -466,7 +499,10 @@ function PageView(props: {
       onSelect({ page: number, ...capture(pageText, start, end) })
     }
     document.addEventListener('selectionchange', onChange)
-    return () => document.removeEventListener('selectionchange', onChange)
+    return () => {
+      document.removeEventListener('selectionchange', onChange)
+      sheet.remove()
+    }
   }, [number, onSelect])
 
   return (

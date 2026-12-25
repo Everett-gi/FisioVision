@@ -157,7 +157,7 @@ export function Controls({ light, crossed, nameOf, onView, onPhoto }: ControlsPr
           <Tool
             pressed={lab.names}
             onClick={() => lab.toggle('names')}
-            title="Nomes ao passar o mouse e ao lado dos pontos"
+            title="Nomes na estrutura apontada e ao lado dos pontos"
           >
             Rótulos
           </Tool>
@@ -273,11 +273,15 @@ export function Controls({ light, crossed, nameOf, onView, onPhoto }: ControlsPr
       </Section>
 
       <Section title="Atalhos" open={false}>
-        <p className={css.note}>
-          Arraste para girar, use a roda ou a pinça para aproximar, e o botão direito ou dois dedos para
-          mover. Duplo clique gira em torno da estrutura escolhida.
+        <p className={`${css.note} com-mouse`}>
+          Arraste para girar, use a roda para aproximar e o botão direito para mover. Duplo clique gira em
+          torno da estrutura escolhida.
         </p>
-        <dl className={css.keys}>
+        <p className={`${css.note} com-dedo`}>
+          Arraste com um dedo para girar. Com dois dedos, aproxime, afaste ou mova. Toque numa estrutura para
+          abrir a ficha dela.
+        </p>
+        <dl className={`${css.keys} com-mouse`}>
           {[
             ['← →', 'giram'],
             ['↑ ↓', 'inclinam (com Shift, 45°)'],

@@ -136,7 +136,7 @@ class MeController(
         }.fold(mapOf<String, Any?>("geradoEm" to clock.instant().toString())) { a, b -> a + b }
         return ResponseEntity.ok().header(
             HttpHeaders.CONTENT_DISPOSITION,
-            "attachment; filename=\"fisiovision-meus-dados.json\"",
+            "attachment; filename=\"fisionation-meus-dados.json\"",
         ).body(data)
     }
 

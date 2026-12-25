@@ -33,6 +33,44 @@
   background: var(--tape-hover);
 }
 
+/* Escolha entre poucas opções: a mesma pastilha das camadas do laboratório. */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-block-size: 2.5rem;
+  padding-inline: 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--panel);
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color var(--fast) var(--ease);
+}
+
+@media (pointer: coarse) {
+  .chip {
+    min-block-size: var(--tap);
+  }
+}
+
+.chip:hover:not(:disabled) {
+  background: var(--panel-2);
+}
+
+.chip:is([aria-pressed="true"], [aria-current="page"]) {
+  border-color: var(--accent);
+  background: var(--on);
+  color: var(--accent);
+}
+
+.chip:disabled {
+  color: var(--ink-2);
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
 .button:active {
   translate: 0 1px;
 }

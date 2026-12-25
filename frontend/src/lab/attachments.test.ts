@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import type { Attachment, Concept, PublishedFicha } from '../api/client'
 import { groupAttachments, kindsFrom } from './attachments'
 import { buildGlossary } from './links'
-import { attachmentMarks, landmarkMarks, layOut } from './stage/marks'
+import { attachmentMarks, landmarkMarks, layOut, type Rect } from './stage/marks'
 
 const point = (x: number, y: number, z = 0) => ({ x, y, z })
 const bone = (
@@ -105,9 +105,25 @@ describe('pontos no palco', () => {
 
   it('nome que cobriria outro some; o escolhido fica, e nenhum sai da tela', () => {
     const at = (x: number, y: number, first = false) => ({ x, y, text: 'Trocanter maior', first })
-    const placed = layOut([at(300, 100), at(302, 104), at(301, 102, true), at(590, 300)], 200, 600)
+    const stage = { width: 600, height: 400 }
+    const placed = layOut([at(300, 100), at(302, 104), at(301, 102, true), at(590, 300)], 200, stage)
     expect(placed[2]?.named).toBe(true)
     expect(placed.slice(0, 3).filter((p) => p.named).length).toBeLessThan(3)
     expect(placed[3]).toMatchObject({ named: true, left: true })
+  })
+
+  it('nome não fica embaixo de botão: vai para o outro lado, ou fica só o ponto', () => {
+    const stage = { width: 412, height: 300 }
+    const point = (x: number, y: number, first = false) => ({ x, y, text: 'Cabeça do fêmur', first })
+    const search: Rect = [250, 12, 400, 56]
+    expect(layOut([point(214, 38)], 200, stage)[0]).toMatchObject({ named: true, left: false })
+    expect(layOut([point(214, 38)], 200, stage, [search])[0]).toMatchObject({ named: true, left: true })
+    const both: Rect[] = [search, [0, 12, 200, 56]]
+    expect(layOut([point(214, 38)], 200, stage, both)[0]).toMatchObject({ named: false })
+    // Pontos colados: algum nome aparece, mesmo em cima de outro ponto.
+    const crowd = [0, 1, 2, 3, 4, 5].flatMap((i) => [point(150 + i * 20, 150), point(150 + i * 20, 168)])
+    expect(layOut(crowd, 200, { width: 412, height: 300 }).some((p) => p.named)).toBe(true)
+    // O escolhido não perde o nome: fica do lado em que se lê mais dele.
+    expect(layOut([point(214, 38, true)], 200, stage, both)[0]).toMatchObject({ named: true })
   })
 })

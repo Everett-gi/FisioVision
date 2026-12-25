@@ -186,7 +186,9 @@ function CardView(props: {
           <button type="button" className={ui.button} onClick={reveal}>
             <Eye size={18} aria-hidden="true" /> Mostrar resposta
           </button>
-          <p className={css.hint}>Tente lembrar antes. Atalho: barra de espaço.</p>
+          <p className={css.hint}>
+            Tente lembrar antes. <span className="com-mouse">Atalho: barra de espaço.</span>
+          </p>
         </div>
       ) : (
         <>
@@ -218,7 +220,7 @@ function CardView(props: {
                 <strong>{label}</strong>
                 <small>
                   {preview.has(rating) ? `volta em ${interval(preview.get(rating) ?? 0)}` : ''}
-                  <span className={css.key}>tecla {key}</span>
+                  <span className="com-mouse">tecla {key}</span>
                 </small>
               </button>
             ))}

@@ -153,7 +153,7 @@ export function Shell() {
 
   // Troca de página: leitor de tela e teclado recomeçam no conteúdo, não no meio do menu.
   useEffect(() => {
-    if (TITLES[path]) document.title = `${TITLES[path]} · FisioVision`
+    if (TITLES[path]) document.title = `${TITLES[path]} · fisionation`
     if (previous.current !== path) main.current?.focus({ preventScroll: true })
     previous.current = path
   }, [path])
@@ -164,9 +164,9 @@ export function Shell() {
         Pular para o conteúdo
       </a>
       <header className={css.rail}>
-        <Link to="/" className={css.brand} aria-label="FisioVision, início">
+        <Link to="/" className={css.brand} aria-label="fisionation, início">
           <img src="/favicon.svg" alt="" width="32" height="32" />
-          <span>FisioVision</span>
+          <span>fisionation</span>
         </Link>
         <nav aria-label="Principal">
           <ul className={css.nav}>

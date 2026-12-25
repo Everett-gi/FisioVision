@@ -10,6 +10,9 @@ const SITE = 'http://localhost:4174'
 // E2E_DATA aponta para uma pasta vazia quando é preciso repetir o que o CI vê: banco sem nada de antes.
 const DATA = process.env.E2E_DATA ?? fileURLToPath(new URL('../data/e2e', import.meta.url))
 
+// Celular deitado e tablet: só o que depende do tamanho da tela e do toque. O resto já roda em pé e no computador.
+const TOUCH = ['toque.spec.ts', 'laboratorio.spec.ts', 'telas.spec.ts']
+
 export default defineConfig({
   testDir: 'e2e',
   fullyParallel: true,
@@ -21,6 +24,9 @@ export default defineConfig({
   projects: [
     { name: 'desktop', use: { ...devices['Desktop Chrome'] } },
     { name: 'celular', use: { ...devices['Pixel 7'] } },
+    { name: 'celular-deitado', testMatch: TOUCH, use: { ...devices['Pixel 7 landscape'] } },
+    { name: 'tablet', testMatch: TOUCH, use: { ...devices['Galaxy Tab S4'] } },
+    { name: 'tablet-deitado', testMatch: TOUCH, use: { ...devices['Galaxy Tab S4 landscape'] } },
   ],
   webServer: [
     {

@@ -67,7 +67,7 @@ test('o dono escreve a questão e monta o simulado; o aluno faz a prova e vê a 
   await expect(student.getByRole('heading', { level: 2, name: `Enunciado ${marker}` })).toBeVisible()
   await expect(student.getByRole('timer')).toBeVisible()
   await expect(student.getByRole('heading', { level: 1 })).toHaveText(`Simulado ${marker}`)
-  await expect(student).toHaveTitle(`Simulado ${marker} · FisioVision`)
+  await expect(student).toHaveTitle(`Simulado ${marker} · fisionation`)
   await axe(student)
   await student.getByRole('radio', { name: `certa ${marker}` }).check()
   await student.getByRole('button', { name: 'Salvar', exact: true }).click()

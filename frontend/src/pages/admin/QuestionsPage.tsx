@@ -149,7 +149,7 @@ export function QuestionsPage() {
             key={key}
             to="/admin/questoes"
             search={{ aba: key }}
-            className={tab === key ? `${ad.tab} fita` : ad.tab}
+            className={ad.tab}
             aria-current={tab === key ? 'page' : undefined}
             onClick={() => setChosen(new Set())}
           >

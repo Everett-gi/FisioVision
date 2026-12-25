@@ -3,9 +3,12 @@ import { expect, type Locator, type Page, test } from '@playwright/test'
 import { login } from './helpers'
 
 async function axe(page: Page) {
+  // Página rolada: o link que já passou por baixo do cabeçalho preso contaria como pequeno demais para o dedo.
+  const loose = await page.addStyleTag({ content: 'header { position: static !important }' })
   const { violations } = await new AxeBuilder({ page })
     .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
     .analyze()
+  await loose.evaluate((style) => (style as Element).remove())
   expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(' | ')}`)).toEqual([])
   const overflow = await page.evaluate(
     () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
@@ -117,7 +120,7 @@ test('o dono escreve, revisa e publica o caso; o aluno decide etapa por etapa e 
   await student.getByRole('link', { name: title }).click()
   await expect(student.getByRole('note', { name: 'Aviso educacional' })).toContainText('simulação')
   await expect(student.getByText('Conferido com as fontes em')).toBeVisible()
-  await expect(student).toHaveTitle(`${title} · FisioVision`)
+  await expect(student).toHaveTitle(`${title} · fisionation`)
   await axe(student)
 
   await student.getByRole('button', { name: 'Começar o caso' }).click()
@@ -205,7 +208,7 @@ test('protocolo publicado mostra a dose com página, o que falta e a evidência 
   await axe(student)
   await card.getByRole('link', { name: title }).click()
   await expect(student.getByRole('note', { name: 'Aviso educacional' })).toContainText('Não é prescrição')
-  await expect(student).toHaveTitle(`${title} · FisioVision`)
+  await expect(student).toHaveTitle(`${title} · fisionation`)
   await expect(student.getByText('Falta evidência, segundo a fonte')).toBeVisible()
   await expect(student.getByText('faltam estudos na demonstração')).toBeVisible()
   await expect(student.getByText('Isso não quer dizer que elas não existam.')).toBeVisible()

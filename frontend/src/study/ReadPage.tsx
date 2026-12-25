@@ -215,7 +215,7 @@ function Reading(props: { card: ReadingCard; place: string; moved: boolean; go?:
           <button type="button" className={ui.button} onClick={() => go(1)}>
             Próximo <ArrowRight size={18} aria-hidden="true" />
           </button>
-          <p className={css.hint}>Atalho: setas do teclado.</p>
+          <p className={`${css.hint} com-mouse`}>Atalho: setas do teclado.</p>
         </div>
       )}
     </article>

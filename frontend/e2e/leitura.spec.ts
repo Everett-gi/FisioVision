@@ -3,8 +3,8 @@ import { expect, type Page, test } from '@playwright/test'
 import { login } from './helpers'
 
 /** PDF de duas páginas gerado aqui: a primeira com texto, a segunda sem nenhum (como página escaneada). */
-function demoPdf(text: string): Buffer {
-  const stream = `BT /F1 14 Tf 60 760 Td (${text}) Tj ET`
+function demoPdf(...lines: string[]): Buffer {
+  const stream = `BT /F1 14 Tf 60 760 Td 24 TL ${lines.map((line) => `(${line}) Tj T*`).join(' ')} ET`
   const objects = [
     '<< /Type /Catalog /Pages 2 0 R >>',
     '<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>',
@@ -50,6 +50,29 @@ async function select(page: Page, word: string) {
   }, word)
 }
 
+/** Arrasta da palavra até o branco do fim da linha, e devolve o que ficou selecionado. */
+async function dragPast(page: Page, word: string) {
+  const at = await page.evaluate((w) => {
+    const layer = document.querySelector('.textLayer')
+    const span = [...document.querySelectorAll('.textLayer span')].find((s) => s.textContent?.includes(w))
+    if (!layer || !span) throw new Error('palavra não está na camada de texto')
+    span.scrollIntoView({ block: 'center' })
+    const range = document.createRange()
+    const node = span.firstChild as Text
+    range.setStart(node, node.data.indexOf(w))
+    range.setEnd(node, node.data.indexOf(w) + w.length)
+    const from = range.getBoundingClientRect()
+    return { x: from.left + 1, y: from.top + from.height / 2, end: layer.getBoundingClientRect().right - 12 }
+  }, word)
+  await page.mouse.move(at.x, at.y)
+  await page.mouse.down()
+  await page.mouse.move(at.end, at.y, { steps: 15 })
+  // O Firefox põe a quebra de linha junto; no app o trecho sai do texto da página, sem ela.
+  const text = await page.evaluate(() => window.getSelection()?.toString().trim() ?? '')
+  await page.mouse.up()
+  return text
+}
+
 /** O destaque desenhado cobre a palavra na camada de texto? */
 async function covers(page: Page, word: string) {
   return page.evaluate((w) => {
@@ -90,7 +113,7 @@ test('o dono libera a leitura; o aluno destaca um trecho, que volta no lugar dep
   await row.getByLabel('Enviar o PDF').setInputFiles({
     name: 'demo.pdf',
     mimeType: 'application/pdf',
-    buffer: demoPdf(`DEMO texto ${word} da pagina`),
+    buffer: demoPdf(`DEMO texto ${word} da pagina`, 'Segunda linha DEMO', 'Terceira linha DEMO'),
   })
   await row.getByRole('button', { name: 'Enviar', exact: true }).click()
   await expect(row.getByRole('heading', { name: 'PDF guardado' })).toBeVisible()
@@ -116,8 +139,19 @@ test('o dono libera a leitura; o aluno destaca um trecho, que volta no lugar dep
   await expect(student.locator('.textLayer span', { hasText: word })).toBeVisible()
   await axe(student)
 
+  // No branco depois da última palavra, a seleção para no fim da linha, e não no fim da página.
+  expect(await dragPast(student, word)).toBe(`${word} da pagina`)
+
+  // Celular: a palavra está no meio da tela, as cores acompanham, e o toque na cor desfaz a seleção.
   await select(student, word)
   await expect(student.getByText(`Destacar “${word}”:`)).toBeVisible()
+  await student.locator('.textLayer span', { hasText: 'Terceira linha' }).evaluate((e) => e.scrollIntoView())
+  await expect(student.getByRole('button', { name: 'Verde' })).toBeInViewport({ ratio: 1 })
+  await student.evaluate(() =>
+    document.addEventListener('pointerdown', () => window.getSelection()?.removeAllRanges(), {
+      capture: true,
+    }),
+  )
   await student.getByRole('button', { name: 'Verde' }).click()
   await expect(student.getByRole('heading', { name: 'Suas marcações (1)' })).toBeVisible()
   await expect(student.locator('[data-mark]')).toHaveCount(1)

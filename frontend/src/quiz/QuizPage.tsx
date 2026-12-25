@@ -43,7 +43,7 @@ function Hub() {
   const search = useSearch('/questoes')
   const overview = useQuery(quizOverviewQuery(search))
   return (
-    <div className={css.page}>
+    <div className={css.hub}>
       <header className={css.header}>
         <div>
           <h1>Questões</h1>
@@ -76,18 +76,22 @@ function Content({ overview, search }: { overview: QuizOverview; search: QuizSea
     )
   }
   return (
-    <>
-      {overview.open.length > 0 && <Open attempts={overview.open} />}
-      <Practice overview={overview} search={search} />
-      {overview.quizzes.length > 0 && <Quizzes overview={overview} />}
-      {overview.recent.length > 0 && <Recent attempts={overview.recent} />}
-    </>
+    <div className={css.columns}>
+      <div className={css.side}>
+        {overview.open.length > 0 && <Open attempts={overview.open} />}
+        <Practice overview={overview} search={search} />
+      </div>
+      <div className={css.side}>
+        {overview.quizzes.length > 0 && <Quizzes overview={overview} />}
+        {overview.recent.length > 0 && <Recent attempts={overview.recent} />}
+      </div>
+    </div>
   )
 }
 
 function Open({ attempts }: { attempts: AttemptSummary[] }) {
   return (
-    <section className={css.block} aria-labelledby="andamento">
+    <section aria-labelledby="andamento">
       <h2 id="andamento">Em andamento</h2>
       <ul className={q.attempts}>
         {attempts.map((a) => (
@@ -310,7 +314,7 @@ function Quizzes({ overview }: { overview: QuizOverview }) {
       navigate({ to: '/questoes/tentativa/:attemptId', params: { attemptId: attempt.id } }),
   })
   return (
-    <section className={css.block} aria-labelledby="simulados">
+    <section aria-labelledby="simulados">
       <h2 id="simulados">Simulados</h2>
       <p className={css.hint}>Em modo prova: a correção aparece quando você finalizar.</p>
       <ul className={q.quizzes}>
@@ -329,7 +333,7 @@ function Quizzes({ overview }: { overview: QuizOverview }) {
             </p>
             <button
               type="button"
-              className={ui.button}
+              className={formCss.secondary}
               onClick={() => start.mutate(quiz.id)}
               disabled={start.isPending}
             >
@@ -345,7 +349,7 @@ function Quizzes({ overview }: { overview: QuizOverview }) {
 
 function Recent({ attempts }: { attempts: AttemptSummary[] }) {
   return (
-    <section className={css.block} aria-labelledby="ultimas">
+    <section aria-labelledby="ultimas">
       <h2 id="ultimas">Últimas tentativas</h2>
       <ul className={q.attempts}>
         {attempts.map((a) => (

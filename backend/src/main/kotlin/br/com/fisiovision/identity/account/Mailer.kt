@@ -64,7 +64,7 @@ class AccountMessages(private val mailer: Mailer, properties: IdentityProperties
 
     fun confirmEmail(account: Account, token: String) = mailer.send(
         account.email,
-        "Confirme seu e-mail no FisioVision",
+        "Confirme seu e-mail no fisionation",
         """
         Olá, ${account.name}.
 
@@ -77,7 +77,7 @@ class AccountMessages(private val mailer: Mailer, properties: IdentityProperties
 
     fun alreadyRegistered(account: Account, token: String) = mailer.send(
         account.email,
-        "Você já tem conta no FisioVision",
+        "Você já tem conta no fisionation",
         """
         Olá, ${account.name}.
 
@@ -91,7 +91,7 @@ class AccountMessages(private val mailer: Mailer, properties: IdentityProperties
 
     fun resetPassword(account: Account, token: String) = mailer.send(
         account.email,
-        "Crie uma nova senha no FisioVision",
+        "Crie uma nova senha no fisionation",
         """
         Olá, ${account.name}.
 
@@ -104,7 +104,7 @@ class AccountMessages(private val mailer: Mailer, properties: IdentityProperties
 
     fun passwordChanged(account: Account) = mailer.send(
         account.email,
-        "Sua senha do FisioVision mudou",
+        "Sua senha do fisionation mudou",
         """
         Olá, ${account.name}.
 
@@ -116,7 +116,7 @@ class AccountMessages(private val mailer: Mailer, properties: IdentityProperties
 
     fun confirmNewEmail(account: Account, newEmail: String, token: String) = mailer.send(
         newEmail,
-        "Confirme seu novo e-mail no FisioVision",
+        "Confirme seu novo e-mail no fisionation",
         """
         Olá, ${account.name}.
 
@@ -129,7 +129,7 @@ class AccountMessages(private val mailer: Mailer, properties: IdentityProperties
 
     fun emailChangeRequested(account: Account) = mailer.send(
         account.email,
-        "Pedido de troca de e-mail no FisioVision",
+        "Pedido de troca de e-mail no fisionation",
         """
         Olá, ${account.name}.
 
