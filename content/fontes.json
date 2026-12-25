@@ -4175,5 +4175,138 @@
    "pages": 12,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "assoalho-pelvico-e-prostata",
+  "type": "ARTIGO",
+  "title": "Preoperative pelvic floor muscle exercise for continence after radical prostatectomy: a systematic review and meta-analysis",
+  "authors": "Luqiang Zhou; Yu Chen; Xiaojuan Yuan; Lijing Zeng; Jingzhen Zhu; Ji Zheng",
+  "publisher": "Frontiers in Public Health, 11:1186067",
+  "year": 2023,
+  "doi": "10.3389/fpubh.2023.1186067",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10425962/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10425962.pdf",
+   "sha256": "f2aefca1aacf0106f5dea480ec02928c98dcdb346d406d03276b7ce0daae0a76",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "prolapso-e-assoalho-pelvico",
+  "type": "ARTIGO",
+  "title": "International urogynecology consultation chapter 3 committee 2; conservative treatment of patient with pelvic organ prolapse: Pelvic floor muscle training",
+  "authors": "Kari Bø; Sònia Anglès-Acedo; Achla Batra; Ingeborg Hoff Brækken; Yi Ling Chan; Cristine Homsi Jorge; Jennifer Kruger; Manisha Yadav; Chantale Dumoulin",
+  "publisher": "International Urogynecology Journal, 33(10):2633-2667",
+  "year": 2022,
+  "doi": "10.1007/s00192-022-05324-0",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9477909/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 31. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9477909.pdf",
+   "sha256": "1787b20e09a3e456ab6f7a488fc5791e51056ca25b9097ba30d73bf8c88c2e39",
+   "pages": 35,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "colica-menstrual-e-fisioterapia",
+  "type": "ARTIGO",
+  "title": "Efficacy of Physiotherapy Treatment in Primary Dysmenorrhea: A Systematic Review and Meta-Analysis",
+  "authors": "Remedios López-Liria; Lucía Torres-Álamo; Francisco A. Vega-Ramírez; Amelia V. García-Luengo; José M. Aguilar-Parra; Rubén Trigueros-Ramos; Patricia Rocamora-Pérez",
+  "publisher": "International Journal of Environmental Research and Public Health, 18(15):7832",
+  "year": 2021,
+  "doi": "10.3390/ijerph18157832",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8345570/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8345570.pdf",
+   "sha256": "ce458a689abf4436f54dfeb3bc5ee9f4f66bb5947b4014a3b29591a63a8e34d4",
+   "pages": 19,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "exercicio-apos-cancer-de-mama",
+  "type": "ARTIGO",
+  "title": "Comparative efficacy of different rehabilitation exercise interventions on upper limb function and lymphedema in postoperative breast cancer patients: a network meta-analysis",
+  "authors": "Fangyu Li; Yanmei Long; Libang Deng; Qingxia Shu; Hui Peng; Jinxiu Li",
+  "publisher": "Frontiers in Oncology, 16:1915335",
+  "year": 2026,
+  "doi": "10.3389/fonc.2026.1915335",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13773694/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13773694.pdf",
+   "sha256": "931bbf80cd2258229fcb80bbae501e8b27fc6ee6ccb5a7de31950c7927618f76",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ombro-apos-cancer-de-mama",
+  "type": "ARTIGO",
+  "title": "The Physiotherapy Intervention for Shoulder Pain in Patients Treated for Breast Cancer: Systematic Review",
+  "authors": "Andrea Giacalone; Paola Alessandria; Enzo Ruberti",
+  "publisher": "Cureus",
+  "year": 2019,
+  "doi": "10.7759/cureus.6416",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6970094/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6970094.pdf",
+   "sha256": "72a8e068008a3a1476b9d120ba0923141e30d41b5edd349d99ec90d24f445af7",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "dor-na-vulva",
+  "type": "ARTIGO",
+  "title": "Chronic Vulvar Pain and Health-Related Quality of Life in Women with Vulvodynia",
+  "authors": "Gabriela Patla; Agnieszka I. Mazur-Bialy; Magdalena Humaj-Grysztar; Joanna Bonior",
+  "publisher": "Life, 13(2):328",
+  "year": 2023,
+  "doi": "10.3390/life13020328",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9967635/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9967635.pdf",
+   "sha256": "61c0b37accaa7a27667578557c34823660a3341cf61666349b340a1564e4e56c",
+   "pages": 22,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "clitoris",
+  "type": "ARTIGO",
+  "title": "Anatomy of the Clitoris: Revision and Clarifications about the Anatomical Terms for the Clitoris Proposed (without Scientific Bases) by Helen O'Connell, Emmanuele Jannini, and Odile Buisson",
+  "authors": "Vincenzo Puppo",
+  "publisher": "ISRN Obstetrics and Gynecology, 2011:1-5",
+  "year": 2011,
+  "doi": "10.5402/2011/261464",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3175415/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1; a versão 3.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC3175415.pdf",
+   "sha256": "5c1687df3a907c2f777aaf02600e0da3c2828d70da94bdf61435769b77a5e208",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
  }
 ]

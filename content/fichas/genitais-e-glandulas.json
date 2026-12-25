@@ -1,0 +1,1537 @@
+[
+ {
+  "conceptId": "organs--testis",
+  "type": "GLANDULA",
+  "fields": {
+   "onde": {
+    "text": "Bolsa testicular, fora do corpo, onde é mais fresco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 7210
+     }
+    ]
+   },
+   "produz": {
+    "text": "Espermatozoides e testosterona.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Reprodução e características do corpo do homem.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--epididymis",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Tubo enrolado atrás do testículo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 18255
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Amadurece e guarda os espermatozoides.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--ductus-deferens",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Vai do epidídimo, pelo canal inguinal, até atrás da bexiga.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 19234
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva os espermatozoides.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Artéria vesical inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 19234
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--ejaculatory-duct",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Une o ducto deferente ao da glândula seminal e abre na uretra, dentro da próstata.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 19325
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o sêmen para a uretra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 19325
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--seminal-gland",
+  "type": "GLANDULA",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás da bexiga, uma de cada lado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 19386
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   },
+   "produz": {
+    "text": "Cerca de 60% do líquido do sêmen.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Dá energia aos espermatozoides.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--prostate",
+  "type": "GLANDULA",
+  "fields": {
+   "pratica": {
+    "text": "Depois da cirurgia da próstata pode haver perda de urina. O treino do assoalho pélvico feito antes da cirurgia ajuda nos primeiros três meses.",
+    "refs": [
+     {
+      "source": "assoalho-pelvico-e-prostata",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Embaixo da bexiga, na frente do reto. A uretra passa por dentro dela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     },
+     {
+      "source": "fma",
+      "page": 9600
+     }
+    ]
+   },
+   "produz": {
+    "text": "Parte do líquido do sêmen.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--corpus-cavernosum-of-penis",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Corpo do pênis. São dois, lado a lado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 19618
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Enchem de sangue e causam a ereção.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Artéria pudenda interna, pela profunda do pênis.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 19794
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--corpus-spongiosum-of-penis",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Face de baixo do pênis, em volta da uretra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 19617
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Enche de sangue na ereção.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--glans-penis",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Ponta do pênis. É o fim do corpo esponjoso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 18247
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem muitos nervos e é muito sensível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--utero",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "No prolapso, o útero desce. O treino do assoalho pélvico é o primeiro tratamento. Na cólica menstrual, a fisioterapia pode aliviar a dor.",
+    "refs": [
+     {
+      "source": "prolapso-e-assoalho-pelvico",
+      "page": 1
+     },
+     {
+      "source": "colica-menstrual-e-fisioterapia",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Pelve, atrás e acima da bexiga e na frente do reto.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     },
+     {
+      "source": "fma",
+      "page": 17558
+     }
+    ]
+   },
+   "partes": {
+    "text": "Corpo e colo. A parede é quase toda de músculo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Abriga o bebê e contrai no parto e na menstruação.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Artérias uterinas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 17558
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--tuba-uterina",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Vai do útero até perto do ovário, uma de cada lado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 18245
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o óvulo até o útero.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--ovario",
+  "type": "GLANDULA",
+  "fields": {
+   "onde": {
+    "text": "Pelve, dos lados do útero.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 7209
+     }
+    ]
+   },
+   "produz": {
+    "text": "Óvulos, estrogênio e progesterona.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Reprodução e ciclo menstrual.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--vagina",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Canal de músculo de uns 10 cm, entre a uretra e a bexiga, na frente, e o reto, atrás.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 19949
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Entrada do útero e caminho do parto e da menstruação.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Artéria vaginal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 19949
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--uretra-feminina",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "O treino do assoalho pélvico diminui a perda de urina na mulher.",
+    "refs": [
+     {
+      "source": "assoalho-pelvico-e-incontinencia",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Da bexiga até a frente da entrada da vagina. Mede uns 4 cm.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     },
+     {
+      "source": "fma",
+      "page": 19669
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva a urina para fora.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Artéria uretral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 19669
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--clitoris",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Vulva, onde os lábios menores se encontram na frente.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 9909
+     }
+    ]
+   },
+   "partes": {
+    "text": "Glande, que fica para fora, e corpos cavernosos, por dentro.",
+    "refs": [
+     {
+      "source": "clitoris",
+      "page": 1
+     },
+     {
+      "source": "clitoris",
+      "page": 2
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Prazer sexual. Tem muitos nervos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "clitoris",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--bulbos-do-vestibulo",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dos lados da entrada da vagina.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20199
+     },
+     {
+      "source": "clitoris",
+      "page": 2
+     }
+    ]
+   },
+   "funcao": {
+    "text": "É tecido que enche de sangue.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20199
+     },
+     {
+      "source": "clitoris",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--labios-maiores",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dobras de pele com pelos, atrás do monte do púbis.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Cobrem os lábios menores.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--labios-menores",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dobras de pele finas, por dentro dos lábios maiores.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Protegem a uretra e a entrada da vagina.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--himen",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Membrana fina que cobre parte da entrada da vagina.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 20005
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--vestibulo-da-vagina",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "A dor crônica na vulva pode envolver os músculos do assoalho pélvico.",
+    "refs": [
+     {
+      "source": "dor-na-vulva",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Espaço entre os lábios menores, com a saída da uretra e a entrada da vagina.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 19970
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--monte-do-pubis",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Almofada de gordura na frente do osso púbis.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 20218
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--glandulas-vestibulares-maiores",
+  "type": "GLANDULA",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dos lados da entrada da vagina.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 9598
+     }
+    ]
+   },
+   "produz": {
+    "text": "Muco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Mantém a região úmida.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--ligamento-largo-do-utero",
+  "type": "ENVOLTORIO",
+  "fields": {
+   "onde": {
+    "text": "Dobra do peritônio, do lado do útero até a parede da pelve.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 16516
+     }
+    ]
+   },
+   "envolve": {
+    "text": "É o principal apoio de cada lado do útero.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--ligamento-redondo-do-utero",
+  "type": "ENVOLTORIO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do útero, perto da tuba, e vai até os lábios maiores.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 20420
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Ajuda a manter o útero na posição.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--ligamento-suspensor-do-ovario",
+  "type": "ENVOLTORIO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dobra do peritônio, do ovário até a parede da pelve.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 19822
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Leva os vasos e nervos do ovário.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 19822
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--ligamento-utero-ovarico",
+  "type": "ENVOLTORIO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Liga o ovário ao útero.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 55422
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--glandula-mamaria",
+  "type": "GLANDULA",
+  "fields": {
+   "pratica": {
+    "text": "Depois da cirurgia do câncer de mama, o exercício melhora a função do braço e pode diminuir o linfedema. Dor no ombro é comum.",
+    "refs": [
+     {
+      "source": "exercicio-apos-cancer-de-mama",
+      "page": 2
+     },
+     {
+      "source": "ombro-apos-cancer-de-mama",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Dentro da mama, cercada por gordura.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 286452
+     }
+    ]
+   },
+   "produz": {
+    "text": "Leite.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Alimenta o bebê.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--corpo-adiposo-da-mama",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Miolo da mama.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 62055
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   },
+   "partes": {
+    "text": "Lobos da glândula, com gordura em volta. A gordura dá o tamanho da mama.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 62055
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--ductos-lactiferos",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "De cada lobo da glândula até a papila. São de 15 a 20.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 58006
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Levam o leite.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--papila-mamaria",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Centro da aréola.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 67771
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Por ela sai o leite.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--areola-mamaria",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Pele mais escura em volta da papila.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 67796
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem glândulas que lubrificam a papila na amamentação.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--ligamentos-suspensores-da-mama",
+  "type": "ENVOLTORIO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Faixas dentro da mama, da glândula até a pele.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     },
+     {
+      "source": "fma",
+      "page": 58040
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Sustentam a mama.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 27
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--adenohypophysis",
+  "type": "GLANDULA",
+  "fields": {
+   "onde": {
+    "text": "Parte da frente da hipófise, na base do cérebro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     },
+     {
+      "source": "fma",
+      "page": 74627
+     }
+    ]
+   },
+   "produz": {
+    "text": "Hormônio do crescimento, prolactina e os hormônios que comandam a tireoide, a suprarrenal, os ovários e os testículos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Comanda as outras glândulas, sob ordem do hipotálamo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--neurohypophysis",
+  "type": "GLANDULA",
+  "fields": {
+   "onde": {
+    "text": "Parte de trás da hipófise, na base do cérebro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     },
+     {
+      "source": "fma",
+      "page": 74628
+     }
+    ]
+   },
+   "produz": {
+    "text": "Solta a ocitocina e o hormônio antidiurético, feitos no hipotálamo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Contração do útero no parto e volta da água nos rins.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--pineal-gland",
+  "type": "GLANDULA",
+  "fields": {
+   "onde": {
+    "text": "Parte de trás do diencéfalo, no meio do cérebro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 62033
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   },
+   "produz": {
+    "text": "Melatonina.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Regula o sono.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--thyroid-gland",
+  "type": "GLANDULA",
+  "fields": {
+   "onde": {
+    "text": "Frente do pescoço, em volta da traqueia.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     },
+     {
+      "source": "fma",
+      "page": 9603
+     }
+    ]
+   },
+   "produz": {
+    "text": "Hormônios da tireoide (T3 e T4) e calcitonina.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Controla o ritmo com que o corpo gasta energia.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--superior-parathyroid-gland",
+  "type": "GLANDULA",
+  "group": "Glândulas paratireoides",
+  "fields": {
+   "onde": {
+    "text": "Atrás da tireoide, em cima.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     },
+     {
+      "source": "fma",
+      "page": 55558
+     }
+    ]
+   },
+   "produz": {
+    "text": "Paratormônio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Aumenta o cálcio no sangue. Em excesso, tira cálcio dos ossos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--inferior-parathyroid-gland",
+  "type": "GLANDULA",
+  "group": "Glândulas paratireoides",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás da tireoide, embaixo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     },
+     {
+      "source": "fma",
+      "page": 55559
+     }
+    ]
+   },
+   "produz": {
+    "text": "Paratormônio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Aumenta o cálcio no sangue. Em excesso, tira cálcio dos ossos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--suprarenal-gland",
+  "type": "GLANDULA",
+  "fields": {
+   "onde": {
+    "text": "Em cima de cada rim.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     },
+     {
+      "source": "fma",
+      "page": 9604
+     }
+    ]
+   },
+   "produz": {
+    "text": "Cortisol e aldosterona, na parte de fora. Adrenalina, na parte de dentro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Resposta ao estresse, açúcar no sangue e equilíbrio dos sais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--left-lobe-of-thymus",
+  "type": "GLANDULA",
+  "group": "Timo",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás do esterno, na frente da aorta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 21
+     },
+     {
+      "source": "fma",
+      "page": 71195
+     }
+    ]
+   },
+   "produz": {
+    "text": "Amadurece os linfócitos T.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 21
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   },
+   "funcao": {
+    "text": "É grande na criança e encolhe depois da puberdade.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 21
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--right-lobe-of-thymus",
+  "type": "GLANDULA",
+  "group": "Timo",
+  "fields": {
+   "onde": {
+    "text": "Atrás do esterno, na frente da aorta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 21
+     },
+     {
+      "source": "fma",
+      "page": 71194
+     }
+    ]
+   },
+   "produz": {
+    "text": "Amadurece os linfócitos T.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 21
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     }
+    ]
+   },
+   "funcao": {
+    "text": "É grande na criança e encolhe depois da puberdade.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 17
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 21
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--spleen",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "Depois de uma pancada, dor no ombro esquerdo pode vir do baço rompido (sinal de Kehr).",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   },
+   "onde": {
+    "text": "Alto do abdome, à esquerda, ao lado do estômago e sob o diafragma.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 21
+     },
+     {
+      "source": "fma",
+      "page": 7196
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Filtra o sangue e retira os glóbulos vermelhos velhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 21
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Artéria esplênica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7196
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--palatine-tonsil",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Dos lados da garganta, entre dois arcos do palato mole.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 9610
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Defesa: prende micróbios que entram pela boca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 21
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--ducto-toracico",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Começa sob o diafragma e sobe pelo tórax até as veias do lado esquerdo do pescoço.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 21
+     },
+     {
+      "source": "fma",
+      "page": 5031
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva para o sangue a linfa das pernas, do abdome e do lado esquerdo do corpo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 21
+     }
+    ]
+   }
+  }
+ }
+]
