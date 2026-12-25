@@ -22,5 +22,9 @@
  "nucleos-cerebelo-tronco-olho-e-orelha.json": {
   "date": "2026-12-25",
   "sha256": "8af1c8d526f9dc9676a36992fa5113499812eb69014945e0867427eaa5acd6dc"
+ },
+ "vasos-do-braco-e-da-perna.json": {
+  "date": "2026-12-25",
+  "sha256": "08b74f3247e62fd3f7514691cbc934da5d686f2f2332dfd40fb3840f27a51f3f"
  }
 }

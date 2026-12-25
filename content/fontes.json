@@ -2655,5 +2655,423 @@
    "pages": 8,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "trombose-e-andar",
+  "type": "ARTIGO",
+  "title": "Bed Rest versus Early Ambulation with Standard Anticoagulation in The Management of Deep Vein Thrombosis: A Meta-Analysis",
+  "authors": "Zhenlei Liu; Xixi Tao; Yuexin Chen; Zhongjie Fan; Yongjun Li",
+  "publisher": "PLOS ONE, 10(4):e0121388",
+  "year": 2015,
+  "doi": "10.1371/journal.pone.0121388",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4393252/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4393252.pdf",
+   "sha256": "f4d8ef3111263f387b95e4d95a95d922bf52316726b7c4ff145ffb3bd09ba432",
+   "pages": 15,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "aprisionamento-da-poplitea",
+  "type": "ARTIGO",
+  "title": "Functional Popliteal Artery Entrapment Syndrome: Poorly Understood and Frequently Missed? A Review of Clinical Features, Appropriate Investigations, and Treatment Options",
+  "authors": "Matthew Hislop; Dominic Kennedy; Brendan Cramp; Sanjay Dhupelia",
+  "publisher": "Journal of Sports Medicine, 2014:1-8",
+  "year": 2014,
+  "doi": "10.1155/2014/105953",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4590902/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 3.0",
+  "note": "Licença escrita na p. 1; a versão 3.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4590902.pdf",
+   "sha256": "f5fcdb018b9c8b792af41546480e0b44e904ce94a468ffcf513c5ea83ae1ab7b",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "espaco-quadrangular",
+  "type": "ARTIGO",
+  "title": "Quadrilateral Space Syndrome: Diagnosis and Clinical Management",
+  "authors": "Patrick T. Hangge; Ilana Breen; Hassan Albadawi; M. Grace Knuttinen; Sailendra G. Naidu; Rahmi Oklu",
+  "publisher": "Journal of Clinical Medicine, 7(4):86",
+  "year": 2018,
+  "doi": "10.3390/jcm7040086",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5920460/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 8. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5920460.pdf",
+   "sha256": "a09742e599ceb231f59668513850cbdc61b9283f41d4fa75cd401b171c3e6f17",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "circunflexa-femoral-medial",
+  "type": "ARTIGO",
+  "title": "The origin of the medial circumflex femoral artery: a meta-analysis and proposal of a new classification system",
+  "authors": "Krzysztof A. Tomaszewski; Brandon M. Henry; Jens Vikse; Joyeeta Roy; Przemysław A. Pękala; Maren Svensen; Daniel L. Guay; Karolina Saganiak; Jerzy A. Walocha",
+  "publisher": "PeerJ, 4:e1726",
+  "year": 2016,
+  "doi": "10.7717/peerj.1726",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4782729/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4782729.pdf",
+   "sha256": "afa1db7688a343ffa95f386c85735109cc9dfcb995e8f3b045ad8c6b3cabbc1c",
+   "pages": 20,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arterias-do-joelho",
+  "type": "ARTIGO",
+  "title": "Classification of Genicular Artery Anatomic Variants Using Intraoperative Cone-Beam Computed Tomography",
+  "authors": "Tyler E. Callese; Lucas Cusumano; Karen D. Redwood; Scott Genshaft; Adam Plotnik; Jessica Stewart; Siddharth A. Padia",
+  "publisher": "CardioVascular and Interventional Radiology, 46(5):628-634",
+  "year": 2023,
+  "doi": "10.1007/s00270-023-03411-3",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10156764/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 6. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10156764.pdf",
+   "sha256": "6789b06fa4289344a5e5810c3aea3d1cb13229f35c46b77686f5241c07487ba4",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arco-palmar-superficial",
+  "type": "ARTIGO",
+  "title": "Persistent median artery and communicating branch related to the superficial palmar arch",
+  "authors": "Marko Simić; Marko Bumbaširević; Darko Jović; Nikola Bogosavljević; Marko Vujačić; Dražan Erić; Jelena Boljanović; Milan Milisavljević; Aleksandra Dožić; Mila Ćetković",
+  "publisher": "Scientific Reports, 14(1):222",
+  "year": 2024,
+  "doi": "10.1038/s41598-023-50935-2",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10762056/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 8. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10762056.pdf",
+   "sha256": "0351209dd9f4643d6251f08e0e3a41d18432a26f20b20c48d89665d86c47daab",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arco-palmar-profundo",
+  "type": "ARTIGO",
+  "title": "Variations in the Pattern of the Deep Palmar Arch of the Hand and Its Surgical Importance",
+  "authors": "Pooja Dawani; Anita Mahajan; Neelam Vasudeva; Sabita Mishra",
+  "publisher": "Cureus",
+  "year": 2022,
+  "doi": "10.7759/cureus.20873",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8808664/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8808664.pdf",
+   "sha256": "fc94b476d216e4783d05421c36269344c872de3e49f6f7b1430ca5a3bb2f3873",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arco-plantar",
+  "type": "ARTIGO",
+  "title": "Distances from the deep plantar arch to the lesser metatarsals at risk during osteotomy: a fresh cadaveric study",
+  "authors": "Ichiro Tonogai; Fumio Hayashi; Yoshihiro Tsuruo; Koichi Sairyo",
+  "publisher": "Journal of Foot and Ankle Research, 11(1):57",
+  "year": 2018,
+  "doi": "10.1186/s13047-018-0300-3",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6191921/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6191921.pdf",
+   "sha256": "42f858ff23656c4261c5bfc56d6e397c4d2fcbcd6c801f4dee7ed3490e878aab",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-dorsal-do-pe",
+  "type": "ARTIGO",
+  "title": "Variations in the origin, course and branching pattern of dorsalis pedis artery with clinical significance",
+  "authors": "Hemamalini; H. N. Manjunatha",
+  "publisher": "Scientific Reports, 11(1):1448",
+  "year": 2021,
+  "doi": "10.1038/s41598-020-80555-z",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7809105/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 11. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7809105.pdf",
+   "sha256": "eebf5a2538feb65809f9eaf632a4649c8aad3e671160b0eb5f6a8663a6174ccb",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "ombro-no-volei",
+  "type": "ARTIGO",
+  "title": "Ultrasound assessment of the posterior circumflex humeral artery in elite volleyball players: Aneurysm prevalence, anatomy, branching pattern and vessel characteristics",
+  "authors": "Daan van de Pol; Mario Maas; Aart Terpstra; Marja Pannekoek-Hekman; Sena Alaeikhanehshir; P. Paul F. M. Kuijer; R. Nils Planken",
+  "publisher": "European Radiology, 27(3):889-898",
+  "year": 2016,
+  "doi": "10.1007/s00330-016-4401-8",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5306316/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 9. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5306316.pdf",
+   "sha256": "392068b7cede04d6e495d4d9ae6c86804689503d54ef7ffbdd7d906ae5eb4ba7",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "veia-cefalica",
+  "type": "ARTIGO",
+  "title": "Clinical anatomy of the cephalic vein for safe performance of venipuncture",
+  "authors": "Mitsuhiro Matsuo; Satoru Honma; Takahiro Sonomura; Mitsuaki Yamazaki",
+  "publisher": "JA Clinical Reports, 3(1):50",
+  "year": 2017,
+  "doi": "10.1186/s40981-017-0121-6",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5804645/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5804645.pdf",
+   "sha256": "bf17d599f221bd187f07e14e47be35a4f190b756d0b0a0e7164029910559152b",
+   "pages": 3,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "veias-perfurantes",
+  "type": "ARTIGO",
+  "title": "Location and hemodynamic role of perforating veins independent of saphenous veins",
+  "authors": "Carlos Alberto Engelhorn; Jheneffer Kely Soares Escorsin; Karen Christine Oliveira Costa; Larissa Miyashiro; Melissa de Morais Silvério; Raquel Cristine Gomes da Costa",
+  "publisher": "Jornal Vascular Brasileiro, 17(2):104-108",
+  "year": 2018,
+  "doi": "10.1590/1677-5449.009117",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6205704/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença no registro do artigo no PMC (Creative Commons Attribution), sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6205704.pdf",
+   "sha256": "7815537167c36bcdd09255c9f52cee3d6cf77e824be29af89267a8c5315d8b14",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-supraescapular",
+  "type": "ARTIGO",
+  "title": "Variations in the origin and course of the suprascapular artery: case report and literature review",
+  "authors": "Rajani Singh",
+  "publisher": "Jornal Vascular Brasileiro, 17(1):61-65",
+  "year": 2018,
+  "doi": "10.1590/1677-5449.008117",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5990267/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença no registro do artigo no PMC (Creative Commons Attribution), sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5990267.pdf",
+   "sha256": "3cc5d32d965d2152a6920349648c5aea65db83794ca5d2f5e22f15bdbe6c32f3",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-radial",
+  "type": "ARTIGO",
+  "title": "The High Origin of the Radial Artery (Brachioradial Artery): Its Anatomical Variations, Clinical Significance, and Contribution to the Blood Supply of the Hand",
+  "authors": "Robert Haładaj; Grzegorz Wysiadecki; Zbigniew Dudkiewicz; Michał Polguj; Mirosław Topol",
+  "publisher": "BioMed Research International, 2018:1-11",
+  "year": 2018,
+  "doi": "10.1155/2018/1520929",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6016218/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 7. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6016218.pdf",
+   "sha256": "5f12f2567398b5caa61b9261f11f61e452ddf217be9a8c249bbf218d49460105",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-profunda-da-coxa",
+  "type": "ARTIGO",
+  "title": "Anatomic Variations of the Deep Femoral Artery and Its Branches: Clinical Implications on Anterolateral Thigh Harvesting",
+  "authors": "Georgia Tzouma; Nikolaos A Kopanakis; George Tsakotos; Panagiotis N Skandalakis; Dimitrios Filippou",
+  "publisher": "Cureus",
+  "year": 2020,
+  "doi": "10.7759/cureus.7867",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7255544/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7255544.pdf",
+   "sha256": "1376911980e065f90dbbaecd07783c2d4ea20933970d334a10ab591ddd218224",
+   "pages": 16,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "fratura-do-cotovelo-na-crianca",
+  "type": "ARTIGO",
+  "title": "Evaluation and management of pulseless pink/pale hand syndrome coexisting with supracondylar fractures of the humerus in children",
+  "authors": "Łukasz Matuszewski",
+  "publisher": "European Journal of Orthopaedic Surgery & Traumatology, 24(8):1401-1406",
+  "year": 2013,
+  "doi": "10.1007/s00590-013-1337-4",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4242976/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 2.0",
+  "note": "Licença escrita na p. 6; a versão 2.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4242976.pdf",
+   "sha256": "7f8a0c937902a94dcbdedbace5450a0bace57bf9e0071fcb197c949105d1568a",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "circunflexa-femoral-lateral",
+  "type": "ARTIGO",
+  "title": "Anatomical Variant of the Lateral Circumflex Femoral Artery: A Cadaveric Case Report",
+  "authors": "Mason P Granger; Megan E Gremillion; Driskell R Greene; Tristan M Halbrook; Sanjeev S Gummandi; Adegbenro O Fakoya",
+  "publisher": "Cureus",
+  "year": 2024,
+  "doi": "10.7759/cureus.52117",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10858789/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 1, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10858789.pdf",
+   "sha256": "57bfa63b36a1c9e65760e4c0c090b6ec65b967d5ba46aeade95ae6da9b2fd1bc",
+   "pages": 6,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "claudicacao-e-exercicio",
+  "type": "ARTIGO",
+  "title": "Safety of home-based exercise for people with intermittent claudication: A systematic review",
+  "authors": "Alexander Waddell; Sally Seed; David R Broom; Gordon McGregor; Stefan T Birkett; Amy E Harwood",
+  "publisher": "Vascular Medicine, 27(2):186-192",
+  "year": 2021,
+  "doi": "10.1177/1358863X211060388",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8996308/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença no registro do artigo no PMC (Creative Commons Attribution); a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8996308.pdf",
+   "sha256": "f10559c9230132301394c905099620f634e8bdbec9e18b0231142baf350bf8a0",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "insuficiencia-venosa",
+  "type": "ARTIGO",
+  "title": "The impact of exercise training on calf pump function, muscle strength, ankle range of motion, and health-related quality of life in patients with chronic venous insufficiency at different stages of severity: a systematic review",
+  "authors": "Keity Lamary Souza Silva; Eduardo Augusto Barbosa Figueiredo; Cíntia Pimenta Lopes; Marcus Vinicius Accetta Vianna; Vanessa Pereira Lima; Pedro Henrique Scheidt Figueiredo; Henrique Silveira Costa",
+  "publisher": "Jornal Vascular Brasileiro, 20:e20200125",
+  "year": 2021,
+  "doi": "10.1590/1677-5449.200125",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8147883/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8147883.pdf",
+   "sha256": "dcde10c682a53808b4b21e92e9f146c6b879cc5bec798d3c12589c48d6017e7c",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "arteria-interossea-posterior",
+  "type": "ARTIGO",
+  "title": "Posterior Interosseous Artery Flap: Anatomy, Applications, and Outcomes",
+  "authors": "Maradona M Mashigo; Lebohang Mookamedi; Obakeng Jasson; Grant Biddulph",
+  "publisher": "Cureus",
+  "year": 2026,
+  "doi": "10.7759/cureus.109906",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13311418/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 1, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13311418.pdf",
+   "sha256": "f5b1fdc98ef2ace2ebf3af249815e79ab807abd3bcc027d20a852a847a1d96fc",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "teste-de-allen",
+  "type": "ARTIGO",
+  "title": "An Incomplete Superficial Palmar Arterial Arch: Clinical Considerations of the Modified Allen's Test",
+  "authors": "Takutoshi Inoue; Toru Yamamoto; Joe Iwanaga",
+  "publisher": "Cureus",
+  "year": 2025,
+  "doi": "10.7759/cureus.82356",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12084860/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12084860.pdf",
+   "sha256": "a8513a3c82f11681494247d81315d1fd8468aa11fa85205e7995fee152db0499",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "embolizacao-no-joelho",
+  "type": "ARTIGO",
+  "title": "Genicular Artery Embolization: A Technical Review of Anatomy, Pathophysiology, Current Experiences, and Future Directions",
+  "authors": "Joseph M. Brown; Zachary T. Vandeveer; Danielle Cadoret; James J. Morrison; Younes Jahangiri",
+  "publisher": "Journal of Clinical Medicine, 14(6):2106",
+  "year": 2025,
+  "doi": "10.3390/jcm14062106",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11943379/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11943379.pdf",
+   "sha256": "da12c92050121b0b60a1aff55d46156a164cfd97e08b29410239ecc6aa0ae8b5",
+   "pages": 39,
+   "pagesWithoutText": 0
+  }
  }
 ]
