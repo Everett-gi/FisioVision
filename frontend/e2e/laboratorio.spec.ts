@@ -159,3 +159,41 @@ test('busca aberta, corte e nomes no palco passam no axe', async ({ page }) => {
     .analyze()
   expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(' | ')}`)).toEqual([])
 })
+
+test('ficha com duas fontes no mesmo campo: cada link tem espaço para o dedo', async ({ page }) => {
+  const ficha = {
+    conceptId: 'skeleton--scapula',
+    number: 1,
+    publishedAt: '2026-12-23T12:00:00Z',
+    // O nome com link fica bem em cima da primeira fonte: também é vizinho dela.
+    fields: { origem: 'Extensor longo do polegar. DEMO.' },
+    // Nomes curtos, que cabem numa linha só: é aí que um link encosta no outro.
+    references: ['hands-on-anatomy', 'openstax-anatomia-2e'].map((sourceId) => ({
+      field: 'origem',
+      sourceId,
+      pageStart: 3,
+      pageEnd: 3,
+    })),
+  }
+  await page.route('**/api/v1/content/fichas', (route) => route.fulfill({ json: [ficha] }))
+  await page.route('**/api/v1/content/fichas/skeleton--scapula', (route) => route.fulfill({ json: ficha }))
+  for (const url of [
+    '/laboratorio?estrutura=skeleton--scapula',
+    '/estudar/leitura?estrutura=skeleton--scapula',
+  ]) {
+    await page.goto(url)
+    await expect(page.getByRole('link', { name: 'Hands-on Anatomy, p. 3' })).toBeVisible()
+    await expect(
+      page.locator('dl').getByRole('link', { name: 'Extensor longo do polegar', exact: true }),
+    ).toBeVisible()
+    const { violations } = await new AxeBuilder({ page }).include('dl').withRules(['target-size']).analyze()
+    expect
+      .soft(violations.map((v) => `${url} ${v.id}: ${v.nodes.map((n) => n.target).join(' | ')}`))
+      .toEqual([])
+    const heights = await page
+      .locator('dl a[href^="/acervo#"]')
+      .evaluateAll((links) => links.map((a) => a.getBoundingClientRect().height))
+    expect.soft(heights).toHaveLength(2)
+    expect.soft(Math.min(...heights), url).toBeGreaterThanOrEqual(24)
+  }
+})

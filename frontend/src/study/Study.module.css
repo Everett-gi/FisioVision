@@ -392,6 +392,12 @@
   line-height: 1.4;
 }
 
+/* O link tem os 24 px que o dedo precisa, embaixo de outra fonte ou de um nome com link. */
+.factSource a {
+  display: inline-block;
+  min-block-size: 1.5rem;
+}
+
 /* Progresso */
 
 .block {

@@ -354,7 +354,10 @@
   line-height: 1.35;
 }
 
+/* O link tem os 24 px que o dedo precisa, embaixo de outra fonte ou de um nome com link. */
 .cite a {
+  display: inline-block;
+  min-block-size: 1.5rem;
   color: var(--atlas-ink-2);
 }
 
