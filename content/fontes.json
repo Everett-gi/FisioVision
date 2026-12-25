@@ -3871,5 +3871,119 @@
    "pages": 9,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "limpeza-das-vias-aereas-na-crianca",
+  "type": "ARTIGO",
+  "title": "Airway clearance therapy in acute paediatric respiratory illness: A state-of-the-art review",
+  "authors": "Brenda M. Morrow",
+  "publisher": "South African Journal of Physiotherapy, 75(1)",
+  "year": 2019,
+  "doi": "10.4102/sajp.v75i1.1295",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620562/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 1, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC6620562.pdf",
+   "sha256": "b949ff8316ceaa00f414d56d4a4aeffaaae0970013e76838050c193f2104b164",
+   "pages": 12,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "drenagem-postural-na-uti",
+  "type": "ARTIGO",
+  "title": "Effect of Infection-Site-Targeted Postural Drainage on Mechanical Ventilation Duration in Intensive Care Unit Patients: A Randomized Controlled Trial",
+  "authors": "Qin LV; Guanhong SHEN; Likun YANG; Youping WU",
+  "publisher": "Journal of Nursing Research, 34(6):e489",
+  "year": 2026,
+  "doi": "10.1097/jnr.0000000000000776",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13833048/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13833048.pdf",
+   "sha256": "43822c0c7cdaad61f31228ee84e0198d72df72233b771d956f6d450052e71a1c",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "objeto-aspirado",
+  "type": "ARTIGO",
+  "title": "Foreign-body aspiration into the lower airways in adults; multicenter study",
+  "authors": "Gimun Jang; Jae Woon Song; Hyun Jung Kim; Eun Jin Kim; Jong Geol Jang; Seung-Ick Cha",
+  "publisher": "PLOS ONE, 17(7):e0269493",
+  "year": 2022,
+  "doi": "10.1371/journal.pone.0269493",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9258814/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9258814.pdf",
+   "sha256": "beb7e0f9983098643155363af9c18115fcc6e86320c8054e362802fd0926e4c8",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "medidas-da-traqueia",
+  "type": "ARTIGO",
+  "title": "Measurement and Analysis of the Tracheobronchial Tree in Chinese Population Using Computed Tomography",
+  "authors": "Weidong Mi; Changsheng Zhang; Hong Wang; Jiangbei Cao; Changtian Li; Li Yang; Fang Guo; Xianwang Wang; Tie Yang",
+  "publisher": "PLOS ONE, 10(4):e0123177",
+  "year": 2015,
+  "doi": "10.1371/journal.pone.0123177",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4404098/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença no registro do artigo no PMC (Creative Commons Attribution); a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4404098.pdf",
+   "sha256": "3e335a217eec89ed4c464a42babb722fdd1e1f21bcc4972dceaa9630980ec805",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "seios-da-face",
+  "type": "ARTIGO",
+  "title": "Anatomical Variations of the Nasal Cavities and Paranasal Sinuses: A Systematic Review",
+  "authors": "Anna-Maria Papadopoulou; Dimosthenis Chrysikos; Alexandros Samolis; George Tsakotos; Theodore Troupis",
+  "publisher": "Cureus",
+  "year": 2021,
+  "doi": "10.7759/cureus.12727",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7883520/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7883520.pdf",
+   "sha256": "f56f02f16388a84df74b67f92aa0e846c0de70745a4e931bd0423381b0ae0faf",
+   "pages": 14,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "cartilagem-tireoidea",
+  "type": "ARTIGO",
+  "title": "Normal radiological anatomy of thyroid cartilage in 600 Chinese individuals: implications for anterior cervical spine surgery",
+  "authors": "Ying-zhao Yan; Chong-an Huang; Qi Jiang; Yi Yang; Jian Lin; Ke Wang; Xiao-bin Li; Hai-hua Zheng; Xiang-yang Wang",
+  "publisher": "Journal of Orthopaedic Surgery and Research, 13(1):31",
+  "year": 2018,
+  "doi": "10.1186/s13018-018-0728-y",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5806376/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5806376.pdf",
+   "sha256": "34993bc95ef3a56d7de136631deae25e6bbdc4e1607551e4b95edf901ad0f84b",
+   "pages": 8,
+   "pagesWithoutText": 0
+  }
  }
 ]
