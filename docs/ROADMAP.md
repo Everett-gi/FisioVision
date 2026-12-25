@@ -47,7 +47,9 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 ## Pendências
 
-- **Publicar casos e protocolos** (fase 10): os 11 casos e os 12 protocolos foram conferidos por IA com as fontes em 25/12/2026, e o selo diz isso ([o que mudou](conferencia/clinica.md)). Falta a ordem do dono para pôr no ar.
+- **Protocolo do AVC no hospital** (fase 10): os 11 casos e os outros 11 protocolos foram publicados em 25/12/2026, por ordem do dono. Este fica fora até um fisioterapeuta ler.
+- **Fichas das 1.673 estruturas** (fase 10): escritas nos lotes 10 a 29, um PR cada, em fila. Falta o dono autorizar o merge, instalar e mandar publicar. O que ficou sem fonte está na lista de cada lote e na [releitura](conferencia/releitura.md).
+- **Peças do modelo 3D com nome ou lugar errado** (fase 10): quadril virado 90 graus, colo sigmoide, colo descendente e outras. A lista está na [releitura](conferencia/releitura.md).
 - **Conferir o que está no ar** (fase 10): as fichas, os cartões, as questões, os mapas, as linhas do tempo e os simulados dos nove lotes foram publicados por ordem do dono, sem ele ter conferido página por página. As listas: [1](conferencia/lote-1.md), [2](conferencia/lote-2.md), [3](conferencia/lote-3.md), [4](conferencia/lote-4.md), [5](conferencia/lote-5.md), [6](conferencia/lote-6.md), [7](conferencia/lote-7.md), [8](conferencia/lote-8.md) e [9](conferencia/lote-9.md).
 - **Importador** (fase 10) de vídeos, com `ShippedDrafts`, como os outros. Só faz sentido quando houver um vídeo com licença confirmada.
 - **Limpar o banco no ar** (fase 10): o dono atualiza e apaga as fontes fechadas pela tela ([passos](COMPUTADOR.md)).
@@ -55,6 +57,51 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 25/12/2026, fase 10: tudo que é novo conferido frase por frase
+
+O dono viu o site de ensaio e mandou verificar o conteúdo inteiro.
+
+- as 3.700 frases diferentes das fichas novas lidas ao lado da página citada, mais as 118 questões e os 12 mapas
+- seis correções de fato e 91 textos que estavam no campo errado: [releitura](conferencia/releitura.md)
+- o campo "O que limita" passou a se chamar "O que limita ou segura"
+
+Conferido por IA. Nenhum profissional de saúde leu.
+
+### 25/12/2026, laboratório: o acidente ósseo só aparece quando escolhido
+
+O dono pediu, ao testar: osso como a maxila, com 22 acidentes, enchia a tela de pontos.
+
+- o osso abre sem nenhum ponto. Tocar num nome da lista mostra o ponto; tocar de novo esconde. Vários podem ficar à vista
+- "Mostrar todos" e "Esconder todos" no alto da lista. Bolinha vazia quer dizer escondido
+- a busca, os links e o endereço que citam um acidente já abrem com ele à vista
+- em "O que mostrar", a opção virou "Origem e inserção no osso" e vale só para os pontos dos músculos
+
+### 25/12/2026, fase 10, lotes 10 a 29: ficha para todas as estruturas
+
+As 1.830 estruturas do laboratório têm ficha. Eram 157.
+
+- 1.673 fichas novas, em vinte lotes, cada um com a lista do que entrou, do que ficou vazio e de onde as fontes discordam: [10](conferencia/lote-10.md) a [29](conferencia/lote-29.md)
+- cartão só nas estruturas que servem para a fisioterapia. As outras são só para ler
+- 332 fontes novas, todas de licença aberta que permite uso comercial: [lista](FONTES_DAS_FICHAS.md). O livro de Gray, de 1910, nunca é a única fonte de um campo
+- [118 questões e 12 mapas](conferencia/questoes-dos-sistemas.md) dos sistemas que ganharam ficha
+- no fim, as fichas foram [relidas e cruzadas entre si](conferencia/releitura.md)
+
+Tudo é rascunho e leva o selo da IA. Nenhum profissional de saúde leu.
+
+Verificado: os testes do CI em cada PR. Não verificado: as fichas novas abertas uma a uma na tela, e o app num celular de verdade.
+
+### 25/12/2026, fichas para todo tipo de estrutura: a base
+
+O dono aprovou o plano: campos próprios para cada tipo, selo da IA nas fichas novas, cartões só das estruturas principais, e os lotes 10 a 29 sem pausa.
+
+- doze tipos de ficha, cada um com os seus campos. O de músculo não mudou
+- a ficha diz quem conferiu e, quando a fonte só fala do grupo, de que grupo ela fala
+- Estudar e os cartões de leitura ganharam o filtro por sistema
+- a lista de fichas que o celular baixa vai sem o texto: com 1.830 fichas seriam cerca de 1,6 MB a cada visita
+- a tabela de cartões foi refeita para aceitar os campos novos. Um teste leva cartão, revisão e progresso de antes para depois da troca
+
+A decisão: [ADR-0019](adr/0019-fichas-por-tipo.md).
 
 ### 25/12/2026, tela mais leve e o dedo como seta
 

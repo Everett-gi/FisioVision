@@ -1,0 +1,3169 @@
+[
+ {
+  "conceptId": "lymphoid--occipital-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte de trás da cabeça, onde os músculos da nuca se prendem.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61214
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   },
+   "drena": {
+    "text": "Couro cabeludo da parte de trás da cabeça.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos do pescoço, dos lados.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--mastoid-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás da orelha, sobre o processo mastoide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61215
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   },
+   "drena": {
+    "text": "Parte de trás da orelha e couro cabeludo do lado.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos jugulares superiores, no pescoço.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--pre-auricular-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente da orelha.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 228925
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   },
+   "drena": {
+    "text": "Têmpora, lado da testa e da pálpebra e canal da orelha.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 223796
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--infra-auricular-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Abaixo da orelha, junto à parótida.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61220
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   },
+   "drena": {
+    "text": "Parótida e pele do rosto perto da orelha.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos jugulares superiores, no pescoço.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--intraglandular-parotid-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dentro da parótida.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   },
+   "drena": {
+    "text": "Parótida e lado da pálpebra.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 224254
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos jugulares superiores, no pescoço.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--superficial-parotid-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sobre a parótida, na frente da orelha.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61217
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   },
+   "drena": {
+    "text": "Têmpora, testa, lado da pálpebra e frente da orelha.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 224248
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos jugulares superiores, no pescoço.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--bucinator-node",
+  "type": "LINFONODO",
+  "group": "Linfonodos do rosto",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Bochecha, sobre o músculo bucinador.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   },
+   "drena": {
+    "text": "Pele da testa, do nariz e da pálpebra.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 223828
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos submandibulares.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--nasolabial-node",
+  "type": "LINFONODO",
+  "group": "Linfonodos do rosto",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre o nariz e o lábio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61225
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   },
+   "drena": {
+    "text": "Pele da testa, do nariz e da pálpebra.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 223828
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos submandibulares.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--mandibular-node",
+  "type": "LINFONODO",
+  "group": "Linfonodos do rosto",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sobre a mandíbula, no rosto.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61227
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   },
+   "drena": {
+    "text": "Pele da testa, do nariz e da pálpebra.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 223828
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos submandibulares.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--submental-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "fields": {
+   "onde": {
+    "text": "Embaixo do queixo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61229
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   },
+   "drena": {
+    "text": "Ponta da língua, assoalho da boca, lábio de baixo e queixo.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 223846
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos jugulares superiores, no pescoço.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--submandibular-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "fields": {
+   "onde": {
+    "text": "Embaixo da mandíbula, junto à glândula submandibular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61224
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   },
+   "drena": {
+    "text": "Lábios, bochecha, gengiva, dentes, língua e nariz.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 223782
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos jugulares superiores, no pescoço.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--retropharyngeal-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás da faringe, na frente da coluna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61237
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   },
+   "drena": {
+    "text": "Nasofaringe, palato mole e tuba auditiva.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 224029
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos jugulares superiores, no pescoço.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--jugulodigastric-node",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "fields": {
+   "onde": {
+    "text": "Alto do pescoço, onde a veia jugular interna cruza o digástrico.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 232509
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   },
+   "drena": {
+    "text": "Tonsila palatina e base da língua.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 223860
+     },
+     {
+      "source": "fma",
+      "page": 223872
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos jugulares de baixo.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--lateral-superior-jugular-node",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Alto do pescoço, junto à veia jugular interna.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos jugulares de baixo.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--anterior-inferior-jugular-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Base do pescoço, na frente da veia jugular interna.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   },
+   "manda": {
+    "text": "Tronco jugular, que leva a linfa para as veias da base do pescoço.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--inferior-deep-lateral-cervical-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Base do pescoço, dos lados, no fundo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 232477
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   },
+   "manda": {
+    "text": "Tronco jugular, que leva a linfa para as veias da base do pescoço.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 12250
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--superficial-lateral-cervical-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lado do pescoço, ao longo da veia jugular externa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12769
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     }
+    ]
+   },
+   "drena": {
+    "text": "Parte de baixo da orelha e pele do lado do pescoço.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 223776
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--superficial-anterior-cervical-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente do pescoço, ao longo da veia jugular anterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12776
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   },
+   "drena": {
+    "text": "Pele da frente do pescoço.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos junto à traqueia e jugulares inferiores.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--supraclavicular-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "fields": {
+   "pratica": {
+    "text": "Linfonodo com mais de 1 cm, duro e fixo merece avaliação do médico, sobretudo acima da clavícula.",
+    "refs": [
+     {
+      "source": "linfonodo-aumentado",
+      "page": 5
+     }
+    ]
+   },
+   "onde": {
+    "text": "Acima da clavícula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14192
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 6
+     }
+    ]
+   },
+   "drena": {
+    "text": "Pele acima da clavícula.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--pretracheal-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente da traqueia, no pescoço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61236
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   },
+   "drena": {
+    "text": "Tireoide e parte de baixo da laringe.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos jugulares médios e inferiores.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--paratracheal-cervical-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dos lados da traqueia, no pescoço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 5953
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   },
+   "drena": {
+    "text": "Tireoide e parte de baixo da laringe.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 9
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos jugulares médios e inferiores.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--thyroid-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da cabeça e do pescoço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto à tireoide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 61235
+     },
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   },
+   "drena": {
+    "text": "Tireoide.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 61235
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos jugulares médios e inferiores.",
+    "refs": [
+     {
+      "source": "linfonodos-da-cabeca-e-do-pescoco",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--apical-axillary-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da axila",
+  "fields": {
+   "pratica": {
+    "text": "Depois da cirurgia da mama pode vir inchaço do braço (linfedema). Exercício de força não piora o linfedema e pode até diminuir.",
+    "refs": [
+     {
+      "source": "linfedema-e-forca",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Ápice da axila, perto da clavícula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14190
+     }
+    ]
+   },
+   "drena": {
+    "text": "Mama e os outros grupos da axila.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 73261
+     },
+     {
+      "source": "fma",
+      "page": 229144
+     }
+    ]
+   },
+   "manda": {
+    "text": "Tronco subclávio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12252
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--central-axillary-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da axila",
+  "fields": {
+   "pratica": {
+    "text": "Depois da cirurgia da mama pode vir inchaço do braço (linfedema). Exercício de força não piora o linfedema e pode até diminuir.",
+    "refs": [
+     {
+      "source": "linfedema-e-forca",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Centro da axila.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14189
+     }
+    ]
+   },
+   "drena": {
+    "text": "Mama e parede do tórax, do lado e atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 73260
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--lateral-axillary-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da axila",
+  "fields": {
+   "pratica": {
+    "text": "Depois da cirurgia da mama pode vir inchaço do braço (linfedema). Exercício de força não piora o linfedema e pode até diminuir.",
+    "refs": [
+     {
+      "source": "linfedema-e-forca",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Lado de fora da axila, junto ao braço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71744
+     }
+    ]
+   },
+   "drena": {
+    "text": "A maior parte do braço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 73254
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--anterior-axillary-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da axila",
+  "fields": {
+   "pratica": {
+    "text": "Depois da cirurgia da mama pode vir inchaço do braço (linfedema). Exercício de força não piora o linfedema e pode até diminuir.",
+    "refs": [
+     {
+      "source": "linfedema-e-forca",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Parede da frente da axila.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71747
+     }
+    ]
+   },
+   "drena": {
+    "text": "Mama e parede do tórax, na frente e do lado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 73251
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--posterior-axillary-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da axila",
+  "fields": {
+   "pratica": {
+    "text": "Depois da cirurgia da mama pode vir inchaço do braço (linfedema). Exercício de força não piora o linfedema e pode até diminuir.",
+    "refs": [
+     {
+      "source": "linfedema-e-forca",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Parede de trás da axila.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14187
+     }
+    ]
+   },
+   "drena": {
+    "text": "Escápula, costas e parte de baixo da nuca.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 73257
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--interpectoral-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da axila",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre os dois músculos peitorais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--infraclavicular-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da axila",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Abaixo da clavícula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71752
+     }
+    ]
+   },
+   "drena": {
+    "text": "Pele do braço e do antebraço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229144
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos axilares apicais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229144
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--brachial-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do braço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Braço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44314
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--cubital-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do braço",
+  "fields": {
+   "onde": {
+    "text": "Cotovelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71754
+     }
+    ]
+   },
+   "drena": {
+    "text": "Fundo do antebraço, com o cotovelo e o punho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 235800
+     },
+     {
+      "source": "fma",
+      "page": 229101
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--supratrochlear-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do braço",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Acima do cotovelo, do lado de dentro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44316
+     }
+    ]
+   },
+   "drena": {
+    "text": "Dedos médio, anular e mínimo e pele do antebraço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229138
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos axilares laterais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229138
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--superficial-popliteal-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da perna",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás do joelho, perto da pele.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44231
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--deep-popliteal-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da perna",
+  "fields": {
+   "onde": {
+    "text": "Atrás do joelho, no fundo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44232
+     }
+    ]
+   },
+   "drena": {
+    "text": "Fundo da perna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 236273
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--anterior-tibial-node",
+  "type": "LINFONODO",
+  "group": "Linfonodos da perna",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente da perna, junto dos vasos tibiais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44308
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--posterior-tibial-node",
+  "type": "LINFONODO",
+  "group": "Linfonodos da perna",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás da perna, junto dos vasos tibiais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44307
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--fibular-node",
+  "type": "LINFONODO",
+  "group": "Linfonodos da perna",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Perna, junto dos vasos fibulares.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44309
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--inferior-superficial-inguinal-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da virilha",
+  "fields": {
+   "pratica": {
+    "text": "No linfedema da perna, a terapia descongestiva (drenagem, compressão, exercício e cuidado da pele) diminui o volume.",
+    "refs": [
+     {
+      "source": "linfedema-da-perna",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Virilha, embaixo, perto da pele.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 233739
+     }
+    ]
+   },
+   "drena": {
+    "text": "Pele da perna e do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 236271
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos ilíacos externos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229177
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--superolateral-superficial-inguinal-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da virilha",
+  "fields": {
+   "pratica": {
+    "text": "No linfedema da perna, a terapia descongestiva (drenagem, compressão, exercício e cuidado da pele) diminui o volume.",
+    "refs": [
+     {
+      "source": "linfedema-da-perna",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Virilha, em cima e do lado de fora.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71847
+     }
+    ]
+   },
+   "drena": {
+    "text": "O grupo superficial recebe da perna, dos glúteos e da parede do abdome.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229157
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos ilíacos externos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229177
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--superomedial-superficial-inguinal-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da virilha",
+  "fields": {
+   "pratica": {
+    "text": "No linfedema da perna, a terapia descongestiva (drenagem, compressão, exercício e cuidado da pele) diminui o volume.",
+    "refs": [
+     {
+      "source": "linfedema-da-perna",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Virilha, em cima e do lado de dentro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71846
+     }
+    ]
+   },
+   "drena": {
+    "text": "O grupo superficial recebe dos órgãos genitais externos, do períneo e do canal anal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229157
+     },
+     {
+      "source": "fma",
+      "page": 5036
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos ilíacos externos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229177
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--intermediate-deep-inguinal-node",
+  "type": "LINFONODO",
+  "group": "Linfonodos da virilha",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Virilha, no fundo, no meio do grupo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44304
+     }
+    ]
+   },
+   "drena": {
+    "text": "Glande do pênis e clitóris.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229159
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos ilíacos externos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229177
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--proximal-deep-inguinal-node",
+  "type": "LINFONODO",
+  "group": "Linfonodos da virilha",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Virilha, no fundo, perto da entrada da pelve.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44303
+     }
+    ]
+   },
+   "drena": {
+    "text": "Glande do pênis e clitóris.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229159
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos ilíacos externos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229177
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--medial-external-iliac-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Do lado de dentro dos vasos ilíacos externos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16647
+     },
+     {
+      "source": "linfonodos-da-pelve",
+      "page": 2
+     }
+    ]
+   },
+   "drena": {
+    "text": "Os linfonodos da virilha, a próstata, o colo do útero e a vagina.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229179
+     },
+     {
+      "source": "fma",
+      "page": 229177
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--intermediate-external-iliac-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre a artéria e a veia ilíacas externas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16648
+     },
+     {
+      "source": "linfonodos-da-pelve",
+      "page": 2
+     }
+    ]
+   },
+   "drena": {
+    "text": "Os linfonodos da virilha, a próstata, o colo do útero e a vagina.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229179
+     },
+     {
+      "source": "fma",
+      "page": 229177
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--medial-lacunar-node",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Onde os vasos passam da pelve para a coxa, do lado de dentro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77165
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--intermediate-lacunar-node",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Onde os vasos passam da pelve para a coxa, no meio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77166
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--lateral-lacunar-node",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Onde os vasos passam da pelve para a coxa, do lado de fora.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77167
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--obturator-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parede da pelve, junto ao nervo obturatório.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16656
+     },
+     {
+      "source": "linfonodos-da-pelve",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--medial-common-iliac-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Do lado de dentro dos vasos ilíacos comuns.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16641
+     },
+     {
+      "source": "linfonodos-da-pelve",
+      "page": 2
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos aórticos laterais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 224269
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--intermediate-common-iliac-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre os vasos ilíacos comuns.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16642
+     },
+     {
+      "source": "linfonodos-da-pelve",
+      "page": 2
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos aórticos laterais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 224269
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--lateral-common-iliac-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Do lado de fora dos vasos ilíacos comuns.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16643
+     },
+     {
+      "source": "linfonodos-da-pelve",
+      "page": 2
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos aórticos laterais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 224269
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--subaortic-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Abaixo da divisão da aorta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16644
+     },
+     {
+      "source": "linfonodos-da-pelve",
+      "page": 2
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos aórticos laterais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 224269
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--median-sacral-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente do sacro, no meio.",
+    "refs": [
+     {
+      "source": "linfonodos-da-pelve",
+      "page": 2
+     }
+    ]
+   },
+   "drena": {
+    "text": "Reto, útero e próstata.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 234280
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--lateral-sacral-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente do sacro, dos lados.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 84597
+     },
+     {
+      "source": "linfonodos-da-pelve",
+      "page": 2
+     }
+    ]
+   },
+   "drena": {
+    "text": "Reto, útero e próstata.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 234280
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--superior-gluteal-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto à artéria glútea superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16658
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--inferior-gluteal-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto à artéria glútea inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16659
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--prevesical-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente da bexiga.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71838
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--postvesical-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás da bexiga.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71839
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--lateral-vesical-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dos lados da bexiga.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71840
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--pararectal-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos da pelve",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dos lados do reto.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71841
+     }
+    ]
+   },
+   "drena": {
+    "text": "Reto.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71841
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos mesentéricos inferiores.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 234274
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--lateral-aortic-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do abdome",
+  "fields": {
+   "onde": {
+    "text": "Ao lado esquerdo da aorta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16604
+     }
+    ]
+   },
+   "drena": {
+    "text": "Rim, testículo ou ovário, perna e parede de trás do abdome.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 223899
+     }
+    ]
+   },
+   "manda": {
+    "text": "Troncos lombares, que vão para o ducto torácico.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12765
+     },
+     {
+      "source": "fma",
+      "page": 223899
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--lateral-caval-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do abdome",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Ao lado direito da veia cava inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 66172
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--precaval-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do abdome",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente da veia cava inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 66173
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--retrocaval-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do abdome",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás da veia cava inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 66174
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--intermediate-lumbar-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do abdome",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre a aorta e a veia cava inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71779
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--pre-aortic-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do abdome",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente da aorta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12792
+     }
+    ]
+   },
+   "drena": {
+    "text": "Órgãos da digestão.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 223905
+     },
+     {
+      "source": "fma",
+      "page": 224296
+     }
+    ]
+   },
+   "manda": {
+    "text": "Troncos intestinais, que vão para o ducto torácico.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12792
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 21
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--retro-aortic-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do abdome",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás da aorta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 233577
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos aórticos laterais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 233577
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--inferior-diaphragmatic-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do abdome",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Embaixo do diafragma, em volta da aorta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71784
+     }
+    ]
+   },
+   "manda": {
+    "text": "Troncos intestinais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71784
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--inferior-epigastric-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do abdome",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parede da frente do abdome, junto aos vasos epigástricos inferiores.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16652
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--coeliac-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do abdome",
+  "fields": {
+   "onde": {
+    "text": "Em volta do tronco celíaco.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12792
+     },
+     {
+      "source": "linfonodos-do-estomago",
+      "page": 6
+     }
+    ]
+   },
+   "drena": {
+    "text": "Estômago, fígado, baço, pâncreas e intestino.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12792
+     },
+     {
+      "source": "fma",
+      "page": 223905
+     }
+    ]
+   },
+   "manda": {
+    "text": "Troncos intestinais, que vão para o ducto torácico.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12792
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 21
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--right-gastric-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do estômago, do fígado e do pâncreas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Curvatura menor do estômago.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 277650
+     },
+     {
+      "source": "linfonodos-do-estomago",
+      "page": 6
+     }
+    ]
+   },
+   "drena": {
+    "text": "Estômago.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229527
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos celíacos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229527
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--right-gastro-omental-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do estômago, do fígado e do pâncreas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Curvatura maior do estômago, à direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12801
+     },
+     {
+      "source": "linfonodos-do-estomago",
+      "page": 6
+     }
+    ]
+   },
+   "drena": {
+    "text": "Estômago.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12801
+     },
+     {
+      "source": "linfonodos-do-estomago",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--suprapyloric-node",
+  "type": "LINFONODO",
+  "group": "Linfonodos do estômago, do fígado e do pâncreas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Acima do piloro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 66183
+     },
+     {
+      "source": "linfonodos-do-estomago",
+      "page": 6
+     }
+    ]
+   },
+   "drena": {
+    "text": "Piloro e começo do duodeno.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229529
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos celíacos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229529
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--subpyloric-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do estômago, do fígado e do pâncreas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Abaixo do piloro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 66184
+     },
+     {
+      "source": "linfonodos-do-estomago",
+      "page": 6
+     }
+    ]
+   },
+   "drena": {
+    "text": "Piloro e começo do duodeno.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229529
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos celíacos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229529
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--retropyloric-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do estômago, do fígado e do pâncreas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás do piloro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 66185
+     }
+    ]
+   },
+   "drena": {
+    "text": "Piloro e começo do duodeno.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229529
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos celíacos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229529
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--cystic-node",
+  "type": "LINFONODO",
+  "group": "Linfonodos do estômago, do fígado e do pâncreas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto ao colo da vesícula biliar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12804
+     }
+    ]
+   },
+   "drena": {
+    "text": "Vesícula biliar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 224309
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos hepáticos comuns.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12804
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--splenic-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do estômago, do fígado e do pâncreas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na entrada do baço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 66187
+     },
+     {
+      "source": "linfonodos-do-estomago",
+      "page": 6
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos pancreáticos superiores.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 277569
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--superior-pancreatic-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do estômago, do fígado e do pâncreas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Borda de cima do pâncreas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12799
+     }
+    ]
+   },
+   "drena": {
+    "text": "Baço e pâncreas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12799
+     },
+     {
+      "source": "fma",
+      "page": 224311
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos celíacos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 224311
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--inferior-pancreatic-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do estômago, do fígado e do pâncreas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Borda de baixo do pâncreas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16628
+     }
+    ]
+   },
+   "drena": {
+    "text": "Pâncreas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 224311
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos celíacos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 224311
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--superior-pancreaticoduodenal-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do estômago, do fígado e do pâncreas",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre a cabeça do pâncreas e o duodeno, em cima.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71798
+     }
+    ]
+   },
+   "drena": {
+    "text": "Cabeça do pâncreas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 277928
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos mesentéricos superiores.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 277928
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--juxta-intestinal-mesenteric-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do intestino",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "No mesentério, junto à parede do intestino delgado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71802
+     }
+    ]
+   },
+   "drena": {
+    "text": "Intestino delgado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 224296
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos do meio do mesentério.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71802
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--central-superior-mesenteric-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do intestino",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "No mesentério, perto da artéria mesentérica superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 277635
+     }
+    ]
+   },
+   "drena": {
+    "text": "Os linfonodos junto ao intestino delgado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 277635
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos celíacos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 224296
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--ileocolic-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do intestino",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto à artéria ileocólica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16611
+     }
+    ]
+   },
+   "drena": {
+    "text": "Fim do íleo, ceco, apêndice e colo ascendente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 234252
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos mesentéricos superiores.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 234252
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--precaecal-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do intestino",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente do ceco.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16692
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos ileocólicos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 235246
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--retrocaecal-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do intestino",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás do ceco.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16693
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos ileocólicos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 234258
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--appendicular-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do intestino",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto ao apêndice.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71807
+     }
+    ]
+   },
+   "drena": {
+    "text": "Apêndice.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71807
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos ileocólicos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71807
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--right-colic-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do intestino",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto à artéria cólica direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16695
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--left-colic-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do intestino",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto à artéria cólica esquerda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16696
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--middle-colic-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do intestino",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto à artéria cólica média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16697
+     }
+    ]
+   },
+   "drena": {
+    "text": "Colo transverso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 278085
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--paracolic-superior-mesenteric-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do intestino",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Ao longo do colo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 278083
+     }
+    ]
+   },
+   "drena": {
+    "text": "Parede do colo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 278083
+     },
+     {
+      "source": "fma",
+      "page": 278085
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--sigmoid-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do intestino",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto às artérias sigmoides.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 66190
+     }
+    ]
+   },
+   "drena": {
+    "text": "Colo sigmoide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 278089
+     }
+    ]
+   },
+   "manda": {
+    "text": "Linfonodos mesentéricos inferiores.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 278091
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--parasternal-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do tórax",
+  "fields": {
+   "onde": {
+    "text": "Dos lados do esterno, por dentro do tórax.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 5849
+     }
+    ]
+   },
+   "drena": {
+    "text": "Mama, frente da parede do tórax e fígado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 235068
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--intercostal-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do tórax",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre as costelas, perto da coluna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 5932
+     }
+    ]
+   },
+   "drena": {
+    "text": "Lado da parede do tórax e mama.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 223915
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--superior-diaphragmatic-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do tórax",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Em cima do diafragma.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 66167
+     }
+    ]
+   },
+   "drena": {
+    "text": "Diafragma, fígado e frente do abdome.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 234356
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--brachiocephalic-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do tórax",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Alto do tórax, junto às veias braquiocefálicas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 5944
+     }
+    ]
+   },
+   "drena": {
+    "text": "Coração, pericárdio, timo e tireoide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75631
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--prepericardial-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do tórax",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Entre o esterno e o pericárdio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12789
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--lateral-pericardial-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do tórax",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dos lados do pericárdio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71765
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--prevertebral-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do tórax",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente da coluna, no tórax.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 276897
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--juxta-oesophageal-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do tórax",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto ao esôfago.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12784
+     }
+    ]
+   },
+   "drena": {
+    "text": "Esôfago e parte de trás do pericárdio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75623
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--node-of-ligamentum-arteriosum",
+  "type": "LINFONODO",
+  "group": "Linfonodos do tórax",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto ao ligamento arterial, abaixo do arco da aorta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 74033
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--node-of-arch-of-azygos-vein",
+  "type": "LINFONODO",
+  "group": "Linfonodos do tórax",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Junto ao arco da veia ázigo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76843
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--intrapulmonary-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do tórax",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dentro do pulmão, ao longo dos brônquios.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 5968
+     }
+    ]
+   },
+   "drena": {
+    "text": "Pulmão.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 229080
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--inferior-tracheobronchial-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do tórax",
+  "fields": {
+   "onde": {
+    "text": "Embaixo da divisão da traqueia.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71768
+     },
+     {
+      "source": "linfonodos-do-mediastino",
+      "page": 1
+     }
+    ]
+   },
+   "drena": {
+    "text": "Pulmão, brônquios e traqueia.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75624
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--superior-tracheobronchial-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do tórax",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Acima dos brônquios principais, junto à traqueia.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71767
+     },
+     {
+      "source": "linfonodos-do-mediastino",
+      "page": 4
+     }
+    ]
+   },
+   "drena": {
+    "text": "Pulmão, brônquios e traqueia.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75624
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "lymphoid--paratracheal-thoracic-nodes",
+  "type": "LINFONODO",
+  "group": "Linfonodos do tórax",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Dos lados da traqueia, no tórax.",
+    "refs": [
+     {
+      "source": "linfonodos-do-mediastino",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 5953
+     }
+    ]
+   },
+   "drena": {
+    "text": "Traqueia, brônquios e pulmão.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 75624
+     }
+    ]
+   }
+  }
+ }
+]

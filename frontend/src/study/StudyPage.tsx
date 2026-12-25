@@ -11,6 +11,7 @@ import {
   type StudySearch,
   unwrap,
 } from '../api/client'
+import { SYSTEMS } from '../lab/systems'
 import { Link, useNavigate, useSearch } from '../nav'
 import { FormError, formCss } from '../ui/forms'
 import { Notice, Skeleton } from '../ui/parts'
@@ -93,7 +94,7 @@ function Overview() {
 function Today({ overview, search }: { overview: StudyOverview; search: StudySearch }) {
   const { counts } = overview
   const due = counts.learning + counts.review + counts.new
-  const filtered = Boolean(search.regiao || search.tema || search.tipo)
+  const filtered = Boolean(search.regiao || search.sistema || search.tema || search.tipo)
 
   return (
     <div className={css.columns}>
@@ -156,6 +157,7 @@ function Filters({ overview, search }: { overview: StudyOverview; search: StudyS
   const set = (change: Partial<StudySearch>) =>
     void navigate({ to: '/estudar', search: { ...search, ...change }, replace: true })
   const regionCount = new Map(overview.options.regions.map((o) => [o.id, o.cards]))
+  const systemCount = new Map(overview.options.systems.map((o) => [o.id, o.cards]))
   const topicCount = new Map(overview.options.topics.map((o) => [o.id, o.cards]))
   const topics = (regions.data ?? [])
     .filter((r) => !search.regiao || r.id === search.regiao)
@@ -180,6 +182,24 @@ function Filters({ overview, search }: { overview: StudyOverview; search: StudyS
           </Choice>
         ))}
       </fieldset>
+      {systemCount.size > 1 && (
+        <label className={formCss.field}>
+          <span>Sistema</span>
+          <select
+            className={css.select}
+            value={search.sistema ?? ''}
+            // O tipo de cartão muda de sistema para sistema: "o que irriga" não existe em músculo.
+            onChange={(e) => set({ sistema: e.target.value || undefined, tipo: undefined })}
+          >
+            <option value="">Todos</option>
+            {SYSTEMS.filter((s) => systemCount.has(s.id)).map((s) => (
+              <option key={s.id} value={s.id}>
+                {s.name} ({systemCount.get(s.id)})
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
       {topics.length > 0 && (
         <label className={formCss.field}>
           <span>Assunto</span>

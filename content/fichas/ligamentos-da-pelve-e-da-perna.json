@@ -1,0 +1,3000 @@
+[
+ {
+  "conceptId": "joints--anterior-sacro-iliac-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da pelve",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Faixa fina na frente da sacroilíaca.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21464
+     }
+    ]
+   },
+   "une": {
+    "text": "Sacro e ílio, na frente da articulação.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21464
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--interosseous-sacro-iliac-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da pelve",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Sacro e ílio, no fundo, entre os dois ossos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21467
+     },
+     {
+      "source": "gray-1910",
+      "page": 290
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--posterior-sacro-iliac-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da pelve",
+  "fields": {
+   "pratica": {
+    "text": "A sacroilíaca pode ser a origem da dor lombar em até 30% dos casos.",
+    "refs": [
+     {
+      "source": "articulacao-sacroiliaca",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Faixa forte, com fibras curtas deitadas e fibras longas inclinadas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21468
+     }
+    ]
+   },
+   "une": {
+    "text": "Ílio e sacro, atrás da articulação.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21468
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "limita": {
+    "text": "A sacroilíaca quase não se mexe, por causa dos ligamentos firmes.",
+    "refs": [
+     {
+      "source": "articulacao-sacroiliaca",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--sacrospinous-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da pelve",
+  "fields": {
+   "pratica": {
+    "text": "O nervo isquiático sai da pelve pelo forame maior, que este ligamento ajuda a formar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 3
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Triângulo que separa os dois forames isquiáticos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21485
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "une": {
+    "text": "Sacro e espinha isquiática.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21485
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--sacrotuberous-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da pelve",
+  "fields": {
+   "tipo": {
+    "text": "Faixa larga e chata.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21479
+     }
+    ]
+   },
+   "une": {
+    "text": "Sacro, cóccix e túber isquiático.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21479
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--iliolumbar-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da pelve",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Faixa forte, quase sempre única.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21493
+     },
+     {
+      "source": "ligamento-iliolombar",
+      "page": 1
+     }
+    ]
+   },
+   "une": {
+    "text": "Processo transverso da quinta vértebra lombar e crista ilíaca.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21493
+     },
+     {
+      "source": "ligamento-iliolombar",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--superior-pubic-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da pelve",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Os dois púbis, por cima da sínfise.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21489
+     },
+     {
+      "source": "sinfise-pubica-no-parto",
+      "page": 2
+     }
+    ]
+   },
+   "limita": {
+    "text": "É um dos dois que mais firmam a sínfise.",
+    "refs": [
+     {
+      "source": "sinfise-pubica-no-parto",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--inferior-pubic-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da pelve",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Arco grosso, em triângulo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21490
+     }
+    ]
+   },
+   "une": {
+    "text": "Os dois púbis, por baixo da sínfise.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21490
+     },
+     {
+      "source": "sinfise-pubica-no-parto",
+      "page": 2
+     }
+    ]
+   },
+   "limita": {
+    "text": "É um dos dois que mais firmam a sínfise.",
+    "refs": [
+     {
+      "source": "sinfise-pubica-no-parto",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--interpubic-disc",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da pelve",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Disco de fibrocartilagem entre duas camadas de cartilagem lisa. Une os dois lados da pelve e aguenta o peso do corpo.",
+    "refs": [
+     {
+      "source": "sinfise-pubica-no-parto",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Os dois púbis.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21491
+     },
+     {
+      "source": "sinfise-pubica-no-parto",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--pubic-symphysis",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da pelve",
+  "fields": {
+   "pratica": {
+    "text": "Pode abrir mais de 10 mm na gravidez ou no parto. O tratamento comum não é cirurgia: cinta pélvica e fisioterapia dos músculos da pelve.",
+    "refs": [
+     {
+      "source": "sinfise-pubica-no-parto",
+      "page": 2
+     },
+     {
+      "source": "sinfise-pubica-no-parto",
+      "page": 6
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Sínfise: cartilagem com movimento pequeno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Os dois ossos do quadril, na frente da pelve.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "limita": {
+    "text": "Dá firmeza à pelve quando ela recebe o peso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--obturator-membrane",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da pelve",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "No alto fica o canal por onde passam o nervo e os vasos obturatórios, que vão para a coxa.",
+    "refs": [
+     {
+      "source": "membrana-obturatoria",
+      "page": 5
+     }
+    ]
+   },
+   "une": {
+    "text": "Cobre o forame obturado, o buraco grande entre o ísquio e o púbis.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 25709
+     },
+     {
+      "source": "membrana-obturatoria",
+      "page": 5
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "gray-1910",
+      "page": 213
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-capsule-of-hip-joint",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do quadril",
+  "fields": {
+   "pratica": {
+    "text": "Em pé, com o quadril esticado, os ligamentos da cápsula apertam. Assim o corpo fica em pé com pouco esforço dos músculos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Na frente é mais forte que atrás.",
+    "refs": [
+     {
+      "source": "capsula-do-quadril",
+      "page": 2
+     }
+    ]
+   },
+   "une": {
+    "text": "Borda do acetábulo e colo do fêmur.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "gray-1910",
+      "page": 322
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--ligamento-iliofemoral",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do quadril",
+  "fields": {
+   "pratica": {
+    "text": "Aperta em pé, com o quadril esticado, e ajuda a ficar de pé com pouco esforço dos músculos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "capsula-do-quadril",
+      "page": 4
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Y de cabeça para baixo, com dois ramos.",
+    "refs": [
+     {
+      "source": "capsula-do-quadril",
+      "page": 2
+     }
+    ]
+   },
+   "une": {
+    "text": "Espinha ilíaca anteroinferior e linha intertrocantérica do fêmur.",
+    "refs": [
+     {
+      "source": "capsula-do-quadril",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 323
+     }
+    ]
+   },
+   "limita": {
+    "text": "Extensão e rotação externa do quadril.",
+    "refs": [
+     {
+      "source": "capsula-do-quadril",
+      "page": 4
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--pubofemoral-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do quadril",
+  "fields": {
+   "une": {
+    "text": "Ramo superior do púbis e fêmur, na frente e embaixo.",
+    "refs": [
+     {
+      "source": "capsula-do-quadril",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 43024
+     }
+    ]
+   },
+   "limita": {
+    "text": "Abdução e rotação externa com o quadril esticado.",
+    "refs": [
+     {
+      "source": "capsula-do-quadril",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--ischiofemoral-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do quadril",
+  "fields": {
+   "une": {
+    "text": "Ísquio e linha intertrocantérica, atrás.",
+    "refs": [
+     {
+      "source": "capsula-do-quadril",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 43027
+     }
+    ]
+   },
+   "limita": {
+    "text": "Rotação interna do quadril.",
+    "refs": [
+     {
+      "source": "capsula-do-quadril",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--ligament-of-head-of-femur",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do quadril",
+  "fields": {
+   "pratica": {
+    "text": "Com ele lesado, o quadril pode parecer solto ao agachar ou ao cruzar a perna por trás da outra.",
+    "refs": [
+     {
+      "source": "ligamento-da-cabeca-do-femur",
+      "page": 2,
+      "to": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Incisura do acetábulo e fóvea da cabeça do fêmur.",
+    "refs": [
+     {
+      "source": "ligamento-da-cabeca-do-femur",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "limita": {
+    "text": "Segura pouco. Estica mais com o quadril dobrado, fechado e em rotação externa.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "ligamento-da-cabeca-do-femur",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--transverse-acetabular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do quadril",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Faixa fibrosa que continua o lábio do acetábulo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43518
+     }
+    ]
+   },
+   "une": {
+    "text": "As duas pontas da incisura do acetábulo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43518
+     },
+     {
+      "source": "gray-1910",
+      "page": 326
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--acetabular-labrum",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do quadril",
+  "fields": {
+   "pratica": {
+    "text": "Tem muitos nervos. Pode doer quando rasga e ajuda a sentir a posição do quadril.",
+    "refs": [
+     {
+      "source": "nervos-do-labio-do-acetabulo",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Anel de fibrocartilagem. Deixa o encaixe da cabeça do fêmur mais fundo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43521
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Contorna a borda do acetábulo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43521
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--zona-orbicularis",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do quadril",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Anel de fibras em volta do colo do fêmur, dentro da cápsula.",
+    "refs": [
+     {
+      "source": "capsula-do-quadril",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 42960
+     }
+    ]
+   },
+   "limita": {
+    "text": "Impede a cabeça do fêmur de ser puxada para fora do encaixe.",
+    "refs": [
+     {
+      "source": "capsula-do-quadril",
+      "page": 1
+     },
+     {
+      "source": "capsula-do-quadril",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--frenula-capsulae",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do quadril",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "As artérias que sobem pelo colo dentro destas pregas são a principal fonte de sangue da cabeça do fêmur.",
+    "refs": [
+     {
+      "source": "vasos-da-cabeca-do-femur",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 322
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--triradiate-cartilage",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do quadril",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Fratura da pelve na criança pode lesar esta cartilagem. O acetábulo pode crescer raso e o quadril sair do lugar.",
+    "refs": [
+     {
+      "source": "cartilagem-trirradiada",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Cartilagem de crescimento em forma de Y. Costuma fechar perto dos 14 anos.",
+    "refs": [
+     {
+      "source": "cartilagem-trirradiada",
+      "page": 1
+     }
+    ]
+   },
+   "une": {
+    "text": "Ílio, ísquio e púbis, no fundo do acetábulo da criança.",
+    "refs": [
+     {
+      "source": "cartilagem-trirradiada",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-capsule-of-knee-joint",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do joelho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Cápsula da maior articulação do corpo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Fêmur, tíbia e patela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 43606
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--anterior-cruciate-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do joelho",
+  "fields": {
+   "pratica": {
+    "text": "Rasga em troca rápida de direção, com torção e hiperextensão. Treinar força e equilíbrio antes da cirurgia ajuda um pouco a força do quadríceps três meses depois.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "reabilitacao-antes-do-cruzado",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Fica dentro da cápsula e cruza com o posterior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Região intercondilar da tíbia, na frente, e lado de dentro do côndilo lateral do fêmur.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 44614
+     },
+     {
+      "source": "gray-1910",
+      "page": 333
+     }
+    ]
+   },
+   "limita": {
+    "text": "Tíbia que vai para a frente e gira para dentro. Também a hiperextensão do joelho.",
+    "refs": [
+     {
+      "source": "ligamentos-do-joelho-e-enxertos",
+      "page": 3
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--posterior-cruciate-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do joelho",
+  "fields": {
+   "pratica": {
+    "text": "Rompe com pancada na frente da tíbia e o joelho dobrado, como cair de joelhos ou bater no painel do carro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "tipo": {
+    "text": "É o mais forte dos dois cruzados.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Região intercondilar da tíbia, atrás, e lado de dentro do côndilo medial do fêmur.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 44617
+     },
+     {
+      "source": "gray-1910",
+      "page": 333,
+      "to": 334
+     }
+    ]
+   },
+   "limita": {
+    "text": "Tíbia que vai para trás em relação ao fêmur.",
+    "refs": [
+     {
+      "source": "carga-no-cruzado-posterior",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--ligamento-colateral-tibial",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do joelho",
+  "fields": {
+   "pratica": {
+    "text": "Rasga com pancada no lado de fora do joelho. Nas lesões leves e médias, apoiar o peso logo, se der, e fazer força. Não há acordo sobre usar joelheira.",
+    "refs": [
+     {
+      "source": "reabilitacao-do-colateral-tibial",
+      "page": 1,
+      "to": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Tem uma parte superficial e uma funda, que é um reforço da cápsula.",
+    "refs": [
+     {
+      "source": "reabilitacao-do-colateral-tibial",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "une": {
+    "text": "Epicôndilo medial do fêmur e lado de dentro da tíbia. Prende também na cápsula e no menisco medial.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "reabilitacao-do-colateral-tibial",
+      "page": 1
+     }
+    ]
+   },
+   "limita": {
+    "text": "Abertura do lado de dentro do joelho (valgo).",
+    "refs": [
+     {
+      "source": "reabilitacao-do-colateral-tibial",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--fibular-collateral-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do joelho",
+  "fields": {
+   "pratica": {
+    "text": "Para palpar, cruze a perna em quatro. Ele fica saliente, como um cordão grosso.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 176
+     }
+    ]
+   },
+   "une": {
+    "text": "Epicôndilo lateral do fêmur e cabeça da fíbula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "canto-posterolateral-do-joelho",
+      "page": 3
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 176
+     }
+    ]
+   },
+   "limita": {
+    "text": "Fica esticado com o joelho reto. Impede o joelho de abrir para o lado e de girar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--medial-meniscus",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do joelho",
+  "fields": {
+   "pratica": {
+    "text": "Depois de tirar parte do menisco, apoio e movimento livres, conforme os sintomas. Depois de costurar, nada de agachar fundo, saltar ou girar por pelo menos 4 meses.",
+    "refs": [
+     {
+      "source": "reabilitacao-do-menisco",
+      "page": 3,
+      "to": 5
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Fibrocartilagem em meia-lua. Por estar preso na borda, mexe menos e rasga mais que o lateral. Amortece a carga e preenche o espaço entre o fêmur e a tíbia.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44620
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Tíbia, cápsula e ligamento colateral tibial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44620
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--lateral-meniscus",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do joelho",
+  "fields": {
+   "pratica": {
+    "text": "Depois de tirar parte do menisco, apoio e movimento livres, conforme os sintomas. Depois de costurar, nada de agachar fundo, saltar ou girar por pelo menos 4 meses.",
+    "refs": [
+     {
+      "source": "reabilitacao-do-menisco",
+      "page": 3,
+      "to": 5
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Fibrocartilagem em meia-lua. Mexe mais que o medial. Amortece a carga e preenche o espaço entre o fêmur e a tíbia.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44631
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Margem lateral do topo da tíbia.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44631
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--anterior-meniscotibial-ligament-lateral-meniscus",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do joelho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Raiz do menisco: segura a ponta dele no osso.",
+    "refs": [
+     {
+      "source": "raiz-do-menisco",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 44638
+     }
+    ]
+   },
+   "une": {
+    "text": "Corno anterior do menisco lateral e tíbia, na frente, no meio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44638
+     }
+    ]
+   },
+   "limita": {
+    "text": "Impede o menisco de escapar para fora quando o joelho recebe carga.",
+    "refs": [
+     {
+      "source": "raiz-do-menisco",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--posterior-meniscotibial-ligament-lateral-meniscus",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do joelho",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "A raiz de trás rasga mais que a da frente.",
+    "refs": [
+     {
+      "source": "raiz-do-menisco",
+      "page": 2
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Raiz do menisco: segura a ponta dele no osso.",
+    "refs": [
+     {
+      "source": "raiz-do-menisco",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 44639
+     }
+    ]
+   },
+   "une": {
+    "text": "Corno posterior do menisco lateral e tíbia, atrás, no meio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44639
+     }
+    ]
+   },
+   "limita": {
+    "text": "Impede o menisco de escapar para fora quando o joelho recebe carga.",
+    "refs": [
+     {
+      "source": "raiz-do-menisco",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--anterior-meniscotibial-ligament-medial-meniscus",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do joelho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Raiz do menisco: segura a ponta dele no osso.",
+    "refs": [
+     {
+      "source": "raiz-do-menisco",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 44624
+     }
+    ]
+   },
+   "une": {
+    "text": "Corno anterior do menisco medial e tíbia, na frente, no meio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44624
+     }
+    ]
+   },
+   "limita": {
+    "text": "Impede o menisco de escapar para fora quando o joelho recebe carga.",
+    "refs": [
+     {
+      "source": "raiz-do-menisco",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--posterior-meniscotibial-ligament-medial-meniscus",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do joelho",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "A raiz de trás rasga mais que a da frente.",
+    "refs": [
+     {
+      "source": "raiz-do-menisco",
+      "page": 2
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Raiz do menisco: segura a ponta dele no osso.",
+    "refs": [
+     {
+      "source": "raiz-do-menisco",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 44625
+     }
+    ]
+   },
+   "une": {
+    "text": "Corno posterior do menisco medial e tíbia, atrás, no meio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44625
+     }
+    ]
+   },
+   "limita": {
+    "text": "Impede o menisco de escapar para fora quando o joelho recebe carga.",
+    "refs": [
+     {
+      "source": "raiz-do-menisco",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--transverse-ligament-of-knee",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do joelho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Faixa que passa atrás do coxim de gordura da patela. Pode faltar.",
+    "refs": [
+     {
+      "source": "ligamento-transverso-do-joelho",
+      "page": 1
+     },
+     {
+      "source": "gray-1910",
+      "page": 336
+     }
+    ]
+   },
+   "une": {
+    "text": "Os dois meniscos, na frente.",
+    "refs": [
+     {
+      "source": "ligamento-transverso-do-joelho",
+      "page": 1
+     },
+     {
+      "source": "gray-1910",
+      "page": 336
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--meniscopatellar-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do joelho",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Menisco e patela.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44638
+     },
+     {
+      "source": "z-anatomy-ta2",
+      "page": 1904
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--arcuate-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do joelho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Muda de grossura de pessoa para pessoa. Muitas vezes tem forma de Y.",
+    "refs": [
+     {
+      "source": "canto-posterolateral-do-joelho",
+      "page": 5
+     }
+    ]
+   },
+   "une": {
+    "text": "Reforço da cápsula, atrás e do lado de fora do joelho.",
+    "refs": [
+     {
+      "source": "canto-posterolateral-do-joelho",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 44596
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--oblique-popliteal-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do joelho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Continua o tendão do semimembranáceo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44582
+     }
+    ]
+   },
+   "une": {
+    "text": "Côndilo medial da tíbia e epicôndilo lateral do fêmur, cruzando atrás do joelho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44582
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--popliteofibular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do joelho",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Tendão do poplíteo e ponta da cabeça da fíbula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 311973
+     },
+     {
+      "source": "canto-posterolateral-do-joelho",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--infrapatellar-fat-pad",
+  "type": "ENVOLTORIO",
+  "group": "Ligamentos do joelho",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Tem muitos nervos. Inflamado, pode ser fonte de dor na artrose do joelho.",
+    "refs": [
+     {
+      "source": "coxim-infrapatelar",
+      "page": 5
+     },
+     {
+      "source": "coxim-infrapatelar",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Abaixo da patela e atrás do tendão patelar, dentro da cápsula.",
+    "refs": [
+     {
+      "source": "coxim-infrapatelar",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-capsule-of-superior-tibiofibular-head",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da perna e do tornozelo",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Cápsula fibrosa, reforçada na frente e atrás.",
+    "refs": [
+     {
+      "source": "articulacao-tibiofibular-proximal",
+      "page": 1
+     }
+    ]
+   },
+   "une": {
+    "text": "Tíbia e cabeça da fíbula.",
+    "refs": [
+     {
+      "source": "articulacao-tibiofibular-proximal",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--anterior-ligament-of-fibular-head",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da perna e do tornozelo",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Cabeça da fíbula e tíbia, na frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76857
+     },
+     {
+      "source": "articulacao-tibiofibular-proximal",
+      "page": 1
+     },
+     {
+      "source": "gray-1910",
+      "page": 341
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--posterior-ligament-of-fibular-head",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da perna e do tornozelo",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Cabeça da fíbula e tíbia, atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76858
+     },
+     {
+      "source": "articulacao-tibiofibular-proximal",
+      "page": 1
+     },
+     {
+      "source": "gray-1910",
+      "page": 341
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--interosseous-membrane-of-leg",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da perna e do tornozelo",
+  "fields": {
+   "pratica": {
+    "text": "Rasga junto com fratura da perna. Dá dor e deixa os ossos frouxos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Sindesmose: folha larga de tecido fibroso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Diáfise da tíbia e diáfise da fíbula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "limita": {
+    "text": "Mantém os dois ossos juntos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--anterior-tibiofibular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da perna e do tornozelo",
+  "fields": {
+   "pratica": {
+    "text": "Entorse alta: rasga quando a perna gira com o pé preso no chão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Tíbia e fíbula, na frente, logo acima do tornozelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76852
+     },
+     {
+      "source": "sindesmose-tibiofibular",
+      "page": 2
+     }
+    ]
+   },
+   "limita": {
+    "text": "Responde por 35% da firmeza da sindesmose.",
+    "refs": [
+     {
+      "source": "sindesmose-tibiofibular",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--posterior-tibiofibular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da perna e do tornozelo",
+  "fields": {
+   "pratica": {
+    "text": "Entorse alta: rasga quando a perna gira com o pé preso no chão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Tíbia e fíbula, atrás, logo acima do tornozelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 76853
+     },
+     {
+      "source": "sindesmose-tibiofibular",
+      "page": 2
+     }
+    ]
+   },
+   "limita": {
+    "text": "Responde por 9% da firmeza da sindesmose.",
+    "refs": [
+     {
+      "source": "sindesmose-tibiofibular",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--transverse-tibiofibular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da perna e do tornozelo",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Entorse alta: rasga quando a perna gira com o pé preso no chão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Tíbia e fíbula, atrás, embaixo do ligamento posterior.",
+    "refs": [
+     {
+      "source": "sindesmose-tibiofibular",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 342
+     }
+    ]
+   },
+   "limita": {
+    "text": "Responde por 33% da firmeza da sindesmose.",
+    "refs": [
+     {
+      "source": "sindesmose-tibiofibular",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--anterior-talofibular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da perna e do tornozelo",
+  "fields": {
+   "pratica": {
+    "text": "É o que mais rompe na entorse. Entorse leve: apoiar o pé cedo, pouco tempo parado e exercício.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "entorse-lateral-do-tornozelo",
+      "page": 1
+     }
+    ]
+   },
+   "une": {
+    "text": "Maléolo lateral da fíbula e tálus, na frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44083
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 198
+     }
+    ]
+   },
+   "limita": {
+    "text": "Inversão: o pé que vira para dentro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--calcaneofibular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da perna e do tornozelo",
+  "fields": {
+   "pratica": {
+    "text": "É o segundo que mais rompe na entorse. Entorse leve: apoiar o pé cedo, pouco tempo parado e exercício.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "entorse-lateral-do-tornozelo",
+      "page": 1
+     }
+    ]
+   },
+   "une": {
+    "text": "Maléolo lateral da fíbula e calcâneo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 199
+     },
+     {
+      "source": "fma",
+      "page": 44089
+     }
+    ]
+   },
+   "limita": {
+    "text": "Inversão. Em teste com cadáver, foi o que mais segurou.",
+    "refs": [
+     {
+      "source": "ligamentos-do-tornozelo",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--posterior-talofibular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da perna e do tornozelo",
+  "fields": {
+   "une": {
+    "text": "Maléolo lateral da fíbula e tálus, atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44084
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "limita": {
+    "text": "Inversão, mas com papel pequeno.",
+    "refs": [
+     {
+      "source": "ligamentos-do-tornozelo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--ligamento-colateral-medial-do-tornozelo",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da perna e do tornozelo",
+  "fields": {
+   "pratica": {
+    "text": "É tão forte que, na entorse para fora, o maléolo pode quebrar antes de ele rasgar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "tipo": {
+    "text": "É o ligamento deltoide. Tem uma camada superficial e uma funda.",
+    "refs": [
+     {
+      "source": "ligamento-deltoideo",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Maléolo medial da tíbia com navicular, tálus e calcâneo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 196
+     },
+     {
+      "source": "ligamento-deltoideo",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "limita": {
+    "text": "Eversão: o pé que vira para fora.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--talocalcaneal-interosseus-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos entre o tálus e o calcâneo",
+  "fields": {
+   "une": {
+    "text": "Tálus e calcâneo, no seio do tarso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44294
+     },
+     {
+      "source": "gray-1910",
+      "page": 347
+     }
+    ]
+   },
+   "limita": {
+    "text": "Freia o movimento da articulação subtalar.",
+    "refs": [
+     {
+      "source": "articulacao-subtalar",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--lateral-talocalcaneal-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos entre o tálus e o calcâneo",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Corre ao lado do calcaneofibular. Pode faltar.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 6
+     }
+    ]
+   },
+   "une": {
+    "text": "Tálus e calcâneo, do lado de fora.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44284
+     },
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--medial-talocalcaneal-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos entre o tálus e o calcâneo",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Tubérculo medial do tálus e sustentáculo do tálus, no calcâneo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44285
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--anterior-talocalcaneal-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos entre o tálus e o calcâneo",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Tálus e calcâneo, na frente.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 1929
+     },
+     {
+      "source": "gray-1910",
+      "page": 347
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--posterior-talocalcaneal-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos entre o tálus e o calcâneo",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Tálus e calcâneo, atrás.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 1927
+     },
+     {
+      "source": "gray-1910",
+      "page": 347
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--plantar-calcaneonavivular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "fields": {
+   "pratica": {
+    "text": "Quando ele cede, a articulação fica instável e o arco pode cair: é o pé chato do adulto.",
+    "refs": [
+     {
+      "source": "navicular-e-quinto-metatarsal",
+      "page": 4
+     }
+    ]
+   },
+   "tipo": {
+    "text": "É o ligamento mola. Tem fibrocartilagem onde toca o tálus.",
+    "refs": [
+     {
+      "source": "navicular-e-quinto-metatarsal",
+      "page": 3,
+      "to": 4
+     }
+    ]
+   },
+   "une": {
+    "text": "Calcâneo e navicular, na planta.",
+    "refs": [
+     {
+      "source": "navicular-e-quinto-metatarsal",
+      "page": 3
+     },
+     {
+      "source": "luxacao-de-chopart",
+      "page": 1
+     },
+     {
+      "source": "gray-1910",
+      "page": 348
+     }
+    ]
+   },
+   "limita": {
+    "text": "Segura a cabeça do tálus.",
+    "refs": [
+     {
+      "source": "navicular-e-quinto-metatarsal",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--calcaneocuboid-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "A lesão dele costuma passar batida na entorse do tornozelo.",
+    "refs": [
+     {
+      "source": "ligamento-bifurcado",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Um dos dois ramos do ligamento bifurcado, que tem forma de Y.",
+    "refs": [
+     {
+      "source": "ligamento-bifurcado",
+      "page": 1
+     },
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Calcâneo e cuboide, por cima.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44234
+     },
+     {
+      "source": "ligamento-bifurcado",
+      "page": 2
+     },
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 7
+     }
+    ]
+   },
+   "limita": {
+    "text": "Com o outro ramo, é o que mais segura o meio do pé.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--calcaneonavicular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "A lesão dele costuma passar batida na entorse do tornozelo.",
+    "refs": [
+     {
+      "source": "ligamento-bifurcado",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Um dos dois ramos do ligamento bifurcado, que tem forma de Y.",
+    "refs": [
+     {
+      "source": "ligamento-bifurcado",
+      "page": 1
+     },
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Calcâneo e navicular, por cima.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44233
+     },
+     {
+      "source": "ligamento-bifurcado",
+      "page": 2
+     },
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 7
+     }
+    ]
+   },
+   "limita": {
+    "text": "Com o outro ramo, é o que mais segura o meio do pé.",
+    "refs": [
+     {
+      "source": "ultrassom-do-tornozelo-e-do-pe",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--dorsal-calcaneocuboid-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Calcâneo e cuboide, no dorso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44242
+     },
+     {
+      "source": "luxacao-de-chopart",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--plantar-calcaneocuboid-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "É o ligamento plantar curto. Fica mais fundo que o longo.",
+    "refs": [
+     {
+      "source": "luxacao-de-chopart",
+      "page": 2
+     },
+     {
+      "source": "ligamentos-calcaneocuboides-plantares",
+      "page": 1
+     },
+     {
+      "source": "gray-1910",
+      "page": 348
+     }
+    ]
+   },
+   "une": {
+    "text": "Calcâneo e cuboide, na planta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44251
+     },
+     {
+      "source": "luxacao-de-chopart",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--long-plantar-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "fields": {
+   "tipo": {
+    "text": "Passa por cima do tendão do fibular longo. O mais comum é a forma de ampulheta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44248
+     },
+     {
+      "source": "ligamentos-calcaneocuboides-plantares",
+      "page": 1
+     }
+    ]
+   },
+   "une": {
+    "text": "Calcâneo e base do segundo ao quinto metatarsal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44248
+     },
+     {
+      "source": "gray-1910",
+      "page": 348
+     }
+    ]
+   },
+   "limita": {
+    "text": "Os ligamentos da planta esticam com o peso e voltam. Assim sustentam os arcos do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--talonavicular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Colo do tálus e navicular, no dorso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44213
+     },
+     {
+      "source": "navicular-e-quinto-metatarsal",
+      "page": 4
+     }
+    ]
+   },
+   "limita": {
+    "text": "Dá firmeza por cima à articulação entre o tálus e o navicular.",
+    "refs": [
+     {
+      "source": "navicular-e-quinto-metatarsal",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--dorsal-cuneonavicular-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Navicular e os três cuneiformes, no dorso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44239
+     },
+     {
+      "source": "navicular-e-quinto-metatarsal",
+      "page": 5
+     }
+    ]
+   },
+   "limita": {
+    "text": "Ajudam a manter o arco medial do pé.",
+    "refs": [
+     {
+      "source": "navicular-e-quinto-metatarsal",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--plantar-cuneonavicular-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Navicular e os três cuneiformes, na planta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44257
+     },
+     {
+      "source": "navicular-e-quinto-metatarsal",
+      "page": 5
+     }
+    ]
+   },
+   "limita": {
+    "text": "Ajudam a manter o arco medial do pé.",
+    "refs": [
+     {
+      "source": "navicular-e-quinto-metatarsal",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--dorsal-cuboidonavicular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Cuboide e navicular, no dorso.",
+    "refs": [
+     {
+      "source": "navicular-e-quinto-metatarsal",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 44215
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--plantar-cuboidonavicular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Cuboide e navicular, na planta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44260
+     },
+     {
+      "source": "gray-1910",
+      "page": 350
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--dorsal-cuneocuboid-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Cuneiforme lateral e cuboide, no dorso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44228
+     },
+     {
+      "source": "gray-1910",
+      "page": 351
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--plantar-cuneocuboid-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Cuneiforme lateral e cuboide, na planta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44266
+     },
+     {
+      "source": "gray-1910",
+      "page": 351
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--cuneocuboid-interosseus-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Cuneiforme lateral e cuboide, entre os dois ossos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44204
+     },
+     {
+      "source": "gray-1910",
+      "page": 351
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--dorsal-intercuneiform-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Os cuneiformes vizinhos, no dorso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44214
+     },
+     {
+      "source": "articulacao-de-lisfranc",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--plantar-intercuneiform-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Cuneiforme medial e intermédio, na planta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44263
+     },
+     {
+      "source": "articulacao-de-lisfranc",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intercuneiform-interosseus-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "O que liga o cuneiforme medial ao intermédio é grosso e forte.",
+    "refs": [
+     {
+      "source": "articulacao-de-lisfranc",
+      "page": 5
+     }
+    ]
+   },
+   "une": {
+    "text": "Os cuneiformes vizinhos, entre um osso e outro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44207
+     },
+     {
+      "source": "articulacao-de-lisfranc",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--dorsal-tarsometatarsal-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Do lado de cima fica o mais fino e fraco dos ligamentos de Lisfranc.",
+    "refs": [
+     {
+      "source": "articulacao-de-lisfranc",
+      "page": 4
+     }
+    ]
+   },
+   "une": {
+    "text": "Cuneiformes e cuboide com a base dos metatarsais, no dorso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44270
+     },
+     {
+      "source": "articulacao-de-lisfranc",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 352
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--plantar-tarsometatarsal-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Cuneiformes e cuboide com a base dos metatarsais, na planta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44271
+     },
+     {
+      "source": "articulacao-de-lisfranc",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 352
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--cuneometatarsal-interosseus-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "fields": {
+   "pratica": {
+    "text": "A lesão de Lisfranc sem fratura passa despercebida em até 20% dos casos.",
+    "refs": [
+     {
+      "source": "articulacao-de-lisfranc",
+      "page": 2
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Aqui está o ligamento de Lisfranc, o mais forte da região.",
+    "refs": [
+     {
+      "source": "articulacao-de-lisfranc",
+      "page": 5
+     },
+     {
+      "source": "ligamento-de-lisfranc",
+      "page": 2
+     }
+    ]
+   },
+   "une": {
+    "text": "Cuneiformes e base dos metatarsais, entre os ossos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44272
+     },
+     {
+      "source": "articulacao-de-lisfranc",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 352
+     }
+    ]
+   },
+   "limita": {
+    "text": "Prende o segundo metatarsal ao cuneiforme medial. O primeiro e o segundo metatarsal não têm outro ligamento firme entre as bases.",
+    "refs": [
+     {
+      "source": "articulacao-de-lisfranc",
+      "page": 4
+     },
+     {
+      "source": "ligamento-de-lisfranc",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--dorsal-metatarsal-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Falta entre o primeiro e o segundo metatarsal, um ponto fraco do pé.",
+    "refs": [
+     {
+      "source": "articulacao-de-lisfranc",
+      "page": 4
+     }
+    ]
+   },
+   "une": {
+    "text": "Bases dos metatarsais vizinhos, no dorso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71422
+     },
+     {
+      "source": "articulacao-de-lisfranc",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 352
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--plantar-metatarsal-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Falta entre o primeiro e o segundo metatarsal, um ponto fraco do pé.",
+    "refs": [
+     {
+      "source": "articulacao-de-lisfranc",
+      "page": 4
+     }
+    ]
+   },
+   "une": {
+    "text": "Bases dos metatarsais vizinhos, na planta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71423
+     },
+     {
+      "source": "articulacao-de-lisfranc",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 352
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--metatarsal-interosseus-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do meio do pé",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Entre o primeiro e o segundo só há tecido fibroso fraco.",
+    "refs": [
+     {
+      "source": "articulacao-de-lisfranc",
+      "page": 4
+     }
+    ]
+   },
+   "une": {
+    "text": "Bases dos metatarsais vizinhos, entre os ossos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71421
+     },
+     {
+      "source": "gray-1910",
+      "page": 352
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--deep-transverse-metatarsal-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos dos dedos do pé",
+  "fields": {
+   "pratica": {
+    "text": "O nervo do dedo passa embaixo dele. Apertado ali, forma o neuroma de Morton.",
+    "refs": [
+     {
+      "source": "neuroma-de-morton-e-ligamento",
+      "page": 1,
+      "to": 2
+     },
+     {
+      "source": "ultrassom-do-antepe",
+      "page": 2
+     }
+    ]
+   },
+   "une": {
+    "text": "As placas plantares, junto à cabeça dos metatarsais.",
+    "refs": [
+     {
+      "source": "placa-plantar",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 44490
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-capsules-of-metatarsophalangeal-joints",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Cápsula de articulação condilar: o dedo dobra, estica, abre e fecha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Cabeça do metatarsal e base da falange proximal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 43578
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--collateral-metatarsophalangeal-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Lados do metatarsal e da falange proximal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44534
+     },
+     {
+      "source": "placa-plantar",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 354
+     }
+    ]
+   },
+   "limita": {
+    "text": "Quando afrouxa, a articulação do dedo pode ficar instável.",
+    "refs": [
+     {
+      "source": "placa-plantar",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--plantar-metatarsophalangeal-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos dos dedos do pé",
+  "fields": {
+   "pratica": {
+    "text": "Quando ela se desgasta, o dedo fica instável. O começo é calçado adaptado, apoio atrás da cabeça dos metatarsais e palmilha.",
+    "refs": [
+     {
+      "source": "placa-plantar",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "É a placa plantar, firme e flexível.",
+    "refs": [
+     {
+      "source": "placa-plantar",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Colo do metatarsal e base da falange proximal, na planta.",
+    "refs": [
+     {
+      "source": "placa-plantar-do-halux",
+      "page": 3
+     },
+     {
+      "source": "placa-plantar",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 44518
+     }
+    ]
+   },
+   "limita": {
+    "text": "Impede a falange de subir por cima do metatarsal.",
+    "refs": [
+     {
+      "source": "placa-plantar",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--intersesamoid-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Faz o chão do canal do tendão do flexor longo do hálux.",
+    "refs": [
+     {
+      "source": "ultrassom-do-antepe",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Os dois ossos sesamoides, embaixo da base do hálux.",
+    "refs": [
+     {
+      "source": "placa-plantar-do-halux",
+      "page": 1
+     },
+     {
+      "source": "ultrassom-do-antepe",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-capsule-of-interphalangeal-joint-of-great-toe",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Falange proximal e falange distal do hálux.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 323851
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-capsules-of-proximal-interphalangeal-joints-of-foot",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Falange proximal e falange média, do segundo ao quinto dedo.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7145
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-capsules-of-distal-interphalangeal-joints-of-foot",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Falange média e falange distal, do segundo ao quinto dedo.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 7144
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--collateral-interphalangeal-ligaments-of-foot",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Lados das falanges vizinhas.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 1972
+     },
+     {
+      "source": "gray-1910",
+      "page": 354
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--plantar-interphalangeal-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Falanges vizinhas, na planta.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 1973
+     },
+     {
+      "source": "gray-1910",
+      "page": 354
+     }
+    ]
+   }
+  }
+ }
+]

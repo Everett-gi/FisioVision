@@ -42,6 +42,12 @@ export async function openFold(page: Page, name: 'Acidentes ósseos' | 'Fontes')
   return fold
 }
 
+/** O osso abre sem pontos. Para medir os nomes no palco, pede todos. */
+export async function showAllPoints(page: Page) {
+  const fold = await openFold(page, 'Acidentes ósseos')
+  await fold.getByRole('button', { name: 'Mostrar todos', exact: true }).click()
+}
+
 /** Busca do laboratório, pelo teclado, como quem não usa o mouse. */
 export async function findStructure(page: Page, name: string) {
   await page.getByRole('button', { name: 'Buscar estrutura' }).press('Enter')

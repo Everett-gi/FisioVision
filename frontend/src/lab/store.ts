@@ -36,7 +36,10 @@ export interface LabState extends Place {
   isolated: boolean
   xray: boolean
   names: boolean
+  /** Lugares em que o músculo escolhido se prende. */
   marks: boolean
+  /** Acidentes do osso escolhido que a pessoa pediu para ver. O osso abre sem nenhum: há osso com cinquenta. */
+  points: ReadonlySet<string>
   explode: number
   cut: Cut
   extras: Partial<Record<Extra, boolean>>
@@ -44,7 +47,10 @@ export interface LabState extends Place {
   go: (place: Place) => void
   select: (selected: string | undefined, side?: SideId, landmark?: string) => void
   setSide: (side: SideId | undefined) => void
+  /** Leva a câmera a um acidente que já está à vista. */
   setLandmark: (landmark: string | undefined) => void
+  togglePoint: (id: string) => void
+  showPoints: (ids: Iterable<string>) => void
   setOpacity: (system: SystemId, opacity: number) => void
   toggleSystem: (system: SystemId) => void
   applyPreset: (id: string) => void
@@ -78,6 +84,7 @@ const START = {
   xray: false,
   names: true,
   marks: true,
+  points: only(undefined),
   explode: 0,
   cut: NO_CUT,
   extras: {},
@@ -86,18 +93,34 @@ const START = {
 export const useLab = create<LabState>()((set) => ({
   ...START,
 
-  go: (place) => set((old) => ({ ...place, isolated: old.isolated && place.selected === old.selected })),
+  go: (place) =>
+    set((old) => {
+      const same = place.selected === old.selected
+      return {
+        ...place,
+        isolated: old.isolated && same,
+        points: same && place.landmark && old.points.has(place.landmark) ? old.points : only(place.landmark),
+      }
+    }),
   select: (selected, side, landmark) =>
     set((old) => ({
       selected,
       side,
       landmark,
+      points: only(landmark),
       isolated: old.isolated && selected !== undefined,
       // Escolher pela busca algo que foi escondido traz de volta.
       hidden: selected && old.hidden.has(selected) ? without(old.hidden, selected) : old.hidden,
     })),
   setSide: (side) => set({ side }),
   setLandmark: (landmark) => set({ landmark }),
+  togglePoint: (id) =>
+    set((old) =>
+      old.points.has(id)
+        ? { points: without(old.points, id), landmark: old.landmark === id ? undefined : old.landmark }
+        : { points: new Set(old.points).add(id), landmark: id },
+    ),
+  showPoints: (ids) => set({ points: new Set(ids), landmark: undefined }),
   setOpacity: (system, opacity) =>
     set((old) => {
       const { [system]: _, ...rest } = old.shown
@@ -119,6 +142,7 @@ export const useLab = create<LabState>()((set) => ({
       selected: undefined,
       side: undefined,
       landmark: undefined,
+      points: only(undefined),
       isolated: false,
     })),
   setBody: (body) => set((old) => ({ body, shown: dress(old.shown, body) })),
@@ -139,12 +163,22 @@ export const useLab = create<LabState>()((set) => ({
     set((old) => ({
       hidden: new Set(old.hidden).add(id),
       ...(old.selected === id
-        ? { selected: undefined, side: undefined, landmark: undefined, isolated: false }
+        ? {
+            selected: undefined,
+            side: undefined,
+            landmark: undefined,
+            points: only(undefined),
+            isolated: false,
+          }
         : {}),
     })),
   showAll: () => set({ hidden: new Set(), isolated: false }),
   reset: () => set(START),
 }))
+
+function only(id: string | undefined): ReadonlySet<string> {
+  return new Set(id ? [id] : [])
+}
 
 function without(all: ReadonlySet<string>, id: string): ReadonlySet<string> {
   const left = new Set(all)

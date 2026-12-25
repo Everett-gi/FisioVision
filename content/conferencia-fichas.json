@@ -1,0 +1,82 @@
+{
+ "coracao-e-vasos-do-torax.json": {
+  "date": "2026-12-25",
+  "sha256": "c9061ee6749ffb9c29780b11b7ce7dc7f5fb0263a38f8450d8a9a33655e8ebce"
+ },
+ "digestorio-e-urinario.json": {
+  "date": "2026-12-25",
+  "sha256": "b8492a748ec0d5dfa623e14d46156f876f9c1c306a708adb692669011a7845e5"
+ },
+ "fascias-bolsas-e-bainhas.json": {
+  "date": "2026-12-25",
+  "sha256": "bcd04b78b6224bf60e9934b90e9b5c634193ef41dfd4b752c7d523ac188a2ffa"
+ },
+ "genitais-e-glandulas.json": {
+  "date": "2026-12-25",
+  "sha256": "0c2405c48553010478fec5775d4c201b66e6c14f5bac85a7d1bd2727d312ef2e"
+ },
+ "giros-e-sulcos.json": {
+  "date": "2026-12-25",
+  "sha256": "79556fb6d23c8aa0812b1489e9a701c2610feb62661938cf439e073be4d01a3d"
+ },
+ "ligamentos-da-coluna-e-da-cabeca.json": {
+  "date": "2026-12-25",
+  "sha256": "86cf9912e312ef0d3f38a73e410b3b7f1ee51123e5ac99d6d0955acbb039cfa9"
+ },
+ "ligamentos-da-pelve-e-da-perna.json": {
+  "date": "2026-12-25",
+  "sha256": "e42a744a14af14d83a35c1154206ad91e2be7d4f95053cedd8249f42e29c737a"
+ },
+ "ligamentos-do-braco.json": {
+  "date": "2026-12-25",
+  "sha256": "dbf4839be96f3d374fd8aef84f1edb7937fdbbc33cb2951ac572c5c8bd1a4a91"
+ },
+ "linfonodos.json": {
+  "date": "2026-12-25",
+  "sha256": "1665f3b7a59f50fc8191b9941820641a4482f7361bb641fbf631cb66fd4bc04e"
+ },
+ "medula-e-pares-cranianos.json": {
+  "date": "2026-12-25",
+  "sha256": "80546a823d75f8d5139adb8151a2a8ff033621ce827d7cf7687d36657c0023b8"
+ },
+ "musculos-que-faltavam.json": {
+  "date": "2026-12-25",
+  "sha256": "ccb14a69c7eec22c0a9f308d7b89b7d14ecaa22749e521fc737e5c5ab5f7b2c9"
+ },
+ "nervos-do-braco.json": {
+  "date": "2026-12-25",
+  "sha256": "eb465e45d17af76c2dc2fcce62a4f49c5e918274e8ebe89d2ba1bb641e1dfe59"
+ },
+ "nervos-do-tronco-e-da-perna.json": {
+  "date": "2026-12-25",
+  "sha256": "95ec662a0acabbb1f1d908687b6d2e86f13af691d928487da2e74d32fa3f9660"
+ },
+ "nucleos-cerebelo-tronco-olho-e-orelha.json": {
+  "date": "2026-12-25",
+  "sha256": "8af1c8d526f9dc9676a36992fa5113499812eb69014945e0867427eaa5acd6dc"
+ },
+ "ossos-que-faltavam.json": {
+  "date": "2026-12-25",
+  "sha256": "3c6dd0865282abdbb2f9b1381bc14f11ac9e04937327d472e4aee8c3ac1617dc"
+ },
+ "pulmao-e-seus-vasos.json": {
+  "date": "2026-12-25",
+  "sha256": "da1255136193215aaf4c73dae2e0f973bb81d17f592c4c27e71f4bede115b2f2"
+ },
+ "regioes-e-pele.json": {
+  "date": "2026-12-25",
+  "sha256": "edb3fcb0c381ee77bfe0e911259da3a700a55a4a4798dbc2735a05ba3a83df74"
+ },
+ "vasos-da-cabeca.json": {
+  "date": "2026-12-25",
+  "sha256": "d17efc43627d28d15c70b73fe9c2331f8b797fabb46f36de504dece9be10db40"
+ },
+ "vasos-do-abdome-e-da-pelve.json": {
+  "date": "2026-12-25",
+  "sha256": "794721597c7175d32b02bdbc202f2f78b37a8f5e0ba526a4ea01ec2333123122"
+ },
+ "vasos-do-braco-e-da-perna.json": {
+  "date": "2026-12-25",
+  "sha256": "b6b6863749d5224b4c8323586df27e23013dd878510009b021801920595eb215"
+ }
+}

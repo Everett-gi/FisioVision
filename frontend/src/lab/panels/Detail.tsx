@@ -11,6 +11,7 @@ import {
 } from '../../api/client'
 import { Link } from '../../nav'
 import { FICHA_FIELDS } from '../../pages/admin/fields'
+import { FichaNotes } from '../../ui/FichaNotes'
 import { LinkedText } from '../../ui/LinkedText'
 import { Citation, ConceptName, EditorialBadge, Skeleton } from '../../ui/parts'
 import { useSourcesPref } from '../../ui/sources'
@@ -151,6 +152,7 @@ function Ficha({ concept }: { concept: Concept }) {
           </div>
         ))}
       </dl>
+      <FichaNotes ficha={ficha.data} />
       {editor && (
         <Link to="/admin/conteudo" search={{ estrutura: concept.id }} className={css.cite}>
           Editar a ficha
@@ -222,10 +224,11 @@ function Attachments(props: {
   )
 }
 
-/** Acidentes do osso. Os que o modelo marca são botões e levam a câmera; os outros ficam só como nome. */
+/** Acidentes do osso. Cada um é um botão que mostra ou esconde o ponto; sem ponto no modelo, fica só o nome. */
 function Landmarks({ bone }: { bone: Concept }) {
-  const active = useLab((state) => state.landmark)
-  const setLandmark = useLab((state) => state.setLandmark)
+  const points = useLab((state) => state.points)
+  const togglePoint = useLab((state) => state.togglePoint)
+  const showPoints = useLab((state) => state.showPoints)
   const kept = useLabPrefs((state) => state.folds.acidentes ?? false)
   const setFold = useLabPrefs((state) => state.setFold)
   if (!bone.landmarks.length) {
@@ -242,14 +245,24 @@ function Landmarks({ bone }: { bone: Concept }) {
       open={kept}
       onToggle={(next) => setFold('acidentes', next)}
     >
+      {marked.length > 1 && (
+        <div className={css.pointTools}>
+          <Tool onClick={() => showPoints(marked.map((l) => l.id))} disabled={points.size === marked.length}>
+            Mostrar todos
+          </Tool>
+          <Tool onClick={() => showPoints([])} disabled={points.size === 0}>
+            Esconder todos
+          </Tool>
+        </div>
+      )}
       {marked.length > 0 && (
         <ul className={css.landmarks}>
           {marked.map((landmark) => (
             <li key={landmark.id}>
               <button
                 type="button"
-                aria-pressed={landmark.id === active}
-                onClick={() => setLandmark(landmark.id === active ? undefined : landmark.id)}
+                aria-pressed={points.has(landmark.id)}
+                onClick={() => togglePoint(landmark.id)}
               >
                 <span className={css.dot} aria-hidden="true" /> {landmark.name}
               </button>

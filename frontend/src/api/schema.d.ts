@@ -2103,7 +2103,7 @@ export interface components {
             /** Format: int32 */
             contentRevision: number;
             /** @enum {string} */
-            field: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO";
+            field: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO" | "SAI" | "MOVE" | "SENTE" | "LESAO" | "VEM" | "IRRIGA" | "ONDE" | "FUNCAO" | "UNE" | "LIMITA" | "ARTICULA" | "DRENA" | "MANDA" | "PRODUZ" | "ENVOLVE" | "LIMITES" | "EMBAIXO";
             id: string;
             itemId: string;
             publishedAt?: string | null;
@@ -2114,6 +2114,7 @@ export interface components {
             /** @enum {string} */
             state: "RASCUNHO" | "PUBLICADO" | "ARQUIVADO";
             structure: components["schemas"]["StructureName"];
+            systemId?: string | null;
             topicIds: string[];
         };
         CaseBody: {
@@ -2529,11 +2530,12 @@ export interface components {
             /** Format: int32 */
             cards: number;
             /** @enum {string} */
-            field: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO";
+            field: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO" | "SAI" | "MOVE" | "SENTE" | "LESAO" | "VEM" | "IRRIGA" | "ONDE" | "FUNCAO" | "UNE" | "LIMITA" | "ARTICULA" | "DRENA" | "MANDA" | "PRODUZ" | "ENVOLVE" | "LIMITES" | "EMBAIXO";
         };
         FilterOptions: {
             fields: components["schemas"]["FieldOption"][];
             regions: components["schemas"]["Option"][];
+            systems: components["schemas"]["Option"][];
             topics: components["schemas"]["Option"][];
         };
         GenerationReport: {
@@ -2571,11 +2573,15 @@ export interface components {
             archived: boolean;
             conceptId?: string | null;
             conceptName?: string | null;
+            fieldKeys: string[];
+            group?: string | null;
             id: string;
             /** @enum {string} */
             kind: "FICHA_ANATOMICA";
             open?: components["schemas"]["VersionView"] | null;
             published?: components["schemas"]["VersionView"] | null;
+            /** @enum {string} */
+            type: "MUSCULO" | "NERVO" | "CENTRAL" | "ARTERIA" | "VEIA" | "ORGAO" | "ARTICULACAO" | "OSSO" | "LINFONODO" | "GLANDULA" | "ENVOLTORIO" | "REGIAO";
         };
         LandmarkView: {
             at?: components["schemas"]["Point"] | null;
@@ -2928,15 +2934,25 @@ export interface components {
             taxonomyId?: string | null;
             title: string;
         };
-        PublishedView: {
+        PublishedEntry: {
             conceptId: string;
             fields: {
                 [key: string]: string;
             };
+        };
+        PublishedView: {
+            aiCheckedOn?: string | null;
+            conceptId: string;
+            fields: {
+                [key: string]: string;
+            };
+            group?: string | null;
             /** Format: int32 */
             number: number;
             publishedAt: string;
             references: components["schemas"]["Reference"][];
+            /** @enum {string} */
+            type: "MUSCULO" | "NERVO" | "CENTRAL" | "ARTERIA" | "VEIA" | "ORGAO" | "ARTICULACAO" | "OSSO" | "LINFONODO" | "GLANDULA" | "ENVOLTORIO" | "REGIAO";
         };
         QuestionAdminView: {
             archived: boolean;
@@ -2944,7 +2960,7 @@ export interface components {
             attempts: number;
             conceptId?: string | null;
             /** @enum {string|null} */
-            field?: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO" | null;
+            field?: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO" | "SAI" | "MOVE" | "SENTE" | "LESAO" | "VEM" | "IRRIGA" | "ONDE" | "FUNCAO" | "UNE" | "LIMITA" | "ARTICULA" | "DRENA" | "MANDA" | "PRODUZ" | "ENVOLVE" | "LIMITES" | "EMBAIXO" | null;
             id: string;
             open?: components["schemas"]["QuestionVersionView"] | null;
             /** @enum {string} */
@@ -3376,12 +3392,13 @@ export interface components {
             /** Format: int32 */
             contentRevision: number;
             /** @enum {string} */
-            field: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO";
+            field: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO" | "SAI" | "MOVE" | "SENTE" | "LESAO" | "VEM" | "IRRIGA" | "ONDE" | "FUNCAO" | "UNE" | "LIMITA" | "ARTICULA" | "DRENA" | "MANDA" | "PRODUZ" | "ENVOLVE" | "LIMITES" | "EMBAIXO";
             id: string;
             question: string;
             regionId?: string | null;
             sources: components["schemas"]["CardSource"][];
             structure: components["schemas"]["StructureName"];
+            systemId?: string | null;
             topicIds: string[];
         };
         StudyOverview: {
@@ -3479,6 +3496,7 @@ export interface components {
             verified: boolean;
         };
         VersionView: {
+            aiCheckedOn?: string | null;
             authorName?: string | null;
             fields: {
                 [key: string]: string;
@@ -5605,7 +5623,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "*/*": components["schemas"]["PublishedView"][];
+                    "*/*": components["schemas"]["PublishedEntry"][];
                 };
             };
         };
@@ -6401,7 +6419,8 @@ export interface operations {
             query?: {
                 regiao?: string;
                 tema?: string;
-                tipo?: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO";
+                tipo?: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO" | "SAI" | "MOVE" | "SENTE" | "LESAO" | "VEM" | "IRRIGA" | "ONDE" | "FUNCAO" | "UNE" | "LIMITA" | "ARTICULA" | "DRENA" | "MANDA" | "PRODUZ" | "ENVOLVE" | "LIMITES" | "EMBAIXO";
+                sistema?: string;
                 adiantar?: number;
             };
             header?: never;
@@ -6426,7 +6445,8 @@ export interface operations {
             query?: {
                 regiao?: string;
                 tema?: string;
-                tipo?: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO";
+                tipo?: "ORIGEM" | "INSERCAO" | "ACAO" | "INERVACAO" | "SAI" | "MOVE" | "SENTE" | "LESAO" | "VEM" | "IRRIGA" | "ONDE" | "FUNCAO" | "UNE" | "LIMITA" | "ARTICULA" | "DRENA" | "MANDA" | "PRODUZ" | "ENVOLVE" | "LIMITES" | "EMBAIXO";
+                sistema?: string;
             };
             header?: never;
             path?: never;

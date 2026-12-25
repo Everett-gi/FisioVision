@@ -1,0 +1,348 @@
+[
+  {
+    "id": "ar-caminho-do-ar",
+    "type": "ORDENACAO",
+    "stem": "Ordene o caminho do ar, da garganta ao fundo do pulmão.",
+    "choices": [
+      {
+        "text": "Laringe",
+        "correct": false
+      },
+      {
+        "text": "Traqueia",
+        "correct": false
+      },
+      {
+        "text": "Brônquio principal",
+        "correct": false
+      },
+      {
+        "text": "Brônquio lobar",
+        "correct": false
+      },
+      {
+        "text": "Brônquio segmentar",
+        "correct": false
+      },
+      {
+        "text": "Bronquíolo",
+        "correct": false
+      }
+    ],
+    "explanation": "Os bronquíolos levam o ar até perto dos alvéolos, onde há a troca de gases.",
+    "conceptId": "organs--trachea",
+    "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 22
+      },
+      {
+        "source": "medidas-da-traqueia",
+        "page": 1
+      },
+      {
+        "source": "fma",
+        "page": 7399
+      }
+    ]
+  },
+  {
+    "id": "ar-lado-do-aspirado",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Por que o que se aspira cai mais no pulmão direito?",
+    "choices": [
+      {
+        "text": "O brônquio principal direito é mais comprido",
+        "correct": false,
+        "explanation": "O esquerdo é que é mais de três vezes mais comprido."
+      },
+      {
+        "text": "O pulmão esquerdo não tem brônquio principal",
+        "correct": false,
+        "explanation": "Tem, e ele vai da traqueia ao pulmão esquerdo."
+      },
+      {
+        "text": "O brônquio principal direito é curto e menos inclinado",
+        "correct": true,
+        "explanation": "Ele segue quase na linha da traqueia."
+      }
+    ],
+    "explanation": "No adulto, o lugar onde mais se acha objeto é o brônquio intermediário.",
+    "conceptId": "organs--right-main-bronchus",
+    "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "medidas-da-traqueia",
+        "page": 1
+      },
+      {
+        "source": "objeto-aspirado",
+        "page": 1
+      },
+      {
+        "source": "objeto-aspirado",
+        "page": 4
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "ar-lobo-medio",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "Os dois pulmões têm lobo médio.",
+    "statementTrue": false,
+    "explanation": "Só o direito tem. O esquerdo tem lobo superior e lobo inferior.",
+    "conceptId": "organs--middle-lobe-of-right-lung",
+    "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "ar-asma",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Na asma, em que parte da via aérea o músculo fecha e o ar passa com dificuldade?",
+    "choices": [
+      {
+        "text": "Nos bronquíolos",
+        "correct": true,
+        "explanation": "Não têm cartilagem para mantê-los abertos."
+      },
+      {
+        "text": "Na traqueia",
+        "correct": false,
+        "explanation": "É larga e leva o ar até os brônquios."
+      },
+      {
+        "text": "Na pleura",
+        "correct": false,
+        "explanation": "São folhas em volta do pulmão. Não passa ar por ela."
+      }
+    ],
+    "explanation": "Os bronquíolos têm cerca de 1 mm.",
+    "conceptId": "atlas--bronquiolos",
+    "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "ar-guias-do-pescoco",
+    "type": "ASSOCIACAO",
+    "stem": "Ligue cada borda da laringe à vértebra do mesmo nível.",
+    "pairs": [
+      {
+        "left": "Borda de cima da cartilagem tireóidea",
+        "right": "C4"
+      },
+      {
+        "left": "Borda de baixo da cartilagem tireóidea",
+        "right": "C5"
+      },
+      {
+        "left": "Borda de baixo da cartilagem cricóidea",
+        "right": "C6"
+      }
+    ],
+    "explanation": "Servem de guia para contar as vértebras pela frente.",
+    "conceptId": "skeleton--thyroid-cartilage",
+    "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "cartilagem-tireoidea",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "ar-tampa-da-laringe",
+    "type": "RESPOSTA_CURTA",
+    "stem": "Que cartilagem desce quando se engole e fecha a entrada da laringe?",
+    "accepted": [
+      "Epiglote",
+      "Cartilagem epiglótica",
+      "A epiglote"
+    ],
+    "explanation": "Se ela não fecha bem, comida e líquido podem entrar na traqueia.",
+    "conceptId": "organs--epiglottis",
+    "taxonomyId": "cabeca-e-pescoco--vasos-e-outras-estruturas",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "ar-drenar-lobo-inferior",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Num estudo em UTI, que posição foi usada para drenar os lobos inferiores?",
+    "choices": [
+      {
+        "text": "Tronco a 30 graus e pessoa de lado",
+        "correct": false,
+        "explanation": "Foi usada para os lobos superiores."
+      },
+      {
+        "text": "Só de lado, sem inclinar",
+        "correct": false,
+        "explanation": "Foi usada para o lobo médio."
+      },
+      {
+        "text": "Cabeça 15 a 30 graus mais baixa",
+        "correct": true,
+        "explanation": "É a posição para a parte de baixo do pulmão."
+      }
+    ],
+    "explanation": "É o que o estudo usou. Não é regra para todo paciente.",
+    "conceptId": "organs--inferior-lobe-of-right-lung",
+    "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+    "difficulty": "DIFICIL",
+    "refs": [
+      {
+        "source": "drenagem-postural-na-uti",
+        "page": 3
+      },
+      {
+        "source": "limpeza-das-vias-aereas-na-crianca",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "ar-risco-da-cabeca-baixa",
+    "type": "ESCOLHA_MULTIPLA",
+    "stem": "O que a posição de cabeça baixa, usada para drenar o pulmão, pode piorar?",
+    "choices": [
+      {
+        "text": "O refluxo",
+        "correct": true,
+        "explanation": "É um dos riscos."
+      },
+      {
+        "text": "A pressão na cabeça",
+        "correct": true,
+        "explanation": "É outro risco."
+      },
+      {
+        "text": "O lobo médio do pulmão esquerdo",
+        "correct": false,
+        "explanation": "O pulmão esquerdo não tem lobo médio."
+      }
+    ],
+    "explanation": "Por isso ela não serve para todo mundo.",
+    "conceptId": "organs--inferior-lobe-of-left-lung",
+    "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "drenagem-postural-na-uti",
+        "page": 3
+      },
+      {
+        "source": "limpeza-das-vias-aereas-na-crianca",
+        "page": 4
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "ar-pleura",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Para que serve o líquido entre as duas folhas da pleura?",
+    "choices": [
+      {
+        "text": "Leva oxigênio para o sangue",
+        "correct": false,
+        "explanation": "A troca de gases é dentro do pulmão."
+      },
+      {
+        "text": "Diminui o atrito e faz o pulmão acompanhar a parede do tórax",
+        "correct": true,
+        "explanation": "Assim o pulmão abre junto com o tórax."
+      },
+      {
+        "text": "Fecha a laringe ao engolir",
+        "correct": false,
+        "explanation": "Isso é a epiglote."
+      }
+    ],
+    "explanation": "Uma folha forra o pulmão. A outra forra a parede do tórax e o diafragma.",
+    "conceptId": "organs--pleura",
+    "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "ar-emergencia",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Numa emergência, por onde o médico abre a via aérea no pescoço?",
+    "choices": [
+      {
+        "text": "Pela cartilagem tireóidea",
+        "correct": false,
+        "explanation": "As pregas vocais se prendem nela."
+      },
+      {
+        "text": "Pelo ligamento entre a cartilagem tireóidea e a cricóidea",
+        "correct": true,
+        "explanation": "É o ligamento cricotireóideo mediano."
+      },
+      {
+        "text": "Pela tireoide",
+        "correct": false,
+        "explanation": "É uma glândula, na frente do pescoço."
+      }
+    ],
+    "explanation": "Achar o ponto só com o dedo falha muito, mais ainda em mulheres.",
+    "conceptId": "joints--median-cricothyroid-ligament",
+    "taxonomyId": "cabeca-e-pescoco--musculos-e-estruturas-cervicais",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "membrana-cricotireoidea",
+        "page": 1
+      },
+      {
+        "source": "fma",
+        "page": 55237
+      },
+      {
+        "source": "gray-1910",
+        "page": 1168
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 17
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 22
+      }
+    ]
+  }
+]

@@ -1,0 +1,5693 @@
+[
+  {
+    "id": "sistema-nervos-sinal",
+    "title": "Que nervo falhou? Do sinal ao nervo",
+    "description": "Comece pelo que a pessoa sente ou não consegue fazer. Cada sinal aponta para um nervo.",
+    "nodes": [
+      {
+        "id": "raiz",
+        "label": "Sinal da pessoa",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "ombro",
+        "label": "Ombro e escápula",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "mao",
+        "label": "Braço e mão",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "coxa",
+        "label": "Quadril e coxa",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "pe",
+        "label": "Perna e pé",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "alada-dentro",
+        "label": "Escápula alada que vai para dentro",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "n-toracico",
+        "label": "Torácico longo",
+        "group": "NERVO",
+        "note": "Move o serrátil anterior. É a causa mais comum de escápula alada.",
+        "conceptId": "nerves--long-thoracic-nerve",
+        "refs": [
+          {
+            "source": "plexo-braquial-no-esporte",
+            "page": 8
+          },
+          {
+            "source": "compressao-de-nervos-do-braco",
+            "page": 2
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 49
+          }
+        ]
+      },
+      {
+        "id": "alada-fora",
+        "label": "Escápula alada que vai para fora",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "n-acessorio",
+        "label": "Acessório",
+        "group": "NERVO",
+        "note": "Move o trapézio. Pode ser lesado em cirurgia no pescoço.",
+        "conceptId": "nerves--accessory-nerve-xi",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-do-braco",
+            "page": 2
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 214
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 224
+          },
+          {
+            "source": "pares-cranianos",
+            "page": 10
+          },
+          {
+            "source": "plexo-braquial-no-esporte",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "id": "abrir-e-rodar",
+        "label": "Fraqueza para abrir e rodar para fora",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "n-supraescapular",
+        "label": "Supraescapular",
+        "group": "NERVO",
+        "note": "Move o supraespinal e o infraespinal. Só o infraespinal fraco: a compressão é mais baixa.",
+        "conceptId": "nerves--suprascapular-nerve",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-do-braco",
+            "page": 4
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 46
+          }
+        ]
+      },
+      {
+        "id": "deltoide-dormente",
+        "label": "Deltoide fraco e pele dormente",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "n-axilar",
+        "label": "Axilar",
+        "group": "NERVO",
+        "note": "Pode ser lesado na luxação anterior do ombro.",
+        "conceptId": "nerves--axillary-nerve",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-do-braco",
+            "page": 3,
+            "to": 4
+          }
+        ]
+      },
+      {
+        "id": "punho-caido",
+        "label": "Não estende o punho nem os dedos",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "n-radial",
+        "label": "Radial",
+        "group": "NERVO",
+        "note": "Pense nele depois de fratura do meio do úmero.",
+        "conceptId": "nerves--radial-nerve",
+        "refs": [
+          {
+            "source": "lesao-do-nervo-radial",
+            "page": 5
+          },
+          {
+            "source": "lesao-do-nervo-radial",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "id": "tres-dedos",
+        "label": "Formigamento no polegar, indicador e médio",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "n-mediano",
+        "label": "Mediano",
+        "group": "NERVO",
+        "note": "É o nervo do túnel do carpo.",
+        "conceptId": "nerves--median-nerve",
+        "refs": [
+          {
+            "source": "tunel-do-carpo",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 103
+          }
+        ]
+      },
+      {
+        "id": "dedo-minimo",
+        "label": "Formigamento no mínimo e no anelar",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "n-ulnar",
+        "label": "Ulnar",
+        "group": "NERVO",
+        "note": "Fica preso mais vezes no cotovelo. Cotovelo muito tempo dobrado piora.",
+        "conceptId": "nerves--ulnar-nerve",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-do-braco",
+            "page": 9
+          },
+          {
+            "source": "nervo-ulnar-no-cotovelo",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "pelve-cai",
+        "label": "Pelve cai ao andar",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "n-gluteo",
+        "label": "Glúteo superior",
+        "group": "NERVO",
+        "note": "Move os glúteos médio e mínimo. É a marcha de Trendelenburg.",
+        "conceptId": "nerves--superior-gluteal-nerve",
+        "refs": [
+          {
+            "source": "nervo-gluteo-superior",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 143
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 146
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 157
+          }
+        ]
+      },
+      {
+        "id": "coxa-queima",
+        "label": "Queimação do lado da coxa, sem fraqueza",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "n-cutaneo",
+        "label": "Cutâneo lateral da coxa",
+        "group": "NERVO",
+        "note": "É a meralgia parestésica. Cinto apertado e gravidez ajudam a causar.",
+        "conceptId": "nerves--lateral-femoral-cutaneous-nerve",
+        "refs": [
+          {
+            "source": "nervos-da-pele-dos-membros",
+            "page": 4
+          },
+          {
+            "source": "nervos-da-pele-dos-membros",
+            "page": 18
+          },
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 11
+          }
+        ]
+      },
+      {
+        "id": "virilha",
+        "label": "Dor na virilha com adutores fracos",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "n-obturatorio",
+        "label": "Obturatório",
+        "group": "NERVO",
+        "note": "Move os adutores e o grácil.",
+        "conceptId": "nerves--obturator-nerve",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 11
+          },
+          {
+            "source": "plexo-lombossacral",
+            "page": 4
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 144,
+            "to": 145
+          }
+        ]
+      },
+      {
+        "id": "sentar",
+        "label": "Dor entre as pernas, pior ao sentar",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "n-pudendo",
+        "label": "Pudendo",
+        "group": "NERVO",
+        "note": "Move os esfíncteres externos. Pode ficar preso no canal do pudendo.",
+        "conceptId": "nerves--pudendal-nerve",
+        "refs": [
+          {
+            "source": "sindrome-glutea-profunda",
+            "page": 3
+          },
+          {
+            "source": "sindrome-glutea-profunda",
+            "page": 5
+          },
+          {
+            "source": "nervo-pudendo",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "plexo-lombossacral",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "id": "pe-caido",
+        "label": "Pé caído",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "n-fibular",
+        "label": "Fibular comum",
+        "group": "NERVO",
+        "note": "É o nervo mais lesado da perna. Fica quase sem proteção no colo da fíbula.",
+        "conceptId": "nerves--common-fibular-nerve",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "id": "planta-queima",
+        "label": "Queimação na planta do pé",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "n-tibial",
+        "label": "Tibial",
+        "group": "NERVO",
+        "note": "Pode ficar preso no túnel do tarso, atrás do maléolo medial.",
+        "conceptId": "nerves--tibial-nerve",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "id": "entre-os-dedos",
+        "label": "Dor entre as cabeças dos metatarsos",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "n-morton",
+        "label": "Digital plantar comum",
+        "group": "NERVO",
+        "note": "É o neuroma de Morton, mais comum entre o terceiro e o quarto dedo.",
+        "conceptId": "nerves--common-plantar-digital-branches-of-medial-plantar-nerve",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 6
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "raiz",
+        "to": "ombro",
+        "label": "no ombro",
+        "refs": [
+          {
+            "source": "plexo-braquial-no-esporte",
+            "page": 8
+          },
+          {
+            "source": "compressao-de-nervos-do-braco",
+            "page": 2
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 49
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "mao",
+        "label": "no braço e na mão",
+        "refs": [
+          {
+            "source": "lesao-do-nervo-radial",
+            "page": 5
+          },
+          {
+            "source": "lesao-do-nervo-radial",
+            "page": 7
+          },
+          {
+            "source": "tunel-do-carpo",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "coxa",
+        "label": "no quadril e na coxa",
+        "refs": [
+          {
+            "source": "nervo-gluteo-superior",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 143
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 146
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "pe",
+        "label": "na perna e no pé",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 8
+          },
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 4
+          },
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 6
+          }
+        ]
+      },
+      {
+        "from": "ombro",
+        "to": "alada-dentro",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "plexo-braquial-no-esporte",
+            "page": 8
+          },
+          {
+            "source": "compressao-de-nervos-do-braco",
+            "page": 2
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 49
+          }
+        ]
+      },
+      {
+        "from": "alada-dentro",
+        "to": "n-toracico",
+        "label": "aponta para o nervo",
+        "refs": [
+          {
+            "source": "plexo-braquial-no-esporte",
+            "page": 8
+          },
+          {
+            "source": "compressao-de-nervos-do-braco",
+            "page": 2
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 49
+          }
+        ]
+      },
+      {
+        "from": "ombro",
+        "to": "alada-fora",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-do-braco",
+            "page": 2
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 214
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 224
+          }
+        ]
+      },
+      {
+        "from": "alada-fora",
+        "to": "n-acessorio",
+        "label": "aponta para o nervo",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-do-braco",
+            "page": 2
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 214
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 224
+          },
+          {
+            "source": "pares-cranianos",
+            "page": 10
+          },
+          {
+            "source": "plexo-braquial-no-esporte",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "from": "ombro",
+        "to": "abrir-e-rodar",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-do-braco",
+            "page": 4
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 46
+          }
+        ]
+      },
+      {
+        "from": "abrir-e-rodar",
+        "to": "n-supraescapular",
+        "label": "aponta para o nervo",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-do-braco",
+            "page": 4
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 46
+          }
+        ]
+      },
+      {
+        "from": "ombro",
+        "to": "deltoide-dormente",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-do-braco",
+            "page": 3,
+            "to": 4
+          }
+        ]
+      },
+      {
+        "from": "deltoide-dormente",
+        "to": "n-axilar",
+        "label": "aponta para o nervo",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-do-braco",
+            "page": 3,
+            "to": 4
+          }
+        ]
+      },
+      {
+        "from": "mao",
+        "to": "punho-caido",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "lesao-do-nervo-radial",
+            "page": 5
+          },
+          {
+            "source": "lesao-do-nervo-radial",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "from": "punho-caido",
+        "to": "n-radial",
+        "label": "aponta para o nervo",
+        "refs": [
+          {
+            "source": "lesao-do-nervo-radial",
+            "page": 5
+          },
+          {
+            "source": "lesao-do-nervo-radial",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "from": "mao",
+        "to": "tres-dedos",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "tunel-do-carpo",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 103
+          }
+        ]
+      },
+      {
+        "from": "tres-dedos",
+        "to": "n-mediano",
+        "label": "aponta para o nervo",
+        "refs": [
+          {
+            "source": "tunel-do-carpo",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 103
+          }
+        ]
+      },
+      {
+        "from": "mao",
+        "to": "dedo-minimo",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-do-braco",
+            "page": 9
+          },
+          {
+            "source": "nervo-ulnar-no-cotovelo",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "from": "dedo-minimo",
+        "to": "n-ulnar",
+        "label": "aponta para o nervo",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-do-braco",
+            "page": 9
+          },
+          {
+            "source": "nervo-ulnar-no-cotovelo",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "from": "coxa",
+        "to": "pelve-cai",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "nervo-gluteo-superior",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 143
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 146
+          }
+        ]
+      },
+      {
+        "from": "pelve-cai",
+        "to": "n-gluteo",
+        "label": "aponta para o nervo",
+        "refs": [
+          {
+            "source": "nervo-gluteo-superior",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 143
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 146
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 157
+          }
+        ]
+      },
+      {
+        "from": "coxa",
+        "to": "coxa-queima",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "nervos-da-pele-dos-membros",
+            "page": 4
+          },
+          {
+            "source": "nervos-da-pele-dos-membros",
+            "page": 18
+          },
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 11
+          }
+        ]
+      },
+      {
+        "from": "coxa-queima",
+        "to": "n-cutaneo",
+        "label": "aponta para o nervo",
+        "refs": [
+          {
+            "source": "nervos-da-pele-dos-membros",
+            "page": 4
+          },
+          {
+            "source": "nervos-da-pele-dos-membros",
+            "page": 18
+          },
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 11
+          }
+        ]
+      },
+      {
+        "from": "coxa",
+        "to": "virilha",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 11
+          },
+          {
+            "source": "plexo-lombossacral",
+            "page": 4
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 144,
+            "to": 145
+          }
+        ]
+      },
+      {
+        "from": "virilha",
+        "to": "n-obturatorio",
+        "label": "aponta para o nervo",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 11
+          },
+          {
+            "source": "plexo-lombossacral",
+            "page": 4
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 144,
+            "to": 145
+          }
+        ]
+      },
+      {
+        "from": "coxa",
+        "to": "sentar",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "sindrome-glutea-profunda",
+            "page": 3
+          },
+          {
+            "source": "sindrome-glutea-profunda",
+            "page": 5
+          },
+          {
+            "source": "nervo-pudendo",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      },
+      {
+        "from": "sentar",
+        "to": "n-pudendo",
+        "label": "aponta para o nervo",
+        "refs": [
+          {
+            "source": "sindrome-glutea-profunda",
+            "page": 3
+          },
+          {
+            "source": "sindrome-glutea-profunda",
+            "page": 5
+          },
+          {
+            "source": "nervo-pudendo",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "plexo-lombossacral",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "from": "pe",
+        "to": "pe-caido",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "from": "pe-caido",
+        "to": "n-fibular",
+        "label": "aponta para o nervo",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "from": "pe",
+        "to": "planta-queima",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "from": "planta-queima",
+        "to": "n-tibial",
+        "label": "aponta para o nervo",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "from": "pe",
+        "to": "entre-os-dedos",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 6
+          }
+        ]
+      },
+      {
+        "from": "entre-os-dedos",
+        "to": "n-morton",
+        "label": "aponta para o nervo",
+        "refs": [
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sistema-nervoso-central-lesao",
+    "title": "Onde foi a lesão? Do lugar ao sinal",
+    "description": "Cada parte do cérebro, do tronco e da medula com o sinal que a lesão dela costuma dar.",
+    "nodes": [
+      {
+        "id": "raiz",
+        "label": "Lesão do sistema nervoso central",
+        "group": "CONCEITO"
+      },
+      {
+        "id": "cortex",
+        "label": "Córtex",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "fundo",
+        "label": "Fundo do cérebro",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "tronco",
+        "label": "Tronco e cerebelo",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "medula",
+        "label": "Medula e raízes",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "pre-central",
+        "label": "Giro pré-central",
+        "group": "ESTRUTURA",
+        "note": "Fraqueza do lado oposto, com espasticidade e sinal de Babinski.",
+        "conceptId": "nerves--precentral-gyrus",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 13,
+            "to": 14
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          }
+        ]
+      },
+      {
+        "id": "pos-central",
+        "label": "Giro pós-central",
+        "group": "ESTRUTURA",
+        "note": "É a área que percebe toque, dor e posição do corpo.",
+        "conceptId": "nerves--postcentral-gyrus",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 13,
+            "to": 14
+          }
+        ]
+      },
+      {
+        "id": "paracentral",
+        "label": "Lóbulo paracentral",
+        "group": "ESTRUTURA",
+        "note": "Perna mais fraca do que o braço, do lado oposto.",
+        "conceptId": "nerves--paracentral-gyrus-and-sulcus",
+        "refs": [
+          {
+            "source": "avc-da-cerebral-anterior",
+            "page": 7
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 14
+          }
+        ]
+      },
+      {
+        "id": "parietal",
+        "label": "Giro supramarginal",
+        "group": "ESTRUTURA",
+        "note": "À direita, negligência do lado esquerdo. À esquerda, apraxia.",
+        "conceptId": "nerves--supramarginal-gyrus",
+        "refs": [
+          {
+            "source": "lobulo-parietal-inferior",
+            "page": 9
+          },
+          {
+            "source": "negligencia-apos-avc",
+            "page": 1
+          },
+          {
+            "source": "apraxia-no-dia-a-dia",
+            "page": 1
+          },
+          {
+            "source": "apraxia-no-dia-a-dia",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "id": "broca",
+        "label": "Área de Broca",
+        "group": "ESTRUTURA",
+        "note": "A fala sai pouca e quebrada.",
+        "conceptId": "nerves--opercular-part-of-inferior-frontal-gyrus",
+        "refs": [
+          {
+            "source": "giros-e-sulcos",
+            "page": 4
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 13
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          }
+        ]
+      },
+      {
+        "id": "wernicke",
+        "label": "Área de Wernicke",
+        "group": "ESTRUTURA",
+        "note": "A pessoa não entende bem o que ouve.",
+        "conceptId": "nerves--superior-temporal-gyrus-lateral-part",
+        "refs": [
+          {
+            "source": "giros-e-sulcos",
+            "page": 4
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          }
+        ]
+      },
+      {
+        "id": "talamo",
+        "label": "Tálamo",
+        "group": "ESTRUTURA",
+        "note": "Perda de toque e posição do lado oposto. Pode surgir dor meses depois.",
+        "conceptId": "nerves--thalamus",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 14
+          },
+          {
+            "source": "dor-central-apos-avc",
+            "page": 1,
+            "to": 3
+          },
+          {
+            "source": "sindrome-do-empurrador",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      },
+      {
+        "id": "putamen",
+        "label": "Putamen",
+        "group": "ESTRUTURA",
+        "note": "No Parkinson falta dopamina aqui. Exercício com ritmo melhora o andar.",
+        "conceptId": "nerves--putamen",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 13
+          },
+          {
+            "source": "ritmo-no-parkinson",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "hipocampo",
+        "label": "Hipocampo",
+        "group": "ESTRUTURA",
+        "note": "A pessoa não guarda fatos novos.",
+        "conceptId": "nerves--hippocampus",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          }
+        ]
+      },
+      {
+        "id": "bulbo",
+        "label": "Bulbo",
+        "group": "ESTRUTURA",
+        "note": "Aqui as fibras do movimento cruzam de lado.",
+        "conceptId": "nerves--medulla-oblongata",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 14
+          }
+        ]
+      },
+      {
+        "id": "vestibulares",
+        "label": "Núcleos vestibulares",
+        "group": "ESTRUTURA",
+        "note": "Equilíbrio e olhar firme. A reabilitação vestibular ajuda na adaptação.",
+        "conceptId": "nerves--vestibular-nuclei",
+        "refs": [
+          {
+            "source": "reabilitacao-vestibular",
+            "page": 1
+          },
+          {
+            "source": "reabilitacao-vestibular",
+            "page": 3
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 14
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          }
+        ]
+      },
+      {
+        "id": "ambiguo",
+        "label": "Núcleo ambíguo",
+        "group": "ESTRUTURA",
+        "note": "Comanda a deglutição e a voz.",
+        "conceptId": "nerves--nucleus-ambiguus",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 15
+          }
+        ]
+      },
+      {
+        "id": "cerebelo",
+        "label": "Hemisfério do cerebelo",
+        "group": "ESTRUTURA",
+        "note": "Ataxia: falta coordenação do braço e da perna.",
+        "conceptId": "nerves--anterior-quadrangular-lobule",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          },
+          {
+            "source": "ataxia-e-fisioterapia",
+            "page": 1
+          },
+          {
+            "source": "funcoes-do-cerebelo",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "floculo",
+        "label": "Flóculo e nódulo",
+        "group": "ESTRUTURA",
+        "note": "Falta equilíbrio em pé e na marcha.",
+        "conceptId": "nerves--flocculus",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          }
+        ]
+      },
+      {
+        "id": "corticospinal",
+        "label": "Trato corticospinal lateral",
+        "group": "ESTRUTURA",
+        "note": "Fraqueza do mesmo lado da lesão, com reflexos fortes.",
+        "conceptId": "nerves--lateral-corticospinal-tract",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 14
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          },
+          {
+            "source": "andar-apos-lesao-da-medula",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "id": "espinotalamico",
+        "label": "Trato espinotalâmico lateral",
+        "group": "ESTRUTURA",
+        "note": "Some a dor do lado oposto, abaixo da lesão.",
+        "conceptId": "nerves--lateral-spinothalamic-tract",
+        "refs": [
+          {
+            "source": "andar-apos-lesao-da-medula",
+            "page": 4
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 14
+          }
+        ]
+      },
+      {
+        "id": "corno-anterior",
+        "label": "Corno anterior",
+        "group": "ESTRUTURA",
+        "note": "Músculo mole e fraco: é o neurônio motor inferior.",
+        "conceptId": "nerves--anterior-horn-of-spinal-cord",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 13
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          }
+        ]
+      },
+      {
+        "id": "cauda-equina",
+        "label": "Cauda equina",
+        "group": "ESTRUTURA",
+        "note": "Dormência na região da sela e dificuldade para urinar são urgência.",
+        "conceptId": "nerves--cauda-equina",
+        "refs": [
+          {
+            "source": "cauda-equina",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "raiz",
+        "to": "cortex",
+        "label": "pode ser no",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 13,
+            "to": 14
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          },
+          {
+            "source": "avc-da-cerebral-anterior",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "fundo",
+        "label": "pode ser no",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 14
+          },
+          {
+            "source": "dor-central-apos-avc",
+            "page": 1,
+            "to": 3
+          },
+          {
+            "source": "sindrome-do-empurrador",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "tronco",
+        "label": "pode ser no",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 14
+          },
+          {
+            "source": "reabilitacao-vestibular",
+            "page": 1
+          },
+          {
+            "source": "reabilitacao-vestibular",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "medula",
+        "label": "pode ser na",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 14
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          },
+          {
+            "source": "andar-apos-lesao-da-medula",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "from": "cortex",
+        "to": "pre-central",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 13,
+            "to": 14
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          }
+        ]
+      },
+      {
+        "from": "cortex",
+        "to": "pos-central",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 13,
+            "to": 14
+          }
+        ]
+      },
+      {
+        "from": "cortex",
+        "to": "paracentral",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "avc-da-cerebral-anterior",
+            "page": 7
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 14
+          }
+        ]
+      },
+      {
+        "from": "cortex",
+        "to": "parietal",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "lobulo-parietal-inferior",
+            "page": 9
+          },
+          {
+            "source": "negligencia-apos-avc",
+            "page": 1
+          },
+          {
+            "source": "apraxia-no-dia-a-dia",
+            "page": 1
+          },
+          {
+            "source": "apraxia-no-dia-a-dia",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "from": "cortex",
+        "to": "broca",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "giros-e-sulcos",
+            "page": 4
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 13
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          }
+        ]
+      },
+      {
+        "from": "cortex",
+        "to": "wernicke",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "giros-e-sulcos",
+            "page": 4
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          }
+        ]
+      },
+      {
+        "from": "fundo",
+        "to": "talamo",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 14
+          },
+          {
+            "source": "dor-central-apos-avc",
+            "page": 1,
+            "to": 3
+          },
+          {
+            "source": "sindrome-do-empurrador",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      },
+      {
+        "from": "fundo",
+        "to": "putamen",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 13
+          },
+          {
+            "source": "ritmo-no-parkinson",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "fundo",
+        "to": "hipocampo",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          }
+        ]
+      },
+      {
+        "from": "tronco",
+        "to": "bulbo",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 14
+          }
+        ]
+      },
+      {
+        "from": "tronco",
+        "to": "vestibulares",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "reabilitacao-vestibular",
+            "page": 1
+          },
+          {
+            "source": "reabilitacao-vestibular",
+            "page": 3
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 14
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          }
+        ]
+      },
+      {
+        "from": "tronco",
+        "to": "ambiguo",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 15
+          }
+        ]
+      },
+      {
+        "from": "tronco",
+        "to": "cerebelo",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          },
+          {
+            "source": "ataxia-e-fisioterapia",
+            "page": 1
+          },
+          {
+            "source": "funcoes-do-cerebelo",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "tronco",
+        "to": "floculo",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          }
+        ]
+      },
+      {
+        "from": "medula",
+        "to": "corticospinal",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 14
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          },
+          {
+            "source": "andar-apos-lesao-da-medula",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "from": "medula",
+        "to": "espinotalamico",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "andar-apos-lesao-da-medula",
+            "page": 4
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 14
+          }
+        ]
+      },
+      {
+        "from": "medula",
+        "to": "corno-anterior",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 13
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 16
+          }
+        ]
+      },
+      {
+        "from": "medula",
+        "to": "cauda-equina",
+        "label": "inclui",
+        "refs": [
+          {
+            "source": "cauda-equina",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sistema-vasos-sinais",
+    "title": "Coração e vasos: para onde vão e o sinal de alerta",
+    "description": "Do coração até a mão e o pé, e a volta pelas veias. A nota traz o que serve para a fisioterapia.",
+    "nodes": [
+      {
+        "id": "raiz",
+        "label": "Coração",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "ve",
+        "label": "Ventrículo esquerdo",
+        "group": "ESTRUTURA",
+        "note": "Na insuficiência cardíaca, exercício com supervisão melhora a qualidade de vida.",
+        "conceptId": "vessels--left-ventricle",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 19
+          },
+          {
+            "source": "exercicio-na-insuficiencia-cardiaca",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "ad",
+        "label": "Átrio direito",
+        "group": "ESTRUTURA",
+        "note": "Recebe o sangue que volta e passa para o ventrículo direito.",
+        "conceptId": "vessels--right-atrium",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 19
+          }
+        ]
+      },
+      {
+        "id": "coronaria",
+        "label": "Coronária esquerda",
+        "group": "ESTRUTURA",
+        "note": "Depois do infarto, a reabilitação com exercício diminui as mortes por problema no coração.",
+        "conceptId": "vessels--left-coronary-artery",
+        "refs": [
+          {
+            "source": "reabilitacao-cardiaca",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 19
+          }
+        ]
+      },
+      {
+        "id": "carotida",
+        "label": "Carótida interna",
+        "group": "ESTRUTURA",
+        "note": "Dor nova no pescoço ou na cabeça pode ser um rasgo na parede dela.",
+        "conceptId": "vessels--internal-carotid-artery",
+        "refs": [
+          {
+            "source": "disseccao-da-carotida-interna",
+            "page": 1
+          },
+          {
+            "source": "disseccao-no-pescoco",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "id": "cerebral-media",
+        "label": "Cerebral média",
+        "group": "ESTRUTURA",
+        "note": "É a mais atingida no AVC.",
+        "conceptId": "vessels--arteria-cerebral-media",
+        "refs": [
+          {
+            "source": "territorios-das-arterias-do-cerebro",
+            "page": 2
+          },
+          {
+            "source": "avc-da-cerebral-anterior",
+            "page": 7
+          },
+          {
+            "source": "negligencia-apos-avc",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "subclavia",
+        "label": "Artéria subclávia",
+        "group": "ESTRUTURA",
+        "note": "Apertada na saída do tórax, o braço dói e fica pálido.",
+        "conceptId": "vessels--right-subclavian-artery",
+        "refs": [
+          {
+            "source": "desfiladeiro-toracico",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "id": "braquial",
+        "label": "Artéria braquial",
+        "group": "ESTRUTURA",
+        "note": "Na criança com fratura acima do cotovelo, mão pálida e sem pulso é falta de sangue.",
+        "conceptId": "vessels--brachial-artery",
+        "refs": [
+          {
+            "source": "fratura-do-cotovelo-na-crianca",
+            "page": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "id": "radial",
+        "label": "Artéria radial",
+        "group": "ESTRUTURA",
+        "note": "O pulso se sente no punho.",
+        "conceptId": "vessels--radial-artery",
+        "refs": [
+          {
+            "source": "desfiladeiro-toracico",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "aorta",
+        "label": "Aorta abdominal",
+        "group": "ESTRUTURA",
+        "note": "Dor nas costas com pulsação na barriga pode ser aneurisma.",
+        "conceptId": "vessels--abdominal-aorta",
+        "refs": [
+          {
+            "source": "aneurisma-da-aorta",
+            "page": 8
+          },
+          {
+            "source": "aneurisma-da-aorta",
+            "page": 11
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "id": "femoral",
+        "label": "Artéria femoral",
+        "group": "ESTRUTURA",
+        "note": "Dor ao andar pode ser artéria entupida. O programa de caminhada é seguro.",
+        "conceptId": "vessels--femoral-artery",
+        "refs": [
+          {
+            "source": "claudicacao-e-exercicio",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "id": "poplitea",
+        "label": "Artéria poplítea",
+        "group": "ESTRUTURA",
+        "note": "Apertada atrás do joelho, dá dor na panturrilha no esforço.",
+        "conceptId": "vessels--popliteal-artery",
+        "refs": [
+          {
+            "source": "aprisionamento-da-poplitea",
+            "page": 1
+          },
+          {
+            "source": "aprisionamento-da-poplitea",
+            "page": 3
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "id": "dorsal-do-pe",
+        "label": "Artéria dorsal do pé",
+        "group": "ESTRUTURA",
+        "note": "O pulso se sente no dorso do pé. Em algumas pessoas a artéria é fina ou desviada.",
+        "conceptId": "vessels--dorsalis-pedis-artery",
+        "refs": [
+          {
+            "source": "arteria-dorsal-do-pe",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "v-subclavia",
+        "label": "Veia subclávia",
+        "group": "ESTRUTURA",
+        "note": "Braço inchado, roxo e pesado depois de esforço pode ser trombose.",
+        "conceptId": "vessels--right-subclavian-vein",
+        "refs": [
+          {
+            "source": "desfiladeiro-toracico",
+            "page": 4
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "id": "v-femoral",
+        "label": "Veia femoral",
+        "group": "ESTRUTURA",
+        "note": "Com o remédio certo em uso, andar cedo não aumenta o risco de embolia.",
+        "conceptId": "vessels--femoral-vein",
+        "refs": [
+          {
+            "source": "trombose-e-andar",
+            "page": 2
+          },
+          {
+            "source": "trombose-e-andar",
+            "page": 12
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "id": "safena",
+        "label": "Veia safena magna",
+        "group": "ESTRUTURA",
+        "note": "Válvula que falha dá varizes. Exercício melhora a bomba da panturrilha.",
+        "conceptId": "vessels--great-saphenous-vein",
+        "refs": [
+          {
+            "source": "insuficiencia-venosa",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "raiz",
+        "to": "ve",
+        "label": "manda o sangue para o corpo pelo",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 19
+          },
+          {
+            "source": "exercicio-na-insuficiencia-cardiaca",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "ad",
+        "label": "recebe o sangue do corpo pelo",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 19
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "coronaria",
+        "label": "é irrigado pela",
+        "refs": [
+          {
+            "source": "reabilitacao-cardiaca",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 19
+          }
+        ]
+      },
+      {
+        "from": "ve",
+        "to": "carotida",
+        "label": "manda para a cabeça pela",
+        "refs": [
+          {
+            "source": "disseccao-da-carotida-interna",
+            "page": 1
+          },
+          {
+            "source": "disseccao-no-pescoco",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "from": "carotida",
+        "to": "cerebral-media",
+        "label": "leva até a",
+        "refs": [
+          {
+            "source": "territorios-das-arterias-do-cerebro",
+            "page": 2
+          },
+          {
+            "source": "avc-da-cerebral-anterior",
+            "page": 7
+          },
+          {
+            "source": "negligencia-apos-avc",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "ve",
+        "to": "subclavia",
+        "label": "manda para o braço pela",
+        "refs": [
+          {
+            "source": "desfiladeiro-toracico",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "from": "subclavia",
+        "to": "braquial",
+        "label": "continua até a",
+        "refs": [
+          {
+            "source": "fratura-do-cotovelo-na-crianca",
+            "page": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "from": "braquial",
+        "to": "radial",
+        "label": "divide-se e dá a",
+        "refs": [
+          {
+            "source": "desfiladeiro-toracico",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "from": "ve",
+        "to": "aorta",
+        "label": "manda para o abdome pela",
+        "refs": [
+          {
+            "source": "aneurisma-da-aorta",
+            "page": 8
+          },
+          {
+            "source": "aneurisma-da-aorta",
+            "page": 11
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "from": "aorta",
+        "to": "femoral",
+        "label": "continua até a",
+        "refs": [
+          {
+            "source": "claudicacao-e-exercicio",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "from": "femoral",
+        "to": "poplitea",
+        "label": "continua como",
+        "refs": [
+          {
+            "source": "aprisionamento-da-poplitea",
+            "page": 1
+          },
+          {
+            "source": "aprisionamento-da-poplitea",
+            "page": 3
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "from": "poplitea",
+        "to": "dorsal-do-pe",
+        "label": "leva até a",
+        "refs": [
+          {
+            "source": "arteria-dorsal-do-pe",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "ad",
+        "to": "v-subclavia",
+        "label": "recebe do braço pela",
+        "refs": [
+          {
+            "source": "desfiladeiro-toracico",
+            "page": 4
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "from": "ad",
+        "to": "v-femoral",
+        "label": "recebe da perna pela",
+        "refs": [
+          {
+            "source": "trombose-e-andar",
+            "page": 2
+          },
+          {
+            "source": "trombose-e-andar",
+            "page": 12
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "from": "v-femoral",
+        "to": "safena",
+        "label": "recebe da pele pela",
+        "refs": [
+          {
+            "source": "insuficiencia-venosa",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sistema-respiratorio-caminho",
+    "title": "O caminho do ar: da laringe ao alvéolo",
+    "description": "Cada parte da via aérea com o que ela faz e o que muda no cuidado.",
+    "taxonomyId": "tronco--respiracao-e-mecanica-ventilatoria",
+    "nodes": [
+      {
+        "id": "raiz",
+        "label": "Via aérea",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "laringe",
+        "label": "Laringe",
+        "group": "ESTRUTURA",
+        "note": "A borda de cima da cartilagem tireóidea fica perto de C4.",
+        "conceptId": "skeleton--thyroid-cartilage",
+        "refs": [
+          {
+            "source": "cartilagem-tireoidea",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 22
+          }
+        ]
+      },
+      {
+        "id": "epiglote",
+        "label": "Epiglote",
+        "group": "ESTRUTURA",
+        "note": "Se não fecha bem, comida e líquido podem entrar na traqueia.",
+        "conceptId": "organs--epiglottis",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 22
+          }
+        ]
+      },
+      {
+        "id": "cricoidea",
+        "label": "Cartilagem cricóidea",
+        "group": "ESTRUTURA",
+        "note": "A borda de baixo fica perto de C6.",
+        "conceptId": "skeleton--cricoid-cartilage",
+        "refs": [
+          {
+            "source": "cartilagem-tireoidea",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 22
+          }
+        ]
+      },
+      {
+        "id": "traqueia",
+        "label": "Traqueia",
+        "group": "ESTRUTURA",
+        "note": "Um corpo estranho na divisão dela provoca tosse forte.",
+        "conceptId": "organs--trachea",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 22
+          },
+          {
+            "source": "medidas-da-traqueia",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "b-direito",
+        "label": "Brônquio principal direito",
+        "group": "ESTRUTURA",
+        "note": "Curto e menos inclinado. O que se aspira cai mais para este lado.",
+        "conceptId": "organs--right-main-bronchus",
+        "refs": [
+          {
+            "source": "medidas-da-traqueia",
+            "page": 1
+          },
+          {
+            "source": "objeto-aspirado",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "id": "b-esquerdo",
+        "label": "Brônquio principal esquerdo",
+        "group": "ESTRUTURA",
+        "note": "É mais de três vezes mais comprido que o direito.",
+        "conceptId": "organs--left-main-bronchus",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 22
+          },
+          {
+            "source": "medidas-da-traqueia",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "lsd",
+        "label": "Lobo superior direito",
+        "group": "ESTRUTURA",
+        "note": "Um estudo em UTI usou o tronco a 30 graus e a pessoa de lado para drenar.",
+        "conceptId": "organs--superior-lobe-of-right-lung",
+        "refs": [
+          {
+            "source": "drenagem-postural-na-uti",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "id": "lm",
+        "label": "Lobo médio",
+        "group": "ESTRUTURA",
+        "note": "Só existe à direita. Para drenar, o estudo usou a posição de lado.",
+        "conceptId": "organs--middle-lobe-of-right-lung",
+        "refs": [
+          {
+            "source": "drenagem-postural-na-uti",
+            "page": 3
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 22
+          }
+        ]
+      },
+      {
+        "id": "lid",
+        "label": "Lobo inferior direito",
+        "group": "ESTRUTURA",
+        "note": "Para drenar, o estudo usou a cabeça mais baixa. Pode piorar o refluxo.",
+        "conceptId": "organs--inferior-lobe-of-right-lung",
+        "refs": [
+          {
+            "source": "drenagem-postural-na-uti",
+            "page": 3
+          },
+          {
+            "source": "limpeza-das-vias-aereas-na-crianca",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "id": "lse",
+        "label": "Lobo superior esquerdo",
+        "group": "ESTRUTURA",
+        "note": "Mesma posição do lobo superior direito.",
+        "conceptId": "organs--superior-lobe-of-left-lung",
+        "refs": [
+          {
+            "source": "drenagem-postural-na-uti",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "id": "lie",
+        "label": "Lobo inferior esquerdo",
+        "group": "ESTRUTURA",
+        "note": "Mesma posição do lobo inferior direito.",
+        "conceptId": "organs--inferior-lobe-of-left-lung",
+        "refs": [
+          {
+            "source": "drenagem-postural-na-uti",
+            "page": 3
+          },
+          {
+            "source": "limpeza-das-vias-aereas-na-crianca",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "id": "bronquiolos",
+        "label": "Bronquíolos",
+        "group": "ESTRUTURA",
+        "note": "Sem cartilagem. Na asma o músculo da parede fecha.",
+        "conceptId": "atlas--bronquiolos",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 22
+          }
+        ]
+      },
+      {
+        "id": "pleura",
+        "label": "Pleura",
+        "group": "ESTRUTURA",
+        "note": "O líquido diminui o atrito e faz o pulmão acompanhar o tórax.",
+        "conceptId": "organs--pleura",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 22
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "raiz",
+        "to": "laringe",
+        "label": "começa, no pescoço, na",
+        "refs": [
+          {
+            "source": "cartilagem-tireoidea",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 22
+          }
+        ]
+      },
+      {
+        "from": "laringe",
+        "to": "epiglote",
+        "label": "é fechada, ao engolir, pela",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 22
+          }
+        ]
+      },
+      {
+        "from": "laringe",
+        "to": "cricoidea",
+        "label": "tem embaixo a",
+        "refs": [
+          {
+            "source": "cartilagem-tireoidea",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 22
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "traqueia",
+        "label": "segue pela",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 22
+          },
+          {
+            "source": "medidas-da-traqueia",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "traqueia",
+        "to": "b-direito",
+        "label": "divide-se e dá o",
+        "refs": [
+          {
+            "source": "medidas-da-traqueia",
+            "page": 1
+          },
+          {
+            "source": "objeto-aspirado",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "from": "traqueia",
+        "to": "b-esquerdo",
+        "label": "divide-se e dá o",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 22
+          },
+          {
+            "source": "medidas-da-traqueia",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "b-direito",
+        "to": "lsd",
+        "label": "leva ao",
+        "refs": [
+          {
+            "source": "drenagem-postural-na-uti",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "from": "b-direito",
+        "to": "lm",
+        "label": "leva ao",
+        "refs": [
+          {
+            "source": "drenagem-postural-na-uti",
+            "page": 3
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 22
+          }
+        ]
+      },
+      {
+        "from": "b-direito",
+        "to": "lid",
+        "label": "leva também ao",
+        "refs": [
+          {
+            "source": "drenagem-postural-na-uti",
+            "page": 3
+          },
+          {
+            "source": "limpeza-das-vias-aereas-na-crianca",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "from": "b-esquerdo",
+        "to": "lse",
+        "label": "leva ao",
+        "refs": [
+          {
+            "source": "drenagem-postural-na-uti",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "from": "b-esquerdo",
+        "to": "lie",
+        "label": "leva ao",
+        "refs": [
+          {
+            "source": "drenagem-postural-na-uti",
+            "page": 3
+          },
+          {
+            "source": "limpeza-das-vias-aereas-na-crianca",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "bronquiolos",
+        "label": "termina nos",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 22
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "pleura",
+        "label": "abre com a ajuda da",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 22
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sistema-visceras-dor",
+    "title": "Barriga e costas: a víscera que parece músculo",
+    "description": "Caminho da comida e da urina, com o que cada órgão pode imitar ou pedir da fisioterapia.",
+    "taxonomyId": "tronco--abdome-e-parede-abdominal",
+    "nodes": [
+      {
+        "id": "raiz",
+        "label": "Órgãos do abdome e da pelve",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "digestorio",
+        "label": "Digestório",
+        "group": "CONCEITO"
+      },
+      {
+        "id": "urinario",
+        "label": "Urinário",
+        "group": "CONCEITO"
+      },
+      {
+        "id": "lingua",
+        "label": "Língua",
+        "group": "ESTRUTURA",
+        "note": "Fraca, aumenta o risco de engasgo. Dá para treinar.",
+        "conceptId": "organs--tongue",
+        "refs": [
+          {
+            "source": "forca-da-lingua",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "esofago",
+        "label": "Esôfago",
+        "group": "ESTRUTURA",
+        "note": "Leva a comida ao estômago com ondas de contração.",
+        "conceptId": "organs--oesophagus",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 23
+          }
+        ]
+      },
+      {
+        "id": "estomago",
+        "label": "Estômago",
+        "group": "ESTRUTURA",
+        "note": "No refluxo, respirar com o diafragma ajudou em estudos pequenos.",
+        "conceptId": "organs--stomach",
+        "refs": [
+          {
+            "source": "respiracao-e-refluxo",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 23
+          }
+        ]
+      },
+      {
+        "id": "duodeno",
+        "label": "Duodeno",
+        "group": "ESTRUTURA",
+        "note": "Recebe a bile e o suco do pâncreas.",
+        "conceptId": "organs--duodenum",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 23
+          }
+        ]
+      },
+      {
+        "id": "colo",
+        "label": "Colo transverso",
+        "group": "ESTRUTURA",
+        "note": "Na constipação, a massagem do abdome pode melhorar os sintomas.",
+        "conceptId": "organs--transverse-colon",
+        "refs": [
+          {
+            "source": "massagem-e-constipacao",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 23
+          }
+        ]
+      },
+      {
+        "id": "figado",
+        "label": "Fígado",
+        "group": "ESTRUTURA",
+        "note": "Alto do abdome, à direita. Produz a bile.",
+        "conceptId": "organs--liver",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 23
+          }
+        ]
+      },
+      {
+        "id": "baco",
+        "label": "Baço",
+        "group": "ESTRUTURA",
+        "note": "Depois de pancada, dor no ombro esquerdo pode ser baço rompido.",
+        "conceptId": "organs--spleen",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 15
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 21
+          }
+        ]
+      },
+      {
+        "id": "rim",
+        "label": "Rim",
+        "group": "ESTRUTURA",
+        "note": "Cólica no lado das costas pode ser pedra.",
+        "conceptId": "organs--kidney",
+        "refs": [
+          {
+            "source": "colica-renal",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 25
+          }
+        ]
+      },
+      {
+        "id": "ureter",
+        "label": "Ureter",
+        "group": "ESTRUTURA",
+        "note": "Pedra parada nele dói no lado das costas e na virilha.",
+        "conceptId": "organs--ureter",
+        "refs": [
+          {
+            "source": "colica-renal",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "bexiga",
+        "label": "Bexiga",
+        "group": "ESTRUTURA",
+        "note": "O treino do assoalho pélvico diminui a perda de urina na mulher.",
+        "conceptId": "organs--urinary-bladder",
+        "refs": [
+          {
+            "source": "assoalho-pelvico-e-incontinencia",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 25
+          }
+        ]
+      },
+      {
+        "id": "uretra",
+        "label": "Uretra",
+        "group": "ESTRUTURA",
+        "note": "O esfíncter de fora é voluntário. Por isso dá para treinar.",
+        "conceptId": "organs--urethra",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 25
+          },
+          {
+            "source": "assoalho-pelvico-e-incontinencia",
+            "page": 1
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "raiz",
+        "to": "digestorio",
+        "label": "digerem a comida os do",
+        "refs": [
+          {
+            "source": "forca-da-lingua",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 23
+          },
+          {
+            "source": "respiracao-e-refluxo",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "urinario",
+        "label": "fazem e guardam a urina os do",
+        "refs": [
+          {
+            "source": "colica-renal",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 25
+          },
+          {
+            "source": "assoalho-pelvico-e-incontinencia",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "digestorio",
+        "to": "lingua",
+        "label": "começa na",
+        "refs": [
+          {
+            "source": "forca-da-lingua",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "digestorio",
+        "to": "esofago",
+        "label": "segue pelo",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 23
+          }
+        ]
+      },
+      {
+        "from": "digestorio",
+        "to": "estomago",
+        "label": "guarda a comida no",
+        "refs": [
+          {
+            "source": "respiracao-e-refluxo",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 23
+          }
+        ]
+      },
+      {
+        "from": "digestorio",
+        "to": "duodeno",
+        "label": "recebe a bile no",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 23
+          }
+        ]
+      },
+      {
+        "from": "digestorio",
+        "to": "colo",
+        "label": "absorve água no",
+        "refs": [
+          {
+            "source": "massagem-e-constipacao",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 23
+          }
+        ]
+      },
+      {
+        "from": "digestorio",
+        "to": "figado",
+        "label": "tem à direita o",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 23
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "baco",
+        "label": "têm à esquerda o",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 15
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 21
+          }
+        ]
+      },
+      {
+        "from": "urinario",
+        "to": "rim",
+        "label": "começa no",
+        "refs": [
+          {
+            "source": "colica-renal",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 25
+          }
+        ]
+      },
+      {
+        "from": "urinario",
+        "to": "ureter",
+        "label": "segue pelo",
+        "refs": [
+          {
+            "source": "colica-renal",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "urinario",
+        "to": "bexiga",
+        "label": "guarda a urina na",
+        "refs": [
+          {
+            "source": "assoalho-pelvico-e-incontinencia",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 25
+          }
+        ]
+      },
+      {
+        "from": "urinario",
+        "to": "uretra",
+        "label": "termina na",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 25
+          },
+          {
+            "source": "assoalho-pelvico-e-incontinencia",
+            "page": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sistema-assoalho-pelvico",
+    "title": "Assoalho pélvico: quem segura, quem manda, o que falha",
+    "description": "Músculos, nervo e órgãos da pelve, com o que o treino pode mudar.",
+    "taxonomyId": "tronco--pelve",
+    "nodes": [
+      {
+        "id": "raiz",
+        "label": "Assoalho pélvico",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "pubococcigeo",
+        "label": "Pubococcígeo",
+        "group": "ESTRUTURA",
+        "note": "Segura as vísceras e controla a saída da urina e das fezes.",
+        "conceptId": "muscles--pubococcygeus-muscle",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 11
+          },
+          {
+            "source": "assoalho-pelvico-e-incontinencia",
+            "page": 1
+          },
+          {
+            "source": "prolapso-e-assoalho-pelvico",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "iliococcigeo",
+        "label": "Iliococcígeo",
+        "group": "ESTRUTURA",
+        "note": "Trabalha junto com o pubococcígeo.",
+        "conceptId": "muscles--iliococcygeus-muscle",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 11
+          },
+          {
+            "source": "assoalho-pelvico-e-incontinencia",
+            "page": 1
+          },
+          {
+            "source": "prolapso-e-assoalho-pelvico",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "coccigeo",
+        "label": "Coccígeo",
+        "group": "ESTRUTURA",
+        "note": "Puxa o cóccix para a frente.",
+        "conceptId": "muscles--coccygeus-muscle",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 11
+          }
+        ]
+      },
+      {
+        "id": "pudendo",
+        "label": "Nervo pudendo",
+        "group": "NERVO",
+        "note": "Move os esfíncteres externos. Preso, dói mais ao sentar.",
+        "conceptId": "nerves--pudendal-nerve",
+        "refs": [
+          {
+            "source": "sindrome-glutea-profunda",
+            "page": 3
+          },
+          {
+            "source": "sindrome-glutea-profunda",
+            "page": 5
+          },
+          {
+            "source": "nervo-pudendo",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "plexo-lombossacral",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "id": "bexiga",
+        "label": "Bexiga",
+        "group": "ESTRUTURA",
+        "note": "O treino diminui a perda de urina na mulher.",
+        "conceptId": "organs--urinary-bladder",
+        "refs": [
+          {
+            "source": "assoalho-pelvico-e-incontinencia",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "utero",
+        "label": "Útero",
+        "group": "ESTRUTURA",
+        "note": "No prolapso ele desce. O treino é o primeiro tratamento.",
+        "conceptId": "atlas--utero",
+        "refs": [
+          {
+            "source": "prolapso-e-assoalho-pelvico",
+            "page": 1
+          },
+          {
+            "source": "colica-menstrual-e-fisioterapia",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "prostata",
+        "label": "Próstata",
+        "group": "ESTRUTURA",
+        "note": "Treinar antes da cirurgia ajuda nos primeiros três meses.",
+        "conceptId": "organs--prostate",
+        "refs": [
+          {
+            "source": "assoalho-pelvico-e-prostata",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "vulva",
+        "label": "Vestíbulo da vagina",
+        "group": "ESTRUTURA",
+        "note": "A dor crônica na vulva pode envolver estes músculos.",
+        "conceptId": "atlas--vestibulo-da-vagina",
+        "refs": [
+          {
+            "source": "dor-na-vulva",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "uretra",
+        "label": "Uretra",
+        "group": "ESTRUTURA",
+        "note": "O esfíncter de fora é voluntário e depende do nervo pudendo.",
+        "conceptId": "organs--urethra",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 25
+          },
+          {
+            "source": "assoalho-pelvico-e-incontinencia",
+            "page": 1
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "raiz",
+        "to": "pubococcigeo",
+        "label": "é formado pelo",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 11
+          },
+          {
+            "source": "assoalho-pelvico-e-incontinencia",
+            "page": 1
+          },
+          {
+            "source": "prolapso-e-assoalho-pelvico",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "iliococcigeo",
+        "label": "é formado pelo",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 11
+          },
+          {
+            "source": "assoalho-pelvico-e-incontinencia",
+            "page": 1
+          },
+          {
+            "source": "prolapso-e-assoalho-pelvico",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "coccigeo",
+        "label": "é fechado atrás pelo",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 11
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "pudendo",
+        "label": "trabalha com o nervo",
+        "refs": [
+          {
+            "source": "sindrome-glutea-profunda",
+            "page": 3
+          },
+          {
+            "source": "sindrome-glutea-profunda",
+            "page": 5
+          },
+          {
+            "source": "nervo-pudendo",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "plexo-lombossacral",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "bexiga",
+        "label": "segura a",
+        "refs": [
+          {
+            "source": "assoalho-pelvico-e-incontinencia",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "utero",
+        "label": "segura o",
+        "refs": [
+          {
+            "source": "prolapso-e-assoalho-pelvico",
+            "page": 1
+          },
+          {
+            "source": "colica-menstrual-e-fisioterapia",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "prostata",
+        "label": "ajuda depois da cirurgia da",
+        "refs": [
+          {
+            "source": "assoalho-pelvico-e-prostata",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "vulva",
+        "label": "pode doer na",
+        "refs": [
+          {
+            "source": "dor-na-vulva",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "from": "bexiga",
+        "to": "uretra",
+        "label": "esvazia pela",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 25
+          },
+          {
+            "source": "assoalho-pelvico-e-incontinencia",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "pudendo",
+        "to": "uretra",
+        "label": "move o esfíncter externo da",
+        "tree": false,
+        "refs": [
+          {
+            "source": "plexo-lombossacral",
+            "page": 4
+          },
+          {
+            "source": "nervo-pudendo",
+            "page": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 25
+          },
+          {
+            "source": "assoalho-pelvico-e-incontinencia",
+            "page": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sistema-glandulas",
+    "title": "Glândulas: quem produz o quê",
+    "description": "As glândulas, o que cada uma solta e para que serve.",
+    "nodes": [
+      {
+        "id": "raiz",
+        "label": "Glândulas",
+        "group": "CONCEITO"
+      },
+      {
+        "id": "hipofise",
+        "label": "Hipófise, parte da frente",
+        "group": "ESTRUTURA",
+        "note": "Manda na tireoide, na suprarrenal, nos ovários e nos testículos.",
+        "conceptId": "organs--adenohypophysis",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          }
+        ]
+      },
+      {
+        "id": "tireoide",
+        "label": "Tireoide",
+        "group": "ESTRUTURA",
+        "note": "T3 e T4: controlam o gasto de energia.",
+        "conceptId": "organs--thyroid-gland",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          }
+        ]
+      },
+      {
+        "id": "suprarrenais",
+        "label": "Suprarrenais",
+        "group": "ESTRUTURA",
+        "note": "Cortisol e adrenalina: resposta ao estresse.",
+        "conceptId": "organs--suprarenal-gland",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          }
+        ]
+      },
+      {
+        "id": "ovarios",
+        "label": "Ovários",
+        "group": "ESTRUTURA",
+        "note": "Estrogênio e progesterona.",
+        "conceptId": "atlas--ovario",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 27
+          }
+        ]
+      },
+      {
+        "id": "testiculos",
+        "label": "Testículos",
+        "group": "ESTRUTURA",
+        "note": "Testosterona e espermatozoides.",
+        "conceptId": "organs--testis",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 27
+          }
+        ]
+      },
+      {
+        "id": "neuro",
+        "label": "Hipófise, parte de trás",
+        "group": "ESTRUTURA",
+        "note": "Solta ocitocina e o hormônio antidiurético.",
+        "conceptId": "organs--neurohypophysis",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          }
+        ]
+      },
+      {
+        "id": "paratireoides",
+        "label": "Paratireoides",
+        "group": "ESTRUTURA",
+        "note": "Paratormônio: sobe o cálcio no sangue. Em excesso, tira cálcio dos ossos.",
+        "conceptId": "organs--superior-parathyroid-gland",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          }
+        ]
+      },
+      {
+        "id": "pancreas",
+        "label": "Pâncreas",
+        "group": "ESTRUTURA",
+        "note": "Insulina e o suco que digere os alimentos.",
+        "conceptId": "organs--pancreas",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 23
+          }
+        ]
+      },
+      {
+        "id": "pineal",
+        "label": "Pineal",
+        "group": "ESTRUTURA",
+        "note": "Melatonina: regula o sono.",
+        "conceptId": "organs--pineal-gland",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          }
+        ]
+      },
+      {
+        "id": "timo",
+        "label": "Timo",
+        "group": "ESTRUTURA",
+        "note": "Amadurece os linfócitos T. Encolhe depois da puberdade.",
+        "conceptId": "organs--left-lobe-of-thymus",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 21
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "raiz",
+        "to": "hipofise",
+        "label": "são comandadas pela",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          }
+        ]
+      },
+      {
+        "from": "hipofise",
+        "to": "tireoide",
+        "label": "comanda a",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          }
+        ]
+      },
+      {
+        "from": "hipofise",
+        "to": "suprarrenais",
+        "label": "comanda as",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          }
+        ]
+      },
+      {
+        "from": "hipofise",
+        "to": "ovarios",
+        "label": "comanda os",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 27
+          }
+        ]
+      },
+      {
+        "from": "hipofise",
+        "to": "testiculos",
+        "label": "comanda os",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 27
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "neuro",
+        "label": "incluem a",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "paratireoides",
+        "label": "incluem as",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "pancreas",
+        "label": "incluem o",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 23
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "pineal",
+        "label": "incluem a",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "timo",
+        "label": "incluem o",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 17
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 21
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sistema-linfatico",
+    "title": "Para onde vai a linfa",
+    "description": "De cada parte do corpo até o sangue. Serve para achar de onde vem um linfonodo inchado.",
+    "nodes": [
+      {
+        "id": "raiz",
+        "label": "Linfa volta para o sangue",
+        "group": "CONCEITO"
+      },
+      {
+        "id": "ducto",
+        "label": "Ducto torácico",
+        "group": "ESTRUTURA",
+        "note": "Leva a linfa das pernas, do abdome e do lado esquerdo do corpo.",
+        "conceptId": "atlas--ducto-toracico",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 21
+          }
+        ]
+      },
+      {
+        "id": "virilha",
+        "label": "Virilha, grupo de baixo",
+        "group": "ESTRUTURA",
+        "note": "Recebe da pele da perna e do pé. No linfedema, a terapia descongestiva diminui o volume.",
+        "conceptId": "lymphoid--inferior-superficial-inguinal-nodes",
+        "refs": [
+          {
+            "source": "linfedema-da-perna",
+            "page": 1
+          },
+          {
+            "source": "fma",
+            "page": 236271
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 21
+          }
+        ]
+      },
+      {
+        "id": "joelho",
+        "label": "Atrás do joelho, no fundo",
+        "group": "ESTRUTURA",
+        "note": "Recebe do fundo da perna.",
+        "conceptId": "lymphoid--deep-popliteal-nodes",
+        "refs": [
+          {
+            "source": "fma",
+            "page": 44232
+          },
+          {
+            "source": "fma",
+            "page": 236273
+          }
+        ]
+      },
+      {
+        "id": "axila",
+        "label": "Axila, grupo do ápice",
+        "group": "ESTRUTURA",
+        "note": "Recebe da mama e dos outros grupos da axila.",
+        "conceptId": "lymphoid--apical-axillary-nodes",
+        "refs": [
+          {
+            "source": "fma",
+            "page": 73261
+          },
+          {
+            "source": "fma",
+            "page": 229144
+          },
+          {
+            "source": "linfedema-e-forca",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "lateral",
+        "label": "Grupo lateral",
+        "group": "ESTRUTURA",
+        "note": "Recebe a maior parte do braço.",
+        "conceptId": "lymphoid--lateral-axillary-nodes",
+        "refs": [
+          {
+            "source": "fma",
+            "page": 73254
+          }
+        ]
+      },
+      {
+        "id": "anterior",
+        "label": "Grupo anterior",
+        "group": "ESTRUTURA",
+        "note": "Recebe da mama e da parede do tórax.",
+        "conceptId": "lymphoid--anterior-axillary-nodes",
+        "refs": [
+          {
+            "source": "fma",
+            "page": 73251
+          }
+        ]
+      },
+      {
+        "id": "posterior",
+        "label": "Grupo posterior",
+        "group": "ESTRUTURA",
+        "note": "Recebe da escápula, das costas e da parte de baixo da nuca.",
+        "conceptId": "lymphoid--posterior-axillary-nodes",
+        "refs": [
+          {
+            "source": "fma",
+            "page": 73257
+          }
+        ]
+      },
+      {
+        "id": "jugulares",
+        "label": "Jugulares, na base do pescoço",
+        "group": "ESTRUTURA",
+        "note": "Mandam a linfa para as veias da base do pescoço.",
+        "conceptId": "lymphoid--anterior-inferior-jugular-nodes",
+        "refs": [
+          {
+            "source": "linfonodos-da-cabeca-e-do-pescoco",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "id": "jugulodigastrico",
+        "label": "Jugulodigástrico",
+        "group": "ESTRUTURA",
+        "note": "Recebe da tonsila palatina e da base da língua.",
+        "conceptId": "lymphoid--jugulodigastric-node",
+        "refs": [
+          {
+            "source": "fma",
+            "page": 223860
+          },
+          {
+            "source": "fma",
+            "page": 223872
+          },
+          {
+            "source": "linfonodos-da-cabeca-e-do-pescoco",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "id": "submandibulares",
+        "label": "Submandibulares",
+        "group": "ESTRUTURA",
+        "note": "Recebem dos dentes, da gengiva, da bochecha e da língua.",
+        "conceptId": "lymphoid--submandibular-nodes",
+        "refs": [
+          {
+            "source": "linfonodos-da-cabeca-e-do-pescoco",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "id": "submentuais",
+        "label": "Submentuais",
+        "group": "ESTRUTURA",
+        "note": "Recebem da ponta da língua, do lábio de baixo e do queixo.",
+        "conceptId": "lymphoid--submental-nodes",
+        "refs": [
+          {
+            "source": "linfonodos-da-cabeca-e-do-pescoco",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "id": "supraclaviculares",
+        "label": "Supraclaviculares",
+        "group": "ESTRUTURA",
+        "note": "Duro, fixo e com mais de 1 cm merece avaliação do médico.",
+        "conceptId": "lymphoid--supraclavicular-nodes",
+        "refs": [
+          {
+            "source": "linfonodo-aumentado",
+            "page": 5
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "raiz",
+        "to": "ducto",
+        "label": "pelo lado esquerdo, pelo",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 21
+          }
+        ]
+      },
+      {
+        "from": "ducto",
+        "to": "virilha",
+        "label": "recebe das pernas, pela",
+        "refs": [
+          {
+            "source": "linfedema-da-perna",
+            "page": 1
+          },
+          {
+            "source": "fma",
+            "page": 236271
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 21
+          }
+        ]
+      },
+      {
+        "from": "virilha",
+        "to": "joelho",
+        "label": "recebe do fundo da perna, pelo",
+        "refs": [
+          {
+            "source": "fma",
+            "page": 44232
+          },
+          {
+            "source": "fma",
+            "page": 236273
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "axila",
+        "label": "do braço e da mama, pela",
+        "refs": [
+          {
+            "source": "fma",
+            "page": 73261
+          },
+          {
+            "source": "fma",
+            "page": 229144
+          },
+          {
+            "source": "linfedema-e-forca",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "axila",
+        "to": "lateral",
+        "label": "recebe do braço pelo",
+        "refs": [
+          {
+            "source": "fma",
+            "page": 73254
+          }
+        ]
+      },
+      {
+        "from": "axila",
+        "to": "anterior",
+        "label": "recebe da frente do tórax pelo",
+        "refs": [
+          {
+            "source": "fma",
+            "page": 73251
+          }
+        ]
+      },
+      {
+        "from": "axila",
+        "to": "posterior",
+        "label": "recebe das costas pelo",
+        "refs": [
+          {
+            "source": "fma",
+            "page": 73257
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "jugulares",
+        "label": "da cabeça, pelos",
+        "refs": [
+          {
+            "source": "linfonodos-da-cabeca-e-do-pescoco",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "from": "jugulares",
+        "to": "jugulodigastrico",
+        "label": "recebem da garganta pelo",
+        "refs": [
+          {
+            "source": "fma",
+            "page": 223860
+          },
+          {
+            "source": "fma",
+            "page": 223872
+          },
+          {
+            "source": "linfonodos-da-cabeca-e-do-pescoco",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "from": "jugulares",
+        "to": "submandibulares",
+        "label": "recebem da boca pelos",
+        "refs": [
+          {
+            "source": "linfonodos-da-cabeca-e-do-pescoco",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "from": "jugulares",
+        "to": "submentuais",
+        "label": "recebem do queixo pelos",
+        "refs": [
+          {
+            "source": "linfonodos-da-cabeca-e-do-pescoco",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "supraclaviculares",
+        "label": "com sinal de alerta nos",
+        "refs": [
+          {
+            "source": "linfonodo-aumentado",
+            "page": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sistema-ligamentos",
+    "title": "Que ligamento segura o quê",
+    "description": "Cada articulação com o ligamento que mais importa no exame e o movimento que ele limita.",
+    "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+    "nodes": [
+      {
+        "id": "raiz",
+        "label": "Ligamentos",
+        "group": "CONCEITO"
+      },
+      {
+        "id": "ombro",
+        "label": "Ombro e clavícula",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "cotovelo",
+        "label": "Cotovelo e mão",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "quadril",
+        "label": "Quadril",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "joelho",
+        "label": "Joelho",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "tornozelo",
+        "label": "Tornozelo e pé",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "coluna",
+        "label": "Coluna",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "conoide",
+        "label": "Conoide",
+        "group": "ESTRUTURA",
+        "note": "Impede a clavícula de subir.",
+        "conceptId": "joints--conoid-ligament",
+        "refs": [
+          {
+            "source": "ligamentos-da-acromioclavicular",
+            "page": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "id": "coracoumeral",
+        "label": "Coracoumeral",
+        "group": "ESTRUTURA",
+        "note": "Limita a rotação externa com o braço junto do corpo.",
+        "conceptId": "joints--coracohumeral-ligament",
+        "refs": [
+          {
+            "source": "alongar-o-ligamento-coracoumeral",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "colateral-ulnar",
+        "label": "Colateral ulnar",
+        "group": "ESTRUTURA",
+        "note": "Segura o cotovelo que abre do lado de dentro.",
+        "conceptId": "joints--ulnar-collateral-ligament",
+        "refs": [
+          {
+            "source": "ligamentos-do-cotovelo",
+            "page": 1
+          },
+          {
+            "source": "ligamento-colateral-ulnar-do-cotovelo",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          }
+        ]
+      },
+      {
+        "id": "anular",
+        "label": "Anular do rádio",
+        "group": "ESTRUTURA",
+        "note": "Segura a cabeça do rádio e deixa o rádio girar.",
+        "conceptId": "joints--annular-ligament-of-radius",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          },
+          {
+            "source": "luxacao-da-cabeca-do-radio",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "escafolunar",
+        "label": "Escafolunar",
+        "group": "ESTRUTURA",
+        "note": "Teste negativo não descarta: ele só acha metade das lesões.",
+        "conceptId": "joints--scapholunate-interosseus-ligament",
+        "refs": [
+          {
+            "source": "teste-do-escafoide",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "iliofemoral",
+        "label": "Iliofemoral",
+        "group": "ESTRUTURA",
+        "note": "Limita a extensão e a rotação externa.",
+        "conceptId": "joints--ligamento-iliofemoral",
+        "refs": [
+          {
+            "source": "capsula-do-quadril",
+            "page": 4
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          }
+        ]
+      },
+      {
+        "id": "labio",
+        "label": "Lábio do acetábulo",
+        "group": "ESTRUTURA",
+        "note": "Deixa o encaixe mais fundo. Pode doer quando rasga.",
+        "conceptId": "joints--acetabular-labrum",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          },
+          {
+            "source": "nervos-do-labio-do-acetabulo",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "lca",
+        "label": "Cruzado anterior",
+        "group": "ESTRUTURA",
+        "note": "Impede a tíbia de ir para a frente. Rasga em troca rápida de direção.",
+        "conceptId": "joints--anterior-cruciate-ligament",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          },
+          {
+            "source": "reabilitacao-antes-do-cruzado",
+            "page": 1
+          },
+          {
+            "source": "ligamentos-do-joelho-e-enxertos",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "id": "lcp",
+        "label": "Cruzado posterior",
+        "group": "ESTRUTURA",
+        "note": "Impede a tíbia de ir para trás.",
+        "conceptId": "joints--posterior-cruciate-ligament",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          },
+          {
+            "source": "carga-no-cruzado-posterior",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "lcm",
+        "label": "Colateral tibial",
+        "group": "ESTRUTURA",
+        "note": "Segura o joelho que abre do lado de dentro.",
+        "conceptId": "joints--ligamento-colateral-tibial",
+        "refs": [
+          {
+            "source": "reabilitacao-do-colateral-tibial",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          }
+        ]
+      },
+      {
+        "id": "talofibular",
+        "label": "Talofibular anterior",
+        "group": "ESTRUTURA",
+        "note": "É o que mais rompe na entorse em inversão.",
+        "conceptId": "joints--anterior-talofibular-ligament",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          },
+          {
+            "source": "entorse-lateral-do-tornozelo",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "tibiofibular",
+        "label": "Tibiofibular anterior",
+        "group": "ESTRUTURA",
+        "note": "Rasga na entorse alta, com o pé preso no chão.",
+        "conceptId": "joints--anterior-tibiofibular-ligament",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          },
+          {
+            "source": "sindesmose-tibiofibular",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "mola",
+        "label": "Calcaneonavicular plantar",
+        "group": "ESTRUTURA",
+        "note": "Quando cede, o arco pode cair.",
+        "conceptId": "joints--plantar-calcaneonavivular-ligament",
+        "refs": [
+          {
+            "source": "navicular-e-quinto-metatarsal",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "id": "longitudinal-anterior",
+        "label": "Longitudinal anterior",
+        "group": "ESTRUTURA",
+        "note": "Limita a coluna que vai para trás. Pode rasgar no chicote.",
+        "conceptId": "joints--anterior-longitudinal-ligament",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "id": "amarelos",
+        "label": "Ligamentos amarelos",
+        "group": "ESTRUTURA",
+        "note": "Esticam quando a coluna dobra. Grossos, podem estreitar o canal.",
+        "conceptId": "joints--ligamenta-flava",
+        "refs": [
+          {
+            "source": "ligamento-amarelo",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 7
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "raiz",
+        "to": "ombro",
+        "label": "seguram",
+        "refs": [
+          {
+            "source": "ligamentos-da-acromioclavicular",
+            "page": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 8
+          },
+          {
+            "source": "alongar-o-ligamento-coracoumeral",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "cotovelo",
+        "label": "seguram",
+        "refs": [
+          {
+            "source": "ligamentos-do-cotovelo",
+            "page": 1
+          },
+          {
+            "source": "ligamento-colateral-ulnar-do-cotovelo",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "quadril",
+        "label": "seguram",
+        "refs": [
+          {
+            "source": "capsula-do-quadril",
+            "page": 4
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          },
+          {
+            "source": "nervos-do-labio-do-acetabulo",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "joelho",
+        "label": "seguram",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          },
+          {
+            "source": "reabilitacao-antes-do-cruzado",
+            "page": 1
+          },
+          {
+            "source": "ligamentos-do-joelho-e-enxertos",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "tornozelo",
+        "label": "seguram",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          },
+          {
+            "source": "entorse-lateral-do-tornozelo",
+            "page": 1
+          },
+          {
+            "source": "sindesmose-tibiofibular",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "coluna",
+        "label": "seguram",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 7
+          },
+          {
+            "source": "ligamento-amarelo",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      },
+      {
+        "from": "ombro",
+        "to": "conoide",
+        "label": "inclui o",
+        "refs": [
+          {
+            "source": "ligamentos-da-acromioclavicular",
+            "page": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "from": "ombro",
+        "to": "coracoumeral",
+        "label": "inclui o",
+        "refs": [
+          {
+            "source": "alongar-o-ligamento-coracoumeral",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "cotovelo",
+        "to": "colateral-ulnar",
+        "label": "inclui o",
+        "refs": [
+          {
+            "source": "ligamentos-do-cotovelo",
+            "page": 1
+          },
+          {
+            "source": "ligamento-colateral-ulnar-do-cotovelo",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          }
+        ]
+      },
+      {
+        "from": "cotovelo",
+        "to": "anular",
+        "label": "inclui o",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          },
+          {
+            "source": "luxacao-da-cabeca-do-radio",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "cotovelo",
+        "to": "escafolunar",
+        "label": "inclui o",
+        "refs": [
+          {
+            "source": "teste-do-escafoide",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "quadril",
+        "to": "iliofemoral",
+        "label": "inclui o",
+        "refs": [
+          {
+            "source": "capsula-do-quadril",
+            "page": 4
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          }
+        ]
+      },
+      {
+        "from": "quadril",
+        "to": "labio",
+        "label": "inclui o",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          },
+          {
+            "source": "nervos-do-labio-do-acetabulo",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "joelho",
+        "to": "lca",
+        "label": "inclui o",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          },
+          {
+            "source": "reabilitacao-antes-do-cruzado",
+            "page": 1
+          },
+          {
+            "source": "ligamentos-do-joelho-e-enxertos",
+            "page": 3
+          }
+        ]
+      },
+      {
+        "from": "joelho",
+        "to": "lcp",
+        "label": "inclui o",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          },
+          {
+            "source": "carga-no-cruzado-posterior",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "from": "joelho",
+        "to": "lcm",
+        "label": "inclui o",
+        "refs": [
+          {
+            "source": "reabilitacao-do-colateral-tibial",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          }
+        ]
+      },
+      {
+        "from": "tornozelo",
+        "to": "talofibular",
+        "label": "inclui o",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          },
+          {
+            "source": "entorse-lateral-do-tornozelo",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "tornozelo",
+        "to": "tibiofibular",
+        "label": "inclui o",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          },
+          {
+            "source": "sindesmose-tibiofibular",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "from": "tornozelo",
+        "to": "mola",
+        "label": "inclui o",
+        "refs": [
+          {
+            "source": "navicular-e-quinto-metatarsal",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "from": "coluna",
+        "to": "longitudinal-anterior",
+        "label": "inclui o",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "from": "coluna",
+        "to": "amarelos",
+        "label": "inclui os",
+        "refs": [
+          {
+            "source": "ligamento-amarelo",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sistema-ossos-fraturas",
+    "title": "Fraturas comuns: onde e como começa o cuidado",
+    "description": "Mão, tórax, coluna e pé: o osso que mais quebra e o primeiro cuidado.",
+    "nodes": [
+      {
+        "id": "raiz",
+        "label": "Fratura",
+        "group": "CONCEITO"
+      },
+      {
+        "id": "mao",
+        "label": "Mão",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "torax",
+        "label": "Tórax",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "coluna",
+        "label": "Coluna",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "pe",
+        "label": "Pé e pelve",
+        "group": "ESTRUTURA"
+      },
+      {
+        "id": "metacarpal-5",
+        "label": "Quinto metacarpal",
+        "group": "ESTRUTURA",
+        "note": "Quebra no soco. Sem desvio, prender ao dedo vizinho.",
+        "conceptId": "skeleton--5th-metacarpal-bone",
+        "refs": [
+          {
+            "source": "fratura-do-colo-do-quinto-metacarpal",
+            "page": 5
+          },
+          {
+            "source": "enfaixar-o-dedo-ao-vizinho",
+            "page": 6
+          },
+          {
+            "source": "enfaixar-o-dedo-ao-vizinho",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "id": "metacarpal-1",
+        "label": "Base do primeiro metacarpal",
+        "group": "ESTRUTURA",
+        "note": "É a de Bennett. Sai do lugar e muitas vezes pede cirurgia.",
+        "conceptId": "skeleton--1st-metacarpal-bone",
+        "refs": [
+          {
+            "source": "base-do-primeiro-metacarpal",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      },
+      {
+        "id": "falange-distal",
+        "label": "Falange distal",
+        "group": "ESTRUTURA",
+        "note": "É a que mais quebra na mão. Ponta caída: tala reta o tempo todo.",
+        "conceptId": "skeleton--distal-phalanx-of-2d-finger",
+        "refs": [
+          {
+            "source": "fratura-das-falanges",
+            "page": 1
+          },
+          {
+            "source": "dedo-em-martelo",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      },
+      {
+        "id": "escafoide",
+        "label": "Escafoide",
+        "group": "ESTRUTURA",
+        "note": "Dor na tabaqueira depois de queda. O primeiro raio X pode não mostrar.",
+        "conceptId": "regions--radial-foveola",
+        "refs": [
+          {
+            "source": "trauma-e-instabilidade-do-carpo",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "id": "costela",
+        "label": "Costelas",
+        "group": "ESTRUTURA",
+        "note": "Controle da dor, exercício respiratório e andar cedo.",
+        "conceptId": "skeleton--third-rib",
+        "refs": [
+          {
+            "source": "fratura-de-costelas",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "fratura-de-costelas",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "id": "l1",
+        "label": "L1",
+        "group": "ESTRUTURA",
+        "note": "É a que mais quebra na osteoporose.",
+        "conceptId": "skeleton--vertebra-l1",
+        "refs": [
+          {
+            "source": "fratura-da-vertebra-por-osteoporose",
+            "page": 3
+          },
+          {
+            "source": "reabilitacao-na-fratura-da-vertebra",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "t3",
+        "label": "Vértebras altas do tórax",
+        "group": "ESTRUTURA",
+        "note": "A frente cede e as costas ficam curvas: é a cifose.",
+        "conceptId": "skeleton--vertebra-t3",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "id": "dedo-do-pe",
+        "label": "Falange do dedo do pé",
+        "group": "ESTRUTURA",
+        "note": "Prender ao dedo vizinho e usar sola dura.",
+        "conceptId": "skeleton--proximal-phalanx-of-first-finger-of-foot",
+        "refs": [
+          {
+            "source": "fratura-do-dedo-do-pe",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "acetabulo",
+        "label": "Acetábulo da criança",
+        "group": "ESTRUTURA",
+        "note": "A lesão da cartilagem pode deixar o acetábulo raso.",
+        "conceptId": "joints--triradiate-cartilage",
+        "refs": [
+          {
+            "source": "cartilagem-trirradiada",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "raiz",
+        "to": "mao",
+        "label": "é comum em",
+        "refs": [
+          {
+            "source": "fratura-do-colo-do-quinto-metacarpal",
+            "page": 5
+          },
+          {
+            "source": "enfaixar-o-dedo-ao-vizinho",
+            "page": 6
+          },
+          {
+            "source": "enfaixar-o-dedo-ao-vizinho",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "torax",
+        "label": "é comum em",
+        "refs": [
+          {
+            "source": "fratura-de-costelas",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "fratura-de-costelas",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "coluna",
+        "label": "é comum em",
+        "refs": [
+          {
+            "source": "fratura-da-vertebra-por-osteoporose",
+            "page": 3
+          },
+          {
+            "source": "reabilitacao-na-fratura-da-vertebra",
+            "page": 1
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "pe",
+        "label": "é comum em",
+        "refs": [
+          {
+            "source": "fratura-do-dedo-do-pe",
+            "page": 2
+          },
+          {
+            "source": "cartilagem-trirradiada",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      },
+      {
+        "from": "mao",
+        "to": "metacarpal-5",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "fratura-do-colo-do-quinto-metacarpal",
+            "page": 5
+          },
+          {
+            "source": "enfaixar-o-dedo-ao-vizinho",
+            "page": 6
+          },
+          {
+            "source": "enfaixar-o-dedo-ao-vizinho",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "from": "mao",
+        "to": "metacarpal-1",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "base-do-primeiro-metacarpal",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      },
+      {
+        "from": "mao",
+        "to": "falange-distal",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "fratura-das-falanges",
+            "page": 1
+          },
+          {
+            "source": "dedo-em-martelo",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      },
+      {
+        "from": "mao",
+        "to": "escafoide",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "trauma-e-instabilidade-do-carpo",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "from": "torax",
+        "to": "costela",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "fratura-de-costelas",
+            "page": 1,
+            "to": 2
+          },
+          {
+            "source": "fratura-de-costelas",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "from": "coluna",
+        "to": "l1",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "fratura-da-vertebra-por-osteoporose",
+            "page": 3
+          },
+          {
+            "source": "reabilitacao-na-fratura-da-vertebra",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "coluna",
+        "to": "t3",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "from": "pe",
+        "to": "dedo-do-pe",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "fratura-do-dedo-do-pe",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "from": "pe",
+        "to": "acetabulo",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "cartilagem-trirradiada",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sistema-partes-moles-dor",
+    "title": "Dor em tendão, bolsa e fáscia: do lugar à causa",
+    "description": "Comece pelo lugar da dor. Cada lugar mostra a causa mais comum.",
+    "nodes": [
+      {
+        "id": "raiz",
+        "label": "Lugar da dor",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "ombro-abrir",
+        "label": "Ombro, ao abrir o braço",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "subacromial",
+        "label": "Bolsa subacromial",
+        "group": "ESTRUTURA",
+        "note": "Fica entre o manguito e o acrômio.",
+        "conceptId": "muscles--subacromial-bursa",
+        "refs": [
+          {
+            "source": "anatomia-do-ombro-na-imagem",
+            "page": 16
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          }
+        ]
+      },
+      {
+        "id": "polegar",
+        "label": "Punho, do lado do polegar",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "de-quervain",
+        "label": "Bainha do polegar",
+        "group": "ESTRUTURA",
+        "note": "De Quervain. Infiltração com tala do polegar aliviou mais.",
+        "conceptId": "muscles--tendon-sheath-abd-pollicis-longus-ext-pollicis-brevis",
+        "refs": [
+          {
+            "source": "tenossinovite-de-de-quervain",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "quadril-lado",
+        "label": "Lado do quadril",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "gluteo",
+        "label": "Tendão do glúteo",
+        "group": "ESTRUTURA",
+        "note": "Bolsa inchada aparece em só 20% dos casos.",
+        "conceptId": "muscles--trochanteric-bursa-of-gluteus-medius-muscle",
+        "refs": [
+          {
+            "source": "bolsas-do-quadril",
+            "page": 10,
+            "to": 11
+          }
+        ]
+      },
+      {
+        "id": "joelho-fora",
+        "label": "Lado de fora do joelho, ao correr",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "iliotibial",
+        "label": "Trato iliotibial",
+        "group": "ESTRUTURA",
+        "note": "Descanso, alongamento e mudar o treino resolvem a maioria.",
+        "conceptId": "muscles--iliotibial-tract",
+        "refs": [
+          {
+            "source": "sindrome-do-trato-iliotibial",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "joelho-frente",
+        "label": "Frente do joelho, em quem ajoelha",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "prepatelar",
+        "label": "Bolsa pré-patelar",
+        "group": "ESTRUTURA",
+        "note": "Joelheira ajuda a proteger.",
+        "conceptId": "muscles--subcutaneous-prepatellar-bursa",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          }
+        ]
+      },
+      {
+        "id": "joelho-atras",
+        "label": "Atrás do joelho, com inchaço",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "baker",
+        "label": "Cisto de Baker",
+        "group": "ESTRUTURA",
+        "note": "O líquido costuma vir de um problema dentro do joelho.",
+        "conceptId": "muscles--semimembranosus-bursa",
+        "refs": [
+          {
+            "source": "cisto-de-baker",
+            "page": 2
+          },
+          {
+            "source": "cisto-de-baker",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "id": "perna-dura",
+        "label": "Perna dura, com dor muito forte",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "compartimento",
+        "label": "Fáscia da perna",
+        "group": "ESTRUTURA",
+        "note": "A pressão sobe no compartimento. É urgência.",
+        "conceptId": "muscles--crural-fascia",
+        "refs": [
+          {
+            "source": "fascia-da-perna",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      },
+      {
+        "id": "calcanhar-embaixo",
+        "label": "Embaixo do calcanhar",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "fascite",
+        "label": "Aponeurose plantar",
+        "group": "ESTRUTURA",
+        "note": "Fascite plantar. Alongamento, palmilha e onda de choque ajudam.",
+        "conceptId": "muscles--plantar-aponeurosis",
+        "refs": [
+          {
+            "source": "fascite-plantar",
+            "page": 1
+          },
+          {
+            "source": "fascite-plantar",
+            "page": 9,
+            "to": 11
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 11
+          }
+        ]
+      },
+      {
+        "id": "calcanhar-atras",
+        "label": "Atrás do calcanhar",
+        "group": "AVALIACAO"
+      },
+      {
+        "id": "calcaneo",
+        "label": "Tendão calcâneo",
+        "group": "ESTRUTURA",
+        "note": "Comece pelo exercício excêntrico.",
+        "conceptId": "muscles--calcaneal-tendon",
+        "refs": [
+          {
+            "source": "tendinopatia-do-calcaneo",
+            "page": 1
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "raiz",
+        "to": "ombro-abrir",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "anatomia-do-ombro-na-imagem",
+            "page": 16
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          }
+        ]
+      },
+      {
+        "from": "ombro-abrir",
+        "to": "subacromial",
+        "label": "faz pensar em",
+        "refs": [
+          {
+            "source": "anatomia-do-ombro-na-imagem",
+            "page": 16
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "polegar",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "tenossinovite-de-de-quervain",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "polegar",
+        "to": "de-quervain",
+        "label": "faz pensar em",
+        "refs": [
+          {
+            "source": "tenossinovite-de-de-quervain",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "quadril-lado",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "bolsas-do-quadril",
+            "page": 10,
+            "to": 11
+          }
+        ]
+      },
+      {
+        "from": "quadril-lado",
+        "to": "gluteo",
+        "label": "faz pensar em",
+        "refs": [
+          {
+            "source": "bolsas-do-quadril",
+            "page": 10,
+            "to": 11
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "joelho-fora",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "sindrome-do-trato-iliotibial",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "joelho-fora",
+        "to": "iliotibial",
+        "label": "faz pensar em",
+        "refs": [
+          {
+            "source": "sindrome-do-trato-iliotibial",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "joelho-frente",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          }
+        ]
+      },
+      {
+        "from": "joelho-frente",
+        "to": "prepatelar",
+        "label": "faz pensar em",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 9
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "joelho-atras",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "cisto-de-baker",
+            "page": 2
+          },
+          {
+            "source": "cisto-de-baker",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "from": "joelho-atras",
+        "to": "baker",
+        "label": "faz pensar em",
+        "refs": [
+          {
+            "source": "cisto-de-baker",
+            "page": 2
+          },
+          {
+            "source": "cisto-de-baker",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "perna-dura",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "fascia-da-perna",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      },
+      {
+        "from": "perna-dura",
+        "to": "compartimento",
+        "label": "faz pensar em",
+        "refs": [
+          {
+            "source": "fascia-da-perna",
+            "page": 1,
+            "to": 2
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "calcanhar-embaixo",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "fascite-plantar",
+            "page": 1
+          },
+          {
+            "source": "fascite-plantar",
+            "page": 9,
+            "to": 11
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 11
+          }
+        ]
+      },
+      {
+        "from": "calcanhar-embaixo",
+        "to": "fascite",
+        "label": "faz pensar em",
+        "refs": [
+          {
+            "source": "fascite-plantar",
+            "page": 1
+          },
+          {
+            "source": "fascite-plantar",
+            "page": 9,
+            "to": 11
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 11
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "calcanhar-atras",
+        "label": "pode ser",
+        "refs": [
+          {
+            "source": "tendinopatia-do-calcaneo",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "calcanhar-atras",
+        "to": "calcaneo",
+        "label": "faz pensar em",
+        "refs": [
+          {
+            "source": "tendinopatia-do-calcaneo",
+            "page": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sistema-regioes-palpar",
+    "title": "Pontos-guia: o que se acha com os dedos",
+    "description": "Regiões do corpo com o ponto que orienta a palpação e o que há embaixo.",
+    "nodes": [
+      {
+        "id": "raiz",
+        "label": "Palpação",
+        "group": "TECNICA"
+      },
+      {
+        "id": "vertebral",
+        "label": "Região vertebral",
+        "group": "ESTRUTURA",
+        "note": "C7 na base do pescoço, T7 na ponta da escápula, L4 na crista ilíaca.",
+        "conceptId": "regions--vertebral-region",
+        "refs": [
+          {
+            "source": "hands-on-anatomy",
+            "page": 112,
+            "to": 113
+          }
+        ]
+      },
+      {
+        "id": "esternal",
+        "label": "Região pré-esternal",
+        "group": "ESTRUTURA",
+        "note": "O ângulo do esterno marca a segunda costela.",
+        "conceptId": "regions--presternal-region",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "id": "pescoco",
+        "label": "Região lateral do pescoço",
+        "group": "ESTRUTURA",
+        "note": "Entre o trapézio, o esternocleidomastóideo e a clavícula.",
+        "conceptId": "regions--lateral-region-of-neck",
+        "refs": [
+          {
+            "source": "hands-on-anatomy",
+            "page": 215
+          },
+          {
+            "source": "trigono-posterior-do-pescoco",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "id": "carotico",
+        "label": "Trígono carótico",
+        "group": "ESTRUTURA",
+        "note": "Aperte de leve.",
+        "conceptId": "regions--carotid-triangle",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "id": "temporal",
+        "label": "Região temporal",
+        "group": "ESTRUTURA",
+        "note": "O músculo temporal endurece embaixo dos dedos.",
+        "conceptId": "regions--temporal-region",
+        "refs": [
+          {
+            "source": "hands-on-anatomy",
+            "page": 216
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 11
+          }
+        ]
+      },
+      {
+        "id": "cubital",
+        "label": "Fossa cubital",
+        "group": "ESTRUTURA",
+        "note": "A artéria braquial e o nervo mediano ficam para dentro do tendão.",
+        "conceptId": "regions--cubital-fossa",
+        "refs": [
+          {
+            "source": "nervos-na-fossa-cubital",
+            "page": 3
+          },
+          {
+            "source": "nervos-na-fossa-cubital",
+            "page": 5
+          }
+        ]
+      },
+      {
+        "id": "tabaqueira",
+        "label": "Tabaqueira anatômica",
+        "group": "ESTRUTURA",
+        "note": "Dor aqui depois de queda faz pensar em fratura.",
+        "conceptId": "regions--radial-foveola",
+        "refs": [
+          {
+            "source": "trauma-e-instabilidade-do-carpo",
+            "page": 4
+          },
+          {
+            "source": "tabaqueira-anatomica",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "id": "femoral",
+        "label": "Trígono femoral",
+        "group": "ESTRUTURA",
+        "note": "Os guias são o tubérculo púbico e a espinha ilíaca da frente.",
+        "conceptId": "regions--femoral-triangle",
+        "refs": [
+          {
+            "source": "trigono-femoral",
+            "page": 2,
+            "to": 3
+          },
+          {
+            "source": "fma",
+            "page": 58780
+          }
+        ]
+      },
+      {
+        "id": "joelho",
+        "label": "Região anterior do joelho",
+        "group": "ESTRUTURA",
+        "note": "Da ponta da patela até a tuberosidade da tíbia.",
+        "conceptId": "regions--anterior-region-of-knee",
+        "refs": [
+          {
+            "source": "hands-on-anatomy",
+            "page": 175
+          }
+        ]
+      },
+      {
+        "id": "tarso",
+        "label": "Região retromaleolar medial",
+        "group": "ESTRUTURA",
+        "note": "Por ali passa o nervo tibial.",
+        "conceptId": "regions--medial-retromalleolar-region",
+        "refs": [
+          {
+            "source": "tunel-do-tarso",
+            "page": 1
+          },
+          {
+            "source": "ultrassom-do-tornozelo-e-do-pe",
+            "page": 16
+          },
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "id": "calcanhar",
+        "label": "Região calcânea",
+        "group": "ESTRUTURA",
+        "note": "Embaixo, fascite plantar. Atrás, tendão ou bolsa.",
+        "conceptId": "regions--heel-region",
+        "refs": [
+          {
+            "source": "fascite-plantar",
+            "page": 1
+          },
+          {
+            "source": "bolsa-do-calcaneo",
+            "page": 1
+          },
+          {
+            "source": "tendinopatia-do-calcaneo",
+            "page": 1
+          },
+          {
+            "source": "posicao-e-ferida-por-pressao",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "id": "borda",
+        "label": "Borda lateral do pé",
+        "group": "ESTRUTURA",
+        "note": "É fácil de palpar no meio da borda.",
+        "conceptId": "regions--lateral-border-of-foot",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 8
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 191
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "raiz",
+        "to": "vertebral",
+        "label": "conta as vértebras pela",
+        "refs": [
+          {
+            "source": "hands-on-anatomy",
+            "page": 112,
+            "to": 113
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "esternal",
+        "label": "conta as costelas pela",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 7
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "pescoco",
+        "label": "acha os escalenos na",
+        "refs": [
+          {
+            "source": "hands-on-anatomy",
+            "page": 215
+          },
+          {
+            "source": "trigono-posterior-do-pescoco",
+            "page": 1
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "carotico",
+        "label": "sente o pulso da carótida no",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 20
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "temporal",
+        "label": "sente a mordida na",
+        "refs": [
+          {
+            "source": "hands-on-anatomy",
+            "page": 216
+          },
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 11
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "cubital",
+        "label": "acha o tendão do bíceps na",
+        "refs": [
+          {
+            "source": "nervos-na-fossa-cubital",
+            "page": 3
+          },
+          {
+            "source": "nervos-na-fossa-cubital",
+            "page": 5
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "tabaqueira",
+        "label": "acha o escafoide na",
+        "refs": [
+          {
+            "source": "trauma-e-instabilidade-do-carpo",
+            "page": 4
+          },
+          {
+            "source": "tabaqueira-anatomica",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "femoral",
+        "label": "sente o pulso da femoral no",
+        "refs": [
+          {
+            "source": "trigono-femoral",
+            "page": 2,
+            "to": 3
+          },
+          {
+            "source": "fma",
+            "page": 58780
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "joelho",
+        "label": "acha o tendão patelar na",
+        "refs": [
+          {
+            "source": "hands-on-anatomy",
+            "page": 175
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "tarso",
+        "label": "acha o túnel do tarso na",
+        "refs": [
+          {
+            "source": "tunel-do-tarso",
+            "page": 1
+          },
+          {
+            "source": "ultrassom-do-tornozelo-e-do-pe",
+            "page": 16
+          },
+          {
+            "source": "compressao-de-nervos-da-perna",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "calcanhar",
+        "label": "separa as dores do calcanhar na",
+        "refs": [
+          {
+            "source": "fascite-plantar",
+            "page": 1
+          },
+          {
+            "source": "bolsa-do-calcaneo",
+            "page": 1
+          },
+          {
+            "source": "tendinopatia-do-calcaneo",
+            "page": 1
+          },
+          {
+            "source": "posicao-e-ferida-por-pressao",
+            "page": 4
+          }
+        ]
+      },
+      {
+        "from": "raiz",
+        "to": "borda",
+        "label": "acha a base do quinto metatarso na",
+        "refs": [
+          {
+            "source": "openstax-anatomia-2e",
+            "page": 8
+          },
+          {
+            "source": "hands-on-anatomy",
+            "page": 191
+          }
+        ]
+      }
+    ]
+  }
+]

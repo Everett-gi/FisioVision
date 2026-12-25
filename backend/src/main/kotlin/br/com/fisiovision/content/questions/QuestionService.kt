@@ -13,8 +13,8 @@ import br.com.fisiovision.content.QuestionFilter
 import br.com.fisiovision.content.QuestionRef
 import br.com.fisiovision.content.QuestionType
 import br.com.fisiovision.content.QuizPlan
-import br.com.fisiovision.content.editorial.ContentKind
 import br.com.fisiovision.content.editorial.EditorialStore
+import br.com.fisiovision.content.editorial.FichaType
 import br.com.fisiovision.content.editorial.VersionState
 import br.com.fisiovision.platform.persistence.schema.tables.records.QuestionVersionRecord
 import br.com.fisiovision.platform.persistence.schema.tables.references.ATTEMPT_QUESTION
@@ -261,7 +261,7 @@ class QuestionService(
         val existing = generatedKeys()
         var created = 0
         var skipped = 0
-        for (field in CardField.entries) {
+        for (field in CardField.QUIZZED) {
             for (target in fichas.of(field)) {
                 if (target.conceptId to field.key in existing) continue
                 if (createFrom(fichas, field, target, actorId)) created++ else skipped++
@@ -277,9 +277,15 @@ class QuestionService(
      * esta ficha, prepara versão nova com o texto atual. A publicada fica no ar até o dono conferir.
      */
     fun fichaPublished(itemId: String, actorId: String) {
+        val muscle = db.fetchExists(
+            CONTENT_ITEM,
+            CONTENT_ITEM.ID.eq(itemId),
+            CONTENT_ITEM.FICHA_TYPE.eq(FichaType.MUSCULO.name),
+        )
+        if (!muscle) return
         val fichas = Fichas()
         val existing = generatedKeys()
-        for (field in CardField.entries) {
+        for (field in CardField.QUIZZED) {
             val target = fichas.of(field).firstOrNull { it.itemId == itemId } ?: continue
             if (target.conceptId to field.key !in existing) createFrom(fichas, field, target, actorId)
         }
@@ -390,7 +396,7 @@ class QuestionService(
             val cv = CONTENT_VERSION
             val rows = db.select(CONTENT_ITEM.ID, CONTENT_ITEM.CONCEPT_ID, cv.NUMBER, cv.PAYLOAD).from(CONTENT_ITEM)
                 .join(cv).on(cv.ITEM_ID.eq(CONTENT_ITEM.ID), cv.STATE.eq(VersionState.PUBLICADO.name))
-                .where(CONTENT_ITEM.KIND.eq(ContentKind.FICHA_ANATOMICA.name), CONTENT_ITEM.ARCHIVED_AT.isNull)
+                .where(CONTENT_ITEM.FICHA_TYPE.eq(FichaType.MUSCULO.name), CONTENT_ITEM.ARCHIVED_AT.isNull)
                 .fetch()
             val refs = db.select(
                 CONTENT_REFERENCE.ITEM_ID,
@@ -411,7 +417,7 @@ class QuestionService(
                     )
                 }
             concepts = Concepts(db, rows.mapNotNull { it[CONTENT_ITEM.CONCEPT_ID] })
-            byField = CardField.entries.associate { field ->
+            byField = CardField.QUIZZED.associate { field ->
                 field.key to rows.mapNotNull { row ->
                     val itemId = row[CONTENT_ITEM.ID]!!
                     val conceptId = row[CONTENT_ITEM.CONCEPT_ID] ?: return@mapNotNull null

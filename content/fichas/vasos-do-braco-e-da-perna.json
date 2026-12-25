@@ -1,0 +1,4220 @@
+[
+ {
+  "conceptId": "vessels--brachiocephalic-trunk",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Arco da aorta. É o primeiro ramo dele.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Só existe do lado direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Carótida comum direita e subclávia direita.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3932
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lado direito da cabeça e do pescoço e braço direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--axillary-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Continuação da artéria subclávia.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22654
+     }
+    ]
+   },
+   "passa": {
+    "text": "Atravessa a axila e vira artéria braquial.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Toracoacromial, torácica lateral, subescapular e circunflexas do úmero.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22654
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Ombro, axila e lado do tórax.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22654
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--brachial-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Na criança com fratura acima do cotovelo, mão pálida, fria e sem pulso mostra falta de sangue.",
+    "refs": [
+     {
+      "source": "fratura-do-cotovelo-na-crianca",
+      "page": 2
+     }
+    ]
+   },
+   "vem": {
+    "text": "Continuação da artéria axilar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce pelo braço e se divide na frente do cotovelo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arteria-radial",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Profunda do braço, colaterais ulnares, radial e ulnar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22689
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Bíceps, braquial, coracobraquial e tríceps.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22689
+     },
+     {
+      "source": "fma",
+      "page": 22695
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--deep-brachial-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria braquial.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22695
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Colateral média e colateral radial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22695
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Parte de trás do braço, com o tríceps.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "gray-1910",
+      "page": 645
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--middle-collateral-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria profunda do braço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 23119
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--radial-collateral-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria profunda do braço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 23120
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-ulnar-collateral-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria braquial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22706
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce em direção ao lado de dentro do cotovelo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "gray-1910",
+      "page": 645
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Região do cotovelo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-ulnar-collateral-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria braquial, pouco acima do cotovelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22710
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "gray-1910",
+      "page": 645
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Região do cotovelo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--radial-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "O pulso se sente aqui, no punho. Na suspeita de aperto na saída do tórax, veja se ele enfraquece com o movimento do braço.",
+    "refs": [
+     {
+      "source": "desfiladeiro-toracico",
+      "page": 2
+     }
+    ]
+   },
+   "vem": {
+    "text": "Artéria braquial, na frente do cotovelo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22730
+     },
+     {
+      "source": "arteria-radial",
+      "page": 1
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce ao lado do rádio até o punho e termina no arco palmar profundo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arco-palmar-profundo",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 22730
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Arco palmar profundo, principal do polegar e radial do indicador.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22730
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lado do polegar no antebraço e na mão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22730
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--ulnar-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria braquial, na frente do cotovelo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22796
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce ao lado da ulna até o punho e forma o arco palmar superficial.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arco-palmar-superficial",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Recorrente ulnar, interóssea comum e ramos do carpo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22796
+     },
+     {
+      "source": "fma",
+      "page": 22806
+     },
+     {
+      "source": "fma",
+      "page": 77140
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lado do dedo mínimo no antebraço e na mão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--ulnar-recurrent-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria ulnar, abaixo do cotovelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77140
+     },
+     {
+      "source": "gray-1910",
+      "page": 652
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Região do cotovelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77140
+     },
+     {
+      "source": "gray-1910",
+      "page": 652
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--common-interosseous-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria ulnar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22806
+     },
+     {
+      "source": "arteria-interossea-posterior",
+      "page": 2
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Interóssea anterior e interóssea posterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22806
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-interosseous-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria interóssea comum.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22811
+     },
+     {
+      "source": "arteria-interossea-posterior",
+      "page": 2
+     }
+    ]
+   },
+   "passa": {
+    "text": "Atravessa a membrana entre os ossos e sai abaixo do supinador, atrás do antebraço.",
+    "refs": [
+     {
+      "source": "arteria-interossea-posterior",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Parte de trás do antebraço.",
+    "refs": [
+     {
+      "source": "arteria-interossea-posterior",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--recurrent-interosseous-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Ramo da artéria interóssea posterior ou da interóssea comum.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77144
+     },
+     {
+      "source": "gray-1910",
+      "page": 653
+     },
+     {
+      "source": "arteria-interossea-posterior",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--dorsal-carpal-branch-of-ulnar-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria ulnar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22820
+     }
+    ]
+   },
+   "passa": {
+    "text": "Vai para o dorso do punho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22820
+     },
+     {
+      "source": "gray-1910",
+      "page": 653
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--palmar-carpal-branch-of-radial-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria radial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22750
+     }
+    ]
+   },
+   "passa": {
+    "text": "Cruza a frente do punho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22750
+     },
+     {
+      "source": "gray-1910",
+      "page": 649
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--dorsal-carpal-anastomosis",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Ramos do carpo das artérias radial e ulnar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22730
+     },
+     {
+      "source": "fma",
+      "page": 22820
+     },
+     {
+      "source": "gray-1910",
+      "page": 649
+     }
+    ]
+   },
+   "passa": {
+    "text": "Dorso do punho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22820
+     },
+     {
+      "source": "gray-1910",
+      "page": 649
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superficial-palmar-arch",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "O teste de Allen mostra se as duas artérias enchem a mão. O arco pode ser incompleto desde sempre, sem ser doença.",
+    "refs": [
+     {
+      "source": "teste-de-allen",
+      "page": 1
+     }
+    ]
+   },
+   "vem": {
+    "text": "Artéria ulnar, com ajuda da radial.",
+    "refs": [
+     {
+      "source": "arco-palmar-superficial",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Palma da mão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arco-palmar-superficial",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Artérias digitais palmares comuns.",
+    "refs": [
+     {
+      "source": "arco-palmar-superficial",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Palma e dedos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arco-palmar-superficial",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--deep-palmar-arch",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria radial, que se une ao ramo palmar profundo da ulnar.",
+    "refs": [
+     {
+      "source": "arco-palmar-profundo",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 22838
+     }
+    ]
+   },
+   "passa": {
+    "text": "Fundo da palma.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arco-palmar-profundo",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Artérias metacarpais palmares.",
+    "refs": [
+     {
+      "source": "arco-palmar-profundo",
+      "page": 3
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Interósseos e fundo da mão.",
+    "refs": [
+     {
+      "source": "arco-palmar-profundo",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--common-palmar-digital-arteries",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Arco palmar superficial.",
+    "refs": [
+     {
+      "source": "arco-palmar-superficial",
+      "page": 1
+     }
+    ]
+   },
+   "passa": {
+    "text": "Vão até a base dos dedos, onde cada uma se divide em duas.",
+    "refs": [
+     {
+      "source": "arco-palmar-superficial",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Artérias digitais palmares próprias.",
+    "refs": [
+     {
+      "source": "arco-palmar-superficial",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Dedos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arco-palmar-superficial",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--proper-palmar-digital-arteries",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artérias digitais palmares comuns.",
+    "refs": [
+     {
+      "source": "arco-palmar-superficial",
+      "page": 1
+     }
+    ]
+   },
+   "passa": {
+    "text": "Uma de cada lado do dedo.",
+    "refs": [
+     {
+      "source": "arco-palmar-superficial",
+      "page": 1
+     },
+     {
+      "source": "gray-1910",
+      "page": 654
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Dedos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arco-palmar-superficial",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--palmar-metacarpal-arteries",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Arco palmar profundo.",
+    "refs": [
+     {
+      "source": "arco-palmar-profundo",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 650
+     }
+    ]
+   },
+   "passa": {
+    "text": "Entre os ossos do metacarpo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 70802
+     },
+     {
+      "source": "gray-1910",
+      "page": 650
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Interósseos.",
+    "refs": [
+     {
+      "source": "arco-palmar-profundo",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 650
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--dorsal-metacarpal-arteries",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Rede do dorso do punho. A primeira vem da artéria radial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22730
+     },
+     {
+      "source": "gray-1910",
+      "page": 649
+     }
+    ]
+   },
+   "passa": {
+    "text": "Dorso da mão.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 70800
+     },
+     {
+      "source": "gray-1910",
+      "page": 649
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Interósseos.",
+    "refs": [
+     {
+      "source": "arco-palmar-profundo",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--dorsal-digital-arteries-of-hand",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Ramos do dorso da mão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "gray-1910",
+      "page": 649
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Dorso dos dedos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "gray-1910",
+      "page": 649
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-circumflex-humeral-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria axilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22680
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Ramos para a cabeça do úmero e para a articulação do ombro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22680
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Cabeça do úmero e ombro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22680
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-circumflex-humeral-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Passa com o nervo axilar pelo espaço quadrangular e pode ser apertada em quem repete o braço acima da cabeça. Em jogador de vôlei, ela pode dilatar e soltar coágulos para os dedos.",
+    "refs": [
+     {
+      "source": "espaco-quadrangular",
+      "page": 1
+     },
+     {
+      "source": "ombro-no-volei",
+      "page": 2
+     }
+    ]
+   },
+   "vem": {
+    "text": "Artéria axilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22684
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "ombro-no-volei",
+      "page": 1
+     }
+    ]
+   },
+   "passa": {
+    "text": "Espaço quadrangular, entre os redondos, a cabeça longa do tríceps e o úmero.",
+    "refs": [
+     {
+      "source": "espaco-quadrangular",
+      "page": 1
+     },
+     {
+      "source": "gray-1910",
+      "page": 641
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Deltoide, redondos e tríceps.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22684
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--subscapular-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria axilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22677
+     },
+     {
+      "source": "gray-1910",
+      "page": 641
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Circunflexa da escápula e toracodorsal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22677
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--circumflex-scapular-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria subescapular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 23179
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Infraescapular e ramos para o deltoide e o tríceps.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 23179
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--suprascapular-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Tronco tireocervical.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10663
+     },
+     {
+      "source": "arteria-supraescapular",
+      "page": 1
+     },
+     {
+      "source": "tronco-tireocervical",
+      "page": 1
+     }
+    ]
+   },
+   "passa": {
+    "text": "Atrás da clavícula, até a incisura da escápula. Fica perto do nervo supraescapular.",
+    "refs": [
+     {
+      "source": "arteria-supraescapular",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Supraespinal e articulação do ombro.",
+    "refs": [
+     {
+      "source": "arteria-supraescapular",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 10663
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--deep-branch-of-transverse-cervical-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cervical transversa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 79658
+     }
+    ]
+   },
+   "passa": {
+    "text": "É também chamada de artéria dorsal da escápula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 79658
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Romboides, latíssimo do dorso e trapézio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 79658
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superficial-branch-of-transverse-cervical-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cervical transversa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10665
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Um ramo que sobe e um que desce.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10665
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-subclavian-vein",
+  "type": "VEIA",
+  "fields": {
+   "pratica": {
+    "text": "Com o braço inchado, roxo e pesado depois de muito esforço, pense em trombose.",
+    "refs": [
+     {
+      "source": "desfiladeiro-toracico",
+      "page": 4
+     }
+    ]
+   },
+   "passa": {
+    "text": "Continua a veia axilar, entra no tórax e termina na veia braquiocefálica.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4763
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Axilar e jugular externa esquerdas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4763
+     }
+    ]
+   },
+   "drena": {
+    "text": "Braço e ombro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-brachiocephalic-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Nasce do encontro das veias jugular interna e subclávia esquerdas. As duas braquiocefálicas formam a cava superior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4761
+     },
+     {
+      "source": "fma",
+      "page": 4720
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Vertebral e torácica interna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4761
+     }
+    ]
+   },
+   "drena": {
+    "text": "Cabeça, pescoço, braço e alto do tórax daquele lado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-subclavian-vein",
+  "type": "VEIA",
+  "fields": {
+   "pratica": {
+    "text": "Com o braço inchado, roxo e pesado depois de muito esforço, pense em trombose.",
+    "refs": [
+     {
+      "source": "desfiladeiro-toracico",
+      "page": 4
+     }
+    ]
+   },
+   "passa": {
+    "text": "Continua a veia axilar, entra no tórax e termina na veia braquiocefálica.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4755
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Axilar e jugular externa direitas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4755
+     }
+    ]
+   },
+   "drena": {
+    "text": "Braço e ombro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-brachiocephalic-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Nasce do encontro das veias jugular interna e subclávia direitas. As duas braquiocefálicas formam a cava superior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4751
+     },
+     {
+      "source": "fma",
+      "page": 4720
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Vertebral e torácica interna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4751
+     }
+    ]
+   },
+   "drena": {
+    "text": "Cabeça, pescoço, braço e alto do tórax daquele lado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--internal-jugular-vein",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Desce ao lado da artéria carótida comum e termina na veia braquiocefálica.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 4724
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Seio sigmóideo, facial e lingual.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 4724
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "drena": {
+    "text": "Cérebro, rosto e pescoço.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-jugular-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Frente do pescoço. Termina na veia subclávia.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13318
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--suprascapular-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia jugular externa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14319
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--axillary-vein",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Ao lado da artéria axilar, na axila. Vira veia subclávia ao entrar no tórax.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 13329
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Basílica, braquiais, cefálica, subescapular e torácica lateral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13329
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "veia-axilar",
+      "page": 1
+     }
+    ]
+   },
+   "drena": {
+    "text": "Braço, ombro e lado do tórax.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13329
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--brachial-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Sobem fundo no braço e terminam na veia axilar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22934
+     },
+     {
+      "source": "veia-axilar",
+      "page": 1
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Radiais, ulnares e profunda do braço.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22934
+     }
+    ]
+   },
+   "drena": {
+    "text": "Antebraço e braço.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--basilic-vein",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Lado de dentro do braço, sob a pele. Termina na veia axilar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22908
+     },
+     {
+      "source": "veia-axilar",
+      "page": 1
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Intermédia do cotovelo e intermédia do antebraço.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22908
+     }
+    ]
+   },
+   "drena": {
+    "text": "Pele da mão e do antebraço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22908
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--cephalic-vein",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Começa no dorso da mão, passa pela tabaqueira anatômica, sobe do lado do polegar e termina na veia axilar.",
+    "refs": [
+     {
+      "source": "veia-cefalica",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 13324
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Veias do dorso da mão.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13324
+     },
+     {
+      "source": "veia-cefalica",
+      "page": 1
+     }
+    ]
+   },
+   "drena": {
+    "text": "Mão e pele do braço.",
+    "refs": [
+     {
+      "source": "veia-cefalica",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--median-cubital-vein",
+  "type": "VEIA",
+  "fields": {
+   "pratica": {
+    "text": "É a veia mais usada para tirar sangue.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Cruza a frente do cotovelo e liga a cefálica à basílica.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22963
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--median-antebrachial-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Sobe pela frente do antebraço e termina na veia basílica.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22967
+     }
+    ]
+   },
+   "drena": {
+    "text": "Palma da mão.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22967
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--radial-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Junto do rádio. Terminam nas veias braquiais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22947
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Arco venoso palmar profundo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22947
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "drena": {
+    "text": "Mão e antebraço, do lado do polegar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22947
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--ulnar-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Junto da ulna. Terminam nas veias braquiais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22950
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Arcos venosos palmares e veias interósseas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22950
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "drena": {
+    "text": "Mão e antebraço, do lado do dedo mínimo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22950
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--deep-venous-palmar-arch",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Fundo da palma. Termina nas veias radiais e ulnares.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22911
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "drena": {
+    "text": "Mão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superficial-venous-palmar-arch",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Palma da mão. Termina nas veias ulnares e na intermédia do antebraço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22914
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Veias dos dedos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "drena": {
+    "text": "Mão e dedos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--palmar-digital-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Palma dos dedos. Terminam nos arcos venosos da palma.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 70895
+     }
+    ]
+   },
+   "drena": {
+    "text": "Dedos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--dorsal-digital-veins-of-hand",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Dorso dos dedos. Terminam nas veias do dorso da mão.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22954
+     },
+     {
+      "source": "fma",
+      "page": 23032
+     }
+    ]
+   },
+   "drena": {
+    "text": "Dedos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 22954
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--dorsal-venous-network-of-hand",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Rede sob a pele do dorso da mão. Dela saem as veias cefálica e basílica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 67977
+     },
+     {
+      "source": "fma",
+      "page": 13324
+     },
+     {
+      "source": "fma",
+      "page": 22908
+     }
+    ]
+   },
+   "drena": {
+    "text": "Dorso da mão e dos dedos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 22954
+     },
+     {
+      "source": "veia-cefalica",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-circumflex-humeral-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia axilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77499
+     },
+     {
+      "source": "veia-axilar",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-circumflex-humeral-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia axilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71216
+     },
+     {
+      "source": "veia-axilar",
+      "page": 3
+     }
+    ]
+   },
+   "drena": {
+    "text": "Deltoide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71216
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--circumflex-scapular-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Vai para a veia subescapular ou direto para a axilar.",
+    "refs": [
+     {
+      "source": "veia-axilar",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 77498
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--thoracodorsal-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Vai para a veia subescapular ou direto para a axilar.",
+    "refs": [
+     {
+      "source": "veia-axilar",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 71213
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--femoral-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Com artéria entupida na perna, a pessoa sente dor ao andar (claudicação). O programa de caminhada, mesmo feito em casa, é seguro.",
+    "refs": [
+     {
+      "source": "claudicacao-e-exercicio",
+      "page": 1
+     }
+    ]
+   },
+   "vem": {
+    "text": "Continuação da ilíaca externa.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 70248
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce pela coxa e vira poplítea atrás do joelho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Profunda da coxa e ramos para o sartório, o vasto medial e os adutores.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 70248
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Coxa e, pela poplítea, joelho, perna e pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 70248
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--deep-femoral-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria femoral. É o maior ramo dela.",
+    "refs": [
+     {
+      "source": "arteria-profunda-da-coxa",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 20741
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Circunflexas femorais medial e lateral e perfurantes.",
+    "refs": [
+     {
+      "source": "arteria-profunda-da-coxa",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 20741
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Músculos da coxa, quadril e fêmur.",
+    "refs": [
+     {
+      "source": "arteria-profunda-da-coxa",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--medial-circumflex-femoral-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Leva sangue à cabeça do fêmur. Lesão dela na cirurgia do quadril ameaça a cabeça do osso.",
+    "refs": [
+     {
+      "source": "circunflexa-femoral-medial",
+      "page": 1
+     }
+    ]
+   },
+   "vem": {
+    "text": "Artéria profunda da coxa, na maioria das pessoas.",
+    "refs": [
+     {
+      "source": "circunflexa-femoral-medial",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 20799
+     },
+     {
+      "source": "arteria-profunda-da-coxa",
+      "page": 2
+     }
+    ]
+   },
+   "passa": {
+    "text": "Passa perto do obturador externo, e fura a cápsula do quadril.",
+    "refs": [
+     {
+      "source": "circunflexa-femoral-medial",
+      "page": 2
+     },
+     {
+      "source": "circunflexa-femoral-medial",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Cabeça do fêmur.",
+    "refs": [
+     {
+      "source": "circunflexa-femoral-medial",
+      "page": 1
+     },
+     {
+      "source": "circunflexa-femoral-medial",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lateral-circumflex-femoral-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria profunda da coxa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20798
+     },
+     {
+      "source": "circunflexa-femoral-lateral",
+      "page": 1
+     },
+     {
+      "source": "arteria-profunda-da-coxa",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Ascendente, transverso e descendente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20798
+     },
+     {
+      "source": "circunflexa-femoral-lateral",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Frente e lado da coxa.",
+    "refs": [
+     {
+      "source": "circunflexa-femoral-lateral",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--descending-branch-of-lateral-circumflex-femoral-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria circunflexa femoral lateral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 20805
+     },
+     {
+      "source": "circunflexa-femoral-lateral",
+      "page": 1
+     },
+     {
+      "source": "arteria-profunda-da-coxa",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Frente e lado da coxa, com a pele.",
+    "refs": [
+     {
+      "source": "arteria-profunda-da-coxa",
+      "page": 2
+     },
+     {
+      "source": "circunflexa-femoral-lateral",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--perforating-femoral-arteries",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria profunda da coxa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 69461
+     },
+     {
+      "source": "fma",
+      "page": 20741
+     },
+     {
+      "source": "gray-1910",
+      "page": 693
+     }
+    ]
+   },
+   "passa": {
+    "text": "Atravessam os adutores e chegam à parte de trás da coxa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 69461
+     },
+     {
+      "source": "gray-1910",
+      "page": 693
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Adutores, glúteo máximo e bíceps femoral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 69461
+     },
+     {
+      "source": "gray-1910",
+      "page": 693
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--popliteal-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Pode ser apertada atrás do joelho. A pessoa sente dor na panturrilha no esforço, às vezes com frio e formigamento.",
+    "refs": [
+     {
+      "source": "aprisionamento-da-poplitea",
+      "page": 1
+     },
+     {
+      "source": "aprisionamento-da-poplitea",
+      "page": 3
+     }
+    ]
+   },
+   "vem": {
+    "text": "Continuação da artéria femoral.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Atrás do joelho, até se dividir nas tibiais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Artérias do joelho, tibial anterior e tibial posterior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "embolizacao-no-joelho",
+      "page": 15
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Joelho, perna e pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-lateral-genicular-artery",
+  "type": "ARTERIA",
+  "group": "Artérias do joelho",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria poplítea, acima do menisco.",
+    "refs": [
+     {
+      "source": "embolizacao-no-joelho",
+      "page": 15
+     },
+     {
+      "source": "gray-1910",
+      "page": 696
+     }
+    ]
+   },
+   "passa": {
+    "text": "Entre o epicôndilo lateral do fêmur e o trato iliotibial, até a frente do joelho.",
+    "refs": [
+     {
+      "source": "embolizacao-no-joelho",
+      "page": 15
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lado de fora do joelho e da patela, ligamento colateral lateral e fim do vasto lateral.",
+    "refs": [
+     {
+      "source": "embolizacao-no-joelho",
+      "page": 15
+     },
+     {
+      "source": "arterias-do-joelho",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-medial-genicular-artery",
+  "type": "ARTERIA",
+  "group": "Artérias do joelho",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria poplítea, acima do menisco.",
+    "refs": [
+     {
+      "source": "embolizacao-no-joelho",
+      "page": 15
+     },
+     {
+      "source": "gray-1910",
+      "page": 696
+     }
+    ]
+   },
+   "passa": {
+    "text": "Contorna o epicôndilo medial do fêmur, sob os tendões do adutor magno e do vasto medial.",
+    "refs": [
+     {
+      "source": "embolizacao-no-joelho",
+      "page": 15
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lado de dentro do joelho e da patela, ligamento colateral medial e fim do vasto medial.",
+    "refs": [
+     {
+      "source": "embolizacao-no-joelho",
+      "page": 15
+     },
+     {
+      "source": "arterias-do-joelho",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-lateral-genicular-artery",
+  "type": "ARTERIA",
+  "group": "Artérias do joelho",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria poplítea, na altura do menisco.",
+    "refs": [
+     {
+      "source": "embolizacao-no-joelho",
+      "page": 15
+     },
+     {
+      "source": "gray-1910",
+      "page": 697
+     }
+    ]
+   },
+   "passa": {
+    "text": "Ao lado do platô lateral da tíbia.",
+    "refs": [
+     {
+      "source": "embolizacao-no-joelho",
+      "page": 15
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Parte de baixo do joelho, do lado de fora.",
+    "refs": [
+     {
+      "source": "embolizacao-no-joelho",
+      "page": 15
+     },
+     {
+      "source": "arterias-do-joelho",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-medial-genicular-artery",
+  "type": "ARTERIA",
+  "group": "Artérias do joelho",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria poplítea.",
+    "refs": [
+     {
+      "source": "embolizacao-no-joelho",
+      "page": 15
+     },
+     {
+      "source": "gray-1910",
+      "page": 697
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Parte de baixo do joelho, do lado de dentro.",
+    "refs": [
+     {
+      "source": "arterias-do-joelho",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 43889
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--middle-genicular-artery",
+  "type": "ARTERIA",
+  "group": "Artérias do joelho",
+  "fields": {
+   "vem": {
+    "text": "Artéria poplítea.",
+    "refs": [
+     {
+      "source": "embolizacao-no-joelho",
+      "page": 15
+     },
+     {
+      "source": "gray-1910",
+      "page": 697
+     }
+    ]
+   },
+   "passa": {
+    "text": "Fura a cápsula de trás do joelho, entre os côndilos do fêmur.",
+    "refs": [
+     {
+      "source": "embolizacao-no-joelho",
+      "page": 15
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Ligamentos cruzados, meniscos e membrana sinovial.",
+    "refs": [
+     {
+      "source": "embolizacao-no-joelho",
+      "page": 15
+     },
+     {
+      "source": "arterias-do-joelho",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--patellar-anastomosis",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artérias do joelho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44677
+     },
+     {
+      "source": "embolizacao-no-joelho",
+      "page": 15
+     },
+     {
+      "source": "gray-1910",
+      "page": 698
+     }
+    ]
+   },
+   "passa": {
+    "text": "Rede em volta da patela.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44677
+     },
+     {
+      "source": "gray-1910",
+      "page": 698
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Joelho.",
+    "refs": [
+     {
+      "source": "arterias-do-joelho",
+      "page": 1
+     },
+     {
+      "source": "gray-1910",
+      "page": 698
+     },
+     {
+      "source": "fma",
+      "page": 44677
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-tibial-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria poplítea.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Entre a tíbia e a fíbula, na frente da perna. Vira artéria dorsal do pé no tornozelo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arteria-dorsal-do-pe",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Dorsal do pé, maleolares e recorrentes tibiais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43894
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Músculos e pele da frente da perna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-tibial-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria poplítea.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce por trás da perna e se divide em plantar medial e plantar lateral.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 43895
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Fibular, plantar medial e plantar lateral.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 43895
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Músculos e pele de trás da perna e a planta do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--fibular-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria tibial posterior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 43921
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce junto à fíbula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 43921
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Maleolar posterior lateral e ramos calcâneos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43921
+     },
+     {
+      "source": "fma",
+      "page": 44630
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--calcaneal-branches-of-fibular-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria fibular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44630
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Calcanhar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44630
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--calcaneal-branches-of-posterior-tibial-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria tibial posterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71562
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Calcanhar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71562
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--dorsalis-pedis-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "O pulso se sente no dorso do pé e ajuda a ver a circulação da perna. Sem pulso nem sempre é doença: em algumas pessoas a artéria é fina ou desviada.",
+    "refs": [
+     {
+      "source": "arteria-dorsal-do-pe",
+      "page": 1
+     }
+    ]
+   },
+   "vem": {
+    "text": "Continuação da artéria tibial anterior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arteria-dorsal-do-pe",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 43915
+     }
+    ]
+   },
+   "passa": {
+    "text": "Começa no meio do tornozelo e vai até o primeiro espaço entre os metatarsos.",
+    "refs": [
+     {
+      "source": "arteria-dorsal-do-pe",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Tarsais, arqueada, primeira metatarsal dorsal e plantar profunda.",
+    "refs": [
+     {
+      "source": "arteria-dorsal-do-pe",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 43915
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Dorso do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arteria-dorsal-do-pe",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lateral-tarsal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria dorsal do pé.",
+    "refs": [
+     {
+      "source": "arteria-dorsal-do-pe",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 44595
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Dorso do pé, na região do tarso.",
+    "refs": [
+     {
+      "source": "arteria-dorsal-do-pe",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 44595
+     },
+     {
+      "source": "gray-1910",
+      "page": 701
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--arcuate-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria dorsal do pé.",
+    "refs": [
+     {
+      "source": "arteria-dorsal-do-pe",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 44594
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sobre a base dos metatarsos. Falta em algumas pessoas.",
+    "refs": [
+     {
+      "source": "arteria-dorsal-do-pe",
+      "page": 1
+     },
+     {
+      "source": "arteria-dorsal-do-pe",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 701
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Artérias metatarsais dorsais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44649
+     },
+     {
+      "source": "gray-1910",
+      "page": 701
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--deep-plantar-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria dorsal do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 69513
+     },
+     {
+      "source": "arteria-dorsal-do-pe",
+      "page": 1
+     }
+    ]
+   },
+   "passa": {
+    "text": "Mergulha entre os dois primeiros metatarsos e completa o arco plantar.",
+    "refs": [
+     {
+      "source": "arteria-dorsal-do-pe",
+      "page": 1
+     },
+     {
+      "source": "arco-plantar",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--dorsal-metatarsal-arteries",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria arqueada. A primeira vem da dorsal do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44649
+     },
+     {
+      "source": "arteria-dorsal-do-pe",
+      "page": 1
+     }
+    ]
+   },
+   "passa": {
+    "text": "Dorso do pé, entre os metatarsos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 70819
+     },
+     {
+      "source": "arteria-dorsal-do-pe",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Artérias digitais dorsais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44649
+     },
+     {
+      "source": "fma",
+      "page": 44660
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--dorsal-digital-arteries-of-foot",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artérias metatarsais dorsais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44660
+     },
+     {
+      "source": "fma",
+      "page": 44649
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Dorso dos dedos do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44660
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--medial-plantar-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria tibial posterior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 43925
+     }
+    ]
+   },
+   "passa": {
+    "text": "Planta do pé, do lado do hálux.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lado de dentro da planta do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superficial-branch-of-medial-plantar-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria plantar medial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43933
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lateral-plantar-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria tibial posterior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 43926
+     }
+    ]
+   },
+   "passa": {
+    "text": "Planta do pé, do lado do dedo mínimo. Forma o arco plantar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arco-plantar",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 43942
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lado de fora da planta do pé e dedos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 43926
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--plantar-arch",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria plantar lateral, que se une à plantar profunda.",
+    "refs": [
+     {
+      "source": "arco-plantar",
+      "page": 1
+     },
+     {
+      "source": "arteria-dorsal-do-pe",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 43942
+     }
+    ]
+   },
+   "passa": {
+    "text": "Fundo da planta do pé, junto dos metatarsos.",
+    "refs": [
+     {
+      "source": "arco-plantar",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Artérias metatarsais plantares.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43926
+     },
+     {
+      "source": "fma",
+      "page": 43961
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Metatarsos e dedos do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arco-plantar",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--plantar-metatarsal-arteries",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Arco plantar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43926
+     },
+     {
+      "source": "fma",
+      "page": 43961
+     }
+    ]
+   },
+   "passa": {
+    "text": "Entre os metatarsos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 70820
+     },
+     {
+      "source": "arco-plantar",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Dedos do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43961
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--common-plantar-digital-arteries",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artérias metatarsais plantares.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43961
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Dedos do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 70821
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--proper-plantar-digital-arteries",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artérias metatarsais plantares.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43961
+     }
+    ]
+   },
+   "passa": {
+    "text": "Uma de cada lado do dedo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43961
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Dedos do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71564
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--perforating-branches-of-plantar-metatarsal-arteries",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artérias metatarsais plantares.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43942
+     },
+     {
+      "source": "fma",
+      "page": 43961
+     }
+    ]
+   },
+   "passa": {
+    "text": "Atravessam o espaço entre os metatarsos e ligam a planta ao dorso do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 43942
+     },
+     {
+      "source": "gray-1910",
+      "page": 706
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--femoral-vein",
+  "type": "VEIA",
+  "fields": {
+   "pratica": {
+    "text": "Na trombose de veia funda, com o remédio certo já em uso, andar cedo não aumenta o risco de embolia.",
+    "refs": [
+     {
+      "source": "trombose-e-andar",
+      "page": 2
+     },
+     {
+      "source": "trombose-e-andar",
+      "page": 12
+     }
+    ]
+   },
+   "passa": {
+    "text": "Continua a veia poplítea e vira ilíaca externa ao entrar na pelve.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 21185
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Safena magna, profunda da coxa e circunflexas femorais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 21185
+     }
+    ]
+   },
+   "drena": {
+    "text": "Perna, joelho e coxa.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--popliteal-vein",
+  "type": "VEIA",
+  "fields": {
+   "pratica": {
+    "text": "Na trombose de veia funda, com o remédio certo já em uso, andar cedo não aumenta o risco de embolia.",
+    "refs": [
+     {
+      "source": "trombose-e-andar",
+      "page": 2
+     },
+     {
+      "source": "trombose-e-andar",
+      "page": 12
+     }
+    ]
+   },
+   "passa": {
+    "text": "Atrás do joelho. Vira veia femoral.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 44327
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Tibiais, fibulares, safena parva e veias do joelho.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 44327
+     }
+    ]
+   },
+   "drena": {
+    "text": "Joelho, perna e pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--deep-femoral-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Fundo da coxa. Termina na veia femoral.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 51041
+     }
+    ]
+   },
+   "drena": {
+    "text": "Fundo da coxa.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--perforating-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "No laboratório, são as da coxa. Levam o sangue para as veias fundas.",
+    "refs": [
+     {
+      "source": "veias-perfurantes",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lateral-circumflex-femoral-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Terminam na veia femoral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44326
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "drena": {
+    "text": "Região em volta do quadril e do alto do fêmur.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--medial-circumflex-femoral-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Terminam na veia femoral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44325
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "drena": {
+    "text": "Região em volta do quadril e do alto do fêmur.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--great-saphenous-vein",
+  "type": "VEIA",
+  "fields": {
+   "pratica": {
+    "text": "Quando as válvulas falham, o sangue volta e surgem varizes. Exercício melhora a bomba da panturrilha e a força.",
+    "refs": [
+     {
+      "source": "insuficiencia-venosa",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sobe sob a pele, do dorso do pé, pelo lado de dentro da perna e da coxa. Termina na veia femoral, perto da virilha.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21376
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Arco venoso dorsal do pé e safenas acessórias.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21376
+     }
+    ]
+   },
+   "drena": {
+    "text": "Pele do pé, da perna e da coxa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 21376
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--small-saphenous-vein",
+  "type": "VEIA",
+  "fields": {
+   "pratica": {
+    "text": "Quando as válvulas falham, surgem varizes. Exercício melhora a bomba da panturrilha e a força.",
+    "refs": [
+     {
+      "source": "insuficiencia-venosa",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sobe sob a pele, por trás do tornozelo e da perna. Termina na veia poplítea.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44333
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Arco venoso dorsal do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44333
+     }
+    ]
+   },
+   "drena": {
+    "text": "Pele da perna e do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--genicular-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Terminam na veia poplítea.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44559
+     }
+    ]
+   },
+   "drena": {
+    "text": "Joelho.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44559
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-tibial-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Frente da perna. Terminam na veia poplítea.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 44331
+     }
+    ]
+   },
+   "drena": {
+    "text": "Região do tibial anterior e dorso do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-tibial-veins",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Parte de trás da perna. Terminam na veia poplítea.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 44332
+     }
+    ]
+   },
+   "drena": {
+    "text": "Parte de trás da perna e pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--fibular-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Perto da fíbula. Terminam na veia poplítea.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 44558
+     }
+    ]
+   },
+   "drena": {
+    "text": "Músculos e pele perto da fíbula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--dorsal-venous-arch-of-foot",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Dorso do pé. Dele saem as duas safenas.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44356
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Veias digitais e metatarsais dorsais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44356
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "drena": {
+    "text": "Dorso do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 44356
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--dorsal-digital-veins-of-foot",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Terminam no arco venoso dorsal do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 323401
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 44356
+     }
+    ]
+   },
+   "drena": {
+    "text": "Dorso dos dedos do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 323401
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--dorsal-metatarsal-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Terminam no arco venoso dorsal do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44377
+     },
+     {
+      "source": "fma",
+      "page": 44356
+     }
+    ]
+   },
+   "drena": {
+    "text": "Dorso do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44377
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--intercapitular-veins-of-foot",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Entre as cabeças dos metatarsos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 70941
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--plantar-venous-arch",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Planta do pé. Leva o sangue para as veias tibiais e para as veias das bordas do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 44489
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Veias digitais e metatarsais plantares.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44489
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "drena": {
+    "text": "Planta do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--plantar-digital-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Terminam no arco venoso plantar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44517
+     },
+     {
+      "source": "fma",
+      "page": 44489
+     }
+    ]
+   },
+   "drena": {
+    "text": "Dedos do pé, do lado da planta.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44517
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--plantar-metatarsal-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Terminam no arco venoso plantar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44504
+     },
+     {
+      "source": "fma",
+      "page": 44489
+     }
+    ]
+   },
+   "drena": {
+    "text": "Planta do pé.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44504
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lateral-plantar-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Planta do pé, do lado do dedo mínimo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 44489
+     }
+    ]
+   },
+   "drena": {
+    "text": "Planta do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--medial-plantar-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Planta do pé, do lado do hálux.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 44489
+     }
+    ]
+   },
+   "drena": {
+    "text": "Planta do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ }
+]

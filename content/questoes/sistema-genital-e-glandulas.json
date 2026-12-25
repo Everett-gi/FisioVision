@@ -1,0 +1,362 @@
+[
+  {
+    "id": "glandula-hormonio",
+    "type": "ASSOCIACAO",
+    "stem": "Ligue cada glândula ao que ela produz.",
+    "pairs": [
+      {
+        "left": "Tireoide",
+        "right": "T3 e T4"
+      },
+      {
+        "left": "Paratireoides",
+        "right": "Paratormônio"
+      },
+      {
+        "left": "Suprarrenais",
+        "right": "Cortisol e adrenalina"
+      },
+      {
+        "left": "Pineal",
+        "right": "Melatonina"
+      }
+    ],
+    "explanation": "O paratormônio em excesso tira cálcio dos ossos.",
+    "conceptId": "organs--thyroid-gland",
+    "taxonomyId": "cabeca-e-pescoco--vasos-e-outras-estruturas",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 17
+      }
+    ]
+  },
+  {
+    "id": "glandula-que-comanda",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Que glândula comanda a tireoide, a suprarrenal, os ovários e os testículos?",
+    "choices": [
+      {
+        "text": "A parte de trás da hipófise",
+        "correct": false,
+        "explanation": "Só solta hormônios feitos no hipotálamo."
+      },
+      {
+        "text": "A pineal",
+        "correct": false,
+        "explanation": "Regula o sono."
+      },
+      {
+        "text": "A parte da frente da hipófise",
+        "correct": true,
+        "explanation": "É a adeno-hipófise. Ela obedece ao hipotálamo."
+      },
+      {
+        "text": "O timo",
+        "correct": false,
+        "explanation": "Amadurece os linfócitos T."
+      }
+    ],
+    "explanation": "Fica na base do cérebro. Um tumor ali pode apertar o quiasma óptico.",
+    "conceptId": "organs--adenohypophysis",
+    "taxonomyId": "cabeca-e-pescoco--vasos-e-outras-estruturas",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 14
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 17
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "glandula-osso-fraco",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Que hormônio, quando sobra no sangue, tira cálcio dos ossos?",
+    "choices": [
+      {
+        "text": "Melatonina",
+        "correct": false,
+        "explanation": "Regula o sono."
+      },
+      {
+        "text": "Paratormônio",
+        "correct": true,
+        "explanation": "Vem das paratireoides e aumenta o cálcio no sangue."
+      },
+      {
+        "text": "Ocitocina",
+        "correct": false,
+        "explanation": "Contrai o útero no parto."
+      },
+      {
+        "text": "Insulina",
+        "correct": false,
+        "explanation": "Vem do pâncreas."
+      }
+    ],
+    "explanation": "As paratireoides ficam atrás da tireoide.",
+    "conceptId": "organs--superior-parathyroid-gland",
+    "taxonomyId": "cabeca-e-pescoco--vasos-e-outras-estruturas",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 17
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "pelve-prolapso",
+    "type": "ESCOLHA_UNICA",
+    "stem": "No prolapso, o útero desce. Qual é o primeiro tratamento?",
+    "choices": [
+      {
+        "text": "Treino do assoalho pélvico",
+        "correct": true,
+        "explanation": "Fortalece os músculos que seguram os órgãos."
+      },
+      {
+        "text": "Repouso na cama",
+        "correct": false,
+        "explanation": "O tratamento é treino, não repouso."
+      },
+      {
+        "text": "Cirurgia logo de início",
+        "correct": false,
+        "explanation": "O treino vem antes."
+      }
+    ],
+    "explanation": "O pubococcígeo e o iliococcígeo seguram as vísceras.",
+    "conceptId": "atlas--utero",
+    "taxonomyId": "tronco--pelve",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "prolapso-e-assoalho-pelvico",
+        "page": 1
+      },
+      {
+        "source": "colica-menstrual-e-fisioterapia",
+        "page": 1
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 11
+      },
+      {
+        "source": "assoalho-pelvico-e-incontinencia",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "pelve-dor-na-vulva",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "A dor crônica na vulva pode envolver os músculos do assoalho pélvico.",
+    "statementTrue": true,
+    "explanation": "Por isso a avaliação inclui esses músculos.",
+    "conceptId": "atlas--vestibulo-da-vagina",
+    "taxonomyId": "tronco--pelve",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "dor-na-vulva",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "pelve-colica-menstrual",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "A fisioterapia pode aliviar a dor da cólica menstrual.",
+    "statementTrue": true,
+    "explanation": "O útero contrai na menstruação.",
+    "conceptId": "atlas--utero",
+    "taxonomyId": "tronco--pelve",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "prolapso-e-assoalho-pelvico",
+        "page": 1
+      },
+      {
+        "source": "colica-menstrual-e-fisioterapia",
+        "page": 1
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "pelve-o-que-fica-onde",
+    "type": "ASSOCIACAO",
+    "stem": "Ligue cada órgão ao lugar dele na pelve.",
+    "pairs": [
+      {
+        "left": "Próstata",
+        "right": "Embaixo da bexiga, com a uretra por dentro"
+      },
+      {
+        "left": "Útero",
+        "right": "Atrás e acima da bexiga"
+      },
+      {
+        "left": "Ovários",
+        "right": "Dos lados do útero"
+      },
+      {
+        "left": "Glândulas seminais",
+        "right": "Atrás da bexiga, no homem"
+      }
+    ],
+    "explanation": "A próstata e o útero ficam na frente do reto.",
+    "conceptId": "organs--prostate",
+    "taxonomyId": "tronco--pelve",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 25
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 27
+      }
+    ]
+  },
+  {
+    "id": "mama-depois-da-cirurgia",
+    "type": "ESCOLHA_MULTIPLA",
+    "stem": "Depois da cirurgia do câncer de mama, o que o exercício pode fazer?",
+    "choices": [
+      {
+        "text": "Melhorar a função do braço",
+        "correct": true,
+        "explanation": "É o que os estudos mostram."
+      },
+      {
+        "text": "Diminuir o linfedema",
+        "correct": true,
+        "explanation": "Pode diminuir. Exercício de força não piora."
+      },
+      {
+        "text": "Causar o linfedema",
+        "correct": false,
+        "explanation": "O exercício de força não piora o inchaço."
+      }
+    ],
+    "explanation": "Dor no ombro é comum depois dessa cirurgia.",
+    "conceptId": "atlas--glandula-mamaria",
+    "taxonomyId": "membros-superiores--ombro",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "exercicio-apos-cancer-de-mama",
+        "page": 2
+      },
+      {
+        "source": "ombro-apos-cancer-de-mama",
+        "page": 1
+      },
+      {
+        "source": "linfedema-e-forca",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "glandula-timo",
+    "type": "ESCOLHA_UNICA",
+    "stem": "O que acontece com o timo depois da puberdade?",
+    "choices": [
+      {
+        "text": "Cresce até a velhice",
+        "correct": false,
+        "explanation": "É o contrário."
+      },
+      {
+        "text": "Passa a produzir insulina",
+        "correct": false,
+        "explanation": "A insulina vem do pâncreas."
+      },
+      {
+        "text": "Encolhe",
+        "correct": true,
+        "explanation": "É grande na criança."
+      }
+    ],
+    "explanation": "Fica atrás do esterno e amadurece os linfócitos T.",
+    "conceptId": "organs--left-lobe-of-thymus",
+    "taxonomyId": "tronco--caixa-toracica",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 17
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 21
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "uretra-na-mulher-e-no-homem",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Quanto mede a uretra?",
+    "choices": [
+      {
+        "text": "Uns 20 cm nos dois",
+        "correct": false,
+        "explanation": "Na mulher é bem mais curta."
+      },
+      {
+        "text": "Uns 4 cm na mulher e 20 cm no homem",
+        "correct": true,
+        "explanation": "No homem ela passa por dentro da próstata e do pênis."
+      },
+      {
+        "text": "Uns 20 cm na mulher e 4 cm no homem",
+        "correct": false,
+        "explanation": "É o contrário."
+      }
+    ],
+    "explanation": "O treino do assoalho pélvico diminui a perda de urina na mulher.",
+    "conceptId": "organs--urethra",
+    "taxonomyId": "tronco--pelve",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 25
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 27
+      },
+      {
+        "source": "assoalho-pelvico-e-incontinencia",
+        "page": 1
+      }
+    ]
+  }
+]

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import type { Attachment, Concept, PublishedFicha } from '../api/client'
+import type { Attachment, Concept, PublishedEntry } from '../api/client'
 import { groupAttachments, kindsFrom } from './attachments'
 import { buildGlossary } from './links'
 import { attachmentMarks, landmarkMarks, layOut, type Rect } from './stage/marks'
@@ -42,14 +42,11 @@ const attachment = (id: string, boneId: string, at = point(-0.2, 1.3)): Attachme
   side: at.x < 0 ? 'DIREITO' : 'ESQUERDO',
   at,
 })
-const ficha = (origem: string, insercao: string): PublishedFicha => ({
+const ficha = (origem: string, insercao: string): PublishedEntry => ({
   conceptId: 'muscles--m',
-  number: 1,
-  publishedAt: '2026-12-22T00:00:00Z',
   fields: { origem, insercao },
-  references: [],
 })
-const kinds = (f: PublishedFicha, all: Attachment[]) => [
+const kinds = (f: PublishedEntry, all: Attachment[]) => [
   ...kindsFrom([f], all, byId, buildGlossary({ concepts })),
 ]
 

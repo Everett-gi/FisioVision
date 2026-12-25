@@ -1,0 +1,595 @@
+[
+  {
+    "id": "nervo-pe-caido",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Depois de semanas com um gesso curto na perna, a pessoa não levanta a ponta do pé. Que nervo sofreu?",
+    "choices": [
+      {
+        "text": "Nervo tibial",
+        "correct": false,
+        "explanation": "Move os músculos de trás da perna. Sem ele, falta força para apontar o pé para baixo."
+      },
+      {
+        "text": "Nervo femoral",
+        "correct": false,
+        "explanation": "Move o quadríceps, que estica o joelho."
+      },
+      {
+        "text": "Nervo fibular comum",
+        "correct": true,
+        "explanation": "Fica quase sem proteção no colo da fíbula. Ali o gesso aperta."
+      },
+      {
+        "text": "Nervo obturatório",
+        "correct": false,
+        "explanation": "Move os adutores da coxa."
+      }
+    ],
+    "explanation": "Muito tempo agachado ou uma pancada no colo da fíbula fazem o mesmo.",
+    "conceptId": "nerves--common-fibular-nerve",
+    "taxonomyId": "membros-inferiores--perna",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 4
+      },
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 8
+      },
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 13
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 141,
+        "to": 142
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 144
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 146
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 148
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 168,
+        "to": 169
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 173,
+        "to": 174
+      },
+      {
+        "source": "plexo-lombossacral",
+        "page": 5
+      }
+    ]
+  },
+  {
+    "id": "nervo-sinal-da-lesao",
+    "type": "ASSOCIACAO",
+    "stem": "Ligue cada nervo ao que a lesão dele mostra no ombro.",
+    "pairs": [
+      {
+        "left": "Torácico longo",
+        "right": "A escápula fica alada e vai para dentro"
+      },
+      {
+        "left": "Acessório",
+        "right": "A escápula fica alada e vai para o lado de fora"
+      },
+      {
+        "left": "Supraescapular",
+        "right": "Falta força para abrir o braço e rodar para fora"
+      },
+      {
+        "left": "Axilar",
+        "right": "O deltoide fraco e a pele dormente sobre ele"
+      }
+    ],
+    "explanation": "Os dois primeiros dão escápula alada. Para onde ela vai ajuda a separar.",
+    "conceptId": "nerves--long-thoracic-nerve",
+    "taxonomyId": "membros-superiores--cintura-escapular",
+    "difficulty": "DIFICIL",
+    "refs": [
+      {
+        "source": "plexo-braquial-no-esporte",
+        "page": 8
+      },
+      {
+        "source": "compressao-de-nervos-do-braco",
+        "page": 2,
+        "to": 4
+      }
+    ]
+  },
+  {
+    "id": "nervo-punho-caido",
+    "type": "ESCOLHA_UNICA",
+    "stem": "A pessoa quebrou o meio do úmero e agora não estende o punho nem os dedos. Que nervo testar primeiro?",
+    "choices": [
+      {
+        "text": "Nervo radial",
+        "correct": true,
+        "explanation": "Encosta no úmero no terço de baixo do braço."
+      },
+      {
+        "text": "Nervo mediano",
+        "correct": false,
+        "explanation": "Move quase todos os músculos da frente do antebraço, que dobram o punho."
+      },
+      {
+        "text": "Nervo ulnar",
+        "correct": false,
+        "explanation": "Passa atrás do cotovelo. A lesão dá mão fraca e formigamento no mínimo."
+      },
+      {
+        "text": "Nervo musculocutâneo",
+        "correct": false,
+        "explanation": "Move o bíceps e o braquial, que dobram o cotovelo."
+      }
+    ],
+    "explanation": "O tríceps costuma ficar forte. Ele só enfraquece quando a lesão é alta, na axila.",
+    "conceptId": "nerves--radial-nerve",
+    "taxonomyId": "membros-superiores--braco",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "lesao-do-nervo-radial",
+        "page": 5
+      },
+      {
+        "source": "lesao-do-nervo-radial",
+        "page": 7
+      },
+      {
+        "source": "plexo-braquial-no-esporte",
+        "page": 5
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 49,
+        "to": 50
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 71,
+        "to": 72
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 95
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 97
+      },
+      {
+        "source": "compressao-de-nervos-do-braco",
+        "page": 9
+      },
+      {
+        "source": "compressao-de-nervos-do-braco",
+        "page": 11
+      },
+      {
+        "source": "nervo-ulnar-no-cotovelo",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "nervo-do-minimo",
+    "type": "RESPOSTA_CURTA",
+    "stem": "Formigamento no dedo mínimo e no anelar, pior depois de muito tempo de cotovelo dobrado. Que nervo está preso?",
+    "accepted": [
+      "Nervo ulnar",
+      "Ulnar",
+      "Ulnar no cotovelo"
+    ],
+    "explanation": "O cotovelo é o lugar em que ele fica preso com mais frequência.",
+    "conceptId": "nerves--ulnar-nerve",
+    "taxonomyId": "membros-superiores--cotovelo",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "compressao-de-nervos-do-braco",
+        "page": 9
+      },
+      {
+        "source": "nervo-ulnar-no-cotovelo",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "nervo-tunel-do-tarso",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Queimação na sola do pé que piora com a atividade. Bater atrás do maléolo medial dá choque. Que nervo está preso?",
+    "choices": [
+      {
+        "text": "Nervo tibial",
+        "correct": true,
+        "explanation": "Passa no túnel do tarso, atrás do maléolo medial."
+      },
+      {
+        "text": "Nervo fibular profundo",
+        "correct": false,
+        "explanation": "Passa na frente do tornozelo. A pele dele fica entre o hálux e o segundo dedo."
+      },
+      {
+        "text": "Nervo sural",
+        "correct": false,
+        "explanation": "Passa atrás do maléolo lateral. A pele dele é do lado de fora do pé."
+      },
+      {
+        "text": "Nervo safeno",
+        "correct": false,
+        "explanation": "A pele dele é do lado de dentro da perna e do tornozelo."
+      }
+    ],
+    "explanation": "É a síndrome do túnel do tarso. O choque ao bater é o sinal de Tinel.",
+    "conceptId": "nerves--tibial-nerve",
+    "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 4
+      },
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 9
+      },
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 11
+      },
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 13
+      },
+      {
+        "source": "nervos-da-pele-dos-membros",
+        "page": 4
+      },
+      {
+        "source": "nervos-da-pele-dos-membros",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "nervo-morton",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "O neuroma de Morton é mais comum entre o primeiro e o segundo dedo do pé.",
+    "statementTrue": false,
+    "explanation": "É mais comum entre o terceiro e o quarto dedo. Salto alto e panturrilha encurtada favorecem.",
+    "conceptId": "nerves--common-plantar-digital-branches-of-medial-plantar-nerve",
+    "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "id": "nervo-meralgia",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "Na meralgia parestésica, a coxa fica dormente e o quadríceps perde força.",
+    "statementTrue": false,
+    "explanation": "O nervo cutâneo lateral da coxa só sente a pele. Há queimação e dormência, sem fraqueza.",
+    "conceptId": "nerves--lateral-femoral-cutaneous-nerve",
+    "taxonomyId": "membros-inferiores--coxa",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "nervos-da-pele-dos-membros",
+        "page": 4
+      },
+      {
+        "source": "nervos-da-pele-dos-membros",
+        "page": 18
+      },
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "nervo-pele-do-primeiro-espaco",
+    "type": "ESCOLHA_UNICA",
+    "stem": "A dormência no pé fica só entre o hálux e o segundo dedo. De que nervo é essa pele?",
+    "choices": [
+      {
+        "text": "Nervo fibular superficial",
+        "correct": false,
+        "explanation": "Cuida do dorso do pé, menos desse espaço."
+      },
+      {
+        "text": "Nervo sural",
+        "correct": false,
+        "explanation": "Cuida do lado de fora do pé, até o dedo mínimo."
+      },
+      {
+        "text": "Nervo plantar medial",
+        "correct": false,
+        "explanation": "Cuida da sola do hálux e dos dedos ao lado."
+      },
+      {
+        "text": "Nervo fibular profundo",
+        "correct": true,
+        "explanation": "Essa pele é dele. Salto alto ou sapato apertado pode comprimi-lo."
+      }
+    ],
+    "explanation": "O fibular superficial poupa esse espaço. É assim que se separam os dois.",
+    "conceptId": "nerves--deep-fibular-nerve",
+    "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 4
+      },
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 9
+      },
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 11
+      }
+    ]
+  },
+  {
+    "id": "nervo-axilar-depois-da-luxacao",
+    "type": "ESCOLHA_MULTIPLA",
+    "stem": "Depois de uma luxação anterior do ombro, o que testar para o nervo axilar?",
+    "choices": [
+      {
+        "text": "Força do deltoide",
+        "correct": true,
+        "explanation": "O nervo axilar move o deltoide."
+      },
+      {
+        "text": "Pele sobre o lado do deltoide",
+        "correct": true,
+        "explanation": "O nervo axilar cuida dessa pele."
+      },
+      {
+        "text": "Força do bíceps",
+        "correct": false,
+        "explanation": "O bíceps é do nervo musculocutâneo."
+      },
+      {
+        "text": "Pele do dedo mínimo",
+        "correct": false,
+        "explanation": "Essa pele é do nervo ulnar."
+      }
+    ],
+    "explanation": "O nervo sai da axila pelo espaço quadrangular, junto do úmero.",
+    "conceptId": "nerves--axillary-nerve",
+    "taxonomyId": "membros-superiores--ombro",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "compressao-de-nervos-do-braco",
+        "page": 3,
+        "to": 4
+      },
+      {
+        "source": "compressao-de-nervos-do-braco",
+        "page": 9
+      },
+      {
+        "source": "compressao-de-nervos-do-braco",
+        "page": 11
+      },
+      {
+        "source": "plexo-braquial-no-esporte",
+        "page": 5
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 44
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 46
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 49,
+        "to": 50
+      },
+      {
+        "source": "nervo-ulnar-no-cotovelo",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "nervo-isquiatico-e-piriforme",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "Dor na nádega que desce pela perna já basta para dizer que é síndrome do piriforme.",
+    "statementTrue": false,
+    "explanation": "Antes é preciso excluir a coluna lombar. A dor também pode vir do quadril.",
+    "conceptId": "nerves--sciatic-nerve",
+    "taxonomyId": "membros-inferiores--quadril",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 3,
+        "to": 4
+      }
+    ]
+  },
+  {
+    "id": "nervo-dor-ao-sentar",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Dor entre as pernas que piora ao sentar e não acorda a pessoa à noite. Em que nervo pensar?",
+    "choices": [
+      {
+        "text": "Nervo obturatório",
+        "correct": false,
+        "explanation": "Dá dor na virilha e adutores fracos."
+      },
+      {
+        "text": "Nervo pudendo",
+        "correct": true,
+        "explanation": "Pode ficar preso no canal do pudendo, do lado de dentro do ísquio."
+      },
+      {
+        "text": "Nervo genitofemoral",
+        "correct": false,
+        "explanation": "Dá dor e formigamento na virilha."
+      },
+      {
+        "text": "Nervo femoral",
+        "correct": false,
+        "explanation": "Move o quadríceps e sente a frente da coxa."
+      }
+    ],
+    "explanation": "Ele também move os esfíncteres externos do ânus e da uretra.",
+    "conceptId": "nerves--pudendal-nerve",
+    "taxonomyId": "tronco--pelve",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "sindrome-glutea-profunda",
+        "page": 3
+      },
+      {
+        "source": "sindrome-glutea-profunda",
+        "page": 5
+      },
+      {
+        "source": "nervo-pudendo",
+        "page": 1,
+        "to": 2
+      },
+      {
+        "source": "plexo-lombossacral",
+        "page": 4,
+        "to": 5
+      },
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 11
+      },
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 13
+      },
+      {
+        "source": "nervo-genitofemoral",
+        "page": 1,
+        "to": 2
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 141,
+        "to": 142
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 144
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 146
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 148
+      },
+      {
+        "source": "nervos-da-pele-dos-membros",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "nervo-que-passa-acima-do-piriforme",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Que nervo sai da pelve por cima do piriforme?",
+    "choices": [
+      {
+        "text": "Nervo isquiático",
+        "correct": false,
+        "explanation": "Quase sempre passa abaixo."
+      },
+      {
+        "text": "Nervo pudendo",
+        "correct": false,
+        "explanation": "Sai pelo mesmo forame, contorna a espinha isquiática e volta para a pelve."
+      },
+      {
+        "text": "Nervo obturatório",
+        "correct": false,
+        "explanation": "Chega à coxa pelo canal obturatório."
+      },
+      {
+        "text": "Nervo glúteo superior",
+        "correct": true,
+        "explanation": "É o único que passa acima."
+      }
+    ],
+    "explanation": "Ele move os glúteos médio e mínimo e o tensor da fáscia lata.",
+    "conceptId": "nerves--superior-gluteal-nerve",
+    "taxonomyId": "membros-inferiores--quadril",
+    "difficulty": "DIFICIL",
+    "refs": [
+      {
+        "source": "nervo-gluteo-superior",
+        "page": 1
+      },
+      {
+        "source": "plexo-lombossacral",
+        "page": 3
+      },
+      {
+        "source": "plexo-lombossacral",
+        "page": 6
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 143
+      },
+      {
+        "source": "hands-on-anatomy",
+        "page": 146
+      },
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 3
+      },
+      {
+        "source": "compressao-de-nervos-da-perna",
+        "page": 11
+      },
+      {
+        "source": "nervo-pudendo",
+        "page": 2
+      },
+      {
+        "source": "nervo-obturatorio",
+        "page": 1
+      }
+    ]
+  }
+]

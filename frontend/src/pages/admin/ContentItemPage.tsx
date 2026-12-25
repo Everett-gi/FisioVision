@@ -29,7 +29,7 @@ export function ContentItemPage() {
   if (item.isError) return <Notice title="Ficha não encontrada">{message(item.error)}</Notice>
   if (!item.data) return <Skeleton lines={8} label="Carregando a ficha" />
 
-  const { open, published, conceptName } = item.data
+  const { open, published, conceptName, group } = item.data
   return (
     <div className={ad.workspace}>
       <header>
@@ -42,6 +42,7 @@ export function ContentItemPage() {
         <p className={ad.lead}>
           {open ? `${STATE_LABELS[open.state]} · versão ${open.number}` : 'Sem versão em trabalho'}
           {published && ` · versão ${published.number} publicada`}
+          {group && ` · vale para o grupo: ${group}`}
         </p>
       </header>
       <div className={ad.editor}>
@@ -186,7 +187,7 @@ function Draft(props: { item: ItemView; version: VersionView; onFocus: (r: Refer
           Texto extraído automaticamente. Confira cada campo com a página ao lado antes de publicar.
         </p>
       )}
-      {FICHA_FIELDS.map(([key, label]) => (
+      {FICHA_FIELDS.filter(([key]) => item.fieldKeys.includes(key)).map(([key, label]) => (
         <div key={key} className={ad.fieldBlock}>
           <label htmlFor={`campo-${key}`}>
             <strong>{label}</strong>

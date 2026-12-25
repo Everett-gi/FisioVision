@@ -1,0 +1,409 @@
+[
+  {
+    "id": "lig-clavicula-que-sobe",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Depois de uma queda, a clavícula sai do lugar e sobe. Que ligamento é o apoio principal que rasgou?",
+    "choices": [
+      {
+        "text": "Coracoclavicular",
+        "correct": true,
+        "explanation": "São dois feixes: conoide e trapezoide."
+      },
+      {
+        "text": "Coracoacromial",
+        "correct": false,
+        "explanation": "Faz o teto do ombro. Não segura a clavícula."
+      },
+      {
+        "text": "Coracoumeral",
+        "correct": false,
+        "explanation": "Limita a rotação externa do ombro."
+      },
+      {
+        "text": "Transverso superior da escápula",
+        "correct": false,
+        "explanation": "O nervo supraescapular passa embaixo dele."
+      }
+    ],
+    "explanation": "O conoide impede a clavícula de subir. O trapezoide, de ir para a frente ou para trás.",
+    "conceptId": "joints--conoid-ligament",
+    "taxonomyId": "membros-superiores--cintura-escapular",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 8
+      },
+      {
+        "source": "ligamentos-da-acromioclavicular",
+        "page": 2
+      },
+      {
+        "source": "fma",
+        "page": 25943
+      },
+      {
+        "source": "gray-1910",
+        "page": 301
+      },
+      {
+        "source": "alongar-o-ligamento-coracoumeral",
+        "page": 1
+      },
+      {
+        "source": "nervo-supraescapular",
+        "page": 1,
+        "to": 3
+      }
+    ]
+  },
+  {
+    "id": "lig-o-que-segura",
+    "type": "ASSOCIACAO",
+    "stem": "Ligue cada ligamento ao movimento que ele segura.",
+    "pairs": [
+      {
+        "left": "Colateral ulnar do cotovelo",
+        "right": "Cotovelo que abre do lado de dentro"
+      },
+      {
+        "left": "Cruzado posterior",
+        "right": "Tíbia que vai para trás"
+      },
+      {
+        "left": "Iliofemoral",
+        "right": "Extensão do quadril"
+      },
+      {
+        "left": "Longitudinal anterior",
+        "right": "Coluna que vai para trás"
+      }
+    ],
+    "explanation": "Saber o que cada um segura ajuda a montar o teste.",
+    "conceptId": "joints--ulnar-collateral-ligament",
+    "taxonomyId": "membros-inferiores--movimentos-e-avaliacao-funcional",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "ligamentos-do-cotovelo",
+        "page": 1
+      },
+      {
+        "source": "ligamento-colateral-ulnar-do-cotovelo",
+        "page": 1
+      },
+      {
+        "source": "carga-no-cruzado-posterior",
+        "page": 2
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 7
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 9
+      },
+      {
+        "source": "capsula-do-quadril",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "lig-so-o-infraespinal-fraco",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Só o infraespinal está fraco. Onde o nervo supraescapular deve estar apertado?",
+    "choices": [
+      {
+        "text": "Embaixo do ligamento transverso inferior da escápula",
+        "correct": true,
+        "explanation": "Ali o ramo do supraespinal já saiu."
+      },
+      {
+        "text": "Embaixo do ligamento transverso superior",
+        "correct": false,
+        "explanation": "Ali o nervo ainda leva os dois ramos. Os dois músculos enfraquecem."
+      },
+      {
+        "text": "No espaço quadrangular",
+        "correct": false,
+        "explanation": "Por ali passa o nervo axilar."
+      }
+    ],
+    "explanation": "Na compressão alta, o supraespinal também enfraquece.",
+    "conceptId": "joints--inferior-transverse-scapular-ligament",
+    "taxonomyId": "membros-superiores--ombro",
+    "difficulty": "DIFICIL",
+    "refs": [
+      {
+        "source": "nervo-supraescapular",
+        "page": 1,
+        "to": 4
+      },
+      {
+        "source": "compressao-de-nervos-do-braco",
+        "page": 3,
+        "to": 4
+      }
+    ]
+  },
+  {
+    "id": "lig-teste-do-escafoide",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "Teste do escafoide negativo descarta lesão do ligamento escafolunar.",
+    "statementTrue": false,
+    "explanation": "O teste só acha metade das lesões.",
+    "conceptId": "joints--scapholunate-interosseus-ligament",
+    "taxonomyId": "membros-superiores--punho-e-mao",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "teste-do-escafoide",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "lig-em-pe-sem-esforco",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Por que o quadril gasta pouco músculo quando a pessoa fica em pé, parada?",
+    "choices": [
+      {
+        "text": "O ligamento da cabeça do fêmur segura o peso",
+        "correct": false,
+        "explanation": "Ele segura pouco."
+      },
+      {
+        "text": "Os ligamentos da cápsula apertam com o quadril esticado",
+        "correct": true,
+        "explanation": "Assim o corpo fica em pé com pouco músculo."
+      },
+      {
+        "text": "O lábio do acetábulo trava o fêmur",
+        "correct": false,
+        "explanation": "Ele deixa o encaixe mais fundo e ajuda a sentir a posição."
+      }
+    ],
+    "explanation": "O iliofemoral limita a extensão do quadril.",
+    "conceptId": "joints--ligamento-iliofemoral",
+    "taxonomyId": "membros-inferiores--quadril",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 9
+      },
+      {
+        "source": "capsula-do-quadril",
+        "page": 4
+      },
+      {
+        "source": "ligamento-da-cabeca-do-femur",
+        "page": 2
+      },
+      {
+        "source": "nervos-do-labio-do-acetabulo",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "lig-painel-do-carro",
+    "type": "ESCOLHA_UNICA",
+    "stem": "O joelho dobrado bate no painel do carro. Que ligamento costuma romper?",
+    "choices": [
+      {
+        "text": "Cruzado posterior",
+        "correct": true,
+        "explanation": "A pancada empurra a tíbia para trás."
+      },
+      {
+        "text": "Cruzado anterior",
+        "correct": false,
+        "explanation": "Rasga em troca rápida de direção, com torção."
+      },
+      {
+        "text": "Colateral tibial",
+        "correct": false,
+        "explanation": "Rasga com pancada no lado de fora do joelho."
+      },
+      {
+        "text": "Colateral fibular",
+        "correct": false,
+        "explanation": "Impede o joelho de abrir para o lado."
+      }
+    ],
+    "explanation": "Cair de joelhos faz o mesmo.",
+    "conceptId": "joints--posterior-cruciate-ligament",
+    "taxonomyId": "membros-inferiores--joelho",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 9
+      },
+      {
+        "source": "carga-no-cruzado-posterior",
+        "page": 2
+      },
+      {
+        "source": "reabilitacao-antes-do-cruzado",
+        "page": 1
+      },
+      {
+        "source": "reabilitacao-do-colateral-tibial",
+        "page": 1,
+        "to": 2
+      }
+    ]
+  },
+  {
+    "id": "lig-entorse-alta",
+    "type": "ESCOLHA_UNICA",
+    "stem": "O que machuca na entorse alta do tornozelo?",
+    "choices": [
+      {
+        "text": "O talofibular anterior",
+        "correct": false,
+        "explanation": "É o que mais rompe na entorse comum, com o pé virado para dentro."
+      },
+      {
+        "text": "Os ligamentos que unem a tíbia e a fíbula",
+        "correct": true,
+        "explanation": "Rasgam quando a perna gira com o pé preso no chão."
+      },
+      {
+        "text": "O colateral medial do tornozelo",
+        "correct": false,
+        "explanation": "Segura o pé que vira para fora."
+      }
+    ],
+    "explanation": "O tibiofibular anterior responde por 35% da firmeza da sindesmose.",
+    "conceptId": "joints--anterior-tibiofibular-ligament",
+    "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 9
+      },
+      {
+        "source": "sindesmose-tibiofibular",
+        "page": 2
+      },
+      {
+        "source": "entorse-lateral-do-tornozelo",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "lig-lisfranc",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "A lesão de Lisfranc sem fratura é fácil de ver e quase nunca passa despercebida.",
+    "statementTrue": false,
+    "explanation": "Passa despercebida em até 20% dos casos.",
+    "conceptId": "joints--cuneometatarsal-interosseus-ligaments",
+    "taxonomyId": "membros-inferiores--tornozelo-e-pe",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "articulacao-de-lisfranc",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "lig-dedo-preso",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Dedo da mão preso em flexão. Num estudo de três semanas, o que ganhou mais movimento com a órtese elástica?",
+    "choices": [
+      {
+        "text": "Usar mais de 20 horas ao dia",
+        "correct": true,
+        "explanation": "Ganhou 29 graus."
+      },
+      {
+        "text": "Usar 12 horas ao dia",
+        "correct": false,
+        "explanation": "Ganhou 19 graus."
+      }
+    ],
+    "explanation": "Conta o tempo total de uso.",
+    "conceptId": "joints--articular-capsules-of-proximal-interphalangeal-joints",
+    "taxonomyId": "membros-superiores--punho-e-mao",
+    "difficulty": "DIFICIL",
+    "refs": [
+      {
+        "source": "rigidez-do-dedo-e-ortese",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "lig-estalo-da-mandibula",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "Estalo ao abrir a boca, sem dor nem travamento, em geral precisa de tratamento.",
+    "statementTrue": false,
+    "explanation": "Pode ser o disco voltando ao lugar. Sem dor nem travamento, em geral não se trata.",
+    "conceptId": "joints--articular-disc-of-temporomandibular-joint",
+    "taxonomyId": "cabeca-e-pescoco--articulacoes",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "disco-da-atm",
+        "page": 1,
+        "to": 2
+      }
+    ]
+  },
+  {
+    "id": "lig-disco-de-c5-c6",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Hérnia de disco entre C5 e C6. Onde costuma doer?",
+    "choices": [
+      {
+        "text": "No pescoço, no ombro e no braço",
+        "correct": true,
+        "explanation": "O braço dói mesmo com o problema no pescoço."
+      },
+      {
+        "text": "Na nádega e na perna",
+        "correct": false,
+        "explanation": "Isso é das hérnias da lombar, como L4-L5."
+      },
+      {
+        "text": "No cóccix, ao sentar",
+        "correct": false,
+        "explanation": "Isso é a coccidínia."
+      }
+    ],
+    "explanation": "Mobilização do pescoço com exercício pode aliviar, mas a prova ainda é fraca.",
+    "conceptId": "joints--intervertebral-disc-c5-c6",
+    "taxonomyId": "tronco--coluna-vertebral",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 7
+      },
+      {
+        "source": "terapia-manual-na-radiculopatia-cervical",
+        "page": 1
+      },
+      {
+        "source": "exercicio-na-hernia-lombar",
+        "page": 1
+      },
+      {
+        "source": "reabsorcao-da-hernia-lombar",
+        "page": 1
+      },
+      {
+        "source": "coccidinia",
+        "page": 1
+      }
+    ]
+  }
+]

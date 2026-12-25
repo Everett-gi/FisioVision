@@ -1,0 +1,2807 @@
+[
+ {
+  "conceptId": "atlas--nervo-frenico",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Move o diafragma. Lesão da medula abaixo do meio do pescoço não tira a respiração, porque o nervo já saiu de C3 a C5.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervos espinais de C3 a C5.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "fma",
+      "page": 6191
+     },
+     {
+      "source": "gray-1910",
+      "page": 1027
+     }
+    ]
+   },
+   "passa": {
+    "text": "Costuma descer pelo pescoço sobre o escaleno anterior e segue pelo tórax até o diafragma.",
+    "refs": [
+     {
+      "source": "plexo-braquial",
+      "page": 5
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "gray-1910",
+      "page": 1027
+     }
+    ]
+   },
+   "move": {
+    "text": "Diafragma.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     },
+     {
+      "source": "fma",
+      "page": 6191
+     }
+    ]
+   },
+   "sente": {
+    "text": "O diafragma. Como as fibras entram na medula junto com as do pescoço e do ombro, um problema perto do diafragma pode doer no ombro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "fma",
+      "page": 6191
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--intercostal-nerves",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Os de baixo também movem o abdome.",
+    "refs": [
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 121
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 122
+     }
+    ]
+   },
+   "sai": {
+    "text": "Ramos anteriores dos nervos torácicos. Não formam plexo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "fma",
+      "page": 6028
+     },
+     {
+      "source": "gray-1910",
+      "page": 1043
+     }
+    ]
+   },
+   "passa": {
+    "text": "Correm entre as costelas. Os de T7 para baixo seguem para a parede do abdome, entre o oblíquo interno e o transverso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 1043
+     }
+    ]
+   },
+   "move": {
+    "text": "Os músculos entre as costelas e, nos de baixo, os músculos da parede do abdome.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 123
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 121
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 122
+     },
+     {
+      "source": "fma",
+      "page": 6028
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele do tórax e do abdome, por um ramo lateral e um ramo anterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 6028
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 1043
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--nervos-esplancnicos",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Tronco simpático torácico.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 6280
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "gray-1910",
+      "page": 1074
+     }
+    ]
+   },
+   "passa": {
+    "text": "Passam pelos gânglios do tronco sem parar neles e chegam aos gânglios na frente da coluna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "gray-1910",
+      "page": 1074
+     }
+    ]
+   },
+   "move": {
+    "text": "Levam o comando simpático para órgãos do abdome, como o estômago.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--sympathetic-trunk",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Lesão alta do plexo braquial, em C8 e T1, pode atingir este caminho. A pupila fica pequena e a pálpebra cai do mesmo lado.",
+    "refs": [
+     {
+      "source": "plexo-braquial-no-esporte",
+      "page": 8
+     }
+    ]
+   },
+   "sai": {
+    "text": "Recebe fibras da medula torácica e do começo da lombar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "gray-1910",
+      "page": 1069
+     }
+    ]
+   },
+   "passa": {
+    "text": "É uma fila de gânglios ligados entre si, ao lado da coluna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "gray-1910",
+      "page": 1069
+     }
+    ]
+   },
+   "move": {
+    "text": "Órgãos, vasos e glândulas. Acelera o coração e a respiração e manda mais sangue para os músculos em situação de esforço ou perigo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--ganglia-of-sympathetic-trunk",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Fazem parte do tronco simpático, ao lado da coluna. No pescoço são três.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     },
+     {
+      "source": "gray-1910",
+      "page": 1069
+     }
+    ]
+   },
+   "passa": {
+    "text": "Neles a fibra que vem da medula passa o comando para a fibra que vai até o órgão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--sympathetic-nerves",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Tronco simpático e gânglios na frente da coluna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   },
+   "move": {
+    "text": "Órgãos, vasos e glândulas, no sistema simpático.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 15
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--iliohypogastric-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Plexo lombar, com fibras de L1 e às vezes de T12.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 2
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 1048
+     }
+    ]
+   },
+   "passa": {
+    "text": "Aparece ao lado do psoas e segue pela parede do abdome, entre o oblíquo interno e o transverso, perto da crista ilíaca.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 2
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 1048
+     }
+    ]
+   },
+   "move": {
+    "text": "Partes do transverso do abdome e do oblíquo interno.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1048
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele acima do púbis e do lado da nádega.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--ilio-inguinal-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Dor na virilha pode vir deste nervo, do ílio-hipogástrico ou do genitofemoral. As áreas deles na pele se misturam.",
+    "refs": [
+     {
+      "source": "nervo-genitofemoral",
+      "page": 1
+     }
+    ]
+   },
+   "sai": {
+    "text": "Plexo lombar, com fibras de L1.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 1049
+     }
+    ]
+   },
+   "passa": {
+    "text": "Aparece ao lado do psoas e segue pela parede do abdome até a virilha, entre o oblíquo interno e o transverso.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 2
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 1049
+     }
+    ]
+   },
+   "move": {
+    "text": "Partes do transverso do abdome e do oblíquo interno.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1049
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele do alto e do lado de dentro da coxa e da região genital.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "nervos-da-parede-do-abdome",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 1049
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--genitofemoral-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "A lesão causa dor e formigamento na virilha. É fácil confundir com os nervos ilioinguinal e ílio-hipogástrico.",
+    "refs": [
+     {
+      "source": "nervo-genitofemoral",
+      "page": 1
+     },
+     {
+      "source": "nervo-genitofemoral",
+      "page": 2
+     }
+    ]
+   },
+   "sai": {
+    "text": "Plexo lombar, com fibras de L1 e L2.",
+    "refs": [
+     {
+      "source": "nervo-genitofemoral",
+      "page": 2
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 291065
+     },
+     {
+      "source": "gray-1910",
+      "page": 1050
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce sobre o psoas maior e se divide em ramo genital e ramo femoral acima do ligamento inguinal.",
+    "refs": [
+     {
+      "source": "nervo-genitofemoral",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 1050
+     }
+    ]
+   },
+   "move": {
+    "text": "Cremaster, no homem.",
+    "refs": [
+     {
+      "source": "nervo-genitofemoral",
+      "page": 2
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele do alto da frente da coxa e parte da região genital.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "nervo-genitofemoral",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--genital-branch-of-genitofemoral-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo genitofemoral.",
+    "refs": [
+     {
+      "source": "nervo-genitofemoral",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 20560
+     },
+     {
+      "source": "gray-1910",
+      "page": 1050
+     }
+    ]
+   },
+   "passa": {
+    "text": "Entra no canal inguinal, ao lado do cordão espermático ou do ligamento redondo.",
+    "refs": [
+     {
+      "source": "nervo-genitofemoral",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 1050
+     }
+    ]
+   },
+   "move": {
+    "text": "Cremaster, no homem.",
+    "refs": [
+     {
+      "source": "nervo-genitofemoral",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 1050
+     }
+    ]
+   },
+   "sente": {
+    "text": "Parte do escroto ou, na mulher, do monte do púbis e do lábio maior.",
+    "refs": [
+     {
+      "source": "nervo-genitofemoral",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--femoral-branch-of-genitofemoral-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo genitofemoral.",
+    "refs": [
+     {
+      "source": "nervo-genitofemoral",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 16496
+     },
+     {
+      "source": "gray-1910",
+      "page": 1050
+     }
+    ]
+   },
+   "passa": {
+    "text": "Segue junto dos vasos femorais para a coxa.",
+    "refs": [
+     {
+      "source": "nervo-genitofemoral",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 1050
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele do alto da frente da coxa.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 16496
+     },
+     {
+      "source": "gray-1910",
+      "page": 1050
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--femoral-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Move o quadríceps. Flexão do quadril e extensão do joelho dependem dele.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 5
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 13
+     }
+    ]
+   },
+   "sai": {
+    "text": "Plexo lombar, com fibras de L2 a L4.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 1052
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce entre o psoas e o ilíaco, passa por baixo do ligamento inguinal, ao lado da artéria femoral, e se divide na coxa.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 5
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     },
+     {
+      "source": "gray-1910",
+      "page": 1052
+     }
+    ]
+   },
+   "move": {
+    "text": "Ilíaco, pectíneo, sartório e quadríceps.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 5
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 13
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 141
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 146
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 148
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele da frente e do lado de dentro da coxa e, pelo nervo safeno, o lado de dentro da perna.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 13
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 21
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-cutaneous-branches-of-femoral-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Podem ser lesados em cirurgia, como a prótese total do joelho.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervo femoral, na coxa.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     },
+     {
+      "source": "gray-1910",
+      "page": 1053
+     }
+    ]
+   },
+   "passa": {
+    "text": "Dividem-se em ramo intermédio e ramo medial e passam pelo sartório até a pele.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1053
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele da frente e do lado de dentro da coxa.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 13
+     },
+     {
+      "source": "gray-1910",
+      "page": 1053
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--saphenous-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Pode ser lesado em cirurgia do joelho, como a do ligamento cruzado anterior, a do menisco e a prótese.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervo femoral. É o fim dele, já só sensitivo.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 21
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 13
+     },
+     {
+      "source": "gray-1910",
+      "page": 1054
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce com a artéria femoral pelo canal dos adutores, sai perto do joelho e acompanha a veia safena magna até o tornozelo.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 21
+     },
+     {
+      "source": "fma",
+      "page": 45262
+     },
+     {
+      "source": "gray-1910",
+      "page": 1054
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele do lado de dentro do joelho, da perna e do tornozelo.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 21
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 13
+     },
+     {
+      "source": "gray-1910",
+      "page": 1054
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Pode ficar preso no canal dos adutores, por baixo do sartório.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--infrapatellar-branch-of-saphenous-nerve",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Nervo safeno, perto da saída do canal dos adutores.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 21
+     },
+     {
+      "source": "gray-1910",
+      "page": 1054
+     }
+    ]
+   },
+   "passa": {
+    "text": "Vem para baixo da pele entre o vasto medial e o sartório.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 21
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele abaixo e do lado de dentro da patela.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 21
+     },
+     {
+      "source": "gray-1910",
+      "page": 1054
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--medial-crural-cutaneous-branches-of-saphenous-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo safeno.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 21
+     },
+     {
+      "source": "gray-1910",
+      "page": 1054
+     }
+    ]
+   },
+   "passa": {
+    "text": "Descem pela borda da tíbia, junto com a veia safena magna.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 21
+     },
+     {
+      "source": "gray-1910",
+      "page": 1054
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele do lado de dentro da perna e do tornozelo.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 21
+     },
+     {
+      "source": "gray-1910",
+      "page": 1054
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lateral-femoral-cutaneous-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Queimação e dormência na frente e do lado da coxa, sem fraqueza, é a meralgia parestésica. Roupa ou cinto apertado, ganho de peso e gravidez ajudam a causar.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 18
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     }
+    ]
+   },
+   "sai": {
+    "text": "Plexo lombar, com fibras de L2 e L3.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 18
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 1050
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce sobre o ilíaco e passa por baixo do ligamento inguinal, junto da espinha ilíaca anterossuperior.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 18
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     },
+     {
+      "source": "gray-1910",
+      "page": 1050
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele da frente e do lado da coxa.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 18
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     }
+    ]
+   },
+   "lesao": {
+    "text": "O ponto mais comum de compressão é o ligamento inguinal. O nervo é só sensitivo: não há perda de força.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--obturator-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Dor na virilha ou do lado de dentro da coxa, com adutores fracos, pode vir dele. No atleta, a lesão crônica dos adutores pode formar faixas que o prendem.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     }
+    ]
+   },
+   "sai": {
+    "text": "Plexo lombar, com fibras de L2 a L4.",
+    "refs": [
+     {
+      "source": "nervo-obturatorio",
+      "page": 1
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 1050
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce por dentro do psoas, corre pela parede da pelve e chega à coxa pelo canal obturatório.",
+    "refs": [
+     {
+      "source": "nervo-obturatorio",
+      "page": 1
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     }
+    ]
+   },
+   "move": {
+    "text": "Adutores da coxa, grácil e obturador externo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 144
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 145
+     }
+    ]
+   },
+   "sente": {
+    "text": "Parte das articulações do quadril e do joelho e, em algumas pessoas, a pele do lado de dentro da coxa.",
+    "refs": [
+     {
+      "source": "nervo-obturatorio",
+      "page": 2
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Costuma ficar preso no canal obturatório. Dá dor na virilha, adutores fracos e marcha de base larga.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-branch-of-obturator-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo obturatório.",
+    "refs": [
+     {
+      "source": "nervo-obturatorio",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 45306
+     }
+    ]
+   },
+   "move": {
+    "text": "Adutor longo, adutor curto e grácil.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 45306
+     },
+     {
+      "source": "nervo-obturatorio",
+      "page": 3
+     }
+    ]
+   },
+   "sente": {
+    "text": "Em parte das pessoas, a pele do lado de dentro da coxa.",
+    "refs": [
+     {
+      "source": "nervo-obturatorio",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 45306
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-branch-of-obturator-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo obturatório.",
+    "refs": [
+     {
+      "source": "nervo-obturatorio",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 45307
+     }
+    ]
+   },
+   "passa": {
+    "text": "Corre entre o adutor curto e o adutor magno.",
+    "refs": [
+     {
+      "source": "nervo-obturatorio",
+      "page": 2
+     }
+    ]
+   },
+   "move": {
+    "text": "Adutor magno e, com frequência, o adutor curto. Em algumas pessoas, também o obturador externo.",
+    "refs": [
+     {
+      "source": "nervo-obturatorio",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 45307
+     }
+    ]
+   },
+   "sente": {
+    "text": "Em algumas pessoas, a cápsula do joelho.",
+    "refs": [
+     {
+      "source": "nervo-obturatorio",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 45307
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superior-gluteal-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "A lesão deixa a pelve cair para o lado da perna que está no ar: é a marcha de Trendelenburg.",
+    "refs": [
+     {
+      "source": "nervo-gluteo-superior",
+      "page": 2
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 157
+     }
+    ]
+   },
+   "sai": {
+    "text": "Plexo sacral, com fibras de L4 a S1.",
+    "refs": [
+     {
+      "source": "nervo-gluteo-superior",
+      "page": 1
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 16510
+     },
+     {
+      "source": "gray-1910",
+      "page": 1057
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai da pelve pelo forame isquiático maior. É o único nervo que passa acima do piriforme.",
+    "refs": [
+     {
+      "source": "nervo-gluteo-superior",
+      "page": 1
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 1057
+     }
+    ]
+   },
+   "move": {
+    "text": "Glúteo médio, glúteo mínimo e tensor da fáscia lata.",
+    "refs": [
+     {
+      "source": "nervo-gluteo-superior",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 16510
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 143
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 146
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--nervo-gluteo-inferior",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Plexo sacral, com fibras de L5 a S2.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 16511
+     },
+     {
+      "source": "gray-1910",
+      "page": 1057
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai da pelve pelo forame isquiático maior, abaixo do piriforme, do lado de dentro do nervo isquiático.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 16511
+     },
+     {
+      "source": "gray-1910",
+      "page": 1057
+     }
+    ]
+   },
+   "move": {
+    "text": "Glúteo máximo.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 16511
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 142
+     },
+     {
+      "source": "gray-1910",
+      "page": 1057
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-femoral-cutaneous-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Fica perto da origem dos isquiotibiais. A causa mais comum de lesão é a lesão desses músculos.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     }
+    ]
+   },
+   "sai": {
+    "text": "Plexo sacral, com fibras de S1 a S3.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 17
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 45337
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai da pelve pelo forame isquiático maior e desce ao lado do nervo isquiático. Na coxa, corre sobre o bíceps femoral até perto do joelho.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 17
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 45337
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele de baixo da nádega e de trás da coxa.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 17
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--anterior-root-of-posterior-femoral-cutaneous-nerve",
+  "type": "NERVO",
+  "group": "raízes do nervo cutâneo femoral posterior",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Ramos sacrais de S1 a S3. As raízes se juntam e formam o nervo cutâneo femoral posterior.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 17
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-root-of-posterior-femoral-cutaneous-nerve",
+  "type": "NERVO",
+  "group": "raízes do nervo cutâneo femoral posterior",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Ramos sacrais de S1 a S3. As raízes se juntam e formam o nervo cutâneo femoral posterior.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 17
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--nerve-to-piriformis-muscle",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Plexo sacral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16509
+     }
+    ]
+   },
+   "move": {
+    "text": "Piriforme.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 16509
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--nerve-to-quadratus-femoris-muscle",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Plexo sacral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 78705
+     },
+     {
+      "source": "gray-1910",
+      "page": 1057
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai da pelve pelo forame isquiático maior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 78705
+     },
+     {
+      "source": "gray-1910",
+      "page": 1057
+     }
+    ]
+   },
+   "move": {
+    "text": "Quadrado femoral e gêmeo inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 78705
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 147
+     },
+     {
+      "source": "gray-1910",
+      "page": 1057
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--pudendal-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Dor entre as pernas que piora sentado e não acorda à noite sugere este nervo preso. O ponto doloroso fica do lado de dentro do ísquio.",
+    "refs": [
+     {
+      "source": "sindrome-glutea-profunda",
+      "page": 5
+     },
+     {
+      "source": "sindrome-glutea-profunda",
+      "page": 3
+     },
+     {
+      "source": "nervo-pudendo",
+      "page": 1
+     }
+    ]
+   },
+   "sai": {
+    "text": "Plexo sacral, com fibras de S2 a S4.",
+    "refs": [
+     {
+      "source": "nervo-pudendo",
+      "page": 1
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 6
+     },
+     {
+      "source": "gray-1910",
+      "page": 1064
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai da pelve pelo forame isquiático maior, contorna a espinha isquiática e volta pelo forame menor. Depois corre dentro do canal do pudendo.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 6
+     },
+     {
+      "source": "nervo-pudendo",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 1064
+     }
+    ]
+   },
+   "move": {
+    "text": "Os esfíncteres externos do ânus e da uretra.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "nervo-pudendo",
+      "page": 2
+     }
+    ]
+   },
+   "sente": {
+    "text": "Os genitais externos e a pele em volta do ânus.",
+    "refs": [
+     {
+      "source": "nervo-pudendo",
+      "page": 1
+     },
+     {
+      "source": "nervo-pudendo",
+      "page": 2
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Dor no períneo, nos genitais e em volta do ânus, pior ao sentar. O canal do pudendo é o ponto mais conhecido de compressão.",
+    "refs": [
+     {
+      "source": "nervo-pudendo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--sciatic-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Dor na nádega que desce pela perna pode vir da coluna ou do quadril. Antes de falar em síndrome do piriforme é preciso excluir a coluna lombar.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 4
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 3
+     }
+    ]
+   },
+   "sai": {
+    "text": "Plexo sacral, com fibras de L4 a S3.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 3
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 19034
+     },
+     {
+      "source": "gray-1910",
+      "page": 1058
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai da pelve pelo forame isquiático maior, quase sempre abaixo do piriforme. Desce por trás da coxa e se divide em nervo tibial e nervo fibular comum.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 3
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 3
+     },
+     {
+      "source": "fma",
+      "page": 19034
+     },
+     {
+      "source": "gray-1910",
+      "page": 1058
+     }
+    ]
+   },
+   "move": {
+    "text": "Bíceps femoral, semitendíneo, semimembranáceo e parte do adutor magno. Pelos ramos, todos os músculos da perna e do pé.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 3
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 4
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 149
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 150
+     },
+     {
+      "source": "gray-1910",
+      "page": 1058
+     }
+    ]
+   },
+   "sente": {
+    "text": "A perna e o pé, menos o lado de dentro, que é do nervo safeno.",
+    "refs": [
+     {
+      "source": "plexo-lombossacral",
+      "page": 3
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 3
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 21
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Na nádega, pode ser comprimido pelo piriforme, por faixas fibrosas ou entre o ísquio e o fêmur. Dor ao ficar sentado é comum.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 3
+     },
+     {
+      "source": "sindrome-glutea-profunda",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--tibial-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Queimação e formigamento na sola do pé, que piora com a atividade, sugere síndrome do túnel do tarso. Bater atrás do maléolo medial pode provocar o choque (sinal de Tinel).",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 4
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervo isquiático.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 19035
+     },
+     {
+      "source": "gray-1910",
+      "page": 1058
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce por trás da perna, por baixo do gastrocnêmio e do sóleo. Entra no pé pelo túnel do tarso, atrás do maléolo medial, e se divide nos nervos plantares.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1060
+     }
+    ]
+   },
+   "move": {
+    "text": "Os músculos de trás da perna e quase todos os músculos pequenos do pé.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 4
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 168
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 169
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 174
+     },
+     {
+      "source": "gray-1910",
+      "page": 1060
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele de trás e do lado da perna e, pelos nervos plantares, a sola do pé.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1060
+     }
+    ]
+   },
+   "lesao": {
+    "text": "O ponto comum de compressão é o túnel do tarso. Cicatriz de fratura, cisto, tendão inflamado e pé valgo são causas.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--medial-plantar-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Dor no arco do pé e no calcanhar de quem corre pode vir deste nervo: é o \"pé do corredor\".",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 4
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervo tibial, no túnel do tarso.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 44716
+     },
+     {
+      "source": "gray-1910",
+      "page": 1060
+     }
+    ]
+   },
+   "passa": {
+    "text": "Entra na sola do pé por baixo do abdutor do hálux.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1060
+     }
+    ]
+   },
+   "move": {
+    "text": "Abdutor do hálux, flexor curto dos dedos, flexor curto do hálux e primeiro lumbrical.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 4
+     },
+     {
+      "source": "fma",
+      "page": 44716
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 194
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 195
+     },
+     {
+      "source": "gray-1910",
+      "page": 1060
+     }
+    ]
+   },
+   "sente": {
+    "text": "A sola do hálux, do segundo, do terceiro e de metade do quarto dedo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1061
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Pode ser comprimido onde os tendões dos flexores longos se cruzam, perto do navicular.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--lateral-plantar-nerve",
+  "type": "NERVO",
+  "fields": {
+   "sai": {
+    "text": "Nervo tibial, no túnel do tarso.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 44724
+     },
+     {
+      "source": "gray-1910",
+      "page": 1061
+     }
+    ]
+   },
+   "move": {
+    "text": "Quadrado plantar, abdutor e flexor do dedo mínimo, adutor do hálux, interósseos e os lumbricais do segundo ao quarto.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 5
+     },
+     {
+      "source": "fma",
+      "page": 44724
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 195
+     },
+     {
+      "source": "gray-1910",
+      "page": 1061
+     }
+    ]
+   },
+   "sente": {
+    "text": "A sola do dedo mínimo e de metade do quarto dedo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 1061
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Formigamento e dormência no terço de fora da sola do pé. O primeiro ramo dele pode ficar preso por baixo do abdutor do hálux, em quem corre longas distâncias.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--common-plantar-digital-branches-of-medial-plantar-nerve",
+  "type": "NERVO",
+  "group": "nervos digitais da sola do pé",
+  "fields": {
+   "pratica": {
+    "text": "Entre as cabeças dos metatarsos o nervo pode engrossar: é o neuroma de Morton, mais comum entre o terceiro e o quarto dedo. Salto alto e panturrilha encurtada favorecem.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 6
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervo plantar medial.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 6
+     },
+     {
+      "source": "gray-1910",
+      "page": 1061
+     }
+    ]
+   },
+   "passa": {
+    "text": "Correm em túneis estreitos entre as cabeças dos metatarsos, por baixo dos ligamentos que as unem.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 6
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Dor na sola, perto das cabeças dos metatarsos, que pode correr para os dedos com formigamento. Apertar o espaço entre os metatarsos dói.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--common-plantar-digital-branches-of-lateral-plantar-nerve",
+  "type": "NERVO",
+  "group": "nervos digitais da sola do pé",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo plantar lateral.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 6
+     },
+     {
+      "source": "gray-1910",
+      "page": 1061
+     }
+    ]
+   },
+   "passa": {
+    "text": "Correm em túneis estreitos entre as cabeças dos metatarsos. Um ramo se junta ao do nervo plantar medial no terceiro espaço.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 6
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--proper-plantar-digital-branches-of-medial-plantar-nerve",
+  "type": "NERVO",
+  "group": "nervos digitais da sola do pé",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Ramos digitais comuns do nervo plantar medial.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 6
+     },
+     {
+      "source": "gray-1910",
+      "page": 1061
+     }
+    ]
+   },
+   "sente": {
+    "text": "A sola do hálux, do segundo, do terceiro e do lado de dentro do quarto dedo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1061
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--proper-plantar-digital-branches-of-lateral-plantar-nerve",
+  "type": "NERVO",
+  "group": "nervos digitais da sola do pé",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Ramos digitais comuns do nervo plantar lateral.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 6
+     },
+     {
+      "source": "gray-1910",
+      "page": 1061
+     }
+    ]
+   },
+   "sente": {
+    "text": "A sola do dedo mínimo e do lado de fora do quarto dedo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 1061
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--medial-sural-cutaneous-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo tibial, atrás do joelho.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 44687
+     },
+     {
+      "source": "gray-1910",
+      "page": 1060
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce pela panturrilha e se junta ao ramo que vem do fibular comum para formar o nervo sural.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--sural-communicating-branch-of-common-fibular-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo fibular comum, pelo nervo cutâneo sural lateral.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1062
+     }
+    ]
+   },
+   "passa": {
+    "text": "Junta-se ao nervo cutâneo sural medial no meio da panturrilha e forma o nervo sural.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--sural-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Fratura da fíbula, estiramento e lesão ou sutura do tendão calcâneo podem irritá-lo. A dor fica do lado de fora do tornozelo e do pé e piora ao virar o pé para dentro e para baixo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     },
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     }
+    ]
+   },
+   "sai": {
+    "text": "União de um ramo do nervo tibial com um ramo do fibular comum.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce com a veia safena parva, entre o tendão calcâneo e os fibulares, e passa atrás do maléolo lateral.",
+    "refs": [
+     {
+      "source": "nervos-da-pele-dos-membros",
+      "page": 4
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele do lado de fora do tornozelo e do pé, até o dedo mínimo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     },
+     {
+      "source": "fma",
+      "page": 44688
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Formigamento ou dor do lado do tornozelo e do pé, sem perda de força, porque é só sensitivo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--common-fibular-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "É o nervo mais lesado da perna. Fica quase sem proteção no colo da fíbula: gesso curto, muito tempo agachado ou uma pancada ali pode deixar o pé caído.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 8
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervo isquiático, no alto da fossa poplítea.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 19039
+     },
+     {
+      "source": "gray-1910",
+      "page": 1062
+     }
+    ]
+   },
+   "passa": {
+    "text": "Acompanha o bíceps femoral, contorna o colo da fíbula e se divide em fibular superficial e fibular profundo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 6
+     },
+     {
+      "source": "gray-1910",
+      "page": 1062
+     }
+    ]
+   },
+   "move": {
+    "text": "A cabeça curta do bíceps femoral e, pelos ramos, os músculos da frente e do lado da perna.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 6
+     },
+     {
+      "source": "fma",
+      "page": 19039
+     },
+     {
+      "source": "plexo-lombossacral",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 1062
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele da frente e do lado da perna e o dorso do pé.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 6
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Pé caído: a pessoa não consegue levantar o pé, e ele bate no chão ao andar.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--superficial-fibular-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "A entorse em inversão pode esticá-lo onde ele atravessa a fáscia, na parte de baixo da perna. O formigamento poupa o espaço entre o hálux e o segundo dedo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervo fibular comum.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 6
+     },
+     {
+      "source": "gray-1910",
+      "page": 1063
+     }
+    ]
+   },
+   "passa": {
+    "text": "Desce entre o fibular longo e o extensor longo dos dedos e atravessa a fáscia na parte de baixo da perna.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     },
+     {
+      "source": "gray-1910",
+      "page": 1063
+     }
+    ]
+   },
+   "move": {
+    "text": "Fibular longo e fibular curto.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44699
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 170
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 171
+     },
+     {
+      "source": "gray-1910",
+      "page": 1063
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele da frente e do lado da perna e o dorso do pé, menos entre o hálux e o segundo dedo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     }
+    ]
+   },
+   "lesao": {
+    "text": "Formigamento do lado da perna e no dorso do pé. Fraqueza dos fibulares é rara.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--deep-fibular-nerve",
+  "type": "NERVO",
+  "fields": {
+   "pratica": {
+    "text": "Sapato apertado ou salto alto pode comprimi-lo na frente do tornozelo. A pele dele fica entre o hálux e o segundo dedo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     }
+    ]
+   },
+   "sai": {
+    "text": "Nervo fibular comum, no colo da fíbula.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 8
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 6
+     },
+     {
+      "source": "gray-1910",
+      "page": 1062
+     }
+    ]
+   },
+   "passa": {
+    "text": "Vai para a frente da perna, desce com a artéria tibial anterior sobre a membrana interóssea e chega ao dorso do pé.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 8
+     },
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     },
+     {
+      "source": "gray-1910",
+      "page": 1062
+     }
+    ]
+   },
+   "move": {
+    "text": "Tibial anterior, extensores longos dos dedos e do hálux, fibular terceiro e extensores curtos do pé.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 171
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 194
+     }
+    ]
+   },
+   "sente": {
+    "text": "A pele entre o hálux e o segundo dedo e parte das articulações do tornozelo e do pé.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 44771
+     }
+    ]
+   },
+   "lesao": {
+    "text": "No tornozelo: formigamento no dorso do pé, dor e fraqueza do extensor curto dos dedos.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--muscular-branches-of-deep-fibular-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo fibular profundo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 75509
+     }
+    ]
+   },
+   "move": {
+    "text": "Tibial anterior, extensor longo dos dedos, extensor longo do hálux e fibular terceiro.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 171
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 172
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 173
+     },
+     {
+      "source": "gray-1910",
+      "page": 1062
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--dorsal-digital-branches-of-deep-fibular-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Ramo terminal medial do nervo fibular profundo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 44771
+     }
+    ]
+   },
+   "sente": {
+    "text": "Os lados do hálux e do segundo dedo que se olham.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 44786
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--dorsal-digital-branches-of-superficial-fibular-nerve",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervos cutâneos dorsais do pé, que vêm do fibular superficial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44699
+     },
+     {
+      "source": "gray-1910",
+      "page": 1063
+     }
+    ]
+   },
+   "sente": {
+    "text": "O dorso dos dedos do pé, menos entre o hálux e o segundo.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     },
+     {
+      "source": "gray-1910",
+      "page": 1063
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--medial-dorsal-cutaneous-nerve-of-foot",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo fibular superficial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44809
+     },
+     {
+      "source": "gray-1910",
+      "page": 1063
+     }
+    ]
+   },
+   "sente": {
+    "text": "Parte da pele do dorso do pé, do lado de dentro.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 44809
+     },
+     {
+      "source": "gray-1910",
+      "page": 1063
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--intermediate-dorsal-cutaneous-nerve-of-foot",
+  "type": "NERVO",
+  "cards": false,
+  "fields": {
+   "sai": {
+    "text": "Nervo fibular superficial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 44810
+     },
+     {
+      "source": "gray-1910",
+      "page": 1063
+     }
+    ]
+   },
+   "sente": {
+    "text": "Parte da pele do dorso do pé, do lado de fora.",
+    "refs": [
+     {
+      "source": "compressao-de-nervos-da-perna",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 44810
+     },
+     {
+      "source": "gray-1910",
+      "page": 1063
+     }
+    ]
+   }
+  }
+ }
+]

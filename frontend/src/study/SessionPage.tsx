@@ -12,6 +12,7 @@ import {
   type StudySearch,
   unwrap,
 } from '../api/client'
+import { SYSTEMS } from '../lab/systems'
 import { Link, useSearch } from '../nav'
 import { FormError } from '../ui/forms'
 import { LinkedText } from '../ui/LinkedText'
@@ -80,6 +81,8 @@ function Session() {
 function Progress({ data, answered, search }: { data: NextCard; answered: number; search: StudySearch }) {
   const regions = useQuery(regionsQuery)
   const region = regions.data?.find((r) => r.id === search.regiao)?.name
+  const system = SYSTEMS.find((s) => s.id === search.sistema)?.name
+  const chosen = [region, system, search.tipo && FIELD_LABELS[search.tipo]].filter(Boolean)
   const { learning, review, new: fresh } = data.counts
   return (
     <div className={css.progress}>
@@ -87,8 +90,8 @@ function Progress({ data, answered, search }: { data: NextCard; answered: number
         Sair da sessão
       </Link>
       <p aria-live="polite">
-        {[region, search.tipo && FIELD_LABELS[search.tipo]].filter(Boolean).join(' · ')}
-        {(region || search.tipo) && ' · '}
+        {chosen.join(' · ')}
+        {chosen.length > 0 && ' · '}
         Falta: {learning} aprendendo, {review} {review === 1 ? 'revisão' : 'revisões'}, {fresh}{' '}
         {fresh === 1 ? 'novo' : 'novos'} · {answered} {answered === 1 ? 'respondido' : 'respondidos'}
       </p>

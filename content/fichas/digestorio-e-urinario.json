@@ -1,0 +1,2246 @@
+[
+ {
+  "conceptId": "organs--tongue",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "Língua fraca dificulta engolir e aumenta o risco de engasgo. O treino de força da língua melhora a força, sobretudo no idoso.",
+    "refs": [
+     {
+      "source": "forca-da-lingua",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Assoalho da boca. Prende-se à mandíbula, ao osso hioide e ao osso temporal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 54640
+     }
+    ]
+   },
+   "partes": {
+    "text": "Músculos de dentro, que mudam a forma dela, e músculos de fora, que a movem.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Mistura e empurra a comida, sente o gosto e ajuda a falar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Artéria lingual.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 54640
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--gingiva",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Cobre o osso em volta da base dos dentes.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 59762
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--soft-palate",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Parte de trás do céu da boca. É feito de músculo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 55021
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Sobe quando se engole e impede que a comida vá para o nariz.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--uvula-of-palate",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Pende do meio da borda de trás do palato mole.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 55022
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Sobe com o palato mole quando se engole e ajuda a fechar o nariz.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--parotid-gland",
+  "type": "GLANDULA",
+  "fields": {
+   "pratica": {
+    "text": "O nervo facial fica junto dela e pode ser lesado na cirurgia da glândula.",
+    "refs": [
+     {
+      "source": "parotida-e-nervo-facial",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Na frente da orelha, entre a pele e o masseter.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 320436
+     }
+    ]
+   },
+   "produz": {
+    "text": "Saliva, que molha a comida e começa a digerir o amido.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--accessory-parotid-gland",
+  "type": "GLANDULA",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Bochecha, separada da parótida.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 320438
+     }
+    ]
+   },
+   "produz": {
+    "text": "Saliva.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 320438
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--submandibular-gland",
+  "type": "GLANDULA",
+  "fields": {
+   "onde": {
+    "text": "Assoalho da boca, sob a mandíbula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 55093
+     }
+    ]
+   },
+   "produz": {
+    "text": "Saliva.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--sublingual-gland",
+  "type": "GLANDULA",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Assoalho da boca, sob a língua.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 320440
+     }
+    ]
+   },
+   "produz": {
+    "text": "Saliva mais grossa, com muito muco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--parotid-duct",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Abre na bochecha, perto do segundo molar de cima.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 10420
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva a saliva da parótida para a boca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--submandibular-duct",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Assoalho da boca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 86266
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva a saliva da glândula submandibular para a boca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--upper-medial-incisor",
+  "type": "ORGAO",
+  "group": "Dentes",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente da arcada de cima, junto ao meio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 290180
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Corta a comida.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--lower-medial-incisor",
+  "type": "ORGAO",
+  "group": "Dentes",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente da arcada de baixo, junto ao meio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 290182
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Corta a comida.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--upper-lateral-incisor",
+  "type": "ORGAO",
+  "group": "Dentes",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente da arcada de cima, ao lado do incisivo central.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 290194
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Corta a comida.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--lower-lateral-incisor",
+  "type": "ORGAO",
+  "group": "Dentes",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Frente da arcada de baixo, ao lado do incisivo central.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 290197
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Corta a comida.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--upper-canine",
+  "type": "ORGAO",
+  "group": "Dentes",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Ao lado dos incisivos, na arcada de cima.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 290216
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Rasga a comida.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--lower-canine",
+  "type": "ORGAO",
+  "group": "Dentes",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Ao lado dos incisivos, na arcada de baixo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 290214
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Rasga a comida.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--upper-first-premolar",
+  "type": "ORGAO",
+  "group": "Dentes",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás do canino, na arcada de cima.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 55801
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Amassa a comida.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--lower-first-premolar",
+  "type": "ORGAO",
+  "group": "Dentes",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás do canino, na arcada de baixo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 55803
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Amassa a comida.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--upper-second-premolar",
+  "type": "ORGAO",
+  "group": "Dentes",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás do primeiro pré-molar, na arcada de cima.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 55802
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Amassa a comida.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--lower-second-premolar",
+  "type": "ORGAO",
+  "group": "Dentes",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás do primeiro pré-molar, na arcada de baixo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 55804
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Amassa a comida.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--upper-first-molar-tooth",
+  "type": "ORGAO",
+  "group": "Dentes",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás dos pré-molares, na arcada de cima.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 290269
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tritura a comida antes de engolir.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--lower-first-molar-tooth",
+  "type": "ORGAO",
+  "group": "Dentes",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás dos pré-molares, na arcada de baixo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 290275
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tritura a comida antes de engolir.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--upper-second-molar-tooth",
+  "type": "ORGAO",
+  "group": "Dentes",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás do primeiro molar, na arcada de cima.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 290271
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tritura a comida antes de engolir.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--lower-second-molar-tooth",
+  "type": "ORGAO",
+  "group": "Dentes",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Atrás do primeiro molar, na arcada de baixo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 290277
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tritura a comida antes de engolir.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--nasopharynx",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte de cima da garganta, atrás do nariz.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 54878
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Só passa ar. A tuba auditiva abre aqui.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 54878
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--oropharynx",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte do meio da garganta, atrás da boca.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 54879
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Passam ar e comida.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--laryngopharynx",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "Aqui o caminho do ar e o da comida se separam. Se a deglutição falha, a comida pode ir para a traqueia.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   "onde": {
+    "text": "Parte de baixo da garganta. Termina na laringe, na frente, e no esôfago, atrás.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 54880
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Passam ar e comida.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--oesophagus",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Tubo de músculo da faringe ao estômago. Desce pelo tórax, atrás da traqueia.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7131
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva a comida até o estômago com ondas de contração.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Ramos esofágicos da aorta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 7131
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--stomach",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "No refluxo, a respiração com o diafragma melhorou os sintomas em estudos pequenos. A certeza ainda é baixa.",
+    "refs": [
+     {
+      "source": "respiracao-e-refluxo",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Alto do abdome, sob o diafragma, entre o esôfago e o duodeno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 7148
+     }
+    ]
+   },
+   "partes": {
+    "text": "Cárdia, fundo, corpo e piloro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Guarda a comida, mistura com o ácido e começa a digerir as proteínas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Artérias gástricas e gastromentais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7148
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--mucosa-of-stomach",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Forra o estômago por dentro. Faz pregas quando ele está vazio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 14907
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Produz o suco do estômago.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--greater-omentum",
+  "type": "ENVOLTORIO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Avental de peritônio e gordura que pende do estômago, na frente do intestino.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 9580
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Cobre o intestino delgado e o colo transverso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--lesser-omentum",
+  "type": "ENVOLTORIO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Peritônio entre o fígado e a curvatura menor do estômago.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 9715
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Segura o estômago e dá caminho para os vasos do fígado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--mesocolon",
+  "type": "ENVOLTORIO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Peritônio que prende o colo à parede de trás do abdome.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 14645
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Colo transverso e colo sigmoide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--meso-appendix",
+  "type": "ENVOLTORIO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Peritônio que prende o apêndice.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 16549
+     }
+    ]
+   },
+   "envolve": {
+    "text": "Apêndice vermiforme.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 16549
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--duodenum",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Começo do intestino delgado. Faz um C em volta da cabeça do pâncreas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 7206
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Recebe a bile e o suco do pâncreas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--jejunum",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Parte do meio do intestino delgado, entre o duodeno e o íleo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 7207
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Digere e absorve os alimentos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--ceco",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Começo do intestino grosso, logo depois do íleo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 14541
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Recebe o que vem do íleo e absorve água e sais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--vermiform-appendix",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Tubo fino preso ao ceco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 14542
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem tecido de defesa.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Artéria apendicular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14542
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--ascending-colon",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sobe do lado direito do abdome, do ceco até embaixo do fígado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 14545
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Absorve água e leva as fezes adiante.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--transverse-colon",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "Na constipação, a massagem do abdome pode melhorar os sintomas.",
+    "refs": [
+     {
+      "source": "massagem-e-constipacao",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Cruza o abdome da direita para a esquerda, de sob o fígado até sob o baço.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 14546
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Absorve água e leva as fezes adiante.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--descending-colon",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Desce do lado esquerdo do abdome. No laboratório, a peça com este nome junta o colo descendente e o sigmoide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 14547
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Absorve água e leva as fezes adiante.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--sigmoid-colon",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Faz um S do lado esquerdo da pelve até o meio, onde começa o reto. No laboratório, a peça com este nome mostra o reto.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 14548
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva as fezes até o reto.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--reto",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Fim do intestino grosso, na frente do sacro e do cóccix.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 14544
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Recebe as fezes do colo sigmoide. As pregas de dentro separam as fezes dos gases.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--free-taenia",
+  "type": "ORGAO",
+  "group": "Tênias do colo",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "É uma das três faixas de músculo que correm ao longo do colo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 15044
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Ficam contraídas e enrugam o colo em bolsas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--mesocolic-taenia",
+  "type": "ORGAO",
+  "group": "Tênias do colo",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "É uma das três faixas de músculo que correm ao longo do colo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 15042
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Ficam contraídas e enrugam o colo em bolsas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--omental-taenia",
+  "type": "ORGAO",
+  "group": "Tênias do colo",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "É uma das três faixas de músculo que correm ao longo do colo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 15043
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Ficam contraídas e enrugam o colo em bolsas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--liver",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Alto do abdome, à direita, sob o diafragma e protegido pelas costelas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 7197
+     }
+    ]
+   },
+   "partes": {
+    "text": "Lobo direito, grande, e lobo esquerdo, menor.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Produz a bile e processa o que o intestino absorve.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Artéria hepática própria e veia porta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 7197
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--posterior-segment-of-liver-i",
+  "type": "ORGAO",
+  "group": "Segmentos do fígado",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Segmento I, também chamado de lobo caudado. Fica atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13365
+     },
+     {
+      "source": "modelo-dos-segmentos-do-figado",
+      "page": 1
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Divisão usada na cirurgia: são partes que dá para retirar.",
+    "refs": [
+     {
+      "source": "modelo-dos-segmentos-do-figado",
+      "page": 2
+     },
+     {
+      "source": "segmentos-do-figado",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--left-posterior-lateral-segment-of-liver-ii",
+  "type": "ORGAO",
+  "group": "Segmentos do fígado",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Segmento II, no lado esquerdo do fígado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15739
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Divisão usada na cirurgia: são partes que dá para retirar.",
+    "refs": [
+     {
+      "source": "modelo-dos-segmentos-do-figado",
+      "page": 2
+     },
+     {
+      "source": "segmentos-do-figado",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--left-anterior-lateral-segment-of-liver-iii",
+  "type": "ORGAO",
+  "group": "Segmentos do fígado",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Segmento III, no lado esquerdo do fígado, na frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15741
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Divisão usada na cirurgia: são partes que dá para retirar.",
+    "refs": [
+     {
+      "source": "modelo-dos-segmentos-do-figado",
+      "page": 2
+     },
+     {
+      "source": "segmentos-do-figado",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--left-medial-segment-of-liver",
+  "type": "ORGAO",
+  "group": "Segmentos do fígado",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Segmento IV, no lado esquerdo do fígado, na frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15742
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Divisão usada na cirurgia: são partes que dá para retirar.",
+    "refs": [
+     {
+      "source": "modelo-dos-segmentos-do-figado",
+      "page": 2
+     },
+     {
+      "source": "segmentos-do-figado",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--anterior-medial-segment-of-liver-v",
+  "type": "ORGAO",
+  "group": "Segmentos do fígado",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Segmento V, no lado direito do fígado, na frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15743
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Divisão usada na cirurgia: são partes que dá para retirar.",
+    "refs": [
+     {
+      "source": "modelo-dos-segmentos-do-figado",
+      "page": 2
+     },
+     {
+      "source": "segmentos-do-figado",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--anterior-lateral-segment-of-liver-vi",
+  "type": "ORGAO",
+  "group": "Segmentos do fígado",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Segmento VI, no lado direito do fígado, atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15744
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Divisão usada na cirurgia: são partes que dá para retirar.",
+    "refs": [
+     {
+      "source": "modelo-dos-segmentos-do-figado",
+      "page": 2
+     },
+     {
+      "source": "segmentos-do-figado",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--posterior-lateral-segment-of-liver-vii",
+  "type": "ORGAO",
+  "group": "Segmentos do fígado",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Segmento VII, no lado direito do fígado, em cima e atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15745
+     },
+     {
+      "source": "cirurgia-dos-segmentos-do-figado",
+      "page": 3
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Divisão usada na cirurgia: são partes que dá para retirar.",
+    "refs": [
+     {
+      "source": "modelo-dos-segmentos-do-figado",
+      "page": 2
+     },
+     {
+      "source": "segmentos-do-figado",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--posterior-medial-segment-of-liver-viii",
+  "type": "ORGAO",
+  "group": "Segmentos do fígado",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Segmento VIII, no lado direito do fígado, em cima e na frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15746
+     },
+     {
+      "source": "cirurgia-dos-segmentos-do-figado",
+      "page": 3
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Divisão usada na cirurgia: são partes que dá para retirar.",
+    "refs": [
+     {
+      "source": "modelo-dos-segmentos-do-figado",
+      "page": 2
+     },
+     {
+      "source": "segmentos-do-figado",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--gallbladder",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Sob o lado direito do fígado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 7202
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Guarda e concentra a bile e a solta no duodeno depois de comer.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Artéria cística.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7202
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--bile-duct",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Vai do encontro dos ductos do fígado e da vesícula até o duodeno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 9706
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva a bile para o duodeno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--pancreas",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Atrás do estômago, deitado de lado a lado. A cabeça fica no C do duodeno e a cauda chega ao baço.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 7198
+     }
+    ]
+   },
+   "partes": {
+    "text": "Cabeça, corpo e cauda.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Produz suco que digere os alimentos e hormônios como a insulina.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Ramos da artéria esplênica e pancreaticoduodenais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14773
+     },
+     {
+      "source": "pancreaticoduodenal",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--pancreatic-duct",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Corre por dentro do pâncreas e abre no duodeno, junto com o ducto da bile.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 10419
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o suco do pâncreas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--accessory-pancreatic-duct",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Abre direto no duodeno, pouco acima do ducto principal. Nem todos têm.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     },
+     {
+      "source": "fma",
+      "page": 14534
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva parte do suco do pâncreas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 23
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--kidney",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "Dor em cólica no lado das costas pode vir de pedra no rim.",
+    "refs": [
+     {
+      "source": "colica-renal",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Dos lados da coluna, atrás do peritônio, na altura de T12 a L3. O direito fica mais baixo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   },
+   "partes": {
+    "text": "Córtex, medula com as pirâmides e pelve renal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Filtra o sangue, faz a urina e ajuda a controlar a pressão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Artéria e veia renais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--piramides-renais",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Medula do rim, separadas pelas colunas renais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     },
+     {
+      "source": "fma",
+      "page": 258870
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Levam a urina até os cálices.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--renal-pelvis",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Saída do rim, no hilo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     },
+     {
+      "source": "fma",
+      "page": 15575
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Junta a urina dos cálices e a leva para o ureter.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     },
+     {
+      "source": "fma",
+      "page": 15575
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--ureter",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "Quando uma pedra para nele, o músculo da parede contrai e a dor é forte, no lado das costas e na virilha.",
+    "refs": [
+     {
+      "source": "colica-renal",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Desce do rim até a bexiga.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     },
+     {
+      "source": "fma",
+      "page": 9704
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva a urina para a bexiga.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--urinary-bladder",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "O treino do assoalho pélvico diminui a perda de urina na mulher.",
+    "refs": [
+     {
+      "source": "assoalho-pelvico-e-incontinencia",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Pelve, atrás do púbis e na frente do reto.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     },
+     {
+      "source": "fma",
+      "page": 15900
+     }
+    ]
+   },
+   "partes": {
+    "text": "Parede de músculo liso, o detrusor.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Guarda a urina. A vontade de urinar começa com uns 150 mL.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   },
+   "vasos": {
+    "text": "Artérias vesicais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 15900
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--trigono-da-bexiga",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Base da bexiga, entre a chegada dos dois ureteres e a saída da uretra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     },
+     {
+      "source": "fma",
+      "page": 15910
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem muitos nervos e sente a bexiga encher.",
+    "refs": [
+     {
+      "source": "trigono-da-bexiga",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--urethra",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "O esfíncter de fora é voluntário e depende do nervo pudendo. Por isso dá para treinar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     },
+     {
+      "source": "assoalho-pelvico-e-incontinencia",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Sai da bexiga para fora do corpo. Mede uns 4 cm na mulher e 20 cm no homem.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     },
+     {
+      "source": "fma",
+      "page": 19667
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva a urina para fora.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 25
+     }
+    ]
+   }
+  }
+ }
+]

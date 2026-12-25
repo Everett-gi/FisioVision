@@ -1,0 +1,2644 @@
+[
+ {
+  "conceptId": "joints--acromioclavicular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do ombro",
+  "fields": {
+   "pratica": {
+    "text": "Queda sobre o cotovelo ou a mão pode rasgar este ligamento. Na pancada forte de lado, rasga também o coracoclavicular e a clavícula sai do lugar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "une": {
+    "text": "Acrômio e ponta de fora da clavícula, em cima e embaixo da articulação.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "anatomia-do-ombro-na-imagem",
+      "page": 4
+     }
+    ]
+   },
+   "limita": {
+    "text": "Impede a clavícula de subir, de descer e de ir para a frente ou para trás.",
+    "refs": [
+     {
+      "source": "ligamentos-da-acromioclavicular",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--acromioclavicular-joint-s-capsule",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do ombro",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Os ligamentos acromioclaviculares reforçam a cápsula em cima e embaixo.",
+    "refs": [
+     {
+      "source": "anatomia-do-ombro-na-imagem",
+      "page": 4
+     }
+    ]
+   },
+   "une": {
+    "text": "Acrômio e ponta de fora da clavícula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "anatomia-do-ombro-na-imagem",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-disc-of-acromioclavicular-joint",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do ombro",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Fica entre o acrômio e a clavícula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 26028
+     },
+     {
+      "source": "gray-1910",
+      "page": 298
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--conoid-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do ombro",
+  "fields": {
+   "pratica": {
+    "text": "Junto com o outro feixe forma o ligamento coracoclavicular, o apoio principal da articulação acromioclavicular. Quando ele rasga, a clavícula sai do lugar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 26031
+     }
+    ]
+   },
+   "une": {
+    "text": "Processo coracoide da escápula e clavícula, por baixo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "ligamentos-da-acromioclavicular",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 26031
+     }
+    ]
+   },
+   "limita": {
+    "text": "Impede a clavícula de subir.",
+    "refs": [
+     {
+      "source": "ligamentos-da-acromioclavicular",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--trapezoid-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do ombro",
+  "fields": {
+   "pratica": {
+    "text": "Junto com o outro feixe forma o ligamento coracoclavicular, o apoio principal da articulação acromioclavicular. Quando ele rasga, a clavícula sai do lugar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 26030
+     }
+    ]
+   },
+   "une": {
+    "text": "Processo coracoide da escápula e clavícula, por baixo, mais para fora que o conoide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "ligamentos-da-acromioclavicular",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 298
+     }
+    ]
+   },
+   "limita": {
+    "text": "Impede a clavícula de ir para a frente ou para trás.",
+    "refs": [
+     {
+      "source": "ligamentos-da-acromioclavicular",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--coraco-acromial-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do ombro",
+  "fields": {
+   "pratica": {
+    "text": "Os tendões do manguito passam embaixo do acrômio, protegidos por uma bolsa. Em quem tem o manguito rasgado, quanto maior a ruptura, mais fino o ligamento.",
+    "refs": [
+     {
+      "source": "ligamento-coracoacromial",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Faz parte do arco coracoacromial, o teto do ombro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 25943
+     },
+     {
+      "source": "gray-1910",
+      "page": 301
+     }
+    ]
+   },
+   "une": {
+    "text": "Processo coracoide e acrômio, os dois na escápula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 25943
+     },
+     {
+      "source": "gray-1910",
+      "page": 299
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--coracohumeral-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do ombro",
+  "fields": {
+   "pratica": {
+    "text": "Encurtado, ele trava a rotação externa. Em ombros de cadáver, esticou mais com rotação externa e o braço baixo ou para trás.",
+    "refs": [
+     {
+      "source": "alongar-o-ligamento-coracoumeral",
+      "page": 1
+     }
+    ]
+   },
+   "une": {
+    "text": "Base do processo coracoide e os dois tubérculos do úmero.",
+    "refs": [
+     {
+      "source": "alongar-o-ligamento-coracoumeral",
+      "page": 3
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "limita": {
+    "text": "Rotação externa com o braço junto do corpo.",
+    "refs": [
+     {
+      "source": "alongar-o-ligamento-coracoumeral",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--superior-glenohumeral-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do ombro",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Faixa grossa na frente da cápsula do ombro. Varia muito: só 3 em cada 10 ombros têm os três ligamentos bem separados.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "ligamentos-glenoumerais",
+      "page": 1
+     }
+    ]
+   },
+   "une": {
+    "text": "Alto da cavidade glenoidal e úmero.",
+    "refs": [
+     {
+      "source": "ligamentos-glenoumerais",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 35436
+     }
+    ]
+   },
+   "limita": {
+    "text": "Segura o ombro com o braço junto do corpo e em rotação externa.",
+    "refs": [
+     {
+      "source": "ligamentos-glenoumerais",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--middle-glenohumeral-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do ombro",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Faixa grossa na frente da cápsula do ombro. Varia muito: só 3 em cada 10 ombros têm os três ligamentos bem separados.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "ligamentos-glenoumerais",
+      "page": 1
+     }
+    ]
+   },
+   "une": {
+    "text": "Alto da cavidade glenoidal e tubérculo menor do úmero.",
+    "refs": [
+     {
+      "source": "ligamentos-glenoumerais",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 35437
+     }
+    ]
+   },
+   "limita": {
+    "text": "Segura o ombro com o braço aberto e em rotação externa.",
+    "refs": [
+     {
+      "source": "ligamentos-glenoumerais",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--inferior-glenohumeral-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do ombro",
+  "fields": {
+   "tipo": {
+    "text": "Faixa grossa na frente da cápsula do ombro. Varia muito: só 3 em cada 10 ombros têm os três ligamentos bem separados.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "ligamentos-glenoumerais",
+      "page": 1
+     }
+    ]
+   },
+   "une": {
+    "text": "Metade de baixo do lábio glenoidal e úmero.",
+    "refs": [
+     {
+      "source": "ligamentos-glenoumerais",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 35438
+     }
+    ]
+   },
+   "limita": {
+    "text": "Impede a cabeça do úmero de ir para a frente. A parte de trás também segura para trás.",
+    "refs": [
+     {
+      "source": "ligamentos-glenoumerais",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-capsule-of-glenohumeral-joint",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do ombro",
+  "fields": {
+   "pratica": {
+    "text": "A luxação mais comum do ombro é para a frente. A cápsula tem menos apoio embaixo, e é por ali que o osso escapa.",
+    "refs": [
+     {
+      "source": "luxacao-do-ombro-e-plexo",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "tipo": {
+    "text": "É fina e frouxa, por isso o ombro mexe muito. Embaixo é mais grossa que em cima.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "capsula-do-ombro",
+      "page": 1
+     }
+    ]
+   },
+   "une": {
+    "text": "Borda da cavidade glenoidal e colo anatômico do úmero.",
+    "refs": [
+     {
+      "source": "capsula-do-ombro",
+      "page": 1
+     },
+     {
+      "source": "gray-1910",
+      "page": 301
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--glenoid-labrum",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do ombro",
+  "fields": {
+   "tipo": {
+    "text": "Anel de fibrocartilagem. Deixa a cavidade maior sem travar o movimento.",
+    "refs": [
+     {
+      "source": "anatomia-do-ombro-na-imagem",
+      "page": 8
+     },
+     {
+      "source": "gray-1910",
+      "page": 303
+     },
+     {
+      "source": "anatomia-do-ombro-na-imagem",
+      "page": 4
+     }
+    ]
+   },
+   "une": {
+    "text": "Contorna a cavidade glenoidal. Em cima, prende junto com o tendão da cabeça longa do bíceps.",
+    "refs": [
+     {
+      "source": "anatomia-do-ombro-na-imagem",
+      "page": 8
+     },
+     {
+      "source": "gray-1910",
+      "page": 303
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--transverse-humeral-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do ombro",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Tubérculo maior e tubérculo menor do úmero, por cima do sulco do bíceps.",
+    "refs": [
+     {
+      "source": "sulco-do-biceps",
+      "page": 1
+     },
+     {
+      "source": "gray-1910",
+      "page": 303
+     }
+    ]
+   },
+   "limita": {
+    "text": "Segura o tendão da cabeça longa do bíceps dentro do sulco.",
+    "refs": [
+     {
+      "source": "sulco-do-biceps",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--superior-transverse-scapular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do ombro",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "O nervo supraescapular passa embaixo dele e pode ser apertado ali. Dá dor e fraqueza no ombro.",
+    "refs": [
+     {
+      "source": "nervo-supraescapular",
+      "page": 1,
+      "to": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "As duas bordas da incisura da escápula.",
+    "refs": [
+     {
+      "source": "nervo-supraescapular",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 300
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--inferior-transverse-scapular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do ombro",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "O nervo supraescapular passa embaixo dele. Apertado ali, só o infraespinal enfraquece.",
+    "refs": [
+     {
+      "source": "nervo-supraescapular",
+      "page": 2
+     },
+     {
+      "source": "nervo-supraescapular",
+      "page": 4
+     }
+    ]
+   },
+   "une": {
+    "text": "Espinha da escápula e borda da cavidade glenoidal.",
+    "refs": [
+     {
+      "source": "nervo-supraescapular",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 301
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--anterior-sternoclavicular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da articulação esternoclavicular",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Reforço da frente da cápsula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 26011
+     }
+    ]
+   },
+   "une": {
+    "text": "Ponta de dentro da clavícula e manúbrio do esterno, na frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 26011
+     },
+     {
+      "source": "gray-1910",
+      "page": 296
+     }
+    ]
+   },
+   "limita": {
+    "text": "Com a cápsula, impede a ponta da clavícula de subir.",
+    "refs": [
+     {
+      "source": "articulacao-esternoclavicular",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--posterior-sternoclavicular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da articulação esternoclavicular",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Reforço de trás da cápsula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 26012
+     }
+    ]
+   },
+   "une": {
+    "text": "Ponta de dentro da clavícula e manúbrio do esterno, atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 26012
+     },
+     {
+      "source": "gray-1910",
+      "page": 296
+     }
+    ]
+   },
+   "limita": {
+    "text": "Com a cápsula, impede a ponta da clavícula de subir.",
+    "refs": [
+     {
+      "source": "articulacao-esternoclavicular",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-capsule-of-sternoclavicular-joint",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da articulação esternoclavicular",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Esta é a única articulação de osso com osso entre o braço e o tronco. É tão firme que a clavícula quebra antes de ela sair do lugar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "une": {
+    "text": "Ponta de dentro da clavícula e manúbrio do esterno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 26009
+     }
+    ]
+   },
+   "limita": {
+    "text": "É a parte mais forte contra a subida da clavícula.",
+    "refs": [
+     {
+      "source": "articulacao-esternoclavicular",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-disc-of-sternoclavicular-joint",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da articulação esternoclavicular",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Prende na clavícula e no esterno, dentro da articulação.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "gray-1910",
+      "page": 296
+     }
+    ]
+   },
+   "limita": {
+    "text": "Amortece a carga e impede a clavícula de ir para dentro.",
+    "refs": [
+     {
+      "source": "articulacao-esternoclavicular",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--costoclavicular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da articulação esternoclavicular",
+  "fields": {
+   "une": {
+    "text": "Ponta de dentro da clavícula e primeira costela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 26014
+     }
+    ]
+   },
+   "limita": {
+    "text": "Ajuda a segurar a articulação esternoclavicular por fora.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--interclavicular-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da articulação esternoclavicular",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Uma clavícula na outra, por cima do esterno.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 26013
+     },
+     {
+      "source": "articulacao-esternoclavicular",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 296
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--ulnar-collateral-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do cotovelo e do antebraço",
+  "fields": {
+   "pratica": {
+    "text": "Sofre em quem arremessa muito. O teste força o cotovelo em valgo. Um período de reabilitação ajuda a saber quem precisa mesmo de cirurgia.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "ligamento-colateral-ulnar-do-cotovelo",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Triângulo com três feixes: da frente, de trás e transverso.",
+    "refs": [
+     {
+      "source": "ligamento-colateral-ulnar-do-cotovelo",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Epicôndilo medial do úmero e ulna.",
+    "refs": [
+     {
+      "source": "ligamentos-do-cotovelo",
+      "page": 11
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 76
+     }
+    ]
+   },
+   "limita": {
+    "text": "Abertura do lado de dentro do cotovelo (valgo). O feixe da frente é o que mais segura.",
+    "refs": [
+     {
+      "source": "ligamentos-do-cotovelo",
+      "page": 1
+     },
+     {
+      "source": "ligamento-colateral-ulnar-do-cotovelo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--radial-collateral-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do cotovelo e do antebraço",
+  "fields": {
+   "tipo": {
+    "text": "Leque, por baixo do tendão comum dos extensores.",
+    "refs": [
+     {
+      "source": "ligamentos-do-cotovelo",
+      "page": 15
+     }
+    ]
+   },
+   "une": {
+    "text": "Epicôndilo lateral do úmero e ligamento anular do rádio.",
+    "refs": [
+     {
+      "source": "ligamentos-do-cotovelo",
+      "page": 15
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 76
+     }
+    ]
+   },
+   "limita": {
+    "text": "Abertura do lado de fora do cotovelo (varo) e giro para fora.",
+    "refs": [
+     {
+      "source": "ligamentos-do-cotovelo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--annular-ligament-of-radius",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do cotovelo e do antebraço",
+  "fields": {
+   "pratica": {
+    "text": "Para achar, palpe a cabeça do rádio enquanto a pessoa gira o antebraço. O ligamento está em volta dela.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 69
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 76
+     }
+    ]
+   },
+   "une": {
+    "text": "Abraça a cabeça do rádio e prende na ulna, na frente e atrás.",
+    "refs": [
+     {
+      "source": "ligamentos-do-cotovelo",
+      "page": 15
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "hands-on-anatomy",
+      "page": 76
+     }
+    ]
+   },
+   "limita": {
+    "text": "Segura a cabeça do rádio junto da ulna e deixa o rádio girar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "luxacao-da-cabeca-do-radio",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-capsule-of-elbow-joint",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do cotovelo e do antebraço",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Fina na frente e atrás. Grossa dos lados, onde ficam os ligamentos colaterais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "ligamentos-do-cotovelo",
+      "page": 11
+     }
+    ]
+   },
+   "une": {
+    "text": "Úmero, rádio e ulna: três articulações numa cápsula só.",
+    "refs": [
+     {
+      "source": "ligamentos-do-cotovelo",
+      "page": 7
+     },
+     {
+      "source": "gray-1910",
+      "page": 307
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--quadrate-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do cotovelo e do antebraço",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Borda de baixo da incisura radial da ulna e colo do rádio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 38900
+     }
+    ]
+   },
+   "limita": {
+    "text": "Ajuda a impedir a cabeça do rádio de ir para trás e para o lado.",
+    "refs": [
+     {
+      "source": "luxacao-da-cabeca-do-radio",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--oblique-cord",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do cotovelo e do antebraço",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Faixa fina que pode faltar. Um estudo não achou em nenhum dos cinco antebraços.",
+    "refs": [
+     {
+      "source": "membrana-interossea-do-antebraco",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 312
+     }
+    ]
+   },
+   "une": {
+    "text": "Ulna e rádio, no alto do antebraço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 39484
+     },
+     {
+      "source": "gray-1910",
+      "page": 311
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--membrana-interossea-do-antebraco",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do cotovelo e do antebraço",
+  "fields": {
+   "pratica": {
+    "text": "Fratura do antebraço pode rasgar a membrana. Dá dor e deixa os ossos soltos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 3
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Sindesmose: folha larga de tecido fibroso entre os dois ossos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Diáfise do rádio e diáfise da ulna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "limita": {
+    "text": "Impede o rádio de subir em relação à ulna. É flexível e deixa o antebraço girar.",
+    "refs": [
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 3
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-disc-of-distal-radio-ulnar-joint",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "fields": {
+   "pratica": {
+    "text": "Dá dor no lado do dedo mínimo. Sem instabilidade, começa com repouso, imobilização e fisioterapia, por até seis meses, antes de pensar em cirurgia.",
+    "refs": [
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 1
+     },
+     {
+      "source": "instabilidade-radioulnar-distal",
+      "page": 8
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Triângulo de fibrocartilagem. Faz parte do complexo da fibrocartilagem triangular.",
+    "refs": [
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 4
+     }
+    ]
+   },
+   "une": {
+    "text": "Rádio, na incisura ulnar, e ulna, na fóvea e no processo estiloide.",
+    "refs": [
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 5
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "limita": {
+    "text": "Segura o rádio junto da ulna e amortece a carga entre a ulna e o carpo.",
+    "refs": [
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 2
+     },
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--dorsal-radio-ulnar-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Rádio e ulna, junto ao punho, atrás.",
+    "refs": [
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 3
+     },
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 9
+     }
+    ]
+   },
+   "limita": {
+    "text": "O par da frente e de trás segura o rádio junto da ulna. Na pronação estica a camada de fora. Na supinação, a de dentro.",
+    "refs": [
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 2
+     },
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--palmar-radio-ulnar-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Rádio e ulna, junto ao punho, na frente.",
+    "refs": [
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 3
+     },
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 9
+     }
+    ]
+   },
+   "limita": {
+    "text": "O par da frente e de trás segura o rádio junto da ulna. Na supinação estica a camada de fora. Na pronação, a de dentro.",
+    "refs": [
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 2
+     },
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-capsule-of-radiocarpal-joint",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Cápsula da articulação radiocarpal, do tipo condilar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Rádio com escafoide, semilunar e piramidal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 40036
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--radial-collateral-ligament-of-wrist-joint",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "fields": {
+   "tipo": {
+    "text": "Ligamento extrínseco: liga o antebraço ao carpo.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 5
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Rádio e escafoide, do lado do polegar.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 14
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--ulnar-collateral-ligament-of-wrist-joint",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "fields": {
+   "tipo": {
+    "text": "Ligamento extrínseco: liga o antebraço ao carpo.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 5
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Ulna e piramidal, do lado do dedo mínimo.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 40005
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--dorsal-radiocarpal-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Ligamento extrínseco: liga o antebraço ao carpo.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 5
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Rádio, semilunar e piramidal, no dorso.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 11
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--dorsal-ulnocarpal-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Parte grossa da cápsula, sem separação clara.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 11
+     }
+    ]
+   },
+   "une": {
+    "text": "Ulna e piramidal, no dorso.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--radioscaphocapitate-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Ligamento extrínseco: liga o antebraço ao carpo.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 5
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Rádio, escafoide e capitato, na palma.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 6
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 20
+     }
+    ]
+   },
+   "limita": {
+    "text": "Serve de alça para a cintura do escafoide.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 4
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--radiocapitate-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Parte do ligamento que vai do rádio ao capitato, passando pelo escafoide.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 6
+     }
+    ]
+   },
+   "une": {
+    "text": "Rádio e capitato, na palma.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 6
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--ulnocapitate-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Ligamento extrínseco: liga o antebraço ao carpo.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 5
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Ulna e capitato, na palma.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 6
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 20
+     },
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--ulnolunate-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Ligamento extrínseco. Faz parte do complexo da fibrocartilagem triangular.",
+    "refs": [
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 4
+     },
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 7
+     }
+    ]
+   },
+   "une": {
+    "text": "Ulna e semilunar, na palma.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 7
+     },
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--ulnotriquetral-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Ligamento extrínseco. Faz parte do complexo da fibrocartilagem triangular.",
+    "refs": [
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 4
+     },
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Ulna e piramidal, na palma.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 9
+     },
+     {
+      "source": "fibrocartilagem-triangular",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--ulnopisiform-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Ulna e pisiforme.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 1799
+     },
+     {
+      "source": "gray-1910",
+      "page": 314
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--scapholunate-interosseus-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "fields": {
+   "pratica": {
+    "text": "O teste do deslocamento do escafoide só acha metade das lesões. Teste negativo não descarta.",
+    "refs": [
+     {
+      "source": "teste-do-escafoide",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "Ligamento intrínseco: liga um osso do carpo a outro. Tem forma de C.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 4
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Escafoide e semilunar.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 4
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "limita": {
+    "text": "Impede o escafoide de dobrar para a palma e o semilunar de virar para o dorso.",
+    "refs": [
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--lunotriquetral-interosseus-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "fields": {
+   "tipo": {
+    "text": "Ligamento intrínseco: liga um osso do carpo a outro. Tem forma de C.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 4
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Semilunar e piramidal.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 4
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "limita": {
+    "text": "Equilibra a primeira fileira do carpo, no sentido contrário ao do escafolunar.",
+    "refs": [
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--palmar-lunotriquetral-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Ligamento intrínseco: liga um osso do carpo a outro.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 3
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Semilunar e piramidal, na palma.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 4
+     },
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--dorsal-intercarpal-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Cruza o dorso do carpo de lado a lado.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 13
+     }
+    ]
+   },
+   "une": {
+    "text": "Piramidal com escafoide, trapézio e trapezoide, no dorso.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 13
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--dorsal-scaphotriquetral-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Parte do ligamento intercarpal dorsal.",
+    "refs": [
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 20
+     }
+    ]
+   },
+   "une": {
+    "text": "Escafoide e piramidal, no dorso.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 13
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--palmar-scaphotriquetral-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Em leque no escafoide. Cruza vários ossos do carpo.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 11
+     }
+    ]
+   },
+   "une": {
+    "text": "Escafoide e piramidal, na palma.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--capitohamate-interosseus-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Ligamento intrínseco: liga um osso do carpo a outro.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 3
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Capitato e hamato.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 316
+     }
+    ]
+   },
+   "limita": {
+    "text": "Os ossos da segunda fileira quase não mexem entre si.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 2
+     },
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--palmar-capitohamate-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Ligamento intrínseco: liga um osso do carpo a outro.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 3
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Capitato e hamato, na palma.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 316
+     }
+    ]
+   },
+   "limita": {
+    "text": "Os ossos da segunda fileira quase não mexem entre si.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 2
+     },
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--trapeziotrapezoidal-interosseus-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Ligamento intrínseco: liga um osso do carpo a outro.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 3
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Trapézio e trapezoide.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 5
+     },
+     {
+      "source": "gray-1910",
+      "page": 316
+     }
+    ]
+   },
+   "limita": {
+    "text": "Os ossos da segunda fileira quase não mexem entre si.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 2
+     },
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--trapezoideocapitate-interosseus-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Ligamento intrínseco: liga um osso do carpo a outro.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 3
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Trapezoide e capitato.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 1822
+     },
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 316
+     }
+    ]
+   },
+   "limita": {
+    "text": "Os ossos da segunda fileira quase não mexem entre si.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 2
+     },
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--palmar-trapezoideocapitate-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Ligamento intrínseco: liga um osso do carpo a outro.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 3
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Trapezoide e capitato, na palma.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 1816
+     },
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 316
+     }
+    ]
+   },
+   "limita": {
+    "text": "Os ossos da segunda fileira quase não mexem entre si.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 2
+     },
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--scaphocapitate-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Ligamento intrínseco: une a primeira e a segunda fileira do carpo.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 5
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Escafoide e capitato.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--scaphotrapeziotrapezoidal-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Ligamento intrínseco: une a primeira e a segunda fileira do carpo.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 5
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Escafoide, trapézio e trapezoide.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--triquetrocapitate-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Ligamento intrínseco: une a primeira e a segunda fileira do carpo.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 5
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Piramidal e capitato.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--triquetrohamate-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Ligamento intrínseco: une a primeira e a segunda fileira do carpo.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 5
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Piramidal e hamato.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--radiate-carpal-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Ligamento intrínseco: liga um osso do carpo a outro.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 3
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 3
+     }
+    ]
+   },
+   "une": {
+    "text": "Capitato e ossos em volta, na palma.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 42298
+     },
+     {
+      "source": "gray-1910",
+      "page": 317
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--pisohamate-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "O fim do nervo ulnar se divide por cima dele. Pancada na palma ou esporte com cabo na mão pode quebrar o gancho do hamato, onde ele prende.",
+    "refs": [
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 9
+     },
+     {
+      "source": "trauma-e-instabilidade-do-carpo",
+      "page": 11
+     }
+    ]
+   },
+   "une": {
+    "text": "Pisiforme e gancho do hamato.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 42304
+     },
+     {
+      "source": "ultrassom-dos-ligamentos-do-punho",
+      "page": 9
+     },
+     {
+      "source": "gray-1910",
+      "page": 316
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--pisometacarpal-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Pisiforme e base do quinto metacarpal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 42305
+     },
+     {
+      "source": "gray-1910",
+      "page": 316
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--pisotriquetral-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos do punho",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Pisiforme e piramidal.",
+    "refs": [
+     {
+      "source": "z-anatomy-ta2",
+      "page": 1814
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "gray-1910",
+      "page": 316
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--dorsal-carpometacarpal-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mão",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Segunda fileira do carpo e base dos metacarpais, no dorso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71402
+     },
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 318
+     }
+    ]
+   },
+   "limita": {
+    "text": "Prende firme o carpo ao metacarpo. O polegar é a exceção: a articulação dele é em sela e mexe bem.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--palmar-carpometacarpal-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mão",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Segunda fileira do carpo e base dos metacarpais, na palma.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71403
+     },
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 2
+     },
+     {
+      "source": "gray-1910",
+      "page": 318
+     }
+    ]
+   },
+   "limita": {
+    "text": "Prende firme o carpo ao metacarpo. O polegar é a exceção: a articulação dele é em sela e mexe bem.",
+    "refs": [
+     {
+      "source": "anatomia-e-carga-do-punho",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--dorsal-metacarpal-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mão",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Bases dos metacarpais vizinhos, no dorso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71404
+     },
+     {
+      "source": "gray-1910",
+      "page": 320
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--palmar-metacarpal-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mão",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Bases dos metacarpais vizinhos, na palma.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71405
+     },
+     {
+      "source": "gray-1910",
+      "page": 320
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--interosseus-metacarpal-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mão",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Bases dos metacarpais vizinhos, entre um osso e outro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71406
+     },
+     {
+      "source": "gray-1910",
+      "page": 320
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--deep-transverse-metacarpal-ligament",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mão",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "As placas palmares do segundo ao quinto dedo, junto à cabeça dos metacarpais.",
+    "refs": [
+     {
+      "source": "capuz-extensor-e-placa-palmar",
+      "page": 6
+     },
+     {
+      "source": "gray-1910",
+      "page": 320
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-capsules-of-metacarpophalangeal-joints",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mão",
+  "cards": false,
+  "fields": {
+   "tipo": {
+    "text": "Cápsula de articulação condilar: o dedo dobra, estica, abre e fecha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     }
+    ]
+   },
+   "une": {
+    "text": "Cabeça do metacarpal e base da falange proximal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "fma",
+      "page": 40202
+     }
+    ]
+   },
+   "limita": {
+    "text": "A placa palmar reforça a cápsula na frente e limita a hiperextensão.",
+    "refs": [
+     {
+      "source": "capuz-extensor-e-placa-palmar",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--collateral-metacarpophalangeal-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mão",
+  "fields": {
+   "pratica": {
+    "text": "Queda que abre o polegar pode rasgar o do lado ulnar. Ruptura parcial: imobilizar de 10 dias a 6 semanas, com a ponta livre. Ponta presa fora do lugar pede cirurgia.",
+    "refs": [
+     {
+      "source": "ligamento-colateral-do-polegar",
+      "page": 1,
+      "to": 2
+     },
+     {
+      "source": "ligamento-colateral-do-polegar",
+      "page": 4
+     }
+    ]
+   },
+   "une": {
+    "text": "Lados da cabeça do metacarpal e da falange proximal.",
+    "refs": [
+     {
+      "source": "ligamento-colateral-do-polegar",
+      "page": 1,
+      "to": 2
+     },
+     {
+      "source": "capuz-extensor-e-placa-palmar",
+      "page": 5
+     }
+    ]
+   },
+   "limita": {
+    "text": "Desvio do dedo para o lado. No polegar, a parte principal estica com a articulação dobrada, e a acessória com ela esticada.",
+    "refs": [
+     {
+      "source": "ligamento-colateral-do-polegar",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-capsules-of-proximal-interphalangeal-joints",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Dedo preso em flexão: em três semanas, órtese elástica por mais de 20 horas ao dia ganhou 29 graus. Com 12 horas, ganhou 19.",
+    "refs": [
+     {
+      "source": "rigidez-do-dedo-e-ortese",
+      "page": 1
+     }
+    ]
+   },
+   "une": {
+    "text": "Falange proximal e falange média.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "placa-volar-do-dedo",
+      "page": 3
+     }
+    ]
+   },
+   "limita": {
+    "text": "A placa palmar reforça a cápsula na frente e limita a hiperextensão.",
+    "refs": [
+     {
+      "source": "capuz-extensor-e-placa-palmar",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--articular-capsules-of-distal-interphalangeal-joints",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mão",
+  "cards": false,
+  "fields": {
+   "une": {
+    "text": "Falange média e falange distal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "limita": {
+    "text": "A placa palmar reforça a cápsula na frente e limita a hiperextensão.",
+    "refs": [
+     {
+      "source": "capuz-extensor-e-placa-palmar",
+      "page": 5
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--collateral-interphalangeal-ligaments-of-hand",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mão",
+  "fields": {
+   "une": {
+    "text": "Lados das falanges vizinhas.",
+    "refs": [
+     {
+      "source": "placa-volar-do-dedo",
+      "page": 2
+     },
+     {
+      "source": "placa-volar-do-dedo",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 321
+     }
+    ]
+   },
+   "limita": {
+    "text": "Desvio do dedo para o lado.",
+    "refs": [
+     {
+      "source": "placa-volar-do-dedo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "joints--palmar-interphalangeal-ligaments",
+  "type": "ARTICULACAO",
+  "group": "Ligamentos da mão",
+  "fields": {
+   "pratica": {
+    "text": "Machuca quando o dedo é forçado para trás. A articulação do meio do dedo pode sair do lugar e ficar instável.",
+    "refs": [
+     {
+      "source": "placa-volar-do-dedo",
+      "page": 1
+     }
+    ]
+   },
+   "tipo": {
+    "text": "É a placa palmar, ou placa volar. Desliza quando o dedo mexe.",
+    "refs": [
+     {
+      "source": "placa-volar-do-dedo",
+      "page": 3
+     },
+     {
+      "source": "capuz-extensor-e-placa-palmar",
+      "page": 5
+     }
+    ]
+   },
+   "une": {
+    "text": "Cabeça de uma falange e base da seguinte, na palma.",
+    "refs": [
+     {
+      "source": "placa-volar-do-dedo",
+      "page": 3
+     },
+     {
+      "source": "gray-1910",
+      "page": 321
+     }
+    ]
+   },
+   "limita": {
+    "text": "Hiperextensão do dedo.",
+    "refs": [
+     {
+      "source": "capuz-extensor-e-placa-palmar",
+      "page": 5
+     }
+    ]
+   }
+  }
+ }
+]

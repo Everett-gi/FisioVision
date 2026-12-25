@@ -50,7 +50,8 @@ class StudyController(
         @RequestParam regiao: String?,
         @RequestParam tema: String?,
         @RequestParam tipo: CardField?,
-    ): StudyOverview = insights.overview(user.id, StudyFilter(regiao, tema, tipo))
+        @RequestParam sistema: String?,
+    ): StudyOverview = insights.overview(user.id, StudyFilter(regiao, tema, tipo, sistema))
 
     @GetMapping("/next")
     fun next(
@@ -58,9 +59,10 @@ class StudyController(
         @RequestParam regiao: String?,
         @RequestParam tema: String?,
         @RequestParam tipo: CardField?,
+        @RequestParam sistema: String?,
         /** Plano pago: quantos dias adiantar, de 1 a 7. */
         @RequestParam adiantar: Int?,
-    ): NextCard = study.next(user.id, StudyFilter(regiao, tema, tipo), adiantar ?: 0)
+    ): NextCard = study.next(user.id, StudyFilter(regiao, tema, tipo, sistema), adiantar ?: 0)
 
     @PostMapping("/reviews")
     @ResponseStatus(HttpStatus.OK)

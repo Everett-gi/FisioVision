@@ -42,7 +42,18 @@ Em Administração → Fontes: "Nova fonte", preencha os dados e envie o PDF. O 
 
 `content/fichas`, `content/questoes`, `content/mapas`, `content/linhas-do-tempo`, `content/simulados`, `content/protocolos` e `content/casos` entram como rascunho quando o app sobe. Cada item entra uma vez: depois disso, vale o que você editou, e o que você descartou não volta. Se você já tem ficha de uma estrutura, a que vem com o app não entra por cima.
 
-Corrigir um arquivo em `content/` não muda o que já entrou: a correção se faz na tela. A exceção são os casos e protocolos em que você ainda não mexeu: eles acompanham o arquivo ([ADR-0017](adr/0017-conferencia-clinica-por-ia.md)). Item novo no arquivo entra na próxima vez que o app subir.
+Corrigir um arquivo em `content/` não muda o que já entrou: a correção se faz na tela. A exceção são as fichas, os casos e os protocolos em rascunho em que você ainda não mexeu: eles acompanham o arquivo ([ADR-0017](adr/0017-conferencia-clinica-por-ia.md) e [ADR-0019](adr/0019-fichas-por-tipo.md)). Item novo no arquivo entra na próxima vez que o app subir.
+
+## Fichas
+
+Cada estrutura tem um tipo, e cada tipo tem os seus campos ([ADR-0019](adr/0019-fichas-por-tipo.md)). Regras de quem escreve:
+
+- frases curtas, no máximo três por campo, e primeiro o que serve para a fisioterapia
+- campo sem fonte fica vazio e vai para a lista do lote, em `docs/conferencia`
+- quando a fonte só fala do grupo, a ficha diz de que grupo ela fala
+- livro antigo, em domínio público, só entra junto com uma fonte atual que diga o mesmo
+
+Ficha conferida por IA mostra o selo: "Conferido por inteligência artificial com as fontes. Nenhum profissional de saúde revisou." Vale para o arquivo que ela leu: quem mudar um arquivo de `content/fichas` compara de novo com as fontes e roda `node tools/conferencia/assinar.mjs AAAA-MM-DD arquivo.json`. Texto que você editar na tela perde o selo.
 
 ## Tirar fonte sem licença
 
@@ -52,7 +63,7 @@ O que você publicou ou escreveu nunca é apagado: troque a fonte ali, ou descar
 
 ## Cartões
 
-Publicar uma ficha cria, em Administração → Cartões, um rascunho para cada campo preenchido (origem, inserção, ação, inervação). A observação não vira cartão. Fichas publicadas antes disso ganham os seus com "Gerar cartões das fichas publicadas".
+Publicar uma ficha cria, em Administração → Cartões, um rascunho para cada campo que tem pergunta curta: origem, inserção, ação e inervação, no músculo; de onde sai, o que move, o que sente e a lesão, no nervo; e assim por diante. Observação, "na fisioterapia", ramos, partes e trajeto não viram cartão. A ficha que o arquivo marca com `"cards": false` é só para ler: cartão é das estruturas principais ([ADR-0019](adr/0019-fichas-por-tipo.md)). Fichas publicadas antes disso ganham os seus com "Gerar cartões das fichas publicadas".
 
 Na aba "A conferir", marque os cartões e publique. Cartão cuja ficha saiu do ar, ou perdeu o campo, some do estudo sozinho e aparece com aviso.
 
@@ -63,7 +74,7 @@ Ao publicar uma versão nova de ficha, há a opção "Esta edição muda o que s
 Em Administração → Questões há dois caminhos:
 
 - Escrever: escolha o tipo (escolha única, múltipla seleção, verdadeiro ou falso, ordenação, associação, resposta curta), escreva o enunciado, marque o gabarito e cite fonte e página. A explicação de cada alternativa é opcional e aparece na correção.
-- Gerar das fichas: publicar uma ficha cria rascunhos de questão de escolha única, um por campo citado. A alternativa certa é o campo da estrutura; as erradas são o mesmo campo de outras estruturas, de preferência da mesma região, e cada uma cita a ficha de onde veio. Texto parecido demais com a certa não entra como errada. Mesmo assim, confira: duas fichas podem dizer a mesma coisa com palavras diferentes, e aí a questão teria duas certas.
+- Gerar das fichas: publicar uma ficha de músculo cria rascunhos de questão de escolha única, um por campo citado. A alternativa certa é o campo da estrutura; as erradas são o mesmo campo de outras estruturas, de preferência da mesma região, e cada uma cita a ficha de onde veio. Texto parecido demais com a certa não entra como errada. Mesmo assim, confira: duas fichas podem dizer a mesma coisa com palavras diferentes, e aí a questão teria duas certas.
 
 Quando uma ficha usada por questão gerada é publicada de novo com texto diferente, a questão ganha um rascunho com o texto novo. A versão no ar continua até você conferir. Editar o texto de uma questão gerada a desliga da ficha.
 

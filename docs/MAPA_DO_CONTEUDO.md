@@ -19,6 +19,7 @@ As quantidades são metas. Onde a fonte não sustentar uma afirmação, o campo 
 | 9. Coluna na clínica | Lombalgia; dor cervical | 40 questões, 2 casos, 2 protocolos, 1 linha do tempo | Diretriz VA/DoD de lombalgia e os artigos da coluna |
 | 10. Idoso, neurologia e respiratória | Quedas; AVC; DPOC; reabilitação após a UTI | 50 questões, 3 casos, 3 protocolos, 2 mapas | Diretriz VA/DoD de AVC, STEADI e os artigos da área |
 | 11. Profissão | Leis e história da fisioterapia no Brasil | 15 questões, 1 linha do tempo | Leis brasileiras e o artigo de história |
+| 12. Todas as estruturas do laboratório | Nervos, vasos, órgãos, cérebro, ligamentos, ossos, músculos, fáscias, linfonodos, glândulas, regiões e pele | Fichas das 1.673 estruturas que não tinham (lotes 10 a 29); 118 questões; 12 mapas | OpenStax, Hands-on Anatomy, FMA, Gray de 1910 (nunca sozinho) e [332 fontes novas](FONTES_DAS_FICHAS.md) |
 
 Regras que valem para todos os blocos:
 
@@ -41,6 +42,7 @@ Regras que valem para todos os blocos:
 | 7 | 8 | |
 | 8 | 9 | |
 | 9 | 10 e 11 | |
+| 10 a 29 | 12 | Campos por tipo de estrutura e selo da IA ([ADR-0019](adr/0019-fichas-por-tipo.md)) |
 
 Cada lote sai com a lista do que conferir e em que página, e com o registro no ROADMAP.
 
@@ -185,7 +187,7 @@ Três artigos trazem a licença só no registro do PMC, e não no texto do PDF: 
 - **Amplitude normal da coluna lombar, do punho e da mão:** o CDC mede só ombro, cotovelo, quadril, joelho e tornozelo.
 - **Testes especiais, um por um:** só os que as diretrizes e consensos da lista descrevem.
 - **Eletroterapia, recursos térmicos, pediatria, saúde da mulher e cardiologia:** fora desta primeira versão.
-- **Nervo do vasto intermédio, do subclávio, do ancôneo e do extensor do indicador:** nenhuma fonte da lista traz. O campo fica vazio. Os outros músculos com ficha têm origem, inserção, ação e inervação.
+- **Nervo do vasto intermédio, do subclávio, do ancôneo e do extensor do indicador:** as fichas no ar estão sem o campo. A FMA, que entrou em 25/12/2026, traz os quatro: dá para completar pela tela. Os outros músculos com ficha têm origem, inserção, ação e inervação.
 
 ## Cuidado com o livro principal
 

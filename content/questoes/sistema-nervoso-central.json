@@ -1,0 +1,535 @@
+[
+  {
+    "id": "central-lado-da-fraqueza",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Um AVC atinge o giro pré-central esquerdo. Onde fica a fraqueza?",
+    "choices": [
+      {
+        "text": "No lado esquerdo do corpo",
+        "correct": false,
+        "explanation": "Seria o lado da lesão se ela fosse na medula."
+      },
+      {
+        "text": "No lado direito do corpo",
+        "correct": true,
+        "explanation": "O comando cruza no bulbo e desce do outro lado."
+      },
+      {
+        "text": "Nas duas pernas, por igual",
+        "correct": false,
+        "explanation": "Cada giro comanda o lado oposto."
+      },
+      {
+        "text": "Só na sensibilidade, sem fraqueza",
+        "correct": false,
+        "explanation": "A sensibilidade é do giro pós-central."
+      }
+    ],
+    "explanation": "Com o tempo aparecem espasticidade, reflexos fortes e sinal de Babinski.",
+    "conceptId": "nerves--precentral-gyrus",
+    "taxonomyId": "cabeca-e-pescoco--biomecanica-e-funcoes",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 13,
+        "to": 14
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 16
+      },
+      {
+        "source": "andar-apos-lesao-da-medula",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "central-onde-cruza",
+    "type": "RESPOSTA_CURTA",
+    "stem": "Em que parte do tronco encefálico cruzam as fibras do movimento?",
+    "accepted": [
+      "Bulbo",
+      "Pirâmide do bulbo",
+      "Pirâmides do bulbo",
+      "Bulbo raquidiano",
+      "Medula oblonga"
+    ],
+    "explanation": "Cruzam na pirâmide do bulbo. Acima dela, a lesão enfraquece o lado oposto.",
+    "conceptId": "nerves--pyramid-of-medulla-oblongata",
+    "taxonomyId": "cabeca-e-pescoco--vasos-e-outras-estruturas",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "central-meia-medula",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Uma lesão pega só a metade direita da medula. O que se espera abaixo dela?",
+    "choices": [
+      {
+        "text": "Fraqueza à direita e perda da dor à esquerda",
+        "correct": true,
+        "explanation": "O comando já cruzou no bulbo. A via da dor cruza na própria medula."
+      },
+      {
+        "text": "Fraqueza à esquerda e perda da dor à direita",
+        "correct": false,
+        "explanation": "É o contrário."
+      },
+      {
+        "text": "Fraqueza e perda da dor à direita",
+        "correct": false,
+        "explanation": "A dor some do lado oposto ao da lesão."
+      },
+      {
+        "text": "Fraqueza e perda da dor à esquerda",
+        "correct": false,
+        "explanation": "A fraqueza fica do mesmo lado da lesão."
+      }
+    ],
+    "explanation": "É a síndrome de Brown-Séquard.",
+    "conceptId": "nerves--lateral-spinothalamic-tract",
+    "taxonomyId": "tronco--coluna-vertebral",
+    "difficulty": "DIFICIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 14
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 16
+      },
+      {
+        "source": "andar-apos-lesao-da-medula",
+        "page": 4
+      }
+    ]
+  },
+  {
+    "id": "central-neuronio-superior",
+    "type": "ESCOLHA_MULTIPLA",
+    "stem": "Que sinais apontam para o neurônio motor superior?",
+    "choices": [
+      {
+        "text": "Espasticidade",
+        "correct": true,
+        "explanation": "Vem da lesão da via que desce do córtex."
+      },
+      {
+        "text": "Reflexos fortes",
+        "correct": true,
+        "explanation": "Vêm junto com a espasticidade."
+      },
+      {
+        "text": "Sinal de Babinski",
+        "correct": true,
+        "explanation": "Aparece na lesão do trato corticospinal."
+      },
+      {
+        "text": "Músculo mole, sem tônus",
+        "correct": false,
+        "explanation": "É sinal do neurônio motor inferior, no corno anterior da medula."
+      }
+    ],
+    "explanation": "Fraqueza existe nos dois. O tônus e os reflexos separam um do outro.",
+    "conceptId": "nerves--lateral-corticospinal-tract",
+    "taxonomyId": "tronco--coluna-vertebral",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 13,
+        "to": 14
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "central-arteria-do-avc",
+    "type": "ASSOCIACAO",
+    "stem": "Ligue cada artéria ao quadro que o AVC dela costuma dar.",
+    "pairs": [
+      {
+        "left": "Cerebral anterior",
+        "right": "Perna mais fraca que o braço"
+      },
+      {
+        "left": "Cerebral média",
+        "right": "Negligência, nas lesões grandes à direita"
+      },
+      {
+        "left": "Cerebral posterior",
+        "right": "Perda de metade do campo de visão"
+      },
+      {
+        "left": "Basilar",
+        "right": "Pessoa acordada que não move braços nem pernas"
+      }
+    ],
+    "explanation": "A cerebral média é a mais atingida. A área da mão e do braço fica no território dela.",
+    "conceptId": "vessels--arteria-cerebral-media",
+    "taxonomyId": "cabeca-e-pescoco--vasos-e-outras-estruturas",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "avc-da-cerebral-anterior",
+        "page": 7
+      },
+      {
+        "source": "territorios-das-arterias-do-cerebro",
+        "page": 2
+      },
+      {
+        "source": "negligencia-apos-avc",
+        "page": 1
+      },
+      {
+        "source": "visao-apos-avc",
+        "page": 2
+      },
+      {
+        "source": "oclusao-da-basilar",
+        "page": 1
+      },
+      {
+        "source": "sindrome-do-encarceramento",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "central-negligencia",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Depois do AVC, a pessoa ignora tudo o que está à esquerda dela. Que região costuma estar lesada?",
+    "choices": [
+      {
+        "text": "Lóbulo parietal inferior esquerdo",
+        "correct": false,
+        "explanation": "Costuma dar apraxia: dificuldade para usar objetos."
+      },
+      {
+        "text": "Lóbulo parietal inferior direito",
+        "correct": true,
+        "explanation": "Inclui o giro supramarginal. A lesão pode dar negligência do lado esquerdo."
+      },
+      {
+        "text": "Área de Wernicke",
+        "correct": false,
+        "explanation": "A lesão atrapalha entender a fala."
+      },
+      {
+        "text": "Área de Broca",
+        "correct": false,
+        "explanation": "A fala sai pouca e quebrada."
+      }
+    ],
+    "explanation": "Avalie também a propriocepção do braço. Este giro participa dela.",
+    "conceptId": "nerves--supramarginal-gyrus",
+    "taxonomyId": "cabeca-e-pescoco--biomecanica-e-funcoes",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "lobulo-parietal-inferior",
+        "page": 9
+      },
+      {
+        "source": "negligencia-apos-avc",
+        "page": 1
+      },
+      {
+        "source": "apraxia-no-dia-a-dia",
+        "page": 1
+      },
+      {
+        "source": "apraxia-no-dia-a-dia",
+        "page": 8
+      },
+      {
+        "source": "propriocepcao-apos-avc",
+        "page": 1,
+        "to": 2
+      },
+      {
+        "source": "giros-e-sulcos",
+        "page": 4
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 13
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "central-wernicke",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "Com lesão na área de Wernicke, a pessoa entende bem, mas a fala sai pouca e quebrada.",
+    "statementTrue": false,
+    "explanation": "Isso é da área de Broca. Na de Wernicke, a pessoa não entende bem o que ouve.",
+    "conceptId": "nerves--superior-temporal-gyrus-lateral-part",
+    "taxonomyId": "cabeca-e-pescoco--biomecanica-e-funcoes",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "giros-e-sulcos",
+        "page": 4
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 13
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "central-ritmo-no-parkinson",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "No Parkinson, treinar com música ou metrônomo pode melhorar o andar.",
+    "statementTrue": true,
+    "explanation": "Falta dopamina no caudado e no putamen, e o movimento fica pequeno e lento de começar. O ritmo ajuda.",
+    "conceptId": "nerves--putamen",
+    "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+    "difficulty": "FACIL",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 13
+      },
+      {
+        "source": "ritmo-no-parkinson",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "central-teste-do-cerebelo",
+    "type": "ESCOLHA_MULTIPLA",
+    "stem": "Que testes ajudam a ver o cerebelo?",
+    "choices": [
+      {
+        "text": "Dedo no nariz",
+        "correct": true,
+        "explanation": "Mostra a falta de coordenação do braço."
+      },
+      {
+        "text": "Movimentos rápidos alternados",
+        "correct": true,
+        "explanation": "Ficam quebrados quando falta coordenação."
+      },
+      {
+        "text": "Andar com um pé na frente do outro",
+        "correct": true,
+        "explanation": "Mostra o equilíbrio, do nódulo e do flóculo."
+      },
+      {
+        "text": "Sinal de Babinski",
+        "correct": false,
+        "explanation": "Mostra lesão do trato corticospinal."
+      }
+    ],
+    "explanation": "A lesão do cerebelo dá ataxia: falta coordenação.",
+    "conceptId": "nerves--flocculus",
+    "taxonomyId": "membros-inferiores--marcha-e-equilibrio",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 14
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 16
+      },
+      {
+        "source": "ataxia-e-fisioterapia",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "central-dor-meses-depois",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Meses depois de um AVC, um toque leve passa a doer no lado fraco. Que estrutura costuma estar lesada?",
+    "choices": [
+      {
+        "text": "Tálamo",
+        "correct": true,
+        "explanation": "O que se sente passa por ele antes de chegar ao córtex."
+      },
+      {
+        "text": "Cerebelo",
+        "correct": false,
+        "explanation": "A lesão dá ataxia."
+      },
+      {
+        "text": "Hipocampo",
+        "correct": false,
+        "explanation": "A lesão dá amnésia: a pessoa não guarda fatos novos."
+      },
+      {
+        "text": "Núcleo ambíguo",
+        "correct": false,
+        "explanation": "Comanda a deglutição e a voz."
+      }
+    ],
+    "explanation": "É a dor central depois do AVC.",
+    "conceptId": "nerves--thalamus",
+    "taxonomyId": "cabeca-e-pescoco--biomecanica-e-funcoes",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 13,
+        "to": 16
+      },
+      {
+        "source": "dor-central-apos-avc",
+        "page": 1,
+        "to": 3
+      },
+      {
+        "source": "sindrome-do-empurrador",
+        "page": 1,
+        "to": 2
+      },
+      {
+        "source": "ataxia-e-fisioterapia",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "central-tontura-sem-surdez",
+    "type": "ESCOLHA_UNICA",
+    "stem": "Tontura forte que começou de repente, com náusea, sem perda de audição. O que pode ser?",
+    "choices": [
+      {
+        "text": "Lesão do nervo coclear",
+        "correct": false,
+        "explanation": "Ele leva a audição."
+      },
+      {
+        "text": "Paralisia de Bell",
+        "correct": false,
+        "explanation": "É do nervo facial: metade do rosto fica parada."
+      },
+      {
+        "text": "Inflamação do nervo vestibular",
+        "correct": true,
+        "explanation": "É a neurite vestibular."
+      },
+      {
+        "text": "Neuralgia do trigêmeo",
+        "correct": false,
+        "explanation": "Dá choques curtos e fortes no rosto."
+      }
+    ],
+    "explanation": "Reabilitação vestibular cedo e ativa ajuda o cérebro a se adaptar.",
+    "conceptId": "nerves--vestibular-nerve",
+    "taxonomyId": "cabeca-e-pescoco--nervos-e-plexos",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "pares-cranianos",
+        "page": 15
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 13
+      },
+      {
+        "source": "reabilitacao-vestibular",
+        "page": 1
+      },
+      {
+        "source": "reabilitacao-vestibular",
+        "page": 3
+      },
+      {
+        "source": "nervo-trigemeo",
+        "page": 8
+      }
+    ]
+  },
+  {
+    "id": "central-lingua-desviada",
+    "type": "ESCOLHA_UNICA",
+    "stem": "A pessoa põe a língua para fora e ela desvia para a direita. Que nervo está fraco?",
+    "choices": [
+      {
+        "text": "Hipoglosso esquerdo",
+        "correct": false,
+        "explanation": "Ela desviaria para a esquerda."
+      },
+      {
+        "text": "Facial direito",
+        "correct": false,
+        "explanation": "Move os músculos do rosto."
+      },
+      {
+        "text": "Hipoglosso direito",
+        "correct": true,
+        "explanation": "A língua aponta para o lado da lesão."
+      },
+      {
+        "text": "Vago direito",
+        "correct": false,
+        "explanation": "Move a faringe e a laringe."
+      }
+    ],
+    "explanation": "A fala e a deglutição também podem piorar.",
+    "conceptId": "nerves--hypoglossal-nerve-xii",
+    "taxonomyId": "cabeca-e-pescoco--nervos-e-plexos",
+    "difficulty": "MEDIA",
+    "refs": [
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 13
+      },
+      {
+        "source": "openstax-anatomia-2e",
+        "page": 16
+      },
+      {
+        "source": "pares-cranianos",
+        "page": 5
+      },
+      {
+        "source": "musculos-da-face",
+        "page": 3
+      }
+    ]
+  },
+  {
+    "id": "central-picada-perto-do-anus",
+    "type": "VERDADEIRO_FALSO",
+    "stem": "Na lesão da medula, sentir a picada perto do ânus é um bom sinal para voltar a andar.",
+    "statementTrue": true,
+    "explanation": "Quem mantém essa sensibilidade tem mais chance.",
+    "conceptId": "nerves--lateral-spinothalamic-tract",
+    "taxonomyId": "tronco--coluna-vertebral",
+    "difficulty": "DIFICIL",
+    "refs": [
+      {
+        "source": "andar-apos-lesao-da-medula",
+        "page": 3
+      }
+    ]
+  }
+]

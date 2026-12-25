@@ -1,0 +1,3467 @@
+[
+ {
+  "conceptId": "vessels--internal-carotid-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Rasgo na parede da artéria (dissecção) pode começar com dor nova no pescoço ou na cabeça e levar a um AVC.",
+    "refs": [
+     {
+      "source": "disseccao-da-carotida-interna",
+      "page": 1
+     },
+     {
+      "source": "disseccao-no-pescoco",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "vem": {
+    "text": "Artéria carótida comum.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3947
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sobe pelo pescoço e entra no crânio pelo canal carótico.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Oftálmica, comunicante posterior, cerebral anterior e cerebral média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 3947
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Olho e a maior parte do cérebro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-cerebral-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "No AVC dela, a perna do lado oposto fica mais fraca do que o braço.",
+    "refs": [
+     {
+      "source": "avc-da-cerebral-anterior",
+      "page": 7
+     }
+    ]
+   },
+   "vem": {
+    "text": "Artéria carótida interna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 50028
+     }
+    ]
+   },
+   "passa": {
+    "text": "Vai para a face medial do cérebro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50330
+     },
+     {
+      "source": "avc-da-cerebral-anterior",
+      "page": 2
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Pericalosa, calosomarginal e ramos para a base do lobo frontal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50028
+     },
+     {
+      "source": "avc-da-cerebral-anterior",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Face medial do cérebro, com a área da perna.",
+    "refs": [
+     {
+      "source": "avc-da-cerebral-anterior",
+      "page": 2
+     },
+     {
+      "source": "avc-da-cerebral-anterior",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 50330
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--arteria-cerebral-media",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "É a mais atingida no AVC. A área da mão e do braço fica no território dela, e lesões grandes à direita podem dar negligência.",
+    "refs": [
+     {
+      "source": "territorios-das-arterias-do-cerebro",
+      "page": 2
+     },
+     {
+      "source": "avc-da-cerebral-anterior",
+      "page": 7
+     },
+     {
+      "source": "negligencia-apos-avc",
+      "page": 1
+     }
+    ]
+   },
+   "vem": {
+    "text": "Artéria carótida interna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 50079
+     }
+    ]
+   },
+   "passa": {
+    "text": "Passa pela ínsula e se espalha pelo lado do cérebro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50079
+     },
+     {
+      "source": "fma",
+      "page": 77439
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Estriadas laterais, insulares e ramos para os lobos frontal, parietal e temporal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50079
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lado dos lobos frontal, parietal e temporal e os núcleos da base.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 50385
+     },
+     {
+      "source": "fma",
+      "page": 77439
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-cerebral-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "No AVC dela, a pessoa pode perder metade do campo de visão ou não reconhecer objetos, rostos e palavras.",
+    "refs": [
+     {
+      "source": "visao-apos-avc",
+      "page": 2
+     }
+    ]
+   },
+   "vem": {
+    "text": "Artéria basilar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 50583
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Occipitais medial e lateral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50583
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lobo occipital e parte de baixo do lobo temporal.",
+    "refs": [
+     {
+      "source": "visao-apos-avc",
+      "page": 2
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-communicating-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Liga as duas artérias cerebrais anteriores.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50169
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Faz parte do círculo arterial, na base do cérebro. Se uma artéria entope, pode levar sangue do outro lado. O círculo é completo em poucas pessoas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "circulo-arterial",
+      "page": 1
+     },
+     {
+      "source": "circulo-arterial",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-communicating-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Liga a carótida interna à cerebral posterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50084
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Faz parte do círculo arterial, na base do cérebro. Falta dos dois lados em cerca de uma em cada quatro pessoas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "circulo-arterial",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--pericallosal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral anterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50337
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Giro do cíngulo, pré-cúneo e cúneo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50337
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--callosomarginal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral anterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50330
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lóbulo paracentral, que move e sente a perna, e giro frontal superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50330
+     },
+     {
+      "source": "avc-da-cerebral-anterior",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--frontal-branches-of-callosomarginal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria calosomarginal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50330
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Giro frontal superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50330
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--orbitofrontal-branches-of-anterior-cerebral-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral anterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50328
+     },
+     {
+      "source": "avc-da-cerebral-anterior",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Giros orbitais, na base do lobo frontal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50328
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--arterias-insulares",
+  "type": "ARTERIA",
+  "group": "Ramos da artéria cerebral média",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50079
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Ínsula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50079
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--artery-of-precentral-sulcus",
+  "type": "ARTERIA",
+  "group": "Ramos da artéria cerebral média",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50479
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Giros frontais superior, médio e inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50479
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--artery-of-central-sulcus",
+  "type": "ARTERIA",
+  "group": "Ramos da artéria cerebral média",
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77439
+     },
+     {
+      "source": "fma",
+      "page": 50079
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Giros pré-central e pós-central: a área que move e a área que sente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 77439
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--postcentral-arterial-branch",
+  "type": "ARTERIA",
+  "group": "Ramos da artéria cerebral média",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50482
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Giro pós-central, giro supramarginal e lóbulo parietal superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50482
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--parietal-branches-of-middle-cerebral-artery",
+  "type": "ARTERIA",
+  "group": "Ramos da artéria cerebral média",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50485
+     },
+     {
+      "source": "fma",
+      "page": 50488
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lobo parietal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50485
+     },
+     {
+      "source": "fma",
+      "page": 50488
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-parietal-artery",
+  "type": "ARTERIA",
+  "group": "Ramos da artéria cerebral média",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50488
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Giro angular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50488
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--branch-to-angular-gyrus",
+  "type": "ARTERIA",
+  "group": "Ramos da artéria cerebral média",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50475
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Giro angular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50475
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--prefrontal-artery",
+  "type": "ARTERIA",
+  "group": "Ramos da artéria cerebral média",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50437
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lobo frontal, na frente da área motora.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50437
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lateral-frontobasal-artery",
+  "type": "ARTERIA",
+  "group": "Ramos da artéria cerebral média",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50442
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Giros orbitais, na base do lobo frontal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50442
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--temporal-branches-of-middle-cerebral-artery",
+  "type": "ARTERIA",
+  "group": "Ramos da artéria cerebral média",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50466
+     },
+     {
+      "source": "fma",
+      "page": 50458
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lobo temporal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50458
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-temporal-branch",
+  "type": "ARTERIA",
+  "group": "Ramos da artéria cerebral média",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50465
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Frente do lobo temporal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50465
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-temporal-branch",
+  "type": "ARTERIA",
+  "group": "Ramos da artéria cerebral média",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50469
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Parte de trás do lobo temporal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50469
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--temporo-occipital-branch",
+  "type": "ARTERIA",
+  "group": "Ramos da artéria cerebral média",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50472
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Encontro dos lobos temporal e occipital.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50472
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--proximal-lateral-striate-branches",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Quando uma delas entope, a lesão é pequena e funda (AVC lacunar), mas pode atingir a cápsula interna, por onde desce a ordem do movimento.",
+    "refs": [
+     {
+      "source": "arterias-lenticuloestriadas",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 50385
+     }
+    ]
+   },
+   "vem": {
+    "text": "Artéria cerebral média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50385
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Putamen, globo pálido, cabeça do caudado e cápsula interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50385
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--distal-lateral-striate-branches",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Quando uma delas entope, a lesão é pequena e funda (AVC lacunar), mas pode atingir a cápsula interna, por onde desce a ordem do movimento.",
+    "refs": [
+     {
+      "source": "arterias-lenticuloestriadas",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     },
+     {
+      "source": "fma",
+      "page": 50385
+     }
+    ]
+   },
+   "vem": {
+    "text": "Artéria cerebral média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50386
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Putamen, globo pálido, cabeça do caudado e cápsula interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50386
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--medial-occipital-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral posterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50638
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Calcarina e parieto-occipital.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50638
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Face medial do lobo occipital.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50638
+     },
+     {
+      "source": "fma",
+      "page": 50654
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lateral-occipital-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria cerebral posterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50633
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lado do lobo occipital.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50633
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--parieto-occipital-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria occipital medial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50654
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Cúneo, pré-cúneo e lóbulo parietal superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50654
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--vertebral-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Rasgo na parede dela (dissecção) pode começar com dor nova no pescoço ou na cabeça e levar a um AVC.",
+    "refs": [
+     {
+      "source": "disseccao-no-pescoco",
+      "page": 1
+     },
+     {
+      "source": "disseccao-no-pescoco",
+      "page": 2
+     }
+    ]
+   },
+   "vem": {
+    "text": "Artéria subclávia.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3956
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sobe pelos forames transversários do pescoço e entra no crânio pelo forame magno. As duas se unem e formam a basilar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arteria-vertebral",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Espinal anterior e cerebelar inferior posterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 3956
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Medula, tronco encefálico e cerebelo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 3956
+     },
+     {
+      "source": "fma",
+      "page": 50518
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--basilar-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Se ela entope, o AVC é grave. A pessoa pode ficar acordada sem mover os braços e as pernas (síndrome do encarceramento).",
+    "refs": [
+     {
+      "source": "oclusao-da-basilar",
+      "page": 1
+     },
+     {
+      "source": "sindrome-do-encarceramento",
+      "page": 1
+     }
+    ]
+   },
+   "vem": {
+    "text": "União das duas artérias vertebrais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arteria-vertebral",
+      "page": 1
+     }
+    ]
+   },
+   "passa": {
+    "text": "Começa entre o bulbo e a ponte.",
+    "refs": [
+     {
+      "source": "arteria-vertebral",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Pontinas, cerebelares e cerebrais posteriores.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50542
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Tronco encefálico e cerebelo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 50542
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--medial-pontine-branches-of-basilar-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria basilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50560
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Ponte, perto do meio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50560
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lateral-pontine-branches-of-basilar-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria basilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50560
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Ponte, dos lados.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50560
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-cerebellar-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria basilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50573
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Cerebelo e parte da ponte.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50573
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-inferior-cerebellar-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria basilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50544
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Artéria do labirinto.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50544
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Cerebelo, ponte e bulbo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50544
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-inferior-cerebellar-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria vertebral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50518
+     },
+     {
+      "source": "arteria-vertebral",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Ramo para a tonsila do cerebelo e artéria espinal posterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50518
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Cerebelo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50518
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-spinal-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Leva sangue aos dois terços da frente da medula, onde ficam os neurônios que movem os músculos.",
+    "refs": [
+     {
+      "source": "arteria-espinal-anterior",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 13
+     }
+    ]
+   },
+   "vem": {
+    "text": "Artéria vertebral, dentro do crânio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50531
+     },
+     {
+      "source": "arteria-espinal-anterior",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Dois terços da frente da medula.",
+    "refs": [
+     {
+      "source": "arteria-espinal-anterior",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 50531
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--ophthalmic-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria carótida interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49868
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arteria-oftalmica",
+      "page": 1
+     }
+    ]
+   },
+   "passa": {
+    "text": "Entra na órbita pelo canal óptico.",
+    "refs": [
+     {
+      "source": "arteria-oftalmica",
+      "page": 1
+     },
+     {
+      "source": "arteria-oftalmica",
+      "page": 2
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Central da retina, lacrimal, ciliares, supraorbital, supratroclear e etmoidais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49868
+     },
+     {
+      "source": "arteria-oftalmica",
+      "page": 3
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Olho e órbita.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arteria-oftalmica",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--central-retinal-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria oftálmica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49879
+     },
+     {
+      "source": "arteria-oftalmica",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Retina. A visão depende dela.",
+    "refs": [
+     {
+      "source": "arteria-oftalmica",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lacrimal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria oftálmica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49927
+     },
+     {
+      "source": "arteria-oftalmica",
+      "page": 3
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Região da glândula lacrimal e pálpebras.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49927
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--long-posterior-ciliary-arteries",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria oftálmica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49868
+     },
+     {
+      "source": "arteria-oftalmica",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Bulbo do olho.",
+    "refs": [
+     {
+      "source": "arteria-oftalmica",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 70778
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--short-posterior-ciliary-arteries",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria oftálmica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49868
+     },
+     {
+      "source": "arteria-oftalmica",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Bulbo do olho.",
+    "refs": [
+     {
+      "source": "arteria-oftalmica",
+      "page": 2
+     },
+     {
+      "source": "fma",
+      "page": 70777
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--supra-orbital-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria oftálmica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49973
+     },
+     {
+      "source": "arteria-oftalmica",
+      "page": 3
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Testa.",
+    "refs": [
+     {
+      "source": "arteria-temporal-superficial",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--supratrochlear-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria oftálmica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50025
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Testa.",
+    "refs": [
+     {
+      "source": "arteria-temporal-superficial",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-ethmoidal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria oftálmica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49986
+     },
+     {
+      "source": "arteria-etmoidal-anterior",
+      "page": 1
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sai da órbita pelo forame etmoidal anterior.",
+    "refs": [
+     {
+      "source": "arteria-etmoidal-anterior",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Ramos para o septo e para a parede do nariz.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49986
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-septal-branches-of-anterior-ethmoidal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria etmoidal anterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49986
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Septo do nariz.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71696
+     },
+     {
+      "source": "fma",
+      "page": 49986
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-ethmoidal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria oftálmica.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49989
+     },
+     {
+      "source": "arteria-oftalmica",
+      "page": 3
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Um para o nariz e um para a meninge.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49989
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--septal-branches-of-posterior-ethmoidal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria etmoidal posterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49989
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Septo do nariz.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49989
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--external-carotid-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria carótida comum.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 10635
+     },
+     {
+      "source": "carotida-externa",
+      "page": 1
+     }
+    ]
+   },
+   "passa": {
+    "text": "Sobe pelo lado do pescoço.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Tireóidea superior, lingual, facial, occipital, maxilar e temporal superficial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10635
+     },
+     {
+      "source": "carotida-externa",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Rosto, couro cabeludo, mandíbula e pescoço.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arteria-temporal-superficial",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--ascending-pharyngeal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria carótida externa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49497
+     },
+     {
+      "source": "faringea-ascendente",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Faringe e músculos na frente das vértebras do pescoço.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49497
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--facial-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria carótida externa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49549
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arteria-facial",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Submentual, labiais inferior e superior, nasal lateral e angular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49549
+     },
+     {
+      "source": "arteria-facial",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Rosto.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "arteria-facial",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--submental-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49561
+     },
+     {
+      "source": "arteria-facial",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Região abaixo do queixo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49561
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-labial-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49567
+     },
+     {
+      "source": "arteria-facial",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lábio inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49567
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-labial-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49570
+     },
+     {
+      "source": "arteria-facial",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lábio superior, asa e septo do nariz.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49570
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--angular-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Fim da artéria facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49583
+     },
+     {
+      "source": "arteria-facial",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Canto de dentro do olho e lado do nariz.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49583
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--occipital-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "pratica": {
+    "text": "Na nuca, passa junto do nervo occipital maior, perto de onde o trapézio se prende.",
+    "refs": [
+     {
+      "source": "nuca-e-nervo-occipital",
+      "page": 1
+     }
+    ]
+   },
+   "vem": {
+    "text": "Artéria carótida externa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49586
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Ramos para o esternocleidomastóideo, a orelha e a nuca.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49586
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Nuca e parte de trás do couro cabeludo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49586
+     },
+     {
+      "source": "nuca-e-nervo-occipital",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superficial-temporal-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Fim da artéria carótida externa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49650
+     },
+     {
+      "source": "arteria-temporal-superficial",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Transversa da face, frontal e parietal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49650
+     },
+     {
+      "source": "fma",
+      "page": 49657
+     },
+     {
+      "source": "arteria-temporal-superficial",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Rosto e couro cabeludo.",
+    "refs": [
+     {
+      "source": "arteria-temporal-superficial",
+      "page": 1
+     },
+     {
+      "source": "arteria-temporal-superficial",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--frontal-branch-of-superficial-temporal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria temporal superficial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49669
+     },
+     {
+      "source": "arteria-temporal-superficial",
+      "page": 2
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Pele e músculos da testa.",
+    "refs": [
+     {
+      "source": "arteria-temporal-superficial",
+      "page": 2
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--transverse-facial-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria temporal superficial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49657
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lado do rosto, com o masseter e a parótida.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49657
+     },
+     {
+      "source": "transversa-da-face",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--maxillary-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria carótida externa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49675
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "passa": {
+    "text": "Fundo da face, junto do pterigóideo lateral.",
+    "refs": [
+     {
+      "source": "arteria-maxilar",
+      "page": 1
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Meníngea média, alveolar inferior, temporais profundas, bucal, infraorbital e palatina descendente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49675
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Dentes, bochecha, palato e nariz.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49675
+     },
+     {
+      "source": "fma",
+      "page": 49791
+     },
+     {
+      "source": "fma",
+      "page": 49804
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--middle-meningeal-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Artéria maxilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49711
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Frontal e parietal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49711
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Dura-máter.",
+    "refs": [
+     {
+      "source": "arteria-meningea-media",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 49711
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--accessory-branch-of-middle-meningeal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria meníngea média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49715
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-alveolar-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria maxilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49695
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Milo-hióideo, para os dentes e mentual.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49695
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Dentes de baixo e queixo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49695
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--mental-branch-of-inferior-alveolar-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria alveolar inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49701
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Queixo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49701
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--mylohyoid-branch-of-inferior-alveolar-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria alveolar inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49702
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Milo-hióideo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49702
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-deep-temporal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria maxilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49745
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Região do temporal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49745
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-deep-temporal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria maxilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49746
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Região do temporal.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49746
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--buccal-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria maxilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49754
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Bochecha.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49754
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--infra-orbital-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria maxilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49767
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Alveolar superior anterior e ramo para a órbita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49767
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-superior-alveolar-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria maxilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49757
+     },
+     {
+      "source": "arteria-alveolar-superior",
+      "page": 1
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Dentes de cima e o osso em volta deles.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49757
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--descending-palatine-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria maxilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49791
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Palatinas maior e menor.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49791
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Palato.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49791
+     },
+     {
+      "source": "fma",
+      "page": 49795
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--greater-palatine-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria palatina descendente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49795
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Palato duro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49795
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--artery-of-pterygoid-canal",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria maxilar, direto ou pela palatina descendente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 85528
+     },
+     {
+      "source": "gray-1910",
+      "page": 604,
+      "to": 605
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-lateral-nasal-branches-of-sphenopalatine-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria esfenopalatina, ramo da maxilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49804
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Parede do lado do nariz, atrás. É de onde vêm sangramentos fortes do nariz.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49804
+     },
+     {
+      "source": "arteria-esfenopalatina",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-septal-branches-of-sphenopalatine-artery",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria esfenopalatina, ramo da maxilar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49804
+     },
+     {
+      "source": "fma",
+      "page": 49809
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Septo do nariz, atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71690
+     },
+     {
+      "source": "fma",
+      "page": 49809
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-sagittal-sinus",
+  "type": "VEIA",
+  "fields": {
+   "pratica": {
+    "text": "Coágulo nos seios (trombose venosa cerebral) dá dor de cabeça, convulsão e sinais como os do AVC.",
+    "refs": [
+     {
+      "source": "trombose-venosa-cerebral",
+      "page": 1
+     }
+    ]
+   },
+   "passa": {
+    "text": "Borda de cima da foice do cérebro, da frente para trás. Termina no seio transverso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 50767
+     }
+    ]
+   },
+   "drena": {
+    "text": "Alto do cérebro e a maior parte do líquor.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 50767
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-sagittal-sinus",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Borda de baixo da foice do cérebro. Termina no seio reto.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50768
+     }
+    ]
+   },
+   "drena": {
+    "text": "Foice do cérebro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50768
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--straight-sinus",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Encontro da foice do cérebro com o tentório do cerebelo. Termina no seio transverso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50769
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Veia cerebral magna e seio sagital inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50769
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "drena": {
+    "text": "Fundo do cérebro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--transverse-sinus",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Borda do tentório do cerebelo, atrás da cabeça. Vira seio sigmoide.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50763
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Seios sagital superior, reto e petroso superior.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 50763
+     }
+    ]
+   },
+   "drena": {
+    "text": "Cérebro e cerebelo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 50763
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--sigmoid-sinus",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Sai do crânio pelo forame jugular e vira veia jugular interna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 50782
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Seios transverso e occipital.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50782
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "drena": {
+    "text": "Cérebro e cerebelo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--occipital-sinus",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Parte de trás da base do crânio, junto à foice do cerebelo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 50781
+     }
+    ]
+   },
+   "drena": {
+    "text": "Região occipital.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--cavernous-sinus",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Base do crânio. Termina nos seios petrosos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 50772
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Veias oftálmicas superior e inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50772
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "drena": {
+    "text": "Órbita e parte do cérebro. Liga-se às veias do rosto.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "veia-facial-e-seios",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-intercavernous-sinus",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Liga os dois seios cavernosos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50774
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-intercavernous-sinus",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Liga os dois seios cavernosos.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50775
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--basilar-venous-plexus",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina nos seios petrosos inferiores.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50783
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-petrosal-sinus",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Leva o sangue do seio cavernoso para a veia jugular interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50770
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "drena": {
+    "text": "Seio cavernoso, cerebelo e tronco encefálico.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50770
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-petrosal-sinus",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina no seio transverso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50771
+     }
+    ]
+   },
+   "drena": {
+    "text": "Cerebelo e parte do cérebro.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50771
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--external-jugular-vein",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Desce sob a pele, por cima do esternocleidomastóideo, e termina na veia subclávia.",
+    "refs": [
+     {
+      "source": "veia-jugular-externa",
+      "page": 1
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 13110
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Retromandibular e auricular posterior.",
+    "refs": [
+     {
+      "source": "veia-jugular-externa",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 13110
+     }
+    ]
+   },
+   "drena": {
+    "text": "Couro cabeludo e lado do rosto.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--retromandibular-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Atrás da mandíbula. Divide-se em duas: a de trás forma a jugular externa.",
+    "refs": [
+     {
+      "source": "veia-jugular-externa",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 50928
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Temporal superficial, maxilar e transversa da face.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50928
+     }
+    ]
+   },
+   "drena": {
+    "text": "Lado do rosto e couro cabeludo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50928
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-division-of-retromandibular-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "É o ramo da frente da veia retromandibular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50928
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-division-of-retromandibular-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Junta-se à auricular posterior e forma a jugular externa.",
+    "refs": [
+     {
+      "source": "veia-jugular-externa",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 50851
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-auricular-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Desce atrás da orelha e, com a retromandibular, forma a jugular externa.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50851
+     },
+     {
+      "source": "veia-jugular-externa",
+      "page": 1
+     }
+    ]
+   },
+   "drena": {
+    "text": "Lado da cabeça, atrás da orelha.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50851
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--facial-vein",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Do canto do olho até a borda da mandíbula. Termina na jugular interna.",
+    "refs": [
+     {
+      "source": "veia-facial-e-seios",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 50874
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Angular, labiais, submentual e facial profunda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50874
+     },
+     {
+      "source": "veia-facial",
+      "page": 1
+     }
+    ]
+   },
+   "drena": {
+    "text": "Rosto. Liga-se ao seio cavernoso, dentro do crânio.",
+    "refs": [
+     {
+      "source": "veia-facial",
+      "page": 1
+     },
+     {
+      "source": "veia-facial-e-seios",
+      "page": 1
+     },
+     {
+      "source": "fma",
+      "page": 50874
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--common-facial-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia jugular interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50874
+     }
+    ]
+   },
+   "drena": {
+    "text": "Rosto.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50874
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--angular-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Entre o olho e a raiz do nariz. Continua como veia facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50893
+     },
+     {
+      "source": "veia-facial-e-seios",
+      "page": 1
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Supraorbital e supratroclear.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50893
+     },
+     {
+      "source": "veia-facial-e-seios",
+      "page": 1
+     }
+    ]
+   },
+   "drena": {
+    "text": "Testa, pálpebras e nariz.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50893
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-labial-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 52538
+     },
+     {
+      "source": "veia-facial",
+      "page": 1
+     }
+    ]
+   },
+   "drena": {
+    "text": "Lábio superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 52538
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-labial-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Terminam na veia facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 52541
+     },
+     {
+      "source": "veia-facial",
+      "page": 1
+     }
+    ]
+   },
+   "drena": {
+    "text": "Lábio inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 52541
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--submental-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia facial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50925
+     }
+    ]
+   },
+   "drena": {
+    "text": "Região abaixo do queixo, com o milo-hióideo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50925
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lingual-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia jugular interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14326
+     }
+    ]
+   },
+   "drena": {
+    "text": "Língua e assoalho da boca.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14326
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--maxillary-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Terminam na veia retromandibular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50941
+     }
+    ]
+   },
+   "drena": {
+    "text": "Região da maxila.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 50941
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superficial-temporal-veins",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Terminam na veia retromandibular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50932
+     }
+    ]
+   },
+   "drena": {
+    "text": "Lado do couro cabeludo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50932
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--occipital-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Parte de trás da cabeça.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50802
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-thyroid-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia jugular interna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14323
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Laríngea superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 14323
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-ophthalmic-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Começa no canto de dentro do olho e termina no seio cavernoso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 51246
+     }
+    ]
+   },
+   "drena": {
+    "text": "Olho e órbita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 51246
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-ophthalmic-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina no seio cavernoso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 51247
+     }
+    ]
+   },
+   "drena": {
+    "text": "Órbita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 51247
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     }
+    ]
+   }
+  }
+ }
+]

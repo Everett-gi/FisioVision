@@ -1,0 +1,3859 @@
+[
+ {
+  "conceptId": "organs--mucosa-of-nasal-cavity",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Forra o nariz por dentro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 77198
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Aquece, umedece e limpa o ar. No alto, sente o cheiro.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 77199
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--sinus-of-frontal-bone",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Cavidade com ar dentro do osso frontal, atrás da testa.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 57417
+     },
+     {
+      "source": "seios-da-face",
+      "page": 1
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Aquece e umedece o ar e deixa o crânio mais leve.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--sinus-of-sphenoid-bone",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Cavidade com ar dentro do osso esfenoide, atrás do nariz.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 54683
+     },
+     {
+      "source": "seios-da-face",
+      "page": 1
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Aquece e umedece o ar e deixa o crânio mais leve.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--anterior-cells-of-ethmoid-bone",
+  "type": "ORGAO",
+  "group": "Seio etmoidal",
+  "fields": {
+   "onde": {
+    "text": "Pequenas cavidades com ar dentro do osso etmoide, na frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 82448
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "seios-da-face",
+      "page": 1
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Aquece e umedece o ar e deixa o crânio mais leve.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--middle-cells-of-ethmoid-bone",
+  "type": "ORGAO",
+  "group": "Seio etmoidal",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Pequenas cavidades com ar dentro do osso etmoide, no meio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 82449
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "seios-da-face",
+      "page": 1
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Aquece e umedece o ar e deixa o crânio mais leve.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--posterior-cells-of-ethmoid-bone",
+  "type": "ORGAO",
+  "group": "Seio etmoidal",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Pequenas cavidades com ar dentro do osso etmoide, atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71958
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "seios-da-face",
+      "page": 1
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Aquece e umedece o ar e deixa o crânio mais leve.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--nasal-septal-cartilage",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte da frente do septo, que separa as duas narinas. Dá para sentir com o dedo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 59503
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--lateral-process-of-nasal-septal-cartilage",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parte da cartilagem do septo que vai para o lado, no dorso do nariz.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 59579
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--major-alar-cartilage",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Ponta do nariz, em volta da narina.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 59504
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--thyroid-cartilage",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "Serve de guia no pescoço: a borda de cima fica perto de C4 e a de baixo, perto de C5.",
+    "refs": [
+     {
+      "source": "cartilagem-tireoidea",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Frente da laringe. Forma o pomo de adão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 55099
+     }
+    ]
+   },
+   "funcao": {
+    "text": "As pregas vocais se prendem nela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--cricoid-cartilage",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "A borda de baixo fica perto de C6.",
+    "refs": [
+     {
+      "source": "cartilagem-tireoidea",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Base da laringe, abaixo da cartilagem tireóidea. Tem forma de anel, mais alto atrás.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 9615
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--arytenoid-cartilage",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Laringe, uma de cada lado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 55109
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Move as pregas vocais para a voz.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--corniculate-cartilage",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Laringe, uma de cada lado. É bem pequena.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 55110
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Ajuda no movimento das pregas vocais.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--epiglottis",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "Se ela não fecha bem, comida e líquido podem entrar na traqueia.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   "onde": {
+    "text": "Alto da laringe. É uma cartilagem flexível.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 55130
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Desce quando se engole e fecha a entrada da laringe.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--pregas-vocais",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Dentro da laringe, da cartilagem tireóidea às aritenóideas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 55457
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Vibram com o ar que sai e fazem a voz.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--trachea",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Vai da laringe até se dividir em dois brônquios, na frente do esôfago. Mede uns 10 cm.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "medidas-da-traqueia",
+      "page": 1
+     }
+    ]
+   },
+   "partes": {
+    "text": "16 a 20 anéis de cartilagem em C, abertos atrás.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar. Onde ela se divide (carina), um corpo estranho provoca tosse forte.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--right-main-bronchus",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "É curto e menos inclinado do que o esquerdo. O que se aspira cai mais para o pulmão direito.",
+    "refs": [
+     {
+      "source": "medidas-da-traqueia",
+      "page": 1
+     },
+     {
+      "source": "objeto-aspirado",
+      "page": 4
+     },
+     {
+      "source": "gray-1910",
+      "page": 1178
+     }
+    ]
+   },
+   "onde": {
+    "text": "Vai da traqueia ao pulmão direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7395
+     }
+    ]
+   },
+   "partes": {
+    "text": "Dá os brônquios lobares superior, médio e inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7395
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--left-main-bronchus",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Vai da traqueia ao pulmão esquerdo. É mais de três vezes mais comprido que o direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7396
+     },
+     {
+      "source": "medidas-da-traqueia",
+      "page": 1
+     }
+    ]
+   },
+   "partes": {
+    "text": "Dá os brônquios lobares superior e inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7423
+     },
+     {
+      "source": "fma",
+      "page": 7432
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--intermediate-bronchus",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "É o lugar onde mais se acha objeto aspirado pelo adulto.",
+    "refs": [
+     {
+      "source": "objeto-aspirado",
+      "page": 1
+     },
+     {
+      "source": "objeto-aspirado",
+      "page": 4
+     }
+    ]
+   },
+   "onde": {
+    "text": "É parte da via aérea do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7415
+     },
+     {
+      "source": "objeto-aspirado",
+      "page": 1
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--right-superior-lobar-bronchus",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio principal direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7397
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   "partes": {
+    "text": "Segmentares apical, posterior e anterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7397
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o lobo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--middle-lobar-bronchus",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio principal direito, pela parte intermediária.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7401
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   "partes": {
+    "text": "Segmentares lateral e medial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7401
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o lobo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--right-inferior-lobar-bronchus",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio principal direito, pela parte intermediária.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7404
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   "partes": {
+    "text": "Segmentar superior e quatro basais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7404
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o lobo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--left-superior-lobar-bronchus",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio principal esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7423
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   "partes": {
+    "text": "Segmentares apicoposterior e anterior e os dois da língula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7423
+     },
+     {
+      "source": "fma",
+      "page": 7370
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o lobo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--left-inferior-lobar-bronchus",
+  "type": "ORGAO",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio principal esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7432
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   "partes": {
+    "text": "Segmentar superior e os basais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7432
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o lobo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--bronquiolos",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "Não têm cartilagem. Na asma, o músculo da parede fecha e o ar passa com dificuldade.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   "onde": {
+    "text": "Ramos mais finos dos brônquios, com cerca de 1 mm.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7410
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Levam o ar até perto dos alvéolos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--pleura",
+  "type": "ORGAO",
+  "fields": {
+   "onde": {
+    "text": "Duas folhas: uma forra o pulmão, a outra forra a parede do tórax e o diafragma.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 9583
+     }
+    ]
+   },
+   "partes": {
+    "text": "Pleura visceral e pleura parietal, com um pouco de líquido no meio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 9583
+     }
+    ]
+   },
+   "funcao": {
+    "text": "O líquido reduz o atrito e faz o pulmão acompanhar a parede do tórax quando ela se abre.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--superior-lobe-of-right-lung",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "Para drenar este lobo, um estudo em UTI usou o tronco a 30 graus e a pessoa de lado.",
+    "refs": [
+     {
+      "source": "drenagem-postural-na-uti",
+      "page": 3
+     }
+    ]
+   },
+   "onde": {
+    "text": "Alto do pulmão direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7333
+     }
+    ]
+   },
+   "partes": {
+    "text": "Segmentos apical, posterior e anterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7333
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Troca de gases.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--middle-lobe-of-right-lung",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "Para drenar este lobo, um estudo em UTI usou a posição de lado.",
+    "refs": [
+     {
+      "source": "drenagem-postural-na-uti",
+      "page": 3
+     }
+    ]
+   },
+   "onde": {
+    "text": "Entre os lobos superior e inferior. O pulmão esquerdo não tem lobo médio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7383
+     }
+    ]
+   },
+   "partes": {
+    "text": "Segmentos lateral e medial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7383
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Troca de gases.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--inferior-lobe-of-right-lung",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "Para drenar este lobo, um estudo em UTI usou a cabeça 15 a 30 graus mais baixa. Essa posição pode piorar o refluxo e a pressão na cabeça.",
+    "refs": [
+     {
+      "source": "drenagem-postural-na-uti",
+      "page": 3
+     },
+     {
+      "source": "limpeza-das-vias-aereas-na-crianca",
+      "page": 4
+     }
+    ]
+   },
+   "onde": {
+    "text": "Parte de baixo do pulmão direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7337
+     }
+    ]
+   },
+   "partes": {
+    "text": "Segmento superior e quatro segmentos basais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7337
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Troca de gases.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--superior-lobe-of-left-lung",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "Para drenar este lobo, um estudo em UTI usou o tronco a 30 graus e a pessoa de lado.",
+    "refs": [
+     {
+      "source": "drenagem-postural-na-uti",
+      "page": 3
+     }
+    ]
+   },
+   "onde": {
+    "text": "Alto do pulmão esquerdo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7370
+     }
+    ]
+   },
+   "partes": {
+    "text": "Segmentos apicoposterior e anterior e os dois da língula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7370
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Troca de gases.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--inferior-lobe-of-left-lung",
+  "type": "ORGAO",
+  "fields": {
+   "pratica": {
+    "text": "Para drenar este lobo, um estudo em UTI usou a cabeça 15 a 30 graus mais baixa. Essa posição pode piorar o refluxo e a pressão na cabeça.",
+    "refs": [
+     {
+      "source": "drenagem-postural-na-uti",
+      "page": 3
+     },
+     {
+      "source": "limpeza-das-vias-aereas-na-crianca",
+      "page": 4
+     }
+    ]
+   },
+   "onde": {
+    "text": "Parte de baixo do pulmão esquerdo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7371
+     }
+    ]
+   },
+   "partes": {
+    "text": "Segmento superior e segmentos basais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7371
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Troca de gases.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-apical-direito",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lobo superior do pulmão direito, no alto.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7338
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-posterior-direito",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lobo superior do pulmão direito, atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7339
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-anterior-direito",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lobo superior do pulmão direito, na frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7359
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-lateral-medio",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lobo médio do pulmão direito, do lado de fora.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7361
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-medial-medio",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lobo médio do pulmão direito, do lado do coração.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7360
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-superior-direito",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Alto do lobo inferior do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7366
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-basal-medial-direito",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Base do lobo inferior do pulmão direito, do lado do coração.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7365
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-basal-anterior-direito",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Base do lobo inferior do pulmão direito, na frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7364
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-basal-lateral-direito",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Base do lobo inferior do pulmão direito, do lado de fora.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7363
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-basal-posterior-direito",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Base do lobo inferior do pulmão direito, atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7362
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-apicoposterior-esquerdo",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lobo superior do pulmão esquerdo, no alto e atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7372
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-anterior-esquerdo",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Lobo superior do pulmão esquerdo, na frente.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7373
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-lingular-superior",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Língula do pulmão esquerdo, em cima. Faz parte do lobo superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7374
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-lingular-inferior",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Língula do pulmão esquerdo, embaixo. Faz parte do lobo superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7375
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-superior-esquerdo",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Alto do lobo inferior do pulmão esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7376
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-basal-lateral-esquerdo",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Base do lobo inferior do pulmão esquerdo, do lado de fora.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7379
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-basal-posterior-esquerdo",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Base do lobo inferior do pulmão esquerdo, atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7380
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "atlas--segmento-basal-anteromedial-esquerdo",
+  "type": "ORGAO",
+  "group": "Segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Base do lobo inferior do pulmão esquerdo, na frente e do lado do coração.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7377
+     },
+     {
+      "source": "fma",
+      "page": 7378
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Tem brônquio e artéria só dele. Uma doença pode atingir um segmento e poupar os vizinhos.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 7312
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--apical-segmental-bronchus-of-right-lung-bi",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar superior direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7398
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento apical.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7398
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--posterior-segmental-bronchus-of-right-lung",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar superior direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7399
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento posterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7399
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--anterior-segmental-bronchus-of-right-lung",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar superior direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7400
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento anterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7400
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--lateral-segmental-bronchus-of-right-lung",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar médio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7402
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento lateral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7402
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--medial-segmental-bronchus-of-right-lung",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar médio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7403
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento medial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7403
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--superior-segmental-bronchus-of-right-lung",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar inferior direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7416
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7416
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--medial-basal-segmental-bronchus-of-right-lung",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar inferior direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7417
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento basal medial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7417
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--lateral-basal-segmental-bronchus-of-right-lung",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar inferior direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7419
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento basal lateral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7419
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--posterior-basal-segmental-bronchus-of-right-lung",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar inferior direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7420
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento basal posterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7420
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--anterior-segmental-bronchus-of-left-lung-biii",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar superior esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7428
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento anterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7428
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--apicoposterior-segmental-bronchus-of-left-lung-bi-bii",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar superior esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7425
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento apicoposterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7425
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--superior-lingular-segmental-broncus-of-left-lung-biv",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar superior esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7430
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento lingular superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7430
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--inferior-lingular-segmental-bronchus-of-left-lung-bv",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar superior esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7431
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento lingular inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7431
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--superior-segmental-bronchus-of-left-lung",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar inferior esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7504
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7504
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--medial-basal-segmental-bronchus-of-left-lung",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar inferior esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7505
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento basal medial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7505
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--anterior-basal-segmental-bronchus-of-left-lung",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar inferior esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7506
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento basal anterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7506
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--lateral-basal-segmental-bronchus-of-left-lung",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar inferior esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7507
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento basal lateral.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7507
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--posterior-basal-segmental-bronchus-of-left-lung",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar inferior esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7508
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento basal posterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7508
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "organs--anteromedial-basal-segmental-bronchus-of-left-lung",
+  "type": "ORGAO",
+  "group": "Brônquios segmentares",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Sai do brônquio lobar inferior esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7505
+     },
+     {
+      "source": "fma",
+      "page": 7506
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o ar para o segmento basal anteromedial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7505
+     },
+     {
+      "source": "fma",
+      "page": 7506
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--pulmonary-trunk",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Ventrículo direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 20
+     },
+     {
+      "source": "fma",
+      "page": 8612
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Artérias pulmonares direita e esquerda.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 8612
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Leva o sangue pobre em oxigênio para os pulmões.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--bifurcation-of-pulmonary-trunk",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Fim do tronco pulmonar.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8700
+     },
+     {
+      "source": "fma",
+      "page": 8612
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Artérias pulmonares direita e esquerda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8612
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-pulmonary-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Tronco pulmonar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 50872
+     }
+    ]
+   },
+   "passa": {
+    "text": "Acompanha os brônquios e se divide com eles.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Lobar superior e um ramo para os lobos médio e inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50872
+     },
+     {
+      "source": "fma",
+      "page": 68196
+     },
+     {
+      "source": "fma",
+      "page": 68200
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Leva sangue pobre em oxigênio ao pulmão direito.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-pulmonary-artery",
+  "type": "ARTERIA",
+  "fields": {
+   "vem": {
+    "text": "Tronco pulmonar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "fma",
+      "page": 50873
+     }
+    ]
+   },
+   "passa": {
+    "text": "Acompanha os brônquios e se divide com eles.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Lobares superior e inferior e artéria lingular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 50873
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Leva sangue pobre em oxigênio ao pulmão esquerdo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-lobar-artery-of-right-lung",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria pulmonar direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 68197
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lobo superior do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7333
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--middle-lobar-artery-of-right-lung",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria pulmonar direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 68196
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Segmentares lateral e medial.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 68196
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lobo médio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7383
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-lobar-artery-of-right-lung",
+  "type": "ARTERIA",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria pulmonar direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 68200
+     }
+    ]
+   },
+   "ramos": {
+    "text": "Segmentar superior e segmentares basais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 68200
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Lobo inferior do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 68200
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--apical-segmental-artery-of-right-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria lobar superior direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8617
+     },
+     {
+      "source": "fma",
+      "page": 68197
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento apical do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8617
+     },
+     {
+      "source": "fma",
+      "page": 68197
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-segmental-artery-of-right-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria lobar superior direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8619
+     },
+     {
+      "source": "fma",
+      "page": 68197
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento posterior do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8619
+     },
+     {
+      "source": "fma",
+      "page": 68197
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-segmental-artery-of-right-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria lobar superior direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8620
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento anterior do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8620
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lateral-segmental-artery-of-right-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria lobar média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 68194
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento lateral do lobo médio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 68194
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--medial-segmental-artery-of-right-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria lobar média.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 68193
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento medial do lobo médio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 68193
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-segmental-artery-of-right-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria lobar inferior direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8627
+     },
+     {
+      "source": "fma",
+      "page": 68200
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento superior do lobo inferior direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8627
+     },
+     {
+      "source": "fma",
+      "page": 68200
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--medial-basal-segmental-artery-of-right-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria lobar inferior direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8628
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento basal medial do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8628
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-basal-segmental-artery-of-right-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria lobar inferior direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8630
+     },
+     {
+      "source": "fma",
+      "page": 68200
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento basal anterior do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8630
+     },
+     {
+      "source": "fma",
+      "page": 68200
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lateral-basal-segmental-artery-of-right-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria lobar inferior direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8631
+     },
+     {
+      "source": "fma",
+      "page": 68200
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento basal lateral do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8631
+     },
+     {
+      "source": "fma",
+      "page": 68200
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-basal-segmental-artery-of-right-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria lobar inferior direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8632
+     },
+     {
+      "source": "fma",
+      "page": 68200
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento basal posterior do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8632
+     },
+     {
+      "source": "fma",
+      "page": 68200
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--apical-segmental-artery-of-left-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria pulmonar esquerda, pelo ramo do lobo superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8634
+     },
+     {
+      "source": "fma",
+      "page": 68198
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento apicoposterior do pulmão esquerdo, no alto.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8634
+     },
+     {
+      "source": "fma",
+      "page": 68198
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-segmental-artery-of-left-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria pulmonar esquerda, pelo ramo do lobo superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8635
+     },
+     {
+      "source": "fma",
+      "page": 68198
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento apicoposterior do pulmão esquerdo, atrás.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8635
+     },
+     {
+      "source": "fma",
+      "page": 68198
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-segmental-artery-of-left-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria pulmonar esquerda, pelo ramo do lobo superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13279
+     },
+     {
+      "source": "fma",
+      "page": 68198
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento anterior do pulmão esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13279
+     },
+     {
+      "source": "fma",
+      "page": 68198
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-segmental-artery-of-left-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria pulmonar esquerda, pelo ramo do lobo inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8642
+     },
+     {
+      "source": "fma",
+      "page": 68201
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento superior do lobo inferior esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8642
+     },
+     {
+      "source": "fma",
+      "page": 68201
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--medial-basal-segmental-artery-of-left-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria pulmonar esquerda, pelo ramo do lobo inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8644
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento basal medial do pulmão esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8644
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-basal-segmental-artery-of-left-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria pulmonar esquerda, pelo ramo do lobo inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8645
+     },
+     {
+      "source": "fma",
+      "page": 68201
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento basal anterior do pulmão esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8645
+     },
+     {
+      "source": "fma",
+      "page": 68201
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lateral-basal-segmental-artery-of-left-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria pulmonar esquerda, pelo ramo do lobo inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8646
+     },
+     {
+      "source": "fma",
+      "page": 68201
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento basal lateral do pulmão esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8646
+     },
+     {
+      "source": "fma",
+      "page": 68201
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-basal-segmental-artery-of-left-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria pulmonar esquerda, pelo ramo do lobo inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8647
+     },
+     {
+      "source": "fma",
+      "page": 68201
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento basal posterior do pulmão esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8647
+     },
+     {
+      "source": "fma",
+      "page": 68201
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-lingular-artery-of-left-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria lingular, ramo da pulmonar esquerda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8639
+     },
+     {
+      "source": "fma",
+      "page": 8638
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento lingular superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8639
+     },
+     {
+      "source": "fma",
+      "page": 8638
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-lingular-artery-of-left-lung",
+  "type": "ARTERIA",
+  "group": "Artérias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "vem": {
+    "text": "Artéria lingular, ramo da pulmonar esquerda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8640
+     },
+     {
+      "source": "fma",
+      "page": 8638
+     }
+    ]
+   },
+   "irriga": {
+    "text": "Segmento lingular inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8640
+     },
+     {
+      "source": "fma",
+      "page": 8638
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-superior-pulmonary-vein",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Termina no átrio esquerdo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 49914
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Veias dos lobos superior e médio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49914
+     }
+    ]
+   },
+   "drena": {
+    "text": "Traz sangue rico em oxigênio dos lobos superior e médio do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49914
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--right-inferior-pulmonary-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina no átrio esquerdo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 49911
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Veia superior e veias basais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49911
+     }
+    ]
+   },
+   "drena": {
+    "text": "Traz sangue rico em oxigênio do lobo inferior do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49911
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-superior-pulmonary-vein",
+  "type": "VEIA",
+  "fields": {
+   "passa": {
+    "text": "Termina no átrio esquerdo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 49916
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Veias do lobo superior e veia lingular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49916
+     }
+    ]
+   },
+   "drena": {
+    "text": "Traz sangue rico em oxigênio do lobo superior do pulmão esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49916
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--left-inferior-pulmonary-vein",
+  "type": "VEIA",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina no átrio esquerdo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     },
+     {
+      "source": "fma",
+      "page": 49913
+     }
+    ]
+   },
+   "afluentes": {
+    "text": "Veia superior e veias basais.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49913
+     }
+    ]
+   },
+   "drena": {
+    "text": "Traz sangue rico em oxigênio do lobo inferior do pulmão esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 49913
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 19
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--apical-vein-of-right-lung",
+  "type": "VEIA",
+  "group": "Veias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia pulmonar superior direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8661
+     },
+     {
+      "source": "fma",
+      "page": 49914
+     }
+    ]
+   },
+   "drena": {
+    "text": "Segmento apical do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8661
+     },
+     {
+      "source": "fma",
+      "page": 49914
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--posterior-vein-of-right-lung",
+  "type": "VEIA",
+  "group": "Veias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia pulmonar superior direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8663
+     },
+     {
+      "source": "fma",
+      "page": 49914
+     }
+    ]
+   },
+   "drena": {
+    "text": "Segmento posterior do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8663
+     },
+     {
+      "source": "fma",
+      "page": 49914
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-vein-of-right-lung",
+  "type": "VEIA",
+  "group": "Veias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia pulmonar superior direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8662
+     },
+     {
+      "source": "fma",
+      "page": 49914
+     }
+    ]
+   },
+   "drena": {
+    "text": "Segmento anterior do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8662
+     },
+     {
+      "source": "fma",
+      "page": 49914
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lateral-vein-of-right-lung",
+  "type": "VEIA",
+  "group": "Veias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia pulmonar superior direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8664
+     },
+     {
+      "source": "fma",
+      "page": 49914
+     }
+    ]
+   },
+   "drena": {
+    "text": "Segmento lateral do lobo médio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8664
+     },
+     {
+      "source": "fma",
+      "page": 49914
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--medial-vein-of-right-lung",
+  "type": "VEIA",
+  "group": "Veias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia pulmonar superior direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8665
+     },
+     {
+      "source": "fma",
+      "page": 49914
+     }
+    ]
+   },
+   "drena": {
+    "text": "Segmento medial do lobo médio.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8665
+     },
+     {
+      "source": "fma",
+      "page": 49914
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-vein-of-right-lung",
+  "type": "VEIA",
+  "group": "Veias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia pulmonar inferior direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8670
+     }
+    ]
+   },
+   "drena": {
+    "text": "Segmento superior do lobo inferior direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8670
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-basal-vein-of-right-lung",
+  "type": "VEIA",
+  "group": "Veias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia pulmonar inferior direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8672
+     },
+     {
+      "source": "fma",
+      "page": 49911
+     }
+    ]
+   },
+   "drena": {
+    "text": "Segmentos basais do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8672
+     },
+     {
+      "source": "fma",
+      "page": 49911
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-basal-vein-of-right-lung",
+  "type": "VEIA",
+  "group": "Veias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia pulmonar inferior direita.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8674
+     },
+     {
+      "source": "fma",
+      "page": 49911
+     }
+    ]
+   },
+   "drena": {
+    "text": "Segmentos basais do pulmão direito.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8674
+     },
+     {
+      "source": "fma",
+      "page": 49911
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--apicoposterior-vein-of-left-lung",
+  "type": "VEIA",
+  "group": "Veias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia pulmonar superior esquerda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8666
+     },
+     {
+      "source": "fma",
+      "page": 49916
+     }
+    ]
+   },
+   "drena": {
+    "text": "Segmento apicoposterior do pulmão esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8666
+     },
+     {
+      "source": "fma",
+      "page": 49916
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--anterior-vein-of-left-lung",
+  "type": "VEIA",
+  "group": "Veias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia pulmonar superior esquerda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8667
+     },
+     {
+      "source": "fma",
+      "page": 49916
+     }
+    ]
+   },
+   "drena": {
+    "text": "Segmento anterior do pulmão esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8667
+     },
+     {
+      "source": "fma",
+      "page": 49916
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--lingular-vein-of-left-lung",
+  "type": "VEIA",
+  "group": "Veias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia pulmonar superior esquerda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8658
+     }
+    ]
+   },
+   "drena": {
+    "text": "Língula.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8658
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-lingular-vein-of-left-lung",
+  "type": "VEIA",
+  "group": "Veias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia lingular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8668
+     }
+    ]
+   },
+   "drena": {
+    "text": "Segmento lingular superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8668
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-lingular-vein-of-left-lung",
+  "type": "VEIA",
+  "group": "Veias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia lingular.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8669
+     }
+    ]
+   },
+   "drena": {
+    "text": "Segmento lingular inferior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8669
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-vein-of-left-lung",
+  "type": "VEIA",
+  "group": "Veias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia pulmonar inferior esquerda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8675
+     }
+    ]
+   },
+   "drena": {
+    "text": "Segmento superior do lobo inferior esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8675
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--superior-basal-vein-of-left-lung",
+  "type": "VEIA",
+  "group": "Veias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia pulmonar inferior esquerda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8677
+     },
+     {
+      "source": "fma",
+      "page": 49913
+     }
+    ]
+   },
+   "drena": {
+    "text": "Segmentos basais do pulmão esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8677
+     },
+     {
+      "source": "fma",
+      "page": 49913
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "vessels--inferior-basal-vein-of-left-lung",
+  "type": "VEIA",
+  "group": "Veias dos segmentos do pulmão",
+  "cards": false,
+  "fields": {
+   "passa": {
+    "text": "Termina na veia pulmonar inferior esquerda.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8679
+     },
+     {
+      "source": "fma",
+      "page": 49913
+     }
+    ]
+   },
+   "drena": {
+    "text": "Segmentos basais do pulmão esquerdo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 8679
+     },
+     {
+      "source": "fma",
+      "page": 49913
+     }
+    ]
+   }
+  }
+ }
+]

@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, type Page, test } from '@playwright/test'
-import { findStructure, openFold } from './helpers'
+import { findStructure, openFold, showAllPoints } from './helpers'
 
 const detail = (page: Page) => page.getByRole('region', { name: 'Estrutura escolhida' })
 const stage = (page: Page) => page.getByRole('region', { name: 'Modelo 3D' })
@@ -73,13 +73,29 @@ test('articulação aparece com a região escolhida, e não só no corpo todo', 
   await expect(detail(page)).toContainText('Ligamentum cruciatum anterius')
 })
 
-test('osso mostra os acidentes, e o escolhido fica no endereço', async ({ page }) => {
+test('o osso abre sem pontos, e cada acidente aparece só quando escolhido', async ({ page }) => {
   await page.goto('/laboratorio?estrutura=skeleton--femur&lado=direito')
-  const landmarks = await openFold(page, 'Acidentes ósseos')
-  await landmarks.getByRole('button', { name: 'Trocanter maior', exact: true }).click()
-  await expect(page).toHaveURL(/acidente=femur--trocanter-maior/)
   await modelsReady(page)
+  const points = stage(page).locator('[data-kind="acidente"]')
+  await expect(points).toHaveCount(0)
+
+  const landmarks = await openFold(page, 'Acidentes ósseos')
+  const choice = (name: string) => landmarks.getByRole('button', { name, exact: true })
+  await choice('Trocanter maior').click()
+  await expect(page).toHaveURL(/acidente=femur--trocanter-maior/)
   await expect(stage(page).locator('[data-chosen="true"]')).toHaveText('Trocanter maior')
+  await expect(points).toHaveCount(1)
+
+  await choice('Trocanter menor').click()
+  await expect(points).toHaveCount(2)
+  await choice('Trocanter maior').click()
+  await expect(points).toHaveText(['Trocanter menor'])
+
+  await choice('Mostrar todos').click()
+  const listed = await landmarks.getByRole('listitem').count()
+  await expect(points).toHaveCount(listed)
+  await choice('Esconder todos').click()
+  await expect(points).toHaveCount(0)
 })
 
 test('camadas, opacidade e corte: o endereço guarda, e o corte diz o que atravessa', async ({ page }) => {
@@ -148,6 +164,7 @@ test('modelo que falha avisa e deixa tentar de novo', async ({ page }) => {
 test('busca aberta, corte e nomes no palco passam no axe', async ({ page }) => {
   await page.goto('/laboratorio?estrutura=skeleton--scapula&lado=direito')
   await modelsReady(page)
+  await showAllPoints(page)
   await openSheet(page, 'Camadas e ferramentas')
   await page.getByRole('button', { name: 'Plano de corte' }).click()
   await page.getByRole('checkbox', { name: 'Ativar corte' }).check()
@@ -165,9 +182,40 @@ test('busca aberta, corte e nomes no palco passam no axe', async ({ page }) => {
   expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(' | ')}`)).toEqual([])
 })
 
+test('ficha de nervo mostra os campos dela, quem conferiu e o grupo', async ({ page }) => {
+  const ficha = {
+    conceptId: 'nerves--sural-nerve',
+    type: 'NERVO',
+    group: 'nervos da pele da perna',
+    number: 1,
+    publishedAt: '2026-12-26T12:00:00Z',
+    aiCheckedOn: '2026-12-26',
+    fields: { sente: 'DEMO sente.', pratica: 'DEMO prática.' },
+    references: [],
+  }
+  await page.route('**/api/v1/content/fichas', (route) =>
+    route.fulfill({ json: [{ conceptId: ficha.conceptId, fields: {} }] }),
+  )
+  await page.route('**/api/v1/content/fichas/nerves--sural-nerve', (route) => route.fulfill({ json: ficha }))
+  for (const url of [
+    '/laboratorio?estrutura=nerves--sural-nerve',
+    '/estudar/leitura?sistema=nervoso&estrutura=nerves--sural-nerve',
+  ]) {
+    await page.goto(url)
+    // O que serve para a fisioterapia vem primeiro.
+    await expect(page.locator('dl dt').filter({ hasText: /^(Na fisioterapia|O que sente)$/ })).toHaveText([
+      'Na fisioterapia',
+      'O que sente',
+    ])
+    await expect(page.getByText('Nenhum profissional de saúde revisou.')).toBeVisible()
+    await expect(page.getByText('nervos da pele da perna')).toBeVisible()
+  }
+})
+
 test('ficha com duas fontes no mesmo campo: cada link tem espaço para o dedo', async ({ page }) => {
   const ficha = {
     conceptId: 'skeleton--scapula',
+    type: 'OSSO',
     number: 1,
     publishedAt: '2026-12-23T12:00:00Z',
     // O nome com link fica bem em cima da primeira fonte: também é vizinho dela.

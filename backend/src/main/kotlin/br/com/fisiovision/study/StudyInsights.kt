@@ -16,7 +16,13 @@ data class Option(val id: String, val cards: Int)
 
 data class FieldOption(val field: CardField, val cards: Int)
 
-data class FilterOptions(val regions: List<Option>, val topics: List<Option>, val fields: List<FieldOption>)
+data class FilterOptions(
+    val regions: List<Option>,
+    val systems: List<Option>,
+    val topics: List<Option>,
+    /** Só os tipos de cartão que existem na região, no assunto e no sistema escolhidos: são mais de vinte ao todo. */
+    val fields: List<FieldOption>,
+)
 
 data class DayCount(val day: String, val cards: Int)
 
@@ -89,11 +95,10 @@ class StudyInsights(
             .eachCount()
         val options = FilterOptions(
             regions = all.mapNotNull { it.regionId }.groupingBy { it }.eachCount().map { Option(it.key, it.value) },
+            systems = all.mapNotNull { it.systemId }.groupingBy { it }.eachCount().map { Option(it.key, it.value) },
             topics = all.flatMap { it.topicIds }.groupingBy { it }.eachCount().map { Option(it.key, it.value) },
-            fields = CardField.entries.map { field -> FieldOption(field, all.count { it.field == field }) }.filter {
-                it.cards >
-                    0
-            },
+            fields = all.filter(filter.copy(field = null)::matches).groupingBy { it.field }.eachCount().toSortedMap()
+                .map { FieldOption(it.key, it.value) },
         )
         return StudyOverview(
             counts = queue.counts(),

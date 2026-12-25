@@ -1,4 +1,4 @@
-import type { Attachment, Concept, PublishedFicha } from '../api/client'
+import type { Attachment, Concept, PublishedEntry } from '../api/client'
 import { type Glossary, linkify } from './links'
 
 export type AttachmentKind = 'origem' | 'insercao'
@@ -8,7 +8,7 @@ export type AttachmentKind = 'origem' | 'insercao'
  * Quem diz é a ficha publicada, com fonte: o osso citado em "origem" ou em "inserção".
  */
 export function kindsFrom(
-  fichas: readonly PublishedFicha[],
+  fichas: readonly PublishedEntry[],
   attachments: readonly Attachment[],
   concepts: ReadonlyMap<string, Concept>,
   glossary: Glossary,
