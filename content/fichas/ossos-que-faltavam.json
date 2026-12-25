@@ -1,0 +1,3320 @@
+[
+ {
+  "conceptId": "skeleton--1st-metacarpal-bone",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "fields": {
+   "pratica": {
+    "text": "Fratura da base com entrada na articulação (Bennett) costuma sair do lugar, porque os músculos puxam o osso. Muitas vezes pede cirurgia.",
+    "refs": [
+     {
+      "source": "base-do-primeiro-metacarpal",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Palma da mão, na base do polegar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23899
+     }
+    ]
+   },
+   "articula": {
+    "text": "Trapézio, na base. Falange proximal do polegar, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 9
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Fica solto dos outros metacarpais. Por isso o polegar mexe tanto.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o abdutor longo do polegar e o oponente do polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--2d-metacarpal-bone",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Programa de exercícios em casa, bem feito, melhorou a função da mão depois da fratura. A prova ainda é pouca.",
+    "refs": [
+     {
+      "source": "reabilitacao-dos-metacarpais",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Palma da mão, na linha do dedo indicador.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23900
+     }
+    ]
+   },
+   "articula": {
+    "text": "Segunda fileira do carpo, na base. Falange proximal do indicador, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Quase não mexe. Junto com o terceiro, faz a parte firme da palma.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o flexor radial do carpo e o extensor radial longo do carpo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "gray-1910",
+      "page": 202
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--3d-metacarpal-bone",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Programa de exercícios em casa, bem feito, melhorou a função da mão depois da fratura. A prova ainda é pouca.",
+    "refs": [
+     {
+      "source": "reabilitacao-dos-metacarpais",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Palma da mão, na linha do dedo médio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23901
+     }
+    ]
+   },
+   "articula": {
+    "text": "Segunda fileira do carpo, na base. Falange proximal do dedo médio, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Quase não mexe. Junto com o segundo, faz a parte firme da palma.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o extensor radial curto do carpo e parte do adutor do polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--4th-metacarpal-bone",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Programa de exercícios em casa, bem feito, melhorou a função da mão depois da fratura. A prova ainda é pouca.",
+    "refs": [
+     {
+      "source": "reabilitacao-dos-metacarpais",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Palma da mão, na linha do dedo anular.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23902
+     }
+    ]
+   },
+   "articula": {
+    "text": "Segunda fileira do carpo, na base. Falange proximal do anular, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Mexe um pouco para a frente e ajuda a fechar a mão.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--5th-metacarpal-bone",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "fields": {
+   "pratica": {
+    "text": "Quebra perto da cabeça ao dar um soco. Sem desvio, prender o mínimo ao anular dá menos dor que o gesso e volta antes ao trabalho.",
+    "refs": [
+     {
+      "source": "fratura-do-colo-do-quinto-metacarpal",
+      "page": 5
+     },
+     {
+      "source": "enfaixar-o-dedo-ao-vizinho",
+      "page": 8
+     },
+     {
+      "source": "enfaixar-o-dedo-ao-vizinho",
+      "page": 6
+     }
+    ]
+   },
+   "onde": {
+    "text": "Palma da mão, na linha do dedo mínimo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23903
+     }
+    ]
+   },
+   "articula": {
+    "text": "Segunda fileira do carpo, na base. Falange proximal do mínimo, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "funcao": {
+    "text": "É o que mais vai para a frente entre os quatro dedos. Isso deixa a pegada mais forte.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o extensor ulnar do carpo, o flexor ulnar do carpo e o oponente do dedo mínimo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--proximal-phalanx-of-1st-finger",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Cerca de três em cada quatro fraturas de falange da mão tratam-se sem cirurgia. O desvio e o giro do dedo é que decidem.",
+    "refs": [
+     {
+      "source": "fratura-das-falanges",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Primeiro osso do polegar, logo depois da palma.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23918
+     }
+    ]
+   },
+   "articula": {
+    "text": "Metacarpo, na base. Falange distal, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o extensor curto, o abdutor curto, o flexor curto e o adutor do polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--distal-phalanx-of-1st-finger",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "É a falange da mão que mais quebra. Quase sempre trata-se sem cirurgia.",
+    "refs": [
+     {
+      "source": "fratura-das-falanges",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Último osso do polegar, embaixo da unha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23945
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange proximal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o flexor longo e o extensor longo do polegar.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--proximal-phalanx-of-2d-finger",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Cerca de três em cada quatro fraturas de falange da mão tratam-se sem cirurgia. O desvio e o giro do dedo é que decidem.",
+    "refs": [
+     {
+      "source": "fratura-das-falanges",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Primeiro osso do indicador, logo depois da palma.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23919
+     }
+    ]
+   },
+   "articula": {
+    "text": "Metacarpo, na base. Falange média, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--middle-phalanx-of-2d-finger",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Cerca de três em cada quatro fraturas de falange da mão tratam-se sem cirurgia. O desvio e o giro do dedo é que decidem.",
+    "refs": [
+     {
+      "source": "fratura-das-falanges",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Osso do meio do indicador.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23933
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange proximal, na base. Falange distal, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prende aqui o flexor superficial dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--distal-phalanx-of-2d-finger",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "É a falange da mão que mais quebra. Se a ponta do dedo cai e não estica sozinha, é o dedo em martelo. Tala com a última articulação reta, o tempo todo, costuma resolver.",
+    "refs": [
+     {
+      "source": "fratura-das-falanges",
+      "page": 1
+     },
+     {
+      "source": "dedo-em-martelo",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Último osso do indicador, embaixo da unha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23946
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange média.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prende aqui o flexor profundo dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--proximal-phalanx-of-3rd-finger",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Cerca de três em cada quatro fraturas de falange da mão tratam-se sem cirurgia. O desvio e o giro do dedo é que decidem.",
+    "refs": [
+     {
+      "source": "fratura-das-falanges",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Primeiro osso do dedo médio, logo depois da palma.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23920
+     }
+    ]
+   },
+   "articula": {
+    "text": "Metacarpo, na base. Falange média, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--middle-phalanx-of-3rd-finger",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Cerca de três em cada quatro fraturas de falange da mão tratam-se sem cirurgia. O desvio e o giro do dedo é que decidem.",
+    "refs": [
+     {
+      "source": "fratura-das-falanges",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Osso do meio do dedo médio.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23934
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange proximal, na base. Falange distal, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prende aqui o flexor superficial dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--distal-phalanx-of-3d-finger",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "É a falange da mão que mais quebra. Se a ponta do dedo cai e não estica sozinha, é o dedo em martelo. Tala com a última articulação reta, o tempo todo, costuma resolver.",
+    "refs": [
+     {
+      "source": "fratura-das-falanges",
+      "page": 1
+     },
+     {
+      "source": "dedo-em-martelo",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Último osso do dedo médio, embaixo da unha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23947
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange média.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prende aqui o flexor profundo dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--proximal-phalanx-of-4th-finger",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Cerca de três em cada quatro fraturas de falange da mão tratam-se sem cirurgia. O desvio e o giro do dedo é que decidem.",
+    "refs": [
+     {
+      "source": "fratura-das-falanges",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Primeiro osso do anular, logo depois da palma.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23921
+     }
+    ]
+   },
+   "articula": {
+    "text": "Metacarpo, na base. Falange média, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--middle-phalanx-of-4th-finger",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Cerca de três em cada quatro fraturas de falange da mão tratam-se sem cirurgia. O desvio e o giro do dedo é que decidem.",
+    "refs": [
+     {
+      "source": "fratura-das-falanges",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Osso do meio do anular.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23935
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange proximal, na base. Falange distal, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prende aqui o flexor superficial dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--distal-phalanx-of-4th-finger",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "É a falange da mão que mais quebra. Se a ponta do dedo cai e não estica sozinha, é o dedo em martelo. Tala com a última articulação reta, o tempo todo, costuma resolver.",
+    "refs": [
+     {
+      "source": "fratura-das-falanges",
+      "page": 1
+     },
+     {
+      "source": "dedo-em-martelo",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Último osso do anular, embaixo da unha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23948
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange média.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prende aqui o flexor profundo dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--proximal-phalanx-of-5th-finger",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Cerca de três em cada quatro fraturas de falange da mão tratam-se sem cirurgia. O desvio e o giro do dedo é que decidem.",
+    "refs": [
+     {
+      "source": "fratura-das-falanges",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Primeiro osso do dedo mínimo, logo depois da palma.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23922
+     }
+    ]
+   },
+   "articula": {
+    "text": "Metacarpo, na base. Falange média, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o abdutor e o flexor curto do dedo mínimo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--middle-phalanx-of-5th-finger",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Cerca de três em cada quatro fraturas de falange da mão tratam-se sem cirurgia. O desvio e o giro do dedo é que decidem.",
+    "refs": [
+     {
+      "source": "fratura-das-falanges",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Osso do meio do dedo mínimo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23936
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange proximal, na base. Falange distal, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prende aqui o flexor superficial dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--distal-phalanx-of-5th-finger",
+  "type": "OSSO",
+  "group": "Ossos da mão",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "É a falange da mão que mais quebra. Se a ponta do dedo cai e não estica sozinha, é o dedo em martelo. Tala com a última articulação reta, o tempo todo, costuma resolver.",
+    "refs": [
+     {
+      "source": "fratura-das-falanges",
+      "page": 1
+     },
+     {
+      "source": "dedo-em-martelo",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Último osso do dedo mínimo, embaixo da unha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 23949
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange média.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prende aqui o flexor profundo dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 91
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--proximal-phalanx-of-first-finger-of-foot",
+  "type": "OSSO",
+  "group": "Ossos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Fratura de dedo do pé quase sempre trata-se sem cirurgia: prender ao dedo vizinho e usar calçado de sola dura.",
+    "refs": [
+     {
+      "source": "fratura-do-dedo-do-pe",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Primeiro osso do hálux.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 43252
+     }
+    ]
+   },
+   "articula": {
+    "text": "Metatarso, na base. Falange distal, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o abdutor, o flexor curto, o adutor e o extensor curto do hálux.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--distal-phalanx-of-first-finger-of-foot",
+  "type": "OSSO",
+  "group": "Ossos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Fratura de dedo do pé quase sempre trata-se sem cirurgia: prender ao dedo vizinho e usar calçado de sola dura.",
+    "refs": [
+     {
+      "source": "fratura-do-dedo-do-pe",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Último osso do hálux, embaixo da unha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 32627
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange proximal.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o flexor longo e o extensor longo do hálux.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--proximal-phalanx-of-second-finger-of-foot",
+  "type": "OSSO",
+  "group": "Ossos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Fratura de dedo do pé quase sempre trata-se sem cirurgia: prender ao dedo vizinho e usar calçado de sola dura.",
+    "refs": [
+     {
+      "source": "fratura-do-dedo-do-pe",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Primeiro osso do segundo dedo do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 32618
+     }
+    ]
+   },
+   "articula": {
+    "text": "Metatarso, na base. Falange média, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--middle-phalanx-of-second-finger-of-foot",
+  "type": "OSSO",
+  "group": "Ossos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Fratura de dedo do pé quase sempre trata-se sem cirurgia: prender ao dedo vizinho e usar calçado de sola dura.",
+    "refs": [
+     {
+      "source": "fratura-do-dedo-do-pe",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Osso do meio do segundo dedo do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 32623
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange proximal, na base. Falange distal, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o flexor curto e o extensor longo dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--distal-phalanx-of-second-finger-of-foot",
+  "type": "OSSO",
+  "group": "Ossos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Fratura de dedo do pé quase sempre trata-se sem cirurgia: prender ao dedo vizinho e usar calçado de sola dura.",
+    "refs": [
+     {
+      "source": "fratura-do-dedo-do-pe",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Último osso do segundo dedo do pé, embaixo da unha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 32628
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange média.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o flexor longo e o extensor longo dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--proximal-phalanx-of-third-finger-of-foot",
+  "type": "OSSO",
+  "group": "Ossos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Fratura de dedo do pé quase sempre trata-se sem cirurgia: prender ao dedo vizinho e usar calçado de sola dura.",
+    "refs": [
+     {
+      "source": "fratura-do-dedo-do-pe",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Primeiro osso do terceiro dedo do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 32619
+     }
+    ]
+   },
+   "articula": {
+    "text": "Metatarso, na base. Falange média, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--middle-phalanx-of-third-finger-of-foot",
+  "type": "OSSO",
+  "group": "Ossos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Fratura de dedo do pé quase sempre trata-se sem cirurgia: prender ao dedo vizinho e usar calçado de sola dura.",
+    "refs": [
+     {
+      "source": "fratura-do-dedo-do-pe",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Osso do meio do terceiro dedo do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 32624
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange proximal, na base. Falange distal, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o flexor curto e o extensor longo dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--distal-phalanx-of-third-finger-of-foot",
+  "type": "OSSO",
+  "group": "Ossos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Fratura de dedo do pé quase sempre trata-se sem cirurgia: prender ao dedo vizinho e usar calçado de sola dura.",
+    "refs": [
+     {
+      "source": "fratura-do-dedo-do-pe",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Último osso do terceiro dedo do pé, embaixo da unha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 32629
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange média.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o flexor longo e o extensor longo dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--proximal-phalanx-of-fourth-finger-of-foot",
+  "type": "OSSO",
+  "group": "Ossos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Fratura de dedo do pé quase sempre trata-se sem cirurgia: prender ao dedo vizinho e usar calçado de sola dura.",
+    "refs": [
+     {
+      "source": "fratura-do-dedo-do-pe",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Primeiro osso do quarto dedo do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 32620
+     }
+    ]
+   },
+   "articula": {
+    "text": "Metatarso, na base. Falange média, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--middle-phalanx-of-fourth-finger-of-foot",
+  "type": "OSSO",
+  "group": "Ossos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Fratura de dedo do pé quase sempre trata-se sem cirurgia: prender ao dedo vizinho e usar calçado de sola dura.",
+    "refs": [
+     {
+      "source": "fratura-do-dedo-do-pe",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Osso do meio do quarto dedo do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 32625
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange proximal, na base. Falange distal, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o flexor curto e o extensor longo dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--distal-phalanx-of-fourth-finger-of-foot",
+  "type": "OSSO",
+  "group": "Ossos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Fratura de dedo do pé quase sempre trata-se sem cirurgia: prender ao dedo vizinho e usar calçado de sola dura.",
+    "refs": [
+     {
+      "source": "fratura-do-dedo-do-pe",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Último osso do quarto dedo do pé, embaixo da unha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 32630
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange média.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o flexor longo e o extensor longo dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--proximal-phalanx-of-fifth-finger-of-foot",
+  "type": "OSSO",
+  "group": "Ossos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Fratura de dedo do pé quase sempre trata-se sem cirurgia: prender ao dedo vizinho e usar calçado de sola dura.",
+    "refs": [
+     {
+      "source": "fratura-do-dedo-do-pe",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Primeiro osso do quinto dedo do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 32621
+     }
+    ]
+   },
+   "articula": {
+    "text": "Metatarso, na base. Falange média, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o abdutor e o flexor curto do dedo mínimo.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--middle-phalanx-of-fifth-finger-of-foot",
+  "type": "OSSO",
+  "group": "Ossos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Fratura de dedo do pé quase sempre trata-se sem cirurgia: prender ao dedo vizinho e usar calçado de sola dura.",
+    "refs": [
+     {
+      "source": "fratura-do-dedo-do-pe",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Osso do meio do quinto dedo do pé.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 230984
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange proximal, na base. Falange distal, na ponta.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o flexor curto e o extensor longo dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--distal-phalanx-of-fifth-finger-of-foot",
+  "type": "OSSO",
+  "group": "Ossos dos dedos do pé",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Fratura de dedo do pé quase sempre trata-se sem cirurgia: prender ao dedo vizinho e usar calçado de sola dura.",
+    "refs": [
+     {
+      "source": "fratura-do-dedo-do-pe",
+      "page": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Último osso do quinto dedo do pé, embaixo da unha.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "fma",
+      "page": 32631
+     }
+    ]
+   },
+   "articula": {
+    "text": "Falange média.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prendem aqui o flexor longo e o extensor longo dos dedos.",
+    "refs": [
+     {
+      "source": "hands-on-anatomy",
+      "page": 192
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--sesamoid-bones-of-foot",
+  "type": "OSSO",
+  "group": "Ossos dos dedos do pé",
+  "fields": {
+   "pratica": {
+    "text": "Dor embaixo do hálux pode ser sesamoidite, comum em atletas. Palmilha e menos carga ajudam parte das pessoas, mas a dor volta com frequência.",
+    "refs": [
+     {
+      "source": "sesamoidite",
+      "page": 1,
+      "to": 2
+     }
+    ]
+   },
+   "onde": {
+    "text": "Dois ossos pequenos embaixo da cabeça do primeiro metatarso.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 71341
+     },
+     {
+      "source": "ultrassom-do-antepe",
+      "page": 9
+     },
+     {
+      "source": "ultrassom-do-antepe",
+      "page": 6
+     }
+    ]
+   },
+   "articula": {
+    "text": "Primeiro metatarso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     },
+     {
+      "source": "placa-plantar-do-halux",
+      "page": 3
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Protegem o tendão do atrito quando a articulação mexe.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 8
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Ficam dentro dos tendões do flexor curto do hálux.",
+    "refs": [
+     {
+      "source": "ultrassom-do-antepe",
+      "page": 9
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--third-rib",
+  "type": "OSSO",
+  "group": "Costelas e cartilagens",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Quebrada, dói ao respirar e traz risco de pneumonia, maior quanto mais costelas e mais idade. Controle da dor, exercício respiratório e andar cedo fazem parte do cuidado.",
+    "refs": [
+     {
+      "source": "fratura-de-costelas",
+      "page": 1,
+      "to": 2
+     },
+     {
+      "source": "fratura-de-costelas",
+      "page": 4
+     }
+    ]
+   },
+   "onde": {
+    "text": "Lado do tórax. É a 3ª de 12 pares.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 7638
+     }
+    ]
+   },
+   "articula": {
+    "text": "Atrás, vértebra T3 e um pouco a T2. Na frente, esterno, pela cartilagem.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 7638
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Protege o coração e os pulmões. É uma costela verdadeira: tem cartilagem própria até o esterno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prende aqui o serrátil anterior, o peitoral menor e o serrátil posterior superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7638
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--fourth-rib",
+  "type": "OSSO",
+  "group": "Costelas e cartilagens",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Quebrada, dói ao respirar e traz risco de pneumonia, maior quanto mais costelas e mais idade. Controle da dor, exercício respiratório e andar cedo fazem parte do cuidado.",
+    "refs": [
+     {
+      "source": "fratura-de-costelas",
+      "page": 1,
+      "to": 2
+     },
+     {
+      "source": "fratura-de-costelas",
+      "page": 4
+     }
+    ]
+   },
+   "onde": {
+    "text": "Lado do tórax. É a 4ª de 12 pares.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 7749
+     }
+    ]
+   },
+   "articula": {
+    "text": "Atrás, vértebra T4 e um pouco a T3. Na frente, esterno, pela cartilagem.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 7749
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Protege o coração e os pulmões. É uma costela verdadeira: tem cartilagem própria até o esterno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prende aqui o serrátil anterior, o peitoral menor e o serrátil posterior superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7749
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--fifth-rib",
+  "type": "OSSO",
+  "group": "Costelas e cartilagens",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Quebrada, dói ao respirar e traz risco de pneumonia, maior quanto mais costelas e mais idade. Controle da dor, exercício respiratório e andar cedo fazem parte do cuidado.",
+    "refs": [
+     {
+      "source": "fratura-de-costelas",
+      "page": 1,
+      "to": 2
+     },
+     {
+      "source": "fratura-de-costelas",
+      "page": 4
+     }
+    ]
+   },
+   "onde": {
+    "text": "Lado do tórax. É a 5ª de 12 pares.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 7776
+     }
+    ]
+   },
+   "articula": {
+    "text": "Atrás, vértebra T5 e um pouco a T4. Na frente, esterno, pela cartilagem.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 7776
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Protege o coração e os pulmões. É uma costela verdadeira: tem cartilagem própria até o esterno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prende aqui o serrátil anterior, o peitoral menor e o serrátil posterior superior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7776
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 11
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--seventh-rib",
+  "type": "OSSO",
+  "group": "Costelas e cartilagens",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Quebrada, dói ao respirar e traz risco de pneumonia, maior quanto mais costelas e mais idade. Controle da dor, exercício respiratório e andar cedo fazem parte do cuidado.",
+    "refs": [
+     {
+      "source": "fratura-de-costelas",
+      "page": 1,
+      "to": 2
+     },
+     {
+      "source": "fratura-de-costelas",
+      "page": 4
+     }
+    ]
+   },
+   "onde": {
+    "text": "Lado do tórax. É a 7ª de 12 pares.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 7830
+     }
+    ]
+   },
+   "articula": {
+    "text": "Atrás, vértebra T7 e um pouco a T6. Na frente, esterno, pela cartilagem.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 7830
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Protege o coração e os pulmões. É uma costela verdadeira: tem cartilagem própria até o esterno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Prende aqui o serrátil anterior.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 7830
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--ninth-rib",
+  "type": "OSSO",
+  "group": "Costelas e cartilagens",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "As costelas 8 a 10 podem ficar soltas: dor em pontada embaixo das costelas, às vezes com estalo, que piora ao mexer. É a costela que escorrega.",
+    "refs": [
+     {
+      "source": "costela-que-escorrega",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Lado do tórax, embaixo. É a 9ª de 12 pares.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 8337
+     }
+    ]
+   },
+   "articula": {
+    "text": "Atrás, vértebra T9 e um pouco a T8. Na frente, cartilagem da 8ª costela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 8337
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Protege o coração e os pulmões. É uma costela falsa: não chega sozinha ao esterno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--tenth-rib",
+  "type": "OSSO",
+  "group": "Costelas e cartilagens",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "As costelas 8 a 10 podem ficar soltas: dor em pontada embaixo das costelas, às vezes com estalo, que piora ao mexer. É a costela que escorrega. A 10ª é a mais atingida.",
+    "refs": [
+     {
+      "source": "costela-que-escorrega",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Lado do tórax, embaixo. É a 10ª de 12 pares.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 8418
+     }
+    ]
+   },
+   "articula": {
+    "text": "Atrás, vértebra T10. Na frente, cartilagem da 9ª costela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 8418
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Protege o coração e os pulmões. É uma costela falsa: não chega sozinha ao esterno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--costal-cartilage-of-1st-rib",
+  "type": "OSSO",
+  "group": "Costelas e cartilagens",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente do tórax, na ponta da 1ª costela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 7603
+     }
+    ]
+   },
+   "articula": {
+    "text": "1ª costela e esterno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--costal-cartilage-of-2nd-rib",
+  "type": "OSSO",
+  "group": "Costelas e cartilagens",
+  "fields": {
+   "pratica": {
+    "text": "O ângulo do esterno marca a 2ª costela. Ache este ponto e conte as outras para baixo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "onde": {
+    "text": "Na frente do tórax, na ponta da 2ª costela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 7703
+     }
+    ]
+   },
+   "articula": {
+    "text": "2ª costela e ângulo do esterno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--costal-cartilage-of-3rd-rib",
+  "type": "OSSO",
+  "group": "Costelas e cartilagens",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente do tórax, na ponta da 3ª costela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 7741
+     }
+    ]
+   },
+   "articula": {
+    "text": "3ª costela e esterno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--costal-cartilage-of-4th-rib",
+  "type": "OSSO",
+  "group": "Costelas e cartilagens",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente do tórax, na ponta da 4ª costela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 7768
+     }
+    ]
+   },
+   "articula": {
+    "text": "4ª costela e esterno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--costal-cartilage-of-5th-rib",
+  "type": "OSSO",
+  "group": "Costelas e cartilagens",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente do tórax, na ponta da 5ª costela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 7795
+     }
+    ]
+   },
+   "articula": {
+    "text": "5ª costela e esterno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--costal-cartilage-of-6th-rib",
+  "type": "OSSO",
+  "group": "Costelas e cartilagens",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente do tórax, na ponta da 6ª costela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 7822
+     }
+    ]
+   },
+   "articula": {
+    "text": "6ª costela e esterno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--costal-cartilage-of-7th-rib",
+  "type": "OSSO",
+  "group": "Costelas e cartilagens",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Na frente do tórax, na ponta da 7ª costela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 7849
+     }
+    ]
+   },
+   "articula": {
+    "text": "7ª costela e esterno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--costal-cartilage-of-8th-rib",
+  "type": "OSSO",
+  "group": "Costelas e cartilagens",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "As costelas 8 a 10 podem ficar soltas: dor em pontada embaixo das costelas, às vezes com estalo, que piora ao mexer. É a costela que escorrega.",
+    "refs": [
+     {
+      "source": "costela-que-escorrega",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Na frente do tórax, na ponta da 8ª costela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 8139
+     }
+    ]
+   },
+   "articula": {
+    "text": "8ª costela e cartilagem da 7ª.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--costal-cartilage-of-9th-rib",
+  "type": "OSSO",
+  "group": "Costelas e cartilagens",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "As costelas 8 a 10 podem ficar soltas: dor em pontada embaixo das costelas, às vezes com estalo, que piora ao mexer. É a costela que escorrega.",
+    "refs": [
+     {
+      "source": "costela-que-escorrega",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Na frente do tórax, na ponta da 9ª costela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 8356
+     }
+    ]
+   },
+   "articula": {
+    "text": "9ª costela e cartilagem da 8ª.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--costal-cartilage-of-10th-rib",
+  "type": "OSSO",
+  "group": "Costelas e cartilagens",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "As costelas 8 a 10 podem ficar soltas: dor em pontada embaixo das costelas, às vezes com estalo, que piora ao mexer. É a costela que escorrega.",
+    "refs": [
+     {
+      "source": "costela-que-escorrega",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Na frente do tórax, na ponta da 10ª costela.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 8437
+     }
+    ]
+   },
+   "articula": {
+    "text": "10ª costela e cartilagem da 9ª.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-c3",
+  "type": "OSSO",
+  "group": "Vértebras",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Pescoço. É a 3ª de sete.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 12521
+     }
+    ]
+   },
+   "articula": {
+    "text": "Vértebras C2 e C4.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12521
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Sustenta a cabeça e protege a medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Corpo pequeno, processo espinhoso curto e partido em dois. Tem um furo em cada processo transverso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-c5",
+  "type": "OSSO",
+  "group": "Vértebras",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Pescoço. É a 5ª de sete.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 12523
+     }
+    ]
+   },
+   "articula": {
+    "text": "Vértebras C4 e C6.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12523
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Sustenta a cabeça e protege a medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Corpo pequeno, processo espinhoso curto e partido em dois. Tem um furo em cada processo transverso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-c6",
+  "type": "OSSO",
+  "group": "Vértebras",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Pescoço. É a 6ª de sete.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 12524
+     }
+    ]
+   },
+   "articula": {
+    "text": "Vértebras C5 e C7.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 12524
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Sustenta a cabeça e protege a medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Corpo pequeno, processo espinhoso curto e partido em dois. Tem um furo em cada processo transverso.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-t1",
+  "type": "OSSO",
+  "group": "Vértebras",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Tórax. É a 1ª de doze.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 9165
+     }
+    ]
+   },
+   "articula": {
+    "text": "Vértebras C7 e T2, e 1ª costela de cada lado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 9165
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Sustenta o tronco, protege a medula e segura as costelas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Tem encaixes para as costelas no corpo da vértebra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 9165
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-t3",
+  "type": "OSSO",
+  "group": "Vértebras",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Na osteoporose, a frente das vértebras altas do tórax pode ceder. As costas ficam mais curvas: é a cifose.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "onde": {
+    "text": "Tórax. É a 3ª de doze.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 9209
+     }
+    ]
+   },
+   "articula": {
+    "text": "Vértebras T2 e T4, e 3ª costela de cada lado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 9209
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Sustenta o tronco, protege a medula e segura as costelas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Tem encaixes para as costelas no corpo da vértebra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 9209
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-t4",
+  "type": "OSSO",
+  "group": "Vértebras",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Na osteoporose, a frente das vértebras altas do tórax pode ceder. As costas ficam mais curvas: é a cifose.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "onde": {
+    "text": "Tórax. É a 4ª de doze.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 9248
+     }
+    ]
+   },
+   "articula": {
+    "text": "Vértebras T3 e T5, e 4ª costela de cada lado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 9248
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Sustenta o tronco, protege a medula e segura as costelas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Processo espinhoso longo, virado para baixo, que cobre a vértebra seguinte.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-t5",
+  "type": "OSSO",
+  "group": "Vértebras",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Na osteoporose, a frente das vértebras altas do tórax pode ceder. As costas ficam mais curvas: é a cifose.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "onde": {
+    "text": "Tórax. É a 5ª de doze.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 9922
+     }
+    ]
+   },
+   "articula": {
+    "text": "Vértebras T4 e T6, e 5ª costela de cada lado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 9922
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Sustenta o tronco, protege a medula e segura as costelas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Processo espinhoso longo, virado para baixo, que cobre a vértebra seguinte.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-t6",
+  "type": "OSSO",
+  "group": "Vértebras",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Na osteoporose, a frente das vértebras altas do tórax pode ceder. As costas ficam mais curvas: é a cifose.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "onde": {
+    "text": "Tórax. É a 6ª de doze.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 9945
+     }
+    ]
+   },
+   "articula": {
+    "text": "Vértebras T5 e T7, e 6ª costela de cada lado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 9945
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Sustenta o tronco, protege a medula e segura as costelas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Processo espinhoso longo, virado para baixo, que cobre a vértebra seguinte.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-t9",
+  "type": "OSSO",
+  "group": "Vértebras",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Tórax. É a 9ª de doze.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 10014
+     }
+    ]
+   },
+   "articula": {
+    "text": "Vértebras T8 e T10, e 9ª costela de cada lado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10014
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Sustenta o tronco, protege a medula e segura as costelas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Processo espinhoso longo, virado para baixo, que cobre a vértebra seguinte.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-t10",
+  "type": "OSSO",
+  "group": "Vértebras",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Tórax. É a 10ª de doze.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 10037
+     }
+    ]
+   },
+   "articula": {
+    "text": "Vértebras T9 e T11, e 10ª costela de cada lado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10037
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Sustenta o tronco, protege a medula e segura as costelas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Tem encaixes para as costelas no corpo da vértebra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 10037
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-t11",
+  "type": "OSSO",
+  "group": "Vértebras",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Tórax. É a 11ª de doze.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 10059
+     }
+    ]
+   },
+   "articula": {
+    "text": "Vértebras T10 e T12, e 11ª costela de cada lado.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 10059
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Sustenta o tronco, protege a medula e segura as costelas.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Tem encaixes para as costelas no corpo da vértebra.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 10059
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-l1",
+  "type": "OSSO",
+  "group": "Vértebras",
+  "fields": {
+   "pratica": {
+    "text": "Na osteoporose, a fratura é mais comum entre T11 e L3, e a L1 é a que mais quebra. Exercício junto com manejo da dor ajudou idosos a andar mais e se mexer mais.",
+    "refs": [
+     {
+      "source": "fratura-da-vertebra-por-osteoporose",
+      "page": 3
+     },
+     {
+      "source": "reabilitacao-na-fratura-da-vertebra",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Lombar. É a 1ª de cinco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13072
+     }
+    ]
+   },
+   "articula": {
+    "text": "Vértebras T12 e L2.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13072
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva muito peso do corpo e protege a medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Corpo grande e grosso, processo espinhoso curto e arredondado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--vertebra-l2",
+  "type": "OSSO",
+  "group": "Vértebras",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Na osteoporose, a fratura é mais comum entre T11 e L3, e a L1 é a que mais quebra. Exercício junto com manejo da dor ajudou idosos a andar mais e se mexer mais.",
+    "refs": [
+     {
+      "source": "fratura-da-vertebra-por-osteoporose",
+      "page": 3
+     },
+     {
+      "source": "reabilitacao-na-fratura-da-vertebra",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Lombar. É a 2ª de cinco.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 13073
+     }
+    ]
+   },
+   "articula": {
+    "text": "Vértebras L1 e L3.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 13073
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva muito peso do corpo e protege a medula.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   },
+   "observacao": {
+    "text": "Corpo grande e grosso, processo espinhoso curto e arredondado.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--malleus",
+  "type": "OSSO",
+  "group": "Ossinhos do ouvido",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Ouvido médio, preso no tímpano.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 52753
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "articula": {
+    "text": "Bigorna.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Leva o som do tímpano para dentro e deixa a vibração mais forte.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--incus",
+  "type": "OSSO",
+  "group": "Ossinhos do ouvido",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Ouvido médio, entre o martelo e o estribo.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 52752
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "articula": {
+    "text": "Martelo e estribo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Passa a vibração do martelo para o estribo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--stapes",
+  "type": "OSSO",
+  "group": "Ossinhos do ouvido",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Ouvido médio, preso na janela oval.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 52751
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "articula": {
+    "text": "Bigorna.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 52751
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Entrega a vibração ao ouvido interno.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 14
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "skeleton--inferior-nasal-concha-bone",
+  "type": "OSSO",
+  "group": "Ossos da face",
+  "cards": false,
+  "fields": {
+   "onde": {
+    "text": "Parede de fora da cavidade do nariz, embaixo.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     },
+     {
+      "source": "fma",
+      "page": 259801
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Aumenta a superfície do nariz e faz o ar girar. Assim ele é limpo e aquecido.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     }
+    ]
+   },
+   "observacao": {
+    "text": "É um osso separado. As conchas superior e média são parte do etmoide.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 22
+     },
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 7
+     }
+    ]
+   }
+  }
+ }
+]

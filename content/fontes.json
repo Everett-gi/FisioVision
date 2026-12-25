@@ -5828,5 +5828,233 @@
    "pages": 6,
    "pagesWithoutText": 0
   }
+ },
+ {
+  "id": "fratura-do-colo-do-quinto-metacarpal",
+  "type": "ARTIGO",
+  "title": "Management of Fifth Metacarpal Neck Fracture (Boxer's Fracture): A Literature Review",
+  "authors": "Malik Hatim Hussain; Ali Ghaffar; Qaisar Choudry; Zafar Iqbal; Muhammad Noman Khan",
+  "publisher": "Cureus",
+  "year": 2020,
+  "doi": "10.7759/cureus.9442",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7451089/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC7451089.pdf",
+   "sha256": "d82d3ec3aaa09fa1d63eef516269a7631f633d98e480e9bf761f1ebe39a70f59",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "enfaixar-o-dedo-ao-vizinho",
+  "type": "ARTIGO",
+  "title": "A Systematic Review and Meta-Analysis of the Efficacy of Buddy Taping Versus Reduction and Casting for Non-operative Management of Closed Fifth Metacarpal Neck Fractures",
+  "authors": "Mohamed B Mohamed; Christian N Paulsingh; Tarig H Ahmed; Zahir Mohammed; Trisha Singh; Mohamed S Elhaj; Nusyba Mohamed; Safeera Khan",
+  "publisher": "Cureus",
+  "year": 2022,
+  "doi": "10.7759/cureus.28437",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9512295/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 1, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9512295.pdf",
+   "sha256": "321632d019193de5458e6288d45a85b6057049c94aca1b67983c949cf19760a1",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "reabilitacao-dos-metacarpais",
+  "type": "ARTIGO",
+  "title": "Hand rehabilitation programmes for second to fifth metacarpal fractures: A systematic literature review",
+  "authors": "Monique M. Keller; Roline Barnes; Corlia Brandt; Lauren M. Hepworth",
+  "publisher": "South African Journal of Physiotherapy, 77(1)",
+  "year": 2021,
+  "doi": "10.4102/sajp.v77i1.1536",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8182452/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8182452.pdf",
+   "sha256": "016beaf3b7bb31549efe5c1cf393309824fb442dd5fce4cb008e3b7a305df932",
+   "pages": 9,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "base-do-primeiro-metacarpal",
+  "type": "ARTIGO",
+  "title": "The Current Concept and Evidence-Based Practice in the Base of the First Metacarpal Bone Fracture",
+  "authors": "Saran Malisorn",
+  "publisher": "Cureus",
+  "year": 2024,
+  "doi": "10.7759/cureus.51600",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10764075/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10764075.pdf",
+   "sha256": "22d465d7ed7bfd6d7a4239c5d60aa8783da10ffb07d1a617dd7e04206b5cf4b1",
+   "pages": 22,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "fratura-das-falanges",
+  "type": "ARTIGO",
+  "title": "Epidemiology and treatment of phalangeal fractures: conservative treatment is the predominant therapeutic concept",
+  "authors": "Laura Kremer; Johannes Frank; Thomas Lustenberger; Ingo Marzi; Anna Lena Sander",
+  "publisher": "European Journal of Trauma and Emergency Surgery, 48(1):567-571",
+  "year": 2020,
+  "doi": "10.1007/s00068-020-01397-y",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8825641/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 5. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC8825641.pdf",
+   "sha256": "05e7cb74ca6f9eb55c57ea18cf7b3b292e9479364766c3da39c366e6b1bf2fe8",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "dedo-em-martelo",
+  "type": "ARTIGO",
+  "title": "Functional outcome and satisfaction with a “self-care” protocol for the management of mallet finger injuries: a case-series",
+  "authors": "Katriona Brooksbank; Paul J Jenkins; Iain C Anthony; Alisdair Gilmour; Margaret P Nugent; Lech A Rymaszewski",
+  "publisher": "Journal of Trauma Management & Outcomes, 8(1):21",
+  "year": 2014,
+  "doi": "10.1186/s13032-014-0021-y",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4266946/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC4266946.pdf",
+   "sha256": "132b4d3898d407b7698c705e1f398353505aa385297ffa947fc3fcf8dfb3ff48",
+   "pages": 5,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "fratura-de-costelas",
+  "type": "ARTIGO",
+  "title": "Comprehensive approach to the management of the patient with multiple rib fractures: a review and introduction of a bundled rib fracture management protocol",
+  "authors": "Cordelie E Witt; Eileen M Bulger",
+  "publisher": "Trauma Surgery & Acute Care Open, 2(1):e000064",
+  "year": 2017,
+  "doi": "10.1136/tsaco-2016-000064",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5877894/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 6. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC5877894.pdf",
+   "sha256": "9fa4236c9c21eba2dba96d0842adb1e6bb064290fe677629ae3bd7fb14958d2e",
+   "pages": 7,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "costela-que-escorrega",
+  "type": "ARTIGO",
+  "title": "A Review of Slipping Rib Syndrome: Diagnostic and Treatment Updates to a Rare and Challenging Problem",
+  "authors": "Isheeta Madeka; Sneha Alaparthi; Marisa Moreta; Shawn Peterson; Jeffrey J. Mojica; Johanes Roedl; Olubenga Okusanya",
+  "publisher": "Journal of Clinical Medicine, 12(24):7671",
+  "year": 2023,
+  "doi": "10.3390/jcm12247671",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10743651/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC10743651.pdf",
+   "sha256": "8a6989a8236c634eb0e79b1fa32959687646682242ba2de6ab7cb6ae4e8187c0",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "sesamoidite",
+  "type": "ARTIGO",
+  "title": "Conservative Treatment of Sesamoiditis: A Systematic Literature Review with Individual-Level Pooled Data Analysis",
+  "authors": "Carlo Biz; Maria Chiara Maccarone; Valentina Bonso; Elisa Belluzzi; Stefano Masiero; Nicola Luigi Bragazzi; Pietro Ruggieri",
+  "publisher": "Medicina, 61(7):1215",
+  "year": 2025,
+  "doi": "10.3390/medicina61071215",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12300395/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC12300395.pdf",
+   "sha256": "fb949bf1dc9c18d256255345b2643e0ba63b1e1bc128bcdfcfaa3551644ed297",
+   "pages": 20,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "fratura-da-vertebra-por-osteoporose",
+  "type": "ARTIGO",
+  "title": "Segmental distribution and influencing factors of thoracolumbar osteoporotic vertebral compression fracture",
+  "authors": "Xinyue Zheng; Bingyan Wang; Hehu Tang; Jiaxin Fu; Jiesheng Liu; Shizheng Chen; Shujia Liu; Fangyong Wang; Junwei Zhang; Zhen Lyu",
+  "publisher": "Journal of Orthopaedic Surgery and Research, 21(1):276",
+  "year": 2026,
+  "doi": "10.1186/s13018-026-06799-z",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13104456/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC13104456.pdf",
+   "sha256": "5abac57907c0baa4e263931dd4f1f272ae320d0296848084fdf361980547b450",
+   "pages": 10,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "reabilitacao-na-fratura-da-vertebra",
+  "type": "ARTIGO",
+  "title": "Effects of a Rehabilitation Program Combined with Pain Management That Targets Pain Perception and Activity Avoidance in Older Patients with Acute Vertebral Compression Fracture: a Randomised Controlled Trial",
+  "authors": "Hideki Kataoka; Tatsuya Hirase; Kyo Goto; Yutaro Nomoto; Yutaro Kondo; Koichi Nakagawa; Junichiro Yamashita; Kaoru Morita; Yuichiro Honda; Junya Sakamoto; Minoru Okita",
+  "publisher": "Pain Research and Management, 2023:1-11",
+  "year": 2023,
+  "doi": "10.1155/2023/1383897",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9940979/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY 4.0",
+  "note": "Licença escrita na p. 1; a versão 4.0 está no registro do DOI. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC9940979.pdf",
+   "sha256": "b5af9bfaf21cd527fe1c4f639b5ef14f4a922e5b44cd667b6bb6a800ee8690ce",
+   "pages": 11,
+   "pagesWithoutText": 0
+  }
+ },
+ {
+  "id": "fratura-do-dedo-do-pe",
+  "type": "ARTIGO",
+  "title": "Evaluating the Effectiveness of Virtual Fracture Clinics in Managing Toe Fractures: Patient Demographics and Outcomes",
+  "authors": "Abdullah Bin Sahl; Faaris Z Niaz; Upamanyu Nath; Umar Afzal; Muhammad Usman; Tom Collins; Anand Pillai",
+  "publisher": "Cureus",
+  "year": 2024,
+  "doi": "10.7759/cureus.70555",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11524605/",
+  "rights": "LICENCA_ABERTA",
+  "license": "CC BY",
+  "note": "Licença escrita na p. 1, sem a versão. A página citada é a do PDF.",
+  "file": {
+   "name": "PMC11524605.pdf",
+   "sha256": "a60363a1793b898a2b582d4e8ea1cace815f9007f695ff53b43cc068d5f5f845",
+   "pages": 13,
+   "pagesWithoutText": 0
+  }
  }
 ]
