@@ -2569,72 +2569,6 @@
   }
  },
  {
-  "conceptId": "nerves--anterior-quadrangular-lobule",
-  "type": "CENTRAL",
-  "cards": false,
-  "fields": {
-   "onde": {
-    "text": "Face de cima do hemisfério do cerebelo, na frente. São os lóbulos IV e V.",
-    "refs": [
-     {
-      "source": "fma",
-      "page": 72516
-     },
-     {
-      "source": "gray-1910",
-      "page": 888
-     }
-    ]
-   },
-   "funcao": {
-    "text": "Movimento do braço e da perna: compara a ordem do cérebro com o que o corpo sente e corrige.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 16
-     },
-     {
-      "source": "funcoes-do-cerebelo",
-      "page": 1
-     }
-    ]
-   }
-  }
- },
- {
-  "conceptId": "nerves--posterior-quadrangular-lobule",
-  "type": "CENTRAL",
-  "cards": false,
-  "fields": {
-   "onde": {
-    "text": "Face de cima do hemisfério do cerebelo, atrás do quadrangular anterior. É o lóbulo VI.",
-    "refs": [
-     {
-      "source": "fma",
-      "page": 256399
-     },
-     {
-      "source": "gray-1910",
-      "page": 888
-     }
-    ]
-   },
-   "funcao": {
-    "text": "Movimento do braço e da perna: compara a ordem do cérebro com o que o corpo sente e corrige.",
-    "refs": [
-     {
-      "source": "openstax-anatomia-2e",
-      "page": 16
-     },
-     {
-      "source": "funcoes-do-cerebelo",
-      "page": 1
-     }
-    ]
-   }
-  }
- },
- {
   "conceptId": "nerves--superior-semilunar-lobule",
   "type": "CENTRAL",
   "cards": false,
@@ -2726,10 +2660,115 @@
   }
  },
  {
+  "conceptId": "nerves--anterior-quadrangular-lobule",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Lesão do cerebelo dá ataxia: falta coordenação. Teste o dedo no nariz e os movimentos rápidos alternados. Treino de equilíbrio e de marcha pode ajudar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "ataxia-e-fisioterapia",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Face de cima do hemisfério do cerebelo, na frente. São os lóbulos IV e V.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 72516
+     },
+     {
+      "source": "gray-1910",
+      "page": 888
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento do braço e da perna: compara a ordem do cérebro com o que o corpo sente e corrige.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "funcoes-do-cerebelo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
+  "conceptId": "nerves--posterior-quadrangular-lobule",
+  "type": "CENTRAL",
+  "cards": false,
+  "fields": {
+   "pratica": {
+    "text": "Lesão do cerebelo dá ataxia: falta coordenação. Teste o dedo no nariz e os movimentos rápidos alternados. Treino de equilíbrio e de marcha pode ajudar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "ataxia-e-fisioterapia",
+      "page": 1
+     }
+    ]
+   },
+   "onde": {
+    "text": "Face de cima do hemisfério do cerebelo, atrás do quadrangular anterior. É o lóbulo VI.",
+    "refs": [
+     {
+      "source": "fma",
+      "page": 256399
+     },
+     {
+      "source": "gray-1910",
+      "page": 888
+     }
+    ]
+   },
+   "funcao": {
+    "text": "Movimento do braço e da perna: compara a ordem do cérebro com o que o corpo sente e corrige.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "funcoes-do-cerebelo",
+      "page": 1
+     }
+    ]
+   }
+  }
+ },
+ {
   "conceptId": "nerves--biventral-lobule",
   "type": "CENTRAL",
   "cards": false,
   "fields": {
+   "pratica": {
+    "text": "Lesão do cerebelo dá ataxia: falta coordenação. Teste o dedo no nariz e os movimentos rápidos alternados. Treino de equilíbrio e de marcha pode ajudar.",
+    "refs": [
+     {
+      "source": "openstax-anatomia-2e",
+      "page": 16
+     },
+     {
+      "source": "ataxia-e-fisioterapia",
+      "page": 1
+     }
+    ]
+   },
    "onde": {
     "text": "Face de baixo do hemisfério do cerebelo, ao lado da pirâmide do verme. É o lóbulo VIII.",
     "refs": [
