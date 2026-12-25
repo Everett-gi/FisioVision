@@ -1,7 +1,7 @@
 .page {
   display: grid;
   gap: var(--space-5);
-  max-inline-size: 62rem;
+  max-inline-size: 68rem;
 }
 
 .lead {
@@ -9,16 +9,23 @@
   color: var(--ink-2);
 }
 
+.sources {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr));
+  column-gap: var(--space-7);
+}
+
 .sources > li {
-  padding: var(--space-5) var(--space-4);
+  padding-block: var(--space-5);
   border-block-start: 1px solid var(--line);
   scroll-margin-block-start: var(--space-4);
 }
 
 .sources > li:target {
+  padding-inline: var(--space-4);
   border-radius: var(--radius-panel);
   background: var(--panel);
-  box-shadow: 0 0 0 2px var(--tape);
+  box-shadow: 0 0 0 2px var(--accent);
 }
 
 .source {
@@ -28,7 +35,7 @@
 }
 
 .source h2 {
-  font-size: var(--text-lg);
+  font-size: 1.4rem;
 }
 
 .authors {
@@ -52,7 +59,6 @@
   color: var(--ink-2);
 }
 
-.marksLink,
 .read {
   display: inline-flex;
   align-items: center;
@@ -61,8 +67,14 @@
   font-weight: 600;
 }
 
+.marksLink {
+  composes: chip from "../ui/parts.module.css";
+  gap: var(--space-2);
+}
+
 .links {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-4);
+  gap: var(--space-2);
+  margin-block-start: var(--space-4);
 }

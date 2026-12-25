@@ -2,9 +2,10 @@ import { useQuery } from '@tanstack/react-query'
 import { BookOpenText, Box, Layers } from 'lucide-react'
 import { type Concept, catalogQuery, regionsQuery } from '../api/client'
 import { Link, useParams } from '../nav'
+import { formCss } from '../ui/forms'
 import { ConceptName, Notice, PageTitle, Skeleton } from '../ui/parts'
 import ui from '../ui/parts.module.css'
-import { BodyFigure } from './BodyFigure'
+import { BodyFigure, ModelCredit } from './BodyFigure'
 import css from './RegionPage.module.css'
 import { citedIn } from './regionStats'
 
@@ -39,23 +40,26 @@ export function RegionPage() {
     <div className={css.page}>
       <div className={css.figure}>
         <BodyFigure highlighted={regionId} className={css.body} />
+        <ModelCredit />
       </div>
       <div className={css.content}>
         <header className={css.header}>
           <PageTitle>{region.name}</PageTitle>
-          <Link
-            to="/laboratorio"
-            search={{ regiao: regionId, camadas: 'esqueletico,muscular' }}
-            className={ui.button}
-          >
-            <Box size={18} aria-hidden="true" /> Abrir em 3D
-          </Link>
-          <Link to="/estudar" search={{ regiao: regionId }} className={css.studyLink}>
-            <Layers size={18} aria-hidden="true" /> Revisar cartões desta região
-          </Link>
-          <Link to="/estudar/leitura" search={{ regiao: regionId }} className={css.studyLink}>
-            <BookOpenText size={18} aria-hidden="true" /> Só ler os cartões
-          </Link>
+          <div className={css.actions}>
+            <Link
+              to="/laboratorio"
+              search={{ regiao: regionId, camadas: 'esqueletico,muscular' }}
+              className={ui.button}
+            >
+              <Box size={18} aria-hidden="true" /> Abrir em 3D
+            </Link>
+            <Link to="/estudar" search={{ regiao: regionId }} className={formCss.secondary}>
+              <Layers size={18} aria-hidden="true" /> Revisar cartões desta região
+            </Link>
+            <Link to="/estudar/leitura" search={{ regiao: regionId }} className={formCss.secondary}>
+              <BookOpenText size={18} aria-hidden="true" /> Só ler os cartões
+            </Link>
+          </div>
         </header>
         <Structures title="Ossos" concepts={bones} regionId={regionId} layers="esqueletico" />
         <Structures title="Músculos" concepts={muscles} regionId={regionId} layers="esqueletico,muscular" />

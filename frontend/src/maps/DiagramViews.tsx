@@ -4,6 +4,7 @@ import type { DiagramBody, MapEdge, MapNode } from '../api/client'
 import { Link } from '../nav'
 import { formCss } from '../ui/forms'
 import { Citation } from '../ui/parts'
+import ui from '../ui/parts.module.css'
 import css from './Maps.module.css'
 import {
   GROUP_LABELS,
@@ -62,7 +63,7 @@ export function MapView({ body }: { body: DiagramBody }) {
           <button
             type="button"
             aria-pressed={mode === 'mapa'}
-            className={mode === 'mapa' ? `${css.tab} fita` : css.tab}
+            className={ui.chip}
             onClick={() => setMode('mapa')}
           >
             Mapa
@@ -70,7 +71,7 @@ export function MapView({ body }: { body: DiagramBody }) {
           <button
             type="button"
             aria-pressed={mode === 'lista'}
-            className={mode === 'lista' ? `${css.tab} fita` : css.tab}
+            className={ui.chip}
             onClick={() => setMode('lista')}
           >
             Lista

@@ -6,7 +6,12 @@
 }
 
 .page {
-  max-inline-size: 60rem;
+  gap: var(--space-5);
+  max-inline-size: 68rem;
+}
+
+.wide {
+  max-inline-size: 76rem;
 }
 
 .lead {
@@ -29,10 +34,11 @@
   font-weight: 650;
 }
 
+/* Índice de atlas: título, dados e resumo entre duas linhas, sem caixa. */
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
-  gap: var(--space-3);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
+  column-gap: var(--space-7);
   padding: 0;
   list-style: none;
 }
@@ -40,15 +46,29 @@
 .cards li {
   display: grid;
   align-content: start;
-  gap: var(--space-2);
-  padding: var(--space-4);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-panel);
-  background: var(--panel);
+  gap: var(--space-1);
+  padding-block: var(--space-4) var(--space-5);
+  border-block-start: 1px solid var(--line);
 }
 
 .cards h2 {
-  font-size: var(--text-lg);
+  font-size: 1.5rem;
+}
+
+.cards h2 a {
+  color: var(--ink);
+  text-decoration-color: var(--line-strong);
+}
+
+.cards h2 a:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
+.cards .lead {
+  margin-block-start: 0;
+  font-size: var(--text-sm);
+  font-weight: 600;
 }
 
 .map,
@@ -84,16 +104,6 @@
   margin: 0;
   padding: 0;
   border: 0;
-}
-
-.tab {
-  min-block-size: var(--tap);
-  padding-inline: var(--space-4);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-tape);
-  background: var(--panel);
-  color: var(--ink);
-  font-weight: 600;
 }
 
 .search {
@@ -144,44 +154,47 @@
   border-radius: 0;
 }
 
-/* Cores dos grupos: claras no fundo, borda escura, texto sempre escuro; o nome do grupo vai junto. */
+/*
+ * Cores dos grupos, tiradas dos tecidos do laboratório: músculo vermelho, nervo amarelo, cartilagem cinza-azulada.
+ * Fundo claro, borda escura, texto sempre escuro; o nome do grupo vai junto.
+ */
 [data-group] {
-  --g-ink: #111827;
+  --g-ink: #2b2622;
 }
 
 [data-group="CONCEITO"] {
-  --g-fill: #e0e7ff;
-  --g-line: #3730a3;
+  --g-fill: #f1e4c8;
+  --g-line: #6b4f22;
 }
 
 [data-group="ESTRUTURA"] {
-  --g-fill: #dcfce7;
-  --g-line: #166534;
+  --g-fill: #f4d6cd;
+  --g-line: #8e2d26;
 }
 
 [data-group="NERVO"] {
-  --g-fill: #fef3c7;
-  --g-line: #92400e;
+  --g-fill: #f7e7ad;
+  --g-line: #7d5a00;
 }
 
 [data-group="FUNCAO"] {
-  --g-fill: #fce7f3;
-  --g-line: #9d174d;
+  --g-fill: #dbe6c8;
+  --g-line: #3f5f22;
 }
 
 [data-group="AVALIACAO"] {
-  --g-fill: #e0f2fe;
-  --g-line: #075985;
+  --g-fill: #d6e2e6;
+  --g-line: #36586a;
 }
 
 [data-group="TECNICA"] {
-  --g-fill: #ede9fe;
-  --g-line: #5b21b6;
+  --g-fill: #e6d8e4;
+  --g-line: #6b3f68;
 }
 
 [data-group="OUTRO"] {
-  --g-fill: #f3f4f6;
-  --g-line: #374151;
+  --g-fill: #ebe6dd;
+  --g-line: #5c544a;
 }
 
 .canvas {
@@ -211,7 +224,7 @@
 }
 
 .node text {
-  fill: #111827;
+  fill: #2b2622;
   font-size: 13px;
 }
 

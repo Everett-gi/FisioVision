@@ -1,6 +1,6 @@
 .shell {
   display: grid;
-  grid-template-rows: auto 1fr;
+  grid-template: auto minmax(0, 1fr) / minmax(0, 1fr);
   min-block-size: 100dvh;
 }
 
@@ -19,13 +19,14 @@
   translate: none;
 }
 
+/* Uma faixa no alto, na cor do papel: a mesma no laboratório e no resto do app. */
 .rail {
-  background: var(--rail);
-  color: var(--on-rail);
-}
-
-.rail :focus-visible {
-  outline-color: #79cdf0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  border-block-end: 1px solid var(--line);
+  background: var(--ground);
 }
 
 .brand {
@@ -34,18 +35,12 @@
   gap: var(--space-3);
   min-block-size: 3.5rem;
   padding-inline: var(--space-4);
-  color: inherit;
-  font-size: var(--text-lg);
+  color: var(--ink);
+  font-family: var(--font-title);
+  font-size: var(--text-xl);
   font-weight: 700;
   letter-spacing: -0.01em;
   text-decoration: none;
-}
-
-.rail {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-2);
 }
 
 .accountGroup {
@@ -65,15 +60,15 @@
   border: 0;
   border-radius: var(--radius-tape);
   background: none;
-  color: var(--on-rail-2);
+  color: var(--ink-2);
   font-weight: 600;
   text-decoration: none;
 }
 
 .account:hover,
 .logout:hover {
-  background: var(--rail-2);
-  color: var(--on-rail);
+  background: var(--panel-2);
+  color: var(--ink);
 }
 
 /* No celular, a conta cabe em ícone; o nome aparece a partir do tablet. */
@@ -90,6 +85,7 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-3);
+  max-inline-size: 68rem;
   margin-block-end: var(--space-5);
   padding: var(--space-3) var(--space-4);
   border-radius: var(--radius-panel);
@@ -110,7 +106,8 @@
   grid-auto-columns: 1fr;
   gap: var(--space-1);
   padding: var(--space-2) var(--space-2) max(var(--space-2), env(safe-area-inset-bottom));
-  background: var(--rail);
+  border-block-start: 1px solid var(--line);
+  background: var(--ground);
 }
 
 .place {
@@ -121,7 +118,7 @@
   gap: 0.125rem;
   min-block-size: 3.25rem;
   border-radius: var(--radius-tape);
-  color: var(--on-rail-2);
+  color: var(--ink-2);
   font-size: var(--text-sm);
   font-weight: 600;
   line-height: 1.2;
@@ -129,7 +126,7 @@
 }
 
 .place:hover {
-  color: var(--on-rail);
+  color: var(--ink);
 }
 
 /* Na barra do celular cada lugar tem uns 60 px: nome comprido quebraria em duas linhas. */
@@ -138,7 +135,7 @@
 }
 
 .place:not(:global(.fita)):hover {
-  background: var(--rail-2);
+  background: var(--panel-2);
 }
 
 .main {
@@ -150,99 +147,14 @@
   outline: none;
 }
 
-@media (min-width: 60rem) {
-  .shell {
-    grid-template: 1fr / 15rem 1fr;
-  }
-
-  .rail {
-    position: sticky;
-    inset-block-start: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    justify-content: start;
-    gap: var(--space-5);
-    block-size: 100dvh;
-    padding: var(--space-4) var(--space-3);
-  }
-
-  .brand {
-    padding-inline: var(--space-3);
-  }
-
-  .nav {
-    position: static;
-    grid-auto-flow: row;
-    padding: 0;
-  }
-
-  .place {
-    flex-direction: row;
-    justify-content: start;
-    gap: var(--space-3);
-    min-block-size: var(--tap);
-    padding-inline: var(--space-3);
-    font-size: var(--text-md);
-  }
-
-  .long {
-    display: inline;
-  }
-
-  .short {
-    display: none;
-  }
-
-  .main {
-    padding: var(--space-6);
-  }
-
-  .accountGroup {
-    flex-direction: column;
-    align-items: stretch;
-    margin-block-start: auto;
-    padding: 0;
-  }
-
-  .account,
-  .logout {
-    justify-content: start;
-  }
+/* Cada página tem a sua largura, e fica no meio da folha. */
+.main > * {
+  margin-inline: auto;
 }
 
-/*
- * Laboratório 3D: a tela toda é do atlas. O menu vira uma faixa no alto, na cor do papel,
- * e a página não rola; quem rola são os painéis.
- */
+/* Laboratório 3D: a tela toda é do palco, e a página não rola; quem rola são os painéis. */
 .shell[data-atlas="true"] {
-  --rail: var(--atlas-paper);
-  --rail-2: var(--atlas-hover);
-  --on-rail: var(--atlas-ink);
-  --on-rail-2: var(--atlas-ink-2);
-  --tape: var(--atlas-accent);
-  --on-tape: var(--atlas-on-accent);
-  --link: var(--atlas-accent);
-  --line: var(--atlas-line);
-  --panel: var(--atlas-card);
-  --panel-2: var(--atlas-hover);
-  --ink: var(--atlas-ink);
-  --ink-2: var(--atlas-ink-2);
   block-size: 100dvh;
-  background: var(--atlas-paper);
-  color: var(--atlas-ink);
-}
-
-.shell[data-atlas="true"] .rail {
-  border-block-end: 1px solid var(--atlas-line);
-}
-
-.shell[data-atlas="true"] .rail :focus-visible {
-  outline-color: var(--atlas-accent);
-}
-
-.shell[data-atlas="true"] .nav {
-  border-block-start: 1px solid var(--atlas-line);
 }
 
 .shell[data-atlas="true"] .main {
@@ -255,44 +167,60 @@
 }
 
 @media (min-width: 60rem) {
-  .shell[data-atlas="true"] {
-    grid-template: auto minmax(0, 1fr) / 1fr;
+  /* O que gruda no alto da página fica embaixo do cabeçalho. */
+  .shell {
+    --stuck: 3.6rem;
   }
 
-  .shell[data-atlas="true"] .rail {
-    position: static;
-    flex-direction: row;
-    align-items: center;
+  .rail {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 5;
     gap: var(--space-5);
-    block-size: auto;
     padding: var(--space-1) var(--space-4);
   }
 
-  .shell[data-atlas="true"] .brand {
+  .brand {
     min-block-size: 3rem;
     padding: 0;
-    font-family: var(--font-title);
-    font-size: var(--text-xl);
   }
 
-  .shell[data-atlas="true"] .nav {
-    grid-auto-flow: column;
+  .nav {
+    position: static;
     grid-auto-columns: auto;
+    padding: 0;
     border: 0;
   }
 
-  .shell[data-atlas="true"] .place > svg {
+  .place {
+    min-block-size: var(--tap);
+    padding-inline: var(--space-3);
+    font-size: var(--text-md);
+  }
+
+  .place > svg {
     display: none;
   }
 
-  .shell[data-atlas="true"] .accountGroup {
-    flex-direction: row;
-    align-items: center;
-    margin: 0 0 0 auto;
+  .long {
+    display: inline;
   }
 
-  .shell[data-atlas="true"] .rail > .account {
+  .short {
+    display: none;
+  }
+
+  .accountGroup {
     margin-inline-start: auto;
+    padding: 0;
+  }
+
+  .rail > .account {
+    margin-inline-start: auto;
+  }
+
+  .main {
+    padding: var(--space-6) var(--space-5) var(--space-7);
   }
 
   .shell[data-atlas="true"] .main {
@@ -305,7 +233,6 @@
  * os nomes, e o conteúdo fica com o resto.
  */
 @media (orientation: landscape) and (max-height: 34rem) and (max-width: 59.99rem) {
-  /* O que gruda no alto da página fica embaixo do cabeçalho. */
   .shell {
     --stuck: 3rem;
   }
@@ -331,6 +258,7 @@
     position: static;
     grid-auto-columns: auto;
     padding: 0;
+    border: 0;
   }
 
   .place {
@@ -346,10 +274,6 @@
     padding-block-end: var(--space-5);
     padding-inline: max(var(--space-4), env(safe-area-inset-left))
       max(var(--space-4), env(safe-area-inset-right));
-  }
-
-  .shell[data-atlas="true"] .nav {
-    border: 0;
   }
 
   .shell[data-atlas="true"] .main {

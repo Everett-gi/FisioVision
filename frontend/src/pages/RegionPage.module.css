@@ -5,14 +5,18 @@
 }
 
 .figure {
-  block-size: 16rem;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: var(--space-2);
+  block-size: 17rem;
   padding: var(--space-4);
+  border: 1px solid var(--line);
   border-radius: var(--radius-panel);
-  background: var(--stage);
+  background: var(--plate);
 }
 
 .body {
-  block-size: 100%;
+  min-block-size: 0;
 }
 
 .content {
@@ -23,11 +27,14 @@
 }
 
 .header {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.actions {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-4);
+  gap: var(--space-3);
 }
 
 .note {
@@ -52,10 +59,12 @@
   display: flex;
   align-items: center;
   min-block-size: var(--tap);
+  color: var(--ink);
   text-decoration: none;
 }
 
 .structures a:hover {
+  color: var(--accent);
   text-decoration: underline;
 }
 
@@ -66,22 +75,15 @@
 
 @media (min-width: 72rem) {
   .page {
-    grid-template-columns: 17rem minmax(0, 1fr);
+    grid-template-columns: 19rem minmax(0, 1fr);
     align-items: start;
     gap: var(--space-6);
   }
 
   .figure {
     position: sticky;
-    inset-block-start: var(--space-6);
-    block-size: calc(100dvh - 2 * var(--space-6));
-    max-block-size: 44rem;
+    inset-block-start: calc(var(--stuck, 0px) + var(--space-5));
+    block-size: calc(100dvh - var(--stuck, 0px) - 2 * var(--space-5));
+    max-block-size: 46rem;
   }
-}
-
-.studyLink {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  min-block-size: var(--tap);
 }

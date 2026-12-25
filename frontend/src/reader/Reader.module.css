@@ -4,6 +4,7 @@
   flex-direction: column;
   gap: var(--space-4);
   min-inline-size: 0;
+  max-inline-size: 84rem;
 }
 
 .header {
@@ -18,9 +19,9 @@
 
 .warning {
   padding: var(--space-2) var(--space-3);
-  border-inline-start: 4px solid var(--tape);
   border-radius: var(--radius-panel);
-  background: var(--panel-2);
+  background: var(--review-bg);
+  color: var(--review-ink);
 }
 
 .toolbar,
@@ -67,7 +68,7 @@
   position: sticky;
   inset-block-start: calc(var(--stuck, 0px) + var(--space-2));
   z-index: 4;
-  box-shadow: 0 6px 20px rgb(0 0 0 / 25%);
+  box-shadow: var(--shadow-high);
 }
 
 .highlightBar > span {

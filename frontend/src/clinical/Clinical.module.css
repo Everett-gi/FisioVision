@@ -129,13 +129,14 @@
 
 .evidence[data-caution="true"] {
   grid-template-columns: auto minmax(0, 1fr);
-  padding: var(--space-2) var(--space-3);
+  justify-self: start;
+  padding: var(--space-1) var(--space-3);
   border-radius: var(--radius-tape);
   background: var(--review-bg);
   color: var(--review-ink);
 }
 
-/* Link azul não tem contraste sobre o fundo do alerta: herda a cor do texto e fica sublinhado. */
+/* Sobre o fundo do alerta, o link herda a cor do texto e fica sublinhado. */
 .evidence[data-caution="true"] a {
   color: inherit;
 }
@@ -204,21 +205,21 @@
   display: grid;
   gap: var(--space-1);
   padding: var(--space-3) var(--space-4);
-  border-inline-start: 4px solid var(--line-strong);
+  border: 1px solid var(--line-strong);
   border-radius: var(--radius-tape);
   background: var(--panel-2);
 }
 
 .verdicts > li[data-rating="ADEQUADA"] {
-  border-inline-start-color: var(--ok-ink);
+  border-color: var(--ok-ink);
 }
 
 .verdicts > li[data-rating="PARCIAL"] {
-  border-inline-start-color: var(--review-ink);
+  border-color: var(--review-ink);
 }
 
 .verdicts > li[data-rating="INADEQUADA"] {
-  border-inline-start-color: var(--danger);
+  border-color: var(--danger);
 }
 
 .tag {

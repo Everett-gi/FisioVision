@@ -1,6 +1,6 @@
 /*
- * Mundo visual: a bandagem elástica (kinesio tape). Ela empresta quatro coisas e só:
- * a paleta, a fonte legível, a densidade e um gesto, a fita que se estica sobre o que está selecionado.
+ * Mundo visual: a prancha de atlas. Papel creme, tinta marrom e vinho, com par escuro, no app todo.
+ * Da bandagem elástica (kinesio tape) fica o gesto: a fita que se estica sobre o lugar do menu em que a pessoa está.
  * Regras e contrastes medidos em docs/DESIGN.md.
  */
 :root {
@@ -27,41 +27,15 @@
   --space-8: 4.5rem;
 
   --radius-tape: 0.5rem;
-  --radius-panel: 0.75rem;
+  --radius-panel: 0.5rem;
+  --radius-pill: 1.4rem;
   --tap: 2.75rem;
 
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --fast: 160ms;
   --tape-time: 280ms;
 
-  /* Cores da fita */
-  --tape: #c81e5f;
-  --tape-hover: #ab154e;
-  --on-tape: #ffffff;
-
-  --ground: light-dark(#f5f3f8, #15111c);
-  --panel: light-dark(#ffffff, #1f1929);
-  --panel-2: light-dark(#ebe7f1, #2a2336);
-  --ink: light-dark(#1f1829, #f1edf6);
-  --ink-2: light-dark(#584e66, #b9afc6);
-  --line: light-dark(#d9d2e2, #3a3148);
-  --line-strong: light-dark(#8a7f99, #83779a);
-  --accent: light-dark(#b51a55, #ff8db4);
-  --link: light-dark(#00618c, #79cdf0);
-  --review-bg: light-dark(#fbe9c8, #40331a);
-  --review-ink: light-dark(#6b4300, #f6d591);
-  --ok-bg: light-dark(#d9f0e2, #1b3a2a);
-  --ok-ink: light-dark(#0f5530, #a5e3c0);
-  --danger: light-dark(#a8201a, #ff9d94);
-
-  /* Trilho e palco 3D são escuros nos dois temas: osso claro pede fundo escuro. */
-  --rail: #1b1524;
-  --rail-2: #2b2238;
-  --on-rail: #f4f0f9;
-  --on-rail-2: #bfb3cf;
-  --stage: #241c30;
-
-  /* Laboratório 3D: papel de atlas antigo, tinta escura e vinho. */
+  /* Papel, tinta e vinho. O laboratório usa estes nomes direto. */
   --atlas-paper: light-dark(#f3ece0, #1f1c18);
   --atlas-card: light-dark(#fbf7ee, #2a2621);
   --atlas-hover: light-dark(#efe5d2, #38322b);
@@ -72,6 +46,31 @@
   --atlas-accent: light-dark(#8e2d26, #ea8a72);
   --atlas-on-accent: light-dark(#ffffff, #1f1c18);
   --atlas-edge: light-dark(#e6dcc6, #1a1814);
+
+  /* O papel de cada cor. As telas usam só estes. */
+  --ground: var(--atlas-paper);
+  --panel: var(--atlas-card);
+  --panel-2: var(--atlas-hover);
+  --on: var(--atlas-on);
+  --ink: var(--atlas-ink);
+  --ink-2: var(--atlas-ink-2);
+  --line: var(--atlas-line);
+  --line-strong: light-dark(#8d7d62, #8c806f);
+  --accent: var(--atlas-accent);
+  --link: var(--atlas-accent);
+  --tape: var(--atlas-accent);
+  --tape-hover: light-dark(#74221c, #f3a591);
+  --on-tape: var(--atlas-on-accent);
+  --review-bg: light-dark(#f2dfb3, #43351b);
+  --review-ink: light-dark(#5f4204, #f3d391);
+  --ok-bg: light-dark(#dfe8cf, #2c3a24);
+  --ok-ink: light-dark(#33551c, #bcd9a2);
+  --danger: light-dark(#b3201a, #ff9d94);
+  --shadow: 0 1px 4px rgb(60 40 20 / 14%);
+  --shadow-high: 0 8px 26px rgb(40 25 10 / 26%);
+
+  /* Página do atlas: clara no meio, como no palco do laboratório. */
+  --plate: radial-gradient(circle at 50% 44%, var(--atlas-card), var(--atlas-edge));
 
   /* Onda do adesivo acrílico da fita, usada só em cima de --tape. */
   --wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='10'%3E%3Cpath d='M0 5q7-6 14 0t14 0' fill='none' stroke='%23fff' stroke-opacity='.13' stroke-width='1.2'/%3E%3C/svg%3E");

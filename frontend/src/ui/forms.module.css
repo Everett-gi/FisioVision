@@ -15,6 +15,39 @@
   max-inline-size: 48rem;
 }
 
+/* Entrar e criar conta: o formulário e, onde sobra largura, a prancha do lado. */
+.door {
+  display: grid;
+  max-inline-size: 68rem;
+}
+
+.doorPlate {
+  display: none;
+}
+
+@media (min-width: 60rem) {
+  .door {
+    grid-template-columns: minmax(0, 1fr) 24rem;
+    align-items: start;
+    gap: var(--space-7);
+  }
+
+  .doorPlate {
+    display: grid;
+    grid-template-rows: minmax(0, 1fr) auto;
+    gap: var(--space-2);
+    block-size: clamp(28rem, calc(100dvh - 9rem), 44rem);
+    padding: var(--space-5);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-panel);
+    background: var(--plate);
+  }
+
+  .doorPlate > div {
+    min-block-size: 0;
+  }
+}
+
 /* `minmax(0, 1fr)`: lista de escolha com nome comprido encolhe, em vez de alargar a tela do celular. */
 .form {
   display: grid;
@@ -33,7 +66,8 @@
   gap: var(--space-2);
 }
 
-.field label {
+.field label,
+label.field > span:first-child {
   font-weight: 650;
 }
 

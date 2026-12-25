@@ -10,10 +10,8 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-2) var(--space-4);
-  padding: var(--space-3) var(--space-4);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-panel);
-  background: var(--panel);
+  padding-block: var(--space-3);
+  border-block-start: 1px solid var(--line);
 }
 
 .attempts li > span {
@@ -53,8 +51,8 @@
 
 .quizzes {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
-  gap: var(--space-3);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  column-gap: var(--space-6);
   margin-block-start: var(--space-3);
 }
 
@@ -63,10 +61,8 @@
   align-content: start;
   justify-items: start;
   gap: var(--space-2);
-  padding: var(--space-4);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-panel);
-  background: var(--panel);
+  padding-block: var(--space-4);
+  border-block-start: 1px solid var(--line);
 }
 
 .quizzes h3 {
@@ -257,13 +253,13 @@ fieldset:disabled .option {
   display: grid;
   gap: var(--space-2);
   padding: var(--space-4);
-  border-inline-start: 4px solid var(--danger);
+  border: 1px solid var(--danger);
   border-radius: var(--radius-panel);
   background: var(--panel-2);
 }
 
 .feedback[data-correct="true"] {
-  border-inline-start-color: var(--ok-ink);
+  border-color: var(--ok-ink);
 }
 
 .feedback h3 {

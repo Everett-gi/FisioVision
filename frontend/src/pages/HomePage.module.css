@@ -1,88 +1,271 @@
 .page {
   display: grid;
-  gap: var(--space-5);
+  gap: var(--space-5) var(--space-6);
   max-inline-size: 76rem;
 }
 
 .intro p {
   margin-block-start: var(--space-2);
   color: var(--ink-2);
+  font-size: var(--text-lg);
 }
 
-.stage {
+.plate {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-  align-items: center;
-  gap: var(--space-3);
-  block-size: clamp(26rem, 60dvh, 34rem);
+  gap: var(--space-2);
+  min-inline-size: 0;
   padding: var(--space-4);
+  border: 1px solid var(--line);
   border-radius: var(--radius-panel);
-  background: var(--stage);
-  color: var(--on-rail);
+  background: var(--plate);
 }
 
-.stage :focus-visible {
-  outline-color: #79cdf0;
+/*
+ * A figura e os nomes medem pela altura da folha: --w é a largura da figura. Por isso a linha de chamada
+ * acha o lugar certo do corpo em qualquer tela.
+ */
+.sheet {
+  --h: clamp(24rem, 52dvh, 36rem);
+  --w: calc(var(--h) * 504 / 1280);
+  --gap: var(--space-3);
+
+  position: relative;
+  inline-size: min(100%, calc(var(--w) + var(--gap) + 19rem));
+  block-size: var(--h);
+  margin-inline: auto;
 }
 
 .body {
-  block-size: 100%;
-  min-block-size: 0;
+  position: absolute;
+  inset: 0 auto 0 0;
+  inline-size: var(--w);
 }
 
-/* As quatro fitas ficam na altura da parte do corpo que nomeiam. */
-.regions {
-  display: grid;
-  grid-template-rows: repeat(4, 1fr);
-  align-items: center;
-  block-size: 100%;
+.regions li {
+  --reach: calc(var(--gap) + (1 - var(--muscle)) * var(--w));
+
+  position: absolute;
+  inset: calc(var(--y) * 100%) 0 auto calc(var(--w) + var(--gap));
+  translate: 0 -50%;
+}
+
+/* A linha de chamada e o ponto em que ela toca o corpo. */
+.regions li::before,
+.regions li::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 50%;
+  pointer-events: none;
+  transition: background-color var(--fast) var(--ease);
+}
+
+.regions li::before {
+  inset-inline-end: 100%;
+  inline-size: var(--reach);
+  block-size: 1px;
+  background: var(--ink-2);
+}
+
+.regions li::after {
+  inset-inline-end: calc(100% + var(--reach));
+  inline-size: 11px;
+  block-size: 11px;
+  border: 2px solid var(--panel);
+  border-radius: 50%;
+  background: var(--ink-2);
+  translate: 50% -50%;
+}
+
+.regions li:has(:is(:hover, :focus-visible))::before {
+  block-size: 2px;
+  background: var(--accent);
+}
+
+.regions li:has(:is(:hover, :focus-visible))::after {
+  background: var(--accent);
 }
 
 .region {
   display: grid;
-  gap: 0.125rem;
-  padding: var(--space-3) var(--space-4);
+  gap: 0.1rem;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--line);
   border-radius: var(--radius-tape);
-  background: var(--rail-2);
-  color: var(--on-rail);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  color: var(--ink);
   text-decoration: none;
 }
 
+.region:is(:hover, :focus-visible) {
+  border-color: var(--accent);
+}
+
 .region strong {
-  font-size: var(--text-lg);
-  line-height: 1.25;
+  font-family: var(--font-title);
+  font-size: 1.25rem;
+  line-height: 1.1;
+}
+
+.region:is(:hover, :focus-visible) strong {
+  color: var(--accent);
 }
 
 .region span {
-  color: var(--on-rail-2);
-  font-size: var(--text-sm);
+  color: var(--ink-2);
+  font-size: 0.8rem;
+  line-height: 1.3;
 }
 
-.region:global(.fita) {
-  background: none;
+.side {
+  display: grid;
+  align-content: start;
+  gap: var(--space-5);
+  min-inline-size: 0;
 }
 
-.region:global(.fita) span {
-  color: inherit;
+.today {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+  padding-block-end: var(--space-5);
+  border-block-end: 1px solid var(--line);
 }
 
-.status {
-  max-inline-size: 68ch;
+.today > p {
+  font-size: var(--text-lg);
+}
+
+.open.open {
+  font-size: var(--text-md);
+}
+
+.open span {
   color: var(--ink-2);
 }
 
-@media (min-width: 48rem) {
-  .stage {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
-    block-size: clamp(30rem, 74dvh, 46rem);
-    padding: var(--space-5) var(--space-6);
+.contents {
+  margin-block-start: var(--space-2);
+}
+
+.contents li + li {
+  border-block-start: 1px solid var(--line);
+}
+
+.contents a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: var(--space-3);
+  padding-block: 0.6rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.contents svg {
+  grid-row: 1 / span 2;
+  color: var(--ink-2);
+}
+
+.contents strong {
+  font-family: var(--font-title);
+  font-size: 1.2rem;
+  line-height: 1.2;
+}
+
+.contents span {
+  color: var(--ink-2);
+  font-size: var(--text-sm);
+  line-height: 1.35;
+}
+
+.contents a:hover :is(strong, svg) {
+  color: var(--accent);
+}
+
+@media (min-width: 40rem) {
+  .plate {
+    padding: var(--space-5);
+  }
+
+  .sheet {
+    --gap: var(--space-6);
   }
 
   .region {
-    padding: var(--space-4) var(--space-5);
+    padding: var(--space-3) var(--space-4);
   }
 
   .region strong {
-    font-size: var(--text-xl);
+    font-size: 1.5rem;
+  }
+
+  .region span {
+    font-size: var(--text-sm);
+  }
+}
+
+/* Tablet em pé: o sumário em duas colunas, embaixo da prancha. */
+@media (min-width: 40rem) and (max-width: 63.99rem) {
+  .contents {
+    columns: 2;
+    column-gap: var(--space-6);
+  }
+
+  .contents li {
+    break-inside: avoid;
+  }
+}
+
+@media (min-width: 64rem) {
+  .page {
+    grid-template: auto 1fr / minmax(0, 1fr) 21rem;
+    align-items: start;
+  }
+
+  .intro {
+    grid-column: 1 / -1;
+  }
+
+  .sheet {
+    --h: clamp(30rem, calc(100dvh - 17rem), 46rem);
+  }
+}
+
+/* Celular deitado: a prancha inteira cabe na altura da tela. */
+@media (orientation: landscape) and (max-height: 34rem) {
+  .sheet {
+    --h: max(18rem, calc(100dvh - 6rem));
+    --gap: var(--space-5);
+  }
+}
+
+/* Prancha larga: o corpo no meio, dois nomes de cada lado. */
+@media (min-width: 64rem), (orientation: landscape) and (max-height: 34rem) {
+  .sheet {
+    inline-size: 100%;
+  }
+
+  .body {
+    inset-inline-start: calc(50% - var(--w) / 2);
+  }
+
+  .regions li {
+    inset-inline: calc(50% + var(--w) / 2 + var(--gap)) 0;
+  }
+
+  .regions li:nth-child(even) {
+    --reach: calc(var(--gap) + var(--bone) * var(--w));
+
+    inset-inline: 0 calc(50% + var(--w) / 2 + var(--gap));
+  }
+
+  .regions li:nth-child(even)::before {
+    inset-inline: 100% auto;
+  }
+
+  .regions li:nth-child(even)::after {
+    inset-inline: calc(100% + var(--reach)) auto;
+    translate: -50% -50%;
   }
 }

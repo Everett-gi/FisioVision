@@ -10,17 +10,22 @@
   block-size: 100%;
   min-block-size: 0;
   object-fit: contain;
-  transition:
-    opacity var(--tape-time) var(--ease),
-    filter var(--tape-time) var(--ease);
+  transition: opacity var(--tape-time) var(--ease);
 }
 
 .figure[data-highlighting="true"] img {
-  opacity: 0.28;
+  opacity: 0.24;
 }
 
-/* Tinge o osso com a cor da fita sem perder o relevo. */
 .figure img[data-on="true"] {
   opacity: 1;
-  filter: sepia(1) saturate(3.4) hue-rotate(288deg) brightness(0.98);
+}
+
+.credit {
+  color: var(--ink-2);
+  font-size: 0.8rem;
+}
+
+.credit a {
+  color: inherit;
 }

@@ -9,6 +9,13 @@ html {
   scrollbar-color: var(--line-strong) transparent;
 }
 
+/* O cabeçalho fica preso no alto no computador. Quem chega por link de âncora não pode parar embaixo dele. */
+@media (min-width: 60rem) {
+  html {
+    scroll-padding-block-start: 4.5rem;
+  }
+}
+
 /* No celular a barra de baixo é fixa: sem esta folga, ela tapa o que recebe o foco pelo teclado. */
 @media (max-width: 59.99rem) {
   html {
@@ -47,6 +54,13 @@ ul {
   list-style: none;
 }
 
+/* Sem palavra sozinha na última linha. */
+p,
+dd,
+li {
+  text-wrap: pretty;
+}
+
 h1,
 h2,
 h3 {
@@ -60,11 +74,13 @@ h3 {
 
 /* A Garamond é miúda: no mesmo número parece dois pontos menor que a letra do texto. */
 h1 {
-  font-size: calc(var(--text-2xl) * 1.15);
+  font-size: clamp(2rem, 1.6rem + 1.6vw, 2.75rem);
+  letter-spacing: -0.012em;
+  line-height: 1.08;
 }
 
 h2 {
-  font-size: calc(var(--text-xl) * 1.1);
+  font-size: calc(var(--text-xl) * 1.12);
 }
 
 h3 {
@@ -87,11 +103,27 @@ input {
   color: inherit;
 }
 
+/* Marcar, escolher e deslizar na cor do app, e não no azul do navegador. */
+input,
+progress {
+  accent-color: var(--accent);
+}
+
 /* Caixa de texto e de escolha já nasce no padrão. `:where` não pesa: qualquer módulo muda o que quiser. */
 :where(select, input:not([type]), input:is([type="text"], [type="search"], [type="number"])) {
   min-block-size: var(--tap);
   max-inline-size: 100%;
   padding-inline: var(--space-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-tape);
+  background: var(--panel);
+  color: inherit;
+  font: inherit;
+}
+
+:where(textarea) {
+  inline-size: 100%;
+  padding: var(--space-2) var(--space-3);
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-tape);
   background: var(--panel);

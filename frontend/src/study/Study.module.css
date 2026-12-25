@@ -9,6 +9,59 @@
   min-inline-size: 0;
 }
 
+/* Entrada de Estudar e de Questões: o que fazer agora na coluna larga, as escolhas do lado. */
+.hub {
+  display: grid;
+  gap: var(--space-6);
+  inline-size: 100%;
+  max-inline-size: 68rem;
+  min-inline-size: 0;
+}
+
+.hub > * {
+  min-inline-size: 0;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5) var(--space-7);
+  align-items: start;
+}
+
+.side {
+  display: grid;
+  gap: var(--space-5);
+  min-inline-size: 0;
+}
+
+@media (min-width: 60rem) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr) 23rem;
+  }
+
+  /* As escolhas vêm logo depois de "Hoje" no celular; no computador, do lado das duas partes. */
+  .choosing {
+    grid-area: 1 / 2 / span 2;
+  }
+}
+
+.reading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-6);
+  padding-block-start: var(--space-5);
+  border-block-start: 1px solid var(--line);
+}
+
+.reading p {
+  max-inline-size: 60ch;
+  margin-block-start: var(--space-1);
+  color: var(--ink-2);
+}
+
 .header {
   display: flex;
   flex-wrap: wrap;
@@ -60,31 +113,13 @@
   font-weight: 650;
 }
 
-.choice {
-  min-block-size: var(--tap);
-  padding-inline: var(--space-3);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-tape);
-  background: var(--panel);
+.choices small {
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
 }
 
-.choice small {
+.choices [aria-pressed="true"] small {
   color: inherit;
-  opacity: 0.8;
-}
-
-.choice:disabled {
-  cursor: not-allowed;
-  opacity: 0.55;
-}
-
-.choice:global(.fita) {
-  border-color: transparent;
-  background: none;
-}
-
-.choice:not(:global(.fita)):hover:enabled {
-  background: var(--panel-2);
 }
 
 .select,
@@ -112,7 +147,12 @@
 .counts {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-5);
+  gap: var(--space-4) var(--space-6);
+}
+
+.counts > div {
+  display: grid;
+  align-content: end;
 }
 
 .counts dt {
@@ -121,10 +161,11 @@
 }
 
 .counts dd {
-  font-size: var(--text-3xl);
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.1;
+  font-family: var(--font-title);
+  font-size: 2.9rem;
+  font-weight: 600;
+  font-variant-numeric: lining-nums tabular-nums;
+  line-height: 1;
 }
 
 .start {
@@ -231,8 +272,9 @@
   gap: var(--space-2);
 }
 
+/* O nome da estrutura inteiro, sem quebrar no meio: "Esternocleidomastoideo" cabe num celular de 360 px. */
 .front h1 {
-  font-size: var(--text-3xl);
+  font-size: clamp(1.6rem, 8.2vw, 2.9rem);
 }
 
 .front h1:focus,
@@ -325,7 +367,7 @@
 }
 
 .ratings button[data-rating="BOM"] {
-  border-color: var(--tape);
+  border-color: var(--ok-ink);
   border-width: 2px;
 }
 
@@ -355,7 +397,7 @@
 /* Cartão de leitura */
 
 .title {
-  font-size: var(--text-3xl);
+  font-size: clamp(1.6rem, 8.2vw, 2.9rem);
 }
 
 .title:focus {

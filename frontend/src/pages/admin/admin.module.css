@@ -27,19 +27,7 @@
 }
 
 .tab {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  min-block-size: var(--tap);
-  padding-inline: var(--space-3);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-tape);
-  color: var(--ink);
-  text-decoration: none;
-}
-
-.tab:global(.fita) {
-  border-color: transparent;
+  composes: chip from "../../ui/parts.module.css";
 }
 
 .count {

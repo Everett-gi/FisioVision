@@ -40,15 +40,18 @@ export function NeedsAccount(props: { children: React.ReactNode; why?: string })
 export function StudyPage() {
   const { regiao } = useSearch('/estudar')
   return (
-    <div className={css.page}>
+    <div className={css.hub}>
       <NeedsAccount>
         <Overview />
       </NeedsAccount>
-      <section className={css.today} aria-labelledby="leitura">
-        <h2 id="leitura">Só quer ler?</h2>
-        <p>
-          Os cartões de leitura trazem origem, inserção, ação e inervação de uma vez, sem pergunta e sem nota.
-        </p>
+      <section className={css.reading} aria-labelledby="leitura">
+        <div>
+          <h2 id="leitura">Só quer ler?</h2>
+          <p>
+            Os cartões de leitura trazem origem, inserção, ação e inervação de uma vez, sem pergunta e sem
+            nota.
+          </p>
+        </div>
         <Link to="/estudar/leitura" search={{ regiao }} className={formCss.secondary}>
           <BookOpenText size={18} aria-hidden="true" /> Abrir cartões de leitura
         </Link>
@@ -62,7 +65,7 @@ function Overview() {
   const overview = useQuery(overviewQuery(search))
 
   return (
-    <div className={css.page}>
+    <div className={css.hub}>
       <header className={css.header}>
         <div>
           <h1>Estudar</h1>
@@ -93,9 +96,7 @@ function Today({ overview, search }: { overview: StudyOverview; search: StudySea
   const filtered = Boolean(search.regiao || search.tema || search.tipo)
 
   return (
-    <>
-      <Filters overview={overview} search={search} />
-
+    <div className={css.columns}>
       {overview.total === 0 ? (
         <p className={css.empty}>
           {filtered
@@ -140,9 +141,12 @@ function Today({ overview, search }: { overview: StudyOverview; search: StudySea
         </section>
       )}
 
+      <div className={`${css.side} ${css.choosing}`}>
+        <Filters overview={overview} search={search} />
+        <Limits overview={overview} />
+      </div>
       {overview.total > 0 && <Forecast overview={overview} />}
-      <Limits overview={overview} />
-    </>
+    </div>
   )
 }
 
@@ -217,7 +221,7 @@ export function Choice(props: {
   return (
     <button
       type="button"
-      className={props.pressed ? `${css.choice} fita` : css.choice}
+      className={ui.chip}
       aria-pressed={props.pressed}
       onClick={props.onClick}
       disabled={props.disabled}
