@@ -5,6 +5,7 @@ import br.com.fisiovision.identity.Browser
 import br.com.fisiovision.identity.newBrowser
 import org.assertj.core.api.Assertions.assertThat
 import org.jooq.DSLContext
+import org.junit.jupiter.api.AfterEach
 import org.junit.jupiter.api.BeforeEach
 import org.junit.jupiter.api.Test
 import org.springframework.mock.web.MockHttpServletResponse
@@ -46,8 +47,13 @@ class OfflineFlowTest(private val mvc: MockMvc, private val json: JsonMapper, pr
         return answer.body()[part].items().map { it["status"].asString() }
     }
 
+    /** Muitas contas novas do mesmo endereço batem no limite de cadastro, que é por hora. O relógio dos testes não anda só. */
+    @AfterEach
+    fun nextHour() = clock.advance(Duration.ofHours(2))
+
     @BeforeEach
     fun clean() {
+        nextHour()
         db.execute("update flashcard set state = 'ARQUIVADO'")
         listOf("attempt_question", "quiz_attempt", "quiz_question", "quiz", "question_version", "question")
             .forEach { db.execute("delete from $it") }

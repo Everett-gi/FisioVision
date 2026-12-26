@@ -8,6 +8,9 @@ import ui from './parts.module.css'
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`
 
+/** O aparelho pode estar sem rede, ou com rede e o servidor desligado: para estudar dá no mesmo, mas o aviso não mente. */
+const awayTitle = () => (navigator.onLine ? 'O site está fora do ar agora' : 'Você está sem internet')
+
 /**
  * A setinha de baixar o app, à esquerda de "Sair". O mesmo lugar mostra o andamento e avisa quando falta internet. No app
  * instalado, com tudo em dia, não há o que mostrar, e ela some.
@@ -75,7 +78,7 @@ export function AppButton({ me }: { me: Me }) {
         {away ? 'Sem internet. O que você estudar fica guardado neste aparelho.' : ''}
       </span>
       <dialog ref={panel} className={css.panel} aria-labelledby="app-titulo">
-        <h2 id="app-titulo">{away ? 'Você está sem internet' : 'fisionation no seu aparelho'}</h2>
+        <h2 id="app-titulo">{away ? awayTitle() : 'fisionation no seu aparelho'}</h2>
         <State me={me} />
         {!app && !away && <Steps />}
         <form method="dialog">
@@ -119,7 +122,7 @@ function State({ me }: { me: Me }) {
       )}
       {ready && !reachable && (
         <p>
-          Pode estudar normalmente. O que você fizer fica guardado aqui, cifrado, e vai sozinho para a sua
+          Pode estudar normalmente. O que você fizer fica guardado aqui, protegido, e vai sozinho para a sua
           conta quando a conexão voltar.
         </p>
       )}
