@@ -124,6 +124,8 @@ async function renew(): Promise<boolean> {
     })
     // Resposta que ninguém lê deixa a conexão presa no navegador.
     void response.body?.cancel()
+    // Servidor caído não é sessão encerrada: vale como falta de rede, e a pessoa continua na conta.
+    if (response.status >= 500) throw new TypeError(`Servidor fora do ar: ${response.status}`)
     // 409: outra aba renovou primeiro e o cookie novo já está no navegador.
     return response.ok || response.status === 409
   })().finally(() => {

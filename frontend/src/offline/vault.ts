@@ -14,7 +14,12 @@ const OWNER = 'dono'
 interface Owner {
   userId: string
   locked: boolean
-  since: number
+}
+
+/** A chave de uma conta e a última vez que ela foi vista aqui, com a sessão valendo. */
+interface KeyRow {
+  key: CryptoKey
+  seenAt: number
 }
 
 const asked = <T>(request: IDBRequest<T>) =>
@@ -74,15 +79,16 @@ export class Vault {
 
   /** O cofre desta conta, se ela já baixou o app neste aparelho. */
   static async of(userId: string): Promise<Vault | undefined> {
-    const key = await read<CryptoKey>(KEYS, userId)
-    return key && new Vault(userId, key)
+    const row = await read<KeyRow>(KEYS, userId)
+    return row && new Vault(userId, row.key)
   }
 
   static async create(userId: string): Promise<Vault> {
     const known = await Vault.of(userId)
     if (known) return known
     const key = await createKey()
-    await write([KEYS], (store) => store(KEYS).put(key, userId))
+    const row: KeyRow = { key, seenAt: Date.now() }
+    await write([KEYS], (store) => store(KEYS).put(row, userId))
     return new Vault(userId, key)
   }
 
@@ -151,8 +157,22 @@ export class Vault {
   static owner = () => read<Owner>(OWNER, OWNER)
 
   static async setOwner(userId: string, locked: boolean): Promise<void> {
-    const owner: Owner = { userId, locked, since: Date.now() }
-    await write([OWNER], (store) => store(OWNER).put(owner, OWNER))
+    const owner: Owner = { userId, locked }
+    const row = await read<KeyRow>(KEYS, userId)
+    await write([OWNER, KEYS], (store) => {
+      store(OWNER).put(owner, OWNER)
+      if (row && !locked) store(KEYS).put({ ...row, seenAt: Date.now() }, userId)
+    })
+  }
+
+  /** Conta que não é a de agora e não aparece há [limit]: os dados dela não ficam esquecidos no aparelho. */
+  static async eraseForgotten(limit: number): Promise<void> {
+    const owner = await Vault.owner()
+    for (const userId of await Vault.accounts()) {
+      if (userId === owner?.userId && !owner.locked) continue
+      const row = await read<KeyRow>(KEYS, userId)
+      if (Date.now() - (row?.seenAt ?? 0) > limit) await Vault.erase(userId)
+    }
   }
 
   /** As contas com cofre neste aparelho. Olhar não cria nada: quem não baixou o app continua sem cofre. */

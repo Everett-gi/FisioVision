@@ -1,6 +1,6 @@
 import { type Catalog, type LibraryItem, type Me, modelUrl } from '../api/client'
-import { type Content, Desk, PAGES, QUEUE } from './local'
-import { findRoute, type Pages, pdfName, type Route, STATIC } from './routes'
+import { type Content, Desk, type Pages, QUEUE } from './local'
+import { findRoute, pdfName, type Route, STATIC } from './routes'
 import { EMPTY, useOffline } from './status'
 import type {
   AttemptCopy,
@@ -29,6 +29,8 @@ type Network = (request: Request) => Promise<Response>
 const MODELS = 'modelos-v1'
 /** O Cloudflare responde assim quando o computador do site está desligado. */
 const UNREACHABLE = new Set([502, 503, 504, 520, 521, 522, 523, 524, 525, 526, 530])
+/** O pedido em si não serve: mandar igual de novo não adianta. */
+const BROKEN = new Set([400, 413, 422])
 const READ_LIMIT = 8_000
 const WRITE_LIMIT = 15_000
 const RETRY = 20_000
@@ -98,13 +100,10 @@ export class Engine {
 
   private async boot() {
     if (typeof indexedDB === 'undefined' || !crypto.subtle) return
-    const accounts = await Vault.accounts()
-    this.anyVault = accounts.length > 0
+    this.anyVault = (await Vault.accounts()).length > 0
     if (!this.anyVault) return
+    await Vault.eraseForgotten(LOCKED_FOR)
     const owner = await Vault.owner()
-    // Conta trancada, ou trocada por outra, que não voltou em 30 dias: os dados dela não ficam esquecidos no aparelho.
-    const old = Date.now() - (owner?.since ?? 0) > LOCKED_FOR
-    for (const id of accounts) if (old && (id !== owner?.userId || owner.locked)) await Vault.erase(id)
     if (owner && !owner.locked) await this.use(owner.userId)
   }
 
@@ -124,6 +123,7 @@ export class Engine {
     }
     desk.onChange = () => quiet(this.count(desk))
     this.desk = desk
+    await Vault.setOwner(userId, false)
     useOffline.setState({ ...EMPTY, installed: true, ready, reachable: navigator.onLine })
     await this.count(desk)
   }
@@ -282,10 +282,11 @@ export class Engine {
     const { desk } = this
     if (!desk) return
     let refused = 0
+    let alone = false
     for (;;) {
       const queue = await desk.pending()
       if (queue.size === 0) break
-      const trip = tripOf(queue)
+      const trip = tripOf(alone ? new Map([...queue].slice(0, 1)) : queue)
       const response = await this.network(
         limited(
           new Request(SYNC, {
@@ -300,6 +301,16 @@ export class Engine {
         return
       }
       if (response.status === 401) return this.lock()
+      if (BROKEN.has(response.status)) {
+        // Um item estragado, ou grande demais, faz o servidor recusar a viagem inteira. Vai um por um, e só ele fica.
+        if (alone) {
+          await desk.vault.drop(...trip.lines.keys())
+          desk.reload()
+          refused++
+        }
+        alone = true
+        continue
+      }
       if (!response.ok) throw new Error(`O envio falhou: ${response.status}`)
       refused += refusals((await response.json()) as SyncAnswer)
       await desk.sent(trip.lines)
@@ -312,6 +323,7 @@ export class Engine {
   private async pull(desk: Desk) {
     const askedAt = Date.now()
     const response = await this.network(limited(new Request('/api/v1/offline/progress')))
+    if (response.status === 401) return this.lock()
     if (!response.ok) throw new Error(`O progresso não veio: ${response.status}`)
     const copy = (await response.json()) as ProgressCopy
     if (this.desk === desk) await desk.saveProgress(copy, askedAt)
@@ -385,9 +397,9 @@ export class Engine {
   private async keepPage(url: string, body: unknown) {
     const { desk } = this
     if (!desk) return
-    const pages = await desk.vault.get<Pages>(PAGES)
+    const pages = await desk.pages()
     if (pages && JSON.stringify(pages[url]) !== JSON.stringify(body))
-      await desk.vault.put(PAGES, { ...pages, [url]: body })
+      await desk.savePages({ ...pages, [url]: body })
   }
 
   /** Baixa tudo para esta conta. Pode ser chamado de novo: só busca o que mudou ou faltou. */
@@ -445,7 +457,7 @@ export class Engine {
       await desk.saveContent({ ...((await fresh.json()) as Omit<Content, 'version'>), version })
     }
     step()
-    await desk.vault.put(PAGES, pages)
+    await desk.savePages(pages)
     await this.alone(() => this.pull(desk))
     step()
     await this.dropOldPdfs(desk, pages['/api/v1/library'] as LibraryItem[])
@@ -460,7 +472,7 @@ export class Engine {
 
   /** Os modelos 3D são públicos e iguais para todos: ficam no cache do navegador, que o `sw.ts` também lê. */
   private async models(light: boolean, report: (done: number) => void) {
-    const catalog = (await this.desk?.vault.get<Pages>(PAGES))?.['/api/v1/anatomy/catalog'] as Catalog
+    const catalog = (await this.desk?.pages())?.['/api/v1/anatomy/catalog'] as Catalog
     const urls = catalog.models.filter((model) => model.available).map((model) => modelUrl(model, light))
     const cache = await caches.open(MODELS)
     let done = 0
@@ -486,7 +498,7 @@ export class Engine {
       this.booted.then(async () => {
         if (!this.desk || !navigator.onLine || !useOffline.getState().ready) return
         const { desk } = this
-        const pages = await desk.vault.get<Pages>(PAGES)
+        const pages = await desk.pages()
         await this.sync()
         // As telas fixas somam alguns megas: abrir o app várias vezes por dia não baixa tudo de novo.
         if (Date.now() - Number(pages?.[SEEN_AT] ?? 0) < FRESH) return

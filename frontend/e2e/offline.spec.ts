@@ -74,9 +74,9 @@ const stored = (page: Page) =>
         request.onsuccess = () => resolve(request.result as T[])
       })
     const boxes = await all<{ data: ArrayBuffer }>('caixas')
-    const keys = await all<CryptoKey>('chaves')
+    const keys = await all<{ key: CryptoKey }>('chaves')
     db.close()
-    if (keys.some((key) => key.extractable)) throw new Error('A chave pode ser copiada')
+    if (keys.some(({ key }) => key.extractable)) throw new Error('A chave pode ser copiada')
     const text = boxes.map(({ data }) => new TextDecoder('latin1').decode(data)).join('')
     return { vault: true, keys: keys.length, text, worker, files }
   })

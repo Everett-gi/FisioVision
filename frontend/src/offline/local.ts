@@ -14,6 +14,9 @@ export const PROGRESS = 'progresso'
 export const PAGES = 'telas'
 export const QUEUE = 'fila/'
 
+/** Telas que não mudam com o estudo, pelo endereço, como o servidor respondeu. */
+export type Pages = Record<string, unknown>
+
 const nameOf = (entry: Entry): string => {
   switch (entry.kind) {
     case 'cartao':
@@ -46,6 +49,7 @@ const others = typeof BroadcastChannel === 'undefined' ? undefined : new Broadca
 export class Desk {
   private contentRead: Promise<Content | undefined> | undefined
   private progressRead: Promise<ProgressCopy | undefined> | undefined
+  private pagesRead: Promise<Pages | undefined> | undefined
   private queueRead: Promise<Map<string, Queued>> | undefined
   /** Muda a cada gravação da fila, para a tela mostrar quantas respostas faltam enviar. */
   onChange: () => void = () => {}
@@ -61,9 +65,16 @@ export class Desk {
     others?.removeEventListener('message', this.forget)
   }
 
+  /** Mexeram na fila por fora: lê de novo e avisa as outras abas. */
+  reload() {
+    this.queueRead = undefined
+    this.changed()
+  }
+
   private readonly forget = () => {
     this.contentRead = undefined
     this.progressRead = undefined
+    this.pagesRead = undefined
     this.queueRead = undefined
     this.onChange()
   }
@@ -76,6 +87,17 @@ export class Desk {
   content() {
     this.contentRead ??= this.vault.get<Content>(CONTENT)
     return this.contentRead
+  }
+
+  pages() {
+    this.pagesRead ??= this.vault.get<Pages>(PAGES)
+    return this.pagesRead
+  }
+
+  async savePages(pages: Pages) {
+    await this.vault.put(PAGES, pages)
+    this.pagesRead = Promise.resolve(pages)
+    this.changed()
   }
 
   progress() {

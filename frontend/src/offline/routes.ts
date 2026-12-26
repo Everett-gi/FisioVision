@@ -1,5 +1,5 @@
 import type { LibraryItem, Mark, QuizResponse } from '../api/client'
-import { type Desk, type Local, PAGES } from './local'
+import type { Desk, Local, Pages } from './local'
 import type { StudyFilter } from './study'
 import {
   type Entry,
@@ -14,8 +14,6 @@ import {
  * A API do servidor, respondida pelo aparelho. Só existe aqui o que faz sentido sem internet; administração, conta e
  * vídeo não têm resposta local. Cada resposta tem a mesma forma da do servidor: as telas não sabem de onde ela veio.
  */
-export type Pages = Record<string, unknown>
-
 /** Telas que não mudam com o estudo: guardadas como o servidor respondeu. */
 export const STATIC = [
   '/api/v1/regions',
@@ -70,7 +68,7 @@ const needed = <T>(value: T | undefined): T => {
 }
 
 const local = async (desk: Desk): Promise<Local> => needed(await desk.local())
-const pages = async (desk: Desk): Promise<Pages> => needed(await desk.vault.get<Pages>(PAGES))
+const pages = async (desk: Desk): Promise<Pages> => needed(await desk.pages())
 const content = async (desk: Desk) => needed(await desk.content())
 
 const get = (path: string, personal: boolean, answer: (local: Local, ask: Ask) => unknown) =>
