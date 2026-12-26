@@ -415,8 +415,9 @@ export class Engine {
         await this.use(me.id)
         useOffline.setState({ download: 0 })
       }
-      // Pede ao navegador para não apagar estes dados quando faltar espaço.
-      await navigator.storage?.persist?.().catch(() => false)
+      // Pede ao navegador para não apagar estes dados quando faltar espaço. O Firefox pergunta à pessoa, e o download não
+      // espera pela resposta dela.
+      void navigator.storage?.persist?.().catch(() => false)
       await this.update((done) => useOffline.setState({ download: done * 0.3 }))
       await this.models(light, (done) => useOffline.setState({ download: 0.3 + done * 0.7 }))
       useOffline.setState({ download: null, ready: true })
