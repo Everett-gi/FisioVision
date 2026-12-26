@@ -156,6 +156,16 @@ class AccountFlowTest(private val mvc: MockMvc, private val json: JsonMapper, pr
     }
 
     @Test
+    fun `quem está logado também precisa do token CSRF para mudar dado`() {
+        val browser = newBrowser(mvc, json).apply { register("Ana", email(), password, mailbox) }
+        val limits = mapOf("newPerDay" to 5, "reviewsPerDay" to 50)
+        val forged = browser.put("/api/v1/study/settings", limits, csrf = false)
+        assertThat(forged.status).isEqualTo(403)
+        assertThat(code(forged)).isEqualTo("CSRF")
+        assertThat(browser.put("/api/v1/study/settings", limits).status).isEqualTo(200)
+    }
+
+    @Test
     fun `senha fraca é recusada com explicação`() {
         val browser = newBrowser(mvc, json)
         val version = json.readTree(browser.get("/api/v1/auth/privacy-notice").contentAsString)["version"].asString()

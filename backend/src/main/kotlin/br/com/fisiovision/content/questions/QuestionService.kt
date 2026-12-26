@@ -335,13 +335,19 @@ class QuestionService(
     }
 
     @Transactional(readOnly = true)
-    override fun versions(keys: Collection<Pair<String, Int>>): Map<Pair<String, Int>, BankQuestion> {
-        if (keys.isEmpty()) return emptyMap()
+    override fun versions(keys: Collection<Pair<String, Int>>): Map<Pair<String, Int>, BankQuestion> =
+        versions(keys, DSL.trueCondition())
+
+    @Transactional(readOnly = true)
+    override fun released(keys: Collection<Pair<String, Int>>): Map<Pair<String, Int>, BankQuestion> =
+        versions(keys, v.PUBLISHED_AT.isNotNull)
+
+    private fun versions(keys: Collection<Pair<String, Int>>, condition: Condition) = if (keys.isEmpty()) {
+        emptyMap()
+    } else {
         val wanted = keys.toSet()
-        return bank(q.ID.`in`(wanted.map { it.first })).filter { it.id to it.number in wanted }.associateBy {
-            it.id to
-                it.number
-        }
+        bank(q.ID.`in`(wanted.map { it.first }.distinct()).and(condition)).filter { it.id to it.number in wanted }
+            .associateBy { it.id to it.number }
     }
 
     @Transactional(readOnly = true)

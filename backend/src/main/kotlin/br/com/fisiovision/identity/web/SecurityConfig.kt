@@ -18,6 +18,7 @@ import org.springframework.http.HttpMethod
 import org.springframework.http.HttpStatus
 import org.springframework.http.MediaType
 import org.springframework.security.config.Customizer
+import org.springframework.security.config.ObjectPostProcessor
 import org.springframework.security.config.annotation.method.configuration.EnableMethodSecurity
 import org.springframework.security.config.annotation.web.builders.HttpSecurity
 import org.springframework.security.config.annotation.web.invoke
@@ -39,6 +40,7 @@ import org.springframework.security.web.SecurityFilterChain
 import org.springframework.security.web.access.AccessDeniedHandler
 import org.springframework.security.web.csrf.CookieCsrfTokenRepository
 import org.springframework.security.web.csrf.CsrfException
+import org.springframework.security.web.csrf.CsrfFilter
 import org.springframework.web.filter.OncePerRequestFilter
 import java.time.Clock
 
@@ -83,7 +85,7 @@ class SecurityConfig {
     @Order(2)
     fun apiChain(http: HttpSecurity, identity: IdentityProperties, clock: Clock): SecurityFilterChain {
         // A SPA lê o cookie e devolve no cabeçalho X-XSRF-TOKEN em todo pedido que muda dado.
-        http.csrf(Customizer { it.spa().csrfTokenRepository(csrfCookie()) })
+        http.csrf(Customizer { it.spa().csrfTokenRepository(csrfCookie()).withObjectPostProcessor(CsrfAlways) })
         http.addFilterAfter(RequestLimits(identity.requests, clock), BearerTokenAuthenticationFilter::class.java)
         http {
             authorizeHttpRequests {
@@ -193,6 +195,16 @@ class SecurityConfig {
 class CookieTokenResolver : BearerTokenResolver {
     override fun resolve(request: HttpServletRequest): String? =
         if (request.requestURI.startsWith("/api/v1/auth/")) null else AuthCookies.read(request, AuthCookies.ACCESS)
+}
+
+/**
+ * Com `oauth2ResourceServer`, o Spring dispensa do CSRF todo pedido que traz token de acesso, porque espera o token num
+ * cabeçalho, que outro site não consegue mandar. O nosso vem em cookie, que o navegador manda sozinho: a dispensa
+ * tiraria a proteção justo de quem está logado. Aqui ela volta a valer para todo pedido que muda dado.
+ */
+private object CsrfAlways : ObjectPostProcessor<CsrfFilter> {
+    override fun <O : CsrfFilter> postProcess(filter: O): O =
+        filter.apply { setRequireCsrfProtectionMatcher(CsrfFilter.DEFAULT_CSRF_MATCHER) }
 }
 
 const val CSRF_COOKIE = "__Host-XSRF-TOKEN"

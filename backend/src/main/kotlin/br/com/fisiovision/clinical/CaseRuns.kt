@@ -29,6 +29,7 @@ import org.springframework.transaction.annotation.Transactional
 import tools.jackson.databind.json.JsonMapper
 import tools.jackson.module.kotlin.readValue
 import java.time.Clock
+import java.time.Instant
 import kotlin.random.Random
 
 data class CaseSummary(
@@ -198,7 +199,13 @@ class CaseRunService(
     fun view(userId: String, id: String): RunView = render(own(userId, id))
 
     /** Vence a etapa atual. Etapa sem decisão recebe a lista vazia. Reenviar a mesma resposta não muda nada. */
-    fun answer(userId: String, id: String, stepId: String, choices: List<String>): RunView {
+    fun answer(
+        userId: String,
+        id: String,
+        stepId: String,
+        choices: List<String>,
+        at: Instant = clock.instant(),
+    ): RunView {
         val current = own(userId, id)
         val body = version(current).case!!
         val answers = answers(id)
@@ -214,9 +221,9 @@ class CaseRunService(
         }
         checkChoices(step, chosen)
         db.insertInto(answer).set(answer.RUN_ID, id).set(answer.STEP_ID, stepId)
-            .set(answer.CHOICES, json.writeValueAsString(chosen)).set(answer.ANSWERED_AT, now()).execute()
+            .set(answer.CHOICES, json.writeValueAsString(chosen)).set(answer.ANSWERED_AT, at.toDb()).execute()
         if (body.steps.last().id == stepId) {
-            db.update(run).set(run.FINISHED_AT, now()).where(run.ID.eq(id), run.FINISHED_AT.isNull).execute()
+            db.update(run).set(run.FINISHED_AT, at.toDb()).where(run.ID.eq(id), run.FINISHED_AT.isNull).execute()
         }
         return render(own(userId, id))
     }

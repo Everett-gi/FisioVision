@@ -197,6 +197,36 @@
         "required" : [ "available", "bank", "missed", "open", "quizzes", "recent" ],
         "type" : "object"
       },
+      "AssessmentSnapshot" : {
+        "properties" : {
+          "attempts" : {
+            "items" : {
+              "$ref" : "#/components/schemas/AttemptCopy"
+            },
+            "type" : "array"
+          },
+          "older" : {
+            "items" : {
+              "$ref" : "#/components/schemas/GradedLine"
+            },
+            "type" : "array"
+          },
+          "seen" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "versions" : {
+            "items" : {
+              "$ref" : "#/components/schemas/BankQuestion"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "attempts", "older", "seen", "versions" ],
+        "type" : "object"
+      },
       "AssessmentStats" : {
         "properties" : {
           "answered" : {
@@ -259,6 +289,97 @@
           }
         },
         "required" : [ "at", "boneId", "id", "muscleId", "side" ],
+        "type" : "object"
+      },
+      "AttemptCopy" : {
+        "properties" : {
+          "correct" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "deadlineAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "filters" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/QuestionFilter"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "finishReason" : {
+            "enum" : [ "ALUNO", "TEMPO" ],
+            "type" : [ "string", "null" ]
+          },
+          "finishedAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "mode" : {
+            "enum" : [ "ESTUDO", "PROVA" ],
+            "type" : "string"
+          },
+          "questions" : {
+            "items" : {
+              "$ref" : "#/components/schemas/AttemptLine"
+            },
+            "type" : "array"
+          },
+          "quizId" : {
+            "type" : [ "string", "null" ]
+          },
+          "startedAt" : {
+            "type" : "string"
+          },
+          "title" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "id", "mode", "questions", "startedAt", "title" ],
+        "type" : "object"
+      },
+      "AttemptLine" : {
+        "properties" : {
+          "answeredAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "choices" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "correct" : {
+            "type" : [ "boolean", "null" ]
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "position" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "questionId" : {
+            "type" : "string"
+          },
+          "response" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/Response"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "rights" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "choices", "number", "position", "questionId", "rights" ],
         "type" : "object"
       },
       "AttemptPoint" : {
@@ -454,6 +575,55 @@
         "required" : [ "providers", "registrationOpen" ],
         "type" : "object"
       },
+      "BankQuestion" : {
+        "properties" : {
+          "body" : {
+            "$ref" : "#/components/schemas/QuestionBody"
+          },
+          "conceptId" : {
+            "type" : [ "string", "null" ]
+          },
+          "difficulty" : {
+            "enum" : [ "FACIL", "MEDIA", "DIFICIL" ],
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "regionId" : {
+            "type" : [ "string", "null" ]
+          },
+          "sources" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CardSource"
+            },
+            "type" : "array"
+          },
+          "structure" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/StructureName"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "topicIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "type" : {
+            "enum" : [ "ESCOLHA_UNICA", "ESCOLHA_MULTIPLA", "VERDADEIRO_FALSO", "ORDENACAO", "ASSOCIACAO", "RESPOSTA_CURTA" ],
+            "type" : "string"
+          }
+        },
+        "required" : [ "body", "id", "number", "sources", "topicIds", "type" ],
+        "type" : "object"
+      },
       "CardSource" : {
         "properties" : {
           "pageEnd" : {
@@ -472,6 +642,44 @@
           }
         },
         "required" : [ "pageEnd", "pageStart", "sourceId", "title" ],
+        "type" : "object"
+      },
+      "CardState" : {
+        "properties" : {
+          "cardId" : {
+            "type" : "string"
+          },
+          "contentRevision" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "difficulty" : {
+            "format" : "double",
+            "type" : "number"
+          },
+          "dueAt" : {
+            "type" : "string"
+          },
+          "lastReviewAt" : {
+            "type" : "string"
+          },
+          "phase" : {
+            "type" : "string"
+          },
+          "reviews" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "stability" : {
+            "format" : "double",
+            "type" : "number"
+          },
+          "step" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          }
+        },
+        "required" : [ "cardId", "contentRevision", "difficulty", "dueAt", "lastReviewAt", "phase", "reviews", "stability" ],
         "type" : "object"
       },
       "CardView" : {
@@ -1273,6 +1481,30 @@
         "required" : [ "checked" ],
         "type" : "object"
       },
+      "ClinicalSnapshot" : {
+        "properties" : {
+          "phases" : {
+            "items" : {
+              "$ref" : "#/components/schemas/PhaseLine"
+            },
+            "type" : "array"
+          },
+          "runs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/RunCopy"
+            },
+            "type" : "array"
+          },
+          "versions" : {
+            "items" : {
+              "$ref" : "#/components/schemas/OldCase"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "phases", "runs", "versions" ],
+        "type" : "object"
+      },
       "ClinicalSummary" : {
         "properties" : {
           "archived" : {
@@ -1415,6 +1647,54 @@
           }
         },
         "required" : [ "password", "token" ],
+        "type" : "object"
+      },
+      "ContentPack" : {
+        "properties" : {
+          "cards" : {
+            "items" : {
+              "$ref" : "#/components/schemas/StudyCard"
+            },
+            "type" : "array"
+          },
+          "clinical" : {
+            "items" : {
+              "$ref" : "#/components/schemas/PackedClinical"
+            },
+            "type" : "array"
+          },
+          "diagrams" : {
+            "items" : {
+              "$ref" : "#/components/schemas/PublishedDiagram"
+            },
+            "type" : "array"
+          },
+          "fichas" : {
+            "items" : {
+              "$ref" : "#/components/schemas/PublishedView"
+            },
+            "type" : "array"
+          },
+          "notices" : {
+            "additionalProperties" : {
+              "type" : "string"
+            },
+            "type" : "object"
+          },
+          "questions" : {
+            "items" : {
+              "$ref" : "#/components/schemas/BankQuestion"
+            },
+            "type" : "array"
+          },
+          "quizzes" : {
+            "items" : {
+              "$ref" : "#/components/schemas/QuizPlan"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "cards", "clinical", "diagrams", "fichas", "notices", "questions", "quizzes" ],
         "type" : "object"
       },
       "DayActivity" : {
@@ -1937,6 +2217,28 @@
         "required" : [ "created", "existing" ],
         "type" : "object"
       },
+      "GradedLine" : {
+        "properties" : {
+          "answered" : {
+            "type" : "boolean"
+          },
+          "at" : {
+            "type" : "string"
+          },
+          "correct" : {
+            "type" : "boolean"
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "questionId" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "answered", "at", "correct", "number", "questionId" ],
+        "type" : "object"
+      },
       "HardStructure" : {
         "properties" : {
           "answers" : {
@@ -2078,6 +2380,257 @@
           }
         },
         "required" : [ "id", "name", "page", "sourceId" ],
+        "type" : "object"
+      },
+      "LateAnswerRequest" : {
+        "properties" : {
+          "answeredAt" : {
+            "format" : "date-time",
+            "type" : [ "string", "null" ]
+          },
+          "choices" : {
+            "items" : {
+              "type" : "string"
+            },
+            "maxItems" : 20,
+            "minItems" : 0,
+            "type" : "array"
+          },
+          "number" : {
+            "format" : "int32",
+            "minimum" : 1,
+            "type" : "integer"
+          },
+          "questionId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : "string"
+          },
+          "response" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/Response"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "rights" : {
+            "items" : {
+              "type" : "string"
+            },
+            "maxItems" : 20,
+            "minItems" : 0,
+            "type" : "array"
+          }
+        },
+        "required" : [ "number", "questionId" ],
+        "type" : "object"
+      },
+      "LateAttemptRequest" : {
+        "properties" : {
+          "filters" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/QuestionFilter"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "finishedAt" : {
+            "format" : "date-time",
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "pattern" : "^[A-Za-z0-9-]{8,64}$",
+            "type" : "string"
+          },
+          "mode" : {
+            "enum" : [ "ESTUDO", "PROVA" ],
+            "type" : "string"
+          },
+          "questions" : {
+            "items" : {
+              "$ref" : "#/components/schemas/LateAnswerRequest"
+            },
+            "maxItems" : 300,
+            "minItems" : 1,
+            "type" : "array"
+          },
+          "quizId" : {
+            "maxLength" : 64,
+            "minLength" : 0,
+            "type" : [ "string", "null" ]
+          },
+          "startedAt" : {
+            "format" : "date-time",
+            "type" : "string"
+          },
+          "timeLimitMin" : {
+            "format" : "int32",
+            "maximum" : 600,
+            "minimum" : 1,
+            "type" : [ "integer", "null" ]
+          },
+          "title" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : "string"
+          }
+        },
+        "required" : [ "id", "mode", "questions", "startedAt", "title" ],
+        "type" : "object"
+      },
+      "LateMarkRequest" : {
+        "properties" : {
+          "id" : {
+            "pattern" : "^[A-Za-z0-9-]{8,64}$",
+            "type" : "string"
+          },
+          "mark" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/MarkRequest"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "sourceId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : "string"
+          }
+        },
+        "required" : [ "id", "sourceId" ],
+        "type" : "object"
+      },
+      "LatePhaseRequest" : {
+        "properties" : {
+          "at" : {
+            "format" : "date-time",
+            "type" : "string"
+          },
+          "phaseId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : "string"
+          },
+          "protocolId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : "string"
+          },
+          "studied" : {
+            "type" : "boolean"
+          }
+        },
+        "required" : [ "at", "phaseId", "protocolId", "studied" ],
+        "type" : "object"
+      },
+      "LateReviewRequest" : {
+        "properties" : {
+          "at" : {
+            "format" : "date-time",
+            "type" : "string"
+          },
+          "cardId" : {
+            "maxLength" : 64,
+            "minLength" : 0,
+            "type" : "string"
+          },
+          "contentRevision" : {
+            "format" : "int32",
+            "minimum" : 1,
+            "type" : "integer"
+          },
+          "durationMs" : {
+            "format" : "int64",
+            "minimum" : 0,
+            "type" : [ "integer", "null" ]
+          },
+          "id" : {
+            "pattern" : "^[A-Za-z0-9-]{8,64}$",
+            "type" : "string"
+          },
+          "rating" : {
+            "enum" : [ "ERREI", "DIFICIL", "BOM", "FACIL" ],
+            "type" : "string"
+          },
+          "sessionId" : {
+            "pattern" : "^[A-Za-z0-9-]{8,64}$",
+            "type" : "string"
+          }
+        },
+        "required" : [ "at", "cardId", "contentRevision", "id", "rating", "sessionId" ],
+        "type" : "object"
+      },
+      "LateRunRequest" : {
+        "properties" : {
+          "answers" : {
+            "items" : {
+              "$ref" : "#/components/schemas/LateStepRequest"
+            },
+            "maxItems" : 60,
+            "minItems" : 0,
+            "type" : "array"
+          },
+          "caseId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : "string"
+          },
+          "id" : {
+            "pattern" : "^[A-Za-z0-9-]{8,64}$",
+            "type" : "string"
+          },
+          "number" : {
+            "format" : "int32",
+            "minimum" : 1,
+            "type" : "integer"
+          },
+          "startedAt" : {
+            "format" : "date-time",
+            "type" : "string"
+          }
+        },
+        "required" : [ "answers", "caseId", "id", "number", "startedAt" ],
+        "type" : "object"
+      },
+      "LateSettingsRequest" : {
+        "properties" : {
+          "newPerDay" : {
+            "format" : "int32",
+            "maximum" : 200,
+            "minimum" : 0,
+            "type" : "integer"
+          },
+          "reviewsPerDay" : {
+            "format" : "int32",
+            "maximum" : 2000,
+            "minimum" : 10,
+            "type" : "integer"
+          }
+        },
+        "required" : [ "newPerDay", "reviewsPerDay" ],
+        "type" : "object"
+      },
+      "LateStepRequest" : {
+        "properties" : {
+          "answeredAt" : {
+            "format" : "date-time",
+            "type" : "string"
+          },
+          "choices" : {
+            "items" : {
+              "type" : "string"
+            },
+            "maxItems" : 20,
+            "minItems" : 0,
+            "type" : "array"
+          },
+          "stepId" : {
+            "maxLength" : 200,
+            "minLength" : 0,
+            "type" : "string"
+          }
+        },
+        "required" : [ "answeredAt", "choices", "stepId" ],
         "type" : "object"
       },
       "LibraryItem" : {
@@ -2652,6 +3205,18 @@
         "required" : [ "contact", "controller", "reviewedByLawyer", "sections", "version" ],
         "type" : "object"
       },
+      "OldCase" : {
+        "properties" : {
+          "extras" : {
+            "$ref" : "#/components/schemas/ClinicalExtras"
+          },
+          "item" : {
+            "$ref" : "#/components/schemas/PublishedClinical"
+          }
+        },
+        "required" : [ "extras", "item" ],
+        "type" : "object"
+      },
       "Option" : {
         "properties" : {
           "cards" : {
@@ -2663,6 +3228,18 @@
           }
         },
         "required" : [ "cards", "id" ],
+        "type" : "object"
+      },
+      "PackedClinical" : {
+        "properties" : {
+          "extras" : {
+            "$ref" : "#/components/schemas/ClinicalExtras"
+          },
+          "item" : {
+            "$ref" : "#/components/schemas/PublishedClinical"
+          }
+        },
+        "required" : [ "extras", "item" ],
         "type" : "object"
       },
       "PageMatch" : {
@@ -2686,6 +3263,25 @@
             "type" : [ "string", "null" ]
           }
         },
+        "type" : "object"
+      },
+      "PhaseLine" : {
+        "properties" : {
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "phaseId" : {
+            "type" : "string"
+          },
+          "protocolId" : {
+            "type" : "string"
+          },
+          "studiedAt" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "number", "phaseId", "protocolId", "studiedAt" ],
         "type" : "object"
       },
       "PhaseMark" : {
@@ -2772,6 +3368,30 @@
           }
         },
         "required" : [ "name", "timezone" ],
+        "type" : "object"
+      },
+      "ProgressCopy" : {
+        "properties" : {
+          "assessment" : {
+            "$ref" : "#/components/schemas/AssessmentSnapshot"
+          },
+          "clinical" : {
+            "$ref" : "#/components/schemas/ClinicalSnapshot"
+          },
+          "marks" : {
+            "items" : {
+              "$ref" : "#/components/schemas/MarkView"
+            },
+            "type" : "array"
+          },
+          "now" : {
+            "type" : "string"
+          },
+          "study" : {
+            "$ref" : "#/components/schemas/StudySnapshot"
+          }
+        },
+        "required" : [ "assessment", "clinical", "marks", "now", "study" ],
         "type" : "object"
       },
       "ProgressRequest" : {
@@ -3137,6 +3757,58 @@
             "type" : "boolean"
           }
         },
+        "type" : "object"
+      },
+      "PublishedClinical" : {
+        "properties" : {
+          "case" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/CaseBody"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "kind" : {
+            "enum" : [ "CASO", "PROTOCOLO" ],
+            "type" : "string"
+          },
+          "links" : {
+            "$ref" : "#/components/schemas/ClinicalLinks"
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "objective" : {
+            "type" : [ "string", "null" ]
+          },
+          "protocol" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/ProtocolBody"
+            }, {
+              "type" : "null"
+            } ]
+          },
+          "publishedAt" : {
+            "type" : "string"
+          },
+          "regionId" : {
+            "type" : [ "string", "null" ]
+          },
+          "review" : {
+            "$ref" : "#/components/schemas/ReviewSeal"
+          },
+          "summary" : {
+            "type" : [ "string", "null" ]
+          },
+          "title" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "id", "kind", "links", "number", "publishedAt", "review", "title" ],
         "type" : "object"
       },
       "PublishedCount" : {
@@ -3663,6 +4335,31 @@
         "required" : [ "questionIds", "title" ],
         "type" : "object"
       },
+      "QuizPlan" : {
+        "properties" : {
+          "description" : {
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "questionIds" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "timeLimitMin" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "title" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "id", "questionIds", "title" ],
+        "type" : "object"
+      },
       "ReadingRequest" : {
         "properties" : {
           "basis" : {
@@ -3777,6 +4474,38 @@
             "type" : [ "boolean", "null" ]
           }
         },
+        "type" : "object"
+      },
+      "ReviewLine" : {
+        "properties" : {
+          "cardId" : {
+            "type" : "string"
+          },
+          "durationMs" : {
+            "format" : "int32",
+            "type" : [ "integer", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "phaseBefore" : {
+            "type" : "string"
+          },
+          "rating" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "reviewedAt" : {
+            "type" : "string"
+          },
+          "sessionId" : {
+            "type" : "string"
+          },
+          "studyDay" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "cardId", "id", "phaseBefore", "rating", "reviewedAt", "sessionId", "studyDay" ],
         "type" : "object"
       },
       "ReviewOutcome" : {
@@ -3916,6 +4645,34 @@
           }
         },
         "required" : [ "roles" ],
+        "type" : "object"
+      },
+      "RunCopy" : {
+        "properties" : {
+          "answers" : {
+            "items" : {
+              "$ref" : "#/components/schemas/StepLine"
+            },
+            "type" : "array"
+          },
+          "caseId" : {
+            "type" : "string"
+          },
+          "finishedAt" : {
+            "type" : [ "string", "null" ]
+          },
+          "id" : {
+            "type" : "string"
+          },
+          "number" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "startedAt" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "answers", "caseId", "id", "number", "startedAt" ],
         "type" : "object"
       },
       "RunDecision" : {
@@ -4110,6 +4867,44 @@
           }
         },
         "required" : [ "caseId", "closing", "extras", "id", "notice", "number", "origin", "originRefs", "review", "startedAt", "steps", "tally", "title", "totalSteps" ],
+        "type" : "object"
+      },
+      "SchedulerView" : {
+        "properties" : {
+          "desiredRetention" : {
+            "format" : "double",
+            "type" : "number"
+          },
+          "fuzz" : {
+            "type" : "boolean"
+          },
+          "learningStepsSeconds" : {
+            "items" : {
+              "format" : "int64",
+              "type" : "integer"
+            },
+            "type" : "array"
+          },
+          "maximumInterval" : {
+            "format" : "int32",
+            "type" : "integer"
+          },
+          "parameters" : {
+            "items" : {
+              "format" : "double",
+              "type" : "number"
+            },
+            "type" : "array"
+          },
+          "relearningStepsSeconds" : {
+            "items" : {
+              "format" : "int64",
+              "type" : "integer"
+            },
+            "type" : "array"
+          }
+        },
+        "required" : [ "desiredRetention", "fuzz", "learningStepsSeconds", "maximumInterval", "parameters", "relearningStepsSeconds" ],
         "type" : "object"
       },
       "Score" : {
@@ -4487,6 +5282,24 @@
         "required" : [ "choices" ],
         "type" : "object"
       },
+      "StepLine" : {
+        "properties" : {
+          "answeredAt" : {
+            "type" : "string"
+          },
+          "choices" : {
+            "items" : {
+              "type" : "string"
+            },
+            "type" : "array"
+          },
+          "stepId" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "answeredAt", "choices", "stepId" ],
+        "type" : "object"
+      },
       "StructureName" : {
         "properties" : {
           "lang" : {
@@ -4681,6 +5494,36 @@
         "required" : [ "newPerDay", "reviewsPerDay" ],
         "type" : "object"
       },
+      "StudySnapshot" : {
+        "properties" : {
+          "cards" : {
+            "items" : {
+              "$ref" : "#/components/schemas/CardState"
+            },
+            "type" : "array"
+          },
+          "paid" : {
+            "type" : "boolean"
+          },
+          "reviews" : {
+            "items" : {
+              "$ref" : "#/components/schemas/ReviewLine"
+            },
+            "type" : "array"
+          },
+          "scheduler" : {
+            "$ref" : "#/components/schemas/SchedulerView"
+          },
+          "settings" : {
+            "$ref" : "#/components/schemas/StudySettings"
+          },
+          "timezone" : {
+            "type" : "string"
+          }
+        },
+        "required" : [ "cards", "paid", "reviews", "scheduler", "settings", "timezone" ],
+        "type" : "object"
+      },
       "StudyStats" : {
         "properties" : {
           "days" : {
@@ -4717,6 +5560,116 @@
           }
         },
         "required" : [ "days", "dueNow", "hardest", "overdue", "regions", "sessions" ],
+        "type" : "object"
+      },
+      "SyncAnswer" : {
+        "properties" : {
+          "attempts" : {
+            "items" : {
+              "$ref" : "#/components/schemas/SyncItem"
+            },
+            "type" : "array"
+          },
+          "marks" : {
+            "items" : {
+              "$ref" : "#/components/schemas/SyncItem"
+            },
+            "type" : "array"
+          },
+          "phases" : {
+            "items" : {
+              "$ref" : "#/components/schemas/SyncItem"
+            },
+            "type" : "array"
+          },
+          "reviews" : {
+            "items" : {
+              "$ref" : "#/components/schemas/SyncItem"
+            },
+            "type" : "array"
+          },
+          "runs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/SyncItem"
+            },
+            "type" : "array"
+          },
+          "settings" : {
+            "enum" : [ "GRAVADO", "REPETIDO", "SUPERADO", "RECUSADO" ],
+            "type" : [ "string", "null" ]
+          }
+        },
+        "required" : [ "attempts", "marks", "phases", "reviews", "runs" ],
+        "type" : "object"
+      },
+      "SyncItem" : {
+        "properties" : {
+          "id" : {
+            "type" : "string"
+          },
+          "status" : {
+            "enum" : [ "GRAVADO", "REPETIDO", "SUPERADO", "RECUSADO" ],
+            "type" : "string"
+          }
+        },
+        "required" : [ "id", "status" ],
+        "type" : "object"
+      },
+      "SyncRequest" : {
+        "properties" : {
+          "attempts" : {
+            "items" : {
+              "$ref" : "#/components/schemas/LateAttemptRequest"
+            },
+            "maxItems" : 20,
+            "minItems" : 0,
+            "type" : "array"
+          },
+          "marks" : {
+            "items" : {
+              "$ref" : "#/components/schemas/LateMarkRequest"
+            },
+            "maxItems" : 100,
+            "minItems" : 0,
+            "type" : "array"
+          },
+          "phases" : {
+            "items" : {
+              "$ref" : "#/components/schemas/LatePhaseRequest"
+            },
+            "maxItems" : 100,
+            "minItems" : 0,
+            "type" : "array"
+          },
+          "reviews" : {
+            "items" : {
+              "$ref" : "#/components/schemas/LateReviewRequest"
+            },
+            "maxItems" : 300,
+            "minItems" : 0,
+            "type" : "array"
+          },
+          "runs" : {
+            "items" : {
+              "$ref" : "#/components/schemas/LateRunRequest"
+            },
+            "maxItems" : 20,
+            "minItems" : 0,
+            "type" : "array"
+          },
+          "sentAt" : {
+            "format" : "date-time",
+            "type" : "string"
+          },
+          "settings" : {
+            "oneOf" : [ {
+              "$ref" : "#/components/schemas/LateSettingsRequest"
+            }, {
+              "type" : "null"
+            } ]
+          }
+        },
+        "required" : [ "sentAt" ],
         "type" : "object"
       },
       "TaxonomyNodeView" : {
@@ -8174,6 +9127,78 @@
           }
         },
         "tags" : [ "me-controller" ]
+      }
+    },
+    "/api/v1/offline/content" : {
+      "get" : {
+        "operationId" : "content",
+        "parameters" : [ {
+          "in" : "header",
+          "name" : "If-None-Match",
+          "required" : false,
+          "schema" : {
+            "type" : "string"
+          }
+        } ],
+        "responses" : {
+          "200" : {
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ContentPack"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "offline-content-controller" ]
+      }
+    },
+    "/api/v1/offline/progress" : {
+      "get" : {
+        "operationId" : "progress_1",
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/ProgressCopy"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "offline-controller" ]
+      }
+    },
+    "/api/v1/offline/sync" : {
+      "post" : {
+        "operationId" : "receive",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/SyncRequest"
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "content" : {
+              "*/*" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/SyncAnswer"
+                }
+              }
+            },
+            "description" : "OK"
+          }
+        },
+        "tags" : [ "offline-controller" ]
       }
     },
     "/api/v1/protocols" : {
