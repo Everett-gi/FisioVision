@@ -71,11 +71,36 @@
   color: var(--ink);
 }
 
+.logout:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
 /* No celular, a conta cabe em ícone; o nome aparece a partir do tablet. */
 @media (max-width: 40rem) {
   .accountGroup .account {
     font-size: 0;
     gap: 0;
+  }
+}
+
+/* A conta do dono tem um botão a mais; em 320 px, nenhuma cabe ao lado do nome da marca. */
+@media (max-width: 26rem) {
+  .rail:has(> [data-owner="true"]) > .brand {
+    padding-inline-end: 0;
+    font-size: 0;
+  }
+}
+
+@media (max-width: 22rem) {
+  .rail:has(> .accountGroup) > .brand {
+    padding-inline-end: 0;
+    font-size: 0;
+  }
+
+  .accountGroup {
+    gap: 0;
+    padding-inline-end: 0;
   }
 }
 

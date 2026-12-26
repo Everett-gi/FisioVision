@@ -240,6 +240,50 @@ class ClinicalFlowTest(private val mvc: MockMvc, private val json: JsonMapper, p
     }
 
     @Test
+    fun `caso e fase de protocolo feitos sem internet chegam depois, com as mesmas regras`() {
+        val owner = owner()
+        val case = publish(owner, "CASO", draft("case", caseBody))
+        val protocol = publish(owner, "PROTOCOLO", draft("protocol", protocolBody))
+        val student = student()
+        val pack = student.get("/api/v1/offline/content").body()["clinical"].items()
+        val steps = pack.first { it["item"]["id"].asString() == case }["item"]["case"]["steps"].items()
+        val phase = pack.first { it["item"]["id"].asString() == protocol }["item"]["protocol"]["phases"][0]["id"]
+            .asString()
+        val at = clock.instant().minusSeconds(7_200).toString()
+        fun step(index: Int, vararg texts: String) = mapOf(
+            "stepId" to steps[index]["id"].asString(),
+            "choices" to texts.map { text ->
+                steps[index]["decision"]["options"].items().first { it["text"].asString() == text }["key"].asString()
+            },
+            "answeredAt" to at,
+        )
+        fun run(vararg answers: Map<String, Any>, id: String = UUID.randomUUID().toString()) =
+            mapOf("id" to id, "caseId" to case, "number" to 1, "startedAt" to at, "answers" to answers.toList())
+        fun sync(vararg parts: Pair<String, Any>) =
+            student.post("/api/v1/offline/sync", mapOf("sentAt" to clock.instant().toString()) + parts).body()
+
+        val whole = run(step(0, "pergunta A"), step(1), step(2, "conduta A", "conduta C"))
+        val skipped = run(step(2, "conduta A"))
+        val mark = mapOf("protocolId" to protocol, "phaseId" to phase, "studied" to true, "at" to at)
+        val sent = sync("runs" to listOf(whole, skipped), "phases" to listOf(mark))
+        assertThat(sent["runs"].items().map { it["status"].asString() }).containsExactly("GRAVADO", "RECUSADO")
+        assertThat(sent["phases"][0]["status"].asString()).isEqualTo("GRAVADO")
+
+        val view = student.get("/api/v1/cases/runs/${whole["id"]}").body()
+        assertThat(view["finishedAt"].asString().take(19)).isEqualTo(at.take(19))
+        assertThat(view["tally"]["adequate"].asInt()).isEqualTo(2)
+        assertThat(view["tally"]["inadequate"].asInt()).isEqualTo(1)
+        // O percurso que pulou etapa não deixou nem o começo gravado.
+        assertThat(student.get("/api/v1/cases/runs/${skipped["id"]}").status).isEqualTo(404)
+        val copy = student.get("/api/v1/offline/progress").body()["clinical"]
+        assertThat(copy["runs"].items()).hasSize(1)
+        assertThat(copy["phases"][0]["phaseId"].asString()).isEqualTo(phase)
+        // Desmarcada com hora mais velha: não vale mais nada.
+        val old = mark + mapOf("studied" to false, "at" to clock.instant().minusSeconds(9_000).toString())
+        assertThat(sync("phases" to listOf(old))["phases"][0]["status"].asString()).isEqualTo("SUPERADO")
+    }
+
+    @Test
     fun `versão nova não muda percurso começado, e caso fora do ar continua legível para quem fez`() {
         val owner = owner()
         val id = publish(owner, "CASO", draft("case", caseBody))

@@ -38,6 +38,7 @@ import org.springframework.security.oauth2.server.resource.web.authentication.Be
 import org.springframework.security.web.AuthenticationEntryPoint
 import org.springframework.security.web.SecurityFilterChain
 import org.springframework.security.web.access.AccessDeniedHandler
+import org.springframework.security.web.authentication.session.NullAuthenticatedSessionStrategy
 import org.springframework.security.web.csrf.CookieCsrfTokenRepository
 import org.springframework.security.web.csrf.CsrfException
 import org.springframework.security.web.csrf.CsrfFilter
@@ -85,7 +86,14 @@ class SecurityConfig {
     @Order(2)
     fun apiChain(http: HttpSecurity, identity: IdentityProperties, clock: Clock): SecurityFilterChain {
         // A SPA lê o cookie e devolve no cabeçalho X-XSRF-TOKEN em todo pedido que muda dado.
-        http.csrf(Customizer { it.spa().csrfTokenRepository(csrfCookie()).withObjectPostProcessor(CsrfAlways) })
+        http.csrf(
+            Customizer {
+                it.spa().csrfTokenRepository(csrfCookie()).withObjectPostProcessor(CsrfAlways)
+                // Sem sessão no servidor, todo pedido parece uma entrada nova, e o padrão trocaria o código a cada um: dois
+                // pedidos juntos, e o segundo chegaria com o código já vencido. O cookie `__Host-` não aceita valor de fora.
+                it.sessionAuthenticationStrategy(NullAuthenticatedSessionStrategy())
+            },
+        )
         http.addFilterAfter(RequestLimits(identity.requests, clock), BearerTokenAuthenticationFilter::class.java)
         http {
             authorizeHttpRequests {

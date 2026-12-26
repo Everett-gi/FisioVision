@@ -130,6 +130,10 @@ class OfflineFlowTest(private val mvc: MockMvc, private val json: JsonMapper, pr
         assertThat(student.get("/api/v1/offline/content", "If-None-Match" to tag).status).isEqualTo(304)
         question(owner, "outra questão no ar")
         assertThat(student.get("/api/v1/offline/content", "If-None-Match" to tag).status).isEqualTo(200)
+
+        val greedy = List(31) { student.get("/api/v1/offline/content").status }
+        assertThat(greedy.last()).isEqualTo(429)
+        assertThat(student().get("/api/v1/offline/content").status).`as`("o limite é de cada conta").isEqualTo(200)
     }
 
     @Test

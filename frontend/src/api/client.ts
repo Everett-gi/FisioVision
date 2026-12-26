@@ -1,5 +1,5 @@
 import { type QueryClient, queryOptions } from '@tanstack/react-query'
-import createClient, { type Middleware } from 'openapi-fetch'
+import createClient from 'openapi-fetch'
 import type { components, paths } from './schema'
 
 type Schemas = components['schemas']
@@ -152,21 +152,6 @@ function stamp(request: Request) {
   return request
 }
 
-const session: Middleware = {
-  async onResponse({ request, response }) {
-    if (response.status !== 401 || request.url.includes('/api/v1/auth/')) return response
-    if (!(await renew())) {
-      sessionEvents.dispatchEvent(new Event('ended'))
-      // A sessão acabou, mas o que se lê sem conta continua valendo: pede de novo, agora como visitante.
-      if (request.method !== 'GET') return response
-      void response.body?.cancel()
-      return fetch(new Request(request))
-    }
-    void response.body?.cancel()
-    return fetch(stamp(new Request(request)))
-  },
-}
-
 // Sem o cookie de CSRF, cada resposta traz um código diferente. Com vários pedidos juntos na primeira visita, o Firefox
 // guardava um e mostrava outro à página, e a entrada era recusada. Um pedido busca o cookie; os outros esperam por ele.
 let fetchingCookie: Promise<unknown> | undefined
@@ -194,12 +179,32 @@ async function send(request: Request): Promise<Response> {
   return globalThis.fetch(stamp(request))
 }
 
-// Vai uma cópia: o corpo de um pedido só pode ser lido uma vez, e o reenvio depois de renovar a sessão usa o original.
-export const api = createClient<paths>({
-  baseUrl: '/',
-  fetch: (request) => send(request.clone()),
-})
-api.use(session)
+/**
+ * Do pedido à resposta do servidor, renovando a sessão quando ela vence. Vai uma cópia: o corpo de um pedido só pode ser
+ * lido uma vez, e o reenvio usa o original.
+ */
+export async function network(request: Request): Promise<Response> {
+  const response = await send(request.clone())
+  if (response.status !== 401 || request.url.includes('/api/v1/auth/')) return response
+  if (!(await renew())) {
+    sessionEvents.dispatchEvent(new Event('ended'))
+    // A sessão acabou, mas o que se lê sem conta continua valendo: pede de novo, agora como visitante.
+    if (request.method !== 'GET') return response
+    void response.body?.cancel()
+    return fetch(new Request(request))
+  }
+  void response.body?.cancel()
+  return fetch(stamp(new Request(request)))
+}
+
+let transport = network
+
+/** O app sem internet entra aqui, entre as telas e a rede (`offline/engine.ts`). */
+export function setTransport(next: typeof network) {
+  transport = next
+}
+
+export const api = createClient<paths>({ baseUrl: '/', fetch: (request) => transport(request) })
 
 interface Problem {
   code?: string

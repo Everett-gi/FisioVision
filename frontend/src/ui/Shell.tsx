@@ -14,6 +14,8 @@ import { Suspense, useEffect, useRef } from 'react'
 import { Outlet, ScrollRestoration, useLocation } from 'react-router-dom'
 import { api, forgetAccount, meQuery, noticeQuery, sessionEvents, unwrap } from '../api/client'
 import { Link, MenuLink, useNavigate } from '../nav'
+import { beforeLeaving, forgetDevice, useOffline } from '../offline'
+import { AppButton } from './AppButton'
 import { Skeleton } from './parts'
 import ui from './parts.module.css'
 import css from './Shell.module.css'
@@ -67,9 +69,27 @@ function AccountLinks() {
   const client = useQueryClient()
   const navigate = useNavigate()
   const me = useQuery(meQuery)
+  const reachable = useOffline((state) => state.reachable)
   const logout = useMutation({
-    mutationFn: async () => unwrap(await api.POST('/api/v1/auth/logout')),
-    onSettled: async () => {
+    mutationFn: async () => {
+      const waiting = await beforeLeaving()
+      const lose =
+        waiting === 1
+          ? 'Uma coisa que você estudou sem internet ainda não foi enviada. Se sair agora, ela se perde. Sair mesmo assim?'
+          : `${waiting} coisas que você estudou sem internet ainda não foram enviadas. Se sair agora, elas se perdem. Sair mesmo assim?`
+      if (waiting > 0 && !confirm(lose)) return false
+      unwrap(await api.POST('/api/v1/auth/logout'))
+      return true
+    },
+    onSuccess: async (left) => {
+      if (!left) return
+      await forgetDevice()
+      await navigate({ to: '/' })
+      forgetAccount(client)
+    },
+    // Sem cofre, sair sempre limpa a tela, como antes. Com cofre, a pessoa continua dentro e tenta de novo.
+    onError: async () => {
+      if (useOffline.getState().installed) return
       await navigate({ to: '/' })
       forgetAccount(client)
     },
@@ -92,7 +112,7 @@ function AccountLinks() {
     ['usuario:gerenciar', 'auditoria:ler', 'conteudo:publicar'].includes(p),
   )
   return (
-    <div className={css.accountGroup}>
+    <div className={css.accountGroup} data-owner={admin}>
       {admin && (
         <Link
           to={me.data.permissions.includes('conteudo:publicar') ? '/admin/conteudo' : '/admin'}
@@ -105,11 +125,14 @@ function AccountLinks() {
       <Link to="/conta" search={{}} className={css.account}>
         <UserRound size={20} aria-hidden="true" /> {me.data.name.split(' ')[0]}
       </Link>
+      <AppButton me={me.data} />
       <button
         type="button"
         className={css.logout}
         onClick={() => logout.mutate()}
-        disabled={logout.isPending}
+        // Sair precisa do servidor: é ele que encerra a sessão deste aparelho.
+        disabled={logout.isPending || !reachable}
+        title={reachable ? undefined : 'Conecte à internet para sair da conta'}
       >
         Sair
       </button>

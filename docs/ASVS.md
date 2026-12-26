@@ -140,7 +140,7 @@ Vulnerabilidade crítica ou alta: até 7 dias. Média: até 30. O resto entra na
 | 3.2 Unintended Content Interpretation | atende: 3.2.1, 3.2.2 | CSP `default-src 'none'` na API e `sandbox` nos arquivos; React sem HTML cru |
 | 3.3 Cookie Setup | atende: 3.3.1, 3.3.2, 3.3.4<br>em parte: 3.3.3 | `AuthHardeningTest`, `RealServerTest` |
 | 3.4 Browser Security Mechanism Headers | atende: 3.4.1, 3.4.2, 3.4.3, 3.4.4, 3.4.5, 3.4.6 | `deploy/site.caddy`; sem CORS |
-| 3.5 Browser Origin Separation | atende: 3.5.1, 3.5.3<br>não se aplica: 3.5.2, 3.5.4, 3.5.5 | CSRF por cookie e cabeçalho; GET não muda dado: `AccountFlowTest` |
+| 3.5 Browser Origin Separation | atende: 3.5.1, 3.5.3<br>não se aplica: 3.5.2, 3.5.4, 3.5.5 | CSRF por cookie e cabeçalho, também para quem entrou (só desde 26/12/2026: o Spring dispensava); GET não muda dado: `AccountFlowTest` |
 | 3.7 Other Browser Security Considerations | atende: 3.7.1, 3.7.2 | Só padrões atuais; o único destino externo é o Google |
 | 4.1 Generic Web Service Security | atende: 4.1.1, 4.1.3<br>em parte: 4.1.2 | `RealServerTest`: o visitante não escolhe o próprio endereço |
 | 4.2 HTTP Message Structure Validation | atende: 4.2.1 | Caddy e Tomcat atuais; HTTP/1.1 só na rede interna |
@@ -178,7 +178,7 @@ Vulnerabilidade crítica ou alta: até 7 dias. Média: até 30. O resto entra na
 | 10.7 Consent Management | não se aplica: 10.7.1, 10.7.2, 10.7.3 | Não existe aqui: tela de consentimento própria |
 | 11.1 Cryptographic Inventory and Documentation | atende: 11.1.1, 11.1.2 | `docs/OPERATIONS.md` e inventário abaixo |
 | 11.2 Secure Cryptography Implementation | atende: 11.2.1, 11.2.2, 11.2.3 | Tink, SQLCipher, Bouncy Castle e a JDK; nada próprio |
-| 11.3 Encryption Algorithms | atende: 11.3.1, 11.3.2, 11.3.3 | AES-256-GCM nos arquivos; AES-256-CBC com HMAC-SHA-512 no banco (SQLCipher 4) |
+| 11.3 Encryption Algorithms | atende: 11.3.1, 11.3.2, 11.3.3 | AES-256-GCM nos arquivos e no aparelho; AES-256-CBC com HMAC-SHA-512 no banco (SQLCipher 4) |
 | 11.4 Hashing and Hash-based Functions | atende: 11.4.1, 11.4.2, 11.4.3<br>não se aplica: 11.4.4 | SHA-256; Argon2id com 19 MiB e 2 passagens |
 | 11.5 Random Values | atende: 11.5.1 | `SecureRandom`, 256 bits |
 | 11.6 Public Key Cryptography | atende: 11.6.1 | Chaves geradas por Tink e OpenSSL |
@@ -191,7 +191,7 @@ Vulnerabilidade crítica ou alta: até 7 dias. Média: até 30. O resto entra na
 | 13.4 Unintended Information Leakage | atende: 13.4.1, 13.4.2, 13.4.3, 13.4.4, 13.4.5 | `RealServerTest`: TRACE, documentação e `actuator` fechados; `.dockerignore` por lista de permitidos |
 | 14.1 Data Protection Documentation | atende: 14.1.1, 14.1.2 | `docs/PRIVACY_LGPD.md` |
 | 14.2 General Data Protection | atende: 14.2.2, 14.2.3, 14.2.4<br>em parte: 14.2.1 | Token depois do `#`; `no-store`; nenhum rastreador |
-| 14.3 Client-side Data Protection | atende: 14.3.1, 14.3.2, 14.3.3 | Sair limpa a memória da página e o cache; nada em `localStorage` |
+| 14.3 Client-side Data Protection | atende: 14.3.1, 14.3.2, 14.3.3 | Sair limpa a memória da página, o cache e o cofre do app; o que fica no aparelho é cifrado ([ADR-0021](adr/0021-app-sem-internet.md)) |
 | 15.1 Secure Coding and Architecture Documentation | atende: 15.1.1, 15.1.2, 15.1.3 | Prazos abaixo; SBOM em cada versão publicada |
 | 15.2 Security Architecture and Dependencies | atende: 15.2.1, 15.2.2, 15.2.3 | Dependabot, `npm audit` e revisão de dependência no CI |
 | 15.3 Defensive Coding | atende: 15.3.1, 15.3.3, 15.3.4, 15.3.5, 15.3.6, 15.3.7<br>não se aplica: 15.3.2 | DTO por endpoint; `Map` e `Set`; endereço real pelo Caddy |

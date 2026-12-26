@@ -1556,6 +1556,54 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/offline/content": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["content"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/offline/progress": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["progress_1"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/offline/sync": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["receive"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/protocols": {
         parameters: {
             query?: never;
@@ -2000,6 +2048,12 @@ export interface components {
             quizzes: components["schemas"]["QuizCard"][];
             recent: components["schemas"]["AttemptSummary"][];
         };
+        AssessmentSnapshot: {
+            attempts: components["schemas"]["AttemptCopy"][];
+            older: components["schemas"]["GradedLine"][];
+            seen: string[];
+            versions: components["schemas"]["BankQuestion"][];
+        };
         AssessmentStats: {
             /** Format: int32 */
             answered: number;
@@ -2019,6 +2073,34 @@ export interface components {
             muscleId: string;
             /** @enum {string} */
             side: "ESQUERDO" | "DIREITO" | "MEDIANO";
+        };
+        AttemptCopy: {
+            /** Format: int32 */
+            correct?: number | null;
+            deadlineAt?: string | null;
+            filters?: components["schemas"]["QuestionFilter"] | null;
+            /** @enum {string|null} */
+            finishReason?: "ALUNO" | "TEMPO" | null;
+            finishedAt?: string | null;
+            id: string;
+            /** @enum {string} */
+            mode: "ESTUDO" | "PROVA";
+            questions: components["schemas"]["AttemptLine"][];
+            quizId?: string | null;
+            startedAt: string;
+            title: string;
+        };
+        AttemptLine: {
+            answeredAt?: string | null;
+            choices: string[];
+            correct?: boolean | null;
+            /** Format: int32 */
+            number: number;
+            /** Format: int32 */
+            position: number;
+            questionId: string;
+            response?: components["schemas"]["Response"] | null;
+            rights: string[];
         };
         AttemptPoint: {
             /** Format: int32 */
@@ -2089,6 +2171,21 @@ export interface components {
             providers: string[];
             registrationOpen: boolean;
         };
+        BankQuestion: {
+            body: components["schemas"]["QuestionBody"];
+            conceptId?: string | null;
+            /** @enum {string|null} */
+            difficulty?: "FACIL" | "MEDIA" | "DIFICIL" | null;
+            id: string;
+            /** Format: int32 */
+            number: number;
+            regionId?: string | null;
+            sources: components["schemas"]["CardSource"][];
+            structure?: components["schemas"]["StructureName"] | null;
+            topicIds: string[];
+            /** @enum {string} */
+            type: "ESCOLHA_UNICA" | "ESCOLHA_MULTIPLA" | "VERDADEIRO_FALSO" | "ORDENACAO" | "ASSOCIACAO" | "RESPOSTA_CURTA";
+        };
         CardSource: {
             /** Format: int32 */
             pageEnd: number;
@@ -2096,6 +2193,22 @@ export interface components {
             pageStart: number;
             sourceId: string;
             title: string;
+        };
+        CardState: {
+            cardId: string;
+            /** Format: int32 */
+            contentRevision: number;
+            /** Format: double */
+            difficulty: number;
+            dueAt: string;
+            lastReviewAt: string;
+            phase: string;
+            /** Format: int32 */
+            reviews: number;
+            /** Format: double */
+            stability: number;
+            /** Format: int32 */
+            step?: number | null;
         };
         CardView: {
             answer?: string | null;
@@ -2326,6 +2439,11 @@ export interface components {
             noRealPerson?: boolean | null;
             note?: string | null;
         };
+        ClinicalSnapshot: {
+            phases: components["schemas"]["PhaseLine"][];
+            runs: components["schemas"]["RunCopy"][];
+            versions: components["schemas"]["OldCase"][];
+        };
         ClinicalSummary: {
             archived: boolean;
             id: string;
@@ -2371,6 +2489,17 @@ export interface components {
         ConfirmEmailRequest: {
             password: string;
             token: string;
+        };
+        ContentPack: {
+            cards: components["schemas"]["StudyCard"][];
+            clinical: components["schemas"]["PackedClinical"][];
+            diagrams: components["schemas"]["PublishedDiagram"][];
+            fichas: components["schemas"]["PublishedView"][];
+            notices: {
+                [key: string]: string;
+            };
+            questions: components["schemas"]["BankQuestion"][];
+            quizzes: components["schemas"]["QuizPlan"][];
         };
         DayActivity: {
             /** Format: int32 */
@@ -2544,6 +2673,14 @@ export interface components {
             /** Format: int32 */
             existing: number;
         };
+        GradedLine: {
+            answered: boolean;
+            at: string;
+            correct: boolean;
+            /** Format: int32 */
+            number: number;
+            questionId: string;
+        };
         HardStructure: {
             /** Format: int32 */
             answers: number;
@@ -2591,6 +2728,77 @@ export interface components {
             page: number;
             sourceId: string;
             view?: components["schemas"]["Point"] | null;
+        };
+        LateAnswerRequest: {
+            /** Format: date-time */
+            answeredAt?: string | null;
+            choices?: string[];
+            /** Format: int32 */
+            number: number;
+            questionId: string;
+            response?: components["schemas"]["Response"] | null;
+            rights?: string[];
+        };
+        LateAttemptRequest: {
+            filters?: components["schemas"]["QuestionFilter"] | null;
+            /** Format: date-time */
+            finishedAt?: string | null;
+            id: string;
+            /** @enum {string} */
+            mode: "ESTUDO" | "PROVA";
+            questions: components["schemas"]["LateAnswerRequest"][];
+            quizId?: string | null;
+            /** Format: date-time */
+            startedAt: string;
+            /** Format: int32 */
+            timeLimitMin?: number | null;
+            title: string;
+        };
+        LateMarkRequest: {
+            id: string;
+            mark?: components["schemas"]["MarkRequest"] | null;
+            sourceId: string;
+        };
+        LatePhaseRequest: {
+            /** Format: date-time */
+            at: string;
+            phaseId: string;
+            protocolId: string;
+            studied: boolean;
+        };
+        LateReviewRequest: {
+            /** Format: date-time */
+            at: string;
+            cardId: string;
+            /** Format: int32 */
+            contentRevision: number;
+            /** Format: int64 */
+            durationMs?: number | null;
+            id: string;
+            /** @enum {string} */
+            rating: "ERREI" | "DIFICIL" | "BOM" | "FACIL";
+            sessionId: string;
+        };
+        LateRunRequest: {
+            answers: components["schemas"]["LateStepRequest"][];
+            caseId: string;
+            id: string;
+            /** Format: int32 */
+            number: number;
+            /** Format: date-time */
+            startedAt: string;
+        };
+        LateSettingsRequest: {
+            /** Format: int32 */
+            newPerDay: number;
+            /** Format: int32 */
+            reviewsPerDay: number;
+        };
+        LateStepRequest: {
+            /** Format: date-time */
+            answeredAt: string;
+            choices: string[];
+            stepId: string;
         };
         LibraryItem: {
             authors?: string | null;
@@ -2774,10 +2982,18 @@ export interface components {
             sections: components["schemas"]["NoticeSection"][];
             version: string;
         };
+        OldCase: {
+            extras: components["schemas"]["ClinicalExtras"];
+            item: components["schemas"]["PublishedClinical"];
+        };
         Option: {
             /** Format: int32 */
             cards: number;
             id: string;
+        };
+        PackedClinical: {
+            extras: components["schemas"]["ClinicalExtras"];
+            item: components["schemas"]["PublishedClinical"];
         };
         PageMatch: {
             /** Format: int32 */
@@ -2786,6 +3002,13 @@ export interface components {
         };
         PasswordConfirmation: {
             password?: string | null;
+        };
+        PhaseLine: {
+            /** Format: int32 */
+            number: number;
+            phaseId: string;
+            protocolId: string;
+            studiedAt: string;
         };
         PhaseMark: {
             studied: boolean;
@@ -2818,6 +3041,13 @@ export interface components {
         ProfileRequest: {
             name: string;
             timezone: string;
+        };
+        ProgressCopy: {
+            assessment: components["schemas"]["AssessmentSnapshot"];
+            clinical: components["schemas"]["ClinicalSnapshot"];
+            marks: components["schemas"]["MarkView"][];
+            now: string;
+            study: components["schemas"]["StudySnapshot"];
         };
         ProgressRequest: {
             completed?: boolean | null;
@@ -2916,6 +3146,22 @@ export interface components {
         };
         PublishRequest: {
             contentChange?: boolean;
+        };
+        PublishedClinical: {
+            case?: components["schemas"]["CaseBody"] | null;
+            id: string;
+            /** @enum {string} */
+            kind: "CASO" | "PROTOCOLO";
+            links: components["schemas"]["ClinicalLinks"];
+            /** Format: int32 */
+            number: number;
+            objective?: string | null;
+            protocol?: components["schemas"]["ProtocolBody"] | null;
+            publishedAt: string;
+            regionId?: string | null;
+            review: components["schemas"]["ReviewSeal"];
+            summary?: string | null;
+            title: string;
         };
         PublishedCount: {
             /** Format: int32 */
@@ -3096,6 +3342,14 @@ export interface components {
             timeLimitMin?: number | null;
             title: string;
         };
+        QuizPlan: {
+            description?: string | null;
+            id: string;
+            questionIds: string[];
+            /** Format: int32 */
+            timeLimitMin?: number | null;
+            title: string;
+        };
         ReadingRequest: {
             basis?: string | null;
             open: boolean;
@@ -3133,6 +3387,18 @@ export interface components {
             } | null;
             text?: string | null;
             truth?: boolean | null;
+        };
+        ReviewLine: {
+            cardId: string;
+            /** Format: int32 */
+            durationMs?: number | null;
+            id: string;
+            phaseBefore: string;
+            /** Format: int32 */
+            rating: number;
+            reviewedAt: string;
+            sessionId: string;
+            studyDay: string;
         };
         ReviewOutcome: {
             cardId: string;
@@ -3180,6 +3446,15 @@ export interface components {
         };
         RolesRequest: {
             roles: string[];
+        };
+        RunCopy: {
+            answers: components["schemas"]["StepLine"][];
+            caseId: string;
+            finishedAt?: string | null;
+            id: string;
+            /** Format: int32 */
+            number: number;
+            startedAt: string;
         };
         RunDecision: {
             chosen: string[];
@@ -3239,6 +3514,16 @@ export interface components {
             title: string;
             /** Format: int32 */
             totalSteps: number;
+        };
+        SchedulerView: {
+            /** Format: double */
+            desiredRetention: number;
+            fuzz: boolean;
+            learningStepsSeconds: number[];
+            /** Format: int32 */
+            maximumInterval: number;
+            parameters: number[];
+            relearningStepsSeconds: number[];
         };
         Score: {
             /** Format: int32 */
@@ -3362,6 +3647,11 @@ export interface components {
         StepAnswer: {
             choices: string[];
         };
+        StepLine: {
+            answeredAt: string;
+            choices: string[];
+            stepId: string;
+        };
         StructureName: {
             lang: string;
             text: string;
@@ -3424,6 +3714,14 @@ export interface components {
             /** Format: int32 */
             reviewsPerDay: number;
         };
+        StudySnapshot: {
+            cards: components["schemas"]["CardState"][];
+            paid: boolean;
+            reviews: components["schemas"]["ReviewLine"][];
+            scheduler: components["schemas"]["SchedulerView"];
+            settings: components["schemas"]["StudySettings"];
+            timezone: string;
+        };
         StudyStats: {
             days: components["schemas"]["DayActivity"][];
             /** Format: int32 */
@@ -3433,6 +3731,30 @@ export interface components {
             overdue: number;
             regions: components["schemas"]["RegionRecall"][];
             sessions: components["schemas"]["SessionSummary"][];
+        };
+        SyncAnswer: {
+            attempts: components["schemas"]["SyncItem"][];
+            marks: components["schemas"]["SyncItem"][];
+            phases: components["schemas"]["SyncItem"][];
+            reviews: components["schemas"]["SyncItem"][];
+            runs: components["schemas"]["SyncItem"][];
+            /** @enum {string|null} */
+            settings?: "GRAVADO" | "REPETIDO" | "SUPERADO" | "RECUSADO" | null;
+        };
+        SyncItem: {
+            id: string;
+            /** @enum {string} */
+            status: "GRAVADO" | "REPETIDO" | "SUPERADO" | "RECUSADO";
+        };
+        SyncRequest: {
+            attempts?: components["schemas"]["LateAttemptRequest"][];
+            marks?: components["schemas"]["LateMarkRequest"][];
+            phases?: components["schemas"]["LatePhaseRequest"][];
+            reviews?: components["schemas"]["LateReviewRequest"][];
+            runs?: components["schemas"]["LateRunRequest"][];
+            /** Format: date-time */
+            sentAt: string;
+            settings?: components["schemas"]["LateSettingsRequest"] | null;
         };
         TaxonomyNodeView: {
             children: components["schemas"]["TaxonomyNodeView"][];
@@ -6118,6 +6440,72 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content?: never;
+            };
+        };
+    };
+    content: {
+        parameters: {
+            query?: never;
+            header?: {
+                "If-None-Match"?: string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ContentPack"];
+                };
+            };
+        };
+    };
+    progress_1: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["ProgressCopy"];
+                };
+            };
+        };
+    };
+    receive: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SyncRequest"];
+            };
+        };
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "*/*": components["schemas"]["SyncAnswer"];
+                };
             };
         };
     };

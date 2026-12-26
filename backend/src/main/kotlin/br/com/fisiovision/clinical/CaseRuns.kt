@@ -199,13 +199,11 @@ class CaseRunService(
     fun view(userId: String, id: String): RunView = render(own(userId, id))
 
     /** Vence a etapa atual. Etapa sem decisão recebe a lista vazia. Reenviar a mesma resposta não muda nada. */
-    fun answer(
-        userId: String,
-        id: String,
-        stepId: String,
-        choices: List<String>,
-        at: Instant = clock.instant(),
-    ): RunView {
+    fun answer(userId: String, id: String, stepId: String, choices: List<String>): RunView =
+        answer(userId, id, stepId, choices, clock.instant())
+
+    /** Com a hora em que a decisão foi tomada: quem estava sem internet só a envia depois. */
+    fun answer(userId: String, id: String, stepId: String, choices: List<String>, at: Instant): RunView {
         val current = own(userId, id)
         val body = version(current).case!!
         val answers = answers(id)

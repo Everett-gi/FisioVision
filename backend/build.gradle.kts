@@ -133,7 +133,7 @@ tasks.withType<Test>().configureEach {
     jvmArgs("--enable-native-access=ALL-UNNAMED")
     systemProperty("fisiovision.repo-root", layout.projectDirectory.dir("..").asFile.path)
     systemProperty("fisiovision.update-contract", providers.systemProperty("updateContract").getOrElse("false"))
-    inputs.files(layout.projectDirectory.file("../frontend/openapi.json"))
+    inputs.files("../frontend/openapi.json", "../frontend/src/offline/contrato.json")
     inputs.dir(layout.projectDirectory.dir("../content")).withPathSensitivity(PathSensitivity.RELATIVE)
 }
 

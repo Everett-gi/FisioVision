@@ -12,6 +12,7 @@ services:
       TUNNEL_TOKEN: ${FISIOVISION_TUNNEL_TOKEN:?cole o token do túnel no .env}
     networks: [borda]
     read_only: true
+    pids_limit: 100
     cap_drop: [ALL]
     security_opt: ["no-new-privileges:true"]
     logging: { driver: json-file, options: { max-size: 10m, max-file: "10" } }

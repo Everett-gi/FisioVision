@@ -17,6 +17,7 @@ import br.com.fisiovision.content.editorial.ContentKind
 import br.com.fisiovision.content.editorial.EditorialStore
 import br.com.fisiovision.content.editorial.PublishedView
 import br.com.fisiovision.identity.CurrentUser
+import br.com.fisiovision.platform.RateLimiter
 import io.swagger.v3.oas.annotations.media.Content
 import io.swagger.v3.oas.annotations.media.Schema
 import io.swagger.v3.oas.annotations.responses.ApiResponse
@@ -34,6 +35,8 @@ import org.springframework.web.bind.annotation.RequestMapping
 import org.springframework.web.bind.annotation.RestController
 import tools.jackson.databind.json.JsonMapper
 import java.security.MessageDigest
+import java.time.Clock
+import java.time.Duration
 import java.util.HexFormat
 
 /** Caso ou protocolo com os vínculos já resolvidos, porque sem internet não há a quem perguntar. */
@@ -112,11 +115,14 @@ class OfflineContentService(
 /** Pede conta, como os protocolos e as questões que vão dentro. */
 @RestController
 @RequestMapping("/api/v1/offline")
-class OfflineContentController(private val content: OfflineContentService) {
+class OfflineContentController(private val content: OfflineContentService, clock: Clock) {
+    // São alguns megas por vez, e quem já tem recebe só um 304: sobra para quem troca de aparelho, e falta para abuso.
+    private val downloads = RateLimiter(DOWNLOADS_PER_HOUR, Duration.ofHours(1), clock)
+
     @ApiResponse(responseCode = "200", content = [Content(schema = Schema(implementation = ContentPack::class))])
     @GetMapping("/content", produces = [MediaType.APPLICATION_JSON_VALUE])
     fun content(
-        @Suppress("UNUSED_PARAMETER") user: CurrentUser,
+        user: CurrentUser,
         @RequestHeader(HttpHeaders.IF_NONE_MATCH, required = false) known: String?,
     ): ResponseEntity<ByteArray> {
         val pack = content.current()
@@ -125,6 +131,12 @@ class OfflineContentController(private val content: OfflineContentService) {
         val same = known != null && pack.version in known
         val answer = ResponseEntity.status(if (same) HttpStatus.NOT_MODIFIED else HttpStatus.OK)
             .eTag(tag).cacheControl(CacheControl.noStore())
-        return if (same) answer.build() else answer.body(pack.bytes)
+        if (same) return answer.build()
+        downloads.hit(user.id)
+        return answer.body(pack.bytes)
+    }
+
+    private companion object {
+        const val DOWNLOADS_PER_HOUR = 30
     }
 }

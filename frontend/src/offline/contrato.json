@@ -1,0 +1,196 @@
+{
+  "sorteios": [
+    {
+      "pessoa": "0b9e6f0e-6a52-4e0b-9f5e-0a4c2f0d1a11",
+      "cartao": "c1a7a3de-0000-4000-8000-000000000001",
+      "revisao": 1,
+      "posicao": 1,
+      "sorteio": 0.04940233298267427,
+      "ordem": "-6727223723229188265"
+    },
+    {
+      "pessoa": "0b9e6f0e-6a52-4e0b-9f5e-0a4c2f0d1a11",
+      "cartao": "c1a7a3de-0000-4000-8000-000000000001",
+      "revisao": 1,
+      "posicao": 2,
+      "sorteio": 0.6389572619845146,
+      "ordem": "-6727223723229188265"
+    },
+    {
+      "pessoa": "0b9e6f0e-6a52-4e0b-9f5e-0a4c2f0d1a11",
+      "cartao": "muscles--bíceps",
+      "revisao": 3,
+      "posicao": 41,
+      "sorteio": 0.08828544305132635,
+      "ordem": "2222987237742358411"
+    },
+    {
+      "pessoa": "a",
+      "cartao": "b",
+      "revisao": 1,
+      "posicao": 1,
+      "sorteio": 0.6984737151865451,
+      "ordem": "1057090313966889972"
+    },
+    {
+      "pessoa": "ação",
+      "cartao": "ü",
+      "revisao": 2,
+      "posicao": 7,
+      "sorteio": 0.9405280749580051,
+      "ordem": "-4866593575253867759"
+    }
+  ],
+  "opcoes": [
+    {
+      "semente": "7f0c0a5e-1111-4222-8333-444444444444/etapa-1",
+      "opcoes": ["o1", "o2"],
+      "mostradas": ["o2", "o1"]
+    },
+    {
+      "semente": "7f0c1a5e-1111-4222-8333-444444444444/etapa-2",
+      "opcoes": ["o1", "o2", "o3"],
+      "mostradas": ["o2", "o1", "o3"]
+    },
+    {
+      "semente": "7f0c2a5e-1111-4222-8333-444444444444/etapa-3",
+      "opcoes": ["o1", "o2", "o3", "o4"],
+      "mostradas": ["o2", "o3", "o4", "o1"]
+    },
+    {
+      "semente": "7f0c3a5e-1111-4222-8333-444444444444/etapa-4",
+      "opcoes": ["o1", "o2", "o3", "o4", "o5"],
+      "mostradas": ["o2", "o3", "o4", "o5", "o1"]
+    },
+    {
+      "semente": "7f0c4a5e-1111-4222-8333-444444444444/etapa-5",
+      "opcoes": ["o1", "o2", "o3", "o4", "o5", "o6"],
+      "mostradas": ["o1", "o6", "o2", "o3", "o4", "o5"]
+    },
+    {
+      "semente": "7f0c5a5e-1111-4222-8333-444444444444/etapa-6",
+      "opcoes": ["o1", "o2", "o3", "o4", "o5", "o6", "o7"],
+      "mostradas": ["o6", "o4", "o3", "o5", "o7", "o1", "o2"]
+    },
+    {
+      "semente": "7f0c6a5e-1111-4222-8333-444444444444/etapa-7",
+      "opcoes": ["o1", "o2", "o3", "o4", "o5", "o6", "o7", "o8"],
+      "mostradas": ["o6", "o7", "o4", "o8", "o2", "o1", "o3", "o5"]
+    },
+    {
+      "semente": "7f0c7a5e-1111-4222-8333-444444444444/etapa-8",
+      "opcoes": ["o1", "o2"],
+      "mostradas": ["o2", "o1"]
+    },
+    {
+      "semente": "7f0c8a5e-1111-4222-8333-444444444444/etapa-9",
+      "opcoes": ["o1", "o2", "o3"],
+      "mostradas": ["o2", "o3", "o1"]
+    },
+    {
+      "semente": "7f0c9a5e-1111-4222-8333-444444444444/etapa-10",
+      "opcoes": ["o1", "o2", "o3", "o4"],
+      "mostradas": ["o3", "o1", "o4", "o2"]
+    },
+    {
+      "semente": "7f0c10a5e-1111-4222-8333-444444444444/etapa-11",
+      "opcoes": ["o1", "o2", "o3", "o4", "o5"],
+      "mostradas": ["o3", "o2", "o1", "o4", "o5"]
+    },
+    {
+      "semente": "7f0c11a5e-1111-4222-8333-444444444444/etapa-12",
+      "opcoes": ["o1", "o2", "o3", "o4", "o5", "o6"],
+      "mostradas": ["o5", "o1", "o6", "o3", "o2", "o4"]
+    }
+  ],
+  "dias": [
+    {
+      "em": "2026-12-25T06:59:59.000Z",
+      "fuso": "America/Sao_Paulo",
+      "dia": "2026-12-24",
+      "comeco": "2026-12-24T07:00:00.000Z"
+    },
+    {
+      "em": "2026-12-25T07:00:00.000Z",
+      "fuso": "America/Sao_Paulo",
+      "dia": "2026-12-25",
+      "comeco": "2026-12-25T07:00:00.000Z"
+    },
+    {
+      "em": "2026-12-26T02:30:00.000Z",
+      "fuso": "America/Sao_Paulo",
+      "dia": "2026-12-25",
+      "comeco": "2026-12-25T07:00:00.000Z"
+    },
+    {
+      "em": "2026-01-01T07:30:00.000Z",
+      "fuso": "America/Manaus",
+      "dia": "2025-12-31",
+      "comeco": "2025-12-31T08:00:00.000Z"
+    },
+    {
+      "em": "2026-03-29T01:30:00.000Z",
+      "fuso": "Europe/Lisbon",
+      "dia": "2026-03-28",
+      "comeco": "2026-03-28T04:00:00.000Z"
+    },
+    {
+      "em": "2026-03-29T03:30:00.000Z",
+      "fuso": "Europe/Lisbon",
+      "dia": "2026-03-29",
+      "comeco": "2026-03-29T03:00:00.000Z"
+    },
+    {
+      "em": "2026-10-25T03:59:00.000Z",
+      "fuso": "Europe/Lisbon",
+      "dia": "2026-10-24",
+      "comeco": "2026-10-24T03:00:00.000Z"
+    },
+    {
+      "em": "2026-06-30T19:00:00.000Z",
+      "fuso": "Asia/Tokyo",
+      "dia": "2026-07-01",
+      "comeco": "2026-06-30T19:00:00.000Z"
+    },
+    {
+      "em": "2026-02-28T04:00:00.000Z",
+      "fuso": "UTC",
+      "dia": "2026-02-28",
+      "comeco": "2026-02-28T04:00:00.000Z"
+    }
+  ],
+  "textos": [
+    {
+      "texto": "  O Baço!  ",
+      "comparado": "o baco"
+    },
+    {
+      "texto": "Nervo ulnar",
+      "comparado": "nervo ulnar"
+    },
+    {
+      "texto": "pirâmide do BULBO",
+      "comparado": "piramide do bulbo"
+    },
+    {
+      "texto": "L4–L5",
+      "comparado": "l4 l5"
+    },
+    {
+      "texto": "Cartilagem   epiglótica",
+      "comparado": "cartilagem epiglotica"
+    },
+    {
+      "texto": "ß Ångström",
+      "comparado": "ß angstrom"
+    },
+    {
+      "texto": "m.  bíceps-braquial, 2ª cabeça",
+      "comparado": "m biceps braquial 2ª cabeca"
+    },
+    {
+      "texto": "…",
+      "comparado": ""
+    }
+  ]
+}

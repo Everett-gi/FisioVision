@@ -31,15 +31,15 @@
 }
 
 /* Celular pequeno: o desenho basta, e o nome continua para o leitor de tela. */
-@media (max-width: 26rem) {
+@media (max-width: 32rem) {
   .switch {
     gap: 0;
     font-size: 0;
   }
 }
 
-/* Em 320 px, a marca fica só com o desenho para o "Sair" caber. */
-@media (max-width: 22rem) {
+/* Com este botão no alto, a marca do celular fica só com o desenho para o "Sair" caber. */
+@media (max-width: 32rem) {
   :global(header):has(> .switch) > a:first-child {
     padding-inline-end: 0;
     font-size: 0;
