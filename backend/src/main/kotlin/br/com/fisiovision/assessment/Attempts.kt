@@ -108,7 +108,7 @@ data class AttemptSummary(
     val answered: Int,
 )
 
-private data class Layout(val choices: List<String> = emptyList(), val rights: List<String> = emptyList())
+internal data class Layout(val choices: List<String> = emptyList(), val rights: List<String> = emptyList())
 
 /**
  * Tentativas. Começar guarda a versão de cada questão e a ordem das alternativas; responder grava;
@@ -142,7 +142,7 @@ class AttemptService(
             .where(a.USER_ID.eq(userId)).fetchSet(aq.QUESTION_ID)
         // Embaralha e põe primeiro as que a pessoa ainda não viu.
         val picked = pool.shuffled(random).sortedBy { if (it.id in seen) 1 else 0 }.take(practice.count)
-        val title = if (practice.onlyMissed) "Refazer as erradas" else "Prática rápida"
+        val title = if (practice.onlyMissed) MISSED_TITLE else PRACTICE_TITLE
         return create(userId, id, title, practice.mode, null, practice.filter, practice.timeLimitMin, picked)
     }
 
@@ -320,7 +320,7 @@ class AttemptService(
         return db.selectFrom(a).where(a.ID.eq(attempt.id)).fetchOne()!!
     }
 
-    private fun close(attempt: QuizAttemptRecord, reason: FinishReason, at: Instant) {
+    internal fun close(attempt: QuizAttemptRecord, reason: FinishReason, at: Instant) {
         val rows = db.selectFrom(aq).where(aq.ATTEMPT_ID.eq(attempt.id)).fetch()
         val versions = bank.versions(rows.map { it.questionId to it.number })
         var correct = 0
@@ -431,8 +431,10 @@ class AttemptService(
 
     private fun now(): Instant = clock.instant()
 
-    private companion object {
+    internal companion object {
         const val MAX_HISTORY = 100
+        const val PRACTICE_TITLE = "Prática rápida"
+        const val MISSED_TITLE = "Refazer as erradas"
         val GRACE: Duration = Duration.ofSeconds(5)
     }
 }

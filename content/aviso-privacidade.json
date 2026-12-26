@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21.3",
+  "version": "2026-12-26.1",
   "reviewedByLawyer": false,
   "sections": [
     {
@@ -15,6 +15,7 @@
         "Suas marcações nos PDFs e nos vídeos: trechos destacados, marcadores de página, notas, favoritos e o ponto em que você parou cada vídeo. Servem para você continuar a leitura e o estudo.",
         "Seus percursos nos casos clínicos (o que você decidiu em cada etapa e quando) e as fases de protocolo que marcou como estudadas. Servem para retomar o caso e rever o seu caminho.",
         "Seu plano de estudo: grátis ou pago, e até quando vale o pago.",
+        "Se você baixar o app: uma cópia do seu nome, e-mail, progresso e marcações fica no seu aparelho, cifrada, para funcionar sem internet. Quem não baixa não tem nada guardado.",
         "Registro de ações de segurança, como entrar, sair e trocar a senha."
       ]
     },
@@ -30,6 +31,7 @@
       "title": "Por quanto tempo",
       "items": [
         "Enquanto sua conta existir.",
+        "A cópia no aparelho some quando você sai da conta ou a exclui. Se a sessão acabar sozinha, ela fica trancada até você entrar de novo. Passados 30 dias sem você voltar, é apagada na próxima vez que o app abrir.",
         "Cadastro com e-mail não confirmado é apagado em 7 dias.",
         "Registro de segurança fica por 1 ano. Depois que a conta é excluída, ele guarda só um código que não aponta mais para você.",
         "Cópias de segurança do banco são apagadas conforme novas são feitas, em geral em 14 dias. Até lá, dados excluídos ainda existem dentro delas."

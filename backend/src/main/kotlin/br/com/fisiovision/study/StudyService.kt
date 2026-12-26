@@ -81,6 +81,9 @@ data class Answer(
     val durationMs: Long?,
 )
 
+/** O que aconteceu com uma resposta que chegou depois. Só a primeira mudou alguma coisa. */
+enum class LateAnswer { GRAVADA, REPETIDA, SUPERADA, FORA_DO_AR, CARTAO_MUDOU, RECUSADA }
+
 /**
  * A fila do dia e o registro das respostas. A ordem: o que está em aprendizado e já venceu, depois as
  * revisões do dia (das mais atrasadas), depois os novos, até os limites diários de cada pessoa.
@@ -169,6 +172,33 @@ class StudyService(
                 "Este cartão já foi respondido em outra aba ou aparelho. Siga para o próximo.",
             )
         }
+        return record(userId, card, answer, current, now)
+    }
+
+    /**
+     * Resposta dada sem internet: vale a hora em que foi dada ([at]). Se o cartão também foi respondido em outro aparelho,
+     * as duas contam, na ordem do tempo; a que é mais velha do que a última já gravada não muda mais nada.
+     */
+    fun answerLate(userId: String, answer: Answer, contentRevision: Int, at: Instant): LateAnswer {
+        store.review(answer.id)?.let {
+            return if (it.userId == userId && it.cardId == answer.cardId) LateAnswer.REPETIDA else LateAnswer.RECUSADA
+        }
+        val card = cards.published(answer.cardId) ?: return LateAnswer.FORA_DO_AR
+        if (card.contentRevision != contentRevision) return LateAnswer.CARTAO_MUDOU
+        val current = store.progress(userId, card.id)?.takeIf { it.contentRevision == card.contentRevision }
+        if (current != null && at.toDb() <= current.lastReviewAt) return LateAnswer.SUPERADA
+        record(userId, card, answer, current, at)
+        return LateAnswer.GRAVADA
+    }
+
+    private fun record(
+        userId: String,
+        card: StudyCard,
+        answer: Answer,
+        current: CardProgressRecord?,
+        now: Instant,
+    ): ReviewOutcome {
+        val expected = (current?.reviews ?: 0) + 1
         val scheduler = store.activeScheduler()
         val before = current?.toMemory() ?: Memory.NEW
         val draw = draw(userId, card.id, card.contentRevision, expected)

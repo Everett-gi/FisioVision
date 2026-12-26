@@ -15,5 +15,6 @@
     "noEmit": true,
     "tsBuildInfoFile": "./node_modules/.cache/app.tsbuildinfo"
   },
-  "include": ["src"]
+  "include": ["src"],
+  "exclude": ["src/sw.ts"]
 }

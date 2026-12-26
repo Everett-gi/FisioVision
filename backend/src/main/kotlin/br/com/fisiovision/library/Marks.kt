@@ -115,9 +115,12 @@ class MarkService(private val db: DSLContext, private val clock: Clock) {
     }
 
     fun delete(userId: String, id: String) {
-        val deleted = db.deleteFrom(m).where(m.ID.eq(id), m.USER_ID.eq(userId)).execute()
-        if (deleted == 0) throw NotFoundException("MARCACAO_NAO_ENCONTRADA", "Esta marcação não existe.")
+        if (!remove(userId, id)) throw NotFoundException("MARCACAO_NAO_ENCONTRADA", "Esta marcação não existe.")
     }
+
+    /** Falso quando já não havia o que apagar. */
+    fun remove(userId: String, id: String): Boolean =
+        db.deleteFrom(m).where(m.ID.eq(id), m.USER_ID.eq(userId)).execute() > 0
 
     @Transactional(readOnly = true)
     fun ofFile(userId: String, sha256: String): List<MarkView> = views(userId).filter { it.fileSha256 == sha256 }

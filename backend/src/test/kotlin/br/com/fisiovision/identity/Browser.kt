@@ -20,7 +20,7 @@ class Browser(private val mvc: MockMvc, private val json: JsonMapper) {
     fun post(path: String, body: Any? = null, csrf: Boolean = true) =
         send(MockMvcRequestBuilders.post(path), body, csrf)
 
-    fun put(path: String, body: Any?) = send(MockMvcRequestBuilders.put(path), body)
+    fun put(path: String, body: Any?, csrf: Boolean = true) = send(MockMvcRequestBuilders.put(path), body, csrf)
 
     fun delete(path: String) = send(MockMvcRequestBuilders.delete(path))
 

@@ -193,11 +193,11 @@ class StudyInsights(
         )
     }
 
-    private companion object {
-        const val FORECAST_DAYS = 7L
+    companion object {
         const val HISTORY_DAYS = 90L
-        const val RECALL_DAYS = 30L
-        const val MIN_ANSWERS_FOR_DIFFICULTY = 4
-        const val TOP = 5
+        private const val FORECAST_DAYS = 7L
+        private const val RECALL_DAYS = 30L
+        private const val MIN_ANSWERS_FOR_DIFFICULTY = 4
+        private const val TOP = 5
     }
 }

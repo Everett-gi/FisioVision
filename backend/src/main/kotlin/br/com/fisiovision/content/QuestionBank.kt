@@ -80,6 +80,12 @@ interface QuestionBank {
 
     fun versions(keys: Collection<Pair<String, Int>>): Map<Pair<String, Int>, BankQuestion>
 
+    /**
+     * Igual a [versions], mas só o que já esteve no ar. Para chave que vem de fora, como a tentativa feita sem internet:
+     * com [versions], quem pedisse o número de um rascunho leria a questão antes da hora.
+     */
+    fun released(keys: Collection<Pair<String, Int>>): Map<Pair<String, Int>, BankQuestion>
+
     fun publishedQuizzes(): List<QuizPlan>
 
     fun publishedQuiz(id: String): QuizPlan?

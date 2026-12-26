@@ -35,6 +35,12 @@ if (-not (Get-Valor 'FISIOVISION_JAVA_OPCOES')) { Set-Valor 'FISIOVISION_JAVA_OP
 # 12h no relógio do contêiner (UTC), 9h em Brasília: de madrugada o computador pode estar dormindo.
 if (-not (Get-Valor 'FISIOVISION_BACKUP_CRON')) { Set-Valor 'FISIOVISION_BACKUP_CRON' '0 0 12 * * *' }
 
+# O .env abre o banco e o túnel. Pasta criada em C:\ deixa qualquer conta do computador ler e mudar: aqui, só a sua.
+if ($env:OS -eq 'Windows_NT') {
+  icacls $arquivo /inheritance:r /grant:r "${env:USERDOMAIN}\${env:USERNAME}:(F)" '*S-1-5-18:(F)' | Out-Null
+  if ($LASTEXITCODE -ne 0) { Write-Warning 'Não consegui restringir o .env. Confira quem mais usa este computador.' }
+}
+
 Write-Host 'Enter sozinho pula a pergunta. Rode de novo para responder depois.'
 Request-Valor 'FISIOVISION_SITE' 'Endereço do site, sem https'
 Request-Valor 'FISIOVISION_TUNNEL_TOKEN' 'Token do túnel da Cloudflare (começa com eyJ)'

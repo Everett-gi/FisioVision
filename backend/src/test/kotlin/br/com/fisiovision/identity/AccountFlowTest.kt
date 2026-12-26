@@ -2,6 +2,7 @@ package br.com.fisiovision.identity
 
 import br.com.fisiovision.IntegrationTest
 import br.com.fisiovision.identity.web.AuthCookies
+import br.com.fisiovision.identity.web.CSRF_COOKIE
 import org.assertj.core.api.Assertions.assertThat
 import org.jooq.DSLContext
 import org.junit.jupiter.api.Test
@@ -153,6 +154,20 @@ class AccountFlowTest(private val mvc: MockMvc, private val json: JsonMapper, pr
         )
         assertThat(response.status).isEqualTo(403)
         assertThat(code(response)).isEqualTo("CSRF")
+    }
+
+    @Test
+    fun `quem está logado também precisa do token CSRF para mudar dado`() {
+        val browser = newBrowser(mvc, json).apply { register("Ana", email(), password, mailbox) }
+        val limits = mapOf("newPerDay" to 5, "reviewsPerDay" to 50)
+        val forged = browser.put("/api/v1/study/settings", limits, csrf = false)
+        assertThat(forged.status).isEqualTo(403)
+        assertThat(code(forged)).isEqualTo("CSRF")
+        assertThat(browser.put("/api/v1/study/settings", limits).status).isEqualTo(200)
+
+        // O código não muda a cada pedido: páginas pedem várias coisas juntas, e nenhuma pode chegar com um vencido.
+        val answers = listOf(browser.get("/api/v1/me"), browser.get("/api/v1/study/settings"))
+        assertThat(answers.mapNotNull { it.getCookie(CSRF_COOKIE) }).isEmpty()
     }
 
     @Test

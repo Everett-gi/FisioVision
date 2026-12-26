@@ -15,7 +15,7 @@ Cada fase entrega algo que funciona de ponta a ponta. Uma fase só começa quand
 | 8 | Casos clínicos e protocolos | pronta, sem conteúdo real ainda |
 | 9 | Auditoria final e lançamento | em andamento |
 | 10 | Conteúdo completo, só de fontes abertas | em andamento |
-| 11 | App para celular e tablet, em APK fora da Play Store | em andamento |
+| 11 | App para celular e tablet, que funciona sem internet | em andamento |
 
 Mudei uma coisa em relação ao plano: o laboratório 3D saiu da fase 7 para a 1. Era o maior risco técnico, e o conceito anatômico que ele trouxe é a base dos cartões e questões.
 
@@ -43,12 +43,14 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 
 **Fase 10.** Todo o conteúdo de estudo que o app comporta (fichas, cartões, questões, simulados, mapas, linhas do tempo, casos, protocolos, vídeos e PDFs de leitura), escolhido como faria um fisioterapeuta professor, de fontes oficiais, atuais e de licença aberta que permite uso comercial ([ADR-0013](adr/0013-so-fontes-abertas.md)). Tudo entra como rascunho, com página em toda afirmação, e o dono confere antes de publicar. Nenhuma fonte fechada fica no app: fontes da carga, casos, testes e o banco no ar. O laboratório 3D ganha todos os sistemas ([ADR-0015](adr/0015-laboratorio-completo.md)).
 
-**Fase 11.** Estudar pelo celular e pelo tablet é o motivo principal do app. Cartões, questões, casos, PDFs, vídeos e laboratório funcionam com o toque, em retrato e paisagem, testados em tamanhos de celular e de tablet. O nome visível é fisionation, como o domínio. O app é um APK instalado fora da Play Store, registrado numa conta de distribuição limitada do Android (até 50 aparelhos, sem custo). Mudança nas telas e no conteúdo chega sem reinstalar o APK. As telas do plano pago e do "adiantar" ([ADR-0014](adr/0014-planos.md)) entram aqui.
+**Fase 11.** Estudar pelo celular e pelo tablet é o motivo principal do app. Cartões, questões, casos, PDFs, vídeos e laboratório funcionam com o toque, em retrato e paisagem, testados em tamanhos de celular e de tablet. O nome visível é fisionation, como o domínio. O app é o próprio site, instalado pelo navegador com a setinha do cabeçalho, e funciona sem internet ([ADR-0021](adr/0021-app-sem-internet.md)). Mudança nas telas e no conteúdo chega sozinha. As telas do plano pago e do "adiantar" ([ADR-0014](adr/0014-planos.md)) entram aqui.
 
 ## Pendências
 
 - **Protocolo do AVC no hospital** (fase 10): os 11 casos e os outros 11 protocolos foram publicados em 25/12/2026, por ordem do dono. Este fica fora até um fisioterapeuta ler.
-- **Fichas das 1.673 estruturas** (fase 10): escritas nos lotes 10 a 29, um PR cada, em fila. Falta o dono autorizar o merge, instalar e mandar publicar. O que ficou sem fonte está na lista de cada lote e na [releitura](conferencia/releitura.md).
+- **Fichas das 1.673 estruturas** (fase 10): publicadas em 25/12/2026, com 118 questões e 12 mapas. O que ficou sem fonte está na lista de cada lote e na [releitura](conferencia/releitura.md).
+- **Testar o app num celular de verdade** (fase 11): instalar pela setinha, pôr em modo avião, estudar e voltar. Só foi testado em navegador que imita celular.
+- **Cloudflare** (fase 9): subir o TLS mínimo para 1.2 e ligar o DNSSEC ([passos](COMPUTADOR.md)). Hoje a borda aceita TLS 1.0 e 1.1.
 - **Peças do modelo 3D com nome ou lugar errado** (fase 10): quadril virado 90 graus, colo sigmoide, colo descendente e outras. A lista está na [releitura](conferencia/releitura.md).
 - **Conferir o que está no ar** (fase 10): as fichas, os cartões, as questões, os mapas, as linhas do tempo e os simulados dos nove lotes foram publicados por ordem do dono, sem ele ter conferido página por página. As listas: [1](conferencia/lote-1.md), [2](conferencia/lote-2.md), [3](conferencia/lote-3.md), [4](conferencia/lote-4.md), [5](conferencia/lote-5.md), [6](conferencia/lote-6.md), [7](conferencia/lote-7.md), [8](conferencia/lote-8.md) e [9](conferencia/lote-9.md).
 - **Importador** (fase 10) de vídeos, com `ShippedDrafts`, como os outros. Só faz sentido quando houver um vídeo com licença confirmada.
@@ -57,6 +59,17 @@ Valem para toda fase: regra no backend, acesso negado testado, estados de carreg
 - **Cobrança** do plano pago, depois das decisões listadas na ADR-0014.
 
 ## Registro
+
+### 26/12/2026, fase 11: o app que funciona sem internet
+
+O dono pediu um app para estudar sem internet, com uma setinha de baixar à esquerda de "Sair", e a melhor segurança possível: [ADR-0021](adr/0021-app-sem-internet.md).
+
+- sem internet, ou com o notebook desligado, o aparelho responde por conta própria: cartões, questões, casos, protocolos, fichas, mapas, marcações e o laboratório 3D
+- o que se faz fica numa fila cifrada e vai sozinho quando a conexão volta; o servidor confere e recalcula tudo
+- AES-256-GCM no aparelho, com chave que o navegador não entrega; sair da conta apaga
+- **achado e consertado:** a proteção CSRF não valia para quem já tinha entrado na conta, e o código trocava a cada pedido
+- **achado e consertado:** o `.env` com as chaves podia ser lido por qualquer conta do Windows do notebook
+- cabeçalhos novos, contêineres só de leitura e limite de processos
 
 ### 25/12/2026, a frase do selo
 

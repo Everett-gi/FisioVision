@@ -25,12 +25,13 @@ import type { AttachmentKind } from '../attachments'
 import { useLab, useLabPrefs } from '../store'
 import { systemName, systemOf } from '../systems'
 import { Anatomy } from './Anatomy'
+import { drawsWithoutCard } from './light'
 import { layOut, type Mark, type Rect } from './marks'
 import { offsetOf, type Piece, readyToTouch } from './piece'
 import { Rig, type RigHandle } from './Rig'
 import css from './Stage.module.css'
 import { shared } from './tissues'
-import { drawsWithoutCard, type Loaded } from './useModels'
+import type { Loaded } from './useModels'
 
 export interface StageHandle extends RigHandle {
   /** Foto do que está na tela, sem os botões. */

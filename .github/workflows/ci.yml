@@ -124,6 +124,11 @@ jobs:
           curl --fail --silent --insecure https://localhost/api/v1/auth/privacy-notice | grep -q 'Pessoa de teste'
           curl --fail --silent --insecure --tlsv1.3 https://localhost/api/v1/regions | grep -q 'Membros inferiores'
           curl --fail --silent --insecure https://localhost/laboratorio | grep -q fisionation
+          # O app: guardião das telas sempre conferido com o servidor, ficha de instalação e cabeçalhos de isolamento.
+          curl --fail --silent --insecure https://localhost/sw.js | grep -q 'telas-'
+          curl --fail --silent --insecure --head https://localhost/sw.js | grep -qi '^cache-control: no-cache'
+          curl --fail --silent --insecure --head https://localhost/manifest.webmanifest | grep -qi '^content-type: application/manifest+json'
+          curl --fail --silent --insecure --head https://localhost/ | grep -qi '^cross-origin-opener-policy: same-origin'
           if curl --silent --insecure --tls-max 1.2 https://localhost/; then echo 'TLS 1.2 foi aceito'; exit 1; fi
       - name: Tamanho de envio e endereço falsificado, pelo Caddy
         run: |

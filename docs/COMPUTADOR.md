@@ -17,6 +17,10 @@ O que você aceita ao escolher isto:
 4. Espere o domínio ficar **Active**. Pode levar horas.
 5. Desligue o **Web Analytics** do domínio, se estiver ligado: o aviso de privacidade diz que não há ferramenta de análise.
 
+6. **TLS mínimo.** SSL/TLS → Edge Certificates → **Minimum TLS Version** → **TLS 1.2**. O padrão da Cloudflare aceita 1.0 e 1.1, que são antigos e fracos.
+7. **DNSSEC.** DNS → Settings → **Enable DNSSEC**. A Cloudflare mostra um registro DS: no Registro.br, domínio → DNS → DNSSEC, cole os valores. Sem isso, alguém no caminho pode responder pelo seu endereço.
+8. Na mesma tela de Edge Certificates, deixe **Always Use HTTPS** ligado.
+
 Daqui em diante, todo registro DNS, inclusive os da Brevo, é criado na Cloudflare. Os da Brevo ficam como **DNS only** (nuvem cinza).
 
 ## 2. Túnel

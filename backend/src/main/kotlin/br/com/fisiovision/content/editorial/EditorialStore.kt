@@ -229,6 +229,32 @@ class EditorialStore(private val db: DSLContext, private val json: JsonMapper, p
         }
     }
 
+    /** Todas, com o texto inteiro, em duas consultas. É o que o app leva para ler sem internet. */
+    @Transactional(readOnly = true)
+    fun publishedInFull(kind: ContentKind): List<PublishedView> {
+        val r = CONTENT_REFERENCE
+        val references = db.select(r.asterisk()).from(r)
+            .join(v).on(v.ITEM_ID.eq(r.ITEM_ID), v.NUMBER.eq(r.NUMBER), v.STATE.eq(VersionState.PUBLICADO.name))
+            .orderBy(r.FIELD, r.SOURCE_ID, r.PAGE_START).fetchInto(r)
+            .groupBy({ it.itemId }) { Reference(it.field, it.sourceId, it.pageStart, it.pageEnd) }
+        return db.select(CONTENT_ITEM.CONCEPT_ID, CONTENT_ITEM.FICHA_TYPE, CONTENT_ITEM.GROUP_NAME, v.asterisk())
+            .from(v).join(CONTENT_ITEM).on(CONTENT_ITEM.ID.eq(v.ITEM_ID))
+            .where(CONTENT_ITEM.KIND.eq(kind.name), v.STATE.eq(VersionState.PUBLICADO.name))
+            .orderBy(CONTENT_ITEM.CONCEPT_ID).fetch { row ->
+                val version = row.into(v)
+                PublishedView(
+                    row[CONTENT_ITEM.CONCEPT_ID]!!,
+                    FichaType.valueOf(row[CONTENT_ITEM.FICHA_TYPE]!!),
+                    row[CONTENT_ITEM.GROUP_NAME],
+                    version.number,
+                    version.publishedAt!!,
+                    version.aiCheckedOn,
+                    fields(version),
+                    references[version.itemId].orEmpty(),
+                )
+            }
+    }
+
     /** Todas, sem o texto: são mais de mil, e o celular baixa a lista a cada visita. */
     @Transactional(readOnly = true)
     fun published(kind: ContentKind): List<PublishedEntry> = db.select(CONTENT_ITEM.CONCEPT_ID, v.PAYLOAD)

@@ -20,7 +20,8 @@ export default defineConfig({
   retries: process.env.CI ? 1 : 0,
   workers: process.env.CI ? 2 : 3,
   reporter: process.env.CI ? [['html', { open: 'never' }], ['list']] : 'list',
-  use: { baseURL: SITE, trace: 'retain-on-failure', locale: 'pt-BR' },
+  // Sem o guardião das telas do app: ele responderia no lugar do servidor. `offline.spec.ts` o liga de volta.
+  use: { baseURL: SITE, trace: 'retain-on-failure', locale: 'pt-BR', serviceWorkers: 'block' },
   projects: [
     { name: 'desktop', use: { ...devices['Desktop Chrome'] } },
     { name: 'celular', use: { ...devices['Pixel 7'] } },
