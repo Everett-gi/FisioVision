@@ -156,7 +156,8 @@ test('o app baixado abre e estuda sem internet, envia depois, e sair apaga tudo'
   expect(study.cards.map((c) => c.cardId)).toContain(card)
 
   await page.getByRole('button', { name: 'Sair' }).click()
-  await expect(page.getByRole('link', { name: 'Entrar' })).toBeVisible()
+  await expect(page.getByRole('banner').getByRole('link', { name: 'Entrar' })).toBeVisible()
+  await expect(page).toHaveURL('/')
   const after = await stored(page)
   expect(after.keys).toBe(0)
   expect(after.text).toBe('')
